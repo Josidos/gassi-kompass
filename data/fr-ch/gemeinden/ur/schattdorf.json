@@ -1,0 +1,55 @@
+{
+  "id": "schattdorf",
+  "kanton": "ur",
+  "bfs": 1213,
+  "uebersetzt_aus": "de",
+  "original": "05d6aa63c0d1",
+  "name": "Commune de Schattdorf",
+  "ort": "Schattdorf",
+  "in_ort": "à Schattdorf",
+  "einleitung": "À Schattdorf s'applique la Verordnung über Hundehaltung und Hundetaxe (ordonnance sur la détention de chiens et l'impôt sur les chiens) du 29 novembre 1993, en vigueur depuis le 1er janvier 1994 et révisée le 30 avril 2007. Elle règle l'annonce, l'impôt sur les chiens, la laisse et la surveillance, les crottes de chien et les amendes.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 40 par chien et par an",
+      "text": "Pour chaque chien de plus de trois mois, vous payez un impôt sur les chiens de CHF 40 par an. Si vous exploitez une entreprise d'élevage ou de détention de chiens à titre professionnel, l'impôt est de CHF 100. La commune le perçoit au printemps pour l'année en cours, et vous le payez dans les 30 jours. Sont exonérés les chiens d'aveugle ainsi que les chiens d'armée, d'avalanche, de police et sanitaires formés, si vous prouvez la formation et des interventions ou des examens réguliers. La page de la commune sur le contrôle des chiens mentionne les chiens d'aveugle, d'armée et de sauvetage et demande une confirmation écrite. Dans les cas de rigueur, le Gemeinderat (exécutif communal) peut réduire l'impôt ou l'annuler entièrement. État de l'ordonnance: 2007.",
+      "quellen": [
+        "ur_schattdorf_hhv",
+        "ur_schattdorf_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 30 jours à la commune",
+      "text": "Selon l'ordonnance, vous annoncez à la Gemeindekanzlei (chancellerie communale) chaque chien de plus de trois mois, ainsi que les arrivées et les départs. La page de la commune sur le contrôle des chiens indique, pour l'annonce et la désannonce, le guichet du Steueramt (service des impôts) ou l'annonce en ligne, chaque fois avec le numéro de puce. Vous annoncez dans les 30 jours après avoir reçu le chien ou après sa mort, de même en cas de changement de propriétaire ou de départ. État de l'ordonnance: 2007.",
+      "quellen": [
+        "ur_schattdorf_hhv",
+        "ur_schattdorf_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "chiens en chaleur, qui mordent et malades: toujours",
+      "text": "Vous tenez toujours en laisse les chiens en chaleur, les chiens qui mordent et les chiens malades. Dans les forêts, à la lisière et la nuit en plein air, vous ne laissez pas votre chien sans surveillance. État de l'ordonnance: 2007.",
+      "quellen": [
+        "ur_schattdorf_hhv"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à éliminer immédiatement",
+      "text": "Si votre chien fait ses besoins à un endroit inapproprié, vous éliminez immédiatement les crottes. S'il y a des toilettes pour chiens à une distance raisonnable, vous les utilisez. Votre chien ne doit pas salir des installations comme les trottoirs, les chemins piétons et de randonnée, le cimetière, les parcs et les places de jeux pour enfants. État de l'ordonnance: 2007.",
+      "quellen": [
+        "ur_schattdorf_hhv"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 1000",
+      "text": "Est puni d'une amende jusqu'à CHF 1000 quiconque n'annonce pas son chien, ne le fait pas marquer par une puce électronique et enregistrer, ou enfreint les prescriptions sur l'ordre public et la protection contre les immissions. État de l'ordonnance: 2007.",
+      "quellen": [
+        "ur_schattdorf_hhv"
+      ]
+    }
+  ]
+}

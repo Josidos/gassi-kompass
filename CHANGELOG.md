@@ -2,6 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-11-29, Sitzung mit Joss (00:21 bis 00:39 Uhr, Opus): zweite Runde Gemeinden
+
+- Über Unteragenten auf Opus, abgenommen, Übersetzungen vom `uebersetzer`:
+  - Schattdorf (UR): Hundehalteverordnung 30.31 (Stand 2007): Taxe CHF 40, für gewerbsmässige Zucht oder Haltung CHF 100, Meldung, Leine für läufige, bissige und kranke Hunde, im Wald nur Aufsicht (darum kein Hinweis im Wald-Kasten), Kot, Bussen bis CHF 1000. Seite «Hundekontrolle» für Schalter und Frist.
+  - Milvignes (NE), französisches Original: Règlement général de police vom 10. September 2020 (Leine an den Seeufern von Auvernier und Colombier, im Hafen, auf Planeyse, bei Schulen und in den Reben, Verbote am Strand von Colombier und auf Spielplätzen, Ostufer von Auvernier vom 1. Mai bis 30. September), Taxe CHF 120 (Reglement von 2015), Anmeldung in Colombier. Offen: Höchstbetrag der Bussen, im Scan nicht lesbar.
+  - Zurückgestellt: Val-de-Travers (nur zwei Angaben, Polizeireglement nicht freigegeben), Tramelan (Seiten der Gemeinde für das Abrufwerkzeug nicht lesbar), Beringen (nur Steuer und Anmeldung, das Polizeireglement wiederholt Kantonsrecht). Hinweise in `backlog/gemeinden.md`.
+- Test: In Ordnung: 412 Seiten in 2 Breiten und die Suche.
+
 ## 2026-11-29, Sitzung mit Joss (28. November 23:40 Uhr bis 00:39 Uhr, Opus): Quellen im Browser von Joss, zwölf neue Gemeinden
 
 - Basel-Landschaft, Feld `gewerbe` (in Abschnitt 9.4 zurückgestellt, weil baselland.ch dem Abrufwerkzeug Fehler lieferte): Seite «Tierschutz» des Amts für Lebensmittelsicherheit und Veterinärwesen im Browser gelesen, Abschnitt «Bewilligungspflichtige Tätigkeiten und Betriebe» (neue Quelle `bl_vet_tierschutz`). Bewilligung ab mehr als fünf fremden Tieren in 24 Stunden, gleichzeitig oder nacheinander, eigene Tiere zählen mit, Spazierdienste und Betreuung zu Hause gehören dazu. Merkmale der Gewerbsmässigkeit als «eine oder mehrere», nicht als Aufzählung mit «und». Dazu § 2 Abs. 3 und 4 Hundegesetz (`bl_hug`, Text des Wächters vom 27.11.2026) und die Meldepflicht von Hundeausbildnern und Tierheimen (`bl_vet_hunde`). Der Link «Für potenziell gefährliche Hunde gelten die folgenden Informationen» auf der Seite des Amts führt auf eine Fehlerseite (404), nicht verwendet. Übersetzungen fr und it vom `uebersetzer`, abgenommen, ein französischer Satz umformuliert.
@@ -79,10 +87,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Zurückgestellt: Basel-Landschaft. Die Seiten des ALV auf baselland.ch lieferten einen Fehler, das Hundegesetz regelt nur potenziell gefährliche Hunde.
 - Übersetzungen über `uebersetzer`: VS it, FR it, TG fr und it. Abnahme: gelesen, nichts nachgearbeitet.
 - Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
-
-## 2026-11-28, Sitzung mit Joss (ab 19:50 Uhr, Opus): Abnahme St. Gallen, Genf, Luzern, Tessin, Nachprüfung Bern, Aargau, Waadt
-
-- Nachprüfung des Laufs von 18:06 Uhr: Bern und Aargau mit dem Wortlaut der Erlasse verglichen (Zweig `wandel`, Abruf 27.11.2026): `be_hug` Art. 9 (Stand 1.4.2021), `be_thv` Art. 32b (Stand 1.3.2022), `ag_huv` §§ 16 bis 18 (Stand 1.3.2024). Alles in Ordnung bis auf eine Lücke im Aargau: Ausgeschlossen ist nach § 17 Abs. 2 lit. b nicht nur, wer verurteilt wurde, sondern auch, wer deswegen in einer laufenden Strafuntersuchung steht. Ergänzt in drei Sprachen. Waadt: «à partir de plus de cinq places» heisst jetzt «au-delà de cinq places» (Deutsch «bei mehr als fünf Plätzen», Italienisch «oltre i cinque posti»). Die Bewilligung für Hundeerziehende stützt sich auf das Gesuch «Demander l'autorisation de dispenser des cours d'éducation canine dans le canton de Vaud», verlinkt auf der Seite «Police des chiens» (in dieser Sitzung abgerufen).
-- Abnahme des Laufs von 20:00 Uhr (Commit 4624d0e): Luzern und Genf in Ordnung. St. Gallen und Tessin nennen auf ihren Seiten keine Schwelle für Betreuungsdienste (in dieser Sitzung abgerufen: `sg_gewerbe` «Eine Bewilligung brauchen Personen, die gewerbsmässig Tiere züchten, betreuen oder mit ihnen handeln», `ti_uvc_professionali` nennt «più di 5 posti» nur für Pensionen und Tierheime). So gelesen braucht jede bezahlte Betreuung eine Bewilligung, der Bund verlangt sie erst ab mehr als 5 fremden Tieren pro Tag. Darum hat der Abschnitt «Beruf» jeder Kantonsseite jetzt einen Satz mit Link auf die Regeln des Bundes (`abschnitt_feld()`, Texte `gewerbe_bund` und `gewerbe_bund_link` in drei Sprachen). St. Gallen hat dazu die Schwelle für Tierheime aus seiner eigenen Seite («mehr als fünf Plätzen»), in drei Sprachen.
-- Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche, `tests/tippflaechen.js` ohne Ziel unter 40 Pixeln.
 

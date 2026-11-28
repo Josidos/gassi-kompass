@@ -1,0 +1,49 @@
+{
+  "id": "milvignes",
+  "kanton": "ne",
+  "bfs": 6416,
+  "uebersetzt_aus": "fr",
+  "original": "96262be5176a",
+  "name": "Milvignes",
+  "ort": "Milvignes",
+  "in_ort": "a Milvignes",
+  "hinweis_heute": "A Milvignes l'obbligo di guinzaglio vale tutto l'anno sulla riva ovest del lago ad Auvernier, sulla riva ovest della spiaggia a Colombier, sulla zona portuale, sulla Planeyse, nelle immediate vicinanze delle scuole e nelle zone viticole.",
+  "einleitung": "Le regole locali figurano nel règlement général de police (regolamento generale di polizia) del 10 settembre 2020. L'imposta sui cani è fissata dal règlement d'exécution sur les taxes et émoluments communaux (regolamento d'esecuzione sulle tasse e sugli emolumenti comunali), sanzionato dal Conseil d'État (Consiglio di Stato) il 20 maggio 2015.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane all'anno",
+      "text": "Il Comune riscuote una tassa annua di CHF 120 per cane. Se acquisti un cane prima del 1° luglio, paghi la tassa intera. Dopo il 30 giugno paghi la metà della tassa. Per una tassa elusa il regolamento di polizia prevede una multa amministrativa che può arrivare al doppio della tassa. Stato del regolamento sulle tasse: 2015.",
+      "quellen": [
+        "ne_milvignes_taxes",
+        "ne_milvignes_habitants",
+        "ne_milvignes_police"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "rive del lago, zona portuale, Planeyse, vicinanze delle scuole, vigneti",
+      "text": "Tutto l'anno tieni il tuo cane al guinzaglio sulla riva ovest del lago ad Auvernier, sulla riva ovest della spiaggia a Colombier, sulla zona portuale, sulla Planeyse e nelle immediate vicinanze delle scuole. Dal 1° ottobre al 30 aprile il guinzaglio è obbligatorio anche sulla riva est del lago ad Auvernier. Nelle zone viticole il guinzaglio è obbligatorio quando l'accesso non è vietato dal ban des vendanges (divieto di accesso durante la vendemmia). Ogni anno il Comune pone le vigne sotto divieto dall'invaiatura dell'uva. Fatte salve queste regole e il guinzaglio nel bosco dal 15 aprile al 30 giugno, le passeggiate senza guinzaglio sono permesse tutto l'anno sui sentieri pedonali di Milvignes. Devi però poter controllare il tuo cane in ogni momento con la voce o con il gesto. Altrimenti deve essere tenuto al guinzaglio. I cani aggressivi devono essere tenuti al guinzaglio o portare la museruola. Ti assicuri che il tuo cane non sporchi il suolo pubblico, i prati e i pascoli. Altrimenti pulisci il luogo. Un cane vagante sul suolo pubblico è preso a carico dal Service de la sécurité publique (servizio della sicurezza pubblica).",
+      "quellen": [
+        "ne_milvignes_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "spiaggia di Colombier, parchi giochi, riva est del lago ad Auvernier dal 1° maggio al 30 settembre",
+      "text": "Tutto l'anno i cani sono vietati sulla spiaggia di Colombier e nei parchi giochi. Dal 1° maggio al 30 settembre l'accesso alla riva est del lago ad Auvernier è vietato ai cani. Nel resto dell'anno vi sono ammessi al guinzaglio.",
+      "quellen": [
+        "ne_milvignes_police"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "al controllo abitanti di Colombier",
+      "text": "Annunci il tuo cane al contrôle des habitants (controllo abitanti) di Colombier, rue Haute 20. Comunichi il numero del microchip dell'animale e trasmetti una copia del libretto delle vaccinazioni. Il tuo cane viene poi registrato nella banca dati dei cani in Svizzera. Devi annunciare ogni mutazione nella banca dati AMICUS.",
+      "quellen": [
+        "ne_milvignes_habitants",
+        "ne_milvignes_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "milvignes",
+  "kanton": "ne",
+  "bfs": 6416,
+  "uebersetzt_aus": "fr",
+  "original": "96262be5176a",
+  "name": "Milvignes",
+  "ort": "Milvignes",
+  "in_ort": "in Milvignes",
+  "hinweis_heute": "In Milvignes gilt die Leinenpflicht das ganze Jahr am Westufer des Sees in Auvernier, am Westufer des Strands in Colombier, im Hafenbereich, auf der Planeyse, in unmittelbarer Umgebung von Schulen und in den Rebbaugebieten.",
+  "einleitung": "Die lokalen Regeln stehen im règlement général de police (allgemeines Polizeireglement) vom 10. September 2020. Die Hundetaxe legt das règlement d'exécution sur les taxes et émoluments communaux (Ausführungsreglement über die Gemeindetaxen und -gebühren) fest, vom Conseil d'État (Staatsrat) am 20. Mai 2015 genehmigt.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Die Gemeinde erhebt eine jährliche Taxe von CHF 120 pro Hund. Erwirbst du einen Hund vor dem 1. Juli, zahlst du die ganze Taxe. Nach dem 30. Juni zahlst du die halbe Taxe. Für eine hinterzogene Taxe sieht das Polizeireglement eine Verwaltungsbusse vor, die bis zum Doppelten der Taxe betragen kann. Stand des Taxenreglements: 2015.",
+      "quellen": [
+        "ne_milvignes_taxes",
+        "ne_milvignes_habitants",
+        "ne_milvignes_police"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Seeufer, Hafenbereich, Planeyse, Schulumgebung, Rebbaugebiete",
+      "text": "Das ganze Jahr führst du deinen Hund an der Leine am Westufer des Sees in Auvernier, am Westufer des Strands in Colombier, im Hafenbereich, auf der Planeyse und in unmittelbarer Umgebung von Schulen. Vom 1. Oktober bis 30. April gilt die Leinenpflicht auch am Ostufer des Sees in Auvernier. In Rebbaugebieten gilt die Leinenpflicht, wenn der Zutritt nicht durch den Bann der Weinlese (ban des vendanges) verboten ist. Die Gemeinde stellt die Reben jedes Jahr ab dem Reifebeginn der Trauben unter Bann. Vorbehältlich dieser Regeln und der Leinenpflicht im Wald vom 15. April bis 30. Juni sind Spaziergänge ohne Leine das ganze Jahr auf den Fusswegen von Milvignes erlaubt. Du musst deinen Hund aber jederzeit mit Stimme oder Geste beherrschen können. Sonst muss er an der Leine geführt werden. Bissige Hunde müssen an der Leine geführt werden oder einen Maulkorb tragen. Du sorgst dafür, dass dein Hund den öffentlichen Grund, Wiesen und Weiden nicht verschmutzt. Sonst machst du die Stelle sauber. Ein streunender Hund auf öffentlichem Grund wird vom Service de la sécurité publique (Dienst für öffentliche Sicherheit) übernommen.",
+      "quellen": [
+        "ne_milvignes_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Strand von Colombier, Spielplätze, Ostufer des Sees in Auvernier vom 1. Mai bis 30. September",
+      "text": "Das ganze Jahr sind Hunde am Strand von Colombier und auf Spielplätzen verboten. Vom 1. Mai bis 30. September ist der Zutritt zum Ostufer des Sees in Auvernier für Hunde verboten. Im übrigen Jahr sind sie dort an der Leine zugelassen.",
+      "quellen": [
+        "ne_milvignes_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Einwohnerkontrolle in Colombier",
+      "text": "Du meldest deinen Hund bei der Einwohnerkontrolle (contrôle des habitants) in Colombier an, rue Haute 20. Du gibst die Chipnummer des Tiers an und reichst eine Kopie des Impfausweises ein. Danach wird dein Hund in der Hundedatenbank der Schweiz registriert. Jede Mutation musst du in der Datenbank AMICUS melden.",
+      "quellen": [
+        "ne_milvignes_habitants",
+        "ne_milvignes_police"
+      ]
+    }
+  ]
+}

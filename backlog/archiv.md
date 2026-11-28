@@ -424,3 +424,10 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 - [x] Onex (GE), französisch: angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Seiten «Promener son chien» (Freilaufzonen, Verbote) und «Obtenir une médaille de chien», Tabelle der centimes additionnels des Kantons (2021 bis 2025). Offen: Bussen, Ort der Hundezone in Les Evaux, Seiten «Déclarer mon chien» und «Annoncer un animal perdu ou trouvé» (für das Abrufwerkzeug nicht lesbar).
 - [x] Delémont (JU), französisch: angelegt am 2026-11-29 in einer Sitzung im Browser. Quelle: Règlement communal concernant la garde et la taxe des chiens vom 25. November 2002 (Stand 2003) auf delemont.tlex.ch, gelesen über die Schnittstelle der Sammlung. Weggelassen: Betrag der Taxe (Budget 2026 nicht gelesen) und Bussen (der Tarif von 1993 verweist auf Artikel einer älteren Fassung des Reglements).
 - [x] Develier (JU), französisch: angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Seite «Chiens» und Avis aux propriétaires de chiens vom 9. September 2025. Offen: Betrag der Taxe (Budget 2026, PDF), Verbotsorte, Bussen und Datum des Reglements (PDF «_signe», Datei 8365), im Browser lesen.
+
+## Archiviert am 2026-11-29
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Milvignes (NE), französisch: angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Règlement général de police vom 10. September 2020 (gescanntes PDF, Art. 123, 126, 131, 132), Règlement d'exécution über Taxen von 2015, Seite «Arrivées, départs, identité». Offen: Höchstbetrag der Bussen (Art. 139, im Scan nicht lesbar) und Art. 131 und 132 im Browser gegenlesen, Friedhofsreglement 2020.
+- [x] Schattdorf (UR): angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Hundehalteverordnung 30.31 (vom 29. November 1993, revidiert 30. April 2007) und Seite «Hundekontrolle». Keine Leinenpflicht im Wald, nur Aufsicht. Offen: Hundeverbote an bestimmten Orten (nur einmal gesucht).
