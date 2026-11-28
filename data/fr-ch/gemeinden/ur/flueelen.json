@@ -1,0 +1,56 @@
+{
+  "id": "flueelen",
+  "kanton": "ur",
+  "bfs": 1207,
+  "uebersetzt_aus": "de",
+  "original": "ba2e9ac52a94",
+  "name": "Commune de Flüelen",
+  "ort": "Flüelen",
+  "in_ort": "à Flüelen",
+  "hinweis_heute": "À Flüelen, selon la Hundehalteverordnung (ordonnance sur la détention de chiens), votre chien doit être tenu en laisse dans les forêts et à leur lisière, pas seulement du 1er avril au 31 juillet, et la nuit aussi ailleurs en plein air. État de l'ordonnance: 2006.",
+  "einleitung": "À Flüelen s'applique la Verordnung über Hundehaltung und Hundesteuer (ordonnance sur la détention de chiens et l'impôt sur les chiens) du 23 novembre 2006, en vigueur depuis le 1er janvier 2007. Elle règle l'annonce, l'impôt sur les chiens, la laisse, les crottes de chien et les amendes.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80 par chien et par an",
+      "text": "Pour chaque chien de plus de trois mois, vous payez un impôt sur les chiens de CHF 80 par an. La commune le facture au printemps pour l'année en cours. Si vous annoncez le chien plus tard, il est dû immédiatement. Si vous n'acquérez le chien qu'après le 15 novembre, vous ne payez pas d'impôt pour cette année. Si un chien est mort, vendu ou échangé, vous pouvez le remplacer sans nouvel impôt. Sont exonérés les chiens de protection attestés, comme les chiens d'avalanche, de catastrophe et d'accompagnement, avec confirmation écrite. L'exonération vaut aussi si vous détenez des chiens dans une exploitation agricole gérée à titre principal. Pour les chiots issus de votre propre élevage, vous ne payez pas d'impôt jusqu'à l'âge de six mois, s'ils sont détenus au chenil et si vous annoncez l'élevage au Gemeinderat (exécutif communal). État de l'ordonnance: 2006.",
+      "quellen": [
+        "ur_flueelen_hhv",
+        "ur_flueelen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la Gemeindekanzlei",
+      "text": "Si vous détenez un ou plusieurs chiens, vous l'annoncez à la Gemeindekanzlei (chancellerie communale). Vous annoncez aussi les chiens partis et les nouveaux chiens. Vous indiquez à cette occasion le numéro de puce et la race, par téléphone, en personne au guichet ou en ligne. État de l'ordonnance: 2006.",
+      "quellen": [
+        "ur_flueelen_hhv",
+        "ur_flueelen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en forêt, à la lisière et la nuit en plein air",
+      "text": "Dans les forêts et à la lisière, vous tenez votre chien en laisse et ne le laissez pas sans surveillance. Il en va de même la nuit en plein air. Vous tenez toujours en laisse les chiens en chaleur, les chiens qui mordent et les chiens malades. État de l'ordonnance: 2006.",
+      "quellen": [
+        "ur_flueelen_hhv"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à éliminer immédiatement",
+      "text": "Si votre chien fait ses besoins, vous éliminez immédiatement les crottes. S'il y a des toilettes pour chiens à une distance raisonnable, vous les utilisez. Votre chien ne doit pas salir des installations comme les trottoirs, les chemins piétons et de randonnée, le cimetière, les parcs et les places de jeux pour enfants. État de l'ordonnance: 2006.",
+      "quellen": [
+        "ur_flueelen_hhv"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 1000",
+      "text": "Le Gemeinderat punit d'une amende jusqu'à CHF 1000 quiconque n'annonce pas son chien, enfreint les règles de détention et de surveillance, par exemple l'obligation de laisse en forêt, ou n'élimine pas les crottes à plusieurs reprises. Dans les cas de peu de gravité, un avertissement au lieu d'une amende est possible la première fois. État de l'ordonnance: 2006.",
+      "quellen": [
+        "ur_flueelen_hhv"
+      ]
+    }
+  ]
+}

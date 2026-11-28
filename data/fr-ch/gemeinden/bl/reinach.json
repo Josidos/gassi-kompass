@@ -1,0 +1,56 @@
+{
+  "id": "reinach",
+  "kanton": "bl",
+  "bfs": 2773,
+  "uebersetzt_aus": "de",
+  "original": "962bba472763",
+  "name": "Reinach (BL)",
+  "ort": "Reinach",
+  "in_ort": "à Reinach",
+  "einleitung": "Reinach règle la détention de chiens dans le Polizeireglement (règlement de police), en vigueur depuis le 1er janvier 2025. L'impôt sur les chiens et les compétences figurent dans la Polizeiverordnung (ordonnance de police), les amendes dans l'annexe du Polizeireglement.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 150 par chien et par an",
+      "text": "À Reinach, l'impôt sur les chiens s'élève à CHF 150 par chien. La commune le facture chaque année en janvier pour chaque chien enregistré. Si vous acquérez un chien avant le 1er novembre, vous payez l'impôt entier; à partir du 1er novembre, vous ne payez plus rien. Si vous emménagez avec un chien et avez déjà payé l'impôt à votre ancien lieu de domicile, vous n'en payez pas à Reinach. En cas de départ ou de décès du chien, rien n'est remboursé. Si, après le décès de votre chien, vous en annoncez un nouveau la même année, il est exonéré de l'impôt une seule fois.",
+      "quellen": [
+        "bl_reinach_pv",
+        "bl_reinach_pr"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "routes, trottoirs, manifestations",
+      "text": "Votre chien doit être tenu en laisse sur les routes à fort trafic, sur les trottoirs et places fréquentés, lors de fêtes, sur les marchés, lors d'expositions et dans les foules à partir de 50 personnes, du 1er avril au 31 juillet en forêt et en lisière jusqu'à 50 m de la lisière visible, dans les réserves naturelles sans interdiction des chiens et lorsque les autorités l'ordonnent. Vous ne pouvez jamais laisser courir votre chien en liberté sans surveillance.",
+      "quellen": [
+        "bl_reinach_pr"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux, écoles, cimetières",
+      "text": "Les chiens ne sont pas admis sur les places de jeux pour enfants, dans les installations sportives, dans les enceintes des jardins d'enfants et des écoles, dans les réserves naturelles communales, dans les cimetières et en d'autres lieux avec une interdiction signalée des chiens. Le Gemeinderat (conseil communal) peut autoriser des exceptions. Vous ramassez les crottes sur le domaine public et sur le terrain privé d'autrui. Vous ne devez laisser les sachets à crottes ni le long des routes et places, ni sur des terrains privés ou exploités par l'agriculture, ni en forêt. Ils vont dans un Robidog ou une autre poubelle.",
+      "quellen": [
+        "bl_reinach_pr"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Hundekontrolle (contrôle des chiens) au Stadtbüro (bureau de la ville)",
+      "text": "Vous annoncez votre chien à la Hundekontrolle. Le Stadtbüro est compétent pour l'annonce, les modifications et la banque de données sur les chiens de la commune. Lors de l'annonce, vous présentez la police de votre assurance responsabilité civile pour le chien.",
+      "quellen": [
+        "bl_reinach_pr",
+        "bl_reinach_pv"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100, dans un cas CHF 200",
+      "text": "L'amende d'ordre est de CHF 100 si votre chien se promène en liberté sans surveillance, si vous ne respectez pas la laisse obligatoire, un accès interdit ou une interdiction signalée des chiens, ou si vous laissez les crottes sur place. Il en coûte CHF 200 si vous ne respectez pas une laisse obligatoire ordonnée par les autorités. La Polizei Reinach (police de Reinach) poursuit les infractions.",
+      "quellen": [
+        "bl_reinach_pr",
+        "bl_reinach_pv"
+      ]
+    }
+  ]
+}

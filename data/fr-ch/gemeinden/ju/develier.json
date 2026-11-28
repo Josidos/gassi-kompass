@@ -1,0 +1,53 @@
+{
+  "id": "develier",
+  "kanton": "ju",
+  "bfs": 6712,
+  "name": "Develier",
+  "ort": "Develier",
+  "in_ort": "à Develier",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "À Develier, la laisse est obligatoire sur la voie publique, dans les espaces ouverts au public et sur les domaines privés accessibles au public.",
+  "einleitung": "Les règles locales figurent dans le règlement concernant la garde et la taxe des chiens de la commune mixte de Develier. Le 9 septembre 2025, les autorités communales en ont rappelé plusieurs articles aux propriétaires de chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "fixé avec le budget",
+      "text": "À Develier, la taxe des chiens est fixée chaque année dans le cadre du budget. Une facture est envoyée au printemps.",
+      "quellen": [
+        "ju_develier_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et espaces ouverts au public",
+      "text": "Votre chien doit être tenu en laisse sur la voie publique, dans les espaces ouverts au public et sur les domaines privés accessibles au public (règlement concernant la garde et la taxe des chiens, art. 15 al. 2).",
+      "quellen": [
+        "ju_develier_avis_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration communale dans les 30 jours",
+      "text": "Vous annoncez votre chien à l'administration communale dans les 30 jours à compter du jour où vous en êtes entré en possession, pour le faire inscrire au registre communal. Cela vaut aussi si vous acquérez un chien supplémentaire. Si vous arrivez dans la commune avec un chien, vous le signalez lors de votre enregistrement au contrôle des habitants. Vous informez aussi l'administration communale lorsque vous ne détenez plus de chien, par exemple après sa mort, une vente ou un don.",
+      "quellen": [
+        "ju_develier_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser",
+      "text": "Vous veillez à ce que votre chien ne souille pas la voie publique, notamment les trottoirs et les banquettes herbeuses, ni les propriétés privées. Cette obligation vaut aussi pour la personne à qui vous l'avez confié. Vous éliminez les excréments que votre chien laisse sur la voie publique (art. 16). La commune vous demande de déposer les sacs à crottes dans les poubelles installées à cet effet.",
+      "quellen": [
+        "ju_develier_avis_chiens"
+      ]
+    },
+    {
+      "titel": "Bruit",
+      "wert": "tranquillité publique de jour et de nuit",
+      "text": "De jour et de nuit, vous prenez les précautions nécessaires pour que votre chien ne trouble pas la tranquillité publique par ses aboiements ou ses hurlements (art. 17 al. 1).",
+      "quellen": [
+        "ju_develier_avis_chiens"
+      ]
+    }
+  ]
+}

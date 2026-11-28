@@ -1,0 +1,46 @@
+{
+  "id": "glarus-sued",
+  "kanton": "gl",
+  "bfs": 1631,
+  "uebersetzt_aus": "de",
+  "original": "5df55a19832a",
+  "name": "Commune de Glaris Sud",
+  "ort": "Glaris Sud",
+  "in_ort": "dans la commune de Glaris Sud",
+  "einleitung": "Dans la commune de Glaris Sud s'appliquent les règles du canton de Glaris. La commune perçoit une partie de l'impôt sur les chiens et interdit les chiens dans les cimetières. L'interlocuteur pour toutes les questions relatives aux chiens est le Einwohneramt (contrôle des habitants).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 220 par chien et par an",
+      "text": "L'impôt annuel sur les chiens s'élève depuis l'année 2025 à CHF 220 par chien. Sur ce montant, CHF 165 reviennent à la commune de Glaris Sud et CHF 55 au canton. Les exceptions figurent dans le Reglement Hundetaxen (règlement sur les taxes sur les chiens) de la commune.",
+      "quellen": [
+        "gl_sued_hunde"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Einwohneramt, via le Serviceportal",
+      "text": "L'interlocuteur pour les chiens est le Einwohneramt de la commune de Glaris Sud. Si vous avez repris un chien, vous l'annoncez via le Serviceportal (portail de services) au moyen du formulaire «Hundehaltung anmelden» (annoncer la détention d'un chien). Sur demande, la commune vous communique l'identifiant de détenteur (Halter-ID) pour l'enregistrement. Si vous acquérez un chien ou le prenez en charge pour plus de trois mois, vous annoncez le changement d'adresse et de détenteur à AMICUS dans les 10 jours.",
+      "quellen": [
+        "gl_sued_hunde"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "Cimetières",
+      "text": "Vous n'avez pas le droit d'emmener un chien dans les cimetières de la commune. C'est ce que prévoit l'article 5 de la Friedhofverordnung (ordonnance sur les cimetières). État de l'ordonnance: 2018.",
+      "quellen": [
+        "gl_sued_friedhof"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à ramasser sur tout le territoire communal",
+      "text": "Sur l'ensemble du territoire communal, vous ramassez les crottes de votre chien et les éliminez correctement, par exemple dans les conteneurs Robidog. Cela vaut en particulier pour les routes, les chemins, les places, les espaces verts publics, les prairies et les champs. Quiconque laisse les crottes sur place peut être amendé selon l'Abfallverordnung (ordonnance sur les déchets). État de l'ordonnance: 2017.",
+      "quellen": [
+        "gl_sued_hunde",
+        "gl_sued_abfall"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cham",
+  "kanton": "zg",
+  "bfs": 1702,
+  "name": "Cham",
+  "ort": "Cham",
+  "in_ort": "in Cham",
+  "geprueft": "2026-11-28",
+  "einleitung": "Cham regelt die Hundehaltung und die Hundesteuer im Hundereglement vom 4. Dezember 2017, Stand 1. Januar 2026.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Die Hundesteuer beträgt in Cham CHF 100 pro Jahr für jeden Hund, der älter als drei Monate ist. Der Gemeinderat kann sie an die Teuerung anpassen. Die Hälfte zahlst du für Hunde von Landwirten, für Hunde, die du nach dem 30. Juni anschaffst oder die nach dem 30. Juni drei Monate alt werden, und wenn du vor dem 1. Juli wegziehst. Stirbt dein Hund, zahlst du für einen Ersatzhund bis Ende Jahr keine Steuer. Stirbt er vor dem 1. Juli und du schaffst keinen neuen an, bekommst du die Hälfte zurück.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Gebäude, Anlagen, Naturschutzgebiete",
+      "text": "An die Leine gehört dein Hund in gemeindlichen Gebäuden, auf öffentlichen Anlagen und in Naturschutzgebieten. Vom 1. April bis 31. Juli leinst du ihn im Wald und am Waldrand an. Ausserhalb dieser Zeit führst du ihn dort in Sichtdistanz und kannst ihn jederzeit abrufen, sodass er weder Menschen noch Tiere belästigt oder gefährdet.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Kulturen vom 16. März bis 31. Oktober",
+      "text": "Vom 16. März bis 31. Oktober darfst du deinen Hund nicht in landwirtschaftlichen Kulturen laufen lassen. Erlaubt es die Eigentümerin oder der Eigentümer, entfällt das Verbot. Ausgenommen sind Diensthunde und Jagdhunde im Einsatz.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort aufnehmen",
+      "text": "Hinterlässt dein Hund Kot auf Strassen, Plätzen, Gehwegen, Trottoirs, in öffentlichen Anlagen oder in landwirtschaftlichen Kulturen, nimmst du ihn sofort auf und wirfst ihn in die Behälter dafür. Die Gemeinde stellt sie entlang von Strassen und Fusswegen auf.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Befreiung",
+      "wert": "Dienst-, Blinden-, Therapiehunde",
+      "text": "Von der Hundesteuer befreit sind Diensthunde der Polizei, Militärhunde, ausgebildete Schutz-, Sanitäts-, Lawinen-, Such- und Fährtenhunde mit Leistungsheft und Einsatzverpflichtung im öffentlichen Interesse, Blindenhunde, wenn die Person blind oder schwer sehbehindert ist, sowie Therapie-, Assistenz- und Sozialhunde mit anerkannter Ausbildung und einem Einsatz in den letzten zwölf Monaten.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    }
+  ]
+}

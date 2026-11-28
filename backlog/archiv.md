@@ -399,3 +399,28 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 - [x] Appenzell Ausserrhoden (2026-11-28)
 - [x] Nidwalden (2026-11-28)
 - [x] Obwalden (2026-11-28)
+
+## Archiviert am 2026-11-29
+
+### BACKLOG.md, 9.1 Hund vermisst oder gefunden
+
+- [x] Appenzell Ausserrhoden: belegt am 2026-11-28 in einer Sitzung im Browser. Quelle: Seite «Tierschutzmeldungen und Findeltiere» des Veterinäramts beider Appenzell (`ar_vet_findeltiere`): Meldestelle für Findeltiere ist die Kantonspolizei.
+
+### BACKLOG.md, 9.4 Thema 2: Hunde betreuen und ausbilden als Beruf
+
+- [x] Basel-Landschaft: belegt am 2026-11-28 in einer Sitzung im Browser. Quelle: Seite «Tierschutz» des ALV, Abschnitt «Bewilligungspflichtige Tätigkeiten und Betriebe» (`bl_vet_tierschutz`), dazu `bl_hug` und `bl_vet_hunde`.
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Rheinfelden (AG): angelegt am 2026-11-28 in einer Sitzung im Browser. Quellen: Polizeireglement der Regionalpolizei Unteres Fricktal (Stand 1. September 2026) auf rheinfelden.tlex.ch, gelesen über die Schnittstelle der Sammlung, und die Seite «Hund an- und abmelden». Der Betrag der Hundetaxe fehlt noch. Hinweis: § 13 verlangt die Leine im Wald ohne Zeitraum, die Liste des Bussendepositums nennt den Wald nur für die Brut- und Setzzeit.
+- [x] Reinach (BL): angelegt am 2026-11-28 in einer Sitzung im Browser. Quellen: Polizeireglement (in Kraft seit 1. Januar 2025, mit Ordnungsbussenliste) und Polizeiverordnung (in Kraft seit 25. Februar 2025, Hundegebühr CHF 150) auf reinach-bl.tlex.ch, gelesen über die Schnittstelle der Sammlung. Die alte Fassung vom 23. November 2015 gilt nicht mehr.
+- [x] Ilanz/Glion (GR): angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quelle: Seite «Hundewesen» der Einwohnerkontrolle (Steuer, Meldung, Leine, Verbote, Kot) und Seite «Wolfspräsenz». Offen: Steuergesetz und Polizeigesetz der Gemeinde im Wortlaut (Gesetzessammlung, im Browser), widersprüchliche Fristen 14 und 30 Tage.
+- [x] Worb (BE): angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Meldung «Hundetaxe 2026» (Archivliste, Adresse wandert), Seite «Hund - anmelden», Worber Post 06/2025, Bestattungs- und Friedhofreglement 2025. Offen: Leinenorte (Meldung vom 25. März 2026 nur als Aufruf gelesen), Gebührenverordnung.
+- [x] Baar (ZG): angelegt am 2026-11-28 in einer Sitzung im Browser. Quellen: Hundereglement vom 19. Juni 1980 und die Verordnungen über Spielplätze und öffentliche Anlagen (2026) auf baar.tlex.ch, gelesen über die Schnittstelle der Sammlung, dazu die Seite «Hundesteuer». Weggelassen: Wachhunde (Reglement: halbe Steuer, Seite: CHF 40), Steuer beim Erwerb im Laufe des Jahres (Reglement: volle Steuer, Seite: keine Nachzahlungen), Kontrollmarke und Bussen nach dem alten Polizeistrafgesetz.
+- [x] Cham (ZG): angelegt am 2026-11-28 in einer Sitzung im Browser. Quelle: Hundereglement vom 4. Dezember 2017 (Stand 1. Januar 2026) auf cham.tlex.ch, gelesen über die Schnittstelle der Sammlung. Die Anmeldung bei den Einwohnerdiensten fehlt noch (Seite der Gemeinde nicht gelesen).
+- [x] Glarus Süd (GL): angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Seite «Hundewesen», Friedhofverordnung (Stand 2018), Verordnung über die Abfallbeseitigung (Stand 2017). Nachprüfen im Januar und Juli 2027: Die neue Abfallverordnung (Gemeindeversammlung 18. Juni 2026) tritt nach kantonaler Genehmigung in Kraft, Datum unklar (1. Januar oder 1. Juli 2027).
+- [x] Flüelen (UR): angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Hundehalteverordnung vom 23. November 2006 (in Kraft seit 1. Januar 2007) und Merkblatt Hundesteuern. Offen: Benützungsordnungen der Schul- und Sportanlagen auf Hundeverbote prüfen, im Browser.
+- [x] Saint-Imier (BE), französisch: angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Mitteilung «Obligations canines à Saint-Imier : rappel» vom 9. Juli 2025 (Taxe CHF 70 und CHF 40, Leine, Meldung, Kot), Règlement et tarifs sur les émoluments (Stand 2013), Règlement de police locale (Stand 1992), Directives der piscine plein air (2025). Offen: Taxe 2026 bestätigen (Budget 2026, Verordnung 670.2), Erlasse 5_88 (Plätze und öffentliche Gärten) und 7_15 (Friedhof) auf Hundeverbote prüfen, im Browser.
+- [x] Onex (GE), französisch: angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Seiten «Promener son chien» (Freilaufzonen, Verbote) und «Obtenir une médaille de chien», Tabelle der centimes additionnels des Kantons (2021 bis 2025). Offen: Bussen, Ort der Hundezone in Les Evaux, Seiten «Déclarer mon chien» und «Annoncer un animal perdu ou trouvé» (für das Abrufwerkzeug nicht lesbar).
+- [x] Delémont (JU), französisch: angelegt am 2026-11-29 in einer Sitzung im Browser. Quelle: Règlement communal concernant la garde et la taxe des chiens vom 25. November 2002 (Stand 2003) auf delemont.tlex.ch, gelesen über die Schnittstelle der Sammlung. Weggelassen: Betrag der Taxe (Budget 2026 nicht gelesen) und Bussen (der Tarif von 1993 verweist auf Artikel einer älteren Fassung des Reglements).
+- [x] Develier (JU), französisch: angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Seite «Chiens» und Avis aux propriétaires de chiens vom 9. September 2025. Offen: Betrag der Taxe (Budget 2026, PDF), Verbotsorte, Bussen und Datum des Reglements (PDF «_signe», Datei 8365), im Browser lesen.

@@ -1,0 +1,58 @@
+{
+  "id": "baar",
+  "kanton": "zg",
+  "bfs": 1701,
+  "uebersetzt_aus": "de",
+  "original": "427746ff8d7c",
+  "name": "Commune de Baar",
+  "ort": "Baar",
+  "in_ort": "à Baar",
+  "hinweis_heute": "À Baar, selon le Hundereglement (règlement sur les chiens), votre chien doit être tenu en laisse dans les forêts et à proximité immédiate de la forêt, et pas seulement du 1er avril au 31 juillet.",
+  "einleitung": "Baar règle la détention de chiens dans le Hundereglement du 19 juin 1980. S'y ajoutent des règles sur les places de jeu et les installations publiques, dans deux ordonnances de 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien et par année",
+      "text": "À Baar, l'impôt sur les chiens s'élève à CHF 120 par chien soumis à contrôle et par année. L'Abteilung Finanzen/Wirtschaft (division des finances et de l'économie) le facture à la date de référence. Les chiens de service et de protection formés sont exemptés, de même que les chiens d'aveugle lorsque la détentrice ou le détenteur est aveugle. Si votre chien meurt, vous ne payez pas d'impôt pour un chien de remplacement jusqu'à la fin de l'année fiscale.",
+      "quellen": [
+        "zg_baar_hundesteuer",
+        "zg_baar_hundereglement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "zones d'habitation, forêt, de nuit",
+      "text": "Votre chien doit être tenu en laisse dans les locaux accessibles au public, comme les restaurants et les magasins, dans les zones d'habitation, dans les cours de récréation des écoles et dans les parcs, à proximité des terrains de jeu et de sport, dans les rues très fréquentées, dans les forêts et à proximité immédiate de la forêt, et de nuit. Sont exceptés en forêt les chiens de chasse pendant la chasse. Les chiennes en chaleur, les chiens mordeurs et les chiens malades doivent toujours être tenus en laisse; les chiens mordeurs portent en outre une muselière.",
+      "quellen": [
+        "zg_baar_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, places de jeu, piscines",
+      "text": "Vous ne pouvez pas emmener de chiens dans les cimetières, sur les terrains de jeu et de sport, dans les piscines publiques, dans les magasins d'alimentation et dans les salles de sport. Près des places de jeu, vous tenez votre chien en laisse et hors de la place.",
+      "quellen": [
+        "zg_baar_hundereglement",
+        "zg_baar_anlagen",
+        "zg_baar_spielplaetze"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser immédiatement",
+      "text": "Si votre chien laisse des crottes sur les rues, les chemins, les trottoirs et les cours de récréation, dans les installations publiques ou, pendant la période de végétation, dans les cultures agricoles, vous les ramassez immédiatement. Vous avez pour cela un ustensile sur vous.",
+      "quellen": [
+        "zg_baar_hundereglement",
+        "zg_baar_anlagen"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Einwohnerdienste",
+      "text": "Si vous détenez un chien pour la première fois, vous vous annoncez auparavant auprès des Einwohnerdienste (contrôle des habitants). Ils enregistrent vos données personnelles dans la banque de données sur les chiens AMICUS. Vous annoncez les changements de nom et d'adresse directement aux Einwohnerdienste.",
+      "quellen": [
+        "zg_baar_hundesteuer"
+      ]
+    }
+  ]
+}

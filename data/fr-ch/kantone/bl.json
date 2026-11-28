@@ -2,7 +2,7 @@
   "id": "bl",
   "kurz": "BL",
   "uebersetzt_aus": "de",
-  "original": "28d88930226b",
+  "original": "70bea6f50271",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -159,6 +159,23 @@
       "bl_fundwesen",
       "bl_hug",
       "bl_fuv"
+    ]
+  },
+  "gewerbe": {
+    "text": "Dans le canton de Bâle-Campagne, une autorisation du Veterinärdienst (service vétérinaire cantonal) est nécessaire pour qui garde à titre professionnel plus de cinq animaux appartenant à des tiers pendant 24 heures, en même temps ou l'un après l'autre. Les animaux que vous possédez sont comptés. Le canton range aussi parmi les services de garde d'animaux les services de promenade pour chiens et la garde au domicile des propriétaires.",
+    "punkte": [
+      "Selon le canton, la garde est exercée à titre professionnel lorsqu'une ou plusieurs de ces conditions sont remplies: garde régulière d'animaux appartenant à des tiers, offre active (par exemple avec des flyers, un site web ou une inscription sur la voiture), intention de réaliser un revenu ou de couvrir les frais.",
+      "Les refuges pour animaux hébergent les animaux pendant la nuit, les services de garde d'animaux ne les gardent que pendant la journée.",
+      "Pour l'autorisation, l'infrastructure doit être adaptée à son but, la garde doit être documentée et la personne responsable doit avoir la formation nécessaire. Les exigences en matière de formation augmentent avec le nombre d'animaux gardés.",
+      "Vous envoyez la demande, avec les annexes nécessaires (par exemple justificatifs de formation, croquis des enclos, documentation de la garde), au Veterinärdienst avant l'ouverture, avec le formulaire «Bewilligungsgesuch Gewerbsmässige Tierhaltung» (demande d'autorisation pour la détention d'animaux à titre professionnel).",
+      "Même sans autorisation, les exigences de la législation sur la protection des animaux doivent être respectées intégralement: pour la manipulation, la garde, l'hébergement et le transport.",
+      "Qui confie son chien à une autre personne doit s'assurer qu'elle peut le contrôler. L'assurance responsabilité civile de la détentrice ou du détenteur doit aussi couvrir la personne qui surveille effectivement le chien.",
+      "Les éducatrices et éducateurs de chiens ainsi que les responsables de refuges pour animaux doivent signaler au Veterinärdienst lorsqu'un chien blesse gravement des personnes ou des animaux ou montre un comportement agressif excessif."
+    ],
+    "quellen": [
+      "bl_vet_tierschutz",
+      "bl_hug",
+      "bl_vet_hunde"
     ]
   }
 }

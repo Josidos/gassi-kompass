@@ -1,0 +1,56 @@
+{
+  "id": "onex",
+  "kanton": "ge",
+  "bfs": 6631,
+  "uebersetzt_aus": "fr",
+  "original": "3f8686d52fc9",
+  "name": "Città di Onex",
+  "ort": "Onex",
+  "in_ort": "a Onex",
+  "einleitung": "A Onex il tuo cane è tenuto al guinzaglio sulla via pubblica e nei parchi. Può essere lasciato libero nelle zone recintate di Morillon-Parc e della place du 150e. Il parcours Vita e la place du 150e gli sono vietati, anche al guinzaglio.",
+  "freilaufzonen": [
+    {
+      "name": "Morillon-Parc",
+      "text": "Zona recintata di Morillon-Parc, alla rue des Bossons."
+    },
+    {
+      "name": "Place du 150e",
+      "text": "Zona recintata accanto alla place du 150e, tra l'allée boisée e la rue des Evaux. La piazza stessa è vietata ai cani."
+    },
+    {
+      "name": "Les Evaux",
+      "text": "Il Centre intercommunal de sports, loisirs et nature des Evaux (centro intercomunale di sport, svago e natura) ha un'area in cui i cani possono essere lasciati liberi."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_onex_promener"
+  ],
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "100 centimes additionnels, contrassegno gratuito",
+      "text": "Oltre all'imposta cantonale, il Comune preleva dei centimes additionnels (centesimi addizionali): 100 centimes, cioè il 100 % dell'imposta cantonale, ogni anno dal 2021 al 2025 secondo la tabella dell'amministrazione fiscale cantonale. Per un primo cane erano CHF 50 in più. Il contrassegno è gratuito a Onex. Se lo perdi, per il nuovo contrassegno ti viene richiesta una tassa di CHF 20. Per le domande sull'imposta ti rivolgi all'amministrazione fiscale cantonale.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_onex_medaille"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "parcours Vita, place du 150e",
+      "text": "Anche al guinzaglio, il tuo cane non ha accesso al parcours Vita né alla place du 150e. Anche tutti i cortili delle scuole gli sono vietati.",
+      "quellen": [
+        "ge_onex_promener"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "contrassegno dal 1° gennaio al 31 marzo",
+      "text": "Ritiri il contrassegno (médaille) ogni anno tra il 1° gennaio e il 31 marzo presso la mairie (municipio), chemin Charles-Borgeaud 27, o presso il Service de la sécurité (servizio sicurezza), Maison de la Sécurité, rue des Bossons 11. Presenti un documento d'identità, la conferma della registrazione del cane in AMICUS, l'attestato dell'assicurazione di responsabilità civile valido per tutto l'anno civile (dal 1° gennaio al 31 dicembre) e la vaccinazione contro la rabbia aggiornata. Dal 1° aprile la police municipale (polizia comunale) può esigere il contrassegno dell'anno in corso durante un controllo.",
+      "quellen": [
+        "ge_onex_medaille"
+      ]
+    }
+  ]
+}

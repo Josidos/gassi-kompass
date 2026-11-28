@@ -1,0 +1,36 @@
+{
+  "id": "worb",
+  "kanton": "be",
+  "bfs": 627,
+  "name": "Worb",
+  "ort": "Worb",
+  "in_ort": "in Worb",
+  "geprueft": "2026-11-28",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 80 pro Hund",
+      "text": "Für 2026 hat der Gemeinderat die Hundetaxe auf CHF 80 pro Hund festgelegt. Taxpflichtig ist jeder Hund, der in Worb gehalten wird und am Stichtag 1. August älter als sechs Monate ist. Befreit sind Militär-, Sanitäts-, Lawinen-, Hilfs-, Begleit- und Therapiehunde. Grundlage sind die Verordnung über die Hundetaxe und die Gebührenverordnung der Gemeinde.",
+      "quellen": [
+        "be_worb_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Abteilung öffentliche Sicherheit",
+      "text": "Einen neuen Hund meldest du bei der Abteilung öffentliche Sicherheit der Gemeinde an, telefonisch, persönlich am Schalter oder über den Online-Schalter. Hältst du keinen Hund mehr, zum Beispiel nach dem Tod oder der Weitergabe, bittet dich die Gemeinde, das sofort zu melden.",
+      "quellen": [
+        "be_worb_anmeldung",
+        "be_worb_worberpost_2025"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Auf den Friedhof darfst du keinen Hund mitnehmen. Ausgenommen sind Blinden- und Assistenzhunde. So steht es im Bestattungs- und Friedhofreglement, das seit 1. Januar 2025 gilt (Art. 20). Wer gegen das Reglement verstösst, kann mit einer Busse bis CHF 1000 bestraft werden (Art. 49).",
+      "quellen": [
+        "be_worb_friedhof"
+      ]
+    }
+  ]
+}

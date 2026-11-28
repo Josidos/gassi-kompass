@@ -1,0 +1,58 @@
+{
+  "id": "baar",
+  "kanton": "zg",
+  "bfs": 1701,
+  "uebersetzt_aus": "de",
+  "original": "427746ff8d7c",
+  "name": "Comune di Baar",
+  "ort": "Baar",
+  "in_ort": "a Baar",
+  "hinweis_heute": "A Baar, secondo il Hundereglement (regolamento sui cani), il tuo cane va tenuto al guinzaglio nei boschi e nelle immediate vicinanze del bosco, non solo dal 1° aprile al 31 luglio.",
+  "einleitung": "Baar disciplina la detenzione di cani nel Hundereglement del 19 giugno 1980. A ciò si aggiungono regole per i campi da gioco e gli impianti pubblici in due ordinanze del 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane e anno",
+      "text": "A Baar l'imposta sui cani ammonta a CHF 120 per cane soggetto a controllo e per anno. L'Abteilung Finanzen/Wirtschaft (divisione finanze ed economia) la fattura alla data di riferimento. Sono esentati i cani di servizio e di protezione addestrati, come pure i cani guida per ciechi se la detentrice o il detentore è cieco. Se il tuo cane muore, per un cane sostitutivo non paghi l'imposta fino alla fine dell'anno fiscale.",
+      "quellen": [
+        "zg_baar_hundesteuer",
+        "zg_baar_hundereglement"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "zone residenziali, bosco, di notte",
+      "text": "Il tuo cane va tenuto al guinzaglio nei locali accessibili al pubblico, come ristoranti e negozi, nelle zone residenziali, nei cortili di ricreazione delle scuole e nei parchi, nelle vicinanze di campi da gioco e sportivi, sulle strade molto trafficate, nei boschi e nelle immediate vicinanze del bosco e di notte. Sono esclusi nel bosco i cani da caccia durante la caccia. Le cagne in calore, i cani mordaci e i cani malati vanno sempre tenuti al guinzaglio; i cani mordaci portano inoltre la museruola.",
+      "quellen": [
+        "zg_baar_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri, campi da gioco, piscine",
+      "text": "Non puoi portare cani nei cimiteri, sui campi da gioco e sportivi, nelle piscine pubbliche, nei negozi di alimentari e nelle palestre. Presso i campi da gioco tieni il tuo cane al guinzaglio e fuori dal campo.",
+      "quellen": [
+        "zg_baar_hundereglement",
+        "zg_baar_anlagen",
+        "zg_baar_spielplaetze"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere subito",
+      "text": "Se il tuo cane lascia escrementi su strade, vie pedonali, marciapiedi e cortili di ricreazione, negli impianti pubblici o, durante il periodo vegetativo, nelle colture agricole, li raccogli subito. Hai con te un utensile adatto.",
+      "quellen": [
+        "zg_baar_hundereglement",
+        "zg_baar_anlagen"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Einwohnerdienste",
+      "text": "Se detieni un cane per la prima volta, ti annunci prima presso gli Einwohnerdienste (servizi agli abitanti). Essi registrano i tuoi dati personali nella banca dati dei cani AMICUS. Annunci i cambiamenti di nome e di indirizzo direttamente agli Einwohnerdienste.",
+      "quellen": [
+        "zg_baar_hundesteuer"
+      ]
+    }
+  ]
+}

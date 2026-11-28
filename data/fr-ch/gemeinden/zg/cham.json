@@ -1,0 +1,53 @@
+{
+  "id": "cham",
+  "kanton": "zg",
+  "bfs": 1702,
+  "uebersetzt_aus": "de",
+  "original": "848736342f9b",
+  "name": "Commune de Cham",
+  "ort": "Cham",
+  "in_ort": "à Cham",
+  "einleitung": "Cham règle la détention de chiens et l'impôt sur les chiens dans le Hundereglement (règlement sur les chiens) du 4 décembre 2017, état au 1er janvier 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par année",
+      "text": "À Cham, l'impôt sur les chiens s'élève à CHF 100 par année pour chaque chien de plus de trois mois. Le Gemeinderat (conseil communal) peut l'adapter au renchérissement. Vous payez la moitié pour les chiens d'agriculteurs, pour les chiens que vous acquérez après le 30 juin ou qui atteignent l'âge de trois mois après le 30 juin, et si vous déménagez avant le 1er juillet. Si votre chien meurt, vous ne payez pas d'impôt pour un chien de remplacement jusqu'à la fin de l'année. S'il meurt avant le 1er juillet et que vous n'en acquérez pas de nouveau, la moitié vous est remboursée.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "bâtiments, installations, réserves naturelles",
+      "text": "Votre chien doit être tenu en laisse dans les bâtiments communaux, sur les installations publiques et dans les réserves naturelles. Du 1er avril au 31 juillet, vous le tenez en laisse en forêt et à la lisière. En dehors de cette période, vous l'y conduisez à portée de vue et pouvez le rappeler à tout moment, de sorte qu'il ne dérange ni ne met en danger les personnes ni les animaux.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cultures du 16 mars au 31 octobre",
+      "text": "Du 16 mars au 31 octobre, vous n'avez pas le droit de laisser courir votre chien dans les cultures agricoles. Si la propriétaire ou le propriétaire l'autorise, l'interdiction ne s'applique pas. Sont exceptés les chiens de service et les chiens de chasse en intervention.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser immédiatement",
+      "text": "Si votre chien laisse des crottes sur les rues, les places, les chemins piétons, les trottoirs, dans les installations publiques ou dans les cultures agricoles, vous les ramassez immédiatement et les jetez dans les conteneurs prévus à cet effet. La commune les installe le long des rues et des chemins piétons.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Exonération",
+      "wert": "chiens de service, d'aveugle, de thérapie",
+      "text": "Sont exemptés de l'impôt sur les chiens les chiens de service de la police, les chiens militaires, les chiens de protection, sanitaires, d'avalanche, de recherche et de pistage formés, avec livret de prestations et obligation d'intervention dans l'intérêt public, les chiens d'aveugle lorsque la personne est aveugle ou gravement malvoyante, ainsi que les chiens de thérapie, d'assistance et sociaux ayant une formation reconnue et une intervention au cours des douze derniers mois.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    }
+  ]
+}

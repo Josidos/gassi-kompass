@@ -1,0 +1,37 @@
+{
+  "id": "worb",
+  "kanton": "be",
+  "bfs": 627,
+  "uebersetzt_aus": "de",
+  "original": "0d1febce2e9f",
+  "name": "Worb",
+  "ort": "Worb",
+  "in_ort": "a Worb",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 80 per cane",
+      "text": "Per il 2026 il Gemeinderat (esecutivo comunale) ha fissato l'imposta sui cani a CHF 80 per cane. È soggetto all'imposta ogni cane detenuto a Worb che alla data di riferimento, il 1° agosto, ha più di sei mesi. Sono esentati i cani militari, sanitari, da valanga, ausiliari, di accompagnamento e da terapia. La base è la Verordnung über die Hundetaxe (ordinanza sull'imposta sui cani) e la Gebührenverordnung (ordinanza sulle tasse) del Comune.",
+      "quellen": [
+        "be_worb_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso l'Abteilung öffentliche Sicherheit",
+      "text": "Annunci un nuovo cane all'Abteilung öffentliche Sicherheit (servizio sicurezza pubblica) del Comune, per telefono, di persona allo sportello o tramite lo sportello online. Se non detieni più un cane, per esempio dopo la sua morte o la sua cessione, il Comune ti chiede di annunciarlo subito.",
+      "quellen": [
+        "be_worb_anmeldung",
+        "be_worb_worberpost_2025"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "Cimitero",
+      "text": "Nel cimitero non puoi portare nessun cane. Sono esclusi i cani guida per ciechi e i cani d'assistenza. Così prevede il Bestattungs- und Friedhofreglement (regolamento sulle sepolture e sui cimiteri), in vigore dal 1° gennaio 2025 (art. 20). Chi infrange il regolamento può essere punito con una multa fino a CHF 1000 (art. 49).",
+      "quellen": [
+        "be_worb_friedhof"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "reinach",
+  "kanton": "bl",
+  "bfs": 2773,
+  "name": "Reinach (BL)",
+  "ort": "Reinach",
+  "in_ort": "in Reinach",
+  "geprueft": "2026-11-28",
+  "einleitung": "Reinach regelt die Hundehaltung im Polizeireglement, das seit 1. Januar 2025 gilt. Die Hundegebühr und die Zuständigkeiten stehen in der Polizeiverordnung, die Bussen im Anhang des Polizeireglements.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 150 pro Hund und Jahr",
+      "text": "Die Hundegebühr beträgt in Reinach CHF 150 pro Hund. Die Gemeinde stellt sie jeweils im Januar für jeden registrierten Hund in Rechnung. Schaffst du einen Hund vor dem 1. November an, zahlst du die ganze Gebühr, ab dem 1. November nichts mehr. Ziehst du mit Hund zu und hast die Gebühr am alten Ort schon bezahlt, zahlst du in Reinach keine. Bei Wegzug oder Tod des Hundes gibt es kein Geld zurück. Meldest du nach dem Tod deines Hundes im gleichen Jahr einen neuen an, ist er einmalig von der Gebühr befreit.",
+      "quellen": [
+        "bl_reinach_pv",
+        "bl_reinach_pr"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Gehwege, Anlässe",
+      "text": "An die Leine gehört dein Hund an verkehrsreichen Strassen, auf frequentierten Gehwegen und Plätzen, bei Festanlässen, auf Märkten, an Ausstellungen und in Menschenmengen ab 50 Personen, vom 1. April bis 31. Juli im Wald und an Waldsäumen bis 50 m ab sichtbarem Waldrand, in Naturschutzgebieten ohne Hundeverbot und wenn die Behörden es anordnen. Frei laufen lassen darfst du deinen Hund nie unbeaufsichtigt.",
+      "quellen": [
+        "bl_reinach_pr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze, Schulen, Friedhöfe",
+      "text": "Hunde sind nicht zugelassen auf Kinderspielplätzen, Sportanlagen, Kindergarten- und Schularealen, in kommunalen Naturschutzgebieten, auf Friedhöfen und an weiteren Orten mit einem signalisierten Hundeverbot. Ausnahmen kann der Gemeinderat bewilligen. Den Kot nimmst du auf öffentlichem und fremdem privatem Areal auf. Kotsäckchen darfst du weder an Strassen und Plätzen noch auf privaten oder landwirtschaftlich genutzten Grundstücken oder im Wald liegen lassen. Sie gehören in einen Robidog oder einen anderen Abfalleimer.",
+      "quellen": [
+        "bl_reinach_pr"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Hundekontrolle im Stadtbüro",
+      "text": "Du meldest deinen Hund bei der Hundekontrolle an. Für die Anmeldung, Änderungen und die Hundedatenbank der Gemeinde ist das Stadtbüro zuständig. Bei der Anmeldung legst du die Police deiner Haftpflichtversicherung für den Hund vor.",
+      "quellen": [
+        "bl_reinach_pr",
+        "bl_reinach_pv"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100, in einem Fall CHF 200",
+      "text": "Die Ordnungsbusse beträgt CHF 100, wenn dein Hund unbeaufsichtigt frei herumläuft, wenn du die Leinenpflicht, ein Zutrittsverbot oder ein signalisiertes Hundeverbot missachtest oder den Kot liegen lässt. CHF 200 kostet es, wenn du einen Leinenzwang missachtest, den die Behörden angeordnet haben. Die Verstösse verfolgt die Polizei Reinach.",
+      "quellen": [
+        "bl_reinach_pr",
+        "bl_reinach_pv"
+      ]
+    }
+  ]
+}

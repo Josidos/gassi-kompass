@@ -2,7 +2,7 @@
   "id": "bl",
   "kurz": "BL",
   "uebersetzt_aus": "de",
-  "original": "28d88930226b",
+  "original": "70bea6f50271",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -159,6 +159,23 @@
       "bl_fundwesen",
       "bl_hug",
       "bl_fuv"
+    ]
+  },
+  "gewerbe": {
+    "text": "Nel Cantone di Basilea Campagna serve un'autorizzazione del Veterinärdienst (servizio veterinario cantonale) a chi accudisce a titolo professionale più di cinque animali altrui per 24 ore, contemporaneamente o uno dopo l'altro. Gli animali propri vengono conteggiati. Tra i servizi di accudimento di animali il Cantone annovera anche i servizi di passeggiata per cani e l'accudimento a casa delle proprietarie e dei proprietari.",
+    "punkte": [
+      "Secondo il Cantone, l'accudimento è a titolo professionale se sono soddisfatte una o più di queste condizioni: accudimento regolare di animali altrui, un'offerta attiva (per esempio con volantini, un sito web o una scritta sull'auto), l'intenzione di realizzare un ricavo o di coprire le spese.",
+      "I rifugi per animali ospitano gli animali durante la notte, i servizi di accudimento li accudiscono solo di giorno.",
+      "Per l'autorizzazione l'infrastruttura deve essere adatta allo scopo, l'accudimento deve essere documentato e la persona responsabile deve avere la formazione necessaria. I requisiti in materia di formazione aumentano con il numero di animali accuditi.",
+      "Presenti la richiesta con gli allegati necessari (per esempio attestati di formazione, schizzi dei recinti, documentazione dell'accudimento) al Veterinärdienst prima dell'apertura, con il modulo «Bewilligungsgesuch Gewerbsmässige Tierhaltung» (richiesta di autorizzazione per la detenzione di animali a titolo professionale).",
+      "Anche chi non ha bisogno di un'autorizzazione deve rispettare integralmente i requisiti della legislazione sulla protezione degli animali: nella gestione, nell'accudimento, nel ricovero e nel trasporto.",
+      "Chi affida il proprio cane a un'altra persona deve accertarsi che sia in grado di controllarlo. L'assicurazione di responsabilità civile della detentrice o del detentore deve coprire anche la persona che sorveglia effettivamente il cane.",
+      "Le addestratrici e gli addestratori di cani e i responsabili di rifugi per animali devono segnalare al Veterinärdienst quando un cane ferisce gravemente persone o animali o mostra un comportamento aggressivo eccessivo."
+    ],
+    "quellen": [
+      "bl_vet_tierschutz",
+      "bl_hug",
+      "bl_vet_hunde"
     ]
   }
 }

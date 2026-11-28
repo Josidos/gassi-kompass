@@ -1,0 +1,52 @@
+{
+  "id": "ilanz-glion",
+  "kanton": "gr",
+  "bfs": 3619,
+  "name": "Ilanz/Glion",
+  "ort": "Ilanz/Glion",
+  "in_ort": "in Ilanz/Glion",
+  "geprueft": "2026-11-29",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100, jeder weitere Hund CHF 150",
+      "text": "Für jeden über drei Monate alten Hund, den du auf dem Gemeindegebiet hältst, ist eine Steuer zu entrichten. Sie beträgt CHF 100 für den ersten Hund und CHF 150 für jeden weiteren Hund im selben Haushalt. Die Gemeinde nennt dafür Art. 11, 12 und 14 ihres Steuergesetzes. Von der Steuer befreit sind Polizeihunde, Lawinenhunde sowie Blindenführ- und Gehörlosenhunde.",
+      "quellen": [
+        "gr_ilanz_hundewesen"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Einwohnerkontrolle, jedes Jahr bis 31. Januar",
+      "text": "Du meldest jeden Hund bei der Einwohnerkontrolle der Gemeinde. Die Meldepflicht beginnt, sobald der Hund drei Monate alt ist. Die Meldung machst du jedes Jahr bis zum 31. Januar. Übernimmst du einen Hund von einer anderen Halterin oder einem anderen Halter, meldest du ihn innert 14 Tagen. Im Abschnitt zur Hundesteuer nennt die Gemeinde für die Meldung eine Frist von 30 Tagen. Die Einwohnerkontrolle ist im Rathaus, 2. Stock, an der Plazza Cumin 9 in Ilanz. Du erreichst sie unter 081 920 15 36 oder einwohnerkontrolle@ilanz-glion.ch.",
+      "quellen": [
+        "gr_ilanz_hundewesen"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Schulareale, Spielplätze, Sportanlagen, Gaststätten, Parks, Wildruhezonen",
+      "text": "In den städtischen Verwaltungsgebäuden, auf Schulhaus- und Kindergartenarealen, auf Kinderspielplätzen und Sportanlagen, in Gastwirtschaftsbetrieben, in öffentlichen Parkanlagen und in Wildruhezonen führst du deinen Hund an der Leine. Ohne Aufsicht darfst du deinen Hund nicht laufen lassen. Die Gemeinde verweist dafür auf ihr Polizeigesetz. Auf ihrer Seite zur Wolfspräsenz rät sie zudem, deinen Hund immer unter persönlicher Kontrolle zu halten oder anzuleinen.",
+      "quellen": [
+        "gr_ilanz_hundewesen",
+        "gr_ilanz_wolf"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Schwimmanlagen, Kirchen, Friedhöfe, Konzertsäle, Theater, Kinos",
+      "text": "In Schwimmanlagen, Kirchen, Konzertsäle, Theater und Kinos sowie auf Friedhöfe darfst du deinen Hund nicht mitnehmen. Ausgenommen sind Führ- und Assistenzhunde. Auch hier verweist die Gemeinde auf ihr Polizeigesetz.",
+      "quellen": [
+        "gr_ilanz_hundewesen"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "unverzüglich beseitigen",
+      "text": "Ob du den Hund hältst oder nur ausführst: Du sorgst dafür, dass sein Kot auf öffentlichem Grund und auf fremdem Privatgrund unverzüglich beseitigt wird.",
+      "quellen": [
+        "gr_ilanz_hundewesen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "worb",
+  "kanton": "be",
+  "bfs": 627,
+  "uebersetzt_aus": "de",
+  "original": "0d1febce2e9f",
+  "name": "Worb",
+  "ort": "Worb",
+  "in_ort": "à Worb",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80 par chien",
+      "text": "Pour 2026, le Gemeinderat (exécutif communal) a fixé l'impôt sur les chiens à CHF 80 par chien. Est soumis à l'impôt tout chien détenu à Worb et âgé de plus de six mois le jour de référence, le 1er août. Sont exonérés les chiens militaires, sanitaires, d'avalanche, auxiliaires, d'accompagnement et de thérapie. La base est la Verordnung über die Hundetaxe (ordonnance sur l'impôt sur les chiens) et la Gebührenverordnung (ordonnance sur les émoluments) de la commune.",
+      "quellen": [
+        "be_worb_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès de l'Abteilung öffentliche Sicherheit",
+      "text": "Vous annoncez un nouveau chien à l'Abteilung öffentliche Sicherheit (service de la sécurité publique) de la commune, par téléphone, en personne au guichet ou par le guichet en ligne. Si vous ne détenez plus de chien, par exemple après sa mort ou sa remise, la commune vous demande de l'annoncer immédiatement.",
+      "quellen": [
+        "be_worb_anmeldung",
+        "be_worb_worberpost_2025"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "Cimetière",
+      "text": "Vous n'avez pas le droit d'emmener un chien au cimetière. Sont exceptés les chiens guides d'aveugles et les chiens d'assistance. Ainsi le prévoit le Bestattungs- und Friedhofreglement (règlement sur les inhumations et les cimetières), en vigueur depuis le 1er janvier 2025 (art. 20). Quiconque enfreint le règlement peut être puni d'une amende jusqu'à CHF 1000 (art. 49).",
+      "quellen": [
+        "be_worb_friedhof"
+      ]
+    }
+  ]
+}

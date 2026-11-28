@@ -1,0 +1,63 @@
+{
+  "id": "saint-imier",
+  "kanton": "be",
+  "bfs": 443,
+  "name": "Saint-Imier",
+  "ort": "Saint-Imier",
+  "in_ort": "à Saint-Imier",
+  "geprueft": "2026-11-29",
+  "einleitung": "Les règles locales figurent dans le règlement de police locale (état: 1992) et dans le règlement et tarifs sur les émoluments, qui fixe depuis 2013 le cadre de la taxe des chiens. Le 9 juillet 2025, la commune a rappelé les obligations des détenteurs de chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 70 par chien et par an",
+      "text": "Selon le rappel de la commune du 9 juillet 2025, la taxe se monte à CHF 70 par chien. Elle est de CHF 40 si vous êtes domicilié à Mont-Soleil, au Cerneux-Veusil ou aux Pontins. Vous êtes soumis à la taxe si vous êtes domicilié dans la commune au 1er août. Le Conseil municipal fixe le montant dans une ordonnance, entre CHF 50 et CHF 90 par an et par chien pour le village et entre CHF 30 et CHF 50 pour la montagne. Une attestation du paiement de la taxe, médaille de remplacement comprise, coûte CHF 15. État du règlement sur les émoluments: 2013.",
+      "quellen": [
+        "be_stimier_rappel_chiens",
+        "be_stimier_emoluments"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "obligatoire",
+      "text": "Dans son rappel du 9 juillet 2025, la commune indique que les chiens doivent obligatoirement être tenus en laisse, a fortiori à l'approche d'un coureur à pied, d'un promeneur ou d'un cycliste. Veillez à ce que votre chien n'importune pas d'autres personnes, que ce soit par des aboiements, des hurlements ou de toute autre manière.",
+      "quellen": [
+        "be_stimier_rappel_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "piscine plein air",
+      "text": "Les directives d'utilisation de la piscine plein air interdisent d'y introduire des animaux. Elles sont en vigueur depuis le 17 mai 2025.",
+      "quellen": [
+        "be_stimier_piscine"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "immédiatement",
+      "text": "Vous communiquez immédiatement la détention, l'acquisition, la vente ou le décès d'un chien au Service administration générale et police. Chaque chien doit être muni de la médaille d'identification délivrée par la police administrative. Si votre chien n'est pas encore inscrit, présentez-vous sans délai à l'administration municipale, rue Agassiz 4, avec son carnet de vaccination.",
+      "quellen": [
+        "be_stimier_rappel_chiens",
+        "be_stimier_services"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "robidogs dans la localité",
+      "text": "Pour garantir la propreté aux abords des routes, sur les trottoirs, dans les jardins publics et sur les pelouses, la commune met à disposition un peu partout dans la localité des poubelles pour crottes. Ces robidogs proposent des sachets pour ramasser les excréments et un bac pour les déposer. La commune vous prie de les utiliser. Selon l'ordonnance cantonale sur les amendes d'ordre, une contravention peut être infligée si vous ne ramassez pas les déjections de votre chien ou ne les déposez pas dans le collecteur prévu à cet effet.",
+      "quellen": [
+        "be_stimier_rappel_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 1000",
+      "text": "Si vous enfreignez le règlement de police locale, volontairement ou par négligence, vous êtes passible d'une amende de CHF 1000 au plus, pour autant que d'autres dispositions pénales fédérales ou cantonales ne soient pas applicables. En cas d'infraction mineure, la police peut donner un avertissement au lieu d'infliger une amende. Qui se soustrait au paiement de la taxe des chiens encourt une amende sous la forme d'une ordonnance pénale. État du règlement de police locale: 1992.",
+      "quellen": [
+        "be_stimier_police",
+        "be_stimier_rappel_chiens"
+      ]
+    }
+  ]
+}

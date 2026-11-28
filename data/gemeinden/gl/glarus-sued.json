@@ -1,0 +1,45 @@
+{
+  "id": "glarus-sued",
+  "kanton": "gl",
+  "bfs": 1631,
+  "name": "Gemeinde Glarus Süd",
+  "ort": "Glarus Süd",
+  "in_ort": "in der Gemeinde Glarus Süd",
+  "geprueft": "2026-11-28",
+  "einleitung": "In der Gemeinde Glarus Süd gelten die Regeln des Kantons Glarus. Die Gemeinde erhebt einen Teil der Hundetaxe und verbietet Hunde auf den Friedhöfen. Ansprechstelle für alle Hundefragen ist das Einwohneramt.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 220 pro Hund und Jahr",
+      "text": "Die jährliche Hundetaxe beträgt seit dem Jahr 2025 CHF 220 pro Hund. Davon gehen CHF 165 an die Gemeinde Glarus Süd und CHF 55 an den Kanton. Die Ausnahmen stehen im Reglement Hundetaxen der Gemeinde.",
+      "quellen": [
+        "gl_sued_hunde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohneramt, über das Serviceportal",
+      "text": "Ansprechstelle für Hunde ist das Einwohneramt der Gemeinde Glarus Süd. Hast du einen Hund übernommen, meldest du ihn über das Serviceportal mit dem Formular «Hundehaltung anmelden». Auf Wunsch gibt dir die Gemeinde die Halter-ID für die Registrierung bekannt. Erwirbst du einen Hund oder übernimmst du ihn für länger als drei Monate, meldest du Adress- und Halterwechsel innert 10 Tagen an AMICUS.",
+      "quellen": [
+        "gl_sued_hunde"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe",
+      "text": "Auf die Friedhöfe der Gemeinde darfst du keinen Hund mitnehmen. So steht es in Artikel 5 der Friedhofverordnung. Stand der Verordnung: 2018.",
+      "quellen": [
+        "gl_sued_friedhof"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "auf dem ganzen Gemeindegebiet aufnehmen",
+      "text": "Auf dem gesamten Gemeindegebiet nimmst du den Kot deines Hundes auf und entsorgst ihn ordnungsgemäss, zum Beispiel in den Robidog-Behältern. Das gilt besonders auf Strassen, Wegen, Plätzen, öffentlichen Grünanlagen, Wiesen und Äckern. Wer den Kot liegen lässt, kann nach der Abfallverordnung gebüsst werden. Stand der Verordnung: 2017.",
+      "quellen": [
+        "gl_sued_hunde",
+        "gl_sued_abfall"
+      ]
+    }
+  ]
+}

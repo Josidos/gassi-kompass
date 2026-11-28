@@ -1,0 +1,46 @@
+{
+  "id": "glarus-sued",
+  "kanton": "gl",
+  "bfs": 1631,
+  "uebersetzt_aus": "de",
+  "original": "5df55a19832a",
+  "name": "Comune di Glarona Sud",
+  "ort": "Glarona Sud",
+  "in_ort": "nel Comune di Glarona Sud",
+  "einleitung": "Nel Comune di Glarona Sud valgono le regole del Cantone di Glarona. Il Comune riscuote una parte dell'imposta sui cani e vieta i cani nei cimiteri. Il servizio di riferimento per tutte le questioni sui cani è l'Einwohneramt (ufficio controllo abitanti).",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 220 per cane all'anno",
+      "text": "L'imposta annua sui cani ammonta dall'anno 2025 a CHF 220 per cane. Di questi, CHF 165 vanno al Comune di Glarona Sud e CHF 55 al Cantone. Le eccezioni figurano nel Reglement Hundetaxen (regolamento sulle tasse sui cani) del Comune.",
+      "quellen": [
+        "gl_sued_hunde"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Einwohneramt, tramite il Serviceportal",
+      "text": "Il servizio di riferimento per i cani è l'Einwohneramt del Comune di Glarona Sud. Se hai preso in carico un cane, lo annunci tramite il Serviceportal (portale dei servizi) con il modulo «Hundehaltung anmelden» (annunciare la detenzione di un cane). Su richiesta il Comune ti comunica l'ID del detentore (Halter-ID) per la registrazione. Se acquisti un cane o lo prendi a carico per più di tre mesi, annunci ad AMICUS entro 10 giorni il cambio di indirizzo e di detentore.",
+      "quellen": [
+        "gl_sued_hunde"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "Cimiteri",
+      "text": "Nei cimiteri del Comune non puoi portare con te alcun cane. Così prevede l'articolo 5 della Friedhofverordnung (ordinanza sui cimiteri). Stato dell'ordinanza: 2018.",
+      "quellen": [
+        "gl_sued_friedhof"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere su tutto il territorio comunale",
+      "text": "Su tutto il territorio comunale raccogli gli escrementi del tuo cane e li elimini correttamente, per esempio nei contenitori Robidog. Ciò vale in particolare per strade, sentieri, piazze, aree verdi pubbliche, prati e campi. Chi lascia gli escrementi a terra può essere multato secondo l'Abfallverordnung (ordinanza sui rifiuti). Stato dell'ordinanza: 2017.",
+      "quellen": [
+        "gl_sued_hunde",
+        "gl_sued_abfall"
+      ]
+    }
+  ]
+}

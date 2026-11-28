@@ -1,0 +1,55 @@
+{
+  "id": "onex",
+  "kanton": "ge",
+  "bfs": 6631,
+  "name": "Ville d'Onex",
+  "ort": "Onex",
+  "in_ort": "à Onex",
+  "geprueft": "2026-11-29",
+  "einleitung": "À Onex, votre chien est tenu en laisse sur la voie publique et dans les parcs. Il peut être laissé en liberté dans les zones clôturées de Morillon-Parc et de la place du 150e. Le parcours Vita et la place du 150e lui sont interdits, même en laisse.",
+  "freilaufzonen": [
+    {
+      "name": "Morillon-Parc",
+      "text": "Zone clôturée de Morillon-Parc, à la rue des Bossons."
+    },
+    {
+      "name": "Place du 150e",
+      "text": "Zone clôturée à côté de la place du 150e, entre l'allée boisée et la rue des Evaux. La place elle-même est interdite aux chiens."
+    },
+    {
+      "name": "Les Evaux",
+      "text": "Le Centre intercommunal de sports, loisirs et nature des Evaux a un espace où les chiens peuvent être lâchés."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_onex_promener"
+  ],
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "100 centimes additionnels, médaille gratuite",
+      "text": "En plus de l'impôt cantonal, la commune prélève des centimes additionnels: 100 centimes, soit 100 % de l'impôt cantonal, chaque année de 2021 à 2025 selon le tableau de l'administration fiscale cantonale. Pour un premier chien, cela faisait CHF 50 de plus. La médaille est gratuite à Onex. Si vous la perdez, un émolument de CHF 20 vous est demandé pour la nouvelle médaille. Pour vos questions sur l'impôt, vous vous adressez à l'administration fiscale cantonale.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_onex_medaille"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "parcours Vita, place du 150e",
+      "text": "Même tenu en laisse, votre chien n'a pas accès au parcours Vita ni à la place du 150e. Tous les préaux d'école lui sont aussi interdits.",
+      "quellen": [
+        "ge_onex_promener"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "médaille du 1er janvier au 31 mars",
+      "text": "Vous retirez la médaille chaque année entre le 1er janvier et le 31 mars à la mairie, chemin Charles-Borgeaud 27, ou au Service de la sécurité, Maison de la Sécurité, rue des Bossons 11. Vous présentez une pièce d'identité, la confirmation de l'enregistrement du chien dans AMICUS, l'attestation d'assurance responsabilité civile valable toute l'année civile (du 1er janvier au 31 décembre) et la vaccination contre la rage à jour. Dès le 1er avril, la police municipale peut exiger la médaille de l'année en cours lors d'un contrôle.",
+      "quellen": [
+        "ge_onex_medaille"
+      ]
+    }
+  ]
+}

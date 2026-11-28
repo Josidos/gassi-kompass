@@ -1,0 +1,57 @@
+{
+  "id": "baar",
+  "kanton": "zg",
+  "bfs": 1701,
+  "name": "Baar",
+  "ort": "Baar",
+  "in_ort": "in Baar",
+  "geprueft": "2026-11-28",
+  "hinweis_heute": "In Baar gehört dein Hund laut Hundereglement in Wäldern und im unmittelbaren Waldbereich an die Leine, nicht nur vom 1. April bis 31. Juli.",
+  "einleitung": "Baar regelt die Hundehaltung im Hundereglement vom 19. Juni 1980. Dazu kommen Regeln für Spielplätze und öffentliche Anlagen in zwei Verordnungen von 2026.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Die Hundesteuer beträgt in Baar CHF 120 pro kontrollpflichtigen Hund und Jahr. Die Abteilung Finanzen/Wirtschaft stellt sie per Stichtag in Rechnung. Ausgebildete Dienst- und Schutzhunde sind befreit, ebenso Blindenhunde, wenn die Halterin oder der Halter blind ist. Stirbt dein Hund, zahlst du für einen Ersatzhund bis zum Ende des Steuerjahres keine Steuer.",
+      "quellen": [
+        "zg_baar_hundesteuer",
+        "zg_baar_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Wohnzonen, Wald, nachts",
+      "text": "An die Leine gehört dein Hund in öffentlich zugänglichen Lokalen wie Wirtschaften und Verkaufsläden, in den Wohnzonen, auf Pausenplätzen der Schule und in Parkanlagen, in der näheren Umgebung von Spiel- und Sportplätzen, auf verkehrsreichen Strassen, in Wäldern und im unmittelbaren Waldbereich und zur Nachtzeit. Ausgenommen sind im Wald Jagdhunde während der Jagd. Läufige, bissige und kranke Hunde gehören immer an die Leine, bissige Hunde tragen zudem einen Maulkorb.",
+      "quellen": [
+        "zg_baar_hundereglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe, Spielplätze, Bäder",
+      "text": "Hunde mitnehmen darfst du nicht auf Friedhöfe, auf Spiel- und Sportplätze, in öffentliche Schwimmbäder, in Lebensmittelläden und in Sporthallen. Bei Spielplätzen hältst du deinen Hund an der Leine und ausserhalb des Platzes.",
+      "quellen": [
+        "zg_baar_hundereglement",
+        "zg_baar_anlagen",
+        "zg_baar_spielplaetze"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort aufnehmen",
+      "text": "Hinterlässt dein Hund Kot auf Strassen, Gehwegen, Trottoirs und Pausenplätzen, in öffentlichen Anlagen oder während der Vegetationszeit in landwirtschaftlichen Kulturen, nimmst du ihn sofort auf. Ein Utensil dafür hast du dabei.",
+      "quellen": [
+        "zg_baar_hundereglement",
+        "zg_baar_anlagen"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerdienste",
+      "text": "Hältst du zum ersten Mal einen Hund, meldest du dich vorher bei den Einwohnerdiensten. Sie erfassen deine Personalien in der Hundedatenbank AMICUS. Änderungen von Namen und Adresse meldest du direkt den Einwohnerdiensten.",
+      "quellen": [
+        "zg_baar_hundesteuer"
+      ]
+    }
+  ]
+}

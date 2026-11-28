@@ -1,0 +1,53 @@
+{
+  "id": "rheinfelden",
+  "kanton": "ag",
+  "bfs": 4258,
+  "name": "Rheinfelden",
+  "ort": "Rheinfelden",
+  "in_ort": "in Rheinfelden",
+  "geprueft": "2026-11-28",
+  "hinweis_heute": "In Rheinfelden gehört dein Hund laut Polizeireglement im Wald an die Leine, nicht nur vom 1. April bis 31. Juli.",
+  "einleitung": "Rheinfelden regelt die Hundehaltung im gemeinsamen Polizeireglement der Gemeinden der Regionalpolizei Unteres Fricktal. Für die Anmeldung ist das Stadtbüro zuständig.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Wege, Anlagen, Wald",
+      "text": "An die Leine gehört dein Hund auf verkehrsreichen Strassen, auf Rad- und Gehwegen und Plätzen, auf dem Friedhof, in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen und im Wald. Vorbehalten bleibt das Jagdrecht. Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln",
+      "text": "Ausserhalb besonders eingerichteter Plätze darf dein Hund öffentlichen und fremden privaten Grund nicht verunreinigen. Den Kot sammelst du ein und entsorgst ihn zweckmässig.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen beim Stadtbüro",
+      "text": "Du meldest deinen Hund innert 10 Tagen nach der Übernahme beim Stadtbüro im Rathaus an der Marktgasse 16 an. Mitbringen musst du eine Kopie des Heimtierausweises. Abgabe, Übernahme, Ausfuhr und Tod des Hundes meldest du innert 10 Tagen dem Stadtbüro und in der Hundedatenbank AMICUS, Umzüge und neue Personendaten dem Stadtbüro. Schaffst du deinen ersten Hund an, lässt du dich vor oder kurz nach der Anschaffung in AMICUS registrieren, im Stadtbüro oder online über das SmartServicePortal des Kantons Aargau. Für einen Hund mit erhöhtem Gefährdungspotenzial schickst du der Stadt eine Kopie der Halteberechtigung des kantonalen Veterinärdienstes.",
+      "quellen": [
+        "ag_rheinfelden_hund"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "Rechnung im Mai",
+      "text": "Die Rechnung für die Hundetaxe verschickt die Finanzverwaltung jeweils im Mai.",
+      "quellen": [
+        "ag_rheinfelden_hund"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 500, Depositum ab CHF 50",
+      "text": "Verstösse gegen das Polizeireglement bestraft der Gemeinderat mit Bussen bis CHF 500. Anerkennst du einen Verstoss, kannst du gegen Quittung ein Bussendepositum bezahlen: CHF 50, wenn du deinen Hund unbeaufsichtigt laufen lässt oder ihn dort nicht an der Leine führst, wo das verlangt ist, im Wald während der Brut- und Setzzeit. CHF 100 kostet die Belästigung durch unsachgemässe Tierhaltung. Die Busse kann trotzdem mit einem Strafbefehl festgesetzt werden.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    }
+  ]
+}

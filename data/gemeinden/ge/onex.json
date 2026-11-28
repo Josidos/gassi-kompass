@@ -1,0 +1,56 @@
+{
+  "id": "onex",
+  "kanton": "ge",
+  "bfs": 6631,
+  "uebersetzt_aus": "fr",
+  "original": "3f8686d52fc9",
+  "name": "Stadt Onex",
+  "ort": "Onex",
+  "in_ort": "in Onex",
+  "einleitung": "In Onex ist dein Hund auf öffentlichem Grund und in den Parks an der Leine zu führen. In den eingezäunten Zonen von Morillon-Parc und der place du 150e kann er frei gelassen werden. Der parcours Vita und die place du 150e sind ihm verboten, auch an der Leine.",
+  "freilaufzonen": [
+    {
+      "name": "Morillon-Parc",
+      "text": "Eingezäunte Zone von Morillon-Parc, an der rue des Bossons."
+    },
+    {
+      "name": "Place du 150e",
+      "text": "Eingezäunte Zone neben der place du 150e, zwischen der allée boisée und der rue des Evaux. Der Platz selbst ist für Hunde verboten."
+    },
+    {
+      "name": "Les Evaux",
+      "text": "Das Centre intercommunal de sports, loisirs et nature des Evaux (interkommunales Zentrum für Sport, Freizeit und Natur) hat einen Bereich, in dem Hunde freigelassen werden können."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_onex_promener"
+  ],
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "100 centimes additionnels, Marke kostenlos",
+      "text": "Zusätzlich zur kantonalen Steuer erhebt die Gemeinde centimes additionnels (Gemeindezuschläge): 100 centimes, also 100 % der kantonalen Steuer, jedes Jahr von 2021 bis 2025 laut Tabelle der kantonalen Steuerverwaltung. Für einen ersten Hund waren das CHF 50 mehr. Die Marke ist in Onex kostenlos. Wenn du sie verlierst, wird für die neue Marke eine Gebühr von CHF 20 verlangt. Bei Fragen zur Steuer wendest du dich an die kantonale Steuerverwaltung.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_onex_medaille"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "parcours Vita, place du 150e",
+      "text": "Auch an der Leine hat dein Hund keinen Zutritt zum parcours Vita und zur place du 150e. Alle Pausenplätze der Schulen sind ihm ebenfalls verboten.",
+      "quellen": [
+        "ge_onex_promener"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Marke vom 1. Januar bis 31. März",
+      "text": "Du holst die Marke jedes Jahr zwischen dem 1. Januar und dem 31. März bei der mairie (Gemeindehaus), chemin Charles-Borgeaud 27, oder beim Service de la sécurité (Sicherheitsdienst), Maison de la Sécurité, rue des Bossons 11. Du legst einen Ausweis vor, die Bestätigung der Registrierung des Hundes in AMICUS, die Bestätigung der Haftpflichtversicherung, die für das ganze Kalenderjahr (vom 1. Januar bis 31. Dezember) gilt, und die aktuelle Tollwutimpfung. Ab dem 1. April kann die police municipale (Gemeindepolizei) bei einer Kontrolle die Marke des laufenden Jahres verlangen.",
+      "quellen": [
+        "ge_onex_medaille"
+      ]
+    }
+  ]
+}

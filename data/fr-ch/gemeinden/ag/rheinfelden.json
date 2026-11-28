@@ -1,0 +1,54 @@
+{
+  "id": "rheinfelden",
+  "kanton": "ag",
+  "bfs": 4258,
+  "uebersetzt_aus": "de",
+  "original": "e437ecabaafc",
+  "name": "Rheinfelden",
+  "ort": "Rheinfelden",
+  "in_ort": "à Rheinfelden",
+  "hinweis_heute": "À Rheinfelden, selon le Polizeireglement (règlement de police), votre chien doit être tenu en laisse en forêt, et pas seulement du 1er avril au 31 juillet.",
+  "einleitung": "Rheinfelden règle la détention de chiens dans le Polizeireglement (règlement de police) commun des communes de la Regionalpolizei Unteres Fricktal (police régionale du Bas-Fricktal). Le Stadtbüro (bureau de la ville) est compétent pour l'annonce.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "routes, chemins, installations, forêt",
+      "text": "Votre chien doit être tenu en laisse sur les routes très fréquentées, sur les pistes cyclables, les chemins piétonniers et les places, au cimetière, dans les places de jeux, les installations sportives et scolaires et les parcs publics, et en forêt. Le droit de chasse demeure réservé. Vous ne pouvez pas laisser courir votre chien sans surveillance.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser",
+      "text": "En dehors des places spécialement aménagées, votre chien ne doit pas salir le domaine public ni le terrain privé de tiers. Vous ramassez les crottes et les éliminez de manière appropriée.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 10 jours au Stadtbüro",
+      "text": "Dans les 10 jours après la prise en charge du chien, vous l'annoncez au Stadtbüro, à l'hôtel de ville (Rathaus), Marktgasse 16. Vous devez apporter une copie du Heimtierausweis (passeport pour animaux de compagnie). Vous annoncez la cession, la prise en charge, l'exportation et la mort du chien dans les 10 jours au Stadtbüro et à la banque de données sur les chiens AMICUS, les déménagements et les nouvelles données personnelles au Stadtbüro. Si vous acquérez votre premier chien, vous vous faites enregistrer dans AMICUS avant ou peu après l'acquisition, au Stadtbüro ou en ligne via le SmartServicePortal du canton d'Argovie. Pour un chien présentant un potentiel de danger accru, vous envoyez à la ville une copie de l'autorisation de détention du service vétérinaire cantonal.",
+      "quellen": [
+        "ag_rheinfelden_hund"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "facture en mai",
+      "text": "La Finanzverwaltung (administration des finances) envoie chaque année la facture de l'impôt sur les chiens en mai.",
+      "quellen": [
+        "ag_rheinfelden_hund"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 500, dépôt dès CHF 50",
+      "text": "Le Gemeinderat (exécutif communal) punit les infractions au Polizeireglement par des amendes jusqu'à CHF 500. Si vous reconnaissez une infraction, vous pouvez verser contre quittance un dépôt d'amende (Bussendepositum) : CHF 50 si vous laissez courir votre chien sans surveillance ou si vous ne le tenez pas en laisse là où c'est exigé, en forêt pendant la période de nidification et de mise bas. CHF 100 pour la gêne causée par une détention inappropriée d'animaux. L'amende peut tout de même être fixée par une ordonnance pénale (Strafbefehl).",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    }
+  ]
+}
