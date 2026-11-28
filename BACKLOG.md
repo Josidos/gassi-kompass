@@ -97,14 +97,12 @@ Feld `gewerbe`, gebaut mit dem Sonderlauf vom 28.11.2026 (Abschnitt 5). Der Lauf
 Die Karte des Bundes (`schweiz.json`, `"id": "gewerbe"`) nennt schon die Regeln der Tierschutzverordnung (Bewilligung ab mehr als 5 fremden Tieren pro Tag, Ausbildung nach Zahl der Plätze, Zucht ab mehr als 20 Hunden oder mehr als drei Würfen pro Jahr): im Feld des Kantons nicht wiederholen, ausser die Seite des Kantons sagt es selbst. Handel ist auf der Karte des Bundes noch nicht belegt (Fachinformation 12.1 des BLV nicht gelesen), Hundeschulen regelt der Bund dort nicht. Nicht dazu gehören Empfehlungen, Regeln von Verbänden, Preise und einzelne Anbieter. Zucht und Handel nur, wenn der Kanton über das Bundesrecht hinausgeht. Sagt der Kanton nur, dass das Bundesrecht gilt, und nennt die Stelle für das Gesuch: genau das schreiben. Steht eine Angabe schon in einer Karte des Kantons (zum Beispiel die Höchstzahl geführter Hunde unter «Unterwegs»): im Feld wiederholen, mit derselben Quelle, nichts Neues daraus ableiten. Einstiege: Seite des Veterinärdiensts unter «Bewilligungen», «Tierschutz» oder «Tierhaltung», das Hundegesetz des Kantons (`python3 tools/wandel.py --text <Schlüssel> --suche Bewilligung`), Merkblätter und Gesuchsformulare des Amts. Findet sich nach zwei Suchanläufen keine amtliche Quelle des Kantons: Feld weglassen und den Kanton hier als «zurückgestellt» mit Datum und Grund vermerken. Bei zweisprachigen Kantonen kommt das Feld in beide Originalfassungen.
 
 - [ ] Basel-Landschaft: zurückgestellt am 2026-11-28. Die Seiten «Hunde», «Tierschutz» und «Mit Tieren unterwegs» des Amts für Lebensmittelsicherheit und Veterinärwesen auf baselland.ch lieferten beim Abruf einen Fehler (client_error), die Übersichtsseite «Veterinärwesen» nennt nichts zu Betreuung oder Ausbildung, das Hundegesetz (`bl_hug`) regelt nur potenziell gefährliche Hunde. Nächster Ansatz: die Seiten «Tierschutz» und «Hunde» des ALV in einer Sitzung im Browser von Joss lesen.
-- [ ] Schwyz
-- [ ] Zug
-- [ ] Schaffhausen
-- [ ] Jura
+- [ ] Zug: zurückgestellt am 2026-11-28. Auf zg.ch nennt keine Seite eine Bewilligung für Betreuung, Ausführen oder Ausbildung von Hunden (Seiten «Hunde» und «Tiermedizinische Berufe, Praxen und Betriebe», Suche nach Tierheim, Tierpension, gewerbsmässig, Art. 101 TSchV). Das Hundegesetz auf bgs.zg.ch lieferte WebFetch nur als Hülle. Nächster Ansatz: Seite «Bewilligungen für Berufsausübung» des Veterinärdiensts (lieferte client_error) und das Hundegesetz in einer Sitzung im Browser von Joss lesen.
+- [ ] Schaffhausen: zurückgestellt am 2026-11-28. Hundegesetz und Hundeverordnung (Wortlaut vom Wächter, Abruf 27.11.2026) regeln nur Rassentypen mit erhöhtem Gefährdungspotenzial, nichts zu Betreuung, Ausführen oder Ausbildung. Die Seite «Haltung und Betreuung von Hunden» des Veterinäramts lädt ihren Inhalt mit Skript, WebFetch sah nur Metadaten. Nächster Ansatz: diese Seite in einer Sitzung im Browser von Joss lesen.
 - [ ] Appenzell Ausserrhoden
 - [ ] Nidwalden
 - [ ] Glarus
-- [ ] Obwalden
+- [ ] Obwalden (Hinweis: Die Seite «Tierschutz» des Veterinärdiensts der Urkantone, `ur_vdu_tierschutz`, gilt für Uri, Schwyz, Obwalden und Nidwalden und trägt das Feld schon für Schwyz.)
 - [ ] Uri
 - [ ] Appenzell Innerrhoden
 

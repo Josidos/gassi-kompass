@@ -384,3 +384,10 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 - [x] Graubünden, deutsch und italienisch (2026-11-28)
 - [x] Basel-Stadt (2026-11-28)
 - [x] Neuenburg (2026-11-28, nur Hundeerziehende für den obligatorischen Kurs)
+
+## Archiviert am 2026-11-28
+
+### BACKLOG.md, 9.4 Thema 2: Hunde betreuen und ausbilden als Beruf
+
+- [x] Schwyz (2026-11-28)
+- [x] Jura (2026-11-28)

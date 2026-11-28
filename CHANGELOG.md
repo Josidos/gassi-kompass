@@ -2,6 +2,17 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-11-28, Lauf von 23:01 Uhr: Themenfeld «Hunde als Beruf» für Schwyz und Jura; Zug und Schaffhausen zurückgestellt
+
+- Start 23:01 Uhr (geplant 08:23 Uhr). Takt: Arbeitstag (Abschnitt 9.4 offen, zudem Samstag). Doppelter Start: kein Commit in den letzten 30 Minuten. Nichts einzusammeln, keine Kette, kein neuer Durchgang der Link-Prüfung (letzter: 27.11.2026, ausgewertet). Kein Werkzeug `add_repo`, das Repository war schon geklont.
+- Nachgeprüft: nichts. Der Wächter nennt nur `data/kantone/vs.json`, nach zwei Versuchen übersprungen (Lauf von 20:14 Uhr). Keine Datei älter als 120 Tage.
+- Neu: Feld `gewerbe` für Schwyz (deutsch) und Jura (französisch). Quellensuche über vier `quellenleser`, die beiden verwendeten Seiten danach ein zweites Mal abgerufen (Unteragent zum Abrufen); beide Abrufe stimmten überein.
+  - Schwyz: Seite «Tierschutz» des Veterinärdiensts der Urkantone (`ur_vdu_tierschutz`, gilt für UR, SZ, OW, NW): Bewilligung für gewerbsmässige Tierbetreuungsdienste für mehr als 5 Tiere und Tierheime mit mehr als 5 Pflegeplätzen, Gesuch im Voraus, Formular mit Zusatzformularen, schriftliche Bewilligung, Ausbildung nach Tierzahl (SKN, FBA, Tierpfleger), Hundeausbildende meldepflichtig bei gefährlichen Hunden. Das Hundegesetz (SRSZ 546.100) regelt nichts davon.
+  - Jura: Seite «Activités avec des animaux» des SCAV (neue Quelle `ju_scav_activites` in `data/quellen/gewerbe-5.json`): Refuge oder Pension bis 5 Plätze melden, mehr als 5 Plätze Bewilligung, Formulare. Weggelassen: Zuchtschwellen (Bundesrecht, steht auf der Karte des Bundes), Gebühr und Ausbildung (nur bei der Klauen- und Hufpflege genannt), Art. 10, 11 und 19 der Ordonnance RSJU 455.1 (nur zusammengefasst gelesen). Für Hundeschulen und Ausführdienste fand sich nichts.
+- Zurückgestellt: Zug (keine Seite des Kantons zum Thema, Hundegesetz nur als Hülle) und Schaffhausen (Gesetz und Verordnung regeln nur Rassentypen, Seite des Veterinäramts lädt mit Skript). Ausbauliste 9.4 nennt den nächsten Ansatz.
+- Übersetzungen selbst nachgeführt (4 Dateien, kein Unteragent): SZ fr/it, JU de/it.
+- Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
+
 ## 2026-11-28, Sitzung mit Joss (ab 20:30 Uhr, Opus): Abnahme der Läufe von 20:14 und 20:37 Uhr
 
 - Lauf von 20:14 Uhr (Wallis, Freiburg, Thurgau): in Ordnung, nichts geändert. Thurgau mit dem Wortlaut verglichen (Zweig `wandel`, Abruf 27.11.2026): `tg_hundeg` § 1b, § 3a, § 5 Abs. 4 und § 10 Abs. 2 (Stand 1.5.2025), `tg_hundev` § 7d (Kollektivbewilligungsausweis).
@@ -61,10 +72,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Bewusst weggelassen, weil nur als Zusammenfassung oder aus veralteten Fassungen gelesen: Gebühren (keine Seite nennt eine), Übergangsfrist für Zürcher Hundeausbildende bis 30. April 2027 und 150 Stunden Praxis, Waadt RLPolC Art. 15 (Hundeausführdienste), Art. 25 und 27 (Dauer und Gebühren der Bewilligung für Hundeerziehende, nur aus dem PDF von 2014), Aargau «eigene Hunde zählen mit». Zucht und Handel nicht aufgenommen, weil die Kantone dort das Bundesrecht wiedergeben. Hundeschulen in Bern: keine Seite des Amts gefunden.
 - Übersetzungen über den Unteragenten `uebersetzer`: ZH fr und it, BE it, VD de und it, AG fr und it. Abnahme: zwei Stellen nachgearbeitet (BE it Höflichkeitsform, VD de «Obhutsdienst»).
 - Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
-
-## 2026-11-28, Sitzung mit Joss (ab 17:40 Uhr): Abnahme «Hunde als Beruf»
-
-- Abnahme des Sonderlaufs von 16:01 Uhr (Commit 5f963d3e). Die Karte des Bundes in drei Sprachen mit den Quellen verglichen, in dieser Sitzung abgerufen: Fachinformation Tierschutz 12.4 des BLV (Stand September 2025) auf Deutsch, Seiten «Hunde» und «Cani» des BLV. Mehr als 5 Tiere pro Tag (24 Stunden), Tierheime mit mehr als 5 Plätzen, bis 5 Tiere keine Bewilligung, Gesuch vor dem Start mit dem Formular an die kantonale Tierschutzfachstelle, höchstens 10 Jahre, FBA mit mindestens 40 Stunden Kurs und 360 Stunden Praktikum, Zucht ab mehr als 20 Hunden oder mehr als drei Würfen im Jahr: alles in Ordnung. Der Wert der deutschen Karte heisst jetzt «Mehr als 5 Tiere pro Tag» statt «Ab mehr als 5 Tieren pro Tag».
-- Mangel in der Suche: Die neuen Gruppen gleichbedeutender Wörter enthielten Wörter, die auf vielen Seiten stehen («bewilligung» auf 32 Seiten, «betreuung», «refuge», «rifugio», «custodia», «autorizzazione»). «Hundepension» fand so 37 Seiten, «pensione per cani» und «allevamento» nannten zuerst die Rasselisten und die vermissten Hunde statt der neuen Themenseite. Jetzt je Sprache zwei Gruppen (Betreuung, Zucht) ohne diese Wörter. «Dog Walker», «Hunde Sitter» und «dog sitter» lösen die Gruppe auch getrennt geschrieben aus. Ergebnis: «Hundepension» 4 Seiten, «pension pour chiens» 7, «pensione per cani» 7, die Themenseite jedes Mal zuoberst.
-- Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche. Handbuch: `handbuch/generator.md`, «Gleichbedeutende Wörter».
 
