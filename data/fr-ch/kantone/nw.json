@@ -2,7 +2,7 @@
   "id": "nw",
   "kurz": "NW",
   "uebersetzt_aus": "de",
-  "original": "bd5af0973cd9",
+  "original": "7384e6285e34",
   "wald": {
     "saison": false,
     "text": "Le Hundegesetz (loi sur les chiens), la Jagdverordnung (ordonnance sur la chasse) et le Waldgesetz (loi sur les forêts) du canton ne prévoient pas de laisse obligatoire en forêt à des dates fixes. Vous ne pouvez toutefois laisser votre chien courir librement sans surveillance nulle part. Dans les 14 zones de tranquillité pour la faune du canton, la laisse est obligatoire en hiver et au printemps, selon la zone jusqu'au 30 avril, au 15 mai ou au 15 juin. Pendant cette période, vous ne pouvez entrer dans ces zones que par les chemins marqués en rouge sur les plans de l'ordonnance. Des panneaux d'information se trouvent sur place. L'amende d'ordre pour non-respect de la laisse obligatoire y est de CHF 150. Les chiens qui rôdent sans surveillance dans les zones de refuge du gibier et suivent des traces de gibier, ou qui poursuivent, traquent ou tuent du gibier, sont considérés comme braconnant et peuvent être abattus par les gardes-faune. Dans la mesure du possible, vous recevez un avertissement la première fois.",
@@ -144,6 +144,20 @@
     ],
     "quellen": [
       "nw_hundekontrolle",
+      "nw_hug",
+      "nw_huv"
+    ]
+  },
+  "gewerbe": {
+    "text": "Dans le canton de Nidwald, les services professionnels de garde d'animaux pour plus de 5 animaux et les refuges de plus de 5 places ont besoin d'une autorisation du Veterinärdienst der Urkantone (service vétérinaire des cantons primitifs). Ce service applique le droit de la protection des animaux à Uri, Schwytz, Obwald et Nidwald.",
+    "punkte": [
+      "Vous déposez la demande à l'avance auprès du Veterinärdienst. Le formulaire s'appelle «Bewilligungsgesuch für die Betreuung, Pflege, Zucht und Haltung von Heimtieren» (demande d'autorisation pour la garde, les soins, l'élevage et la détention d'animaux de compagnie), avec des formulaires complémentaires (données personnelles, taille de l'établissement, détention des animaux).",
+      "L'autorisation n'est accordée que si vous avez suivi la formation nécessaire. Le Veterinärdienst indique pour cela: de 6 à 19 animaux, une formation spécifique indépendante d'une formation professionnelle; dès 20 animaux, une formation de gardienne ou gardien d'animaux.",
+      "Selon le Veterinärdienst, les éducatrices et éducateurs canins font partie des personnes qui doivent lui annoncer les incidents impliquant des chiens dangereux.",
+      "Élevage: la loi cantonale sur les chiens (Gesetz über das Halten von Hunden) exige une autorisation pour l'élevage professionnel de chiens (art. 10). Elle est délivrée par la vétérinaire cantonale ou le vétérinaire cantonal si les prescriptions sur la protection des animaux et les épizooties sont respectées, si une prise en charge appropriée et la socialisation des chiots avec les humains et l'environnement sont garanties et si les chiots sont préparés à leur futur foyer (§ 2 et § 3 de l'ordonnance d'exécution)."
+    ],
+    "quellen": [
+      "ur_vdu_tierschutz",
       "nw_hug",
       "nw_huv"
     ]

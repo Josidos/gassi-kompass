@@ -2,6 +2,17 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-11-28, Lauf von 23:25 Uhr: Themenfeld «Hunde als Beruf» für Appenzell Ausserrhoden, Nidwalden, Obwalden; Glarus zurückgestellt
+
+- Start 23:25 Uhr (geplant 08:23 Uhr). Takt: Arbeitstag (Abschnitt 9.4 offen, zudem Samstag). Doppelter Start: Die Commits von 23:06 und 23:11 Uhr betrafen Schwyz und Jura, nicht dieselben Kantone. Der lokale Zweig `main` war veraltet, er steht jetzt auf `origin/main`. Nichts einzusammeln, keine Kette, kein neuer Durchgang der Link-Prüfung (letzter: 27.11.2026, ausgewertet).
+- Nachgeprüft: nichts. Der Wächter nennt nur `data/kantone/vs.json`, nach zwei Versuchen übersprungen. Keine Datei älter als 120 Tage.
+- Neu: Feld `gewerbe` für Appenzell Ausserrhoden, Nidwalden und Obwalden. Quellensuche über zwei `quellenleser` (AR, GL), die verwendeten Seiten danach selbst abgerufen (Unteragent zum Abrufen, nur kurze Zitate geliefert).
+  - Nidwalden und Obwalden: Seite «Tierschutz» des Veterinärdiensts der Urkantone (`ur_vdu_tierschutz`, heute abgerufen, gleicher Inhalt wie beim Lauf von 23:01 Uhr), Wortlaut wie bei Schwyz nach der Abnahme (ohne Sachkundenachweis bis 5 Tiere). Nidwalden zusätzlich: Bewilligung für gewerbsmässige Zucht nach Art. 10 Hundegesetz (`nw_hug`, Stand 1.1.2016) und § 2 und § 3 Vollzugsverordnung (`nw_huv`, Stand 1.1.2012), Wortlaut vom Wächter, Abruf 27.11.2026.
+  - Appenzell Ausserrhoden: Seite «Tierheime, Tierpensionen, Tierbetreuung» des Veterinäramts (neue Quelle `ar_vet_tierbetreuung` in `data/quellen/gewerbe-6.json`): Bewilligungspflicht für Tierheime, Tierpensionen und gewerbsmässige Tierbetreuungsdienste, Formulare. Keine Schwelle, Gebühr oder Ausbildung auf der Seite, darum weggelassen. Die Seite «Bewilligungen» des Veterinäramts lieferte einen Fehler (client_error), Hundegesetz und Verordnung (PDF auf lexwork) waren für den Unteragenten gesperrt. Das Feld `durchsicht` bleibt unverändert, der Satz auf der Seite sagt schon, dass spätere Ergänzungen nicht Teil der Durchsicht sind.
+- Zurückgestellt: Glarus (keine Quelle, die ausdrücklich für Glarus gilt). Ausbauliste 9.4 nennt den nächsten Ansatz.
+- Übersetzungen selbst nachgeführt (6 Dateien): AR, NW, OW je fr und it.
+- Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
+
 ## 2026-11-28, Sitzung mit Joss (ab 23:20 Uhr, Opus): Abnahme des Laufs von 23:01 Uhr
 
 - Schwyz: Der Veterinärdienst der Urkantone nennt für Betriebe «bis 5 Tiere einen Sachkundenachweis für die Tierart». Für Hunde widerspricht das der Fachinformation 12.4 des BLV (Stand September 2025, heute abgerufen): Bis 5 Hunde schreibt das Tierschutzrecht keine Ausbildung vor. Weggelassen (Qualitätsregel 3), die Stufen ab 6 Tieren bleiben. In drei Sprachen.
@@ -60,13 +71,5 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Neu: Feld `gewerbe` für St. Gallen, Luzern (deutsch), Genf (französisch) und Tessin (italienisch), aus Seiten der Veterinärämter und für Genf und Tessin aus LChiens Art. 18 und 42, RChiens Art. 10 und RCani Art. 9, gelesen über `quellenleser` mit wörtlichen Auszügen. Neue Quellen in `data/quellen/gewerbe-2.json`: `sg_gewerbe`, `lu_gewerbe`, `ge_pro`, `ge_chenils`, `ge_promeneur`, `ge_educateur`, `ti_uvc_professionali`. Genf: Gesetz zählt beim Ausführen «plus de 3 chiens détenus par des tiers», die Seite des SCAV zählt die eigenen Hunde mit: beides so auf der Seite genannt.
 - Bewusst weggelassen: Merkblatt Luzern (Datei von 2017, Stand 2021) und Merkblatt Tessin (Stand Juni 2017) mit den Schwellen nach Plätzen und Ausbildung; St. Galler Schwelle «mehr als fünf Plätze» (nur halb gesichert); Gebühren ausser Genf; Tessiner Kurs-Datum (die Seite nennt 1. Juni und 1. September 2026). Für Hundeschulen ausserhalb der Pflichtkurse fand sich in keinem der vier Kantone eine Regel.
 - Übersetzungen über `uebersetzer`: SG fr/it, LU fr/it, GE de/it, TI de/fr, Allschwil fr/it. Abnahme: gelesen, nichts nachgearbeitet.
-- Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
-
-## 2026-11-28, Sitzung mit Joss (ab 18:05 Uhr, Opus): Druckansicht, Karte, Abnahme der ersten Kantone «Hunde als Beruf»
-
-- Druckansicht (Commit f9bcda2, `handbuch/generator.md`, «Druckansicht»): Ein Telefon im dunklen Modus druckte helle Schrift auf weisses Papier. Jetzt Schwarz auf Weiss, ohne Einband, Bedienung, Gemeindeverzeichnis und Themenlisten, alle Zeilen offen (`assets/heute.js`), unter jedem Link auf eine Quelle die Adresse. Als PDF (A4) gemessen: `/zh/` 6 Seiten, `/be/lyss/` 6, `/thema/hundesteuer/` 15.
-- Karte der Hundezonen: «© swisstopo» auch im Kartenbild, Kartenblatt mit `role="region"` und einem Namen in drei Sprachen (Text `blatt`). Damit sind die Punkte (c) und (d) von «Bedienung, Rest» erledigt.
-- Abnahme des Laufs von 18:06 Uhr (Commits d2e99a5 und 1cfcc7b, der Lauf hat nach meinem Commit selbst neu gebaut): Felder von Zürich, Bern, Waadt und Aargau gelesen. Eine Angabe war zu weit gefasst. Zürich: «Auch wer Hunde ausbildet, braucht eine Bewilligung». Die Seite des Veterinäramts (`zh_ausbildner`) sagt: «Wer die obligatorischen Hundekurse anbieten möchte, benötigt eine Bewilligung des Veterinäramts.» Satz entsprechend eingeschränkt. Ebenso «Liste der Hundeschulen mit Bewilligung» zu «Liste der Hundeausbildnerinnen und Hundeausbildner mit Bewilligung», so heisst sie auf der Seite «Hunde» (`zh_vet`). Beide Seiten in dieser Sitzung abgerufen, Französisch und Italienisch nachgeführt.
-- Telefon: `/thema/gewerbe/` mit 4 Kantonen 2631 Pixel (4,0 Bildschirme), `/zh/` 13,8 Bildschirme, die Sprungleiste hat den Eintrag «Beruf».
 - Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
 

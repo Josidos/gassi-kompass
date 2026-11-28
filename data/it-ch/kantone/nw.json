@@ -2,7 +2,7 @@
   "id": "nw",
   "kurz": "NW",
   "uebersetzt_aus": "de",
-  "original": "bd5af0973cd9",
+  "original": "7384e6285e34",
   "wald": {
     "saison": false,
     "text": "Hundegesetz (legge sui cani), Jagdverordnung (ordinanza sulla caccia) e Waldgesetz (legge sulle foreste) del Cantone non prevedono un obbligo di guinzaglio nel bosco in date fisse. Non puoi però lasciar correre libero il tuo cane senza sorveglianza da nessuna parte. Nelle 14 zone di tranquillità per la selvaggina del Cantone vige l'obbligo di guinzaglio in inverno e in primavera, a seconda della zona fino al 30 aprile, al 15 maggio o al 15 giugno. In questo periodo puoi entrare nelle zone solo lungo i sentieri segnati in rosso nei piani dell'ordinanza. Sul posto ci sono pannelli informativi. La multa disciplinare per chi viola l'obbligo di guinzaglio è lì di CHF 150. I cani che si aggirano senza sorveglianza nelle zone di rifugio della selvaggina e ne seguono le tracce, oppure inseguono, braccano o sbranano la selvaggina, sono considerati cani che cacciano di frodo e possono essere abbattuti dai guardiacaccia. Per quanto possibile, la prima volta ricevi un ammonimento.",
@@ -144,6 +144,20 @@
     ],
     "quellen": [
       "nw_hundekontrolle",
+      "nw_hug",
+      "nw_huv"
+    ]
+  },
+  "gewerbe": {
+    "text": "Nel Cantone di Nidvaldo i servizi professionali di custodia di animali per più di 5 animali e i rifugi con più di 5 posti hanno bisogno di un'autorizzazione del Veterinärdienst der Urkantone (servizio veterinario dei Cantoni primitivi). Questo servizio applica il diritto sulla protezione degli animali a Uri, Svitto, Obvaldo e Nidvaldo.",
+    "punkte": [
+      "La domanda la presenti in anticipo al Veterinärdienst. Il modulo si chiama «Bewilligungsgesuch für die Betreuung, Pflege, Zucht und Haltung von Heimtieren» (domanda di autorizzazione per la custodia, la cura, l'allevamento e la detenzione di animali da compagnia), con moduli complementari (dati personali, dimensioni dell'azienda, detenzione degli animali).",
+      "L'autorizzazione è rilasciata solo se hai concluso la formazione necessaria. Il Veterinärdienst indica: da 6 a 19 animali una formazione specifica indipendente dalla professione, da 20 animali una formazione di guardiana o guardiano di animali.",
+      "Secondo il Veterinärdienst, le educatrici e gli educatori cinofili sono tra coloro che devono notificargli gli incidenti con cani pericolosi.",
+      "Allevamento: la legge cantonale sui cani (Gesetz über das Halten von Hunden) richiede un'autorizzazione per l'allevamento professionale di cani (art. 10). La rilascia la veterinaria cantonale o il veterinario cantonale se sono rispettate le prescrizioni sulla protezione degli animali e sulle epizoozie, se sono garantite una cura adeguata e la socializzazione dei cuccioli con le persone e l'ambiente e se i cuccioli vengono preparati alla loro futura sistemazione (§ 2 e § 3 dell'ordinanza d'esecuzione)."
+    ],
+    "quellen": [
+      "ur_vdu_tierschutz",
       "nw_hug",
       "nw_huv"
     ]

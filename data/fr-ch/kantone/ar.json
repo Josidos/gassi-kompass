@@ -2,7 +2,7 @@
   "id": "ar",
   "kurz": "AR",
   "uebersetzt_aus": "de",
-  "original": "5015dbe6ccc6",
+  "original": "296f43bdb3a4",
   "wald": {
     "saison": false,
     "text": "Le Hundegesetz (loi sur les chiens), la Hundeverordnung (ordonnance sur les chiens), le Jagdgesetz (loi sur la chasse) et la Jagdverordnung (ordonnance sur la chasse) du canton ne prévoient pas de laisse obligatoire en forêt à des dates fixes. Vous devez toutefois avoir votre chien en tout temps sous surveillance et sous contrôle effectif. Si ce n'est pas possible autrement, il doit être tenu en laisse. Dans la zone de tranquillité pour la faune «südliches Appenzeller Hinterland», dans la région Schwägalp-Hochalp (communes de Hundwil et d'Urnäsch), les chiens doivent être tenus en laisse en tout temps (Schutzverordnung de 2009, ordonnance de protection, approuvée en 2011). Les chiens qui braconnent peuvent être abattus par les organes de la police de la chasse.",
@@ -126,5 +126,14 @@
   "durchsicht": {
     "wer": "par le Veterinäramt beider Appenzell (office vétérinaire des deux Appenzell)",
     "datum": "2026-11-26"
+  },
+  "gewerbe": {
+    "text": "Dans le canton d'Appenzell Rhodes-Extérieures, les refuges, les pensions pour animaux et les services professionnels de garde d'animaux ont besoin d'une autorisation cantonale. Le service compétent est le Veterinäramt (office vétérinaire) à Herisau.",
+    "punkte": [
+      "Le formulaire s'appelle «Bewilligungsgesuch für die Betreuung, Pflege, Zucht und Haltung von Heimtieren» (demande d'autorisation pour la garde, les soins, l'élevage et la détention d'animaux de compagnie). S'y ajoutent une feuille de données personnelles et des formulaires complémentaires sur la taille de l'établissement et sur les établissements tels que refuge ou élevage. Tout se trouve sur la page du Veterinäramt."
+    ],
+    "quellen": [
+      "ar_vet_tierbetreuung"
+    ]
   }
 }

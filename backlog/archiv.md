@@ -391,3 +391,11 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 
 - [x] Schwyz (2026-11-28)
 - [x] Jura (2026-11-28)
+
+## Archiviert am 2026-11-28
+
+### BACKLOG.md, 9.4 Thema 2: Hunde betreuen und ausbilden als Beruf
+
+- [x] Appenzell Ausserrhoden (2026-11-28)
+- [x] Nidwalden (2026-11-28)
+- [x] Obwalden (2026-11-28)
