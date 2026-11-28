@@ -1,9 +1,9 @@
 # Graph Report - gassi-kompass  (2026-11-28)
 
 ## Corpus Check
-- 413 files · ~345,610 words
+- 412 files · ~343,925 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 5 file(s) not represented in the graph (top: (none) 5)
+- Unclassified: 6 file(s) not represented in the graph (top: (none) 5, .css 1)
 
 ## Summary
 - 1460 nodes · 3345 edges · 99 communities (94 shown, 5 thin omitted)
@@ -365,7 +365,7 @@ Nodes (11): Domat/Ems (Gemeinde, GR), Gemeinde Domat/Ems: Betreten der Flure [gr
 
 ### Community 56 - "Protokoll / 2026-11-28, Sitzung mit Joss (ab 19:50 Uhr, Opus): Abna..."
 Cohesion: 0.20
-Nodes (9): 2026-11-28, Lauf von 18:06 Uhr: Themenfeld «Hunde als Beruf» für Zürich, Bern, Waadt, Aargau, 2026-11-28, Lauf von 20:00 Uhr: Themenfeld «Hunde als Beruf» für St. Gallen, Genf, Luzern, Tessin, 2026-11-28, Lauf von 20:14 Uhr: Themenfeld «Hunde als Beruf» für Wallis, Freiburg, Thurgau; Basel-Landschaft zurückgestellt, 2026-11-28, Lauf von 20:37 Uhr: Themenfeld «Hunde als Beruf» für Solothurn, Graubünden, Basel-Stadt, Neuenburg, 2026-11-28, Lauf von 23:01 Uhr: Themenfeld «Hunde als Beruf» für Schwyz und Jura; Zug und Schaffhausen zurückgestellt, 2026-11-28, Sitzung mit Joss (ab 18:05 Uhr, Opus): Druckansicht, Karte, Abnahme der ersten Kantone «Hunde als Beruf», 2026-11-28, Sitzung mit Joss (ab 19:50 Uhr, Opus): Abnahme St. Gallen, Genf, Luzern, Tessin, Nachprüfung Bern, Aargau, Waadt, 2026-11-28, Sitzung mit Joss (ab 20:30 Uhr, Opus): Abnahme der Läufe von 20:14 und 20:37 Uhr (+1 more)
+Nodes (9): 2026-11-28, Lauf von 20:00 Uhr: Themenfeld «Hunde als Beruf» für St. Gallen, Genf, Luzern, Tessin, 2026-11-28, Lauf von 20:14 Uhr: Themenfeld «Hunde als Beruf» für Wallis, Freiburg, Thurgau; Basel-Landschaft zurückgestellt, 2026-11-28, Lauf von 20:37 Uhr: Themenfeld «Hunde als Beruf» für Solothurn, Graubünden, Basel-Stadt, Neuenburg, 2026-11-28, Lauf von 23:01 Uhr: Themenfeld «Hunde als Beruf» für Schwyz und Jura; Zug und Schaffhausen zurückgestellt, 2026-11-28, Sitzung mit Joss (ab 18:05 Uhr, Opus): Druckansicht, Karte, Abnahme der ersten Kantone «Hunde als Beruf», 2026-11-28, Sitzung mit Joss (ab 19:50 Uhr, Opus): Abnahme St. Gallen, Genf, Luzern, Tessin, Nachprüfung Bern, Aargau, Waadt, 2026-11-28, Sitzung mit Joss (ab 20:30 Uhr, Opus): Abnahme der Läufe von 20:14 und 20:37 Uhr, 2026-11-28, Sitzung mit Joss (ab 23:20 Uhr, Opus): Abnahme des Laufs von 23:01 Uhr (+1 more)
 
 ### Community 57 - "abruf() / abruf_erlass()"
 Cohesion: 0.29

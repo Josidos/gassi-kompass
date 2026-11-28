@@ -2,6 +2,12 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-11-28, Sitzung mit Joss (ab 23:20 Uhr, Opus): Abnahme des Laufs von 23:01 Uhr
+
+- Schwyz: Der Veterinärdienst der Urkantone nennt für Betriebe «bis 5 Tiere einen Sachkundenachweis für die Tierart». Für Hunde widerspricht das der Fachinformation 12.4 des BLV (Stand September 2025, heute abgerufen): Bis 5 Hunde schreibt das Tierschutzrecht keine Ausbildung vor. Weggelassen (Qualitätsregel 3), die Stufen ab 6 Tieren bleiben. In drei Sprachen.
+- Jura: Der erste Satz «les activités en lien avec des animaux sont soumises à autorisation» las sich, als brauche jede Tätigkeit mit Tieren eine Bewilligung. Jetzt «certaines activités», Deutsch «bestimmte Tätigkeiten», Italienisch «alcune attività». Die Meldepflicht bis 5 Plätze und die Bewilligung darüber bleiben.
+- Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
+
 ## 2026-11-28, Lauf von 23:01 Uhr: Themenfeld «Hunde als Beruf» für Schwyz und Jura; Zug und Schaffhausen zurückgestellt
 
 - Start 23:01 Uhr (geplant 08:23 Uhr). Takt: Arbeitstag (Abschnitt 9.4 offen, zudem Samstag). Doppelter Start: kein Commit in den letzten 30 Minuten. Nichts einzusammeln, keine Kette, kein neuer Durchgang der Link-Prüfung (letzter: 27.11.2026, ausgewertet). Kein Werkzeug `add_repo`, das Repository war schon geklont.
@@ -62,14 +68,5 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Karte der Hundezonen: «© swisstopo» auch im Kartenbild, Kartenblatt mit `role="region"` und einem Namen in drei Sprachen (Text `blatt`). Damit sind die Punkte (c) und (d) von «Bedienung, Rest» erledigt.
 - Abnahme des Laufs von 18:06 Uhr (Commits d2e99a5 und 1cfcc7b, der Lauf hat nach meinem Commit selbst neu gebaut): Felder von Zürich, Bern, Waadt und Aargau gelesen. Eine Angabe war zu weit gefasst. Zürich: «Auch wer Hunde ausbildet, braucht eine Bewilligung». Die Seite des Veterinäramts (`zh_ausbildner`) sagt: «Wer die obligatorischen Hundekurse anbieten möchte, benötigt eine Bewilligung des Veterinäramts.» Satz entsprechend eingeschränkt. Ebenso «Liste der Hundeschulen mit Bewilligung» zu «Liste der Hundeausbildnerinnen und Hundeausbildner mit Bewilligung», so heisst sie auf der Seite «Hunde» (`zh_vet`). Beide Seiten in dieser Sitzung abgerufen, Französisch und Italienisch nachgeführt.
 - Telefon: `/thema/gewerbe/` mit 4 Kantonen 2631 Pixel (4,0 Bildschirme), `/zh/` 13,8 Bildschirme, die Sprungleiste hat den Eintrag «Beruf».
-- Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
-
-## 2026-11-28, Lauf von 18:06 Uhr: Themenfeld «Hunde als Beruf» für Zürich, Bern, Waadt, Aargau
-
-- Start 18:06 Uhr (geplant 08:23 Uhr). Takt: Arbeitstag (Abschnitt 9.4 offen). Doppelter Start: Der Commit der letzten 30 Minuten war die Abnahme «Hunde als Beruf» (0c976d1), nicht dieses Themenfeld. Nichts einzusammeln, keine Kette, kein neuer Durchgang der Link-Prüfung (letzter: 27.11.2026, ausgewertet). Kein Werkzeug `add_repo`, das Repository war schon geklont.
-- Nachgeprüft (Änderungswächter, `--faellig`): `data/gemeinden/bl/allschwil.json` (`bl_allschwil_gebuehren`, `bl_allschwil_hunde` geändert am 27.11.2026) und `data/kantone/vs.json` (`vs_vet_erwerb`, `vs_vet_hundewesen`). Gelesen über den Unteragenten `quellenleser`. Allschwil: Beträge CHF 150 und 75, Stand 1. Januar 2024, Frist 14 Tage, Haftpflicht CHF 3 Millionen, AMICUS und die Regeln des Polizeireglements (§ 35, § 36, § 49, Anhang III) bestätigt. Die Verordnung zum Polizeireglement (`bl_allschwil_prv`) war nicht abrufbar (Freigabe-Anfrage), darum blieben die Befreiungen für Assistenz-, Sozial- und Therapiehunde und die Adresse Baslerstrasse 111 unbestätigt: nichts geändert, `geprueft` nicht gesetzt. Wallis: Die Seite «Hundewesen» ist kürzer als früher, die Angaben stehen jetzt auf den Seiten «Öffentliche Sicherheit» und «Hundebisse und Aggressionen», die die Datei schon zitiert. Kein Widerspruch, keine neue Zahl. Weil nur zwei der zehn Quellen gelesen wurden: nichts geändert, `geprueft` nicht gesetzt. Neu gesehen, nicht gelesen: Synopse zu AGTSchG, Hunde- und Steuergesetz auf vs.ch (Zeitstempel November 2025), als Lücke vorgemerkt.
-- Neu: Feld `gewerbe` für Zürich, Bern (deutsch und französisch), Waadt (französisch) und Aargau, aus Seiten der Veterinärämter, gelesen über `quellenleser` mit wörtlichen Auszügen, und aus den Erlassen vom Zweig `wandel` (Abruf 27.11.2026: `be_hug` Art. 9, `be_thv` Art. 32b, Stand 1.3.2022; `ag_huv` §§ 16 bis 18, Stand 1.3.2024; `ag_tschv` § 3, Stand 1.7.2024). Neue Quellen in `data/quellen/gewerbe-1.json`: `zh_gewerbe`, `zh_betreuung`, `zh_ausbildner`, `be_dogsitting`, `be_rudel`, `be_dogsitting_fr`, `be_rudel_fr`, `vd_protection`, `vd_form_pension`, `vd_educateurs`, `ag_bewilligung`.
-- Bewusst weggelassen, weil nur als Zusammenfassung oder aus veralteten Fassungen gelesen: Gebühren (keine Seite nennt eine), Übergangsfrist für Zürcher Hundeausbildende bis 30. April 2027 und 150 Stunden Praxis, Waadt RLPolC Art. 15 (Hundeausführdienste), Art. 25 und 27 (Dauer und Gebühren der Bewilligung für Hundeerziehende, nur aus dem PDF von 2014), Aargau «eigene Hunde zählen mit». Zucht und Handel nicht aufgenommen, weil die Kantone dort das Bundesrecht wiedergeben. Hundeschulen in Bern: keine Seite des Amts gefunden.
-- Übersetzungen über den Unteragenten `uebersetzer`: ZH fr und it, BE it, VD de und it, AG fr und it. Abnahme: zwei Stellen nachgearbeitet (BE it Höflichkeitsform, VD de «Obhutsdienst»).
 - Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
 
