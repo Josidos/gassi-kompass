@@ -1,0 +1,47 @@
+{
+  "id": "alpnach",
+  "kanton": "ow",
+  "bfs": 1401,
+  "uebersetzt_aus": "de",
+  "original": "0c9288151862",
+  "name": "Commune d'Alpnach",
+  "ort": "Alpnach",
+  "in_ort": "à Alpnach",
+  "einleitung": "À Alpnach s'applique le Reglement über das Halten von Hunden und die Hundesteuer (règlement sur la détention de chiens et l'impôt sur les chiens) du 16 avril 1984. Pour l'impôt sur les chiens et l'annonce, la Finanzverwaltung (administration des finances) de la commune est compétente.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 50 pour le premier chien",
+      "text": "L'impôt sur les chiens s'élève à CHF 50 pour le premier chien et à CHF 70 pour chaque chien supplémentaire. Dans une exploitation agricole, le premier chien est gratuit; pour le deuxième, vous payez CHF 50. Si vous acquérez le chien après le 30 juin ou s'il n'atteint l'âge de six mois qu'à ce moment-là, vous payez la moitié. Après le 1er novembre, vous ne payez rien la même année. Pour les chiens munis d'une carte de service en engagement actif, vous ne payez rien.",
+      "quellen": [
+        "ow_alpnach_steuer",
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "chiens en chaleur, mordeurs et malades toujours",
+      "text": "Vous tenez toujours en laisse les chiens en chaleur, mordeurs et malades, les chiens mordeurs en plus avec une muselière. Dans la zone de tranquillité pour la faune de Schlierengrat, la laisse est obligatoire du 1er décembre au 15 juillet, dans les zones naturelles protégées toute l'année.",
+      "quellen": [
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "entre autres cimetières, établissements de bains, places de jeux",
+      "text": "Entre autres dans les cimetières, dans les établissements de bains et sur les places de jeux pour enfants, vous ne pouvez ni emmener votre chien ni le laisser courir. Il existe des exceptions pour les manifestations de sport canin.",
+      "quellen": [
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 10 jours auprès de la commune",
+      "text": "Vous annoncez un nouveau chien à la commune dans les 10 jours suivant l'acquisition ou l'arrivée. La Finanzverwaltung est compétente. Votre chien a besoin d'une puce électronique et est enregistré dans la banque de données AMICUS et auprès de l'administration communale. Vous annoncez les changements tels que changement de propriétaire, changement d'adresse ou décès du chien à AMICUS et à la commune.",
+      "quellen": [
+        "ow_alpnach_blettli",
+        "ow_alpnach_steuer"
+      ]
+    }
+  ]
+}

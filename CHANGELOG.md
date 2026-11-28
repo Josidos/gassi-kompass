@@ -2,13 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
-## 2026-11-29, Sitzung mit Joss (00:21 bis 00:39 Uhr, Opus): zweite Runde Gemeinden
+## 2026-11-29, Sitzung mit Joss (00:21 bis 00:39 Uhr, Opus): zweite und dritte Runde Gemeinden
 
 - Über Unteragenten auf Opus, abgenommen, Übersetzungen vom `uebersetzer`:
   - Schattdorf (UR): Hundehalteverordnung 30.31 (Stand 2007): Taxe CHF 40, für gewerbsmässige Zucht oder Haltung CHF 100, Meldung, Leine für läufige, bissige und kranke Hunde, im Wald nur Aufsicht (darum kein Hinweis im Wald-Kasten), Kot, Bussen bis CHF 1000. Seite «Hundekontrolle» für Schalter und Frist.
   - Milvignes (NE), französisches Original: Règlement général de police vom 10. September 2020 (Leine an den Seeufern von Auvernier und Colombier, im Hafen, auf Planeyse, bei Schulen und in den Reben, Verbote am Strand von Colombier und auf Spielplätzen, Ostufer von Auvernier vom 1. Mai bis 30. September), Taxe CHF 120 (Reglement von 2015), Anmeldung in Colombier. Offen: Höchstbetrag der Bussen, im Scan nicht lesbar.
   - Zurückgestellt: Val-de-Travers (nur zwei Angaben, Polizeireglement nicht freigegeben), Tramelan (Seiten der Gemeinde für das Abrufwerkzeug nicht lesbar), Beringen (nur Steuer und Anmeldung, das Polizeireglement wiederholt Kantonsrecht). Hinweise in `backlog/gemeinden.md`.
-- Test: In Ordnung: 412 Seiten in 2 Breiten und die Suche.
+- Dritte Runde (00:28 bis 00:39 Uhr), Unteragenten auf Opus: Alpnach (OW) neu (Steuer CHF 50 und CHF 70, Leine in der Wildruhezone Schlierengrat vom 1. Dezember bis 15. Juli und in Naturschutzzonen, Verbote, Anmeldung innert 10 Tagen; Quellen: Seite der Finanzverwaltung und Alpnacher Blettli 04/2025). Zurückgestellt: Bürglen und Erstfeld (Verordnungen für das Abrufwerkzeug nicht freigegeben). Hinweise in `backlog/gemeinden.md`.
+- Test: In Ordnung: 415 Seiten in 2 Breiten und die Suche.
 
 ## 2026-11-29, Sitzung mit Joss (28. November 23:40 Uhr bis 00:39 Uhr, Opus): Quellen im Browser von Joss, zwölf neue Gemeinden
 

@@ -431,3 +431,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 
 - [x] Milvignes (NE), französisch: angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Règlement général de police vom 10. September 2020 (gescanntes PDF, Art. 123, 126, 131, 132), Règlement d'exécution über Taxen von 2015, Seite «Arrivées, départs, identité». Offen: Höchstbetrag der Bussen (Art. 139, im Scan nicht lesbar) und Art. 131 und 132 im Browser gegenlesen, Friedhofsreglement 2020.
 - [x] Schattdorf (UR): angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Hundehalteverordnung 30.31 (vom 29. November 1993, revidiert 30. April 2007) und Seite «Hundekontrolle». Keine Leinenpflicht im Wald, nur Aufsicht. Offen: Hundeverbote an bestimmten Orten (nur einmal gesucht).
+
+## Archiviert am 2026-11-29
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Alpnach (OW): angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Seite «Hundesteuer / Hunderegistrierung» der Finanzverwaltung und Alpnacher Blettli 04/2025 (Beitrag des Gemeinderats zum Halten von Hunden). Offen: Reglement über das Halten von Hunden und die Hundesteuer vom 16. April 1984 im Wortlaut.

@@ -1,0 +1,47 @@
+{
+  "id": "alpnach",
+  "kanton": "ow",
+  "bfs": 1401,
+  "uebersetzt_aus": "de",
+  "original": "0c9288151862",
+  "name": "Comune di Alpnach",
+  "ort": "Alpnach",
+  "in_ort": "ad Alpnach",
+  "einleitung": "Ad Alpnach vale il Reglement über das Halten von Hunden und die Hundesteuer (regolamento sulla detenzione di cani e sull'imposta sui cani) del 16 aprile 1984. Per l'imposta sui cani e la notifica è competente la Finanzverwaltung (amministrazione finanziaria) del Comune.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 50 per il primo cane",
+      "text": "L'imposta sui cani ammonta a CHF 50 per il primo cane e a CHF 70 per ogni cane successivo. In un'azienda agricola il primo cane è gratuito, per il secondo paghi CHF 50. Se acquisti il cane dopo il 30 giugno o se compie sei mesi solo allora, paghi la metà. Dopo il 1° novembre non paghi nulla nello stesso anno. Per i cani con tessera di servizio in servizio attivo non paghi nulla.",
+      "quellen": [
+        "ow_alpnach_steuer",
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "cani in calore, mordaci e malati sempre",
+      "text": "I cani in calore, mordaci e malati li tieni sempre al guinzaglio, quelli mordaci anche con la museruola. Nella zona di tranquillità per la selvaggina Schlierengrat l'obbligo di guinzaglio vale dal 1° dicembre al 15 luglio, nelle zone naturali protette tutto l'anno.",
+      "quellen": [
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "tra l'altro cimiteri, stabilimenti balneari, parchi giochi",
+      "text": "Tra l'altro nei cimiteri, negli stabilimenti balneari e nei parchi giochi per bambini non puoi portare con te il tuo cane né lasciarlo correre. Per le manifestazioni di sport cinofili ci sono eccezioni.",
+      "quellen": [
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 10 giorni al Comune",
+      "text": "Un nuovo cane lo annunci al Comune entro 10 giorni dall'acquisto o dal trasferimento. È competente la Finanzverwaltung. Il tuo cane ha bisogno di un microchip e viene registrato nella banca dati AMICUS e presso l'amministrazione comunale. Cambiamenti come cambio di proprietario, cambio di indirizzo o morte del cane li annunci ad AMICUS e al Comune.",
+      "quellen": [
+        "ow_alpnach_blettli",
+        "ow_alpnach_steuer"
+      ]
+    }
+  ]
+}

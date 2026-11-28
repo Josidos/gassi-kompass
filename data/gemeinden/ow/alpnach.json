@@ -1,0 +1,46 @@
+{
+  "id": "alpnach",
+  "kanton": "ow",
+  "bfs": 1401,
+  "name": "Gemeinde Alpnach",
+  "ort": "Alpnach",
+  "in_ort": "in Alpnach",
+  "geprueft": "2026-11-29",
+  "einleitung": "In Alpnach gilt das Reglement über das Halten von Hunden und die Hundesteuer vom 16. April 1984. Für Hundesteuer und Anmeldung ist die Finanzverwaltung der Gemeinde zuständig.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 für den ersten Hund",
+      "text": "Die Hundesteuer beträgt CHF 50 für den ersten Hund und CHF 70 für jeden weiteren. Auf einem Landwirtschaftsbetrieb ist der erste Hund gratis, für den zweiten zahlst du CHF 50. Schaffst du den Hund nach dem 30. Juni an oder wird er erst dann sechs Monate alt, zahlst du die Hälfte. Nach dem 1. November zahlst du im selben Jahr nichts. Für Hunde mit Dienstleistungsausweis im aktiven Einsatz zahlst du nichts.",
+      "quellen": [
+        "ow_alpnach_steuer",
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "läufige, bissige und kranke Hunde immer",
+      "text": "Läufige, bissige und kranke Hunde führst du immer an der Leine, bissige zusätzlich mit Maulkorb. In der Wildruhezone Schlierengrat gilt vom 1. Dezember bis 15. Juli Leinenpflicht, in den Naturschutzzonen das ganze Jahr.",
+      "quellen": [
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "unter anderem Friedhöfe, Badeanstalten, Spielplätze",
+      "text": "Unter anderem auf Friedhöfen, in Badeanstalten und auf Kinderspielplätzen darfst du deinen Hund nicht mitführen oder laufen lassen. Für hundesportliche Anlässe gibt es Ausnahmen.",
+      "quellen": [
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen bei der Gemeinde",
+      "text": "Einen neuen Hund meldest du innert 10 Tagen nach dem Erwerb oder dem Zuzug bei der Gemeinde an. Zuständig ist die Finanzverwaltung. Dein Hund braucht einen Mikrochip und wird in der Datenbank AMICUS und bei der Gemeindeverwaltung registriert. Änderungen wie Besitzerwechsel, Adresswechsel oder den Tod des Hundes meldest du AMICUS und der Gemeinde.",
+      "quellen": [
+        "ow_alpnach_blettli",
+        "ow_alpnach_steuer"
+      ]
+    }
+  ]
+}
