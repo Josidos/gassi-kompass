@@ -1,0 +1,56 @@
+{
+  "id": "staefa",
+  "kanton": "zh",
+  "bfs": 158,
+  "uebersetzt_aus": "de",
+  "original": "2cc6cfe6343d",
+  "name": "Stäfa",
+  "ort": "Stäfa",
+  "in_ort": "à Stäfa",
+  "hinweis_heute": "Dans les réserves naturelles de Stäfa, vous ne pouvez pas laisser votre chien courir librement, l'ordonnance de la commune ne mentionne aucune saison pour cela.",
+  "einleitung": "Pour les chiens, la Polizeiverordnung (règlement de police) de Stäfa renvoie au Hundegesetz (loi sur les chiens) cantonal. Les règles propres à la commune concernent surtout les réserves naturelles et les installations au bord du lac.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "réserves naturelles de la commune",
+      "text": "Dans les réserves naturelles de la commune, il est interdit de laisser courir les chiens, la laisse est obligatoire. Cela vaut dans la zone de protection de la nature (zone I) et dans la zone de protection périphérique (zone II) des objets protégés, par exemple dans les Lebensraumverbunde (réseaux d'habitats) Unterer Lattenberg, Vorderer Risirain, Torlen et Brünishausen, dans les Riede (marais) Fischzuchtanstalt, Wannenmösli, Lächler West, Lächler Nord, Heidenmösli et Fangen et au Stauteich Matt (étang de retenue). Le plan d'ensemble et les plans de détail de l'ordonnance montrent où se trouvent les zones. État de l'ordonnance: décembre 2017.",
+      "quellen": [
+        "zh_staefa_naturschutz"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "installations au bord du lac, du 15 mai au 15 septembre",
+      "text": "Pendant la saison des bains, du 15 mai au 15 septembre, l'accès des chiens aux installations publiques au bord du lac est interdit. En dehors de la saison des bains, vous pouvez entrer dans les installations avec votre chien. Le Gemeinderat (exécutif communal) l'a décidé, selon une communication de la commune du 10 mars 2026, et la signalisation a été adaptée. Les bains publics restent interdits aux chiens même en dehors de la saison des bains.",
+      "quellen": [
+        "zh_staefa_seeanlagen"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120, contribution cantonale CHF 30",
+      "text": "Sur sa page consacrée au contrôle des chiens, la commune indique un émolument pour chien de CHF 120 et une contribution cantonale de CHF 30.",
+      "quellen": [
+        "zh_staefa_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "police, Goethestrasse 16, CHF 20",
+      "text": "À Stäfa, le contrôle des chiens est assuré par la division Polizei (police), Goethestrasse 16. Vous y annoncez votre chien, la commune renvoie pour cela à un formulaire d'annonce Hundehaltung (détention de chien). L'annonce coûte CHF 20, une annonce tardive CHF 40. La commune exige une preuve de l'assurance responsabilité civile valable.",
+      "quellen": [
+        "zh_staefa_hundekontrolle",
+        "zh_staefa_polizei"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 pour détention inappropriée d'animaux",
+      "text": "La Polizeiverordnung exige de tenir les animaux de manière à ne gêner personne et à ne mettre en danger ni endommager des personnes, des animaux, l'environnement ou des biens. Pour une détention inappropriée d'animaux, la liste des amendes de la commune prévoit une amende d'ordre de CHF 100. Dans les cas bénins, un avertissement peut être donné à la place d'une amende. État de la liste des amendes: novembre 2022, de la Polizeiverordnung: août 2023.",
+      "quellen": [
+        "zh_staefa_polizeiverordnung",
+        "zh_staefa_ordnungsbussen"
+      ]
+    }
+  ]
+}

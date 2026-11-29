@@ -1,0 +1,53 @@
+{
+  "id": "boudry",
+  "kanton": "ne",
+  "bfs": 6404,
+  "name": "Boudry",
+  "ort": "Boudry",
+  "in_ort": "à Boudry",
+  "geprueft": "2026-11-29",
+  "einleitung": "Les règles locales sur les chiens figurent dans le règlement général de police du 21 mai 1987, sanctionné par le Conseil d'État le 8 juillet 1987. Son chapitre sur les chiens a été modifié en 1998 et en 2002.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "La Commune facture une taxe annuelle de CHF 100 par chien, sur la base d'un arrêté du Conseil général du 21 janvier 2005 et de la loi cantonale sur les chiens. La taxe est réduite de moitié si votre chien meurt au cours du premier semestre.",
+      "quellen": [
+        "ne_boudry_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration communale, route des Addoz 68",
+      "text": "Si vous acquérez un chien pour la première fois, vous vous inscrivez à l'administration communale, Service à la population, route des Addoz 68, avec le carnet de vaccination de l'animal. Vous recevez ensuite votre numéro d'identification (ID) par courrier. Vous pouvez alors faire enregistrer votre chien chez le vétérinaire de votre choix. Si vous avez déjà un ou plusieurs chiens, vous inscrivez aussi chaque nouveau chien à la Commune, pour le calcul de la taxe. Si vous donnez votre chien à un refuge ou à une nouvelle famille, vous communiquez à la Commune les noms et adresses exacts des nouveaux propriétaires, même à l'étranger. Sinon, vous restez officiellement propriétaire du chien et redevable de la taxe annuelle. C'est l'ancien propriétaire qui transfère le chien sur le compte AMICUS du nouveau propriétaire.",
+      "quellen": [
+        "ne_boudry_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "chiens hargneux et chiennes en chaleur",
+      "text": "Le règlement de police exige que les chiens hargneux soient tenus en laisse et munis d'une muselière. Pendant leurs chaleurs, les chiennes doivent être enfermées ou tenues en laisse. Version du règlement de police: 1987, chapitre sur les chiens modifié en 1998 et en 2002.",
+      "quellen": [
+        "ne_boudry_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière, parcelles agricoles et viticoles",
+      "text": "Le règlement de police de 1987 interdit d'introduire des chiens dans le cimetière. La Commune rappelle que les parcelles agricoles et viticoles sont des propriétés privées. Leur accès est interdit à toute personne non autorisée, et il est interdit d'y laisser entrer les chiens. En dehors de la période de mise à ban des vignes, seuls les chemins cadastrés au domaine public sont libres d'accès.",
+      "quellen": [
+        "ne_boudry_police",
+        "ne_boudry_vignes"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 10 000",
+      "text": "Une infraction au règlement de police est passible d'une amende allant jusqu'à CHF 10 000. Les dispositions plus sévères du droit cantonal et fédéral sont réservées. Version de cet article: 2007.",
+      "quellen": [
+        "ne_boudry_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ecublens",
+  "kanton": "vd",
+  "bfs": 5635,
+  "uebersetzt_aus": "fr",
+  "original": "8c70fad20a9d",
+  "name": "Ecublens",
+  "ort": "Ecublens",
+  "in_ort": "in Ecublens",
+  "hinweis_heute": "In Ecublens gilt in Strassen und auf Plätzen für Fussgänger Leinenpflicht, auch für einen gut erzogenen Hund.",
+  "einleitung": "In Ecublens stehen die polizeilichen Regeln zu Hunden im Polizeireglement der Association de communes «Sécurité dans l'Ouest lausannois» (Gemeindeverband «Sicherheit im Westen von Lausanne»), das 2011 genehmigt wurde. Die Ordnungsbussen, zum Beispiel für nicht aufgenommenen Kot, stehen im Polizeireglement der Gemeinde, das 2018 geändert wurde.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund, zusätzlich zur kantonalen Steuer",
+      "text": "Die Gemeinde erhebt pro Hund und Jahr eine Steuer von CHF 100, zusätzlich zur kantonalen Steuer. Diesen Betrag legt der arrêté d'imposition (Steuerbeschluss) für die Jahre 2023 bis 2027 fest, den der Conseil communal (Gemeindeparlament) am 30. September 2022 beschlossen hat.",
+      "quellen": [
+        "vd_ecublens_arrete",
+        "vd_ecublens_gestion"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 15 Tagen, beim Service des habitants",
+      "text": "Einen Hund, den du im Lauf des Jahres erwirbst oder erhältst oder der sich mehr als drei Monate in der Gemeinde aufhält, meldest du innert 15 Tagen an. Du kannst ihn online am virtuellen Schalter der Gemeinde anmelden oder am Schalter des Service des habitants (Einwohnerdienst), place du Motty 4, mit dem Impfausweis. Einen Hund, der schon gemeldet ist, musst du nicht zu Beginn jedes Jahres neu anmelden. Einen Hund, der im Lauf des Jahres verschwindet, verkauft oder abgegeben wird, meldest du ebenfalls.",
+      "quellen": [
+        "vd_ecublens_chiens",
+        "vd_ecublens_habitants"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen und Plätze für Fussgänger",
+      "text": "Auf öffentlichem Grund und an öffentlich zugänglichen Orten musst du deinen Hund an der Leine führen, ausser er ist so gut erzogen, dass er andere nicht belästigt, bei dir bleibt und auf deinen Ruf kommt. In Strassen und auf Plätzen für Fussgänger gilt die Leinenpflicht für alle Hunde. Du darfst deinen Hund nicht streunen lassen. Die Municipalité (Gemeindeexekutive) bestimmt die Orte und Räume, die für Hunde verboten sind, und jene, wo sie an der Leine zu führen sind. Die Police intercommunale (interkommunale Polizei) kann Hunden den Zutritt zu öffentlichen Veranstaltungen verbieten, wenn ihre Anwesenheit die Ordnung stören kann. Fassung des Reglements: 2011.",
+      "quellen": [
+        "vd_ecublens_intercommunal"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 70 bis CHF 150",
+      "text": "Wenn du den Kot deines Hundes auf öffentlichem Grund oder in dessen Umgebung nicht aufnimmst, kostet das eine Ordnungsbusse von CHF 150. Diese Busse gilt nicht in Waldzonen. Auf einem Friedhof oder in einem Kolumbarium kostet es CHF 70, wenn du deinen Hund nicht an der kurzen Leine führst. Fassung des Reglements: 2018.",
+      "quellen": [
+        "vd_ecublens_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "gland",
+  "kanton": "vd",
+  "bfs": 5721,
+  "uebersetzt_aus": "fr",
+  "original": "a5d8caa1c2a9",
+  "name": "Gland",
+  "ort": "Gland",
+  "in_ort": "in Gland",
+  "einleitung": "Die Regeln zu Leine und zu Orten, die für Hunde verboten sind, stehen im Polizeireglement der Gemeinde Gland, das am 24. Juni 2010 geändert wurde. Die Gemeinde hat auch einen Hundepark am chemin du Montoly 5, wo dein Hund frei laufen darf.",
+  "karten": [
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 15 Tagen, beim Contrôle des habitants",
+      "text": "Du meldest deinen Hund über den virtuellen Schalter der Gemeinde beim Contrôle des habitants (Einwohnerkontrolle) an. Das Amt befindet sich an der Grand'Rue 38. Einen Hund, den du im Lauf des Jahres erwirbst, meldest du innert fünfzehn Tagen an. Den Tod deines Hundes und jede Änderung der Angaben im Formular meldest du so rasch wie möglich. Auch Unternehmen, Vereine und Personen, die nicht in Gland wohnen, können das Anmeldeformular benutzen.",
+      "quellen": [
+        "vd_gland_animaux",
+        "vd_gland_recensement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentlicher Grund und öffentliche Orte, ausser bei gut erzogenem Hund",
+      "text": "Auf öffentlichem Grund oder an einem öffentlich zugänglichen Ort führst du deinen Hund an der Leine. Du darfst ihn ohne Leine laufen lassen, wenn er genügend erzogen ist, um andere nicht zu belästigen, in deiner Nähe zu bleiben und auf deinen Ruf zu hören. Die Municipalité (Gemeindeexekutive) kann Orte bezeichnen, wo Hunde frei laufen dürfen. Sie kann dir auch alle zweckmässigen Massnahmen vorschreiben, damit dein Hund ungefährlich ist. Fassung des Reglements: 2010.",
+      "quellen": [
+        "vd_gland_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Kulturen, auch an der Leine",
+      "text": "Auch an der Leine hat dein Hund keinen Zutritt zu den Kulturen. Die Municipalité bestimmt die übrigen Orte und Veranstaltungen, die für Hunde verboten sind. Du triffst alle zweckmässigen Massnahmen, damit dein Hund den öffentlichen Grund, die Parks und Spazierwege, die Quais, die Märkte und die Sportplätze nicht verschmutzt. Wenn du seinen Kot an diesen Orten sofort aufnimmst, bist du nicht strafbar. Fassung des Reglements: 2010.",
+      "quellen": [
+        "vd_gland_police"
+      ]
+    },
+    {
+      "titel": "Freilaufzonen",
+      "wert": "Hundepark, chemin du Montoly 5",
+      "text": "Die Gemeinde hat in Montoly einen Hundepark am chemin du Montoly 5. Dort darf dein Hund unter deiner Aufsicht frei laufen. Du bist voll verantwortlich für sein Verhalten. Eine Beschilderung am Eingang erinnert an die Verhaltensregeln und an die Verantwortung der Hundehaltenden.",
+      "quellen": [
+        "vd_gland_parc",
+        "vd_gland_forets"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "morges",
+  "kanton": "vd",
+  "bfs": 5642,
+  "uebersetzt_aus": "fr",
+  "original": "b125e4adbee3",
+  "name": "Morges",
+  "ort": "Morges",
+  "in_ort": "in Morges",
+  "hinweis_heute": "In Morges gilt im Parc de l'Indépendance dauernd Leinenpflicht, und Kulturen und Reben sind für Hunde vom 1. April bis 31. Oktober verboten, auch an der Leine.",
+  "einleitung": "Morges erhebt zusätzlich zur kantonalen Steuer eine eigene Hundesteuer. Das Polizeireglement der Gemeinde, das der Conseil communal (Gemeindeparlament) am 6. April 1983 beschlossen hat, regelt die Leine und verbietet Hunde in Kulturen und Reben vom 1. April bis 31. Oktober.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 80 pro Hund und Jahr, dazu CHF 100 an den Kanton",
+      "text": "Die Gemeinde erhebt eine Steuer von CHF 80 pro Hund und Jahr. Sie kommt zur kantonalen Steuer von CHF 100 hinzu. Du erhältst zwei getrennte Rechnungen. Der Betrag ist unabhängig von der Grösse des Hundes derselbe.",
+      "quellen": [
+        "vd_morges_chiens",
+        "vd_morges_reponse"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "telefonisch, am Schalter oder online, ohne Kosten",
+      "text": "In Morges meldest du deinen Hund telefonisch, am Schalter oder mit dem Online-Formular an. Die Anmeldung kostet nichts. Der Hund muss auf den Namen einer volljährigen Person eingetragen sein. Du wendest dich an die Direction Finances, économie, manifestations et systèmes numériques (Direktion Finanzen, Wirtschaft, Veranstaltungen und digitale Systeme), place de l'Hôtel-de-Ville 1, Postfach 272, 1110 Morges 1. Die Stadt gibt keine Marke ab. Wenn dein Hund stirbt, meldest du ihn beim Service des finances (Finanzdienst) mit einem Todesnachweis ab.",
+      "quellen": [
+        "vd_morges_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Orte, im Parc de l'Indépendance dauernd",
+      "text": "Auf öffentlichem Grund und an öffentlich zugänglichen Orten musst du deinen Hund an der Leine führen, ausser er ist genügend erzogen, um andere nicht zu belästigen, bei dir zu bleiben und auf deinen Ruf zu hören. Im Parc de l'Indépendance gilt die Leinenpflicht dauernd. Bei einzelnen Veranstaltungen, besonders im Parc des Sports, kann die Leine verlangt werden. Fassung des Reglements: 1983.",
+      "quellen": [
+        "vd_morges_police",
+        "vd_morges_reponse"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Kulturen und Reben vom 1. April bis 31. Oktober",
+      "text": "Vom 1. April bis 31. Oktober hat dein Hund keinen Zutritt zu den Kulturen im Allgemeinen und zu den Reben im Besonderen, auch an der Leine. Die Municipalité (Gemeindeexekutive) kann Hunde auch dort verbieten, wo öffentliche Veranstaltungen stattfinden, wenn ihre Anwesenheit die Ordnung der Veranstaltung beeinträchtigen kann. Fassung des Reglements: 1983.",
+      "quellen": [
+        "vd_morges_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 150 für nicht aufgenommenen Kot",
+      "text": "Wenn du den Kot deines Hundes auf öffentlichem Grund oder in dessen Umgebung nicht aufnimmst, beträgt die Ordnungsbusse CHF 150. Laut Polizeireglement bist du nicht strafbar, wenn du die Verschmutzungen deines Hundes sofort aufnimmst. Fassung des Reglements: 1983. Fassung der Bussenliste: 2018.",
+      "quellen": [
+        "vd_morges_amendes",
+        "vd_morges_reglements",
+        "vd_morges_police"
+      ]
+    }
+  ]
+}

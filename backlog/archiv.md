@@ -455,3 +455,10 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
 
 - [x] Am 2026-11-29 aus diesen Recherchen angelegt: Chêne-Bougeries, Thônex, Versoix, Veyrier, Bernex, Le Grand-Saconnex (GE), Wallisellen, Richterswil, Meilen (ZH), Pully (VD).
+
+## Archiviert am 2026-11-29
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Ebenfalls am 2026-11-29 angelegt: Plan-les-Ouates (GE), Gland, Morges, Ecublens (VD), Stäfa (ZH), Boudry (NE).
+- [x] Le Locle (NE) am 2026-11-29 angelegt.

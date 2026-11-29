@@ -2,6 +2,18 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-11-29, Sitzung mit Joss (01:10 bis 01:30 Uhr, Opus): Gemeinden aus Recherchen anderer KI, dritte Runde
+
+- Neu, über Unteragenten auf Opus, abgenommen, Übersetzungen vom `uebersetzer`:
+  - Morges (VD), französisches Original: Règlement de police (1983, Art. 30 und 31): Leine an öffentlichen Orten ausser für genügend erzogene Hunde, dauernd im Parc de l'Indépendance (Antwort der Gemeinde vom 2. März 2026), Verbot in Kulturen und Reben vom 1. April bis 31. Oktober auch an der Leine; Steuer CHF 80 plus CHF 100 Kanton; Busse CHF 150 für Kot (Bussenliste seit 1. Januar 2019). Weggelassen: CHF 70 für die kurze Leine auf Dämmen und Stegen (nur im Entwurf der Bussenliste).
+  - Gland (VD), französisches Original: Leine und Verbot in den Kulturen nach dem Règlement communal de police (Fassung 2010), Hundepark am chemin du Montoly 5, Anmeldung innert 15 Tagen beim Contrôle des habitants. In der Abnahme gestrichen: Termine der Hundezählung 2026. Offen: Die Gemeinde verlinkt das Reglement nur als Scan, siehe `backlog/gemeinden.md`.
+  - Ecublens (VD), französisches Original: Leine nach dem Reglement der Association «Sécurité dans l'Ouest lausannois» (2011), Bussen nach dem eigenen Polizeireglement (Fassung 2018: CHF 150 für Kot, CHF 70 ohne kurze Leine auf dem Friedhof), Steuer CHF 100 (Arrêté 2023 bis 2027), Anmeldung innert 15 Tagen beim Service des habitants. Weggelassen: der Satz der Gemeindeseite zur Leine in Promenaden und Parks, weil er dem 2011 aufgehobenen Art. 36 entspricht.
+  - Plan-les-Ouates (GE), französisches Original: centimes additionnels (50 in 2024 und 2025), Leine im Nant-Malet, Marke vom 1. Januar bis 31. März bei der Gemeindepolizei.
+  - Stäfa (ZH): Leinenzwang in den Naturschutzzonen (Verordnung Stand 2017), Hundeverbot an den Anlagen am See vom 15. Mai bis 15. September und in den Badeanstalten das ganze Jahr (Mitteilung vom 10. März 2026), Hundegebühr CHF 120 und Kantonsbeitrag CHF 30, Anmeldung bei der Abteilung Polizei (CHF 20, verspätet CHF 40), Busse CHF 100 für unsachgemässe Tierhaltung.
+  - Boudry (NE), französisches Original: Taxe CHF 100, Anmeldung bei der Verwaltung, Leine für bissige Hunde und läufige Hündinnen, Verbot auf dem Friedhof und auf Landwirtschafts- und Rebparzellen, Bussen bis CHF 10 000 (Règlement de police 1987, Hundekapitel geändert 1998 und 2002).
+  - Le Locle (NE), französisches Original: Taxe CHF 120 einschliesslich Anteil des Staates (Arrêté 2021), Leine auf der voie publique, in Promenaden und Parks, Bussen bis CHF 10 000 nach dem Règlement de police et des taxis vom 30. Mai 2024, wiedergegeben im Rapport de gestion 2024 (das PDF des Reglements sperrt die Gemeinde für das Abrufwerkzeug). In der Abnahme gestrichen: die Leine im Wald, die schon beim Kanton steht.
+- Zurückgestellt: La Grande Béroche (NE), Steuer der Gemeindeseite (CHF 90) und Erlass (laut Recherche CHF 120) nicht abgeglichen, die Arrêtés zum Zugang der Hunde nicht lesbar. Val-de-Travers (NE), die Leine stützte sich nur auf eine Interpellation im Protokoll des Conseil général.
+
 ## 2026-11-29, Sitzung mit Joss (01:00 bis 01:20 Uhr, Opus): Gemeinden aus Recherchen anderer KI, zweite Runde
 
 - Neu, über Unteragenten auf Opus (je eine Gemeinde nach einem gemeinsamen Auftrag), abgenommen, Übersetzungen vom `uebersetzer`:
@@ -89,14 +101,5 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
   - Jura: Seite «Activités avec des animaux» des SCAV (neue Quelle `ju_scav_activites` in `data/quellen/gewerbe-5.json`): Refuge oder Pension bis 5 Plätze melden, mehr als 5 Plätze Bewilligung, Formulare. Weggelassen: Zuchtschwellen (Bundesrecht, steht auf der Karte des Bundes), Gebühr und Ausbildung (nur bei der Klauen- und Hufpflege genannt), Art. 10, 11 und 19 der Ordonnance RSJU 455.1 (nur zusammengefasst gelesen). Für Hundeschulen und Ausführdienste fand sich nichts.
 - Zurückgestellt: Zug (keine Seite des Kantons zum Thema, Hundegesetz nur als Hülle) und Schaffhausen (Gesetz und Verordnung regeln nur Rassentypen, Seite des Veterinäramts lädt mit Skript). Ausbauliste 9.4 nennt den nächsten Ansatz.
 - Übersetzungen selbst nachgeführt (4 Dateien, kein Unteragent): SZ fr/it, JU de/it.
-- Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
-
-## 2026-11-28, Sitzung mit Joss (ab 20:30 Uhr, Opus): Abnahme der Läufe von 20:14 und 20:37 Uhr
-
-- Lauf von 20:14 Uhr (Wallis, Freiburg, Thurgau): in Ordnung, nichts geändert. Thurgau mit dem Wortlaut verglichen (Zweig `wandel`, Abruf 27.11.2026): `tg_hundeg` § 1b, § 3a, § 5 Abs. 4 und § 10 Abs. 2 (Stand 1.5.2025), `tg_hundev` § 7d (Kollektivbewilligungsausweis).
-- Lauf von 20:37 Uhr (Solothurn, Basel-Stadt, Graubünden, Neuenburg): Graubünden und Neuenburg in Ordnung. Zwei Stellen geändert, beide Seiten in dieser Sitzung abgerufen:
-  - Solothurn: Die Seite des Veterinärdiensts schreibt «für mehr als fünf Tiere gleichzeitig». Der Bund zählt pro Tag (24 Stunden), Bern und Basel-Stadt sagen ausdrücklich, dass auch nacheinander betreute Tiere zählen. Wer vormittags vier und nachmittags vier Hunde betreut, hätte bei uns gelesen, dass er keine Bewilligung braucht. «gleichzeitig» weggelassen (Qualitätsregel 3), in drei Sprachen.
-  - Basel-Stadt: Die Seite «Gewerbsmässige Tierbetreuungsdienste» nennt ihre Kriterien als Aufzählung ohne «und» oder «oder». Der Lauf hatte daraus eine Bedingung gemacht, die nur zusammen gilt («… und den Dienst bewirbt»). Jetzt: «Ob ein Dienst bewilligungspflichtig ist, beurteilt das Amt nach drei Kriterien: regelmässiges Angebot, Absicht auf Gewinn oder Kostendeckung, Werbung für den Dienst.» In drei Sprachen.
-- Ausbauliste 9.4: beide Fälle als Hinweis für die übrigen Kantone.
 - Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
 

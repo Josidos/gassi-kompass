@@ -1,0 +1,55 @@
+{
+  "id": "staefa",
+  "kanton": "zh",
+  "bfs": 158,
+  "name": "Stäfa",
+  "ort": "Stäfa",
+  "in_ort": "in Stäfa",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "In den Naturschutzgebieten von Stäfa darfst du deinen Hund nicht frei laufen lassen, die Verordnung der Gemeinde nennt dafür keine Jahreszeit.",
+  "einleitung": "Für Hunde verweist die Polizeiverordnung von Stäfa auf das kantonale Hundegesetz. Eigene Regeln der Gemeinde betreffen vor allem die Naturschutzgebiete und die Anlagen am See.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Naturschutzgebiete der Gemeinde",
+      "text": "In den Naturschutzgebieten der Gemeinde ist das Laufenlassen von Hunden verboten, es gilt Leinenzwang. Das gilt in der Naturschutzzone (Zone I) und in der Umgebungsschutzzone (Zone II) der geschützten Objekte, zum Beispiel in den Lebensraumverbunden Unterer Lattenberg, Vorderer Risirain, Torlen und Brünishausen, in den Rieden Fischzuchtanstalt, Wannenmösli, Lächler West, Lächler Nord, Heidenmösli und Fangen und am Stauteich Matt. Wo die Zonen liegen, zeigen der Übersichtsplan und die Detailpläne der Verordnung. Stand der Verordnung: Dezember 2017.",
+      "quellen": [
+        "zh_staefa_naturschutz"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Anlagen am See, 15. Mai bis 15. September",
+      "text": "Während der Badesaison vom 15. Mai bis 15. September ist der Zutritt für Hunde zu den öffentlichen Anlagen am See untersagt. Ausserhalb der Badesaison darfst du die Anlagen mit deinem Hund betreten. Das hat der Gemeinderat entschieden (Mitteilung der Gemeinde vom 10. März 2026), die Beschilderung wurde angepasst. Die Badeanstalten bleiben auch ausserhalb der Badesaison hundefrei.",
+      "quellen": [
+        "zh_staefa_seeanlagen"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120, Kantonsbeitrag CHF 30",
+      "text": "Auf ihrer Seite zur Hundekontrolle nennt die Gemeinde eine Hundegebühr von CHF 120 und einen Kantonsbeitrag von CHF 30.",
+      "quellen": [
+        "zh_staefa_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Polizei, Goethestrasse 16, CHF 20",
+      "text": "Die Hundekontrolle führt in Stäfa die Abteilung Polizei an der Goethestrasse 16. Dort meldest du deinen Hund an, die Gemeinde verlinkt dafür ein Meldeformular Hundehaltung. Die Anmeldung kostet CHF 20, eine verspätete Anmeldung CHF 40. Die Gemeinde verlangt einen Nachweis der gültigen Haftpflichtversicherung.",
+      "quellen": [
+        "zh_staefa_hundekontrolle",
+        "zh_staefa_polizei"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 für unsachgemässe Tierhaltung",
+      "text": "Die Polizeiverordnung verlangt, Tiere so zu halten, dass niemand belästigt wird und weder Menschen, Tiere, Umwelt noch Sachen gefährdet oder beschädigt werden. Für unsachgemässe Tierhaltung nennt die Bussenliste der Gemeinde eine Ordnungsbusse von CHF 100. In leichten Fällen kann statt einer Busse ein Verweis erteilt werden. Stand der Bussenliste: November 2022, der Polizeiverordnung: August 2023.",
+      "quellen": [
+        "zh_staefa_polizeiverordnung",
+        "zh_staefa_ordnungsbussen"
+      ]
+    }
+  ]
+}

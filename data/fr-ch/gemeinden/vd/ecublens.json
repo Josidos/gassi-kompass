@@ -1,0 +1,47 @@
+{
+  "id": "ecublens",
+  "kanton": "vd",
+  "bfs": 5635,
+  "name": "Ecublens",
+  "ort": "Ecublens",
+  "in_ort": "à Ecublens",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "À Ecublens, la laisse est obligatoire dans les rues et sur les places piétonnes, même pour un chien bien éduqué.",
+  "einleitung": "À Ecublens, les règles de police sur les chiens figurent dans le règlement de police de l'Association de communes «Sécurité dans l'Ouest lausannois», approuvé en 2011. Les amendes d'ordre, par exemple pour des crottes non ramassées, figurent dans le règlement de police de la commune, modifié en 2018.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien, en plus de l'impôt cantonal",
+      "text": "La commune prélève un impôt de CHF 100 par chien et par an, en plus de l'impôt cantonal. Ce montant est fixé par l'arrêté d'imposition pour les années 2023 à 2027, que le Conseil communal a adopté le 30 septembre 2022.",
+      "quellen": [
+        "vd_ecublens_arrete",
+        "vd_ecublens_gestion"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 15 jours, au Service des habitants",
+      "text": "Un chien acquis ou reçu en cours d'année, ou qui séjourne plus de trois mois dans la commune, s'annonce dans les 15 jours. Vous pouvez l'annoncer en ligne, au guichet virtuel de la commune, ou au guichet du Service des habitants, place du Motty 4, en présentant le carnet de vaccination. Un chien déjà déclaré n'a pas besoin d'être réinscrit au début de chaque année. Un chien disparu, vendu ou donné en cours d'année s'annonce aussi.",
+      "quellen": [
+        "vd_ecublens_chiens",
+        "vd_ecublens_habitants"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues et places piétonnes",
+      "text": "Sur la voie publique et dans les lieux accessibles au public, votre chien doit être tenu en laisse, sauf s'il est assez éduqué pour ne pas importuner autrui, rester près de vous et revenir à votre rappel. Dans les rues et sur les places piétonnes, la laisse est obligatoire pour tous les chiens. Il est interdit de laisser votre chien errer. La Municipalité détermine les lieux et les locaux interdits aux chiens et ceux où ils doivent être tenus en laisse. La police intercommunale peut interdire l'accès des chiens aux manifestations publiques si leur présence peut en troubler l'ordre. Version du règlement: 2011.",
+      "quellen": [
+        "vd_ecublens_intercommunal"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 70 à CHF 150",
+      "text": "Ne pas ramasser les crottes de votre chien sur le domaine public ou à ses abords coûte une amende d'ordre de CHF 150. Cette amende ne s'applique pas dans les zones forestières. Dans un cimetière ou un columbarium, ne pas tenir votre chien en laisse courte coûte CHF 70. Version du règlement: 2018.",
+      "quellen": [
+        "vd_ecublens_police"
+      ]
+    }
+  ]
+}

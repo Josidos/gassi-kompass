@@ -1,0 +1,57 @@
+{
+  "id": "morges",
+  "kanton": "vd",
+  "bfs": 5642,
+  "name": "Morges",
+  "ort": "Morges",
+  "in_ort": "à Morges",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "À Morges, la laisse est obligatoire en permanence au Parc de l'Indépendance, et les cultures et les vignes sont interdites aux chiens du 1er avril au 31 octobre, même en laisse.",
+  "einleitung": "Morges prélève son propre impôt sur les chiens, en plus de l'impôt cantonal. Le règlement de police de la commune, adopté par le Conseil communal le 6 avril 1983, règle la laisse et interdit les chiens dans les cultures et les vignes du 1er avril au 31 octobre.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80 par chien et par an, plus CHF 100 au canton",
+      "text": "La commune prélève un impôt de CHF 80 par chien et par an. Il s'ajoute à l'impôt cantonal de CHF 100. Vous recevez deux factures séparées. Le montant est le même quelle que soit la taille du chien.",
+      "quellen": [
+        "vd_morges_chiens",
+        "vd_morges_reponse"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "par téléphone, au guichet ou en ligne, sans frais",
+      "text": "À Morges, vous annoncez votre chien par téléphone, au guichet ou avec le formulaire en ligne. L'inscription ne coûte rien. Le chien doit être au nom d'une personne majeure. Vous vous adressez à la Direction Finances, économie, manifestations et systèmes numériques, place de l'Hôtel-de-Ville 1, case postale 272, 1110 Morges 1. La Ville ne délivre pas de médaille. Si votre chien meurt, vous le désinscrivez auprès du Service des finances avec un justificatif de décès.",
+      "quellen": [
+        "vd_morges_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "lieux publics, Parc de l'Indépendance en permanence",
+      "text": "Sur la voie publique et dans les lieux accessibles au public, votre chien doit être tenu en laisse, sauf s'il est suffisamment éduqué pour ne pas importuner autrui, rester près de vous et répondre à votre rappel. Au Parc de l'Indépendance, la laisse est obligatoire en permanence. Lors de certaines manifestations, notamment au Parc des Sports, la laisse peut être exigée. Version du règlement: 1983.",
+      "quellen": [
+        "vd_morges_police",
+        "vd_morges_reponse"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cultures et vignes du 1er avril au 31 octobre",
+      "text": "Du 1er avril au 31 octobre, votre chien n'a pas accès aux cultures en général et aux vignes en particulier, même tenu en laisse. La Municipalité peut aussi interdire les chiens dans les lieux où se déroulent des manifestations publiques, si leur présence peut porter atteinte à l'ordre de la manifestation. Version du règlement: 1983.",
+      "quellen": [
+        "vd_morges_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 150 pour des crottes non ramassées",
+      "text": "Si vous ne ramassez pas les crottes de votre chien sur le domaine public ou à ses abords, l'amende d'ordre est de CHF 150. Selon le règlement de police, vous n'êtes pas punissable si vous ramassez immédiatement les souillures de votre chien. Version du règlement: 1983. Version de la liste des amendes: 2018.",
+      "quellen": [
+        "vd_morges_amendes",
+        "vd_morges_reglements",
+        "vd_morges_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ecublens",
+  "kanton": "vd",
+  "bfs": 5635,
+  "uebersetzt_aus": "fr",
+  "original": "8c70fad20a9d",
+  "name": "Ecublens",
+  "ort": "Ecublens",
+  "in_ort": "a Ecublens",
+  "hinweis_heute": "A Ecublens il guinzaglio è obbligatorio nelle strade e nelle piazze pedonali, anche per un cane ben educato.",
+  "einleitung": "A Ecublens le regole di polizia sui cani si trovano nel regolamento di polizia dell'Association de communes «Sécurité dans l'Ouest lausannois» (associazione di Comuni «Sicurezza nell'Ovest di Losanna»), approvato nel 2011. Le multe disciplinari, per esempio per gli escrementi non raccolti, si trovano nel regolamento di polizia del Comune, modificato nel 2018.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane, oltre all'imposta cantonale",
+      "text": "Il Comune preleva un'imposta di CHF 100 per cane all'anno, oltre all'imposta cantonale. Questo importo è fissato dall'arrêté d'imposition (decreto d'imposizione) per gli anni dal 2023 al 2027, adottato dal Conseil communal (consiglio comunale) il 30 settembre 2022.",
+      "quellen": [
+        "vd_ecublens_arrete",
+        "vd_ecublens_gestion"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 15 giorni, al Service des habitants",
+      "text": "Un cane acquistato o ricevuto nel corso dell'anno, o che soggiorna più di tre mesi nel Comune, va annunciato entro 15 giorni. Puoi annunciarlo online, allo sportello virtuale del Comune, oppure allo sportello del Service des habitants (servizio agli abitanti), place du Motty 4, presentando il libretto delle vaccinazioni. Un cane già dichiarato non deve essere iscritto di nuovo all'inizio di ogni anno. Anche un cane scomparso, venduto o ceduto nel corso dell'anno va annunciato.",
+      "quellen": [
+        "vd_ecublens_chiens",
+        "vd_ecublens_habitants"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade e piazze pedonali",
+      "text": "Sulla via pubblica e nei luoghi accessibili al pubblico il tuo cane deve essere tenuto al guinzaglio, a meno che sia educato abbastanza da non infastidire gli altri, da restare vicino a te e da rispondere al tuo richiamo. Nelle strade e nelle piazze pedonali il guinzaglio è obbligatorio per tutti i cani. È vietato lasciare vagare il tuo cane. La Municipalité (esecutivo comunale) stabilisce i luoghi e i locali vietati ai cani e quelli in cui devono essere tenuti al guinzaglio. La Police intercommunale (polizia intercomunale) può vietare l'accesso dei cani alle manifestazioni pubbliche se la loro presenza può turbarne l'ordine. Versione del regolamento: 2011.",
+      "quellen": [
+        "vd_ecublens_intercommunal"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 70 a CHF 150",
+      "text": "Non raccogliere gli escrementi del tuo cane sul suolo pubblico o nelle sue vicinanze costa una multa disciplinare di CHF 150. Questa multa non si applica nelle zone forestali. In un cimitero o in un colombario, non tenere il tuo cane al guinzaglio corto costa CHF 70. Versione del regolamento: 2018.",
+      "quellen": [
+        "vd_ecublens_police"
+      ]
+    }
+  ]
+}

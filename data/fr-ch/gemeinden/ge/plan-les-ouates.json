@@ -1,0 +1,39 @@
+{
+  "id": "plan-les-ouates",
+  "kanton": "ge",
+  "bfs": 6633,
+  "name": "Plan-les-Ouates",
+  "ort": "Plan-les-Ouates",
+  "in_ort": "à Plan-les-Ouates",
+  "geprueft": "2026-11-29",
+  "einleitung": "À Plan-les-Ouates, vous retirez chaque année la médaille de votre chien entre le 1er janvier et le 31 mars, à la police municipale. Au Nant-Malet, votre chien doit être tenu en laisse.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "50 centimes additionnels en 2024 et 2025",
+      "text": "En plus de l'impôt cantonal, la commune a prélevé 50 centimes additionnels en 2024 et en 2025, soit 50 % de l'impôt cantonal, selon le tableau de l'administration fiscale cantonale. Pour un premier chien, cela faisait CHF 25 de plus. De 2021 à 2023, la commune prélevait 100 centimes, soit CHF 50 de plus pour un premier chien.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "au Nant-Malet",
+      "text": "Au Nant-Malet, au sud du quartier du Pré-du-Camp, votre chien doit être tenu en laisse. La commune le rappelle pour que ce biotope perdure. Il est aussi interdit de piétiner les zones protégées. État de la page de la commune: 2023.",
+      "quellen": [
+        "ge_planlesouates_nantmalet"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "médaille du 1er janvier au 31 mars, police municipale",
+      "text": "Vous retirez la médaille de votre chien chaque année entre le 1er janvier et le 31 mars, à l'accueil de la police municipale, chemin des Vuattes 1. Dès le 1er avril, tous les chiens de plus de 6 mois enregistrés à Plan-les-Ouates doivent porter la marque de contrôle de l'année en cours. Vous présentez le passeport ou le carnet de vaccination du chien, avec le vaccin contre la rage à jour, et l'attestation d'assurance responsabilité civile pour détenteur de chien en cours de validité. Il n'est pas nécessaire de présenter le chien. Si vous n'êtes pas disponible pendant les heures d'ouverture, une tierce personne peut faire la démarche à votre place, ou vous fixez un rendez-vous au 022 884 64 50. État de la page de la commune sur les médailles: 2024.",
+      "quellen": [
+        "ge_planlesouates_medailles",
+        "ge_planlesouates_medaille2025",
+        "ge_planlesouates_magazine67"
+      ]
+    }
+  ]
+}

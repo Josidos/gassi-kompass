@@ -1,0 +1,46 @@
+{
+  "id": "gland",
+  "kanton": "vd",
+  "bfs": 5721,
+  "name": "Gland",
+  "ort": "Gland",
+  "in_ort": "à Gland",
+  "geprueft": "2026-11-29",
+  "einleitung": "Les règles sur la laisse et les lieux interdits aux chiens figurent dans le règlement communal de police de Gland, modifié le 24 juin 2010. La commune a aussi un parc canin au chemin du Montoly 5, où votre chien peut s'ébattre librement.",
+  "karten": [
+    {
+      "titel": "Annonce",
+      "wert": "dans les 15 jours, au Contrôle des habitants",
+      "text": "Vous annoncez votre chien au Contrôle des habitants par le guichet virtuel de la commune. L'office se trouve à la Grand'Rue 38. Un chien acquis en cours d'année s'annonce dans les quinze jours. La mort de votre chien et tout changement des renseignements du formulaire s'annoncent dans les plus brefs délais. Les entreprises, les associations et les personnes qui n'habitent pas à Gland peuvent aussi utiliser le formulaire d'inscription.",
+      "quellen": [
+        "vd_gland_animaux",
+        "vd_gland_recensement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et lieux publics, sauf chien bien éduqué",
+      "text": "Sur la voie publique ou dans un lieu accessible au public, vous tenez votre chien en laisse. Vous pouvez le laisser sans laisse s'il est suffisamment éduqué pour ne pas importuner autrui, rester à proximité de vous et répondre à votre rappel. La Municipalité peut désigner les lieux où les chiens peuvent être laissés en liberté. Elle peut aussi vous prescrire toutes les mesures utiles pour rendre votre chien inoffensif. Version du règlement: 2010.",
+      "quellen": [
+        "vd_gland_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cultures, même en laisse",
+      "text": "Même tenu en laisse, votre chien n'a pas accès aux cultures. La Municipalité détermine les autres lieux et les manifestations interdits aux chiens. Vous prenez toutes les mesures utiles pour que votre chien ne souille pas la voie publique, les parcs et promenades, les quais, les marchés et les places de sport. Si vous ramassez immédiatement ses déjections dans ces lieux, vous n'êtes pas punissable. Version du règlement: 2010.",
+      "quellen": [
+        "vd_gland_police"
+      ]
+    },
+    {
+      "titel": "Espaces de liberté",
+      "wert": "parc canin, chemin du Montoly 5",
+      "text": "La commune a un parc canin à Montoly, au chemin du Montoly 5. Votre chien peut s'y ébattre librement, sous votre surveillance. Vous êtes entièrement responsable de son comportement. Une signalétique à l'entrée rappelle les règles de conduite et les responsabilités des propriétaires.",
+      "quellen": [
+        "vd_gland_parc",
+        "vd_gland_forets"
+      ]
+    }
+  ]
+}
