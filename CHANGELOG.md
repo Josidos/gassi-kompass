@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-11-29, automatischer Lauf (08:23 Uhr, Opus): Themenfeld «Hunde als Beruf» für Uri, Appenzell Innerrhoden zurückgestellt
+
+- Neu: Feld `gewerbe` für Uri (deutsch, Übersetzungen fr und it nachgeführt). Quelle `ur_vdu_tierschutz` (Seite «Tierschutz» des Veterinärdiensts der Urkantone, in diesem Lauf abgerufen, ohne Datum): Bewilligung für gewerbsmässige Tierbetreuungsdienste für mehr als 5 Tiere und Tierheime mit mehr als 5 Pflegeplätzen, Gesuch im Voraus mit Formular und Zusatzformularen, Ausbildung nach Zahl der Tiere, Meldepflicht der Hundeausbildner. Die Seite nennt Uri bei den Rechtsgrundlagen. Gleicher Wortlaut wie Schwyz, Obwalden und Nidwalden.
+- Zurückgestellt: Appenzell Innerrhoden (zwei Suchanläufe). Die Seite «Tierheime, Tierpensionen, Tierbetreuung» auf ar.ch lieferte client_error, keine abgerufene Quelle sagt, dass deren Regeln für Innerrhoden gelten. Damit ist das Themenfeld 9.4 in allen Kantonen belegt oder zurückgestellt (zurückgestellt: Zug, Schaffhausen, Glarus, Appenzell Innerrhoden).
+- Nachgeprüft, nicht abgeschlossen: Kanton Wallis (deutsch), vom Wächter gemeldet (`vs_vet_erwerb`, `vs_vet_hundewesen` am 2026-11-27 geändert). `vs_vet_erwerb` abgerufen: Anmeldung bei der Wohngemeinde, AMICUS, Bestätigung der Haftpflichtversicherung, Chip spätestens drei Monate nach der Geburt, Meldungen in AMICUS, Kurspflicht seit 1. Januar 2020, Liste der Kursleiter: stimmt mit der Datei überein, keine neue Regel. Die übrigen Seiten (`vs_vet_hundewesen`, `vs_vet_sicherheit`, `vs_vet_bisse`, `vs_vet_fundtiere`, `vs_professionell`, `ch_bafu_jagdbann`) liessen sich nicht abrufen (Freigabe-Anfrage ohne Antwort). `geprueft` nicht gesetzt. In der Suche fiel eine «Synopse AGTSchG, Hunde und Steuergesetz» auf vs.ch auf (Zeitstempel November 2025), nicht gelesen: Hinweis auf eine mögliche Gesetzesrevision, beim nächsten Nachprüfen ansehen.
+- Link-Prüfung: kein neuer Durchgang seit dem 27.11.2026, nächster planmässig am 4.12.2026.
+
 ## 2026-11-29, Sitzung mit Joss (01:31 bis 06:45 Uhr, Opus): Gemeinden aus gelieferten PDF und weiteren Recherchen, vierte Runde
 
 - Um etwa 02:00 Uhr stoppte das 5-Stunden-Limit des Kontos sechs Unteragenten. Nach dem Zurücksetzen (05:40 Uhr) hat die Sitzung sie fortgesetzt, nichts ging verloren.
@@ -112,15 +119,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
   - Saint-Imier (BE), französisches Original: Taxe CHF 70 und CHF 40 laut Mitteilung vom 9. Juli 2025, Rahmen und Stichtag 1. August aus dem Gebührenreglement (Stand 2013), Leine und Meldung laut Mitteilung, Hundeverbot im Freibad, Kot, Bussen bis CHF 1000 (Polizeireglement, Stand 1992).
   - Zurückgestellt: Thayngen (keine Angabe, die Seiten sind für das Abrufwerkzeug leer), Ittigen (nur zwei Hunderegeln, die Tierkörpersammelstelle zählt nicht), Stein am Rhein (die Regeln der Polizeiverordnung wiederholen das kantonale Recht, Betrag und Frist widersprechen dem Hundegesetz). Hinweise in `backlog/gemeinden.md`.
 - Test: In Ordnung: 406 Seiten in 2 Breiten und die Suche. Graph nachgeführt, Archiv nachgeführt.
-
-## 2026-11-28, Lauf von 23:25 Uhr: Themenfeld «Hunde als Beruf» für Appenzell Ausserrhoden, Nidwalden, Obwalden; Glarus zurückgestellt
-
-- Start 23:25 Uhr (geplant 08:23 Uhr). Takt: Arbeitstag (Abschnitt 9.4 offen, zudem Samstag). Doppelter Start: Die Commits von 23:06 und 23:11 Uhr betrafen Schwyz und Jura, nicht dieselben Kantone. Der lokale Zweig `main` war veraltet, er steht jetzt auf `origin/main`. Nichts einzusammeln, keine Kette, kein neuer Durchgang der Link-Prüfung (letzter: 27.11.2026, ausgewertet).
-- Nachgeprüft: nichts. Der Wächter nennt nur `data/kantone/vs.json`, nach zwei Versuchen übersprungen. Keine Datei älter als 120 Tage.
-- Neu: Feld `gewerbe` für Appenzell Ausserrhoden, Nidwalden und Obwalden. Quellensuche über zwei `quellenleser` (AR, GL), die verwendeten Seiten danach selbst abgerufen (Unteragent zum Abrufen, nur kurze Zitate geliefert).
-  - Nidwalden und Obwalden: Seite «Tierschutz» des Veterinärdiensts der Urkantone (`ur_vdu_tierschutz`, heute abgerufen, gleicher Inhalt wie beim Lauf von 23:01 Uhr), Wortlaut wie bei Schwyz nach der Abnahme (ohne Sachkundenachweis bis 5 Tiere). Nidwalden zusätzlich: Bewilligung für gewerbsmässige Zucht nach Art. 10 Hundegesetz (`nw_hug`, Stand 1.1.2016) und § 2 und § 3 Vollzugsverordnung (`nw_huv`, Stand 1.1.2012), Wortlaut vom Wächter, Abruf 27.11.2026.
-  - Appenzell Ausserrhoden: Seite «Tierheime, Tierpensionen, Tierbetreuung» des Veterinäramts (neue Quelle `ar_vet_tierbetreuung` in `data/quellen/gewerbe-6.json`): Bewilligungspflicht für Tierheime, Tierpensionen und gewerbsmässige Tierbetreuungsdienste, Formulare. Keine Schwelle, Gebühr oder Ausbildung auf der Seite, darum weggelassen. Die Seite «Bewilligungen» des Veterinäramts lieferte einen Fehler (client_error), Hundegesetz und Verordnung (PDF auf lexwork) waren für den Unteragenten gesperrt. Das Feld `durchsicht` bleibt unverändert, der Satz auf der Seite sagt schon, dass spätere Ergänzungen nicht Teil der Durchsicht sind.
-- Zurückgestellt: Glarus (keine Quelle, die ausdrücklich für Glarus gilt). Ausbauliste 9.4 nennt den nächsten Ansatz.
-- Übersetzungen selbst nachgeführt (6 Dateien): AR, NW, OW je fr und it.
-- Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
 

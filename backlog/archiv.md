@@ -492,3 +492,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
 
 - [x] Le Locle (NE), nachgeprüft am 2026-11-29: Leine und Bussen jetzt mit dem PDF des Règlement de police et des taxis (Édition du 30 mai 2024) belegt, Wortlaut gleich wie im Rapport de gestion. Neu: Busse CHF 60 bei nicht bezahlter Taxe (Arrêté du Conseil communal vom 17. Dezember 2025, in Kraft 1. Januar 2026). Offen: Anmeldestelle.
+
+## Archiviert am 2026-11-29
+
+### BACKLOG.md, 9.4 Thema 2: Hunde betreuen und ausbilden als Beruf
+
+- [x] Uri (2026-11-29)
