@@ -1,0 +1,65 @@
+{
+  "id": "collombey-muraz",
+  "kanton": "vs",
+  "bfs": 6152,
+  "uebersetzt_aus": "fr",
+  "original": "25c81977e79e",
+  "name": "Collombey-Muraz",
+  "ort": "Collombey-Muraz",
+  "in_ort": "in Collombey-Muraz",
+  "einleitung": "Das Règlement de police (Polizeireglement), das gemeinsam für Monthey, Collombey-Muraz, Massongex und Vérossaz gilt und vom Conseil d'Etat (Staatsrat) am 22. März 2022 homologiert wurde, übernimmt die Regeln des Kantons zur Leine. Es erlaubt der Behörde auch, Hunden den Zutritt zu bestimmten öffentlichen Orten zu verbieten.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 130 pro Jahr",
+      "text": "Die Gemeinde erhebt eine jährliche Taxe von CHF 130, ein Betrag, der durch Beschluss des Conseil communal (Gemeinderat) vom 12. Oktober 2015 festgelegt wurde. Du bezahlst sie vor dem 31. März jedes Jahres. Die Taxe wird nicht nach der Haltedauer des Hundes aufgeteilt, und bei einem Umzug oder beim Tod des Tieres wird nichts zurückerstattet. Hast du sie bis zum 31. März nicht bezahlt, kann zur Taxe eine Busse hinzukommen.",
+      "quellen": [
+        "vs_collombeymuraz_impot",
+        "vs_collombeymuraz_chiens",
+        "vs_monthey_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim service des contributions",
+      "text": "Wenn du einen neuen Hund hast, füllst du das Formular für Hundehaltende aus und bringst es zum service des contributions (Steuerdienst). Dort erhältst du eine Kennung, damit dein Tierarzt oder deine Tierärztin deinen Hund in AMICUS eintragen kann. Sobald der Hund registriert ist, bezahlst du die Taxe bei der Gemeinde. Zum Bezahlen der Taxe legst du die Bestätigung der Haftpflichtversicherung für Hundehaltende vor, gültig bis zum 31. Januar des folgenden Jahres, und die AMICUS-Bestätigung mit der Chipnummer. Die Gemeindeverwaltung befindet sich an der rue des Dents-du-Midi 44, 1868 Collombey.",
+      "quellen": [
+        "vs_collombeymuraz_chiens",
+        "vs_collombeymuraz_impot"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auch am lac des Chauderets",
+      "text": "Laut dem Informationsbulletin der Gemeinde vom August 2025 müssen Hunde am lac des Chauderets, in der Nähe des couvert du Bochet, an der Leine geführt werden. Der südliche Teil des Sees ist für Fussgängerinnen und Fussgänger verboten.",
+      "quellen": [
+        "vs_collombeymuraz_bulletin"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe",
+      "text": "Das règlement des cimetières (Friedhofreglement) verbietet Tiere auf dem Friedhofsgelände, ausser solchen, die eine Person mit einer Behinderung begleiten.",
+      "quellen": [
+        "vs_collombeymuraz_cimetieres"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "auf öffentlichem Grund aufzunehmen",
+      "text": "Das Règlement de police verpflichtet dich, den Kot deines Hundes auf öffentlichem Grund aufzunehmen. Die Gemeinde stellt die nötige Einrichtung zur Verfügung, um ihn aufzunehmen und zu entsorgen.",
+      "quellen": [
+        "vs_monthey_police",
+        "vs_collombeymuraz_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 10 bis CHF 5'000",
+      "text": "Ein Verstoss gegen das Règlement de police, den eine erwachsene Person begeht, wird mit einer Busse von mindestens CHF 10 und höchstens CHF 5'000 bestraft. Die Bestimmungen der Gesetzgebung des Bundes und des Kantons bleiben vorbehalten. Jeder streunende Hund wird in Verwahrung genommen (fourrière). Bei einem Verstoss gegen das Reglement kann dein Hund zusätzlich zur Busse und zu den Kosten ebenfalls in Verwahrung genommen werden.",
+      "quellen": [
+        "vs_monthey_police"
+      ]
+    }
+  ]
+}

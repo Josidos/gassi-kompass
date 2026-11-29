@@ -1,0 +1,37 @@
+{
+  "id": "kriens",
+  "kanton": "lu",
+  "bfs": 1059,
+  "name": "Kriens",
+  "ort": "Kriens",
+  "in_ort": "in Kriens",
+  "geprueft": "2026-11-29",
+  "einleitung": "Für Leinenzwang und Betretverbote verweist die Stadt Kriens auf die Verordnung des Kantons über das Halten von Hunden.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Jahr",
+      "text": "Die Hundesteuer beträgt CHF 120 pro Kalenderjahr. Für einen Wachhund, den du zum Schutz eines einsam gelegenen Gebäudes hältst, sind es CHF 60, für einen Hofhund auf einem Landwirtschaftsbetrieb CHF 40. Für diese beiden Beträge braucht es ein schriftliches Gesuch. Die Rechnung kommt im ersten Quartal des Jahres.",
+      "quellen": [
+        "lu_kriens_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerkontrolle, Stadtplatz 1",
+      "text": "Gesuche und Dokumente zur Hundesteuer schickst du an die Einwohnerkontrolle der Stadt Kriens, Stadtplatz 1, 6010 Kriens, oder per Mail an die Einwohnerservices (einwohnerservice@kriens.ch). Ist dein Hund von der Steuer befreit, legst du bei der Anmeldung des Hundes eine Bestätigung vor. Ändert sich deine Adresse, meldest du das der Einwohnerkontrolle mit dem Online-Formular der Stadt. Die Angaben zum Hund änderst du selbst in AMICUS.",
+      "quellen": [
+        "lu_kriens_hundesteuer",
+        "lu_kriens_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "rote Säckli an den Hundekoteimern",
+      "text": "Mit der Hundesteuer finanziert die Stadt unter anderem ein Netz von Hundekoteimern und speziell ausgerüsteten Abfallbehältern in der ganzen Gemeinde. Dort bekommst du rote Hundekotsäckli. Verknüpfte rote Säckli darfst du in jeden öffentlichen Abfalleimer werfen. Für den Spaziergang darfst du ein oder zwei rote Säckli als Reserve mitnehmen.",
+      "quellen": [
+        "lu_kriens_hundehaltung"
+      ]
+    }
+  ]
+}

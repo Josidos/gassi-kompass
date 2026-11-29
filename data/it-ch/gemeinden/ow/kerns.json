@@ -1,0 +1,57 @@
+{
+  "id": "kerns",
+  "kanton": "ow",
+  "bfs": 1404,
+  "uebersetzt_aus": "de",
+  "original": "d59b3e18fed8",
+  "name": "Kerns",
+  "ort": "Kerns",
+  "in_ort": "a Kerns",
+  "hinweis_heute": "L'Hundereglement (regolamento sui cani) di Kerns prescrive il guinzaglio corto nei boschi e lungo i boschi, senza indicare una stagione.",
+  "einleitung": "A Kerns vale il Reglement über das Halten von Hunden und die Hundesteuer (Hundereglement) del 27 novembre 2006. Le sue ultime modifiche valgono dal 1° gennaio 2025. Per l'imposta sui cani e la notifica è competente la Finanzverwaltung (amministrazione finanziaria) del Comune.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 110 per cane all'anno",
+      "text": "L'imposta sui cani ammonta a CHF 110 per cane all'anno. Per i cani detenuti a scopo agricolo paghi CHF 30 per il primo cane per azienda agricola e CHF 110 per il secondo e ogni ulteriore cane. Il tuo cane è soggetto all'imposta a partire da sei mesi di età. Se lo acquisti dopo il 30 giugno o se compie sei mesi solo allora, paghi la metà. Per i cani che acquisti dopo il 1° novembre nello stesso anno non paghi nulla. Se il tuo cane muore o lo vendi, puoi sostituirlo nello stesso anno fiscale senza una nuova imposta. La fattura la paghi entro 30 giorni. Sono esentati i cani per i quali hai già pagato l'imposta in un altro Comune e, a determinate condizioni, per esempio i cani di servizio, militari, da traccia e guida per ciechi.",
+      "quellen": [
+        "ow_kerns_hundereglement",
+        "ow_kerns_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "su strade, sentieri e nel bosco",
+      "text": "Il tuo cane va tenuto al guinzaglio corto nei locali accessibili al pubblico come ristoranti e negozi, negli impianti pubblici, sui percorsi Vita, su strade e sentieri, nei boschi e lungo i boschi e sui sentieri escursionistici attraverso alpeggi occupati o pascoli. Sono esclusi i cani durante la conduzione del bestiame. Il regolamento non indica una stagione al riguardo. I cani in calore, mordaci e malati li tieni sempre al guinzaglio, quelli mordaci in più con la museruola. Fuori dal tuo fondo non puoi lasciare il tuo cane circolare senza sorveglianza.",
+      "quellen": [
+        "ow_kerns_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri, stabilimenti balneari, parchi giochi e altro",
+      "text": "Non puoi portare né lasciare correre il tuo cane nei cimiteri, negli stabilimenti balneari, negli impianti sportivi scolastici e nelle strutture per anziani e di cura, sui parchi giochi pubblici per bambini e sui campi da gioco e sportivi pubblici. Le eccezioni per le manifestazioni di sport cinofilo le autorizza il servizio amministrativo competente del Comune.",
+      "quellen": [
+        "ow_kerns_hundereglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire",
+      "text": "Se porti il tuo cane in locali accessibili al pubblico e in impianti pubblici, su strade e sentieri pubblici o attraverso zone agricole utilizzate, ne raccogli gli escrementi e li smaltisci. Sono esclusi i detentori di cani guida per ciechi e di cani da caccia durante la caccia.",
+      "quellen": [
+        "ow_kerns_hundereglement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso la Finanzverwaltung",
+      "text": "Notifichi il tuo cane alla Finanzverwaltung del Comune, Sarnerstrasse 5. Inoltre deve essere registrato nella banca dati AMICUS. Se detieni un cane per la prima volta, ti registri prima, secondo il promemoria del Comune, presso la Gemeindeverwaltung (amministrazione comunale) e ricevi un ID personale, necessario per la registrazione del tuo cane (stato del promemoria: 2023). I cambi di detentore, di indirizzo e la morte del cane li notifichi alla Finanzverwaltung e in AMICUS. Per le modifiche del tuo nome o del tuo indirizzo e per un cambio di detentore vale un termine di 30 giorni.",
+      "quellen": [
+        "ow_kerns_hundesteuer",
+        "ow_kerns_amicus",
+        "ow_kerns_hundereglement"
+      ]
+    }
+  ]
+}

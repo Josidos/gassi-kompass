@@ -468,3 +468,27 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### BACKLOG.md, 9.1 Hund vermisst oder gefunden
 
 - [x] Appenzell Innerrhoden: am 2026-11-29 in einer Sitzung ergänzt aus der Seite «Tierschutzmeldungen und Findeltiere» des Veterinäramts beider Appenzell (`ar_vet_findeltiere`): Kantonspolizei Appenzell Innerrhoden, Unteres Ziel 20, 9050 Appenzell, Telefon 071 788 97 00, dazu die STMZ. Der Lauf von 23:39 Uhr hatte wegen doppelten Starts nichts geändert, an `data/kantone/ai.json` lief nichts parallel.
+
+## Archiviert am 2026-11-29
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Kriens (LU): am 2026-11-29 in einer Sitzung angelegt (Hundesteuer, Anmeldung bei der Einwohnerkontrolle, Hundekot-Säckli; Seiten der Stadt).
+- [x] Langenthal (BE): am 2026-11-29 in einer Sitzung angelegt (Reglement und Verordnung über die Hundetaxe, Ortspolizei-Reglement 1972, Friedhofreglement Stand 2017).
+- [x] Ittigen (BE): am 2026-11-29 in einer Sitzung angelegt (Reglement und Verordnung über die Hundetaxe 2013, Merkblatt vom 21. November 2025).
+- [x] Hochdorf (LU): am 2026-11-29 in einer Sitzung angelegt (Hundesteuer CHF 120, Anmeldung, Hundekoteimer, Leine in der Gartenanlage Moosbünte).
+- [x] Murten (FR): am 2026-11-29 in einer Sitzung als deutsche Originalfassung angelegt (Reglement über die Hundehaltung und die Hundesteuer vom 10. Mai 2023). Offen: Feld `uebersicht` für `fr_murten_hundereglement`, sobald die Seite `murten-morat.ch/reglemente/12895` lesbar ist.
+- [x] Villars-sur-Glâne (FR): am 2026-11-29 in einer Sitzung angelegt (Reglement vom 4. Oktober 2018). Offen: Genehmigungsdatum der Direktion fehlt im veröffentlichten PDF.
+- [x] Estavayer (FR): am 2026-11-29 in einer Sitzung angelegt (Reglement 2017). Offen: Meldefrist (Gemeinde 30 Tage, Kantonsdatei 10 und 15 Tage) und das Règlement de police 2023 nicht gelesen.
+- [x] Renens (VD): am 2026-11-29 in einer Sitzung angelegt (Arrêté d'imposition 2025 bis 2027, Reglement der Association «Sécurité dans l'Ouest lausannois», eigenes Polizeireglement Art. 87 bis). Offen: Seiten von renens.ch für das Abrufwerkzeug nicht lesbar, Anmeldung fehlt.
+- [x] Val-de-Travers (NE): am 2026-11-29 in einer Sitzung angelegt (Règlement de police 2019, geändert 2023, Arrêté concernant la taxe des chiens 2020, geändert 2021).
+- [x] Kerns (OW): am 2026-11-29 in einer Sitzung angelegt (Hundereglement 2006, Stand 2013, Änderungen seit 1. Januar 2025).
+- [x] Engelberg (OW): am 2026-11-29 in einer Sitzung angelegt (Reglement über die Hundehaltung und die Hundesteuer 2011, Tarif 2012).
+- [x] Altdorf (UR): am 2026-11-29 in einer Sitzung angelegt (Hundehalteverordnung 30.31 vom 1. Juni 2017).
+- [x] Bürglen (UR): am 2026-11-29 in einer Sitzung angelegt (Hundehalteverordnung 1994, Leinenpflicht im Schächenwald seit der Gemeindeversammlung vom 24. April 2025).
+- [x] Erstfeld (UR): am 2026-11-29 in einer Sitzung angelegt (Verordnung über das Halten der Hunde und die Hundetaxen 1996, Stand 2006).
+- [x] Locarno (TI): am 2026-11-29 in einer Sitzung angelegt (Ordinanza municipale sulla custodia dei cani 2014, Änderungen in Kraft seit 13. Mai 2026).
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Le Locle (NE), nachgeprüft am 2026-11-29: Leine und Bussen jetzt mit dem PDF des Règlement de police et des taxis (Édition du 30 mai 2024) belegt, Wortlaut gleich wie im Rapport de gestion. Neu: Busse CHF 60 bei nicht bezahlter Taxe (Arrêté du Conseil communal vom 17. Dezember 2025, in Kraft 1. Januar 2026). Offen: Anmeldestelle.

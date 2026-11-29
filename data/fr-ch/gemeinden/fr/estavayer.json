@@ -1,0 +1,56 @@
+{
+  "id": "estavayer",
+  "kanton": "fr",
+  "bfs": 2054,
+  "name": "Estavayer",
+  "ort": "Estavayer",
+  "in_ort": "à Estavayer",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "À Estavayer, la laisse est obligatoire toute l'année dans les zones d'habitations et dans le périmètre de la Grande Cariçaie, y compris dans ses forêts.",
+  "einleitung": "Le règlement de la commune sur la détention et l'imposition des chiens, en vigueur depuis le 13 octobre 2017, fixe l'impôt communal, les lieux où la laisse est obligatoire et ceux où les chiens sont interdits.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par année",
+      "text": "La commune prélève un impôt sur les chiens auprès de toute personne domiciliée dans la commune qui détient un chien. Il est dû dès le 6e mois à compter de la naissance du chien. Pour un chien né ou acquis en cours d'année, l'impôt est perçu au prorata, mais au minimum CHF 20 par année. Si vous quittez la commune ou si votre chien meurt, l'impôt est remboursé au prorata. Un décompte inférieur à CHF 20 n'est pas remboursé. La commune se fonde sur la banque de données AMICUS pour percevoir l'impôt. Exonérés: chiens d'aide, de l'armée, de la police et des gardes-faune, chiens d'avalanche, de recherche d'animaux blessés ou morts, de protection des troupeaux et de sauvetage actif, ainsi que les chiens utilisés dans le cadre du projet de prévention des accidents par morsure. Soustraction à l'impôt: amende de CHF 20 à CHF 1000, en plus de l'impôt dû. Version du règlement: 2017.",
+      "quellen": [
+        "fr_estavayer_reglement",
+        "fr_estavayer_livret"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "zones d'habitations et Grande Cariçaie, toute l'année",
+      "text": "Votre chien doit être tenu en laisse dans les zones d'habitations et dans le périmètre de la Grande Cariçaie, y compris dans les forêts de ce périmètre. À la plage communale, il n'est admis que sur les accès, au restaurant et au camping, et il y est tenu en laisse. En forêt, la laisse est obligatoire du 1er avril au 15 juillet. Les prescriptions relatives aux réserves naturelles sont réservées. Version du règlement: 2017.",
+      "quellen": [
+        "fr_estavayer_reglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, cours d'école, places de jeux, plage communale",
+      "text": "Les chiens sont interdits dans les cimetières, dans les cours des écoles, sur toutes les places de jeux publiques et dans le périmètre de la plage communale. À la plage, les accès, le restaurant et le camping font exception: votre chien y est admis, tenu en laisse. Les chiens d'utilité et de prévention ne sont pas concernés par ces interdictions. Version du règlement: 2017.",
+      "quellen": [
+        "fr_estavayer_reglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au préalable, au contrôle des habitants",
+      "text": "Si vous avez un chien ou souhaitez en acquérir un, vous remplissez le formulaire de recensement d'un chien, publié sur le site de la commune, et vous le transmettez au contrôle des habitants. Les nouveaux détenteurs et détentrices s'y déclarent au préalable. Le contrôle des habitants enregistre vos données personnelles dans la banque de données AMICUS. Vous recevez ensuite vos données d'utilisateur par courrier ou par e-mail, et votre vétérinaire peut enregistrer le chien. Les changements de nom et d'adresse s'annoncent directement au contrôle des habitants: rue de l'Hôtel de Ville 11, case postale 623, 1470 Estavayer-le-Lac, commune@estavayer.ch. Une annonce peut donner lieu à un émolument de chancellerie.",
+      "quellen": [
+        "fr_estavayer_chiens",
+        "fr_estavayer_livret",
+        "fr_estavayer_reglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à CHF 1000",
+      "text": "Selon la gravité du cas, le conseil communal prononce une amende de CHF 20 à CHF 1000 si vous laissez errer votre chien, si vous l'emmenez dans un lieu interdit ou si vous ne le tenez pas en laisse dans les zones d'habitations, dans la Grande Cariçaie ou à la plage. La même amende s'applique s'il souille le domaine public ou privé d'autrui, ou s'il porte préjudice aux exploitations agricoles, aux animaux de rente ou de compagnie, à la faune ou à la flore sauvages. Vous ramassez les déjections de votre chien et les jetez dans les installations communales prévues à cet effet. Vous pouvez faire réclamation par écrit auprès du conseil communal dans les dix jours. Version du règlement: 2017.",
+      "quellen": [
+        "fr_estavayer_reglement"
+      ]
+    }
+  ]
+}

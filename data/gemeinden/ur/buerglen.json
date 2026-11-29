@@ -1,0 +1,56 @@
+{
+  "id": "buerglen",
+  "kanton": "ur",
+  "bfs": 1205,
+  "name": "Bürglen",
+  "ort": "Bürglen",
+  "in_ort": "in Bürglen",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "In Bürglen gehört dein Hund in bestimmten Bereichen des Schächenwalds an die Leine. Die Hundehalteverordnung nennt dafür keine Jahreszeit.",
+  "einleitung": "In Bürglen gilt die Verordnung über die Hundetaxen und das Halten der Hunde (Hundehalteverordnung) vom 15. Dezember 1994, in Kraft seit 1. Januar 1995, zuletzt geändert an der Gemeindeversammlung vom 24. April 2025. Sie regelt Meldung, Hundetaxe, Leine und Aufsicht, Hundekot und Bussen.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 pro Jahr, im Berggebiet CHF 30",
+      "text": "Die Hundetaxe beträgt CHF 50 pro Jahr für Hunde, die nicht im Berggebiet gehalten werden, und CHF 30 für Hunde im Berggebiet. Zum Berggebiet gehören alle Grundstücke oberhalb der Linie Bannwald, Schrannen, Riedertalbach, Schächenbach, EWA-Brücke, unterster Spiss. Die Gemeindekasse erhebt die Taxe. Fällig ist sie jeweils am 31. Mai. Schaffst du den Hund nach dem 31. Mai an, ist sie fällig, sobald du ihn bei der Gemeindekanzlei meldest. Schaffst du den Hund nach dem 30. Juni an oder wird er erst danach sechs Monate alt, zahlst du die Hälfte. Für einen Hund, den du nach dem 1. November anschaffst, zahlst du im selben Jahr keine Taxe. Befreit sind Diensthunde von Polizei und anderen öffentlichen Diensten mit einer Bescheinigung der vorgesetzten Amtsstelle sowie ausgebildete Blinden-, Armee- und Rettungshunde wie Lawinen-, Sanitäts- und Katastrophenhunde, wenn du die Ausbildung und regelmässige Einsätze oder Prüfungen nachweist. In Härtefällen kann der Gemeinderat die Taxe auf begründetes Gesuch ganz oder teilweise erlassen. Für gewerbsmässige Hundezucht oder Hundehaltung kann die Taxe ermässigt oder pauschal festgesetzt werden.",
+      "quellen": [
+        "ur_buerglen_hhv"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindekanzlei",
+      "text": "Hältst du einen oder mehrere Hunde, die älter als sechs Monate sind, meldest du das der Gemeindekanzlei. Auch Zu- und Abgänge von Hunden meldest du. Jedes Jahr im Frühjahr weist die Gemeinde mit einem Anschlag auf diese Meldepflicht hin. Adresse der Gemeindekanzlei: Schulhausplatz 6, 6463 Bürglen, Telefon 041 874 10 40.",
+      "quellen": [
+        "ur_buerglen_hhv",
+        "ur_buerglen_kanzlei"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "in bestimmten Bereichen des Schächenwalds",
+      "text": "In bestimmten Bereichen des Schächenwalds führst du deinen Hund an der Leine. Welche Bereiche das sind, zeigt der Plan im Anhang der Hundehalteverordnung. Die Gemeindeversammlung hat diese Leinenpflicht am 24. April 2025 beschlossen. Läufige, bissige und kranke Hunde führst du immer an der Leine. In Wäldern, an Waldrändern und nachts im Freien lässt du deinen Hund nicht unbeaufsichtigt.",
+      "quellen": [
+        "ur_buerglen_hhv",
+        "ur_buerglen_hhv_plan",
+        "ur_buerglen_gv_2025"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort beseitigen",
+      "text": "Macht dein Hund sein Geschäft an einer ungeeigneten Stelle, beseitigst du den Kot sofort. Das gilt besonders an Orten, die stark von Fussgängern benutzt werden, und in landwirtschaftlichen Kulturen während der Vegetationszeit. Ist in zumutbarer Nähe eine Hundetoilette, benützt du sie. Du beaufsichtigst deinen Hund so, dass er Anlagen wie Strassen, Trottoirs, Geh- und Wanderwege, Gärten, den Friedhof, Parkanlagen und Kinderspielplätze nicht verunreinigt.",
+      "quellen": [
+        "ur_buerglen_hhv"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 1000",
+      "text": "Mit Busse bis CHF 1000 bestraft der Gemeinderat, wer gegen die Meldepflicht verstösst, wer die Vorschriften zum Schutz der öffentlichen Ordnung und zum Immissionsschutz verletzt, zum Beispiel die Leinenpflicht im Schächenwald, und wer wiederholt den Kot nicht beseitigt. In besonders leichten Fällen ist beim ersten Mal eine Verwarnung statt einer Busse möglich.",
+      "quellen": [
+        "ur_buerglen_hhv"
+      ]
+    }
+  ]
+}

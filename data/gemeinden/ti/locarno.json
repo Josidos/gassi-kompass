@@ -1,0 +1,64 @@
+{
+  "id": "locarno",
+  "kanton": "ti",
+  "bfs": 5113,
+  "uebersetzt_aus": "it",
+  "original": "c00f6451fe21",
+  "name": "Locarno",
+  "ort": "Locarno",
+  "in_ort": "in Locarno",
+  "hinweis_heute": "In Locarno gehört dein Hund, egal welcher Rasse, immer an die Leine, ausser in den signalisierten Freilaufzonen.",
+  "einleitung": "In Locarno stehen die lokalen Regeln für Hunde in der Ordinanza municipale sulla custodia dei cani (Gemeindeverordnung über die Hundehaltung) vom 13. Mai 2014. Die letzten Änderungen, die das Municipio (Stadtregierung) am 31. März 2026 beschlossen hat, gelten seit dem 13. Mai 2026.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Wohnst du in Locarno, zahlst du für jeden Hund, der älter als drei Monate ist, eine jährliche Taxe. Für die Wohngemeinde zählen die Daten, die im Hunderegister erfasst sind. Die Taxe beträgt CHF 100, oder CHF 75, wenn du eine AHV-Rente beziehst. Für einen Hund einer Rasse mit Einschränkungen zahlst du CHF 125, oder CHF 100, wenn du eine AHV-Rente beziehst.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "immer, ausser in den Freilaufzonen",
+      "text": "Dein Hund, egal welcher Rasse, gehört immer und ständig an die Leine. Es ist verboten, ihn unbeaufsichtigt auf öffentlichen Strassen und Plätzen, in Parks und auf Spielplätzen, in öffentlichen Gärten und in den Auengebieten (aree golenali) herumstreunen zu lassen. Ohne Leine darf er in den abgegrenzten und signalisierten Freilaufzonen sein. Hunde, die ein aggressives Verhalten zeigen, insbesondere solche, die eine Person oder andere Tiere verletzt oder zu verletzen gedroht haben, gelten als gefährlich: Sie gehören immer an die Leine und mit Maulkorb, auf öffentlichem Grund und auf privatem Grund, der dem öffentlichen Verkehr offensteht. Jedes Verhalten deines Hundes, das ihn gefährlich machen könnte, meldest du dem Municipio. Ausnahmen sind während ihres Einsatzes möglich bei Herdenschutz- und Hirtenhunden, Rettungshunden, Hunden der Polizei, des Grenzwachtkorps und der Armee, Hunden für Menschen mit Behinderungen und Jagdhunden.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Freilaufzonen",
+      "wert": "rechter Damm der Maggia",
+      "text": "Auf dem überschwemmbaren rechten Damm der Maggia, dem Damm Richtung Ascona und Losone, gibt es einen Bereich, in dem Hunde ganz frei gelassen werden können. Der Bereich ist signalisiert und eingerichtet und reicht von der alten Strassenbrücke bis zur neuen. Auch in den Freilaufzonen beaufsichtigst du deinen Hund ständig, damit er weder Menschen noch andere Tiere schädigen oder belästigen kann. Wenn nötig, rufst du ihn zurück oder leinst ihn wieder an.",
+      "quellen": [
+        "ti_locarno_cani",
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "gemäss den Schildern vor Ort",
+      "text": "Das Municipio kann den Zutritt von Hunden zu bestimmten Anlagen und Flächen des Gemeingebrauchs verbieten, zum Beispiel zu Spielplätzen und Parks. Das Zutrittsverbot ist signalisiert. Hunde mit Krankheiten, die auf Menschen oder andere Tiere übertragbar sind, dürfen nicht auf öffentlichen oder dem öffentlichen Verkehr offenstehenden Flächen geführt werden.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Polizia comunale, per E-Mail",
+      "text": "Neue Hundehaltende, Eigentümerwechsel und Adressänderungen werden der Polizia comunale (Gemeindepolizei) per E-Mail oder mit den Formularen des virtuellen Schalters der Stadt gemeldet. AMICUS-Kontakt der Polizia comunale: Via alla Morettina 9, 6600 Locarno, Telefon 091 756 33 11, amicus@locarno.ch. Ziehst du aus einem anderen Kanton oder aus einem anderen Land nach Locarno, meldest du deinen Hund sofort der Gemeinde. Das Gesuch um eine Bewilligung für einen Hund einer Rasse mit Einschränkungen reichst du beim Kommando der Polizia comunale ein.",
+      "quellen": [
+        "ti_locarno_cani",
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "mindestens CHF 200 für den Zutritt zu verbotenen Bereichen",
+      "text": "Verstösse gegen die Gemeindeverordnung werden mit einer Busse bis CHF 20 000 bestraft. Für die Fälle ohne Ordnungsbusse nach dem Regolamento cantonale sui cani (kantonale Hundeverordnung) wendet das Municipio Mindestbussen an: Zutritt zu verbotenen Bereichen CHF 200 (im Wiederholungsfall CHF 300), Störung der Ruhe CHF 100 (im Wiederholungsfall CHF 200). Beim ersten Verstoss kann sich das Municipio auch auf eine Verwarnung beschränken. Dein Hund darf die Ruhe in den Nachtstunden nicht stören.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    }
+  ]
+}

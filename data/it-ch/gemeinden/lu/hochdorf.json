@@ -1,0 +1,46 @@
+{
+  "id": "hochdorf",
+  "kanton": "lu",
+  "bfs": 1031,
+  "uebersetzt_aus": "de",
+  "original": "672e0a71178f",
+  "name": "Hochdorf",
+  "ort": "Hochdorf",
+  "in_ort": "a Hochdorf",
+  "einleitung": "Il Comune riscuote l'imposta sui cani in base al Gesetz über das Halten von Hunden (legge sulla detenzione di cani) del Cantone di Lucerna del 23 ottobre 1973. Per l'area di orti Moosbünte vale una Nutzungsverordnung (ordinanza d'uso) propria, con obbligo di guinzaglio.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 all'anno",
+      "text": "L'imposta sui cani ammonta a CHF 120 per anno civile. Il Comune la fattura nel primo semestre. È competente l'Abteilung Finanzen und Steuern (divisione finanze e imposte).",
+      "quellen": [
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Gemeindeverwaltung, Hauptstrasse 3",
+      "text": "Se detieni un cane per la prima volta e non hai ancora un conto nella banca dati AMICUS, ti rivolgi alla Gemeindeverwaltung (amministrazione comunale) di Hochdorf, Hauptstrasse 3, 6280 Hochdorf. Login e password per AMICUS li ricevi poi per iscritto. La prima registrazione è possibile anche tramite lo sportello online del Comune.",
+      "quellen": [
+        "lu_hochdorf_registrierung",
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "cestini per escrementi con sacchetti rossi",
+      "text": "Con le entrate dell'imposta sui cani il Comune finanzia, tra l'altro, una rete di cestini per gli escrementi dei cani in tutto il Comune. Presso questi cestini trovi speciali sacchetti rossi, nei quali puoi smaltire correttamente gli escrementi.",
+      "quellen": [
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "area di orti Moosbünte",
+      "text": "Se porti il tuo cane nell'area di orti Moosbünte, lo tieni rigorosamente al guinzaglio. L'ordinanza vale per tutte le parcelle di orto nella zona Moosbünte. Stato dell'ordinanza: 16 settembre 2021.",
+      "quellen": [
+        "lu_hochdorf_moosbuente"
+      ]
+    }
+  ]
+}

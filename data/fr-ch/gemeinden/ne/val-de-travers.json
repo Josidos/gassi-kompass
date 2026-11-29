@@ -1,0 +1,49 @@
+{
+  "id": "val-de-travers",
+  "kanton": "ne",
+  "bfs": 6512,
+  "name": "Val-de-Travers",
+  "ort": "Val-de-Travers",
+  "in_ort": "à Val-de-Travers",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "À Val-de-Travers, la laisse est obligatoire dans la zone d'urbanisation de la commune, dans les jardins publics et sur les terrains de sport communaux, aux abords immédiats des écoles et des crèches ainsi que dans les cimetières.",
+  "einleitung": "Les règles locales figurent dans le règlement de police du 30 septembre 2019, modifié en dernier lieu le 11 décembre 2023. La taxe des chiens est fixée par un arrêté du Conseil communal du 15 janvier 2020, modifié le 23 juin 2021.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien et par an",
+      "text": "La Commune perçoit une taxe annuelle de CHF 120 par chien. Ce montant s'applique depuis le 1er janvier 2022 et comprend la part de CHF 30 rétrocédée à l'État. Le Service des finances facture la taxe. Version de l'arrêté: 2021.",
+      "quellen": [
+        "ne_valdetravers_arrete",
+        "ne_valdetravers_gestion",
+        "ne_valdetravers_taxe",
+        "ne_valdetravers_portail"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "zone d'urbanisation, jardins publics, terrains de sport, abords des écoles et des crèches, cimetières",
+      "text": "Vous tenez votre chien en laisse dans la zone d'urbanisation de la commune, dans les jardins publics et sur les terrains de sport communaux, aux abords immédiats des écoles et des crèches ainsi que dans les cimetières. Vous veillez à ce que votre chien ne souille pas les jardins publics, les terrains de sport communaux, les cheminements piétonniers et les emplacements de jeux réservés aux enfants. À défaut, vous prenez toutes les mesures utiles pour rendre l'endroit propre. Version du règlement: 2024.",
+      "quellen": [
+        "ne_valdetravers_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au Service des finances, à Couvet",
+      "text": "Vous annoncez votre chien à la Commune, au Service des finances, rue des Collèges 2, 2108 Couvet. Vous remettez le formulaire d'annonce pour propriétaire de chien avec le carnet de vaccination. L'annonce sert à obtenir un numéro d'identification de la banque de données AMICUS et à facturer la taxe annuelle. Vous annoncez aussi un changement de coordonnées, un changement de propriétaire et la mort de l'animal. Si vous cédez votre chien, vous communiquez le nom et l'adresse exacte du nouveau propriétaire. Sinon, vous restez officiellement le propriétaire du chien et vous devez la taxe annuelle.",
+      "quellen": [
+        "ne_valdetravers_portail",
+        "ne_valdetravers_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 10 000",
+      "text": "Une infraction au règlement de police est passible d'une amende pouvant aller jusqu'à CHF 10 000. Les dispositions plus sévères du droit cantonal et fédéral sont réservées. Version du règlement: 2024.",
+      "quellen": [
+        "ne_valdetravers_police"
+      ]
+    }
+  ]
+}

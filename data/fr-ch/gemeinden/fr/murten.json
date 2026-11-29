@@ -1,0 +1,48 @@
+{
+  "id": "murten",
+  "kanton": "fr",
+  "bfs": 2275,
+  "uebersetzt_aus": "de",
+  "original": "8a537bf4c5e4",
+  "name": "Morat",
+  "ort": "Morat",
+  "in_ort": "à Morat",
+  "hinweis_heute": "À Morat, la laisse est obligatoire notamment le long de l'Uferpromenade, sur la Pantschau, dans la vieille ville, dans le Stadtgraben et dans le secteur de la gare.",
+  "einleitung": "Le Conseil général a édicté le Reglement über die Hundehaltung und die Hundesteuer (règlement sur la détention et l'imposition des chiens) le 10 mai 2023. Il s'applique depuis le 1er janvier 2024 et fixe les zones où la laisse est obligatoire, l'impôt sur les chiens de la commune et les amendes.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "La commune prélève un impôt sur les chiens qui lui est propre. Il s'applique à tous les détenteurs de chiens domiciliés à Morat. Le jour de référence pour la perception est le 30 juin. Pour un chien né ou acquis dans le courant de l'année, la commune perçoit l'impôt annuel entier. La banque de données AMICUS sert de registre fiscal. Sont exonérés les chiens d'aveugle et d'assistance formés dans un centre reconnu d'utilité publique, les chiens de l'armée, de la police, d'avalanche et de sauvetage, les chiens des gardes-faune et gardes-pêche, les chiens pour la recherche d'animaux blessés ou morts, les chiens de protection des troupeaux et les chiens du projet de prévention des morsures. État du règlement: 1er janvier 2024.",
+      "quellen": [
+        "fr_murten_steuern",
+        "fr_murten_hundereglement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "Uferpromenade, Pantschau, vieille ville, gare",
+      "text": "Votre chien doit être tenu en laisse le long de l'Uferpromenade et sur la Pantschau, dans la vieille ville, dans le Stadtgraben et dans le secteur de la gare, dans les bâtiments publics, aux arrêts sur le domaine public, sur les places de jeux pour enfants, dans les installations scolaires ainsi que sur les terrains de jeux et de sport. Sont exceptés les chiens des agents de sécurité en service et les chiens que le règlement exonère de l'impôt sur les chiens. Le règlement ne fixe aucune zone interdite aux chiens sur le territoire communal. État du règlement: 1er janvier 2024.",
+      "quellen": [
+        "fr_murten_hundereglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Einwohnerkontrolle, sans délai",
+      "text": "Avant que le vétérinaire puisse enregistrer votre chien dans la banque de données AMICUS, vous vous annoncez à l'Einwohnerkontrolle (contrôle des habitants) comme détenteur de chien. Vous recevez alors une carte PET avec vos données d'accès personnelles. Le règlement exige que vous annonciez sans délai à l'Einwohnerkontrolle de la commune de Morat que vous détenez un chien, ainsi que tout changement dans l'inscription de votre chien dans AMICUS. Einwohnerkontrolle: téléphone 026 672 62 90, einwohnerkontrolle@murten-morat.ch. État du règlement: 1er janvier 2024.",
+      "quellen": [
+        "fr_murten_amicus",
+        "fr_murten_hundereglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à CHF 1000",
+      "text": "Si vous laissez votre chien vagabonder, si vous ne respectez pas l'obligation de laisse dans les zones ou si votre chien salit l'espace public, par exemple parce que vous ne ramassez pas ses crottes, le Conseil communal prononce, selon la gravité du cas, une amende de CHF 20 à CHF 1000 par ordonnance pénale. Si vous soustrayez l'impôt sur les chiens, une amende de CHF 20 à CHF 1000 s'ajoute à l'impôt. Contre une ordonnance pénale, vous pouvez faire opposition par écrit auprès du Conseil communal dans les 10 jours suivant sa notification. État du règlement: 1er janvier 2024.",
+      "quellen": [
+        "fr_murten_hundereglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "locarno",
+  "kanton": "ti",
+  "bfs": 5113,
+  "name": "Locarno",
+  "ort": "Locarno",
+  "in_ort": "a Locarno",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "A Locarno il tuo cane, di qualsiasi razza, va tenuto sempre al guinzaglio, tranne nelle aree di svago per cani segnalate.",
+  "einleitung": "A Locarno le regole locali per i cani sono fissate nell'Ordinanza municipale sulla custodia dei cani del 13 maggio 2014. Le ultime modifiche, adottate dal Municipio il 31 marzo 2026, sono in vigore dal 13 maggio 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Se abiti a Locarno, paghi una tassa annuale per ogni cane di età superiore ai tre mesi. Per stabilire il Comune di residenza contano i dati registrati nell'anagrafe canina. La tassa è di CHF 100, o di CHF 75 se ricevi una rendita AVS. Per un cane di razza soggetta a restrizione paghi CHF 125, o CHF 100 se ricevi una rendita AVS.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "sempre, tranne nelle aree di svago",
+      "text": "Il tuo cane, di qualsiasi razza, va tenuto sempre e costantemente al guinzaglio. È vietato lasciarlo vagare incustodito su vie e piazze pubbliche, nei parchi e nei parchi gioco, nei giardini pubblici e nelle aree golenali. Senza guinzaglio può stare nelle aree di svago per cani delimitate e segnalate. I cani che mostrano un comportamento aggressivo, in particolare quelli che hanno ferito o minacciato di ferire una persona o altri animali, sono considerati pericolosi: vanno sempre tenuti al guinzaglio e con la museruola, sull'area pubblica e sull'area privata aperta al pubblico transito. Ogni comportamento del tuo cane che possa renderlo pericoloso va annunciato al Municipio. Possono fare eccezione, durante il loro impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, della polizia, delle Guardie di confine e dell'esercito, i cani per persone con disabilità e i cani da caccia.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Aree di svago",
+      "wert": "argine destro della Maggia",
+      "text": "Sull'argine sommergibile destro della Maggia, quello verso Ascona e Losone, c'è una zona dove i cani possono essere lasciati completamente liberi. La zona è segnalata e attrezzata e va dal vecchio ponte stradale fino a quello nuovo. Anche nelle aree di svago devi sorvegliare costantemente il tuo cane, perché non possa nuocere né dare fastidio a persone o ad altri animali. Se necessario lo richiami o lo rimetti al guinzaglio.",
+      "quellen": [
+        "ti_locarno_cani",
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "secondo la segnaletica sul posto",
+      "text": "Il Municipio può vietare l'accesso dei cani a determinati impianti e aree d'uso comune, per esempio parchi gioco e parchi. Il divieto di accesso è segnalato. I cani con malattie trasmissibili a persone o ad altri animali non possono essere condotti su aree pubbliche o aperte al pubblico transito.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "alla Polizia comunale, per e-mail",
+      "text": "Nuovi proprietari di cani, cambiamenti di proprietà e cambiamenti d'indirizzo si notificano alla Polizia comunale per e-mail o con i moduli dello Sportello virtuale della Città. Contatto AMICUS della Polizia comunale: Via alla Morettina 9, 6600 Locarno, telefono 091 756 33 11, amicus@locarno.ch. Se ti trasferisci a Locarno da un altro Cantone o da un altro Paese, notifichi subito il tuo cane al Comune. La domanda di autorizzazione per un cane di razza soggetta a restrizione va inoltrata al Comando della Polizia comunale.",
+      "quellen": [
+        "ti_locarno_cani",
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "almeno CHF 200 per l'accesso alle aree vietate",
+      "text": "Le infrazioni all'ordinanza comunale sono punite con una multa fino a CHF 20 000. Per i casi senza multa disciplinare secondo il Regolamento cantonale sui cani, il Municipio applica multe minime: accesso alle aree vietate CHF 200 (in caso di recidiva CHF 300), disturbo della quiete CHF 100 (in caso di recidiva CHF 200). Alla prima infrazione il Municipio può anche limitarsi a un ammonimento. Il tuo cane non deve disturbare la quiete nelle ore notturne.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    }
+  ]
+}

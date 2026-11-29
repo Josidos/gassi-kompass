@@ -184,3 +184,13 @@ Die Glieder der Kette haben jede Originalfassung Satz für Satz gelesen und noti
 - Kanton St. Gallen, «Hunde als Beruf»: Schwelle (laut Zusammenfassung «mehr als fünf Plätze») und die Fachinformation zur Ausbildungspflicht nicht wörtlich gelesen, darum nicht aufgenommen. Zu Hundeschulen und Ausführdiensten nichts gefunden.
 - Kanton Wallis: Medienmitteilung vom 12.11.2025 nennt eine Vernehmlassung bis 19.01.2026 zur Teilrevision des AGTSchG und zu einem neuen Hundegesetz (HuG), unter anderem mit vom Veterinäramt zugelassenen Ausbildnern für die obligatorische Ausbildung. Ob und ab wann es gilt, ist nicht geprüft (Lauf vom 28.11.2026, Themenfeld «Hunde als Beruf»). Bei der nächsten Nachprüfung von vs.json klären.
 - [ ] Kanton Neuenburg, Feld `gewerbe`: Merkblatt «Pensions pour chiens et chats» des SCAV (`https://www.ne.ch/autorites/DDTE/SCAV/animaux/Documents/PensionsChiensChats.pdf`) lesen, am 28.11.2026 lieferte das Abrufwerkzeug nur den Seitenrahmen. Danach Pensionen und Betreuung ergänzen, falls belegt.
+- [ ] Neue Gemeinden vom 29.11.2026, offene Punkte (in einer Sitzung im Browser von Joss nachsehen):
+  - Châtel-Saint-Denis (FR): Der Wortlaut des Reglements stammt aus dem Protokoll des Conseil général vom 6. Oktober 2021. Das PDF des geltenden Reglements (`0958_001.pdf`, verlinkt auf der Seite «Règlements») und das Règlement d'application gegenlesen und als Quelle nehmen.
+  - Gibloux (FR): Das Reglement von 2016 ist nur als Scan ohne Text verlinkt, Leine und Bussen stammen aus den Gemeindeblättern 2017 und 2019. Im Browser lesen, dann `uebersicht` auf die Steuerseite setzen.
+  - Estavayer (FR): Meldefrist widersprüchlich (Gemeinde 30 Tage, Kantonsdatei 10 und 15 Tage), dafür das RDCh lesen. Das Règlement de police 2023 nicht gelesen.
+  - Murten (FR): Feld `uebersicht` für `fr_murten_hundereglement` ergänzen, wenn `murten-morat.ch/reglemente/12895` die Datei `_doc/5018644` verlinkt.
+  - Renens (VD): Seiten von renens.ch für das Abrufwerkzeug nicht lesbar. Anmeldung (Stelle, Frist) und Gesamtbetrag der Steuer nachtragen, Herkunft der beiden PDF über eine Seite der Gemeinde bestätigen.
+  - Villars-sur-Glâne (FR): Genehmigungsdatum des Reglements von 2018 fehlt im veröffentlichten PDF.
+  - Langenthal (BE): Im Stadtrat vom 24. Juni 2024 war ein neues Ortspolizei-Reglement angekündigt. Beim Nachprüfen die Kapitelseite «Öffentliche Sicherheit» ansehen.
+  - Collombey-Muraz (VS): Bussen des Friedhofreglements im PDF unleserlich, zwei Seiten der Gemeinde nennen verschiedene Fristen für die Versicherungsbestätigung (31. März und 15. Mai).
+  - Nendaz (VS): Seite des Office de la population nicht erreichbar, Anmeldestelle nur aus der Mitteilung 2026 («secrétariat de la commune»).

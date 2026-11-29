@@ -1,0 +1,67 @@
+{
+  "id": "saviese",
+  "kanton": "vs",
+  "bfs": 6265,
+  "uebersetzt_aus": "fr",
+  "original": "2e8030054e79",
+  "name": "Savièse",
+  "ort": "Savièse",
+  "in_ort": "a Savièse",
+  "hinweis_heute": "A Savièse, chi usa la place des Binii tiene il cane al guinzaglio in ogni momento.",
+  "einleitung": "Il Règlement de police (regolamento di polizia) di Savièse, omologato dal Conseil d'Etat (Consiglio di Stato) il 16 aprile 2025, riprende le regole del Cantone sul guinzaglio. Il Règlement relatif au domaine public (regolamento sul demanio pubblico), omologato il 18 settembre 2024, vieta ai cani l'accesso a determinati luoghi pubblici.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 130 all'anno",
+      "text": "L'imposta sui cani ammonta a CHF 130. È annuale e non può essere frazionata in base alla durata della detenzione del cane. Ritiri la medaglietta presso la Police municipale (polizia comunale) al più tardi il 30 marzo di ogni anno. Se prendi un cane nel corso dell'anno, paghi l'intera imposta entro 15 giorni, oppure appena il cane ha compiuto 6 mesi.",
+      "quellen": [
+        "vs_saviese_taxe"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "alla Police municipale, medaglietta CHF 10",
+      "text": "Se hai appena acquistato un cane, devi iscriverlo presso la Police municipale di Savièse. Porti l'attestato dell'assicurazione di responsabilità civile per detentori di cani e l'attestato dell'inserimento del microchip. Ritiri la medaglietta presso la Police municipale, pagando CHF 10 in contanti. Un cambiamento di indirizzo o di detentore e la morte del cane si annunciano a AMICUS e alla Police municipale. In caso di decesso fornisci un giustificativo. Se il tuo cane scompare, informa subito la Police municipale (tel. 027 396 10 60, casella postale 32, 1965 Savièse).",
+      "quellen": [
+        "vs_saviese_inscription",
+        "vs_saviese_changement",
+        "vs_saviese_police_municipale"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "in ogni momento sulla place des Binii",
+      "text": "Sulla place des Binii, l'ex piazza d'armi dell'esercito svizzero, il Comune chiede a chi usa la zona di tenere il cane al guinzaglio in ogni momento. Altrove il Règlement de police riprende i luoghi in cui il Cantone impone il guinzaglio, salvo decisione contraria dell'autorità comunale.",
+      "quellen": [
+        "vs_saviese_binii",
+        "vs_saviese_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cortili e piazzali delle scuole, campi sportivi, aiuole",
+      "text": "Negli spazi pubblici del Comune, il Règlement relatif au domaine public vieta a cani e animali da reddito l'accesso alle aiuole e alle piantagioni degli spazi verdi, ai cortili e piazzali delle scuole e ai campi sportivi per tutti. Secondo il Règlement de police, l'autorità può vietare l'accesso ai cani anche ad altri luoghi pubblici, quando la loro presenza può pregiudicare l'ordine, la sicurezza, l'igiene o la salute. Versione del Règlement relatif au domaine public: 2024.",
+      "quellen": [
+        "vs_saviese_domaine_public",
+        "vs_saviese_police"
+      ]
+    },
+    {
+      "titel": "Aree di svago",
+      "wert": "parco per cani, dalle 8h00 alle 21h00",
+      "text": "Il Comune mette a disposizione dei suoi residenti un parco per cani. I cani possono muoversi liberamente, in un recinto che deve restare sempre chiuso. Il tuo cane deve essere annunciato al Comune, portare la medaglietta comunale, avere un microchip ed essere vaccinato. È accompagnato da una persona di almeno 16 anni e resta sempre sotto il suo controllo. Ogni accompagnatore porta al massimo due cani. I cani aggressivi o pericolosi, i cani con sintomi di malattia e le femmine in calore non sono ammessi. Raccogli gli escrementi e ripari i danni, per esempio le buche nel prato. Versione del regolamento: 2019.",
+      "quellen": [
+        "vs_saviese_parc_canin"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 10 a CHF 10'000, demanio pubblico: da CHF 500 a CHF 100'000",
+      "text": "Un'infrazione al Règlement de police commessa da un adulto è punita con una multa di almeno CHF 10 e al massimo CHF 10'000, se non rientra nel diritto penale federale o cantonale. Per una persona minorenne la multa non può superare CHF 1'000. Chi viola il Règlement relatif au domaine public, che stabilisce i luoghi vietati ai cani, rischia una multa da CHF 500 a CHF 100'000. Ogni cane vagante viene messo in custodia (fourrière). Se non rispetti il Règlement de police, il tuo cane può anche essere messo in custodia (fourrière) quando motivi di sicurezza pubblica o di protezione degli animali lo giustificano, oltre alla multa e alle spese. Versione del Règlement relatif au domaine public: 2024.",
+      "quellen": [
+        "vs_saviese_police",
+        "vs_saviese_domaine_public"
+      ]
+    }
+  ]
+}

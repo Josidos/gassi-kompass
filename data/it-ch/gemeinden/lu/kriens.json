@@ -1,0 +1,38 @@
+{
+  "id": "kriens",
+  "kanton": "lu",
+  "bfs": 1059,
+  "uebersetzt_aus": "de",
+  "original": "7e666af7e1b3",
+  "name": "Kriens",
+  "ort": "Kriens",
+  "in_ort": "a Kriens",
+  "einleitung": "Per l'obbligo di guinzaglio e i divieti di accesso, la città di Kriens rinvia alla Verordnung (ordinanza) del Cantone sulla detenzione di cani.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 all'anno",
+      "text": "L'imposta sui cani ammonta a CHF 120 per anno civile. Per un cane da guardia che detieni per proteggere un edificio isolato sono CHF 60, per un cane da fattoria in un'azienda agricola CHF 40. Per questi due importi serve una richiesta scritta. La fattura arriva nel primo trimestre dell'anno.",
+      "quellen": [
+        "lu_kriens_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Einwohnerkontrolle, Stadtplatz 1",
+      "text": "Invii le richieste e i documenti relativi all'imposta sui cani all'Einwohnerkontrolle (controllo abitanti) della città di Kriens, Stadtplatz 1, 6010 Kriens, oppure per e-mail agli Einwohnerservices (einwohnerservice@kriens.ch). Se il tuo cane è esentato dall'imposta, presenti una conferma al momento della notifica del cane. Se cambia il tuo indirizzo, lo comunichi all'Einwohnerkontrolle con il modulo online della città. I dati relativi al cane li modifichi tu stesso in AMICUS.",
+      "quellen": [
+        "lu_kriens_hundesteuer",
+        "lu_kriens_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "sacchetti rossi presso i cestini per escrementi",
+      "text": "Con l'imposta sui cani la città finanzia, tra l'altro, una rete di cestini per gli escrementi dei cani e di contenitori per rifiuti appositamente attrezzati in tutto il Comune. Lì ottieni sacchetti rossi per gli escrementi. I sacchetti rossi annodati puoi gettarli in qualsiasi cestino pubblico. Per la passeggiata puoi portare con te uno o due sacchetti rossi di riserva.",
+      "quellen": [
+        "lu_kriens_hundehaltung"
+      ]
+    }
+  ]
+}

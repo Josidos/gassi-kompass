@@ -1,0 +1,67 @@
+{
+  "id": "saviese",
+  "kanton": "vs",
+  "bfs": 6265,
+  "uebersetzt_aus": "fr",
+  "original": "2e8030054e79",
+  "name": "Savièse",
+  "ort": "Savièse",
+  "in_ort": "in Savièse",
+  "hinweis_heute": "In Savièse gehört dein Hund auf der place des Binii jederzeit an die Leine.",
+  "einleitung": "Das Règlement de police (Polizeireglement) von Savièse, vom Conseil d'Etat (Staatsrat) am 16. April 2025 homologiert, übernimmt die Regeln des Kantons zur Leine. Das Règlement relatif au domaine public (Reglement über den öffentlichen Grund), homologiert am 18. September 2024, verbietet Hunden den Zutritt zu bestimmten öffentlichen Orten.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 130 pro Jahr",
+      "text": "Die Hundetaxe beträgt CHF 130. Sie wird jährlich erhoben und kann nicht nach der Haltedauer des Hundes aufgeteilt werden. Du holst die Marke spätestens am 30. März jedes Jahres bei der Police municipale (Gemeindepolizei) ab. Nimmst du im Lauf des Jahres einen Hund auf, bezahlst du die ganze Taxe innerhalb von 15 Tagen oder sobald der Hund 6 Monate alt ist.",
+      "quellen": [
+        "vs_saviese_taxe"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Police municipale, Marke CHF 10",
+      "text": "Wenn du soeben einen Hund erworben hast, musst du ihn bei der Police municipale von Savièse anmelden. Du bringst die Bestätigung der Haftpflichtversicherung für Hundehaltende und die Bestätigung über das Setzen des Mikrochips mit. Die Marke holst du bei der Police municipale ab, gegen Barzahlung von CHF 10. Eine Adress- oder Halteränderung und der Tod des Hundes werden bei AMICUS und bei der Police municipale gemeldet. Bei einem Todesfall legst du einen Nachweis vor. Wenn dein Hund verschwindet, informiere sofort die Police municipale (Tel. 027 396 10 60, Postfach 32, 1965 Savièse).",
+      "quellen": [
+        "vs_saviese_inscription",
+        "vs_saviese_changement",
+        "vs_saviese_police_municipale"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "jederzeit auf der place des Binii",
+      "text": "Auf der place des Binii, dem ehemaligen Waffenplatz der Schweizer Armee, verlangt die Gemeinde von den Nutzenden des Gebiets, den Hund jederzeit an der Leine zu halten. Anderswo übernimmt das Règlement de police die Orte, an denen der Kanton die Leine vorschreibt, ausser die Gemeindebehörde entscheidet anders.",
+      "quellen": [
+        "vs_saviese_binii",
+        "vs_saviese_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Pausenplätze und Schulhöfe, Sportplätze, Blumenbeete",
+      "text": "Auf den öffentlichen Flächen der Gemeinde verbietet das Règlement relatif au domaine public Hunden und Nutztieren den Zutritt zu Blumenbeeten und Pflanzungen der Grünflächen, zu Pausenplätzen und Schulhöfen und zu Sportplätzen für alle. Laut dem Règlement de police kann die Behörde Hunden auch den Zutritt zu anderen öffentlichen Orten verbieten, wenn ihre Anwesenheit die Ordnung, die Sicherheit, die Hygiene oder die Gesundheit beeinträchtigen kann. Fassung des Règlement relatif au domaine public: 2024.",
+      "quellen": [
+        "vs_saviese_domaine_public",
+        "vs_saviese_police"
+      ]
+    },
+    {
+      "titel": "Freilaufzonen",
+      "wert": "Hundepark, 8.00 bis 21.00 Uhr",
+      "text": "Die Gemeinde stellt ihren Einwohnerinnen und Einwohnern einen Hundepark zur Verfügung. Die Hunde können sich dort frei bewegen, in einem Gehege, das ständig geschlossen bleiben muss. Dein Hund muss bei der Gemeinde gemeldet sein, die Gemeindemarke tragen, einen Mikrochip haben und geimpft sein. Er wird von einer Person von mindestens 16 Jahren begleitet und bleibt ständig unter ihrer Kontrolle. Jede begleitende Person nimmt höchstens zwei Hunde mit. Aggressive oder gefährliche Hunde, Hunde mit Krankheitssymptomen und läufige Hündinnen sind nicht zugelassen. Du nimmst den Kot auf und behebst Schäden, zum Beispiel Löcher im Rasen. Fassung des Reglements: 2019.",
+      "quellen": [
+        "vs_saviese_parc_canin"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 10 bis CHF 10'000, öffentlicher Grund: CHF 500 bis CHF 100'000",
+      "text": "Ein Verstoss gegen das Règlement de police, den eine erwachsene Person begeht, wird mit einer Busse von mindestens CHF 10 und höchstens CHF 10'000 bestraft, wenn er nicht unter das Strafrecht des Bundes oder des Kantons fällt. Bei einer minderjährigen Person darf die Busse CHF 1'000 nicht übersteigen. Wer gegen das Règlement relatif au domaine public verstösst, das die für Hunde verbotenen Orte festlegt, muss mit einer Busse von CHF 500 bis CHF 100'000 rechnen. Jeder streunende Hund wird in Verwahrung genommen (fourrière). Hältst du das Règlement de police nicht ein, kann dein Hund zusätzlich zur Busse und zu den Kosten ebenfalls in Verwahrung genommen werden, wenn Gründe der öffentlichen Sicherheit oder des Tierschutzes es rechtfertigen. Fassung des Règlement relatif au domaine public: 2024.",
+      "quellen": [
+        "vs_saviese_police",
+        "vs_saviese_domaine_public"
+      ]
+    }
+  ]
+}

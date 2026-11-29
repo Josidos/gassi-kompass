@@ -1,0 +1,64 @@
+{
+  "id": "collombey-muraz",
+  "kanton": "vs",
+  "bfs": 6152,
+  "name": "Collombey-Muraz",
+  "ort": "Collombey-Muraz",
+  "in_ort": "à Collombey-Muraz",
+  "geprueft": "2026-11-29",
+  "einleitung": "Le règlement de police commun à Monthey, Collombey-Muraz, Massongex et Vérossaz, homologué par le Conseil d'Etat le 22 mars 2022, reprend les règles du canton sur la laisse. Il permet aussi à l'autorité d'interdire l'accès des chiens dans certains lieux publics.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 130 par an",
+      "text": "La commune prélève un impôt annuel de CHF 130, montant fixé par décision du Conseil communal du 12 octobre 2015. Vous le payez avant le 31 mars de chaque année. L'impôt n'est pas fractionné selon la durée de garde du chien, et rien n'est remboursé en cas de déménagement ou de décès de l'animal. Si vous ne l'avez pas payé pour le 31 mars, une amende peut s'ajouter à l'impôt.",
+      "quellen": [
+        "vs_collombeymuraz_impot",
+        "vs_collombeymuraz_chiens",
+        "vs_monthey_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au service des contributions",
+      "text": "Si vous avez un nouveau chien, vous remplissez le formulaire détenteur de chien et l'apportez au service des contributions. Vous y recevez un identifiant, pour que votre vétérinaire puisse inscrire votre chien dans AMICUS. Dès que le chien est enregistré, vous payez l'impôt à la commune. Pour payer l'impôt, vous présentez l'attestation d'assurance responsabilité civile pour détenteur de chien, valable jusqu'au 31 janvier de l'année suivante, et l'attestation AMICUS avec le numéro de la puce. L'administration communale se trouve rue des Dents-du-Midi 44, 1868 Collombey.",
+      "quellen": [
+        "vs_collombeymuraz_chiens",
+        "vs_collombeymuraz_impot"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "aussi au lac des Chauderets",
+      "text": "Selon le bulletin d'information de la commune d'août 2025, les chiens doivent être tenus en laisse au lac des Chauderets, près du couvert du Bochet. La partie sud du lac est interdite aux piétons.",
+      "quellen": [
+        "vs_collombeymuraz_bulletin"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières",
+      "text": "Le règlement des cimetières interdit les animaux dans l'enceinte des cimetières, sauf ceux qui accompagnent une personne atteinte d'un handicap.",
+      "quellen": [
+        "vs_collombeymuraz_cimetieres"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "à ramasser sur la voie publique",
+      "text": "Le règlement de police vous oblige à ramasser les crottes de votre chien sur la voie publique. La commune met à disposition le dispositif nécessaire pour les ramasser et les éliminer.",
+      "quellen": [
+        "vs_monthey_police",
+        "vs_collombeymuraz_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 10 à CHF 5'000",
+      "text": "Une infraction au règlement de police commise par un adulte est punie d'une amende de CHF 10 au moins et de CHF 5'000 au plus. Les dispositions des législations fédérales et cantonales demeurent réservées. Tout chien errant est mis en fourrière. En cas d'infraction au règlement, votre chien peut aussi être mis en fourrière, en plus de l'amende et des frais.",
+      "quellen": [
+        "vs_monthey_police"
+      ]
+    }
+  ]
+}

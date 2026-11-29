@@ -1,0 +1,64 @@
+{
+  "id": "locarno",
+  "kanton": "ti",
+  "bfs": 5113,
+  "uebersetzt_aus": "it",
+  "original": "c00f6451fe21",
+  "name": "Locarno",
+  "ort": "Locarno",
+  "in_ort": "à Locarno",
+  "hinweis_heute": "À Locarno, votre chien, quelle que soit sa race, doit toujours être tenu en laisse, sauf dans les espaces de liberté pour chiens signalés.",
+  "einleitung": "À Locarno, les règles locales pour les chiens figurent dans l'Ordinanza municipale sulla custodia dei cani (ordonnance municipale sur la garde des chiens) du 13 mai 2014. Les dernières modifications, adoptées par le Municipio (exécutif communal) le 31 mars 2026, sont en vigueur depuis le 13 mai 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "Si vous habitez à Locarno, vous payez une taxe annuelle pour chaque chien de plus de trois mois. Pour déterminer la commune de domicile, ce sont les données enregistrées dans le registre des chiens qui comptent. La taxe est de CHF 100, ou de CHF 75 si vous touchez une rente AVS. Pour un chien de race soumise à restrictions, vous payez CHF 125, ou CHF 100 si vous touchez une rente AVS.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "toujours, sauf dans les espaces de liberté",
+      "text": "Votre chien, quelle que soit sa race, doit être tenu en laisse en tout temps et en permanence. Il est interdit de le laisser vagabonder sans surveillance sur les rues et places publiques, dans les parcs et les places de jeux, dans les jardins publics et dans les zones alluviales. Sans laisse, il peut se trouver dans les espaces de liberté pour chiens délimités et signalés. Les chiens qui montrent un comportement agressif, en particulier ceux qui ont blessé ou menacé de blesser une personne ou d'autres animaux, sont considérés comme dangereux: ils doivent toujours être tenus en laisse et muselés, sur le domaine public et sur le domaine privé ouvert à la circulation publique. Tout comportement de votre chien qui pourrait le rendre dangereux doit être annoncé au Municipio. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite du bétail, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Espaces de liberté",
+      "wert": "digue droite de la Maggia",
+      "text": "Sur la digue droite inondable de la Maggia, celle qui va vers Ascona et Losone, il y a une zone où les chiens peuvent être laissés complètement libres. La zone est signalée et équipée et va de l'ancien pont routier jusqu'au nouveau. Même dans les espaces de liberté pour chiens, vous surveillez constamment votre chien, afin qu'il ne puisse ni nuire ni déranger des personnes ou d'autres animaux. Si nécessaire, vous le rappelez ou le remettez en laisse.",
+      "quellen": [
+        "ti_locarno_cani",
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "selon la signalisation sur place",
+      "text": "Le Municipio peut interdire l'accès des chiens à certaines installations et zones d'usage commun, par exemple les places de jeux et les parcs. L'interdiction d'accès est signalée. Les chiens atteints de maladies transmissibles à des personnes ou à d'autres animaux ne peuvent pas être conduits sur des zones publiques ou ouvertes à la circulation publique.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la Polizia comunale, par e-mail",
+      "text": "Les nouveaux propriétaires de chiens, les changements de propriété et les changements d'adresse sont annoncés à la Polizia comunale (police communale) par e-mail ou avec les formulaires du guichet virtuel de la Ville. Contact AMICUS de la Polizia comunale: Via alla Morettina 9, 6600 Locarno, téléphone 091 756 33 11, amicus@locarno.ch. Si vous déménagez à Locarno depuis un autre canton ou un autre pays, vous annoncez immédiatement votre chien à la commune. La demande d'autorisation pour un chien de race soumise à restrictions doit être adressée au Commandement de la Polizia comunale.",
+      "quellen": [
+        "ti_locarno_cani",
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "au moins CHF 200 pour l'accès aux zones interdites",
+      "text": "Les infractions à l'ordonnance communale sont punies d'une amende jusqu'à CHF 20 000. Pour les cas sans amende d'ordre selon le Regolamento cantonale sui cani (règlement cantonal sur les chiens), le Municipio applique des amendes minimales: accès aux zones interdites CHF 200 (en cas de récidive CHF 300), trouble de la tranquillité CHF 100 (en cas de récidive CHF 200). À la première infraction, le Municipio peut aussi se limiter à un avertissement. Votre chien ne doit pas troubler la tranquillité durant la nuit.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    }
+  ]
+}

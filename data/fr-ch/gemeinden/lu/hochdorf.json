@@ -1,0 +1,46 @@
+{
+  "id": "hochdorf",
+  "kanton": "lu",
+  "bfs": 1031,
+  "uebersetzt_aus": "de",
+  "original": "672e0a71178f",
+  "name": "Hochdorf",
+  "ort": "Hochdorf",
+  "in_ort": "à Hochdorf",
+  "einleitung": "La commune prélève l'impôt sur les chiens sur la base du Gesetz über das Halten von Hunden (loi sur la détention de chiens) du canton de Lucerne du 23 octobre 1973. Pour le jardin collectif Moosbünte, une Nutzungsverordnung (ordonnance d'utilisation) propre s'applique, avec laisse obligatoire.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par an",
+      "text": "L'impôt sur les chiens s'élève à CHF 120 par année civile. La commune le facture au premier semestre. Le service compétent est l'Abteilung Finanzen und Steuern (division des finances et des impôts).",
+      "quellen": [
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Gemeindeverwaltung, Hauptstrasse 3",
+      "text": "Si vous détenez un chien pour la première fois et n'avez pas encore de compte dans la banque de données AMICUS, vous vous adressez à la Gemeindeverwaltung (administration communale) de Hochdorf, Hauptstrasse 3, 6280 Hochdorf. Vous recevez ensuite par écrit l'identifiant et le mot de passe pour AMICUS. Le premier enregistrement est aussi possible par le guichet en ligne de la commune.",
+      "quellen": [
+        "lu_hochdorf_registrierung",
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "poubelles à crottes avec sacs rouges",
+      "text": "Avec les recettes de l'impôt sur les chiens, la commune finance notamment un réseau de poubelles à crottes de chien dans toute la commune. Près de ces poubelles, vous trouvez des sacs spéciaux rouges dans lesquels vous pouvez éliminer proprement les crottes de chien.",
+      "quellen": [
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "jardin collectif Moosbünte",
+      "text": "Si vous emmenez votre chien dans le jardin collectif Moosbünte, vous le tenez strictement en laisse. L'ordonnance s'applique à toutes les parcelles de jardin du secteur Moosbünte. État de l'ordonnance: 16 septembre 2021.",
+      "quellen": [
+        "lu_hochdorf_moosbuente"
+      ]
+    }
+  ]
+}

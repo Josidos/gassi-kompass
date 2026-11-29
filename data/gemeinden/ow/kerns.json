@@ -1,0 +1,56 @@
+{
+  "id": "kerns",
+  "kanton": "ow",
+  "bfs": 1404,
+  "name": "Kerns",
+  "ort": "Kerns",
+  "in_ort": "in Kerns",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "Das Hundereglement von Kerns schreibt in und entlang den Wäldern die kurze Leine vor, ohne eine Jahreszeit zu nennen.",
+  "einleitung": "In Kerns gilt das Reglement über das Halten von Hunden und die Hundesteuer (Hundereglement) vom 27. November 2006. Seine letzten Änderungen gelten seit 1. Januar 2025. Für Hundesteuer und Anmeldung ist die Finanzverwaltung der Gemeinde zuständig.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 110 pro Hund und Jahr",
+      "text": "Die Hundesteuer beträgt CHF 110 pro Hund und Jahr. Für landwirtschaftlich gehaltene Hunde zahlst du CHF 30 für den ersten Hund pro Landwirtschaftsbetrieb und CHF 110 für den zweiten und jeden weiteren. Steuerpflichtig ist dein Hund ab einem Alter von sechs Monaten. Schaffst du ihn nach dem 30. Juni an oder wird er erst dann sechs Monate alt, zahlst du die Hälfte. Für Hunde, die du nach dem 1. November anschaffst, zahlst du im selben Jahr nichts. Stirbt dein Hund oder verkaufst du ihn, kannst du ihn im selben Steuerjahr ohne neue Steuer ersetzen. Die Rechnung bezahlst du innert 30 Tagen. Befreit sind Hunde, für die du die Steuer schon in einer anderen Gemeinde bezahlt hast, und unter bestimmten Bedingungen zum Beispiel Dienst-, Militär-, Schweiss- und Blindenführhunde.",
+      "quellen": [
+        "ow_kerns_hundereglement",
+        "ow_kerns_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf Strassen, Spazierwegen und im Wald",
+      "text": "An die kurze Leine gehört dein Hund in öffentlich zugänglichen Lokalen wie Gastwirtschaften und Läden, in öffentlichen Anlagen, auf Vitaparcours, auf Strassen und Spazierwegen, in und entlang den Wäldern und auf Wanderwegen durch besetzte Alpen oder Viehweiden. Ausgenommen sind Hunde beim Viehtrieb. Eine Jahreszeit nennt das Reglement dafür nicht. Läufige, bissige und kranke Hunde führst du immer an der Leine, bissige zusätzlich mit Maulkorb. Ausserhalb deines Grundstücks darfst du deinen Hund nicht unbeaufsichtigt herumlaufen lassen.",
+      "quellen": [
+        "ow_kerns_hundereglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe, Badeanstalten, Spielplätze und weitere",
+      "text": "Du darfst deinen Hund nicht mitführen oder laufen lassen in Friedhöfen, Badeanstalten, Schulsportanlagen und Alters- und Pflegeheimanlagen, auf öffentlichen Kinderspielplätzen und auf öffentlichen Spiel- und Sportfeldern. Ausnahmen für Hundesport-Veranstaltungen bewilligt die zuständige Verwaltungsstelle der Gemeinde.",
+      "quellen": [
+        "ow_kerns_hundereglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "aufnehmen und beseitigen",
+      "text": "Führst du deinen Hund in öffentlich zugänglichen Lokalen und öffentlichen Anlagen, auf öffentlichen Strassen und Spazierwegen oder durch genutztes Landwirtschaftsgebiet, nimmst du seinen Kot auf und beseitigst ihn. Ausgenommen sind Halterinnen und Halter von Blindenhunden und von Jagdhunden auf der Jagd.",
+      "quellen": [
+        "ow_kerns_hundereglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Finanzverwaltung",
+      "text": "Du meldest deinen Hund bei der Finanzverwaltung der Gemeinde an, Sarnerstrasse 5. Ausserdem muss er in der Datenbank AMICUS registriert sein. Bist du neu Hundehalterin oder Hundehalter, registrierst du dich laut Merkblatt der Gemeinde zuerst bei der Gemeindeverwaltung und erhältst eine Personen-ID, die es für die Registrierung deines Hundes braucht (Stand des Merkblatts: 2023). Besitzerwechsel, Adressänderungen und den Tod des Hundes meldest du der Finanzverwaltung und in AMICUS. Für Änderungen deines Namens oder deiner Adresse und für einen Halterwechsel gilt eine Frist von 30 Tagen.",
+      "quellen": [
+        "ow_kerns_hundesteuer",
+        "ow_kerns_amicus",
+        "ow_kerns_hundereglement"
+      ]
+    }
+  ]
+}

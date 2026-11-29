@@ -1,0 +1,57 @@
+{
+  "id": "buerglen",
+  "kanton": "ur",
+  "bfs": 1205,
+  "uebersetzt_aus": "de",
+  "original": "91e513f8bc55",
+  "name": "Comune di Bürglen",
+  "ort": "Bürglen",
+  "in_ort": "a Bürglen",
+  "hinweis_heute": "A Bürglen il tuo cane va tenuto al guinzaglio in determinate zone dello Schächenwald. La Hundehalteverordnung (ordinanza sulla detenzione dei cani) non indica una stagione per questo obbligo.",
+  "einleitung": "A Bürglen vale la Verordnung über die Hundetaxen und das Halten der Hunde (Hundehalteverordnung, ordinanza sull'imposta sui cani e sulla detenzione dei cani) del 15 dicembre 1994, in vigore dal 1° gennaio 1995, modificata da ultimo dall'assemblea comunale del 24 aprile 2025. Disciplina notifica, imposta sui cani, guinzaglio e sorveglianza, escrementi e multe.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 50 all'anno, in zona di montagna CHF 30",
+      "text": "L'imposta sui cani è di CHF 50 all'anno per i cani che non sono tenuti in zona di montagna e di CHF 30 per i cani tenuti in zona di montagna. Della zona di montagna fanno parte tutti i fondi al di sopra della linea Bannwald, Schrannen, Riedertalbach, Schächenbach, EWA-Brücke, unterster Spiss. La cassa comunale riscuote l'imposta. È dovuta ogni anno il 31 maggio. Se acquisti il cane dopo il 31 maggio, è dovuta non appena lo annunci alla Gemeindekanzlei (cancelleria comunale). Se acquisti il cane dopo il 30 giugno o se compie sei mesi solo dopo quella data, paghi la metà. Per un cane che acquisti dopo il 1° novembre non paghi l'imposta nello stesso anno. Sono esentati i cani di servizio della polizia e di altri servizi pubblici con un attestato dell'ufficio superiore nonché i cani per ciechi, dell'esercito e da soccorso addestrati, come cani da valanga, sanitari e da catastrofe, se comprovi l'addestramento e impieghi o esami regolari. Nei casi di rigore il Gemeinderat (esecutivo comunale) può condonare l'imposta in tutto o in parte su richiesta motivata. Per l'allevamento o la detenzione di cani a titolo professionale l'imposta può essere ridotta o fissata in modo forfettario.",
+      "quellen": [
+        "ur_buerglen_hhv"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "alla Gemeindekanzlei",
+      "text": "Se detieni uno o più cani di età superiore a sei mesi, lo annunci alla Gemeindekanzlei. Annunci anche i nuovi arrivi e le uscite di cani. Ogni anno in primavera il Comune ricorda questo obbligo di notifica con un'affissione. Indirizzo della Gemeindekanzlei: Schulhausplatz 6, 6463 Bürglen, telefono 041 874 10 40.",
+      "quellen": [
+        "ur_buerglen_hhv",
+        "ur_buerglen_kanzlei"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "in determinate zone dello Schächenwald",
+      "text": "In determinate zone dello Schächenwald tieni il tuo cane al guinzaglio. Quali siano queste zone lo mostra il piano nell'allegato della Hundehalteverordnung. L'assemblea comunale ha deciso questo obbligo di guinzaglio il 24 aprile 2025. I cani in calore, mordaci e malati li tieni sempre al guinzaglio. Nei boschi, ai margini del bosco e di notte all'aperto non lasci il tuo cane senza sorveglianza.",
+      "quellen": [
+        "ur_buerglen_hhv",
+        "ur_buerglen_hhv_plan",
+        "ur_buerglen_gv_2025"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "eliminare subito",
+      "text": "Se il tuo cane fa i suoi bisogni in un luogo inadatto, elimini subito gli escrementi. Vale in particolare nei luoghi molto frequentati dai pedoni e nelle colture agricole durante il periodo vegetativo. Se a una distanza ragionevole c'è un bagno per cani, lo usi. Sorvegli il tuo cane in modo che non sporchi impianti come strade, marciapiedi, sentieri pedonali ed escursionistici, giardini, il cimitero, parchi e parchi giochi per bambini.",
+      "quellen": [
+        "ur_buerglen_hhv"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 1000",
+      "text": "Il Gemeinderat punisce con una multa fino a CHF 1000 chi viola l'obbligo di notifica, chi viola le disposizioni sulla protezione dell'ordine pubblico e contro le immissioni, per esempio l'obbligo di guinzaglio nello Schächenwald, e chi non elimina ripetutamente gli escrementi. Nei casi particolarmente lievi la prima volta è possibile un ammonimento invece di una multa.",
+      "quellen": [
+        "ur_buerglen_hhv"
+      ]
+    }
+  ]
+}

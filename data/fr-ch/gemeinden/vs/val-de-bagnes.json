@@ -1,0 +1,45 @@
+{
+  "id": "val-de-bagnes",
+  "kanton": "vs",
+  "bfs": 6037,
+  "name": "Val de Bagnes",
+  "ort": "Val de Bagnes",
+  "in_ort": "à Val de Bagnes",
+  "geprueft": "2026-11-29",
+  "einleitung": "Le règlement de police de Val de Bagnes, approuvé par le Conseil général le 19 juin 2024 et homologué par le Conseil d'Etat, reprend les règles du canton sur la laisse. Il permet à l'autorité d'interdire l'accès des chiens dans certains lieux publics, quand leur présence peut porter atteinte à l'ordre, à la sécurité, à l'hygiène ou à la santé.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par an",
+      "text": "L'impôt sur les chiens se monte à CHF 120. Il est annuel et ne peut pas être fractionné selon la durée de garde du chien. Vous le payez au plus tard le 31 mars de chaque année. Les chiens exonérés de l'impôt doivent tout de même être annoncés à la commune pour le contrôle des attestations.",
+      "quellen": [
+        "vs_valdebagnes_chien"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la Police municipale, au Châble ou à Verbier",
+      "text": "Si vous venez d'acquérir un chien, vous devez l'inscrire auprès de la Police municipale. Ses guichets se trouvent au Châble, chemin de l'Eglise 8, et à Verbier, rue de la Poste 22A. Vous apportez le carnet de santé ou le passeport du chien et l'attestation d'assurance responsabilité civile pour détenteur de chien.",
+      "quellen": [
+        "vs_valdebagnes_chien",
+        "vs_valdebagnes_police_municipale"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "sur la voie publique et dans les parcelles agricoles",
+      "text": "Le règlement de police vous oblige à ramasser les crottes de votre chien sur la voie publique et dans les parcelles agricoles, à cause de la néosporose, un risque sanitaire pour le bétail. Vous devez disposer du matériel nécessaire.",
+      "quellen": [
+        "vs_valdebagnes_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 10 à CHF 10'000",
+      "text": "Une infraction au règlement de police commise par un adulte est punie d'une amende de CHF 10 au moins et de CHF 10'000 au plus, si elle ne relève pas du droit pénal fédéral ou cantonal. Pour une personne mineure, l'amende ne peut pas dépasser CHF 1'000. Tout chien errant est mis en fourrière. Si vous ne respectez pas le règlement, votre chien peut aussi être mis en fourrière lorsque la sécurité publique ou la protection des animaux le justifie, en plus de l'amende et des frais.",
+      "quellen": [
+        "vs_valdebagnes_police"
+      ]
+    }
+  ]
+}

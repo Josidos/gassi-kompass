@@ -1,0 +1,49 @@
+{
+  "id": "ittigen",
+  "kanton": "be",
+  "bfs": 362,
+  "uebersetzt_aus": "de",
+  "original": "1be580b6b467",
+  "name": "Ittigen",
+  "ort": "Ittigen",
+  "in_ort": "a Ittigen",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane all'anno",
+      "text": "L'imposta sui cani ammonta a CHF 100 per cane all'anno. Sei soggetto all'imposta se il 1° agosto hai il domicilio a Ittigen e se in quel giorno il tuo cane ha più di sei mesi. La fattura arriva in agosto e va pagata entro 30 giorni dalla data della fattura. Se detieni un cane e non hai ricevuto la fattura, ti rivolgi alla Steuerverwaltung (amministrazione fiscale). I cani della polizia, militari, di sicurezza, da valanga, da catastrofe, da montagna e da ricerca su superficie sono esentati dall'imposta su richiesta. A tal fine presenti un attestato o una conferma, per esempio del datore di lavoro. Le basi sono il Reglement e la Verordnung über die Hundetaxe del 2013 (regolamento e ordinanza sull'imposta sui cani).",
+      "quellen": [
+        "be_ittigen_hundetaxe",
+        "be_ittigen_merkblatt",
+        "be_ittigen_reglement",
+        "be_ittigen_verordnung"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Steuerverwaltung, entro un mese",
+      "text": "Notifichi il tuo cane al Comune entro un mese e ne notifichi anche la cancellazione (Reglement über die Hundetaxe del 2013, art. 3). È competente la Steuerverwaltung presso il Dienstleistungszentrum (centro servizi), Rain 7. La notifica si fa di persona allo sportello oppure online. I cambiamenti, come un cambio di detentore, un nuovo indirizzo o la morte del cane, li notifichi ad AMICUS e inoltre alla Steuerverwaltung.",
+      "quellen": [
+        "be_ittigen_reglement",
+        "be_ittigen_anmeldung",
+        "be_ittigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 200 per un cane non notificato",
+      "text": "Se un controllo mostra che non hai notificato il tuo cane, devi aspettarti, secondo il promemoria del Comune, una multa di CHF 200 oltre all'imposta dovuta.",
+      "quellen": [
+        "be_ittigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "nei contenitori Robi-Dog",
+      "text": "Secondo il promemoria del Comune, gli escrementi dei cani non vanno nei rifiuti generici né sulla strada. Usa i contenitori Robi-Dog messi a disposizione. Presso la Steuerverwaltung al Dienstleistungszentrum o presso il Werkhof (cantiere comunale) puoi ritirare gratuitamente contenitori Robi-Dog.",
+      "quellen": [
+        "be_ittigen_merkblatt"
+      ]
+    }
+  ]
+}

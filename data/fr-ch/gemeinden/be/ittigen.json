@@ -1,0 +1,49 @@
+{
+  "id": "ittigen",
+  "kanton": "be",
+  "bfs": 362,
+  "uebersetzt_aus": "de",
+  "original": "1be580b6b467",
+  "name": "Ittigen",
+  "ort": "Ittigen",
+  "in_ort": "à Ittigen",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "L'impôt sur les chiens s'élève à CHF 100 par chien et par an. Vous y êtes assujetti si, le 1er août, vous avez votre domicile à Ittigen et si, ce jour-là, votre chien a plus de six mois. La facture arrive en août et doit être payée dans les 30 jours à compter de la date de la facture. Si vous détenez un chien et n'avez pas reçu de facture, vous vous adressez à la Steuerverwaltung (administration fiscale). Les chiens de police, militaires, de sécurité, d'avalanche, de catastrophe, de montagne et de recherche de surface sont exonérés de l'impôt sur demande. Pour cela, vous présentez une pièce justificative ou une confirmation, par exemple de l'employeur. Les bases sont le Reglement et la Verordnung über die Hundetaxe de 2013 (règlement et ordonnance sur l'impôt sur les chiens).",
+      "quellen": [
+        "be_ittigen_hundetaxe",
+        "be_ittigen_merkblatt",
+        "be_ittigen_reglement",
+        "be_ittigen_verordnung"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Steuerverwaltung, dans un délai d'un mois",
+      "text": "Vous annoncez votre chien à la commune dans un délai d'un mois et vous en annoncez aussi la radiation (Reglement über die Hundetaxe de 2013, art. 3). Le service compétent est la Steuerverwaltung au Dienstleistungszentrum (centre de services), Rain 7. L'annonce se fait en personne au guichet ou en ligne. Les changements, comme un changement de détenteur, une nouvelle adresse ou la mort du chien, vous les annoncez à AMICUS et en plus à la Steuerverwaltung.",
+      "quellen": [
+        "be_ittigen_reglement",
+        "be_ittigen_anmeldung",
+        "be_ittigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 200 pour un chien non annoncé",
+      "text": "Si un contrôle montre que vous n'avez pas annoncé votre chien, vous devez, selon la notice de la commune, vous attendre à une amende de CHF 200 en plus de l'impôt dû.",
+      "quellen": [
+        "be_ittigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "dans les conteneurs Robi-Dog",
+      "text": "Selon la notice de la commune, les crottes de chien ne vont ni dans les déchets ordinaires ni sur la route. Utilisez les conteneurs Robi-Dog prévus à cet effet. Vous pouvez obtenir gratuitement des conteneurs Robi-Dog auprès de la Steuerverwaltung au Dienstleistungszentrum ou au Werkhof (voirie).",
+      "quellen": [
+        "be_ittigen_merkblatt"
+      ]
+    }
+  ]
+}

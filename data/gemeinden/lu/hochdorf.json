@@ -1,0 +1,45 @@
+{
+  "id": "hochdorf",
+  "kanton": "lu",
+  "bfs": 1031,
+  "name": "Hochdorf",
+  "ort": "Hochdorf",
+  "in_ort": "in Hochdorf",
+  "geprueft": "2026-11-29",
+  "einleitung": "Die Gemeinde erhebt die Hundesteuer gestützt auf das Gesetz über das Halten von Hunden des Kantons Luzern vom 23. Oktober 1973. Für die Gartenanlage Moosbünte gilt eine eigene Nutzungsverordnung mit Leinenpflicht.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Jahr",
+      "text": "Die Hundesteuer beträgt CHF 120 pro Kalenderjahr. Die Gemeinde stellt sie im ersten Halbjahr in Rechnung. Zuständig ist die Abteilung Finanzen und Steuern.",
+      "quellen": [
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Gemeindeverwaltung, Hauptstrasse 3",
+      "text": "Hältst du zum ersten Mal einen Hund und hast noch kein Konto in der Datenbank AMICUS, meldest du dich bei der Gemeindeverwaltung Hochdorf, Hauptstrasse 3, 6280 Hochdorf. Login und Passwort für AMICUS bekommst du danach schriftlich. Die erste Registrierung geht auch über den Online-Schalter der Gemeinde.",
+      "quellen": [
+        "lu_hochdorf_registrierung",
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Hundekoteimer mit roten Säcken",
+      "text": "Mit den Einnahmen aus der Hundesteuer finanziert die Gemeinde unter anderem ein Netz von Hundekoteimern in der ganzen Gemeinde. Bei diesen Eimern findest du rote Spezialsäcke, in denen du den Hundekot sauber entsorgen kannst.",
+      "quellen": [
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Gartenanlage Moosbünte",
+      "text": "Bringst du deinen Hund in die Gartenanlage Moosbünte mit, führst du ihn strikt an der Leine. Die Verordnung gilt für alle Gartenparzellen im Gebiet Moosbünte. Stand der Verordnung: 16. September 2021.",
+      "quellen": [
+        "lu_hochdorf_moosbuente"
+      ]
+    }
+  ]
+}

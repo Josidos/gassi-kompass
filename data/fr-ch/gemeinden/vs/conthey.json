@@ -1,0 +1,45 @@
+{
+  "id": "conthey",
+  "kanton": "vs",
+  "bfs": 6023,
+  "name": "Conthey",
+  "ort": "Conthey",
+  "in_ort": "à Conthey",
+  "geprueft": "2026-11-29",
+  "einleitung": "Le règlement de police de Conthey, homologué par le Conseil d'Etat le 15 septembre 2021, renvoie à la loi cantonale pour la laisse. Il oblige à ramasser les crottes, fixe les amendes et permet à l'autorité d'interdire l'accès des chiens dans certains lieux publics.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 150 par an",
+      "text": "La commune prélève un impôt de CHF 150 par an pour tout chien âgé de plus de 6 mois, si son propriétaire ou détenteur est domicilié en Valais ou y réside plus de trois mois par année. Pour vos questions sur l'impôt, vous vous adressez à l'Office de la population, route de Savoie 54, 1975 St-Séverin.",
+      "quellen": [
+        "vs_conthey_population"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières",
+      "text": "Votre chien n'a pas accès aux cimetières: le règlement des cimetières en interdit l'accès aux animaux. Une infraction à ce règlement est passible d'une amende de CHF 100 à CHF 3'000. Selon le règlement de police, l'autorité peut aussi interdire l'accès des chiens dans certains lieux publics, lorsque leur présence est de nature à porter atteinte à l'ordre, à la sécurité, à l'hygiène ou à la santé. Version du règlement des cimetières: 1995. Version du règlement de police: 2021.",
+      "quellen": [
+        "vs_conthey_cimetieres",
+        "vs_conthey_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "sur la voie publique et dans la zone agricole",
+      "text": "Vous devez ramasser les crottes de votre chien sur la voie publique et disposer du matériel nécessaire. Dans la zone agricole aussi, vous les ramassez, qu'il y ait ou non un dispositif pour les collecter et les éliminer. Version du règlement: 2021.",
+      "quellen": [
+        "vs_conthey_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 10 à CHF 10'000",
+      "text": "Une infraction au règlement de police est punie d'une amende de CHF 10 au moins et de CHF 10'000 au plus, si elle ne relève pas du droit pénal fédéral ou cantonal. Pour une personne mineure, l'amende ne peut pas dépasser CHF 1'000. Le Tribunal de police est compétent pour réprimer ces infractions. Tout chien errant est mis en fourrière. Si vous ne respectez pas le règlement, votre chien peut aussi être mis en fourrière lorsque la sécurité publique ou la protection des animaux le justifie, en plus de l'amende et des frais. Version du règlement: 2021.",
+      "quellen": [
+        "vs_conthey_police"
+      ]
+    }
+  ]
+}

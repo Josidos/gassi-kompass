@@ -1,0 +1,38 @@
+{
+  "id": "kriens",
+  "kanton": "lu",
+  "bfs": 1059,
+  "uebersetzt_aus": "de",
+  "original": "7e666af7e1b3",
+  "name": "Kriens",
+  "ort": "Kriens",
+  "in_ort": "à Kriens",
+  "einleitung": "Pour l'obligation de laisse et les interdictions d'accès, la ville de Kriens renvoie à la Verordnung (ordonnance) du canton sur la détention de chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par an",
+      "text": "L'impôt sur les chiens s'élève à CHF 120 par année civile. Pour un chien de garde que vous détenez pour protéger un bâtiment isolé, il est de CHF 60, pour un chien de ferme dans une exploitation agricole de CHF 40. Pour ces deux montants, une demande écrite est nécessaire. La facture arrive au premier trimestre de l'année.",
+      "quellen": [
+        "lu_kriens_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Einwohnerkontrolle, Stadtplatz 1",
+      "text": "Vous envoyez les demandes et les documents relatifs à l'impôt sur les chiens à l'Einwohnerkontrolle (contrôle des habitants) de la ville de Kriens, Stadtplatz 1, 6010 Kriens, ou par courriel aux Einwohnerservices (einwohnerservice@kriens.ch). Si votre chien est exonéré de l'impôt, vous présentez une confirmation lors de l'annonce du chien. Si votre adresse change, vous l'annoncez à l'Einwohnerkontrolle avec le formulaire en ligne de la ville. Les données relatives au chien, vous les modifiez vous-même dans AMICUS.",
+      "quellen": [
+        "lu_kriens_hundesteuer",
+        "lu_kriens_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "sachets rouges aux poubelles à crottes",
+      "text": "Avec l'impôt sur les chiens, la ville finance notamment un réseau de poubelles à crottes de chien et de conteneurs à déchets spécialement équipés dans toute la commune. Vous y obtenez des sachets rouges pour crottes de chien. Vous pouvez jeter les sachets rouges noués dans n'importe quelle poubelle publique. Pour la promenade, vous pouvez emporter un ou deux sachets rouges en réserve.",
+      "quellen": [
+        "lu_kriens_hundehaltung"
+      ]
+    }
+  ]
+}

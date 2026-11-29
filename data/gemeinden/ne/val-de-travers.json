@@ -1,0 +1,50 @@
+{
+  "id": "val-de-travers",
+  "kanton": "ne",
+  "bfs": 6512,
+  "uebersetzt_aus": "fr",
+  "original": "69e9823edd3f",
+  "name": "Val-de-Travers",
+  "ort": "Val-de-Travers",
+  "in_ort": "in Val-de-Travers",
+  "hinweis_heute": "In Val-de-Travers gilt Leinenpflicht im Siedlungsgebiet der Gemeinde, in den öffentlichen Gärten und auf den Sportplätzen der Gemeinde, in unmittelbarer Umgebung von Schulen und Kinderkrippen sowie auf den Friedhöfen.",
+  "einleitung": "Die lokalen Regeln stehen im règlement de police (Polizeireglement) vom 30. September 2019, zuletzt geändert am 11. Dezember 2023. Die Hundetaxe legt ein arrêté (Beschluss) des Conseil communal (Gemeinderat) vom 15. Januar 2020 fest, geändert am 23. Juni 2021.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Die Gemeinde erhebt eine jährliche Taxe von CHF 120 pro Hund. Dieser Betrag gilt seit dem 1. Januar 2022 und enthält den Anteil von CHF 30, der an den Kanton abgetreten wird. Der Service des finances (Finanzdienst) stellt die Taxe in Rechnung. Stand des Beschlusses: 2021.",
+      "quellen": [
+        "ne_valdetravers_arrete",
+        "ne_valdetravers_gestion",
+        "ne_valdetravers_taxe",
+        "ne_valdetravers_portail"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Siedlungsgebiet, öffentliche Gärten, Sportplätze, Umgebung von Schulen und Kinderkrippen, Friedhöfe",
+      "text": "Du führst deinen Hund an der Leine im Siedlungsgebiet (zone d'urbanisation) der Gemeinde, in den öffentlichen Gärten und auf den Sportplätzen der Gemeinde, in unmittelbarer Umgebung von Schulen und Kinderkrippen sowie auf den Friedhöfen. Du sorgst dafür, dass dein Hund die öffentlichen Gärten, die Sportplätze der Gemeinde, die Fusswege und die Spielplätze für Kinder nicht verschmutzt. Andernfalls triffst du alle nötigen Massnahmen, um den Ort zu reinigen. Stand des Polizeireglements: 2024.",
+      "quellen": [
+        "ne_valdetravers_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim Service des finances in Couvet",
+      "text": "Du meldest deinen Hund bei der Gemeinde an, beim Service des finances, rue des Collèges 2, 2108 Couvet. Du gibst das Anmeldeformular für Hundehaltende zusammen mit dem Impfausweis ab. Die Anmeldung dient dazu, eine Identifikationsnummer der Datenbank AMICUS zu erhalten und die jährliche Taxe in Rechnung zu stellen. Du meldest auch eine Änderung der Kontaktdaten, einen Eigentümerwechsel und den Tod des Tiers. Gibst du deinen Hund ab, teilst du Name und genaue Adresse der neuen Eigentümerin oder des neuen Eigentümers mit. Sonst bleibst du amtlich Eigentümerin oder Eigentümer des Hundes und schuldest die jährliche Taxe.",
+      "quellen": [
+        "ne_valdetravers_portail",
+        "ne_valdetravers_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 10 000",
+      "text": "Ein Verstoss gegen das Polizeireglement kann mit einer Busse bis CHF 10 000 geahndet werden. Die strengeren Bestimmungen des kantonalen und des Bundesrechts bleiben vorbehalten. Stand des Polizeireglements: 2024.",
+      "quellen": [
+        "ne_valdetravers_police"
+      ]
+    }
+  ]
+}

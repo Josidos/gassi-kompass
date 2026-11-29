@@ -1,0 +1,66 @@
+{
+  "id": "saviese",
+  "kanton": "vs",
+  "bfs": 6265,
+  "name": "Savièse",
+  "ort": "Savièse",
+  "in_ort": "à Savièse",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "À Savièse, les usagers de la place des Binii tiennent leur chien en laisse en tout temps.",
+  "einleitung": "Le règlement de police de Savièse, homologué par le Conseil d'Etat le 16 avril 2025, reprend les règles du canton sur la laisse. Le règlement relatif au domaine public, homologué le 18 septembre 2024, interdit aux chiens l'accès à certains lieux publics.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 130 par an",
+      "text": "L'impôt sur les chiens se monte à CHF 130. Il est annuel et ne peut pas être fractionné selon la durée de garde du chien. Vous retirez la marque auprès de la police municipale au plus tard le 30 mars de chaque année. Si vous prenez un chien en cours d'année, vous payez l'impôt entier dans les 15 jours, ou dès que le chien a atteint l'âge de 6 mois.",
+      "quellen": [
+        "vs_saviese_taxe"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la police municipale, médaille CHF 10",
+      "text": "Si vous venez d'acquérir un chien, vous devez l'inscrire auprès de la police municipale de Savièse. Vous apportez l'attestation d'assurance responsabilité civile du détenteur et l'attestation de pose de la puce électronique. Vous retirez la médaille auprès de la police municipale, contre paiement de CHF 10 en espèces. Un changement d'adresse ou de détenteur et la mort du chien s'annoncent à AMICUS et à la police municipale. Pour un décès, vous fournissez un justificatif. Si votre chien disparaît, informez immédiatement la police municipale (tél. 027 396 10 60, case postale 32, 1965 Savièse).",
+      "quellen": [
+        "vs_saviese_inscription",
+        "vs_saviese_changement",
+        "vs_saviese_police_municipale"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en tout temps sur la place des Binii",
+      "text": "Sur la place des Binii, l'ancienne place d'armes de l'armée suisse, la commune demande aux usagers de la zone de tenir leur chien en laisse en tout temps. Ailleurs, le règlement de police reprend les lieux où le canton impose la laisse, sauf décision contraire de l'autorité communale.",
+      "quellen": [
+        "vs_saviese_binii",
+        "vs_saviese_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "préaux et cours d'école, terrains de sports, massifs de fleurs",
+      "text": "Dans les espaces publics de la commune, le règlement relatif au domaine public interdit aux chiens et aux animaux de rente d'accéder aux massifs de fleurs et aux plantations des espaces verts, aux préaux et cours d'école et aux terrains de sports pour tous. Selon le règlement de police, l'autorité peut aussi interdire l'accès des chiens à d'autres lieux publics, lorsque leur présence est de nature à porter atteinte à l'ordre, à la sécurité, à l'hygiène ou à la santé. Version du règlement relatif au domaine public: 2024.",
+      "quellen": [
+        "vs_saviese_domaine_public",
+        "vs_saviese_police"
+      ]
+    },
+    {
+      "titel": "Espaces de liberté",
+      "wert": "parc canin, de 8h00 à 21h00",
+      "text": "La commune met un parc canin à la disposition de ses résidents. Les chiens peuvent s'y ébattre en toute liberté, dans un enclos qui doit rester fermé en permanence. Votre chien doit être annoncé à la commune, porter la médaille communale, être muni d'une puce électronique et vacciné. Il est accompagné d'une personne de 16 ans au moins et reste sous son contrôle permanent. Chaque accompagnant prend deux chiens au plus. Les chiens agressifs ou dangereux, les chiens qui présentent des symptômes de maladie et les femelles en chaleur ne sont pas admis. Vous ramassez les crottes et réparez les dégâts, par exemple les trous dans le gazon. Version du règlement: 2019.",
+      "quellen": [
+        "vs_saviese_parc_canin"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 10 à CHF 10'000, domaine public: CHF 500 à CHF 100'000",
+      "text": "Une contravention au règlement de police commise par un adulte, si elle ne relève pas du droit pénal fédéral ou cantonal, est punie d'une amende de CHF 10 au moins et de CHF 10'000 au plus. Pour une personne mineure, l'amende ne peut pas dépasser CHF 1'000. Les contrevenants au règlement relatif au domaine public, qui fixe les lieux interdits aux chiens, sont passibles d'une amende de CHF 500 à CHF 100'000. Tout chien errant est mis en fourrière. Si vous ne respectez pas le règlement de police, votre chien peut aussi être mis en fourrière lorsque des motifs de sécurité publique ou de protection des animaux le justifient, en plus de l'amende et des frais. Version du règlement relatif au domaine public: 2024.",
+      "quellen": [
+        "vs_saviese_police",
+        "vs_saviese_domaine_public"
+      ]
+    }
+  ]
+}
