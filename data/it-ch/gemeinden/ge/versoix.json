@@ -1,0 +1,48 @@
+{
+  "id": "versoix",
+  "kanton": "ge",
+  "bfs": 6644,
+  "uebersetzt_aus": "fr",
+  "original": "de92f2a57494",
+  "name": "Versoix",
+  "ort": "Versoix",
+  "in_ort": "a Versoix",
+  "einleitung": "A Versoix diversi luoghi sono vietati ai cani, anche al guinzaglio, in particolare i parchi e le spiagge della Bécassine e di Port-Choiseul. Il Comune indica quattro aree di svago.",
+  "karten": [
+    {
+      "titel": "Accesso vietato",
+      "wert": "spiagge della Bécassine e di Port-Choiseul, Joli-Port, parc du Raisin",
+      "text": "Anche al guinzaglio, il tuo cane non ha accesso al parc de la crèche Fleurimage, agli Anciens Bains, al parc du Raisin, a Joli-Port, al parco e alla spiaggia della Bécassine né al parco e alla spiaggia di Port-Choiseul.",
+      "quellen": [
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Aree di svago per cani",
+      "wert": "Bécassière, Braille, Bois de la Fernasse, Papeterie",
+      "text": "Il Comune indica quattro aree di svago per cani: Bécassière, Braille, Bois de la Fernasse e Papeterie. Pubblica anche una piantina delle aree libere e dei luoghi vietati ai cani.",
+      "quellen": [
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "contrassegno alla reception del municipio",
+      "text": "Il tuo cane porta al collare il contrassegno annuale numerato. Lo ritiri alla reception della mairie (municipio), route de Suisse 18, dal 1° gennaio. È valido fino al 31 marzo dell'anno successivo. Presenti un documento d'identità, la prova della registrazione del cane in AMICUS, l'attestato dell'assicurazione di responsabilità civile per chi detiene un cane valido per l'anno in corso e il libretto delle vaccinazioni con una vaccinazione contro la rabbia valida. Se hai appena preso un cane, ti presenti anche alla reception della mairie per registrare i tuoi dati in AMICUS. Lì ottieni un numero d'identità personale, che trasmetti al tuo veterinario.",
+      "quellen": [
+        "ge_versoix_medailles",
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Imposta sui cani",
+      "wert": "100 centimes additionnels",
+      "text": "I centimes additionnels (centesimi addizionali) del Comune si aggiungono all'imposta cantonale. Secondo la tabella dell'amministrazione fiscale cantonale erano di 100 centimes, cioè il 100 % dell'imposta cantonale, ogni anno dal 2021 al 2025. Per un primo cane erano CHF 50 in più. L'imposta è prelevata direttamente dal Cantone: l'amministrazione fiscale cantonale ti invia la fattura d'imposta. Questa fattura non ti dispensa dal ritirare il contrassegno.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_versoix_medailles"
+      ]
+    }
+  ]
+}

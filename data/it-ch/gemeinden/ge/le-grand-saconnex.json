@@ -1,0 +1,69 @@
+{
+  "id": "le-grand-saconnex",
+  "kanton": "ge",
+  "bfs": 6623,
+  "uebersetzt_aus": "fr",
+  "original": "9ef74fe3b9b9",
+  "name": "Le Grand-Saconnex",
+  "ort": "Grand-Saconnex",
+  "in_ort": "a Le Grand-Saconnex",
+  "einleitung": "A Le Grand-Saconnex il regolamento del Conseil administratif (Consiglio amministrativo) concernente parchi, passeggiate, giardini pubblici, campi sportivi, cortili scolastici e dintorni delle scuole fissa le regole per i cani in questi luoghi. È stato adottato il 6 giugno 2013 e modificato il 18 giugno 2015 e il 24 agosto 2017.",
+  "freilaufzonen": [
+    {
+      "name": "Chapeau-du-Curé",
+      "text": "Parcella di 7100 m², accesso dal chemin Chapeau-du-Curé, accanto alla scuola La Tour. Il tuo cane può scorrazzare liberamente."
+    },
+    {
+      "name": "Parc des Délices",
+      "text": "Parcella di 340 m², accesso dall'Ancienne-Route o dalla route de Colovrex. Il tuo cane può scorrazzare liberamente."
+    },
+    {
+      "name": "Parc Sarasin",
+      "text": "Il parc Sarasin, raggiungibile dal chemin Edouard-Sarasin accanto a Palexpo, dispone anche di un parco per cani."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_grandsaconnex_chapeau",
+    "ge_grandsaconnex_delices",
+    "ge_grandsaconnex_sarasin"
+  ],
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "nei parchi, tranne i parchi per cani",
+      "text": "Nei parchi, nelle passeggiate e nei giardini pubblici del Comune tieni il tuo cane al guinzaglio. Nei parchi per cani può essere lasciato libero. Anche lì raccogli i suoi escrementi, pena una multa. Chi viola il regolamento è passibile di pene di polizia (peines de police). Stato del regolamento: 2017.",
+      "quellen": [
+        "ge_grandsaconnex_parcs",
+        "ge_grandsaconnex_chapeau",
+        "ge_grandsaconnex_delices"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "Burgondes, Préjins, Marais, verger des Hutins",
+      "text": "Il regolamento vieta ai cani il parc des Burgondes, la zone nature des Préjins, la zone nature du Marais (area recintata) e il verger des Hutins. Anche il parc du Pommier è loro vietato, tranne sui sentieri, dove sono ammessi al guinzaglio. Anche al guinzaglio, il tuo cane non ha accesso ai campi sportivi del Centre sportif du Blanché. Nei parchi e nelle passeggiate del Comune non va nemmeno nelle fontane, nelle vasche e negli stagni. Stato del regolamento: 2017.",
+      "quellen": [
+        "ge_grandsaconnex_parcs",
+        "ge_grandsaconnex_pommier",
+        "ge_grandsaconnex_prejins"
+      ]
+    },
+    {
+      "titel": "Imposta sui cani",
+      "wert": "100 centimes additionnels",
+      "text": "Oltre all'imposta cantonale, il Comune preleva dei centimes additionnels (centesimi addizionali): 100 centimes, cioè il 100 % dell'imposta cantonale, ogni anno dal 2021 al 2025 secondo la tabella dell'amministrazione fiscale cantonale. Per un primo cane erano CHF 50 in più.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "contrassegno alla reception, route de Colovrex 18",
+      "text": "Per il contrassegno del tuo cane ti rivolgi alla reception del service Accueil, culture et sports (servizio Accoglienza, cultura e sport) del Comune, route de Colovrex 18.",
+      "quellen": [
+        "ge_grandsaconnex_accueil"
+      ]
+    }
+  ]
+}

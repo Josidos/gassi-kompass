@@ -1,0 +1,66 @@
+{
+  "id": "bernex",
+  "kanton": "ge",
+  "bfs": 6607,
+  "uebersetzt_aus": "fr",
+  "original": "7090192cf371",
+  "name": "Bernex",
+  "ort": "Bernex",
+  "in_ort": "a Bernex",
+  "einleitung": "Il Comune di Bernex pubblica un opuscolo sulla passeggiata con il cane in zona agricola. Il tuo cane può camminare senza guinzaglio in tre aree di svago: al chemin de la Tuilière-Foëx, al chemin de Borbaz e a nord-ovest del parc des Molliers.",
+  "freilaufzonen": [
+    {
+      "name": "Chemin de la Tuilière-Foëx",
+      "text": "Area di svago per cani al chemin de la Tuilière-Foëx, secondo l'opuscolo del Comune."
+    },
+    {
+      "name": "Chemin de Borbaz",
+      "text": "Area di svago per cani al chemin de Borbaz, secondo l'opuscolo del Comune."
+    },
+    {
+      "name": "Parc des Molliers",
+      "text": "Area di svago per cani allestita a nord-ovest del parco, chemin des Molliers 1. Nel resto del parco i cani sono tenuti al guinzaglio."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_bernex_depliant",
+    "ge_bernex_molliers"
+  ],
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "100 centimes additionnels",
+      "text": "Oltre all'imposta cantonale, il Comune preleva dei centimes additionnels (centesimi addizionali): 100 centimes, cioè il 100 % dell'imposta cantonale, ogni anno dal 2021 al 2025 secondo la tabella dell'amministrazione fiscale cantonale. Per un primo cane erano CHF 50 in più.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "contrassegno al municipio, rue de Bernex 311",
+      "text": "Ritiri il contrassegno (médaille) nel tuo Comune di domicilio. A Bernex la pratica si svolge presso la mairie (municipio), rue de Bernex 311. Presenti la conferma della registrazione del cane in AMICUS (carta ANIS o adesivo nel libretto delle vaccinazioni), l'attestato dell'assicurazione di responsabilità civile per l'anno in corso e il libretto delle vaccinazioni con la vaccinazione contro la rabbia valida per l'anno in corso. Se il tuo cane non è ancora iscritto in AMICUS, vai prima alla mairie per ottenere il tuo numero di identificazione, poi da un veterinario a tua scelta nel Cantone, che registra i dati del cane in AMICUS.",
+      "quellen": [
+        "ge_bernex_medailles",
+        "ge_bernex_journal"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "spazio pubblico comunale, parchi autorizzati",
+      "text": "Secondo l'opuscolo del Comune, il tuo cane è tenuto al guinzaglio nello spazio pubblico comunale e sulle vie di circolazione, nonché nei parchi autorizzati. Al parc des Molliers i cani devono essere tenuti al guinzaglio, tranne nell'area di svago allestita a nord-ovest del parco. Per le tue domande rimanda alla police municipale (polizia comunale): 022 850 92 04, policemunicipale@bernex.ch.",
+      "quellen": [
+        "ge_bernex_depliant",
+        "ge_bernex_molliers"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero, parchi pubblici comunali",
+      "text": "Secondo l'opuscolo del Comune, i cani sono vietati, anche al guinzaglio, nel cimitero e nei parchi pubblici comunali, nei settori interdetti, per esempio le vigne, e ovunque una segnaletica ne vieti l'accesso. L'opuscolo ammette i cani al guinzaglio nei parchi autorizzati.",
+      "quellen": [
+        "ge_bernex_depliant"
+      ]
+    }
+  ]
+}

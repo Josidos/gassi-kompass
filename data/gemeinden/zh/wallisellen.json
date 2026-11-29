@@ -1,0 +1,61 @@
+{
+  "id": "wallisellen",
+  "kanton": "zh",
+  "bfs": 69,
+  "name": "Wallisellen",
+  "ort": "Wallisellen",
+  "in_ort": "in Wallisellen",
+  "geprueft": "2026-11-29",
+  "einleitung": "In Wallisellen meldest du deinen Hund bei den Bevölkerungsdiensten an. Hundeabgabe und Gebühren stehen im Gebührentarifreglement der Stadt vom 3. Dezember 2024.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 180 pro Hund und Jahr",
+      "text": "Die Hundeabgabe beträgt CHF 180 pro Hund und Kalenderjahr: CHF 150 für die Gemeinde und CHF 30 für den Kanton. Beginnt die Hundehaltung erst nach dem 30. Juni oder wird dein Hund erst dann drei Monate alt, zahlst du die Hälfte.",
+      "quellen": [
+        "zh_wallisellen_hundewesen",
+        "zh_wallisellen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Bevölkerungsdienste, innert 10 Tagen",
+      "text": "Ist dein Hund älter als drei Monate, meldest du ihn innert 10 Tagen bei den Bevölkerungsdiensten an der Zentralstrasse 9 an. Hältst du zum ersten Mal einen Hund, meldest du dich vorher dort. Die Bevölkerungsdienste erfassen deine Personalien in der Hundedatenbank AMICUS, erst danach kann die Tierärztin oder der Tierarzt den Hund registrieren. Für die Anmeldung brauchst du das Impfbüchlein, den Hundepass oder die PetCard und eine Haftpflichtversicherung. Abgabe, Übernahme, Ausfuhr und Tod des Hundes meldest du innert derselben Frist den Bevölkerungsdiensten und AMICUS, einen neuen Namen oder eine neue Adresse direkt den Bevölkerungsdiensten.",
+      "quellen": [
+        "zh_wallisellen_hundewesen"
+      ]
+    },
+    {
+      "titel": "Gebühren",
+      "wert": "CHF 30 für eine Aufforderung der Stadt",
+      "text": "Fordert dich die Stadt auf, Unterlagen abzugeben oder deinen Hund an-, ab- oder umzumelden, verlangt sie dafür CHF 30 (Gebührentarifreglement, Art. 60).",
+      "quellen": [
+        "zh_wallisellen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Auf dem Friedhof ist das Mitführen von Hunden untersagt (Friedhof- und Bestattungsverordnung, Art. 12). Stand der Verordnung: 2001.",
+      "quellen": [
+        "zh_wallisellen_friedhof"
+      ]
+    },
+    {
+      "titel": "Tierhaltung",
+      "wert": "Niemanden belästigen oder gefährden",
+      "text": "Nach der Polizeiverordnung vom 4. Dezember 2023 hältst und beaufsichtigst du Tiere so, dass sie weder Personen noch andere Tiere belästigen oder gefährden. Kulturen und öffentliche oder private Anlagen dürfen sie weder beschädigen noch verunreinigen (Art. 22). Wer gegen die Polizeiverordnung verstösst, wird mit Busse bestraft, in leichten Fällen kann ein Verweis an ihre Stelle treten (Art. 25).",
+      "quellen": [
+        "zh_wallisellen_polv"
+      ]
+    },
+    {
+      "titel": "Tierbetreuung",
+      "wert": "Bewilligung der Stadt",
+      "text": "Wer ein Tierheim betreibt oder gewerbsmässig Tiere betreut, braucht eine Bewilligung der Stadt (Polizeiverordnung vom 4. Dezember 2023, Art. 22).",
+      "quellen": [
+        "zh_wallisellen_polv"
+      ]
+    }
+  ]
+}

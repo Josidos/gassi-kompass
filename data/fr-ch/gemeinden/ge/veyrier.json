@@ -1,0 +1,55 @@
+{
+  "id": "veyrier",
+  "kanton": "ge",
+  "bfs": 6645,
+  "name": "Veyrier",
+  "ort": "Veyrier",
+  "in_ort": "à Veyrier",
+  "geprueft": "2026-11-29",
+  "einleitung": "À Veyrier, votre chien est tenu en laisse en tout temps sur la voie publique. Le règlement des espaces publics de la commune, du 28 juin 2022 et modifié le 27 mars 2023, l'interdit dans plusieurs lieux, même tenu en laisse.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "100 centimes additionnels, médaille gratuite",
+      "text": "En plus de l'impôt cantonal, la commune prélève des centimes additionnels: 100 centimes, soit 100 % de l'impôt cantonal, chaque année de 2021 à 2025 selon le tableau de l'administration fiscale cantonale. Pour un premier chien, cela faisait CHF 50 de plus. La médaille vous est remise gratuitement à la mairie. En cas de perte ou de destruction, vous en obtenez une nouvelle à la mairie contre CHF 20.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_veyrier_regles"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en tout temps sur la voie publique",
+      "text": "Selon la commune, votre chien doit être tenu en laisse en tout temps sur la voie publique. Vous l'empêchez de souiller le domaine public, les cultures et les espaces naturels, et vous ramassez ses déjections.",
+      "quellen": [
+        "ge_veyrier_regles"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux, préaux, terrains de sports, fontaines",
+      "text": "Même tenu en laisse, votre chien n'a pas accès aux places de jeux, aux préaux des écoles ni aux terrains de sports. Il est aussi interdit dans les pataugeoires, les jeux ludo-aquatiques, les fontaines, les bassins et les étangs, ainsi que dans les plates-bandes et les parterres floraux. Version du règlement: 2023.",
+      "quellen": [
+        "ge_veyrier_rep"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "médaille à la mairie",
+      "text": "Vous retirez la marque de contrôle (médaille) à la mairie de Veyrier, place de l'Église 7. Elle vous est remise après vérification de l'attestation de responsabilité civile pour détenteur de chien valide, du passeport du chien avec une vaccination contre la rage valide et de la preuve de l'enregistrement du chien dans la banque de données AMICUS. Votre chien porte en tout temps à son collier la médaille annuelle et numérotée. Sans elle, vous pouvez être verbalisé lors d'un contrôle.",
+      "quellen": [
+        "ge_veyrier_regles",
+        "ge_veyrier_mairie"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende administrative selon la gravité",
+      "text": "Les infractions au règlement des espaces publics qui ne sont pas déjà régies par le droit supérieur sont passibles d'une amende administrative, infligée par la police municipale. Son montant est fixé selon la gravité de l'infraction et peut être doublé en cas de récidive. Le règlement ne fixe pas de montant. La police municipale peut aussi prononcer des mesures d'éloignement et une interdiction de pénétrer dans un périmètre donné, pour une durée fixée selon la gravité de l'infraction. Version du règlement: 2023.",
+      "quellen": [
+        "ge_veyrier_rep"
+      ]
+    }
+  ]
+}

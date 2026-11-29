@@ -1,0 +1,69 @@
+{
+  "id": "le-grand-saconnex",
+  "kanton": "ge",
+  "bfs": 6623,
+  "uebersetzt_aus": "fr",
+  "original": "9ef74fe3b9b9",
+  "name": "Le Grand-Saconnex",
+  "ort": "Grand-Saconnex",
+  "in_ort": "in Le Grand-Saconnex",
+  "einleitung": "In Le Grand-Saconnex legt das Reglement des Conseil administratif (Gemeinderat) über Parks, Promenaden, öffentliche Gärten, Sportplätze, Pausenplätze und Schulumgebung die Regeln für Hunde an diesen Orten fest. Es wurde am 6. Juni 2013 angenommen und am 18. Juni 2015 und am 24. August 2017 geändert.",
+  "freilaufzonen": [
+    {
+      "name": "Chapeau-du-Curé",
+      "text": "Parzelle von 7100 m², Zugang über den chemin Chapeau-du-Curé, neben der Schule La Tour. Dein Hund darf dort frei herumtollen."
+    },
+    {
+      "name": "Parc des Délices",
+      "text": "Parzelle von 340 m², Zugang über die Ancienne-Route oder die route de Colovrex. Dein Hund darf dort frei herumtollen."
+    },
+    {
+      "name": "Parc Sarasin",
+      "text": "Der parc Sarasin, erreichbar über den chemin Edouard-Sarasin neben Palexpo, hat ebenfalls einen Hundepark."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_grandsaconnex_chapeau",
+    "ge_grandsaconnex_delices",
+    "ge_grandsaconnex_sarasin"
+  ],
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "in den Parks, ausser in den Hundeparks",
+      "text": "In den Parks, Promenaden und öffentlichen Gärten der Gemeinde hältst du deinen Hund an der Leine. In den Hundeparks darf er frei laufen. Auch dort sammelst du seinen Kot ein, sonst droht eine Busse. Wer gegen das Reglement verstösst, kann mit Polizeistrafen (peines de police) belegt werden. Stand des Reglements: 2017.",
+      "quellen": [
+        "ge_grandsaconnex_parcs",
+        "ge_grandsaconnex_chapeau",
+        "ge_grandsaconnex_delices"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Burgondes, Préjins, Marais, verger des Hutins",
+      "text": "Das Reglement verbietet Hunden den parc des Burgondes, die zone nature des Préjins, die zone nature du Marais (eingezäunter Bereich) und den verger des Hutins. Auch der parc du Pommier ist ihnen verboten, ausser auf den Wegen, wo sie an der Leine erlaubt sind. Auch an der Leine hat dein Hund keinen Zutritt zu den Sportplätzen des Centre sportif du Blanché. In den Parks und auf den Promenaden der Gemeinde geht er auch nicht in Brunnen, Becken und Teiche. Stand des Reglements: 2017.",
+      "quellen": [
+        "ge_grandsaconnex_parcs",
+        "ge_grandsaconnex_pommier",
+        "ge_grandsaconnex_prejins"
+      ]
+    },
+    {
+      "titel": "Hundesteuer",
+      "wert": "100 centimes additionnels",
+      "text": "Zusätzlich zur kantonalen Steuer erhebt die Gemeinde centimes additionnels (Gemeindezuschläge): 100 centimes, also 100 % der kantonalen Steuer, jedes Jahr von 2021 bis 2025 laut Tabelle der kantonalen Steuerverwaltung. Für einen ersten Hund waren das CHF 50 mehr.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Marke am Empfang, route de Colovrex 18",
+      "text": "Für die Marke deines Hundes wendest du dich an den Empfang des service Accueil, culture et sports (Dienst Empfang, Kultur und Sport) der Gemeinde, route de Colovrex 18.",
+      "quellen": [
+        "ge_grandsaconnex_accueil"
+      ]
+    }
+  ]
+}

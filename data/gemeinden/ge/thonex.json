@@ -1,0 +1,53 @@
+{
+  "id": "thonex",
+  "kanton": "ge",
+  "bfs": 6640,
+  "uebersetzt_aus": "fr",
+  "original": "4364461eaeac",
+  "name": "Thônex",
+  "ort": "Thônex",
+  "in_ort": "in Thônex",
+  "einleitung": "In Thônex holst du die Marke deines Hundes am Schalter der police municipale (Gemeindepolizei). Die Gemeinde zeigt Freilaufzonen im Bois de Belle-Idée und entlang der Seymaz an, dazu Hundeparks im parc Marcelly und im parc François-Auguste Châtrier.",
+  "freilaufzonen": [
+    {
+      "name": "Bois de Belle-Idée",
+      "text": "Freilaufzone, ausser auf dem parcours Vita."
+    },
+    {
+      "name": "Seymaz et chemin Ladame",
+      "text": "Freilaufzone entlang der Seymaz und des chemin Ladame."
+    },
+    {
+      "name": "Parc Marcelly",
+      "text": "Eingezäunter Hundepark. Dein Hund darf dort unter deiner Aufsicht frei laufen."
+    },
+    {
+      "name": "Parc François-Auguste Châtrier",
+      "text": "Hundepark neben der Feuerwehrkaserne. Der Park liegt an der avenue de Thônex."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_thonex_chiens",
+    "ge_thonex_balades"
+  ],
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "100 centimes additionnels von 2021 bis 2025",
+      "text": "Zusätzlich zur kantonalen Steuer erhebt die Gemeinde centimes additionnels (Gemeindezuschläge): 100 centimes, also 100 % der kantonalen Steuer, jedes Jahr von 2021 bis 2025 laut Tabelle der kantonalen Steuerverwaltung. Für einen ersten Hund waren das CHF 50 mehr.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Marke bei der police municipale, vor dem 31. März",
+      "text": "Die Marken gibt es das ganze Jahr am Schalter der police municipale (Gemeindepolizei), avenue Tronchet, von Montag bis Freitag von 8 bis 12 Uhr. Du legst die Bestätigung der Registrierung des Hundes in AMICUS vor, die Bestätigung der Haftpflichtversicherung für Hundehaltende des laufenden Jahres und den Impfausweis mit einer gültigen Tollwutimpfung. Wenn du deinen Hund neu angeschafft hast, kannst du die Marke im Lauf des Jahres holen. Danach erneuerst du sie jedes Jahr vor dem 31. März.",
+      "quellen": [
+        "ge_thonex_chiens",
+        "ge_thonex_police"
+      ]
+    }
+  ]
+}

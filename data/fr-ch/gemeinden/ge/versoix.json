@@ -1,0 +1,47 @@
+{
+  "id": "versoix",
+  "kanton": "ge",
+  "bfs": 6644,
+  "name": "Versoix",
+  "ort": "Versoix",
+  "in_ort": "à Versoix",
+  "geprueft": "2026-11-29",
+  "einleitung": "À Versoix, plusieurs lieux sont interdits aux chiens, même tenus en laisse, notamment les parcs et plages de la Bécassine et de Port-Choiseul. La commune indique quatre espaces de liberté.",
+  "karten": [
+    {
+      "titel": "Accès interdit",
+      "wert": "plages de la Bécassine et de Port-Choiseul, Joli-Port, parc du Raisin",
+      "text": "Même tenu en laisse, votre chien n'a pas accès au parc de la crèche Fleurimage, aux Anciens Bains, au parc du Raisin, à Joli-Port, au parc et à la plage de la Bécassine ni au parc et à la plage de Port-Choiseul.",
+      "quellen": [
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Espaces de liberté",
+      "wert": "Bécassière, Braille, Bois de la Fernasse, Papeterie",
+      "text": "La commune indique quatre espaces de liberté pour chiens: Bécassière, Braille, Bois de la Fernasse et Papeterie. Elle publie aussi un plan des espaces libres et des lieux interdits aux chiens.",
+      "quellen": [
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "médaille à la réception de la mairie",
+      "text": "Votre chien porte à son collier la marque annuelle numérotée. Vous la retirez à la réception de la mairie, route de Suisse 18, dès le 1er janvier. Elle est valable jusqu'au 31 mars de l'année suivante. Vous présentez une pièce d'identité, la preuve de l'enregistrement du chien dans AMICUS, l'attestation d'assurance responsabilité civile pour détenteurs de chiens valable pour l'année en cours et le carnet de vaccination avec une vaccination contre la rage valide. Si vous venez d'acquérir un chien, vous vous présentez aussi à la réception de la mairie pour enregistrer vos données dans AMICUS. Vous y obtenez un numéro d'identité personnel, que vous transmettez à votre vétérinaire.",
+      "quellen": [
+        "ge_versoix_medailles",
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "100 centimes additionnels",
+      "text": "Les centimes additionnels de la commune s'ajoutent à l'impôt cantonal. Selon le tableau de l'administration fiscale cantonale, ils étaient de 100 centimes, soit 100 % de l'impôt cantonal, chaque année de 2021 à 2025. Pour un premier chien, cela faisait CHF 50 de plus. L'impôt est prélevé directement par le canton: l'administration fiscale cantonale vous envoie le bordereau. Ce bordereau ne vous dispense pas de retirer la médaille.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_versoix_medailles"
+      ]
+    }
+  ]
+}

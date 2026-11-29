@@ -1,0 +1,56 @@
+{
+  "id": "veyrier",
+  "kanton": "ge",
+  "bfs": 6645,
+  "uebersetzt_aus": "fr",
+  "original": "af5c37b09c4f",
+  "name": "Veyrier",
+  "ort": "Veyrier",
+  "in_ort": "in Veyrier",
+  "einleitung": "In Veyrier wird dein Hund auf öffentlichen Strassen und Wegen jederzeit an der Leine geführt. Das Reglement über die öffentlichen Räume (règlement des espaces publics) der Gemeinde vom 28. Juni 2022, geändert am 27. März 2023, verbietet ihn an mehreren Orten, auch an der Leine.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "100 centimes additionnels, Marke kostenlos",
+      "text": "Zusätzlich zur kantonalen Steuer erhebt die Gemeinde centimes additionnels (Gemeindezuschläge): 100 centimes, also 100 % der kantonalen Steuer, jedes Jahr von 2021 bis 2025 laut Tabelle der kantonalen Steuerverwaltung. Für einen ersten Hund waren das CHF 50 mehr. Die Marke bekommst du kostenlos im Gemeindehaus. Bei Verlust oder Zerstörung erhältst du dort für CHF 20 eine neue.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_veyrier_regles"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "jederzeit auf öffentlichen Strassen und Wegen",
+      "text": "Laut Gemeinde musst du deinen Hund auf öffentlichen Strassen und Wegen jederzeit an der Leine führen. Du verhinderst, dass er den öffentlichen Grund, die Kulturen und die Naturräume verschmutzt, und du sammelst seinen Kot ein.",
+      "quellen": [
+        "ge_veyrier_regles"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze, Pausenplätze, Sportplätze, Brunnen",
+      "text": "Auch an der Leine hat dein Hund keinen Zutritt zu den Spielplätzen, zu den Pausenplätzen der Schulen und zu den Sportplätzen. Er ist auch in den Planschbecken, in den Wasserspielanlagen, in den Brunnen, Becken und Teichen sowie in den Rabatten und Blumenbeeten verboten. Fassung des Reglements: 2023.",
+      "quellen": [
+        "ge_veyrier_rep"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Marke im Gemeindehaus",
+      "text": "Du holst die Kontrollmarke (Marke) im Gemeindehaus (mairie) von Veyrier, place de l'Église 7. Du bekommst sie, nachdem die gültige Haftpflichtbestätigung für Hundehaltende, der Hundepass mit einer gültigen Tollwutimpfung und der Nachweis der Registrierung des Hundes in der Datenbank AMICUS geprüft wurden. Dein Hund trägt die nummerierte Jahresmarke jederzeit an seinem Halsband. Ohne sie kannst du bei einer Kontrolle gebüsst werden.",
+      "quellen": [
+        "ge_veyrier_regles",
+        "ge_veyrier_mairie"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Verwaltungsbusse je nach Schwere",
+      "text": "Verstösse gegen das Reglement über die öffentlichen Räume, die nicht schon vom übergeordneten Recht geregelt sind, werden mit einer Verwaltungsbusse bestraft, die die police municipale (Gemeindepolizei) auferlegt. Ihre Höhe richtet sich nach der Schwere des Verstosses und kann bei Wiederholung verdoppelt werden. Das Reglement legt keinen Betrag fest. Die police municipale kann auch Wegweisungen und ein Verbot aussprechen, einen bestimmten Perimeter zu betreten, für eine Dauer, die sich nach der Schwere des Verstosses richtet. Fassung des Reglements: 2023.",
+      "quellen": [
+        "ge_veyrier_rep"
+      ]
+    }
+  ]
+}

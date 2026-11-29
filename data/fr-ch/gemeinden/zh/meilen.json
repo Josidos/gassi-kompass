@@ -1,0 +1,46 @@
+{
+  "id": "meilen",
+  "kanton": "zh",
+  "bfs": 156,
+  "uebersetzt_aus": "de",
+  "original": "6fb8b5c54387",
+  "name": "Meilen",
+  "ort": "Meilen",
+  "in_ort": "à Meilen",
+  "einleitung": "À Meilen, la Sicherheitsabteilung (division de la sécurité) de la commune est responsable des chiens. Elle gère l'impôt sur les chiens et tient le registre des chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 160 par an",
+      "text": "L'impôt sur les chiens s'élève à CHF 160 par an, la contribution cantonale y est comprise. La commune le facture chaque année au premier trimestre avec un bulletin de versement. Si vous annoncez un nouveau chien, elle vous envoie la facture après réception du formulaire d'annonce, si vous êtes assujetti à l'impôt à Meilen durant l'année en cours.",
+      "quellen": [
+        "zh_meilen_hunde"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Sicherheitsabteilung, CHF 20",
+      "text": "Vous annoncez votre chien à la Sicherheitsabteilung, Hundewesen (service des chiens), Dorfstrasse 100, guichet au Gemeindehaus (maison communale). Vous remplissez le formulaire «Hundemeldung» en ligne ou à la main au guichet. Le premier enregistrement coûte CHF 20, une annonce tardive CHF 40. La commune facture dans tous les cas l'émolument d'inscription. Vous annoncez un changement de nom ou d'adresse directement aux Einwohnerdienste (services aux habitants). Pour un chien d'aveugle et avec la carte d'un chien de service ou d'un chien militaire formé, la Sicherheitsabteilung vous demande de passer en personne.",
+      "quellen": [
+        "zh_meilen_hunde",
+        "zh_meilen_hundewesen"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "Badi Dorf et Badi Feldmeilen",
+      "text": "Il est interdit d'amener des animaux dans les bains de plage Badi Dorf et Badi Feldmeilen. C'est ce que prévoit le règlement d'exploitation et de baignade des bains de plage, en vigueur depuis le 1er octobre 2025.",
+      "quellen": [
+        "zh_meilen_strandbaeder"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "sacs gratuits au Werkhof",
+      "text": "Vous obtenez gratuitement des sacs Robidog au Werkhof Meilen (dépôt communal), Alte Landstrasse 146.",
+      "quellen": [
+        "zh_meilen_hunde"
+      ]
+    }
+  ]
+}

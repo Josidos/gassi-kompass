@@ -1,0 +1,56 @@
+{
+  "id": "veyrier",
+  "kanton": "ge",
+  "bfs": 6645,
+  "uebersetzt_aus": "fr",
+  "original": "af5c37b09c4f",
+  "name": "Veyrier",
+  "ort": "Veyrier",
+  "in_ort": "a Veyrier",
+  "einleitung": "A Veyrier il tuo cane è tenuto al guinzaglio in ogni momento sulla via pubblica. Il regolamento degli spazi pubblici (règlement des espaces publics) del Comune, del 28 giugno 2022 e modificato il 27 marzo 2023, glielo vieta in diversi luoghi, anche al guinzaglio.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "100 centimes additionnels, contrassegno gratuito",
+      "text": "Oltre all'imposta cantonale, il Comune preleva dei centimes additionnels (centesimi addizionali): 100 centimes, cioè il 100 % dell'imposta cantonale, ogni anno dal 2021 al 2025 secondo la tabella dell'amministrazione fiscale cantonale. Per un primo cane erano CHF 50 in più. Il contrassegno ti viene consegnato gratuitamente al municipio. In caso di smarrimento o distruzione, ne ottieni uno nuovo al municipio per CHF 20.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_veyrier_regles"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "in ogni momento sulla via pubblica",
+      "text": "Secondo il Comune, il tuo cane deve essere tenuto al guinzaglio in ogni momento sulla via pubblica. Gli impedisci di sporcare il suolo pubblico, le colture e gli spazi naturali e raccogli i suoi escrementi.",
+      "quellen": [
+        "ge_veyrier_regles"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "parchi giochi, cortili scolastici, campi sportivi, fontane",
+      "text": "Anche al guinzaglio, il tuo cane non ha accesso ai parchi giochi, ai cortili delle scuole né ai campi sportivi. Gli sono vietati anche le piscine per bambini, i giochi d'acqua, le fontane, le vasche e gli stagni, nonché le aiuole e i giardini fioriti. Versione del regolamento: 2023.",
+      "quellen": [
+        "ge_veyrier_rep"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "contrassegno al municipio",
+      "text": "Ritiri il contrassegno di controllo (médaille) al municipio (mairie) di Veyrier, place de l'Église 7. Ti viene consegnato dopo la verifica dell'attestato di responsabilità civile valido per chi detiene un cane, del passaporto del cane con una vaccinazione contro la rabbia valida e della prova della registrazione del cane nella banca dati AMICUS. Il tuo cane porta in ogni momento al collare il contrassegno annuale e numerato. Senza di esso, durante un controllo puoi essere multato.",
+      "quellen": [
+        "ge_veyrier_regles",
+        "ge_veyrier_mairie"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multa amministrativa a seconda della gravità",
+      "text": "Le infrazioni al regolamento degli spazi pubblici che non sono già disciplinate dal diritto superiore sono passibili di una multa amministrativa, inflitta dalla police municipale (polizia comunale). Il suo importo è fissato a seconda della gravità dell'infrazione e può essere raddoppiato in caso di recidiva. Il regolamento non fissa alcun importo. La police municipale può anche pronunciare misure di allontanamento e un divieto di accedere a un perimetro determinato, per una durata fissata a seconda della gravità dell'infrazione. Versione del regolamento: 2023.",
+      "quellen": [
+        "ge_veyrier_rep"
+      ]
+    }
+  ]
+}

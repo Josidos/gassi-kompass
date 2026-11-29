@@ -1,0 +1,52 @@
+{
+  "id": "thonex",
+  "kanton": "ge",
+  "bfs": 6640,
+  "name": "Thônex",
+  "ort": "Thônex",
+  "in_ort": "à Thônex",
+  "geprueft": "2026-11-29",
+  "einleitung": "À Thônex, vous retirez la médaille de votre chien au guichet de la police municipale. La commune signale des espaces de liberté pour chiens au bois de Belle-Idée et le long de la Seymaz, ainsi que des parcs canins dans les parcs Marcelly et François-Auguste Châtrier.",
+  "freilaufzonen": [
+    {
+      "name": "Bois de Belle-Idée",
+      "text": "Espace de liberté pour chiens, sauf sur le parcours Vita."
+    },
+    {
+      "name": "Seymaz et chemin Ladame",
+      "text": "Espace de liberté pour chiens le long de la Seymaz et du chemin Ladame."
+    },
+    {
+      "name": "Parc Marcelly",
+      "text": "Parc canin clôturé. Votre chien peut y courir en liberté, sous votre surveillance."
+    },
+    {
+      "name": "Parc François-Auguste Châtrier",
+      "text": "Parc canin à côté de la caserne des pompiers. Le parc se trouve à l'avenue de Thônex."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_thonex_chiens",
+    "ge_thonex_balades"
+  ],
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "100 centimes additionnels de 2021 à 2025",
+      "text": "En plus de l'impôt cantonal, la commune prélève des centimes additionnels: 100 centimes, soit 100 % de l'impôt cantonal, chaque année de 2021 à 2025 selon le tableau de l'administration fiscale cantonale. Pour un premier chien, cela faisait CHF 50 de plus.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "médaille à la police municipale, avant le 31 mars",
+      "text": "Les médailles sont disponibles toute l'année au guichet de la police municipale, avenue Tronchet, du lundi au vendredi de 8h à 12h. Vous présentez la confirmation de l'enregistrement du chien dans AMICUS, l'attestation d'assurance responsabilité civile pour détenteur de chien de l'année en cours et le carnet de vaccination avec une vaccination contre la rage valide. Si vous venez d'acquérir votre chien, vous pouvez obtenir la médaille en cours d'année. Ensuite, vous la renouvelez chaque année avant le 31 mars.",
+      "quellen": [
+        "ge_thonex_chiens",
+        "ge_thonex_police"
+      ]
+    }
+  ]
+}

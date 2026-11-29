@@ -1,0 +1,66 @@
+{
+  "id": "bernex",
+  "kanton": "ge",
+  "bfs": 6607,
+  "uebersetzt_aus": "fr",
+  "original": "7090192cf371",
+  "name": "Bernex",
+  "ort": "Bernex",
+  "in_ort": "in Bernex",
+  "einleitung": "Die Gemeinde Bernex gibt ein Faltblatt zum Spaziergang mit dem Hund in der Landwirtschaftszone heraus. Dein Hund kann in drei Freilaufzonen ohne Leine laufen: am chemin de la Tuilière-Foëx, am chemin de Borbaz und im Nordwesten des parc des Molliers.",
+  "freilaufzonen": [
+    {
+      "name": "Chemin de la Tuilière-Foëx",
+      "text": "Freilaufzone für Hunde am chemin de la Tuilière-Foëx, laut dem Faltblatt der Gemeinde."
+    },
+    {
+      "name": "Chemin de Borbaz",
+      "text": "Freilaufzone für Hunde am chemin de Borbaz, laut dem Faltblatt der Gemeinde."
+    },
+    {
+      "name": "Parc des Molliers",
+      "text": "Freilaufzone für Hunde im Nordwesten des Parks, chemin des Molliers 1. Im übrigen Park sind die Hunde an der Leine zu führen."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_bernex_depliant",
+    "ge_bernex_molliers"
+  ],
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "100 centimes additionnels",
+      "text": "Zusätzlich zur kantonalen Steuer erhebt die Gemeinde centimes additionnels (Gemeindezuschläge): 100 centimes, also 100 % der kantonalen Steuer, jedes Jahr von 2021 bis 2025 laut Tabelle der kantonalen Steuerverwaltung. Für einen ersten Hund waren das CHF 50 mehr.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Marke im Gemeindehaus, rue de Bernex 311",
+      "text": "Du holst die Marke in deiner Wohngemeinde. In Bernex läuft das über die mairie (Gemeindehaus), rue de Bernex 311. Du legst die Bestätigung der Registrierung des Hundes in AMICUS vor (ANIS-Karte oder Kleber im Impfausweis), die Bestätigung der Haftpflichtversicherung für das laufende Jahr und den Impfausweis mit der für das laufende Jahr gültigen Tollwutimpfung. Ist dein Hund noch nicht in AMICUS eingetragen, gehst du zuerst zur mairie, um deine Identifikationsnummer zu erhalten, und dann zu einer Tierärztin oder einem Tierarzt deiner Wahl im Kanton, die oder der die Daten des Hundes in AMICUS erfasst.",
+      "quellen": [
+        "ge_bernex_medailles",
+        "ge_bernex_journal"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentlicher Gemeindegrund, erlaubte Parks",
+      "text": "Laut dem Faltblatt der Gemeinde ist dein Hund auf dem öffentlichen Grund der Gemeinde und auf den Verkehrswegen sowie in den erlaubten Parks an der Leine zu führen. Im parc des Molliers müssen die Hunde an der Leine geführt werden, ausser in der Freilaufzone im Nordwesten des Parks. Bei Fragen verweist es auf die police municipale (Gemeindepolizei): 022 850 92 04, policemunicipale@bernex.ch.",
+      "quellen": [
+        "ge_bernex_depliant",
+        "ge_bernex_molliers"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof, öffentliche Gemeindeparks",
+      "text": "Laut dem Faltblatt der Gemeinde sind Hunde auf dem Friedhof und in den öffentlichen Parks der Gemeinde auch an der Leine verboten, ebenso in gesperrten Bereichen, zum Beispiel in den Rebbergen, und überall, wo eine Beschilderung den Zutritt verbietet. Das Faltblatt lässt Hunde an der Leine in den erlaubten Parks zu.",
+      "quellen": [
+        "ge_bernex_depliant"
+      ]
+    }
+  ]
+}

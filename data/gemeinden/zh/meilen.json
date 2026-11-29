@@ -1,0 +1,45 @@
+{
+  "id": "meilen",
+  "kanton": "zh",
+  "bfs": 156,
+  "name": "Meilen",
+  "ort": "Meilen",
+  "in_ort": "in Meilen",
+  "geprueft": "2026-11-29",
+  "einleitung": "In Meilen ist die Sicherheitsabteilung der Gemeinde für das Hundewesen zuständig. Sie verwaltet die Hundesteuer und führt das Hunderegister.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 160 pro Jahr",
+      "text": "Die Hundesteuer beträgt CHF 160 pro Jahr, der Kantonsbeitrag ist darin enthalten. Die Gemeinde stellt sie jedes Jahr im ersten Quartal mit Einzahlungsschein in Rechnung. Meldest du einen Hund neu an, schickt sie dir die Rechnung nach Eingang des Meldeformulars, wenn du im laufenden Jahr in Meilen abgabepflichtig bist.",
+      "quellen": [
+        "zh_meilen_hunde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Sicherheitsabteilung, CHF 20",
+      "text": "Du meldest deinen Hund bei der Sicherheitsabteilung an, Hundewesen, Dorfstrasse 100, Schalter im Gemeindehaus. Das Formular «Hundemeldung» füllst du online aus oder von Hand am Schalter. Die erstmalige Registrierung kostet CHF 20, eine verspätete Meldung CHF 40. Die Einschreibegebühr verrechnet die Gemeinde in jedem Fall. Eine Namens- oder Adressänderung meldest du direkt bei den Einwohnerdiensten. Bei einem Blindenhund und mit dem Ausweis eines ausgebildeten Dienst- oder Militärhundes bittet dich die Sicherheitsabteilung, persönlich vorbeizukommen.",
+      "quellen": [
+        "zh_meilen_hunde",
+        "zh_meilen_hundewesen"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Badi Dorf und Badi Feldmeilen",
+      "text": "In den Strandbädern Badi Dorf und Badi Feldmeilen ist es verboten, Tiere mitzuführen. Das steht in der Betriebs- und Badeordnung der Strandbäder, in Kraft seit 1. Oktober 2025.",
+      "quellen": [
+        "zh_meilen_strandbaeder"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Säcke gratis beim Werkhof",
+      "text": "Robidog-Säcke bekommst du kostenlos beim Werkhof Meilen, Alte Landstrasse 146.",
+      "quellen": [
+        "zh_meilen_hunde"
+      ]
+    }
+  ]
+}

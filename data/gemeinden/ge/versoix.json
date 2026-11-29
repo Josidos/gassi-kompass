@@ -1,0 +1,48 @@
+{
+  "id": "versoix",
+  "kanton": "ge",
+  "bfs": 6644,
+  "uebersetzt_aus": "fr",
+  "original": "de92f2a57494",
+  "name": "Versoix",
+  "ort": "Versoix",
+  "in_ort": "in Versoix",
+  "einleitung": "In Versoix sind mehrere Orte für Hunde verboten, auch an der Leine, namentlich die Parks und Strände der Bécassine und von Port-Choiseul. Die Gemeinde nennt vier Freilaufzonen.",
+  "karten": [
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Strände der Bécassine und von Port-Choiseul, Joli-Port, parc du Raisin",
+      "text": "Auch an der Leine hat dein Hund keinen Zutritt zum parc de la crèche Fleurimage, zu den Anciens Bains, zum parc du Raisin, zu Joli-Port, zum Park und zum Strand der Bécassine und zum Park und zum Strand von Port-Choiseul.",
+      "quellen": [
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Freilaufzonen",
+      "wert": "Bécassière, Braille, Bois de la Fernasse, Papeterie",
+      "text": "Die Gemeinde nennt vier Freilaufzonen für Hunde: Bécassière, Braille, Bois de la Fernasse und Papeterie. Sie veröffentlicht auch einen Plan der freien Flächen und der für Hunde verbotenen Orte.",
+      "quellen": [
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Marke am Empfang des Gemeindehauses",
+      "text": "Dein Hund trägt an seinem Halsband die nummerierte Jahresmarke. Du holst sie am Empfang der mairie (Gemeindehaus), route de Suisse 18, ab dem 1. Januar. Sie gilt bis zum 31. März des Folgejahres. Du legst einen Ausweis vor, den Nachweis der Registrierung des Hundes in AMICUS, die Bestätigung der Haftpflichtversicherung für Hundehaltende, die für das laufende Jahr gilt, und den Impfausweis mit einer gültigen Tollwutimpfung. Wenn du deinen Hund neu angeschafft hast, gehst du ebenfalls zum Empfang der mairie, um deine Daten in AMICUS zu erfassen. Dort erhältst du eine persönliche Identitätsnummer, die du deiner Tierärztin oder deinem Tierarzt weitergibst.",
+      "quellen": [
+        "ge_versoix_medailles",
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Hundesteuer",
+      "wert": "100 centimes additionnels",
+      "text": "Die centimes additionnels (Gemeindezuschläge) der Gemeinde kommen zur kantonalen Steuer hinzu. Laut Tabelle der kantonalen Steuerverwaltung betrugen sie 100 centimes, also 100 % der kantonalen Steuer, jedes Jahr von 2021 bis 2025. Für einen ersten Hund waren das CHF 50 mehr. Die Steuer erhebt direkt der Kanton: Die kantonale Steuerverwaltung schickt dir den Steuerbescheid. Dieser Bescheid befreit dich nicht davon, die Marke zu holen.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_versoix_medailles"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "bernex",
+  "kanton": "ge",
+  "bfs": 6607,
+  "name": "Bernex",
+  "ort": "Bernex",
+  "in_ort": "à Bernex",
+  "geprueft": "2026-11-29",
+  "einleitung": "La commune de Bernex publie un dépliant sur la balade avec un chien en zone agricole. Votre chien peut se promener sans laisse dans trois espaces de liberté: au chemin de la Tuilière-Foëx, au chemin de Borbaz et au nord-ouest du parc des Molliers.",
+  "freilaufzonen": [
+    {
+      "name": "Chemin de la Tuilière-Foëx",
+      "text": "Espace de liberté pour les chiens au chemin de la Tuilière-Foëx, selon le dépliant de la commune."
+    },
+    {
+      "name": "Chemin de Borbaz",
+      "text": "Espace de liberté pour les chiens au chemin de Borbaz, selon le dépliant de la commune."
+    },
+    {
+      "name": "Parc des Molliers",
+      "text": "Espace de liberté pour les chiens aménagé au nord-ouest du parc, chemin des Molliers 1. Dans le reste du parc, les chiens sont tenus en laisse."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_bernex_depliant",
+    "ge_bernex_molliers"
+  ],
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "100 centimes additionnels",
+      "text": "En plus de l'impôt cantonal, la commune prélève des centimes additionnels: 100 centimes, soit 100 % de l'impôt cantonal, chaque année de 2021 à 2025 selon le tableau de l'administration fiscale cantonale. Pour un premier chien, cela faisait CHF 50 de plus.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "médaille à la mairie, rue de Bernex 311",
+      "text": "Vous acquérez la médaille dans votre commune de domicile. À Bernex, la démarche se fait à la mairie, rue de Bernex 311. Vous présentez la confirmation de l'enregistrement du chien dans AMICUS (carte ANIS ou autocollant dans le carnet de vaccination), l'attestation d'assurance responsabilité civile pour l'année en cours et le carnet de vaccination avec le vaccin contre la rage valide pour l'année en cours. Si votre chien n'est pas encore inscrit dans AMICUS, vous vous rendez d'abord à la mairie pour obtenir votre numéro d'identifiant, puis chez un vétérinaire de votre choix dans le canton, qui saisit les données du chien dans AMICUS.",
+      "quellen": [
+        "ge_bernex_medailles",
+        "ge_bernex_journal"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "espace public communal, parcs autorisés",
+      "text": "Selon le dépliant de la commune, votre chien est tenu en laisse dans l'espace public communal et sur les voies de circulation, ainsi que dans les parcs autorisés. Au parc des Molliers, les chiens doivent être tenus en laisse, sauf dans l'espace de liberté aménagé au nord-ouest du parc. Pour vos questions, il renvoie à la police municipale: 022 850 92 04, policemunicipale@bernex.ch.",
+      "quellen": [
+        "ge_bernex_depliant",
+        "ge_bernex_molliers"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière, parcs publics communaux",
+      "text": "Selon le dépliant de la commune, les chiens sont interdits, même tenus en laisse, dans le cimetière et dans les parcs publics communaux, dans les secteurs mis à ban, par exemple les vignes, et partout où une signalétique en interdit l'accès. Le dépliant admet les chiens en laisse dans les parcs autorisés.",
+      "quellen": [
+        "ge_bernex_depliant"
+      ]
+    }
+  ]
+}

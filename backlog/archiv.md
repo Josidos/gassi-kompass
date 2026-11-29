@@ -449,3 +449,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 - [x] Le Landeron (NE), französisch: angelegt am 2026-11-29 (Steuer CHF 120, Anmeldung, Leine und Verbote nach Art. 136 aus zwei Mitteilungen der Gemeinde). Offen: Bussen und Wortlaut stehen im Reglement selbst (`landeron.ch/fileadmin/SICO/Landeron/Documents/Politique/Recueil_systematique/1_Ordre_et_securite_publique/1110_Reglement_Police_2024.pdf`), für WebFetch nicht abrufbar. Lesen, sobald das PDF vorliegt, dann die Mitteilungen als Quelle ersetzen.
 - [x] Thal (SG): angelegt am 2026-11-29 (Hundereglement 2019, Polizeireglement Stand 2023, Seite «Hund an- und abmelden»).
 - [x] Unterägeri (ZG): angelegt am 2026-11-29 aus Hundereglement, Hundeflyer (Stand 19. März 2024) und Seite «Hunde». Offen: die Hundeverordnung selbst (`unteraegeri.ch/_doc/5042062`, für WebFetch nicht freigegeben); die fremde Recherche nennt Schulplätze als Verbot, der Flyer führt die Schulareale unter Leinenpflicht. Ursprünglicher Hinweis: Reglement über das Halten von Hunden und die Erhebung der Hundesteuer vom 11. Dezember 2023, Verordnung vom 24. Januar 2024, Stand 27. März 2024 (Leine an Seepromenade, in Parks, Naturschutzgebieten; Verbote auf Spielplätzen, Schul- und Fussballplätzen, im Strandbad; Kulturland vom 16. März bis 31. Oktober) (unteraegeri.ch).
+
+## Archiviert am 2026-11-29
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Am 2026-11-29 aus diesen Recherchen angelegt: Chêne-Bougeries, Thônex, Versoix, Veyrier, Bernex, Le Grand-Saconnex (GE), Wallisellen, Richterswil, Meilen (ZH), Pully (VD).

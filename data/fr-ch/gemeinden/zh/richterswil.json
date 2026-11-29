@@ -1,0 +1,38 @@
+{
+  "id": "richterswil",
+  "kanton": "zh",
+  "bfs": 138,
+  "uebersetzt_aus": "de",
+  "original": "930cc80283aa",
+  "name": "Richterswil",
+  "ort": "Richterswil",
+  "in_ort": "à Richterswil",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 130 par an",
+      "text": "L'impôt sur les chiens s'élève à CHF 130 par chien et par an. Après l'annonce, la commune vous facture la redevance chaque année.",
+      "quellen": [
+        "zh_richterswil_hundeanmeldung"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Einwohnerwesen (contrôle des habitants), Seestrasse 19",
+      "text": "Vous annoncez votre chien auprès de l'Einwohnerwesen de la commune: Seestrasse 19, 8805 Richterswil, téléphone 044 787 12 20, einwohner@richterswil.ch. Pour l'annonce d'arrivée et de départ, la commune propose un formulaire en ligne.",
+      "quellen": [
+        "zh_richterswil_hundeanmeldung",
+        "zh_richterswil_einwohnerwesen"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "Île de Schönenwirt, Horn d'avril à octobre",
+      "text": "Sur l'île de Schönenwirt, vous ne pouvez ni emmener des chiens ni les laisser courir. Sur l'installation de loisirs Horn, selon la page de la commune, une interdiction générale des chiens s'applique d'avril à fin octobre.",
+      "quellen": [
+        "zh_richterswil_schoenenwirt",
+        "zh_richterswil_horn"
+      ]
+    }
+  ]
+}

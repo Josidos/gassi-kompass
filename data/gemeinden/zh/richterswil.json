@@ -1,0 +1,37 @@
+{
+  "id": "richterswil",
+  "kanton": "zh",
+  "bfs": 138,
+  "name": "Richterswil",
+  "ort": "Richterswil",
+  "in_ort": "in Richterswil",
+  "geprueft": "2026-11-29",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 130 pro Jahr",
+      "text": "Die Hundesteuer beträgt CHF 130 pro Hund und Jahr. Nach der Anmeldung stellt dir die Gemeinde die Abgabe jedes Jahr in Rechnung.",
+      "quellen": [
+        "zh_richterswil_hundeanmeldung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerwesen, Seestrasse 19",
+      "text": "Deinen Hund meldest du beim Einwohnerwesen der Gemeinde an: Seestrasse 19, 8805 Richterswil, Telefon 044 787 12 20, einwohner@richterswil.ch. Für die An- und Abmeldung bietet die Gemeinde ein Online-Formular an.",
+      "quellen": [
+        "zh_richterswil_hundeanmeldung",
+        "zh_richterswil_einwohnerwesen"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Insel Schönenwirt, Horn von April bis Oktober",
+      "text": "Auf der Insel Schönenwirt darfst du Hunde weder mitführen noch laufen lassen. Auf der Freizeitanlage Horn gilt laut der Seite der Gemeinde von April bis Ende Oktober ein generelles Hundeverbot.",
+      "quellen": [
+        "zh_richterswil_schoenenwirt",
+        "zh_richterswil_horn"
+      ]
+    }
+  ]
+}

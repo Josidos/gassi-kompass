@@ -1,0 +1,46 @@
+{
+  "id": "meilen",
+  "kanton": "zh",
+  "bfs": 156,
+  "uebersetzt_aus": "de",
+  "original": "6fb8b5c54387",
+  "name": "Meilen",
+  "ort": "Meilen",
+  "in_ort": "a Meilen",
+  "einleitung": "A Meilen la Sicherheitsabteilung (divisione sicurezza) del Comune è competente per i cani. Gestisce l'imposta sui cani e tiene il registro dei cani.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 160 all'anno",
+      "text": "L'imposta sui cani ammonta a CHF 160 all'anno, il contributo cantonale è incluso. Il Comune la fattura ogni anno nel primo trimestre con una polizza di versamento. Se annunci un nuovo cane, il Comune ti invia la fattura dopo aver ricevuto il modulo di notifica, se nell'anno in corso sei soggetto all'imposta a Meilen.",
+      "quellen": [
+        "zh_meilen_hunde"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Sicherheitsabteilung, CHF 20",
+      "text": "Annunci il tuo cane alla Sicherheitsabteilung, Hundewesen (servizio cani), Dorfstrasse 100, sportello nel Gemeindehaus (casa comunale). Compili il modulo «Hundemeldung» online o a mano allo sportello. La prima registrazione costa CHF 20, una notifica tardiva CHF 40. Il Comune fattura in ogni caso la tassa di iscrizione. Una modifica di nome o di indirizzo la annunci direttamente agli Einwohnerdienste (servizi agli abitanti). Per un cane guida per ciechi e con il tesserino di un cane di servizio o di un cane militare addestrato, la Sicherheitsabteilung ti chiede di passare di persona.",
+      "quellen": [
+        "zh_meilen_hunde",
+        "zh_meilen_hundewesen"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "Badi Dorf e Badi Feldmeilen",
+      "text": "Nei bagni lacustri Badi Dorf e Badi Feldmeilen è vietato portare animali. Lo stabilisce il regolamento di esercizio e di balneazione dei bagni lacustri, in vigore dal 1° ottobre 2025.",
+      "quellen": [
+        "zh_meilen_strandbaeder"
+      ]
+    },
+    {
+      "titel": "Escrementi dei cani",
+      "wert": "sacchetti gratuiti al Werkhof",
+      "text": "I sacchetti Robidog li ottieni gratuitamente al Werkhof Meilen (centro tecnico comunale), Alte Landstrasse 146.",
+      "quellen": [
+        "zh_meilen_hunde"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "thonex",
+  "kanton": "ge",
+  "bfs": 6640,
+  "uebersetzt_aus": "fr",
+  "original": "4364461eaeac",
+  "name": "Thônex",
+  "ort": "Thônex",
+  "in_ort": "a Thônex",
+  "einleitung": "A Thônex ritiri il contrassegno del tuo cane allo sportello della police municipale (polizia comunale). Il Comune segnala aree di svago per cani nel Bois de Belle-Idée e lungo la Seymaz, oltre a parchi per cani nel parc Marcelly e nel parc François-Auguste Châtrier.",
+  "freilaufzonen": [
+    {
+      "name": "Bois de Belle-Idée",
+      "text": "Area di svago per cani, tranne sul parcours Vita."
+    },
+    {
+      "name": "Seymaz et chemin Ladame",
+      "text": "Area di svago per cani lungo la Seymaz e il chemin Ladame."
+    },
+    {
+      "name": "Parc Marcelly",
+      "text": "Parco per cani recintato. Il tuo cane può correre libero, sotto la tua sorveglianza."
+    },
+    {
+      "name": "Parc François-Auguste Châtrier",
+      "text": "Parco per cani accanto alla caserma dei pompieri. Il parco si trova all'avenue de Thônex."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_thonex_chiens",
+    "ge_thonex_balades"
+  ],
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "100 centimes additionnels dal 2021 al 2025",
+      "text": "Oltre all'imposta cantonale, il Comune preleva dei centimes additionnels (centesimi addizionali): 100 centimes, cioè il 100 % dell'imposta cantonale, ogni anno dal 2021 al 2025 secondo la tabella dell'amministrazione fiscale cantonale. Per un primo cane erano CHF 50 in più.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "contrassegno alla police municipale, prima del 31 marzo",
+      "text": "I contrassegni sono disponibili tutto l'anno allo sportello della police municipale (polizia comunale), avenue Tronchet, dal lunedì al venerdì dalle 8 alle 12. Presenti la conferma della registrazione del cane in AMICUS, l'attestato dell'assicurazione di responsabilità civile per chi detiene un cane dell'anno in corso e il libretto delle vaccinazioni con una vaccinazione contro la rabbia valida. Se hai appena preso il tuo cane, puoi ottenere il contrassegno nel corso dell'anno. In seguito lo rinnovi ogni anno prima del 31 marzo.",
+      "quellen": [
+        "ge_thonex_chiens",
+        "ge_thonex_police"
+      ]
+    }
+  ]
+}

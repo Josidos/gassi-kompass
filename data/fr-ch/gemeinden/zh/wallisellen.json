@@ -1,0 +1,62 @@
+{
+  "id": "wallisellen",
+  "kanton": "zh",
+  "bfs": 69,
+  "uebersetzt_aus": "de",
+  "original": "5f71607e9950",
+  "name": "Wallisellen",
+  "ort": "Wallisellen",
+  "in_ort": "à Wallisellen",
+  "einleitung": "À Wallisellen, vous annoncez votre chien auprès des Bevölkerungsdienste (services à la population). La redevance sur les chiens et les émoluments figurent dans le Gebührentarifreglement (règlement sur le tarif des émoluments) de la ville du 3 décembre 2024.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 180 par chien et par an",
+      "text": "La redevance sur les chiens s'élève à CHF 180 par chien et par année civile: CHF 150 pour la commune et CHF 30 pour le canton. Si la détention du chien ne commence qu'après le 30 juin ou si votre chien n'atteint l'âge de trois mois qu'à ce moment-là, vous payez la moitié.",
+      "quellen": [
+        "zh_wallisellen_hundewesen",
+        "zh_wallisellen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Bevölkerungsdienste, dans les 10 jours",
+      "text": "Si votre chien a plus de trois mois, vous l'annoncez dans les 10 jours auprès des Bevölkerungsdienste, Zentralstrasse 9. Si vous détenez un chien pour la première fois, vous vous annoncez d'abord là-bas. Les Bevölkerungsdienste enregistrent vos données personnelles dans la base de données AMICUS; ce n'est qu'ensuite que la vétérinaire ou le vétérinaire peut enregistrer le chien. Pour l'annonce, il vous faut le carnet de vaccination, le passeport du chien ou la PetCard et une assurance responsabilité civile. Vous annoncez la remise, la prise en charge, l'exportation et la mort du chien dans le même délai aux Bevölkerungsdienste et à AMICUS, un nouveau nom ou une nouvelle adresse directement aux Bevölkerungsdienste.",
+      "quellen": [
+        "zh_wallisellen_hundewesen"
+      ]
+    },
+    {
+      "titel": "Émoluments",
+      "wert": "CHF 30 pour une demande de la ville",
+      "text": "Si la ville vous invite à remettre des documents ou à annoncer votre chien, à le désannoncer ou à modifier son annonce, elle perçoit CHF 30 pour cela (Gebührentarifreglement, art. 60).",
+      "quellen": [
+        "zh_wallisellen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "Cimetière",
+      "text": "Les chiens ne peuvent pas être emmenés au cimetière (Friedhof- und Bestattungsverordnung, art. 12). État de l'ordonnance: 2001.",
+      "quellen": [
+        "zh_wallisellen_friedhof"
+      ]
+    },
+    {
+      "titel": "Détention d'animaux",
+      "wert": "Ne gêner ni mettre en danger personne",
+      "text": "Selon la Polizeiverordnung (ordonnance de police) du 4 décembre 2023, vous détenez et surveillez vos animaux de manière à ce qu'ils ne gênent ni ne mettent en danger ni des personnes ni d'autres animaux. Ils ne doivent ni endommager ni salir les cultures et les installations publiques ou privées (art. 22). Quiconque enfreint la Polizeiverordnung est puni d'une amende; dans les cas légers, un avertissement peut la remplacer (art. 25).",
+      "quellen": [
+        "zh_wallisellen_polv"
+      ]
+    },
+    {
+      "titel": "Garde d'animaux",
+      "wert": "Autorisation de la ville",
+      "text": "Quiconque exploite un refuge pour animaux ou garde des animaux à titre professionnel a besoin d'une autorisation de la ville (Polizeiverordnung du 4 décembre 2023, art. 22).",
+      "quellen": [
+        "zh_wallisellen_polv"
+      ]
+    }
+  ]
+}

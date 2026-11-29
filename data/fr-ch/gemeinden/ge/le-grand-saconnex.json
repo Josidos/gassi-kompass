@@ -1,0 +1,68 @@
+{
+  "id": "le-grand-saconnex",
+  "kanton": "ge",
+  "bfs": 6623,
+  "name": "Le Grand-Saconnex",
+  "ort": "Grand-Saconnex",
+  "in_ort": "au Grand-Saconnex",
+  "geprueft": "2026-11-29",
+  "einleitung": "Au Grand-Saconnex, le règlement du Conseil administratif concernant les parcs, promenades, jardins publics, terrains de sport, préaux et abords des écoles fixe les règles pour les chiens dans ces lieux. Adopté le 6 juin 2013, il a été modifié le 18 juin 2015 et le 24 août 2017.",
+  "freilaufzonen": [
+    {
+      "name": "Chapeau-du-Curé",
+      "text": "Parcelle de 7100 m², accès par le chemin Chapeau-du-Curé, à côté de l'école La Tour. Votre chien peut s'y ébattre en toute liberté."
+    },
+    {
+      "name": "Parc des Délices",
+      "text": "Parcelle de 340 m², accès par l'Ancienne-Route ou par la route de Colovrex. Votre chien peut s'y ébattre en toute liberté."
+    },
+    {
+      "name": "Parc Sarasin",
+      "text": "Le parc Sarasin, accessible par le chemin Edouard-Sarasin à côté de Palexpo, dispose aussi d'un parc à chiens."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_grandsaconnex_chapeau",
+    "ge_grandsaconnex_delices",
+    "ge_grandsaconnex_sarasin"
+  ],
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "dans les parcs, sauf parcs à chiens",
+      "text": "Dans les parcs, promenades et jardins publics de la commune, votre chien est tenu en laisse. Il peut être laissé en liberté dans les parcs à chiens. Là aussi, vous ramassez ses déjections, sous peine d'amende. Qui enfreint le règlement est passible des peines de police. Version du règlement: 2017.",
+      "quellen": [
+        "ge_grandsaconnex_parcs",
+        "ge_grandsaconnex_chapeau",
+        "ge_grandsaconnex_delices"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "Burgondes, Préjins, Marais, verger des Hutins",
+      "text": "Le règlement interdit aux chiens le parc des Burgondes, la zone nature des Préjins, la zone nature du Marais (espace clos) et le verger des Hutins. Le parc du Pommier leur est aussi interdit, sauf sur les cheminements, où ils sont admis tenus en laisse. Même tenu en laisse, votre chien n'a pas accès aux terrains de sport du Centre sportif du Blanché. Dans les parcs et promenades de la commune, il ne va pas non plus dans les fontaines, les bassins et les étangs. Version du règlement: 2017.",
+      "quellen": [
+        "ge_grandsaconnex_parcs",
+        "ge_grandsaconnex_pommier",
+        "ge_grandsaconnex_prejins"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "100 centimes additionnels",
+      "text": "En plus de l'impôt cantonal, la commune prélève des centimes additionnels: 100 centimes, soit 100 % de l'impôt cantonal, chaque année de 2021 à 2025 selon le tableau de l'administration fiscale cantonale. Pour un premier chien, cela faisait CHF 50 de plus.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "médaille à la réception, route de Colovrex 18",
+      "text": "Pour la médaille de votre chien, vous vous adressez à la réception du service Accueil, culture et sports de la commune, route de Colovrex 18.",
+      "quellen": [
+        "ge_grandsaconnex_accueil"
+      ]
+    }
+  ]
+}

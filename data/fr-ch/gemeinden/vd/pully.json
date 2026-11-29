@@ -1,0 +1,51 @@
+{
+  "id": "pully",
+  "kanton": "vd",
+  "bfs": 5590,
+  "name": "Pully",
+  "ort": "Pully",
+  "in_ort": "à Pully",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "À Pully, la laisse est obligatoire dans les rues et les places piétonnières, même pour un chien bien éduqué.",
+  "einleitung": "À Pully, les règles sur la laisse et les crottes de chien figurent dans le règlement général de police intercommunal de l'Association Sécurité Est Lausannois, approuvé par son Conseil intercommunal le 13 juin 2013. La commune prélève son propre impôt sur les chiens, en plus de l'impôt cantonal.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 200 par chien et par an",
+      "text": "Le montant comprend l'impôt communal de CHF 100 et l'impôt cantonal de CHF 100. L'impôt communal de CHF 100 par chien figure dans le tableau des taux d'imposition communaux valables au 1er janvier 2021. Selon la commune, ces taux ont été reconduits pour les années 2022 à 2025 et sont inchangés pour l'année 2026.",
+      "quellen": [
+        "vd_pully_animaux",
+        "vd_pully_taux",
+        "vd_pully_impots",
+        "vd_impot"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 15 jours, à l'Office de la population",
+      "text": "Un chien acquis ou arrivé en cours d'année s'annonce dans les 15 jours à l'Office de la population, avenue du Prieuré 1, 1009 Pully. Le propriétaire ou le détenteur remplit le formulaire d'annonce de la commune. Un chien mort, disparu, vendu ou donné s'annonce aussi à l'Office de la population, avec le formulaire de mutation complété.",
+      "quellen": [
+        "vd_pully_animaux",
+        "vd_pully_opo"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues et places piétonnières",
+      "text": "Pully est membre de l'Association Sécurité Est Lausannois, avec Belmont-sur-Lausanne, Paudex et Savigny. Selon son règlement général de police intercommunal, votre chien doit être tenu en laisse dans les rues et les places piétonnières. Ailleurs sur la voie publique ou dans un lieu accessible au public, il doit aussi être en laisse, sauf s'il est assez éduqué pour ne pas importuner autrui, pour rester près de vous et pour répondre à votre rappel. Il est interdit de laisser votre chien errer. La Municipalité détermine les lieux et les locaux interdits aux chiens et ceux où ils doivent être tenus en laisse. La Police intercommunale peut interdire les chiens sur les lieux d'une manifestation publique si leur présence peut en troubler l'ordre. Version du règlement de police: 2013.",
+      "quellen": [
+        "vd_pully_police",
+        "vd_pully_statuts"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à ramasser immédiatement",
+      "text": "Il est interdit de laisser votre chien souiller la voie publique, les trottoirs, les seuils et les façades de maisons ainsi que les parcs et les promenades. Si vous ramassez immédiatement ses crottes, vous n'êtes pas punissable. Les sacs à déjections canines sont disponibles dans les distributeurs de rue. Vous les jetez uniquement dans les corbeilles de rue, jamais dans les conteneurs pour d'autres déchets. Version du règlement de police: 2013.",
+      "quellen": [
+        "vd_pully_police",
+        "vd_pully_dechets"
+      ]
+    }
+  ]
+}
