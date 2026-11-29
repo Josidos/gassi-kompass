@@ -462,3 +462,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 
 - [x] Ebenfalls am 2026-11-29 angelegt: Plan-les-Ouates (GE), Gland, Morges, Ecublens (VD), Stäfa (ZH), Boudry (NE).
 - [x] Le Locle (NE) am 2026-11-29 angelegt.
+
+## Archiviert am 2026-11-29
+
+### BACKLOG.md, 9.1 Hund vermisst oder gefunden
+
+- [x] Appenzell Innerrhoden: am 2026-11-29 in einer Sitzung ergänzt aus der Seite «Tierschutzmeldungen und Findeltiere» des Veterinäramts beider Appenzell (`ar_vet_findeltiere`): Kantonspolizei Appenzell Innerrhoden, Unteres Ziel 20, 9050 Appenzell, Telefon 071 788 97 00, dazu die STMZ. Der Lauf von 23:39 Uhr hatte wegen doppelten Starts nichts geändert, an `data/kantone/ai.json` lief nichts parallel.

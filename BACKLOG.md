@@ -82,8 +82,6 @@ Feld `vermisst`, gebaut mit dem Sonderlauf in Abschnitt 5. Je Kanton zu belegen,
 
 Einstiege: Seite des Veterinärdiensts, Seite der Kantonspolizei, kantonale Gesetzessammlung (Einführungsgesetz zum ZGB, Verordnung über die Meldestelle für Findeltiere). Nennt der Kanton eine private Meldestelle als seine amtliche, ist die Seite oder der Erlass des Kantons die Quelle, nicht die Website der Meldestelle. Findet sich nach zwei Suchversuchen keine amtliche Quelle: Feld weglassen und den Kanton hier als «zurückgestellt» mit Datum und Grund vermerken. Bei zweisprachigen Kantonen kommt das Feld in beide Originalfassungen.
 
-- [ ] Appenzell Innerrhoden: Quelle gefunden am 2026-11-28 in einer Sitzung im Browser. Die Seite «Tierschutzmeldungen und Findeltiere» des gemeinsamen Veterinäramts (`ar_vet_findeltiere`, in `data/quellen/ar.json`) nennt ausdrücklich die Kantonspolizei Appenzell Innerrhoden, Unteres Ziel 20, 9050 Appenzell, Telefon 071 788 97 00, als Meldestelle für Findeltiere, dazu die STMZ. Das Feld `vermisst` folgt, sobald der Lauf zu Abschnitt 9.4 (Appenzell Innerrhoden) veröffentlicht ist, damit sich die Änderungen an `data/kantone/ai.json` nicht kreuzen.
-
 ### 9.4 Thema 2: Hunde betreuen und ausbilden als Beruf
 
 Feld `gewerbe`, gebaut mit dem Sonderlauf vom 28.11.2026 (Abschnitt 5). Der Lauf belegt die Kantone, bis zu 4 pro Lauf, in dieser Reihenfolge (nach Einwohnerzahl). Je Kanton zu belegen, jede Angabe aus einer amtlichen Quelle des Kantons, die im Lauf abgerufen wurde:
@@ -109,7 +107,7 @@ Die vorgemerkten Themen und die Themenlandkarte stehen in `backlog/spaeter.md`.
 
 Entscheid von Joss vom 27.11.2026, 01:50 Uhr: zuerst die Seite so vollständig und gut wie möglich machen, dann die Tierheime und die zweite Runde an Hundeschulen anschreiben. Damit das ein Ende hat, gilt dieses Programm. Stehen die Punkte 1 bis 4, meldet der Bericht zuoberst «bereit für die Verbreitung». Empfänger und Texte liegen bereit (Seiten «Hundeschulen Runde 2» und «Tierheime Runde 1» von Joss). Die Adressen der Hundeschulen stammen aus der Liste vom 20.11.2026 und werden vor dem Versand noch einmal geprüft. Spätestens Ende Februar 2027 gehen die Mails raus, auch wenn nicht alles steht: Am 1. April beginnt in vielen Kantonen die Leinenpflicht im Wald, dann wird am meisten gesucht.
 
-1. [x] Themenfeld «Hund vermisst oder gefunden»: Sonderlauf (Abschnitt 5), dann alle Kantone (Abschnitt 9.1). Macht der Lauf. Stand 2026-11-29: 25 von 26 Kantonen belegt, für Appenzell Innerrhoden ist die Quelle gefunden (Abschnitt 9.1).
+1. [x] Themenfeld «Hund vermisst oder gefunden»: Sonderlauf (Abschnitt 5), dann alle Kantone (Abschnitt 9.1). Macht der Lauf. Stand 2026-11-29: alle 26 Kantone belegt.
 2. [x] Lücke «Kursanbieter finden»: am 27.11.2026 in der Sitzung erledigt für sechs der acht Kantone mit Kurspflicht. Für Luzern und Thurgau gibt es keine amtliche Liste.
 3. [ ] Tote Links und Quellen, die dreimal «UNKLAR» waren, bereinigen (Abschnitt 4). Macht der Lauf beim Nachprüfen.
    Dazu der Änderungswächter für Quellen (Abschnitt 5, zweiter Sonderlauf): Er zeigt, welche Quelle sich geändert hat, damit der Lauf nicht blind nachprüft.

@@ -2,7 +2,7 @@
   "id": "ai",
   "kurz": "AI",
   "uebersetzt_aus": "de",
-  "original": "2a0ef06e3bc5",
+  "original": "f30fe9d0df28",
   "wald": {
     "saison": false,
     "text": "Le Hundegesetz (loi sur les chiens), la Verordnung zum Hundegesetz (ordonnance relative à la loi sur les chiens) et la Verordnung zum Jagdgesetz (ordonnance relative à la loi sur la chasse) du canton ne prévoient pas de laisse obligatoire en forêt à des dates fixes. Sur les alpages, votre chien doit toutefois être tenu en laisse pendant toute la saison d'alpage. Les chiens qui poursuivent le gibier sans droit peuvent être abattus par le garde-faune ou par les personnes qu'il a mandatées.",
@@ -121,5 +121,15 @@
   "durchsicht": {
     "wer": "par le Veterinäramt beider Appenzell (office vétérinaire des deux Appenzell)",
     "datum": "2026-11-26"
+  },
+  "vermisst": {
+    "text": "Si votre chien a disparu dans le canton d'Appenzell Rhodes-Intérieures, ou si un chien s'est réfugié chez vous, vous l'annoncez, selon le Veterinäramt beider Appenzell (office vétérinaire des deux Appenzell), au service cantonal d'annonce des animaux trouvés. Ce service est la police cantonale.",
+    "punkte": [
+      "Kantonspolizei Appenzell Innerrhoden (police cantonale), Unteres Ziel 20, 9050 Appenzell, téléphone 071 788 97 00.",
+      "Vous pouvez aussi consulter les annonces de disparition et de découverte sur le site de la Schweizerische Tiermeldezentrale STMZ (centrale suisse d'annonce des animaux)."
+    ],
+    "quellen": [
+      "ar_vet_findeltiere"
+    ]
   }
 }

@@ -2,6 +2,11 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-11-29, Sitzung mit Joss (01:25 Uhr, Opus): Appenzell Innerrhoden «Hund vermisst»
+
+- Feld `vermisst` für Appenzell Innerrhoden (deutsch, mit Übersetzungen): Kantonspolizei Appenzell Innerrhoden als Meldestelle für Findeltiere, Unteres Ziel 20, 9050 Appenzell, Telefon 071 788 97 00, dazu die STMZ. Quelle: Seite «Tierschutzmeldungen und Findeltiere» des Veterinäramts beider Appenzell, in dieser Sitzung im Browser gelesen (`ar_vet_findeltiere`). Damit ist das Themenfeld «Hund vermisst oder gefunden» für alle 26 Kantone belegt.
+- Der geplante Lauf von 23:39 Uhr endete nach 23 Sekunden ohne Änderung (doppelter Start, der Lauf von 23:25 Uhr war kurz vorher fertig). Das Themenfeld «Hunde als Beruf» für Appenzell Innerrhoden und Uri bleibt für den nächsten Lauf.
+
 ## 2026-11-29, Sitzung mit Joss (01:10 bis 01:30 Uhr, Opus): Gemeinden aus Recherchen anderer KI, dritte Runde
 
 - Neu, über Unteragenten auf Opus, abgenommen, Übersetzungen vom `uebersetzer`:
@@ -90,16 +95,5 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - Schwyz: Der Veterinärdienst der Urkantone nennt für Betriebe «bis 5 Tiere einen Sachkundenachweis für die Tierart». Für Hunde widerspricht das der Fachinformation 12.4 des BLV (Stand September 2025, heute abgerufen): Bis 5 Hunde schreibt das Tierschutzrecht keine Ausbildung vor. Weggelassen (Qualitätsregel 3), die Stufen ab 6 Tieren bleiben. In drei Sprachen.
 - Jura: Der erste Satz «les activités en lien avec des animaux sont soumises à autorisation» las sich, als brauche jede Tätigkeit mit Tieren eine Bewilligung. Jetzt «certaines activités», Deutsch «bestimmte Tätigkeiten», Italienisch «alcune attività». Die Meldepflicht bis 5 Plätze und die Bewilligung darüber bleiben.
-- Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
-
-## 2026-11-28, Lauf von 23:01 Uhr: Themenfeld «Hunde als Beruf» für Schwyz und Jura; Zug und Schaffhausen zurückgestellt
-
-- Start 23:01 Uhr (geplant 08:23 Uhr). Takt: Arbeitstag (Abschnitt 9.4 offen, zudem Samstag). Doppelter Start: kein Commit in den letzten 30 Minuten. Nichts einzusammeln, keine Kette, kein neuer Durchgang der Link-Prüfung (letzter: 27.11.2026, ausgewertet). Kein Werkzeug `add_repo`, das Repository war schon geklont.
-- Nachgeprüft: nichts. Der Wächter nennt nur `data/kantone/vs.json`, nach zwei Versuchen übersprungen (Lauf von 20:14 Uhr). Keine Datei älter als 120 Tage.
-- Neu: Feld `gewerbe` für Schwyz (deutsch) und Jura (französisch). Quellensuche über vier `quellenleser`, die beiden verwendeten Seiten danach ein zweites Mal abgerufen (Unteragent zum Abrufen); beide Abrufe stimmten überein.
-  - Schwyz: Seite «Tierschutz» des Veterinärdiensts der Urkantone (`ur_vdu_tierschutz`, gilt für UR, SZ, OW, NW): Bewilligung für gewerbsmässige Tierbetreuungsdienste für mehr als 5 Tiere und Tierheime mit mehr als 5 Pflegeplätzen, Gesuch im Voraus, Formular mit Zusatzformularen, schriftliche Bewilligung, Ausbildung nach Tierzahl (SKN, FBA, Tierpfleger), Hundeausbildende meldepflichtig bei gefährlichen Hunden. Das Hundegesetz (SRSZ 546.100) regelt nichts davon.
-  - Jura: Seite «Activités avec des animaux» des SCAV (neue Quelle `ju_scav_activites` in `data/quellen/gewerbe-5.json`): Refuge oder Pension bis 5 Plätze melden, mehr als 5 Plätze Bewilligung, Formulare. Weggelassen: Zuchtschwellen (Bundesrecht, steht auf der Karte des Bundes), Gebühr und Ausbildung (nur bei der Klauen- und Hufpflege genannt), Art. 10, 11 und 19 der Ordonnance RSJU 455.1 (nur zusammengefasst gelesen). Für Hundeschulen und Ausführdienste fand sich nichts.
-- Zurückgestellt: Zug (keine Seite des Kantons zum Thema, Hundegesetz nur als Hülle) und Schaffhausen (Gesetz und Verordnung regeln nur Rassentypen, Seite des Veterinäramts lädt mit Skript). Ausbauliste 9.4 nennt den nächsten Ansatz.
-- Übersetzungen selbst nachgeführt (4 Dateien, kein Unteragent): SZ fr/it, JU de/it.
 - Test: In Ordnung: 370 Seiten in 2 Breiten und die Suche.
 

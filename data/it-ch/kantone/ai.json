@@ -2,7 +2,7 @@
   "id": "ai",
   "kurz": "AI",
   "uebersetzt_aus": "de",
-  "original": "2a0ef06e3bc5",
+  "original": "f30fe9d0df28",
   "wald": {
     "saison": false,
     "text": "Hundegesetz (legge sui cani), Verordnung zum Hundegesetz (ordinanza concernente la legge sui cani) e Verordnung zum Jagdgesetz (ordinanza concernente la legge sulla caccia) del Cantone non prevedono un obbligo di guinzaglio nel bosco in date fisse. Sugli alpeggi, però, il tuo cane va tenuto al guinzaglio per tutta la stagione alpestre. I cani che inseguono la selvaggina senza averne il diritto possono essere abbattuti dal guardacaccia o dai suoi incaricati.",
@@ -121,5 +121,15 @@
   "durchsicht": {
     "wer": "dal Veterinäramt beider Appenzell (ufficio veterinario dei due Appenzello)",
     "datum": "2026-11-26"
+  },
+  "vermisst": {
+    "text": "Se il tuo cane è scomparso nel Cantone di Appenzello Interno, o se un cane si è rifugiato da te, lo annunci, secondo il Veterinäramt beider Appenzell (ufficio veterinario dei due Appenzello), al servizio cantonale di notifica per gli animali trovati. Il servizio è la polizia cantonale.",
+    "punkte": [
+      "Kantonspolizei Appenzell Innerrhoden (polizia cantonale), Unteres Ziel 20, 9050 Appenzell, telefono 071 788 97 00.",
+      "Puoi consultare gli annunci di smarrimento e di ritrovamento anche sul sito della Schweizerische Tiermeldezentrale STMZ (centrale svizzera di notifica degli animali)."
+    ],
+    "quellen": [
+      "ar_vet_findeltiere"
+    ]
   }
 }
