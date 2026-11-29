@@ -1,0 +1,46 @@
+{
+  "id": "rapperswil-jona",
+  "kanton": "sg",
+  "bfs": 3340,
+  "name": "Rapperswil-Jona",
+  "ort": "Rapperswil-Jona",
+  "in_ort": "in Rapperswil-Jona",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "In Rapperswil-Jona gehört dein Hund laut Polizeireglement vom 1. April bis 31. Juli im Wald und am Waldrand an die Leine.",
+  "einleitung": "Rapperswil-Jona regelt die Hundehaltung im Polizeireglement. Seit dem 1. April 2026 verlangt es auch die Leine im Wald und am Waldrand vom 1. April bis 31. Juli.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 140 pro Hund und Jahr",
+      "text": "Die Hundesteuer beträgt in Rapperswil-Jona CHF 140 pro Hund und Kalenderjahr. Sie gilt für jeden Hund, der älter als drei Monate ist, und wird zu Beginn des Kalenderjahres fällig.",
+      "quellen": [
+        "sg_rj_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Wohnquartiere, Altstadt, Seequai, Wald im Frühling",
+      "text": "An die Leine gehört dein Hund im Bereich der Wohnquartiere und in der Altstadt mit Seequai und Bühler-Allee, in Naturschutzgebieten, auf und bei Pausenplätzen von Schulanlagen, Kinderspielplätzen, Sport- und Freizeitanlagen, in öffentlichen Verkehrsmitteln, in öffentlichen Gebäuden und in öffentlichen Anlagen ohne Hundeverbot. Ebenso auf dem Strandweg von der Hochschule bis zum Bahnübergang beim Kloster Wurmsbach mit dem Jonadamm vom Stampf bis zur Bahnlinie, auf dem Vita-Parcours und der Finnenbahn in der Grunau, auf dem Weinbergweg zwischen Gubelgässli und der Zufahrt zum Goldenberg und auf dem Areal der Stiftung Balm an der Balmstrasse 49/50. Vom 1. April bis 31. Juli gilt die Leine auch im Wald und am Waldrand, ausgenommen Jagd-, Rettungs- und Diensthunde im Einsatz und in der Ausbildung. Überall sonst führst du deinen Hund so, dass er weder sich noch Dritte oder andere Tiere gefährdet oder belästigt.",
+      "quellen": [
+        "sg_rj_pr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe, Kirchen, Badeanstalten",
+      "text": "Hunde darfst du nicht in Friedhöfe, Kirchen, Lebensmittelgeschäfte und Badeanstalten mitnehmen. Ausgenommen sind Hunde, die eine sehbehinderte Person führen, und Hilfshunde von motorisch eingeschränkten Personen. Auf den Spiel- und Sportflächen der Schulanlagen sind Hunde nicht gestattet. Stand des Reglements über die Schulanlagen: 2010.",
+      "quellen": [
+        "sg_rj_pr",
+        "sg_rj_schulanlagen"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohneramt, dann AMICUS",
+      "text": "Hältst du zum ersten Mal einen Hund, meldest du dich zuerst bei der Stadt Rapperswil-Jona als Hundehalterin oder Hundehalter. Danach lässt du deinen Hund bei der Tierärztin oder beim Tierarzt in der Hundedatenbank AMICUS registrieren. Zuständig ist das Einwohneramt.",
+      "quellen": [
+        "sg_rj_hundetaxe"
+      ]
+    }
+  ]
+}

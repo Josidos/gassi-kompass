@@ -437,3 +437,15 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Gemeinden nach Grösse
 
 - [x] Alpnach (OW): angelegt am 2026-11-29 in einer Sitzung (Unteragent, abgenommen). Quellen: Seite «Hundesteuer / Hunderegistrierung» der Finanzverwaltung und Alpnacher Blettli 04/2025 (Beitrag des Gemeinderats zum Halten von Hunden). Offen: Reglement über das Halten von Hunden und die Hundesteuer vom 16. April 1984 im Wortlaut.
+
+## Archiviert am 2026-11-29
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Rapperswil-Jona (SG): angelegt am 2026-11-29 in einer Sitzung im Browser. Quellen: Polizeireglement auf rapperswil-jona.tlex.ch (Änderung in Kraft seit 1. April 2026, Art. 11 mit Leine im Wald vom 1. April bis 31. Juli), Reglement über die Schulanlagen (2010), Seite «Hundetaxe» (CHF 140).
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Le Landeron (NE), französisch: angelegt am 2026-11-29 (Steuer CHF 120, Anmeldung, Leine und Verbote nach Art. 136 aus zwei Mitteilungen der Gemeinde). Offen: Bussen und Wortlaut stehen im Reglement selbst (`landeron.ch/fileadmin/SICO/Landeron/Documents/Politique/Recueil_systematique/1_Ordre_et_securite_publique/1110_Reglement_Police_2024.pdf`), für WebFetch nicht abrufbar. Lesen, sobald das PDF vorliegt, dann die Mitteilungen als Quelle ersetzen.
+- [x] Thal (SG): angelegt am 2026-11-29 (Hundereglement 2019, Polizeireglement Stand 2023, Seite «Hund an- und abmelden»).
+- [x] Unterägeri (ZG): angelegt am 2026-11-29 aus Hundereglement, Hundeflyer (Stand 19. März 2024) und Seite «Hunde». Offen: die Hundeverordnung selbst (`unteraegeri.ch/_doc/5042062`, für WebFetch nicht freigegeben); die fremde Recherche nennt Schulplätze als Verbot, der Flyer führt die Schulareale unter Leinenpflicht. Ursprünglicher Hinweis: Reglement über das Halten von Hunden und die Erhebung der Hundesteuer vom 11. Dezember 2023, Verordnung vom 24. Januar 2024, Stand 27. März 2024 (Leine an Seepromenade, in Parks, Naturschutzgebieten; Verbote auf Spielplätzen, Schul- und Fussballplätzen, im Strandbad; Kulturland vom 16. März bis 31. Oktober) (unteraegeri.ch).

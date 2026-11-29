@@ -1,0 +1,46 @@
+{
+  "id": "le-landeron",
+  "kanton": "ne",
+  "bfs": 6455,
+  "name": "Le Landeron",
+  "ort": "Le Landeron",
+  "in_ort": "au Landeron",
+  "geprueft": "2026-11-29",
+  "hinweis_heute": "Au Landeron, la laisse est obligatoire dans les secteurs bâtis de la commune et dans un secteur au bord du lac de Bienne.",
+  "einleitung": "Les règles locales figurent dans le règlement de police adopté par le Conseil général le 21 mars 2024 et sanctionné par le Conseil d'État le 8 mai 2024.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par an",
+      "text": "La taxe annuelle des chiens est de CHF 120. La Commune la facture chaque année dans le courant du mois de janvier.",
+      "quellen": [
+        "ne_landeron_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "secteurs bâtis, bord du lac de Bienne",
+      "text": "Dans les secteurs bâtis de la commune, vous devez tenir votre chien en laisse. Au bord du lac de Bienne, la laisse est obligatoire à l'intérieur du secteur dessiné en rouge sur le plan publié par la Commune. Dans les zones où les chiens peuvent être laissés en liberté, vous devez garder en permanence la maîtrise de votre chien.",
+      "quellen": [
+        "ne_landeron_laisse",
+        "ne_landeron_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de sports, places de jeux, cours des collèges, massifs floraux",
+      "text": "L'accès des chiens est interdit sur les places de sports, sur les places de jeux, dans les cours des collèges et dans les massifs floraux.",
+      "quellen": [
+        "ne_landeron_laisse"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au bureau communal",
+      "text": "Si vous habitez la commune et détenez un ou plusieurs chiens, vous devez en faire la déclaration au bureau communal, rue du Centre 6.",
+      "quellen": [
+        "ne_landeron_chiens"
+      ]
+    }
+  ]
+}

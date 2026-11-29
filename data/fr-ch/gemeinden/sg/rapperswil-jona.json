@@ -1,0 +1,47 @@
+{
+  "id": "rapperswil-jona",
+  "kanton": "sg",
+  "bfs": 3340,
+  "uebersetzt_aus": "de",
+  "original": "523935e7e70c",
+  "name": "Rapperswil-Jona",
+  "ort": "Rapperswil-Jona",
+  "in_ort": "à Rapperswil-Jona",
+  "hinweis_heute": "À Rapperswil-Jona, selon le Polizeireglement (règlement de police), votre chien doit être tenu en laisse en forêt et à la lisière du 1er avril au 31 juillet.",
+  "einleitung": "Rapperswil-Jona règle la détention de chiens dans le Polizeireglement. Depuis le 1er avril 2026, il exige aussi la laisse en forêt et à la lisière du 1er avril au 31 juillet.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 140 par chien et par an",
+      "text": "À Rapperswil-Jona, l'impôt sur les chiens s'élève à CHF 140 par chien et par année civile. Il vaut pour chaque chien de plus de trois mois et devient exigible au début de l'année civile.",
+      "quellen": [
+        "sg_rj_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "quartiers d'habitation, vieille ville, Seequai, forêt au printemps",
+      "text": "Votre chien doit être tenu en laisse dans les quartiers d'habitation et dans la vieille ville, avec le Seequai et la Bühler-Allee, dans les réserves naturelles, sur et aux abords des préaux d'école, des places de jeux pour enfants et des installations de sport et de loisirs, dans les transports publics, dans les bâtiments publics et dans les installations publiques sans interdiction des chiens. De même sur le Strandweg, de la Hochschule jusqu'au passage à niveau près du Kloster Wurmsbach, avec le Jonadamm du Stampf jusqu'à la ligne de chemin de fer, sur le Vita-Parcours et la Finnenbahn à la Grunau, sur le Weinbergweg entre le Gubelgässli et l'accès au Goldenberg et sur le site de la Stiftung Balm, Balmstrasse 49/50. Du 1er avril au 31 juillet, la laisse s'applique aussi en forêt et à la lisière, à l'exception des chiens de chasse, de sauvetage et de service en intervention et en formation. Partout ailleurs, vous conduisez votre chien de façon qu'il ne mette en danger ni lui-même, ni des tiers, ni d'autres animaux, et qu'il ne les dérange pas.",
+      "quellen": [
+        "sg_rj_pr"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, églises, établissements de bain",
+      "text": "Vous ne pouvez pas emmener de chiens dans les cimetières, les églises, les magasins d'alimentation et les établissements de bain. Sont exceptés les chiens conduits par une personne malvoyante et les chiens d'assistance de personnes à mobilité réduite. Sur les surfaces de jeu et de sport des installations scolaires, les chiens ne sont pas autorisés. État du règlement sur les installations scolaires (Reglement über die Schulanlagen): 2010.",
+      "quellen": [
+        "sg_rj_pr",
+        "sg_rj_schulanlagen"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Einwohneramt, puis AMICUS",
+      "text": "Si vous détenez un chien pour la première fois, vous vous annoncez d'abord auprès de la ville de Rapperswil-Jona comme détentrice ou détenteur de chien. Ensuite, vous faites enregistrer votre chien par votre vétérinaire dans la banque de données sur les chiens AMICUS. Le Einwohneramt (contrôle des habitants) est compétent.",
+      "quellen": [
+        "sg_rj_hundetaxe"
+      ]
+    }
+  ]
+}

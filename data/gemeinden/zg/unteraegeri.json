@@ -1,0 +1,72 @@
+{
+  "id": "unteraegeri",
+  "kanton": "zg",
+  "bfs": 1709,
+  "name": "Unterägeri",
+  "ort": "Unterägeri",
+  "in_ort": "in Unterägeri",
+  "geprueft": "2026-11-29",
+  "einleitung": "Unterägeri regelt die Hundehaltung und die Hundesteuer im Reglement über das Halten von Hunden und die Erhebung der Hundesteuer vom 11. Dezember 2023, in Kraft seit 1. Januar 2024. Seit demselben Tag gilt dazu eine Hundeverordnung. Der Hundeflyer der Gemeinde zeigt die Zonen mit Leinenpflicht und Hundeverbot auf einem Plan.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 150 pro Hund und Jahr",
+      "text": "Die Hundesteuer beträgt in Unterägeri CHF 150 pro Hund und Jahr. Die Gemeindeversammlung legt sie jeweils im Dezember fest, erhoben wird sie einmal pro Jahr mit Stichtag 1. März. CHF 75 zahlst du, wenn du AHV oder eine volle IV-Rente beziehst, und für einen Wachhund auf einem Landwirtschaftsbetrieb. Die Hälfte der Steuer zahlst du auch für einen ausgebildeten Assistenz- oder Therapiehund, den du benötigst. Stirbt dein Hund, zahlst du für einen Ersatzhund bis Ende Jahr keine Steuer. Stirbt er vor dem 1. September und du schaffst keinen neuen an, bekommst du die Hälfte der Steuer zurück.",
+      "quellen": [
+        "zg_unteraegeri_hunde",
+        "zg_unteraegeri_hundereglement"
+      ]
+    },
+    {
+      "titel": "Befreiung",
+      "wert": "Dienst-, Militär-, Blindenhunde",
+      "text": "Von der Hundesteuer befreit sind Diensthunde, die die Polizei dienstlich einsetzt, Militärhunde mit Verbal und Marke für Militärhunde, ausgebildete Schutz-, Sanitäts-, Lawinen-, Such- und Fährtenhunde mit Leistungsheft und Ausweis über ihre Einsatzverpflichtungen sowie Blindenhunde, wenn nachgewiesen ist, dass die Person, die den Hund hält, blind oder schwer sehbehindert ist.",
+      "quellen": [
+        "zg_unteraegeri_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Gebäude, Anlagen, Schutzgebiete",
+      "text": "An die Leine gehört dein Hund in gemeindlichen Gebäuden, auf öffentlichen Anlagen wie dem Schulareal und dem Lorzenweg sowie in Natur- und Moorschutzgebieten. Als Zonen mit Leinenpflicht nennt der Hundeflyer der Gemeinde (Stand: März 2024) die Kindergärten Euw, Zimel, Chlösterli und Grossmatt, die Kinderkrippe und das Schulareal Schönenbüel, das Schulareal Acher, die Areale Werkhof, Birkenwäldli und Kirche, die Gemeindeverwaltung, die Aegerihalle, den Theresiapark und das Naturschutzgebiet Strandbad. Ausserhalb der Leinenzeit im Wald vom 1. April bis 31. Juli führst du deinen Hund dort unter direkter Aufsicht auf kurze Distanz (Art. 4 Abs. 2).",
+      "quellen": [
+        "zg_unteraegeri_hundereglement",
+        "zg_unteraegeri_hundeflyer"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze, Sportplätze, Strandbad Lido",
+      "text": "Ein generelles Hundeverbot gilt laut Hundeflyer der Gemeinde (Stand: März 2024) auf allen öffentlichen Spielplätzen, auf den Fussballplätzen Rankhof und Chruzelen, auf den Sportplätzen Acher, auf den Sportplätzen und der Street-Workout- und Parkour-Anlage Schönenbüel und im Strandbad Lido. Vom 16. März bis 31. Oktober darfst du deinen Hund zudem nicht in landwirtschaftlichen Kulturen wie Wiesen, Heuflächen und Äckern laufen lassen. Ausgenommen sind Diensthunde und Jagdhunde im Einsatz.",
+      "quellen": [
+        "zg_unteraegeri_hundeflyer",
+        "zg_unteraegeri_hundereglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort aufnehmen",
+      "text": "Hinterlässt dein Hund Kot, beseitigst du ihn sofort selbst und wirfst ihn in die Behälter dafür. Die Gemeinde stellt sie entlang von Strassen und Fusswegen auf.",
+      "quellen": [
+        "zg_unteraegeri_hundereglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerkontrolle",
+      "text": "Einen neuen Hund meldest du bei der Einwohnerkontrolle an, per E-Mail oder persönlich am Schalter. Sie braucht Name, Geburtsdatum, Wohnadresse, E-Mail und Telefonnummer der Halterin oder des Halters und teilt dir die Personen-ID aus AMICUS mit, mit der die Tierärztin oder der Tierarzt den Hund registriert.",
+      "quellen": [
+        "zg_unteraegeri_hunde"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Kontrollen der Zuger Polizei",
+      "text": "Die Zuger Polizei kontrolliert im Auftrag der Gemeinde. Sie kann verwarnen und jederzeit auch Ordnungsbussen ausstellen. Verstösse gegen das Hundereglement werden nach dem Übertretungsstrafgesetz des Kantons Zug bestraft.",
+      "quellen": [
+        "zg_unteraegeri_hundeflyer",
+        "zg_unteraegeri_hundereglement"
+      ]
+    }
+  ]
+}

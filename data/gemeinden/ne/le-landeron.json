@@ -1,0 +1,47 @@
+{
+  "id": "le-landeron",
+  "kanton": "ne",
+  "bfs": 6455,
+  "uebersetzt_aus": "fr",
+  "original": "8b3edc2b2a1a",
+  "name": "Le Landeron",
+  "ort": "Le Landeron",
+  "in_ort": "in Le Landeron",
+  "hinweis_heute": "In Le Landeron gilt die Leinenpflicht in den bebauten Gebieten der Gemeinde und in einem Bereich am Bielersee.",
+  "einleitung": "Die lokalen Regeln stehen im règlement de police (Polizeireglement), das der Conseil général (Generalrat) am 21. März 2024 beschlossen und der Conseil d'État (Staatsrat) am 8. Mai 2024 genehmigt hat.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Jahr",
+      "text": "Die jährliche Hundetaxe beträgt CHF 120. Die Gemeinde stellt sie jedes Jahr im Lauf des Monats Januar in Rechnung.",
+      "quellen": [
+        "ne_landeron_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "bebaute Gebiete, Ufer des Bielersees",
+      "text": "In den bebauten Gebieten der Gemeinde musst du deinen Hund an der Leine führen. Am Bielersee gilt die Leinenpflicht innerhalb des Bereichs, der auf dem von der Gemeinde veröffentlichten Plan rot eingezeichnet ist. In den Zonen, in denen Hunde frei laufen dürfen, musst du deinen Hund jederzeit unter Kontrolle halten.",
+      "quellen": [
+        "ne_landeron_laisse",
+        "ne_landeron_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Sportplätze, Spielplätze, Schulhöfe, Blumenbeete",
+      "text": "Hunde haben keinen Zutritt zu Sportplätzen, zu Spielplätzen, zu Schulhöfen und zu Blumenbeeten.",
+      "quellen": [
+        "ne_landeron_laisse"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "auf dem Gemeindebüro",
+      "text": "Wenn du in der Gemeinde wohnst und einen oder mehrere Hunde hältst, musst du sie auf dem Gemeindebüro (bureau communal) an der rue du Centre 6 anmelden.",
+      "quellen": [
+        "ne_landeron_chiens"
+      ]
+    }
+  ]
+}

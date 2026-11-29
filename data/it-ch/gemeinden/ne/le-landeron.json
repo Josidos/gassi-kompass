@@ -1,0 +1,47 @@
+{
+  "id": "le-landeron",
+  "kanton": "ne",
+  "bfs": 6455,
+  "uebersetzt_aus": "fr",
+  "original": "8b3edc2b2a1a",
+  "name": "Le Landeron",
+  "ort": "Le Landeron",
+  "in_ort": "a Le Landeron",
+  "hinweis_heute": "A Le Landeron il guinzaglio è obbligatorio nei settori edificati del comune e in un settore sulla riva del lago di Bienne.",
+  "einleitung": "Le regole locali figurano nel règlement de police (regolamento di polizia), adottato dal Conseil général (consiglio generale) il 21 marzo 2024 e sanzionato dal Conseil d'État (Consiglio di Stato) l'8 maggio 2024.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 all'anno",
+      "text": "La tassa annuale sui cani è di CHF 120. Il comune la fattura ogni anno nel corso del mese di gennaio.",
+      "quellen": [
+        "ne_landeron_chiens"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "settori edificati, riva del lago di Bienne",
+      "text": "Nei settori edificati del comune devi tenere il tuo cane al guinzaglio. Sulla riva del lago di Bienne il guinzaglio è obbligatorio all'interno del settore disegnato in rosso sulla mappa pubblicata dal comune. Nelle zone in cui i cani possono essere lasciati liberi, devi mantenere in ogni momento il controllo del tuo cane.",
+      "quellen": [
+        "ne_landeron_laisse",
+        "ne_landeron_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "campi sportivi, parchi giochi, cortili delle scuole, aiuole",
+      "text": "L'accesso ai cani è vietato sui campi sportivi, sui parchi giochi, nei cortili delle scuole e nelle aiuole.",
+      "quellen": [
+        "ne_landeron_laisse"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso l'ufficio comunale",
+      "text": "Se abiti nel comune e detieni uno o più cani, devi annunciarli presso l'ufficio comunale, rue du Centre 6.",
+      "quellen": [
+        "ne_landeron_chiens"
+      ]
+    }
+  ]
+}
