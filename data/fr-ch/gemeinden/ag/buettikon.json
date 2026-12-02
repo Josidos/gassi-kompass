@@ -1,0 +1,46 @@
+{
+  "id": "buettikon",
+  "kanton": "ag",
+  "bfs": 4064,
+  "uebersetzt_aus": "de",
+  "original": "95c9191eff27",
+  "name": "Büttikon",
+  "ort": "Büttikon",
+  "in_ort": "à Büttikon",
+  "hinweis_heute": "À Büttikon, votre chien doit être tenu en laisse en forêt toute l'année, pas seulement du 1er avril au 31 juillet.",
+  "einleitung": "Büttikon règle la détention de chiens dans le Polizeireglement (règlement de police) commun avec Dintikon, Dottikon, Hägglingen, Uezwil, Villmergen, Waltenschwil et Wohlen. Il est plus strict que le droit cantonal: en forêt, la laisse est obligatoire sans limite de période. État du règlement: 1er janvier 2016.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "routes très fréquentées, places, forêt",
+      "text": "Sur les routes très fréquentées et sur les places ainsi qu'en forêt, vous tenez votre chien en laisse. Vous ne devez pas le laisser courir sans surveillance. Le Hundegesetz (loi sur les chiens) du canton demeure réservé. Dans des cas particuliers, le Gemeinderat (conseil communal) peut ordonner la muselière ou la laisse obligatoire pour un chien (Polizeireglement, § 25). État du règlement: 1er janvier 2016.",
+      "quellen": [
+        "ag_buettikon_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser",
+      "text": "Sur le sol public, vous ramassez les crottes de votre chien et les éliminez de manière appropriée (Polizeireglement, § 26). Les dispositions du Hundegesetz s'appliquent en outre aux crottes de chien.",
+      "quellen": [
+        "ag_buettikon_polr"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès de l'administration communale",
+      "text": "Vous annoncez un nouveau chien à l'administration communale, afin d'être enregistré comme détentrice ou détenteur. Tous les chiens à partir de trois mois doivent être annoncés. Si un chien annoncé est mort ou a changé de propriétaire, vous en informez l'administration communale. La commune envoie en mai la facture de l'impôt sur les chiens de CHF 120 par chien (communication du 9 avril 2024).",
+      "quellen": [
+        "ag_buettikon_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende d'ordre CHF 100",
+      "text": "Selon l'annexe sur les amendes du Polizeireglement, des crottes de chien laissées sur place coûtent CHF 100, tout comme une infraction à l'obligation de tenir en laisse et de mener le chien selon le Hundegesetz. Pour un chien sans laisse en forêt, des nuisances et des morsures, l'annexe ne mentionne pas de montant fixe, mais une dénonciation. Le Gemeinderat punit les infractions au règlement d'une amende jusqu'à CHF 2000; dans les cas légers, il peut s'en tenir à un avertissement. État du règlement: 1er janvier 2016.",
+      "quellen": [
+        "ag_buettikon_polr"
+      ]
+    }
+  ]
+}

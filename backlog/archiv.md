@@ -498,3 +498,13 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### BACKLOG.md, 9.4 Thema 2: Hunde betreuen und ausbilden als Beruf
 
 - [x] Uri (2026-11-29)
+
+## Archiviert am 2026-12-02
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Haute-Sorne (JU), französisch: angelegt am 2026-12-02 aus der Seite «Chiens» der Gemeinde. Betrag der Taxe nicht gefunden, das Reglement (haute-sorne.ch/Htdocs/Files/v/6005.pdf) gab das Abrufwerkzeug nicht frei. Weggelassen: die Meldefrist von 10 Tagen, weil sie der Kantonsdatei widerspricht (30 Tage). Hinweis für alle jurassischen Gemeinden: Die Gemeinde legt die Taxe mit dem Budget fest und regelt Leine, Verbotsorte und Bussen in einem eigenen Reglement über Haltung und Taxe der Hunde.
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Büttikon (AG): angelegt am 2026-12-02 (Polizeireglement Stand 1. Januar 2016, § 25 Leine auch im Wald ohne Zeitraum; Mitteilung Hundekontrolle vom 9. April 2024).

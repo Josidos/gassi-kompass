@@ -1,0 +1,45 @@
+{
+  "id": "buettikon",
+  "kanton": "ag",
+  "bfs": 4064,
+  "name": "Büttikon",
+  "ort": "Büttikon",
+  "in_ort": "in Büttikon",
+  "geprueft": "2026-12-02",
+  "hinweis_heute": "In Büttikon gehört dein Hund im Wald das ganze Jahr an die Leine, nicht nur vom 1. April bis 31. Juli.",
+  "einleitung": "Büttikon regelt die Hundehaltung im gemeinsamen Polizeireglement mit Dintikon, Dottikon, Hägglingen, Uezwil, Villmergen, Waltenschwil und Wohlen. Es ist strenger als das kantonale Recht: Im Wald gilt die Leinenpflicht ohne Zeitraum. Stand des Reglements: 1. Januar 2016.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen, Plätze, Wald",
+      "text": "Auf verkehrsreichen Strassen und Plätzen sowie im Wald führst du deinen Hund an der Leine. Unbeaufsichtigt laufen lassen darfst du ihn nicht. Das Hundegesetz des Kantons bleibt vorbehalten. In speziellen Fällen kann der Gemeinderat für einen Hund Maulkorb oder Leinenpflicht anordnen (Polizeireglement, § 25). Stand des Reglements: 1. Januar 2016.",
+      "quellen": [
+        "ag_buettikon_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln",
+      "text": "Auf öffentlichem Grund sammelst du den Kot deines Hundes ein und entsorgst ihn fachgerecht (Polizeireglement, § 26). Für den Hundekot gelten zudem die Bestimmungen des Hundegesetzes.",
+      "quellen": [
+        "ag_buettikon_polr"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeverwaltung",
+      "text": "Einen neuen Hund meldest du bei der Gemeindeverwaltung an, damit du als Halterin oder Halter registriert wirst. Meldepflichtig sind alle Hunde ab drei Monaten. Ist ein gemeldeter Hund gestorben oder hat er den Besitzer gewechselt, teilst du das der Gemeindeverwaltung mit. Die Rechnung für die Hundetaxe von CHF 120 pro Hund verschickt die Gemeinde im Mai (Mitteilung vom 9. April 2024).",
+      "quellen": [
+        "ag_buettikon_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbusse CHF 100",
+      "text": "Liegengelassener Hundekot kostet laut Bussenanhang des Polizeireglements CHF 100, ebenso eine Verletzung der Leinen- und Führpflicht nach dem Hundegesetz. Für einen unangeleinten Hund im Wald, Belästigungen und Hundebisse nennt der Anhang keinen festen Betrag, sondern eine Anzeige. Widerhandlungen gegen das Reglement bestraft der Gemeinderat mit Busse bis CHF 2000, in leichten Fällen kann es bei einer Verwarnung bleiben. Stand des Reglements: 1. Januar 2016.",
+      "quellen": [
+        "ag_buettikon_polr"
+      ]
+    }
+  ]
+}

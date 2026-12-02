@@ -1,0 +1,53 @@
+{
+  "id": "haute-sorne",
+  "kanton": "ju",
+  "bfs": 6729,
+  "name": "Haute-Sorne",
+  "ort": "Haute-Sorne",
+  "in_ort": "à Haute-Sorne",
+  "geprueft": "2026-12-02",
+  "hinweis_heute": "À Haute-Sorne, la laisse est obligatoire sur la voie publique, dans les espaces ouverts au public et sur les domaines privés accessibles au public.",
+  "einleitung": "La commune mixte de Haute-Sorne règle la garde et la taxe des chiens dans un règlement communal. Le secrétariat communal en résume les règles sur le site de la commune.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et espaces ouverts au public",
+      "text": "Votre chien doit être tenu en laisse sur la voie publique, dans les espaces ouverts au public et sur les domaines privés accessibles au public. Ailleurs, vous gardez votre chien constamment sous contrôle, sous réserve des règles sur la chasse et la protection du gibier. Il est interdit de laisser votre chien vagabonder sur le domaine public.",
+      "quellen": [
+        "ju_hautesorne_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux, pataugeoires, cimetières, écoles",
+      "text": "Les chiens sont interdits dans les places de jeux pour enfants, les pataugeoires, les cimetières et les complexes scolaires. Les chiens d'aide aux personnes handicapées tenus en laisse font exception.",
+      "quellen": [
+        "ju_hautesorne_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "contrôle des habitants et administration communale",
+      "text": "Si vous arrivez dans la commune avec un chien, vous le signalez lors de votre enregistrement au contrôle des habitants. Si vous acquérez un chien, y compris un chien supplémentaire, vous l'annoncez à l'administration communale. Vous informez aussi la commune lorsque vous ne détenez plus de chien, par exemple après sa mort, une vente ou un don. Les changements d'adresse se communiquent au contrôle des habitants.",
+      "quellen": [
+        "ju_hautesorne_chiens"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "chiens de plus de trois mois au 1er mai",
+      "text": "Toute personne domiciliée dans la commune qui détient un ou plusieurs chiens paie la taxe. Seuls les chiens âgés de plus de trois mois au 1er mai y sont soumis. Les chiens auxiliaires de vie et les chiens affectés à un service public en sont exonérés. Si vous remplacez un chien en cours d'année, vous ne payez pas de nouvelle taxe avant la prochaine échéance, mais vous devez l'annoncer.",
+      "quellen": [
+        "ju_hautesorne_chiens"
+      ]
+    },
+    {
+      "titel": "Bruit et crottes",
+      "wert": "tranquillité publique, ramasser",
+      "text": "De jour comme de nuit, vous prenez les mesures nécessaires pour que votre chien ne trouble pas la tranquillité publique par ses aboiements ou ses hurlements. Vous évitez qu'il salisse la voie publique, les trottoirs, les banquettes herbeuses et les propriétés privées, et vous éliminez ses excréments.",
+      "quellen": [
+        "ju_hautesorne_chiens"
+      ]
+    }
+  ]
+}
