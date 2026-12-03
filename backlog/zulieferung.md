@@ -6,7 +6,20 @@ Gehört zu `BACKLOG.md`, Abschnitt 3. Seit dem 3. Dezember 2026 lässt Joss Doku
 
 **Zuerst der Abholdienst** (seit 3. Dezember 2026, siehe «Abholdienst» im Handbuch): Dokumente, deren Adresse oder verlinkende Seite bekannt ist, kommen in `backlog/abholliste.json` und werden von einer GitHub Action geholt. An andere Werkzeuge oder auf die Klickliste für Joss geht nur, was der Abholdienst nicht bekommt (Stand «ROBOTS», «ABGEWIESEN», «KEIN LINK») oder dessen Adresse niemand kennt.
 
+## Klickliste für Joss
+
+Was der Abholdienst nicht holen darf oder kann. Joss öffnet die Adresse im Browser, speichert das Dokument als PDF und legt es in den Ordner `gassi-zulieferung` auf seinem Laptop. Claude holt es in einer Sitzung dort ab.
+
+- [ ] Binningen (BL): Hundehaltungsreglement, `https://www.binningen.ch/public/upload/assets/5962/Hundehaltungsreglement.pdf`. Die robots.txt der Website verbietet Programmen den Abruf (Abholdienst, 3. Dezember 2026).
+- [ ] Glarus Nord (GL): Seite Hundewesen, `https://www.glarus-nord.ch/online-schalter/einwohner-und-bestattungsamt/hundewesen.html/2603`. robots.txt verbietet den Abruf.
+- [ ] Sierre (VS): Seite «Impôt sur les chiens», `https://www.sierre.ch/fr/impot-chiens-1554.html`. robots.txt verbietet den Abruf.
+- [ ] Düdingen (FR): Reglement über die Hundehaltung und die Hundesteuer auf `https://www.duedingen.ch/reglemente`. Die Seite lädt ihre Liste mit einem Skript, der Abholdienst sieht keine Links.
+
+Nicht gefunden (Adresse neu suchen): Arosa, Reglement 610.110 (`gemeindearosa.ch/_doc/6876793` gibt 404). Mendrisio, die alte Adresse der OMCani gibt 404, die geltende Fassung kam über die Dokumentenliste der Stadt. Wil, `stadtwil.ch/gkfinanzen/kapitel/147` gibt 404.
+
 ## Bestellt am 3. Dezember 2026
+
+Stand 3. Dezember 2026, 15 Uhr: Der erste Durchgang des Abholdienstes hat 41 von 49 Einträgen geholt. Teil C und Teil D sind darum gekürzt auf das, was er nicht bekam oder dessen Adresse niemand kennt (Tramelan, La Tour-de-Peilz, Prilly Steuer, Marly, Losone, Gordola, Blenio, Caslano; Amriswil, Weinfelden, Solothurn, Biberist, Freienbach, St. Moritz, Arosa Reglement, Wil Hundesteuer, Uzwil, Horgen, Kloten, Richterswil Bussen, Muri bei Bern, Münsingen, Zug Stadtratsbeschluss, Infoblatt Kanton Zug, Thayngen, Beringen, Naters, Visp, Riehen, Tafers). Die Aufzählungen unten nennen noch den ersten Umfang.
 
 - [ ] Teil C (Manus): PDF für JU (Courrendlin, Saignelégier, Courgenay, Le Noirmont, Courtételle, Alle), NE (La Grande Béroche, Boudry), BE (Tramelan), VD (Vevey, La Tour-de-Peilz, Prilly), VS (Sierre), FR (Marly) und TI (Ascona, Gambarogno, Collina d'Oro, Mendrisio, Minusio, Bellinzona, Chiasso; zweite Priorität Capriasca, Losone, Riva San Vitale, Gordola, Blenio, Caslano).
 - [ ] Teil D (ChatGPT, Agent-Modus): PDF für Wohlen, Lenzburg (Friedhof), Pratteln, Binningen, Amriswil, Weinfelden, Solothurn, Grenchen, Biberist, Freienbach, St. Moritz, Arosa, Wil, Uzwil, Horgen, Kloten, Richterswil (Bussen, Schönenwirt), Muri bei Bern, Münsingen, Stadt und Kanton Zug, Glarus Nord, Thayngen, Beringen, Arth, Landquart, Naters, Visp, Sachseln, Riehen, Tafers, Düdingen.

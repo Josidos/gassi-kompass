@@ -99,15 +99,8 @@
     "url": "https://www.prilly.ch/ville-administration/administration-communale/reglements-communaux",
     "fuer": "Prilly (VD)",
     "sprache": "fr",
-    "link": "imposition|chien|police",
-    "titel": "Reglemente der Gemeinde"
-  },
-  "vs_sierre_impot": {
-    "url": "https://www.sierre.ch/fr/impot-chiens-1554.html",
-    "fuer": "Sierre (VS)",
-    "sprache": "fr",
-    "titel": "Seite «Impôt sur les chiens»",
-    "art": "merkblatt"
+    "link": "OPO_REGLCHIENS|Reglement_de_police_de_Prilly",
+    "titel": "Prescriptions concernant les chiens (1999) und Règlement de police (2018), wie die Seite sie verlinkt"
   },
   "ti_collinadoro_cani": {
     "url": "https://www.collinadoro.swiss/Ordinanza-Custodia-e-tassa-cani-54465500?i=1",
@@ -134,12 +127,6 @@
     "sprache": "it",
     "link": "cani",
     "titel": "Ordinanza 1.1.4 sui cani"
-  },
-  "ti_mendrisio_omcani": {
-    "url": "https://mendrisio.ch/dam/jcr:480d428b-3aa9-4783-9a48-186b1e76c680/5.50.90.02%20Ordinanza%20municipale%20concernente%20la%20custodia%20e%20le%20aree%20di%20svago%20e%20di%20sfogo%20dei%20cani.pdf",
-    "fuer": "Mendrisio (TI)",
-    "sprache": "it",
-    "titel": "OMCani 5.50.90.02 (Adresse vielleicht einer älteren Fassung)"
   },
   "ti_mendrisio_dokumente": {
     "url": "https://mendrisio.ch/de/home/risultati-ricerca-documenti",
@@ -229,12 +216,6 @@
     "link": "_doc|reglement",
     "titel": "Polizeireglement 4.1.1 (seit 1. Juli 2026)"
   },
-  "bl_binningen_hunde": {
-    "url": "https://www.binningen.ch/public/upload/assets/5962/Hundehaltungsreglement.pdf",
-    "fuer": "Binningen (BL)",
-    "sprache": "de",
-    "titel": "Hundehaltungsreglement"
-  },
   "so_grenchen_hundesteuer": {
     "url": "https://www.grenchen.ch/_rtr/publikation_11966",
     "fuer": "Grenchen (SO)",
@@ -261,12 +242,6 @@
     "sprache": "de",
     "titel": "Polizeigesetz 610.100"
   },
-  "gr_arosa_reglement": {
-    "url": "https://www.gemeindearosa.ch/_doc/6876793",
-    "fuer": "Arosa (GR)",
-    "sprache": "de",
-    "titel": "Reglement 610.110"
-  },
   "gr_landquart_gesetze": {
     "url": "https://www.landquart.ch/gesetze/gesetzesgrundlagen",
     "fuer": "Landquart (GR)",
@@ -288,13 +263,6 @@
     "uebersicht": "https://www.sachseln.ch/reglemente/3506",
     "titel": "Verordnung über das Halten von Hunden"
   },
-  "fr_duedingen_hunde": {
-    "url": "https://www.duedingen.ch/reglemente",
-    "fuer": "Düdingen (FR)",
-    "sprache": "de",
-    "link": "hund",
-    "titel": "Reglement über die Hundehaltung und die Hundesteuer"
-  },
   "zg_zug_badeanlagen": {
     "url": "https://zug.tlex.ch/app/de/texts_of_law/6.6-7",
     "fuer": "Zug (ZG)",
@@ -313,18 +281,25 @@
     "sprache": "de",
     "titel": "Erlass 5.1-4 (Polizeireglement)"
   },
-  "sg_wil_finanzen": {
-    "url": "https://www.stadtwil.ch/gkfinanzen/kapitel/147",
-    "fuer": "Wil (SG)",
-    "sprache": "de",
-    "link": "hund|geb[üu]hr",
-    "titel": "Gebühren, Hundesteuer"
-  },
-  "gl_glarusnord_hunde": {
-    "url": "https://www.glarus-nord.ch/online-schalter/einwohner-und-bestattungsamt/hundewesen.html/2603",
-    "fuer": "Glarus Nord (GL)",
-    "sprache": "de",
-    "titel": "Seite Hundewesen",
+  "vd_prilly_chien": {
+    "url": "https://www.prilly.ch/demarches-en-ligne/inscriptions/inscription-dun-chien",
+    "fuer": "Prilly (VD)",
+    "sprache": "fr",
+    "titel": "Seite «Inscription d'un chien»",
     "art": "merkblatt"
+  },
+  "ne_boudry_police": {
+    "url": "https://www.boudry.ch/politique/recueil-systematique",
+    "link": "19870521",
+    "fuer": "Boudry (NE)",
+    "sprache": "fr",
+    "titel": "Règlement de police vom 21. Mai 1987, Fassung im Recueil systématique"
+  },
+  "gr_landquart_polizei": {
+    "url": "https://www.landquart.ch/gesetze/gesetzesgrundlagen",
+    "link": "polizeigesetz|steuergesetz",
+    "fuer": "Landquart (GR)",
+    "sprache": "de",
+    "titel": "Polizeigesetz und Steuergesetz"
   }
 }

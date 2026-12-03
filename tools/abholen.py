@@ -25,6 +25,7 @@ Aufrufe:
   python3 tools/abholen.py --text <Schlüssel>         druckt den Text eines Dokuments vom Zweig
   python3 tools/abholen.py --text <Schlüssel> --suche <Wort> [--umfeld <Zeilen>]   nur die Stellen mit dem Wort
   python3 tools/abholen.py --pdf <Schlüssel> <Ordner> legt die PDF eines Scans in den Ordner (für das Seitenbild)
+  python3 tools/abholen.py --robots                   was robots.txt je Website sagt und was davon gilt
   python3 tools/abholen.py --pruefe                   prüft backlog/abholliste.json
   python3 tools/abholen.py --lokal <Datei> [Sprache]  zieht den Text aus einer Datei, die schon da ist
   python3 tools/abholen.py --holen <Stand> <Ziel>     nur in der Action: holt, was fällig ist
@@ -89,11 +90,11 @@ PDF_GESAMT = 150 * 1024 * 1024      # mehr PDF-Bytes liegen nie auf dem Zweig
 SCHLUESSEL = re.compile(r"^[a-z0-9]+(_[a-z0-9]+)*$")
 SPRACHEN = {"de": "deu", "fr": "fra", "it": "ita"}
 ARTEN = ("erlass", "merkblatt")
-VERWANDTE = {"claude-user", "claude-web", "claudebot", "claude-searchbot", "anthropic-ai"}
+VERWANDTE = ("claude", "anthropic")   # Gruppen in robots.txt, die sich an einen Abruf durch Claude richten
 DATEI = re.compile(r"\.(pdf|docx?|xlsx?|odt)$|/_docn?/|/_doc/|filedownload|/download|/dam/|fileadmin|"
                    r"wp-content/uploads|htdocs/files|/files/|getmedia|/media/", re.I)
-STILL = {"script", "style", "noscript", "svg", "template"}
-RAND = {"nav", "header", "footer", "form"}
+STILL = {"script", "style", "noscript", "svg", "template", "select", "datalist"}
+RAND = {"nav", "header", "footer"}
 BLOCK = {"p", "div", "li", "tr", "table", "ul", "ol", "dl", "dt", "dd", "section", "article", "main", "aside",
          "h1", "h2", "h3", "h4", "h5", "h6", "blockquote", "pre", "figure", "figcaption", "address"}
 LEER = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source",
@@ -173,7 +174,7 @@ def robots_gruppen(text):
     Gruppe, die sich an einen Abruf durch Claude richtet: Was eine Website dort verbietet, holt auch
     dieses Programm nicht."""
     gruppen, agenten, regeln, pause, kopf = [], [], [], None, True
-    for zeile in text.splitlines():
+    for zeile in text.lstrip("\ufeff").splitlines():
         zeile = zeile.split("#", 1)[0].strip()
         if ":" not in zeile:
             continue
@@ -197,8 +198,13 @@ def robots_gruppen(text):
                 pass
     gruppen.append((agenten, regeln, pause))
     eigene = [g for g in gruppen if any(len(a) > 3 and a in NAME for a in g[0])]
-    treffer = eigene or [g for g in gruppen if "*" in g[0] or any(a in VERWANDTE for a in g[0])]
-    return [g[1] for g in treffer], max([g[2] for g in treffer if g[2] is not None], default=None)
+    treffer = eigene or [g for g in gruppen
+                         if "*" in g[0] or any(v in a for a in g[0] for v in VERWANDTE)]
+    auskunft = {"stand": "gelesen", "angewandt": sorted({a for g in treffer for a in g[0]}),
+                "regeln": sum(len(g[1]) for g in treffer),
+                "agenten": sorted({a for g in gruppen for a in g[0] if a})[:80]}
+    pause = max([g[2] for g in treffer if g[2] is not None], default=None)
+    return [g[1] for g in treffer], pause, auskunft
 
 
 def robots_erlaubt(regelsaetze, url):
@@ -225,20 +231,26 @@ class Robots:
 
     def __init__(self):
         self.seiten = {}
+        self.auskunft = {}       # je Website: was robots.txt sagt, für abholung.json
 
     def lade(self, basis):
         req = urllib.request.Request(basis + "/robots.txt", headers=KOPF)
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
                 text = r.read(600_000).decode("utf-8", "replace")
-            return robots_gruppen(text)
+            saetze, pause, self.auskunft[basis] = robots_gruppen(text)
+            return saetze, pause
         except urllib.error.HTTPError as e:
             if e.code in (401, 403):
+                self.auskunft[basis] = {"stand": f"robots.txt abgewiesen ({e.code}): nichts geholt"}
                 return False            # die Website weist Programme ab: nichts holen
             if 400 <= e.code < 500:
+                self.auskunft[basis] = {"stand": f"keine robots.txt ({e.code}): alles erlaubt"}
                 return ([], None)       # keine robots.txt: alles erlaubt
+            self.auskunft[basis] = {"stand": f"robots.txt nicht lesbar ({e.code})"}
             return None
-        except Exception:
+        except Exception as e:
+            self.auskunft[basis] = {"stand": f"robots.txt nicht lesbar ({type(e).__name__})"}
             return None
 
     def regeln(self, url):
@@ -758,7 +770,11 @@ def holen(stand_ordner, ziel):
         else:
             grund = eintrag.get("grund") or "; ".join(eintrag.get("hinweise", []))
             zeilen.append(f"{eintrag['stand']}\t{key}\t{grund}\t{e['url']}")
-    stand = {"stand": heute, "zahlen": zahl, "eintraege": neu}
+    websites = {"{0.scheme}://{0.netloc}".format(urllib.parse.urlsplit(e[feld]))
+                for e in liste.values() if isinstance(e, dict) for feld in ("url", "uebersicht") if e.get(feld)}
+    robots = {b: a for b, a in lies_stand(stand_ordner).get("robots", {}).items() if b in websites}
+    robots.update(ROBOTS.auskunft)
+    stand = {"stand": heute, "zahlen": zahl, "eintraege": neu, "robots": robots}
     with open(os.path.join(ziel, "abholung.json"), "w", encoding="utf-8") as f:
         json.dump(stand, f, ensure_ascii=False, indent=1, sort_keys=True)
         f.write("\n")
@@ -817,6 +833,22 @@ def zeige_stand():
         else:
             grund = s.get("grund") or " ".join(s.get("hinweise", []))
             print(f"{s['stand']}\t{e.get('fuer', '')}\t{key}\t{grund} (Versuch vom {s.get('versuch', '?')})")
+
+
+def zeige_robots():
+    """Was robots.txt je Website sagt: welche Gruppen das Programm angewandt hat, welche es dort gibt."""
+    try:
+        robots = json.loads(vom_zweig("abholung.json")).get("robots", {})
+    except Exception as e:
+        print(f"Zweig «{ZWEIG}» nicht lesbar ({type(e).__name__}).")
+        return
+    for basis, a in sorted(robots.items()):
+        if "angewandt" not in a:
+            print(f"{basis}\t{a.get('stand', '')}")
+            continue
+        fremde = [x for x in a.get("agenten", []) if x not in a["angewandt"]]
+        print(f"{basis}\tangewandt: {', '.join(a['angewandt']) or 'keine Gruppe'} ({a['regeln']} Regeln)"
+              + (f"\tweitere Gruppen: {', '.join(fremde)}" if fremde else ""))
 
 
 def zeige_text(key, wort=None, umfeld=4):
@@ -912,6 +944,9 @@ def main():
         return 1 if fehler else 0
     if "--stand" in args:
         zeige_stand()
+        return 0
+    if "--robots" in args:
+        zeige_robots()
         return 0
     if "--text" in args:
         key = args[args.index("--text") + 1]
