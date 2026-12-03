@@ -3,12 +3,21 @@
   "kanton": "zh",
   "bfs": 69,
   "uebersetzt_aus": "de",
-  "original": "5f71607e9950",
+  "original": "2efaeeae72f4",
   "name": "Wallisellen",
   "ort": "Wallisellen",
   "in_ort": "à Wallisellen",
+  "hinweis_heute": "Dans la zone protégée «Hinterem Grindel», à Wallisellen, vous devez toujours tenir votre chien en laisse.",
   "einleitung": "À Wallisellen, vous annoncez votre chien auprès des Bevölkerungsdienste (services à la population). La redevance sur les chiens et les émoluments figurent dans le Gebührentarifreglement (règlement sur le tarif des émoluments) de la ville du 3 décembre 2024.",
   "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "Zone protégée «Hinterem Grindel»",
+      "text": "Dans la zone protégée «Hinterem Grindel», avec l'installation d'étangs, le Brüelbach, des bosquets ainsi que des prairies humides et prairies maigres, il est interdit de laisser courir les chiens, la laisse est obligatoire. Cela vaut dans les trois zones: dans la zone de protection de la nature, dans la zone périphérique de protection de la nature et dans la zone de détente (art. 8 à 10). Dans la zone de protection de la nature, vous ne pouvez emprunter que les chemins et passerelles balisés et les sentiers non aménagés figurant sur le plan. Le plan de situation de l'ordonnance montre où se trouvent la zone protégée et ses zones. État de l'ordonnance: novembre 2018.",
+      "quellen": [
+        "zh_wallisellen_grindel"
+      ]
+    },
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 180 par chien et par an",
@@ -45,8 +54,17 @@
     {
       "titel": "Détention d'animaux",
       "wert": "Ne gêner ni mettre en danger personne",
-      "text": "Selon la Polizeiverordnung (ordonnance de police) du 4 décembre 2023, vous détenez et surveillez vos animaux de manière à ce qu'ils ne gênent ni ne mettent en danger ni des personnes ni d'autres animaux. Ils ne doivent ni endommager ni salir les cultures et les installations publiques ou privées (art. 22). Quiconque enfreint la Polizeiverordnung est puni d'une amende; dans les cas légers, un avertissement peut la remplacer (art. 25).",
+      "text": "Selon la Polizeiverordnung (ordonnance de police) du 4 décembre 2023, vous détenez et surveillez vos animaux de manière à ce qu'ils ne gênent ni ne mettent en danger ni des personnes ni d'autres animaux. Ils ne doivent ni endommager ni salir les cultures et les installations publiques ou privées (art. 22).",
       "quellen": [
+        "zh_wallisellen_polv"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 en cas de surveillance insuffisante",
+      "text": "Si vous surveillez insuffisamment votre chien et qu'il gêne ou met en danger des personnes ou cause des dommages aux cultures ou aux installations publiques ou privées, l'amende d'ordre s'élève à CHF 100 (liste des amendes d'ordre de la ville, chiffre 46). En général, les infractions à la Polizeiverordnung sont punies d'une amende; dans les cas légers, un avertissement peut la remplacer (art. 25). État de la liste des amendes d'ordre et de la Polizeiverordnung: décembre 2023.",
+      "quellen": [
+        "zh_wallisellen_bussen",
         "zh_wallisellen_polv"
       ]
     },

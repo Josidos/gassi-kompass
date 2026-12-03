@@ -1,0 +1,63 @@
+{
+  "id": "vevey",
+  "kanton": "vd",
+  "bfs": 5890,
+  "uebersetzt_aus": "fr",
+  "original": "1408b044a472",
+  "name": "Vevey",
+  "ort": "Vevey",
+  "in_ort": "in Vevey",
+  "hinweis_heute": "In Vevey musst du deinen Hund auf den Dämmen und Quais eines Hafens an der kurzen Leine führen.",
+  "einleitung": "In Vevey stehen die polizeilichen Regeln zu Hunden im règlement général de police (allgemeines Polizeireglement) der Association de communes Sécurité Riviera (ASR, Gemeindeverband) vom 15. April 2010, Stand: 10. April 2025. Du meldest deinen Hund beim Office de la Population (Einwohneramt) im Hôtel de Ville (Stadthaus) an.",
+  "karten": [
+    {
+      "titel": "Anmeldung",
+      "wert": "Office de la Population, rue du Lac 2",
+      "text": "Du meldest deinen Hund beim Office de la Population im Hôtel de Ville, rue du Lac 2, an. Du legst das ausgefüllte und unterschriebene Formular zur Hundeanmeldung bei, eine Kopie seines Impfausweises und eine Kopie seines Passes. Du kannst alles per Post oder per E-Mail schicken. Mit demselben Formular meldest du auch eine Abgabe, ein Verschwinden, einen Halterwechsel oder den Tod des Hundes.",
+      "quellen": [
+        "vd_vevey_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "kurze Leine auf den Dämmen und Quais eines Hafens",
+      "text": "Vevey gehört zur Association de communes Sécurité Riviera (ASR, Gemeindeverband). Nach ihrem règlement général de police (allgemeines Polizeireglement) musst du deinen Hund auf den Dämmen und Quais eines Hafens an der kurzen Leine führen. Sonst beträgt die Ordnungsbusse CHF 70. Die Municipalité (Gemeindeexekutive) kann zusätzlich öffentliche Orte bestimmen, an denen Hunde verboten sind, und öffentliche Orte, an denen sie an der Leine geführt werden müssen.",
+      "quellen": [
+        "vd_asr_rgpi",
+        "vd_asr_communes"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe und Kolumbarien",
+      "text": "Das règlement général de police der ASR bestraft mit einer Ordnungsbusse von CHF 70, wer einen Hund auf einen Friedhof oder in ein Kolumbarium mitnimmt. In einem Hafen darf einen Hund nur auf die Stege lassen, wer ihn hält und auf einem Boot begleitet. Sonst beträgt die Ordnungsbusse ebenfalls CHF 70.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort aufnehmen",
+      "text": "Nach dem règlement général de police der ASR musst du alle nötigen Massnahmen treffen, damit dein Hund Flächen für Fussgängerinnen und Fussgänger, Türschwellen und Hausfassaden sowie Pflanzschalen, Kübel, Blumenkästen und andere Dekorationsgegenstände auf der öffentlichen Strasse und auf öffentlich zugänglichen Plätzen nicht verschmutzt oder beschädigt. Das gilt auch für öffentliche oder private Grünflächen und Blumenschmuck, die ohne Einzäunung am Rand eines Platzes oder einer öffentlichen Strasse angelegt sind. Wenn du seinen Kot an diesen Stellen oder an Stellen, die eine Vorschrift der Municipalité schützt, sofort aufnimmst, bist du nicht strafbar.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 70 bis CHF 150",
+      "text": "Wer Tierkot direkt oder indirekt auf öffentlichem Grund oder in dessen Umgebung hinterlässt, zahlt eine Ordnungsbusse von CHF 150. Die Ordnungsbusse beträgt CHF 70, wenn du einen Hund auf einen Friedhof oder in ein Kolumbarium mitnimmst, wenn du einen Hund auf die Stege eines Hafens lässt, ohne ihn als Halterin oder Halter auf einem Boot zu begleiten, oder wenn du ihn auf den Dämmen und Quais eines Hafens nicht an der kurzen Leine führst.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    },
+    {
+      "titel": "Potenziell gefährliche Hunde",
+      "wert": "ab 18 Jahren, nur ein Hund ohne Bewilligung",
+      "text": "Nach dem règlement général de police der ASR darf eine Person, die noch keine 18 Jahre alt ist, keinen gefährlichen oder potenziell gefährlichen Hund auf öffentlichem Grund ausführen. Um mehr als einen gefährlichen oder potenziell gefährlichen Hund auszuführen, braucht es eine Spezialbewilligung der ASR.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    }
+  ]
+}

@@ -508,3 +508,21 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
 
 - [x] Büttikon (AG): angelegt am 2026-12-02 (Polizeireglement Stand 1. Januar 2016, § 25 Leine auch im Wald ohne Zeitraum; Mitteilung Hundekontrolle vom 9. April 2024).
+
+## Archiviert am 2026-12-03
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Montreux (VD), französisch: Seite angelegt am 2026-12-03 (Règlement général de police der ASR, état au 10 avril 2025; Steuer CHF 100 laut Arrêté d'imposition 2026 bis 2027; Anmeldung).
+- [x] Vevey (VD), französisch: Seite angelegt am 2026-12-03 (Règlement général de police der ASR, état au 10 avril 2025; Anmeldung). La Tour-de-Peilz ebenso.
+- [x] Le Locle (NE), französisch: Seite angelegt (Commit c32ef202), am 29. November 2026 mit dem PDF des Règlement de police et des taxis (Édition du 30 mai 2024) nachgeprüft.
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Lenzburg (AG): Seite angelegt am 2026-12-03 (Polizeireglement der Regionalpolizei Lenzburg vom 1. April 2026, Pflanzgartenreglement, Anmeldung). Die Stadt nennt als Stichtag der Hundetaxe den 1. Mai, die Hundeverordnung (§ 21 Abs. 2) den 30. April: auf der Seite kein Datum.
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Gland (VD), nachgeprüft am 2026-12-03: Der Scan des Règlement communal de police hat bei Art. 32 und 33 denselben Wortlaut, er ist jetzt die Quelle. Neu: Steuer CHF 100 für 2026 (Arrêté d'imposition vom 2. Oktober 2025).
+- [x] La Grande Béroche (NE), französisch: Seite angelegt am 2026-12-03 (Règlement de police vom 17. Februar 2020, Arrêtés vom 6. Dezember 2023 zu den espaces publics und zum Sentier du Lac, Anmeldung). Die Steuer fehlt, siehe `backlog/luecken.md`.
+- [x] Prilly (VD), französisch: Seite angelegt am 2026-12-03. Für Prilly gilt das Règlement de police der Association «Sécurité dans l'Ouest lausannois» (2011), es hebt die Tierartikel 26 bis 34 des Polizeireglements der Gemeinde auf (die Notiz vom 29.11. war falsch). Dazu die Prescriptions municipales concernant les chiens von 1999 und die Ordnungsbussen (Art. 87bis, Fassung 2018). Steuer und Anmeldung fehlen, siehe `backlog/luecken.md`.

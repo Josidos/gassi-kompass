@@ -1,0 +1,46 @@
+{
+  "id": "arbedo-castione",
+  "kanton": "ti",
+  "bfs": 5001,
+  "name": "Arbedo-Castione",
+  "ort": "Arbedo-Castione",
+  "in_ort": "ad Arbedo-Castione",
+  "geprueft": "2026-12-03",
+  "einleitung": "Ad Arbedo-Castione le regole locali per i cani sono fissate nell'Ordinanza municipale concernente la detenzione di animali, in vigore dal 17 marzo 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "La tassa annuale sui cani è di CHF 100. Di questo importo CHF 40 vanno al Cantone e CHF 25 al Fondo soccorso animali. I servizi finanziari del Comune emettono la tassa di regola entro la fine di febbraio. L'anno dopo aver superato il test finale di un corso volontario, la tassa ti è bonificata interamente, una sola volta. Per questo presenti per tempo l'attestato ufficiale alla Cancelleria comunale.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza",
+        "ti_arbedocastione_cancelleria"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "su vie, piazze, aree scolastiche, campi sportivi e parchi",
+      "text": "È vietato lasciar vagare i cani incustoditi sulla pubblica via, su piazze, aree scolastiche, campi sportivi aperti o cintati, nei parchi e nei giardini pubblici. Per questo i cani di qualsiasi razza e indole vanno tenuti costantemente al guinzaglio. Nelle zone periferiche o in aperta campagna (aree di sfogo) devi sorvegliare costantemente il tuo cane.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "secondo la segnaletica sul posto",
+      "text": "Il Municipio può vietare in ogni tempo l'accesso ai cani in determinate zone, anche se sono tenuti al guinzaglio. Il divieto è indicato con una segnaletica.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "alla Cancelleria comunale",
+      "text": "La registrazione come detentore di un cane si fa presso la Cancelleria comunale, Via Centro Civico 7, 6517 Arbedo, telefono 091 820 11 40, comune@arbedocastione.ch. Se il tuo cane muore o lo cedi, annunci il cambiamento alla Cancelleria comunale. L'ordinanza comunale prevede una multa se le notifiche in AMICUS (indirizzo, proprietà, morte) non sono fatte entro 10 giorni dall'evento.",
+      "quellen": [
+        "ti_arbedocastione_cancelleria",
+        "ti_arbedocastione_ordinanza"
+      ]
+    }
+  ]
+}

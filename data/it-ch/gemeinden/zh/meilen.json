@@ -3,7 +3,7 @@
   "kanton": "zh",
   "bfs": 156,
   "uebersetzt_aus": "de",
-  "original": "6fb8b5c54387",
+  "original": "522328bd136a",
   "name": "Meilen",
   "ort": "Meilen",
   "in_ort": "a Meilen",
@@ -12,18 +12,29 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 160 all'anno",
-      "text": "L'imposta sui cani ammonta a CHF 160 all'anno, il contributo cantonale è incluso. Il Comune la fattura ogni anno nel primo trimestre con una polizza di versamento. Se annunci un nuovo cane, il Comune ti invia la fattura dopo aver ricevuto il modulo di notifica, se nell'anno in corso sei soggetto all'imposta a Meilen.",
+      "text": "L'imposta sui cani ammonta a CHF 160 all'anno, anche per un secondo cane. Il contributo cantonale di CHF 30 è incluso. Il Comune la fattura ogni anno nel primo trimestre con una polizza di versamento. Se annunci un nuovo cane, il Comune ti invia la fattura dopo aver ricevuto il modulo di notifica, se nell'anno in corso sei soggetto all'imposta a Meilen.",
       "quellen": [
+        "zh_meilen_gebuehren",
         "zh_meilen_hunde"
       ]
     },
     {
       "titel": "Notifica",
       "wert": "Sicherheitsabteilung, CHF 20",
-      "text": "Annunci il tuo cane alla Sicherheitsabteilung, Hundewesen (servizio cani), Dorfstrasse 100, sportello nel Gemeindehaus (casa comunale). Compili il modulo «Hundemeldung» online o a mano allo sportello. La prima registrazione costa CHF 20, una notifica tardiva CHF 40. Il Comune fattura in ogni caso la tassa di iscrizione. Una modifica di nome o di indirizzo la annunci direttamente agli Einwohnerdienste (servizi agli abitanti). Per un cane guida per ciechi e con il tesserino di un cane di servizio o di un cane militare addestrato, la Sicherheitsabteilung ti chiede di passare di persona.",
+      "text": "Annunci il tuo cane alla Sicherheitsabteilung, Hundewesen (servizio cani), Dorfstrasse 100, sportello nel Gemeindehaus (casa comunale). Compili il modulo «Hundemeldung» online o a mano allo sportello. Se annunci il cane entro il termine legale di notifica, la prima registrazione costa CHF 20. Una registrazione tardiva costa CHF 40. Il Comune fattura in ogni caso la tassa di iscrizione. Una modifica di nome o di indirizzo la annunci direttamente agli Einwohnerdienste (servizi agli abitanti). Per un cane guida per ciechi e con il tesserino di un cane di servizio o di un cane militare addestrato, la Sicherheitsabteilung ti chiede di passare di persona.",
       "quellen": [
         "zh_meilen_hunde",
-        "zh_meilen_hundewesen"
+        "zh_meilen_hundewesen",
+        "zh_meilen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "Dorfbachplatz e Badhüsli",
+      "text": "Sul Dorfbachplatz, l'area ricreativa lungo il Dorfbach, tieni il tuo cane al guinzaglio. Devi raccogliere e smaltire i suoi escrementi. Stato del regolamento del Dorfbachplatz: 2017. Il Badhüsli, Seestrasse 74 a Feldmeilen, è uno stabilimento balneare sul lago che il Comune affitta a giornata. I cani sono ammessi, ma nell'impianto solo al guinzaglio. Raccogli gli escrementi e li smaltisci in modo corretto.",
+      "quellen": [
+        "zh_meilen_dorfbachplatz",
+        "zh_meilen_badhuesli"
       ]
     },
     {

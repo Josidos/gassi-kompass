@@ -5,8 +5,8 @@
   "name": "Thônex",
   "ort": "Thônex",
   "in_ort": "à Thônex",
-  "geprueft": "2026-11-29",
-  "einleitung": "À Thônex, vous retirez la médaille de votre chien au guichet de la police municipale. La commune signale des espaces de liberté pour chiens au bois de Belle-Idée et le long de la Seymaz, ainsi que des parcs canins dans les parcs Marcelly et François-Auguste Châtrier.",
+  "geprueft": "2026-12-03",
+  "einleitung": "À Thônex, le règlement communal relatif aux espaces verts, du 2 février 2021 et modifié le 13 juin 2023, oblige à tenir votre chien en laisse dans les allées des parcs, promenades et autres espaces verts, voie verte comprise. La commune signale des espaces de liberté pour chiens au bois de Belle-Idée et le long de la Seymaz, ainsi que des parcs canins dans les parcs Marcelly et François-Auguste Châtrier.",
   "freilaufzonen": [
     {
       "name": "Bois de Belle-Idée",
@@ -40,12 +40,28 @@
       ]
     },
     {
+      "titel": "Laisse",
+      "wert": "allées des espaces verts, voie verte comprise",
+      "text": "Le règlement communal sur les espaces verts s'applique aux parcs, promenades, jardins publics, pelouses et autres espaces verts, voie verte comprise. Votre chien a accès à leurs allées et cheminements s'il est tenu en laisse. Les pelouses, massifs de fleurs et plantations des espaces verts lui sont interdits, de même que les préaux, places de jeux et pataugeoires, ainsi que les abords immédiats de ces dernières. Version du règlement: 2023.",
+      "quellen": [
+        "ge_thonex_espaces"
+      ]
+    },
+    {
       "titel": "Annonce",
       "wert": "médaille à la police municipale, avant le 31 mars",
-      "text": "Les médailles sont disponibles toute l'année au guichet de la police municipale, avenue Tronchet, du lundi au vendredi de 8h à 12h. Vous présentez la confirmation de l'enregistrement du chien dans AMICUS, l'attestation d'assurance responsabilité civile pour détenteur de chien de l'année en cours et le carnet de vaccination avec une vaccination contre la rage valide. Si vous venez d'acquérir votre chien, vous pouvez obtenir la médaille en cours d'année. Ensuite, vous la renouvelez chaque année avant le 31 mars.",
+      "text": "Les médailles sont disponibles toute l'année au guichet de la police municipale, avenue Tronchet 13A, du lundi au vendredi de 8h à 12h. Vous présentez la confirmation de l'enregistrement du chien dans AMICUS, l'attestation d'assurance responsabilité civile pour détenteur de chien de l'année en cours et le carnet de vaccination avec une vaccination contre la rage valide. Si vous venez d'acquérir votre chien, vous pouvez obtenir la médaille en cours d'année. Ensuite, vous la renouvelez chaque année avant le 31 mars.",
       "quellen": [
         "ge_thonex_chiens",
         "ge_thonex_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "de CHF 100 à CHF 40'000",
+      "text": "Si vous enfreignez le règlement communal sur les espaces verts, la police municipale peut vous infliger une amende administrative de CHF 100 à CHF 40'000, fixée selon la gravité de l'infraction. Elle peut aussi vous interdire l'entrée dans les préaux et les parcs communaux. Cette interdiction s'applique immédiatement, même en cas de recours. Vous pouvez recourir dans les 30 jours dès sa notification auprès du Conseil administratif, par écrit et avec motifs. Version du règlement: 2023.",
+      "quellen": [
+        "ge_thonex_espaces"
       ]
     }
   ]

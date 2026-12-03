@@ -3,16 +3,16 @@
   "kanton": "zg",
   "bfs": 1709,
   "uebersetzt_aus": "de",
-  "original": "bd06f436f8d9",
+  "original": "c82b671e6186",
   "name": "Unterägeri",
   "ort": "Unterägeri",
   "in_ort": "à Unterägeri",
-  "einleitung": "Unterägeri règle la détention de chiens et l'impôt sur les chiens dans le Reglement über das Halten von Hunden und die Erhebung der Hundesteuer (règlement sur la détention de chiens et la perception de l'impôt sur les chiens) du 11 décembre 2023, en vigueur depuis le 1er janvier 2024. Depuis le même jour s'applique en outre une Hundeverordnung (ordonnance sur les chiens). Le Hundeflyer (dépliant sur les chiens) de la commune montre sur un plan les zones avec laisse obligatoire et interdiction des chiens.",
+  "einleitung": "Unterägeri règle la détention de chiens et l'impôt sur les chiens dans le Reglement über das Halten von Hunden und die Erhebung der Hundesteuer (règlement sur la détention de chiens et la perception de l'impôt sur les chiens) du 11 décembre 2023, en vigueur depuis le 1er janvier 2024. Les zones avec laisse obligatoire et interdiction des chiens sont fixées par le Conseil communal dans la Hundeverordnung (ordonnance sur les chiens) du 24 janvier 2024 (état au 27 mars 2024), en vigueur depuis le 1er avril 2024.",
   "karten": [
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 150 par chien et par an",
-      "text": "À Unterägeri, l'impôt sur les chiens s'élève à CHF 150 par chien et par an. L'assemblée communale le fixe chaque année en décembre; il est perçu une fois par an, à la date de référence du 1er mars. Vous payez CHF 75 si vous touchez l'AVS ou une rente AI entière, et pour un chien de garde dans une exploitation agricole. Vous payez aussi la moitié de l'impôt pour un chien d'assistance ou de thérapie formé dont vous avez besoin. Si votre chien meurt, vous ne payez pas d'impôt pour un chien de remplacement jusqu'à la fin de l'année. S'il meurt avant le 1er septembre et que vous n'en acquérez pas de nouveau, la moitié de l'impôt vous est remboursée.",
+      "text": "À Unterägeri, l'impôt sur les chiens s'élève à CHF 150 par chien et par an, pour chaque chien de plus de trois mois. L'assemblée communale le fixe chaque année en décembre. Il est perçu une fois par an, à la date de référence du 1er mars: si vous habitez à Unterägeri ce jour-là, vous le payez ici. Vous payez CHF 75 si vous touchez l'AVS ou une rente AI entière, et pour un chien de garde dans une exploitation agricole. Vous payez aussi la moitié de l'impôt pour un chien d'assistance ou de thérapie formé dont vous avez besoin. Si votre chien meurt, vous ne payez pas d'impôt pour un chien de remplacement jusqu'à la fin de l'année de perception. S'il meurt avant le 1er septembre et que vous n'en acquérez pas de nouveau, la moitié de l'impôt vous est remboursée. Quiconque fait le commerce de chiens ou élève des chiens à titre professionnel paie un impôt forfaitaire, en règle générale la moitié de l'impôt complet pour l'effectif moyen. État du règlement: 2023.",
       "quellen": [
         "zg_unteraegeri_hunde",
         "zg_unteraegeri_hundereglement"
@@ -21,33 +21,45 @@
     {
       "titel": "Exonération",
       "wert": "chiens de service, militaires, d'aveugle",
-      "text": "Sont exonérés de l'impôt sur les chiens les chiens de service que la police engage dans le service, les chiens militaires avec le Verbal et la marque pour chiens militaires, les chiens formés de protection, sanitaires, d'avalanche, de recherche et de piste avec carnet de performance et attestation de leurs obligations d'engagement, ainsi que les chiens d'aveugle, s'il est prouvé que la personne qui détient le chien est aveugle ou gravement malvoyante.",
+      "text": "Sont exonérés de l'impôt sur les chiens les chiens de service que la police engage dans le service et les chiens militaires avec le Verbal et la marque pour chiens militaires. Sont aussi exonérés les chiens formés de protection, sanitaires, d'avalanche, de recherche et de piste avec un carnet de performance de la SKG, du SAC ou de REDOG et une attestation d'obligations d'engagement d'intérêt public. Les chiens d'aveugle sont exonérés s'il est prouvé que la personne qui détient le chien est aveugle ou gravement malvoyante. État du règlement: 2023.",
       "quellen": [
         "zg_unteraegeri_hundereglement"
       ]
     },
     {
       "titel": "Laisse",
-      "wert": "bâtiments, installations, zones protégées",
-      "text": "Votre chien doit être tenu en laisse dans les bâtiments communaux, sur les installations publiques comme le site scolaire et le Lorzenweg ainsi que dans les zones protégées naturelles et de marais. Comme zones avec laisse obligatoire, le Hundeflyer de la commune (état: mars 2024) cite les jardins d'enfants Euw, Zimel, Chlösterli et Grossmatt, la crèche et le site scolaire Schönenbüel, le site scolaire Acher, les sites Werkhof, Birkenwäldli et église, l'administration communale, l'Aegerihalle, le Theresiapark et la réserve naturelle Strandbad. En dehors de la période de laisse en forêt, du 1er avril au 31 juillet, vous conduisez votre chien à ces endroits sous surveillance directe et à courte distance (art. 4 al. 2).",
+      "wert": "bâtiments, écoles, promenade du lac, chemins piétons et autres lieux",
+      "text": "La Hundeverordnung (ordonnance sur les chiens) cite comme zones avec laisse obligatoire tous les bâtiments publics de la commune municipale, les sites du Werk- und Ökihof, de l'Aegerihalle, de l'église et du Birkenwäldli, la réserve naturelle Strandbad, le Theresiapark et la Seepromenade. Elle cite aussi les sites scolaires Acher et Schönenbüel et les jardins d'enfants Euw, Grossmatt, Chlösterli, Zimel et Mühlegasse. S'y ajoutent plusieurs chemins piétons, la Finnenbahn (piste finlandaise) et le Vitaparcours. Le Hundereglement exige aussi la laisse sur les installations publiques comme les sites scolaires, les terrains de sport et de jeux et dans les zones protégées naturelles et de marais. Il n'y a actuellement pas d'espace de liberté pour chiens à Unterägeri. Dans la forêt et à la lisière, vous conduisez votre chien, même en dehors de la période de laisse du 1er avril au 31 juillet, sous surveillance directe et à courte distance. État de l'ordonnance: 2024, du règlement: 2023.",
       "quellen": [
-        "zg_unteraegeri_hundereglement",
-        "zg_unteraegeri_hundeflyer"
-      ]
+        "zg_unteraegeri_hundeverordnung",
+        "zg_unteraegeri_hundereglement"
+      ],
+      "mehr": {
+        "titel": "Chemins et parcours avec laisse obligatoire",
+        "punkte": [
+          "Lorzenfussweg (du Kanalweg au Birkenwäldli)",
+          "Panoramaweg (du Waldhof au Schönwart-Dorfbach)",
+          "Nübächliweg (de la Lidostrasse au Birkenwäldli)",
+          "Fussweg Riederen (du Strandbad Lido au pont du Hüribach)",
+          "Helgenhüsliweg (du jardin d'enfants Zimel au Helgenhüsli)",
+          "Finnenbahn (Schönenbüel et Chuewart)",
+          "Vitaparcours (Chuewart)"
+        ]
+      }
     },
     {
       "titel": "Accès interdit",
       "wert": "places de jeux, terrains de sport, plage Lido",
-      "text": "Une interdiction générale des chiens s'applique, selon le Hundeflyer de la commune (état: mars 2024), sur toutes les places de jeux publiques, sur les terrains de football Rankhof et Chruzelen, sur les terrains de sport Acher, sur les terrains de sport et l'installation de street workout et de parkour Schönenbüel et à la plage Lido (Strandbad). Du 16 mars au 31 octobre, vous ne pouvez en outre pas laisser courir votre chien dans les cultures agricoles comme les prés, les surfaces de foin et les champs. Sont exceptés les chiens de service et les chiens de chasse en intervention.",
+      "text": "Les chiens sont interdits selon la Hundeverordnung sur les places de jeux Birkenwäldli et Neuägeri et sur les places de jeux des jardins d'enfants Grossmatt, Chlösterli, Zimel, Euw et Mühlegasse. Ils sont aussi interdits sur les terrains de jeu, de sport et de gazon des sites scolaires Acher, sur les places de jeux et dans les locaux intérieurs de la crèche Wichtelhuus (Grossmatt et Schönenbüel 1 et 2), à la plage Lido (Strandbad), sur l'installation de street workout et sur les terrains de football Chruzelen, Rankhof et Schönenbüel. Du 16 mars au 31 octobre, vous ne pouvez en outre pas laisser courir votre chien dans les cultures agricoles comme les prés, les surfaces de foin et les champs. Sont exceptés les chiens de service et les chiens de chasse en intervention. État de l'ordonnance: 2024, du règlement: 2023.",
       "quellen": [
-        "zg_unteraegeri_hundeflyer",
+        "zg_unteraegeri_hundeverordnung",
         "zg_unteraegeri_hundereglement"
       ]
     },
     {
       "titel": "Crottes de chien",
       "wert": "ramasser immédiatement",
-      "text": "Si votre chien laisse des crottes, vous les éliminez immédiatement vous-même et les jetez dans les conteneurs prévus à cet effet. La commune les installe le long des rues et des chemins piétons.",
+      "text": "Si votre chien laisse des crottes sur les routes, les places, les cheminements piétons et les trottoirs, dans les installations publiques ou dans les cultures agricoles, vous les éliminez immédiatement vous-même et les jetez dans les conteneurs prévus à cet effet. La commune les installe le long des rues et des chemins piétons. État du règlement: 2023.",
       "quellen": [
         "zg_unteraegeri_hundereglement"
       ]
@@ -55,7 +67,7 @@
     {
       "titel": "Annonce",
       "wert": "contrôle des habitants",
-      "text": "Vous annoncez un nouveau chien au contrôle des habitants, par e-mail ou personnellement au guichet. Il a besoin du nom, de la date de naissance, de l'adresse, de l'e-mail et du numéro de téléphone de la détentrice ou du détenteur et vous communique l'ID de personne d'AMICUS, avec laquelle le vétérinaire enregistre le chien.",
+      "text": "Vous annoncez un nouveau chien au contrôle des habitants (Einwohnerkontrolle), par e-mail à einwohnerkontrolle@unteraegeri.ch ou personnellement au guichet. Il a besoin du prénom et du nom, de la date de naissance, de l'adresse de domicile, de l'adresse e-mail et du numéro de téléphone de la détentrice ou du détenteur. La commune vous enregistre dans AMICUS et vous communique votre ID de personne. Avec elle, la vétérinaire ou le vétérinaire enregistre le chien.",
       "quellen": [
         "zg_unteraegeri_hunde"
       ]
@@ -63,10 +75,11 @@
     {
       "titel": "Amendes",
       "wert": "contrôles de la Zuger Polizei",
-      "text": "La Zuger Polizei (police zougoise) contrôle sur mandat de la commune. Elle peut avertir et aussi délivrer des amendes d'ordre à tout moment. Les infractions au Hundereglement sont punies selon le Übertretungsstrafgesetz du canton de Zoug (loi sur les contraventions).",
+      "text": "La Zuger Polizei (police zougoise) contrôle sur mandat de la commune. Elle peut avertir et aussi délivrer des amendes d'ordre à tout moment. Les infractions au Hundereglement sont punies selon le Übertretungsstrafgesetz du canton de Zoug (loi sur les contraventions). Pour l'exécution de la Hundeverordnung, la Abteilung Sicherheit und Dienste (division sécurité et services) de la commune est compétente. État du Hundeflyer (dépliant sur les chiens) et de l'ordonnance: 2024, du règlement: 2023.",
       "quellen": [
         "zg_unteraegeri_hundeflyer",
-        "zg_unteraegeri_hundereglement"
+        "zg_unteraegeri_hundereglement",
+        "zg_unteraegeri_hundeverordnung"
       ]
     }
   ]

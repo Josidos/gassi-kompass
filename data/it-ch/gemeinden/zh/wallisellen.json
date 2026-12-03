@@ -3,12 +3,21 @@
   "kanton": "zh",
   "bfs": 69,
   "uebersetzt_aus": "de",
-  "original": "5f71607e9950",
+  "original": "2efaeeae72f4",
   "name": "Wallisellen",
   "ort": "Wallisellen",
   "in_ort": "a Wallisellen",
+  "hinweis_heute": "Nella zona protetta «Hinterem Grindel» a Wallisellen devi sempre tenere il tuo cane al guinzaglio.",
   "einleitung": "A Wallisellen annunci il tuo cane ai Bevölkerungsdienste (servizi alla popolazione). Il tributo sui cani e le tasse figurano nel Gebührentarifreglement (regolamento sul tariffario delle tasse) della città del 3 dicembre 2024.",
   "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "Zona protetta «Hinterem Grindel»",
+      "text": "Nella zona protetta «Hinterem Grindel», con l'impianto degli stagni, il Brüelbach, i boschetti nonché i prati umidi e prati magri, è vietato lasciar correre i cani, vige l'obbligo di guinzaglio. Ciò vale in tutte e tre le zone: nella zona di protezione della natura, nella zona circostante di protezione della natura e nella zona di svago (art. 8 a 10). Nella zona di protezione della natura puoi percorrere solo i sentieri e le passerelle segnalati e i sentieri non attrezzati indicati sulla mappa. La mappa di situazione dell'ordinanza mostra dove si trovano la zona protetta e le sue zone. Stato dell'ordinanza: novembre 2018.",
+      "quellen": [
+        "zh_wallisellen_grindel"
+      ]
+    },
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 180 per cane e anno",
@@ -45,8 +54,17 @@
     {
       "titel": "Detenzione di animali",
       "wert": "Non disturbare né mettere in pericolo nessuno",
-      "text": "Secondo la Polizeiverordnung (ordinanza di polizia) del 4 dicembre 2023, detieni e sorvegli gli animali in modo che non disturbino né mettano in pericolo persone o altri animali. Non devono danneggiare né sporcare le colture e gli impianti pubblici o privati (art. 22). Chi viola la Polizeiverordnung è punito con una multa; nei casi lievi può essere sostituita da un ammonimento (art. 25).",
+      "text": "Secondo la Polizeiverordnung (ordinanza di polizia) del 4 dicembre 2023, detieni e sorvegli gli animali in modo che non disturbino né mettano in pericolo persone o altri animali. Non devono danneggiare né sporcare le colture e gli impianti pubblici o privati (art. 22).",
       "quellen": [
+        "zh_wallisellen_polv"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 100 per sorveglianza insufficiente",
+      "text": "Se sorvegli il tuo cane in modo insufficiente e disturba o mette in pericolo persone o causa danni a colture o a impianti pubblici o privati, la multa disciplinare ammonta a CHF 100 (elenco delle multe disciplinari della città, cifra 46). In generale le violazioni della Polizeiverordnung sono punite con una multa; nei casi lievi può essere sostituita da un ammonimento (art. 25). Stato dell'elenco delle multe disciplinari e della Polizeiverordnung: dicembre 2023.",
+      "quellen": [
+        "zh_wallisellen_bussen",
         "zh_wallisellen_polv"
       ]
     },

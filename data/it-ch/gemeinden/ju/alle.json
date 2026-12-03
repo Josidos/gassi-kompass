@@ -1,0 +1,46 @@
+{
+  "id": "alle",
+  "kanton": "ju",
+  "bfs": 6771,
+  "uebersetzt_aus": "fr",
+  "original": "4ad85abfc01a",
+  "name": "Alle",
+  "ort": "Alle",
+  "in_ort": "ad Alle",
+  "hinweis_heute": "Ad Alle l'obbligo di guinzaglio vale sulla via pubblica in zona abitata, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico.",
+  "einleitung": "Le regole locali figurano nel règlement communal concernant la garde et la taxe des chiens (regolamento comunale sulla custodia e la tassa dei cani) dell'8 luglio 2004.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 50 per cane all'anno",
+      "text": "La tassa sui cani è fatturata ogni anno a chi detiene un cane. Ammonta a CHF 50 per cane.",
+      "quellen": [
+        "ju_alle_chiens"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "via pubblica in zona abitata, spazi aperti al pubblico",
+      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica in zona abitata, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Versione del regolamento: 2004.",
+      "quellen": [
+        "ju_alle_chiens"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "parchi giochi, piscine per bambini, cimiteri, scuole",
+      "text": "I cani sono vietati nei parchi giochi per bambini, nelle piscine per bambini, nei cimiteri e nei complessi scolastici, a eccezione dei cani di assistenza per persone con disabilità tenuti al guinzaglio. Non sono ammessi nei negozi di alimentari, nei laboratori, nelle cucine e nei locali a uso pubblico. Nei bar, nei caffè e nei ristoranti possono entrare con il consenso del gestore. Versione del regolamento: 2004.",
+      "quellen": [
+        "ju_alle_chiens"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "al secrétariat communal entro 30 giorni",
+      "text": "Annunci l'acquisto del tuo cane al secrétariat communal (segreteria comunale) entro 30 giorni. Lì segnali anche direttamente ogni cambiamento di nome o di indirizzo. Indirizzo del Comune: place de la Gare 1, 2942 Alle.",
+      "quellen": [
+        "ju_alle_chiens"
+      ]
+    }
+  ]
+}

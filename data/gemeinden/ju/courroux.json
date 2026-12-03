@@ -1,0 +1,55 @@
+{
+  "id": "courroux",
+  "kanton": "ju",
+  "bfs": 6709,
+  "uebersetzt_aus": "fr",
+  "original": "78c75b3f4ec7",
+  "name": "Courroux",
+  "ort": "Courroux",
+  "in_ort": "in Courroux",
+  "hinweis_heute": "In Courroux gilt Leinenpflicht auf öffentlichen Strassen, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind.",
+  "einleitung": "Die commune mixte (gemischte Gemeinde) Courroux regelt die Haltung und die Taxe der Hunde in einem Gemeindereglement.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen und öffentlich zugängliche Orte",
+      "text": "Dein Hund muss auf öffentlichen Strassen, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind, an der Leine geführt werden. Ausserhalb der öffentlichen Strassen hast du deinen Hund ständig unter Kontrolle, unter Vorbehalt der Vorschriften über die Jagd und den Wildschutz. Du darfst deinen Hund nicht auf öffentlichem Grund herumstreunen lassen.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze, Planschbecken, Friedhöfe, Schulen",
+      "text": "Hunde sind auf Kinderspielplätzen, in Planschbecken, auf Friedhöfen und in Schulanlagen verboten. Angeleinte Assistenzhunde für Menschen mit Behinderung sind eine Ausnahme.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Contrôle des habitants und Administration communale",
+      "text": "Wenn du mit einem Hund in die Gemeinde ziehst, gibst du ihn bei deiner Anmeldung beim Contrôle des habitants (Einwohnerkontrolle) an, für die Eintragung im Gemeinderegister. Wenn du einen Hund erwirbst, auch einen zusätzlichen, meldest du ihn bei der Administration communale (Gemeindeverwaltung) an. Du informierst die Administration communale auch, wenn du keinen Hund mehr hältst, zum Beispiel nach seinem Tod, einem Verkauf oder einer Schenkung. Für diese Meldungen stellt die Gemeinde Formulare an ihrem virtuellen Schalter bereit. Adresse: Commune mixte de Courroux, place des Mouleurs 1, 2822 Courroux.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "Rechnung im Mai, reduziert ausserhalb der Bauzone",
+      "text": "Wer in der Gemeinde wohnt und einen oder mehrere Hunde hält, bezahlt die Taxe. Nur Hunde, die am 1. Mai älter als drei Monate sind, unterstehen ihr. Die Taxe ist für Hunde auf abgelegenen Höfen ausserhalb der Bauzone reduziert. Lebenshilfehunde und Hunde im Dienst der öffentlichen Hand sind davon befreit. Wenn du im Lauf des Jahres einen Hund ersetzt, bezahlst du bis zur nächsten offiziellen Fälligkeit keine neue Taxe, lässt den neuen Hund aber kennzeichnen und meldest ihn bei der Administration communale an. Die Gemeinde verschickt die Rechnung für die Hundetaxe im Mai.",
+      "quellen": [
+        "ju_courroux_chiens",
+        "ju_courroux_facturation"
+      ]
+    },
+    {
+      "titel": "Lärm und Kot",
+      "wert": "öffentliche Ruhe, einsammeln",
+      "text": "Bei Tag und bei Nacht triffst du die nötigen Vorkehrungen, damit dein Hund die öffentliche Ruhe nicht durch Bellen oder Heulen stört. Du sorgst dafür, dass er öffentliche Strassen, vor allem Trottoirs und Grasstreifen, und private Grundstücke nicht verschmutzt. Das gilt auch für die Person, der du ihn anvertraut hast. Du entfernst den Kot, den dein Hund auf öffentlichem Grund hinterlässt.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    }
+  ]
+}

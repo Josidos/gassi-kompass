@@ -1,0 +1,48 @@
+{
+  "id": "courtetelle",
+  "kanton": "ju",
+  "bfs": 6710,
+  "uebersetzt_aus": "fr",
+  "original": "5cc45e18eb5b",
+  "name": "Courtételle",
+  "ort": "Courtételle",
+  "in_ort": "a Courtételle",
+  "hinweis_heute": "A Courtételle l'obbligo di guinzaglio vale sulla pubblica via e nei luoghi aperti al pubblico.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Il Comune fattura ogni anno la tassa sui cani ai detentori. Attualmente è di CHF 100 per cane. La tabella delle tasse comunali indica questo importo sia per il preventivo 2025 sia per il preventivo 2026. Per stabilire se devi pagare la tassa conta la situazione al 1° maggio di ogni anno. La fattura viene inviata in maggio.",
+      "quellen": [
+        "ju_courtetelle_chiens",
+        "ju_courtetelle_taxes",
+        "ju_courtetelle_factures"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "pubblica via e luoghi aperti al pubblico",
+      "text": "Tieni il tuo cane al guinzaglio sulla pubblica via e nei luoghi aperti al pubblico, in particolare nei ristoranti e nei giardini pubblici. Ti assicuri che non turbi in alcun modo la quiete e la salubrità pubbliche.",
+      "quellen": [
+        "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "all'amministrazione comunale, con il libretto delle vaccinazioni",
+      "text": "Annunci il tuo cane all'amministrazione comunale (administration communale), rue Emile Sanglard 5, presentando il suo libretto delle vaccinazioni. Il tuo cane deve inoltre essere registrato nella banca dati nazionale AMICUS. Annunci anche ogni cambiamento: sostituzione, vendita, scomparsa o morte del cane. Puoi farlo tramite lo sportello virtuale sicuro del Cantone Giura.",
+      "quellen": [
+        "ju_courtetelle_chiens",
+        "ju_courtetelle_contact"
+      ]
+    },
+    {
+      "titel": "Escrementi dei cani",
+      "wert": "raccogliere, canisettes nel villaggio",
+      "text": "In diversi punti del villaggio si trovano canisettes (stazioni per gli escrementi dei cani). Raccogli sempre gli escrementi del tuo cane e li getti nei cestini previsti a questo scopo.",
+      "quellen": [
+        "ju_courtetelle_chiens"
+      ]
+    }
+  ]
+}

@@ -6,8 +6,17 @@
   "ort": "Wallisellen",
   "in_ort": "in Wallisellen",
   "geprueft": "2026-11-29",
+  "hinweis_heute": "Im Schutzgebiet «Hinterem Grindel» musst du deinen Hund in Wallisellen immer an der Leine führen.",
   "einleitung": "In Wallisellen meldest du deinen Hund bei den Bevölkerungsdiensten an. Hundeabgabe und Gebühren stehen im Gebührentarifreglement der Stadt vom 3. Dezember 2024.",
   "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Schutzgebiet «Hinterem Grindel»",
+      "text": "Im Schutzgebiet «Hinterem Grindel» mit der Weiheranlage, dem Brüelbach, Gehölzen sowie Ried- und Magerwiesen ist das Laufenlassen von Hunden verboten, es gilt Leinenzwang. Das gilt in allen drei Zonen: in der Naturschutzzone, in der Naturschutzumgebungszone und in der Erholungszone (Art. 8 bis 10). In der Naturschutzzone darfst du nur markierte Wege und Stege und die im Plan eingezeichneten Trampelpfade betreten. Wo das Schutzgebiet und seine Zonen liegen, zeigt der Situationsplan der Verordnung. Stand der Verordnung: November 2018.",
+      "quellen": [
+        "zh_wallisellen_grindel"
+      ]
+    },
     {
       "titel": "Hundetaxe",
       "wert": "CHF 180 pro Hund und Jahr",
@@ -44,8 +53,17 @@
     {
       "titel": "Tierhaltung",
       "wert": "Niemanden belästigen oder gefährden",
-      "text": "Nach der Polizeiverordnung vom 4. Dezember 2023 hältst und beaufsichtigst du Tiere so, dass sie weder Personen noch andere Tiere belästigen oder gefährden. Kulturen und öffentliche oder private Anlagen dürfen sie weder beschädigen noch verunreinigen (Art. 22). Wer gegen die Polizeiverordnung verstösst, wird mit Busse bestraft, in leichten Fällen kann ein Verweis an ihre Stelle treten (Art. 25).",
+      "text": "Nach der Polizeiverordnung vom 4. Dezember 2023 hältst und beaufsichtigst du Tiere so, dass sie weder Personen noch andere Tiere belästigen oder gefährden. Kulturen und öffentliche oder private Anlagen dürfen sie weder beschädigen noch verunreinigen (Art. 22).",
       "quellen": [
+        "zh_wallisellen_polv"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 bei ungenügender Aufsicht",
+      "text": "Beaufsichtigst du deinen Hund ungenügend und belästigt oder gefährdet er Personen oder richtet er Schäden an Kulturen, öffentlichen oder privaten Anlagen an, beträgt die Ordnungsbusse CHF 100 (Ordnungsbussenliste der Stadt, Ziffer 46). Allgemein werden Verstösse gegen die Polizeiverordnung mit Busse bestraft, in leichten Fällen kann ein Verweis an ihre Stelle treten (Art. 25). Stand der Ordnungsbussenliste und der Polizeiverordnung: Dezember 2023.",
+      "quellen": [
+        "zh_wallisellen_bussen",
         "zh_wallisellen_polv"
       ]
     },

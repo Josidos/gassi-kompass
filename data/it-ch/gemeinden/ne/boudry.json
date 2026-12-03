@@ -3,24 +3,27 @@
   "kanton": "ne",
   "bfs": 6404,
   "uebersetzt_aus": "fr",
-  "original": "d882c7242470",
+  "original": "fa8cd5a90775",
   "name": "Boudry",
   "ort": "Boudry",
   "in_ort": "a Boudry",
-  "einleitung": "Le regole locali sui cani si trovano nel règlement général de police (regolamento generale di polizia) del 21 maggio 1987, sanzionato dal Conseil d'État (consiglio di Stato) l'8 luglio 1987. Il suo capitolo sui cani è stato modificato nel 1998 e nel 2002.",
+  "einleitung": "Le regole locali sui cani si trovano nel règlement général de police (regolamento generale di polizia) del 21 maggio 1987, il cui capitolo sui cani è stato modificato nel 1998 e nel 2002. L'importo della tassa è fissato da un decreto del Conseil général (consiglio generale) del 21 gennaio 2005.",
   "karten": [
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 100 per cane all'anno",
-      "text": "Il Comune fattura una tassa annuale di CHF 100 per cane, sulla base di un decreto del Conseil général (consiglio generale) del 21 gennaio 2005 e della legge cantonale sui cani. La tassa è ridotta della metà se il tuo cane muore nel corso del primo semestre.",
+      "text": "Il Comune fattura una tassa annuale di CHF 100 per cane. L'importo è fissato da un decreto del Conseil général del 21 gennaio 2005, a cui rinvia l'arrêté communal sur les taxes et émoluments (decreto comunale sulle tasse e sugli emolumenti) del 12 maggio 2025. La tassa è ridotta della metà se il tuo cane muore nel corso del primo semestre.",
       "quellen": [
+        "ne_boudry_emoluments",
+        "ne_boudry_taxechiens",
+        "ne_boudry_police",
         "ne_boudry_chiens"
       ]
     },
     {
       "titel": "Notifica",
       "wert": "all'amministrazione comunale, route des Addoz 68",
-      "text": "Se acquisti un cane per la prima volta, ti iscrivi all'amministrazione comunale, Service à la population (servizio alla popolazione), route des Addoz 68, con il libretto delle vaccinazioni dell'animale. Poi ricevi per posta il tuo numero di identificazione (ID). A quel punto puoi far registrare il tuo cane presso il veterinario di tua scelta. Se hai già uno o più cani, iscrivi al Comune anche ogni nuovo cane, per il calcolo della tassa. Se cedi il tuo cane a un rifugio o a una nuova famiglia, comunichi al Comune i nomi e gli indirizzi esatti dei nuovi proprietari, anche all'estero. Altrimenti resti ufficialmente proprietario del cane e debitore della tassa annuale. È il precedente proprietario a trasferire il cane sul conto AMICUS del nuovo proprietario.",
+      "text": "Se acquisti un cane per la prima volta, ti iscrivi all'amministrazione comunale, Service à la population (servizio alla popolazione), route des Addoz 68, con il libretto delle vaccinazioni dell'animale. Poi ricevi per posta il tuo numero di identificazione (ID). A quel punto puoi far registrare il tuo cane presso il veterinario di tua scelta. Se hai già uno o più cani, iscrivi al Comune anche ogni nuovo cane, per il calcolo della tassa. Lo stesso vale se vieni ad abitare a Boudry con il tuo cane. Se cedi il tuo cane a un rifugio o a una nuova famiglia, comunichi al Comune i nomi e gli indirizzi esatti dei nuovi proprietari, anche all'estero. Altrimenti resti ufficialmente proprietario del cane e debitore della tassa annuale. È il precedente proprietario a trasferire il cane sul conto AMICUS del nuovo proprietario. Anche la morte del tuo cane va annunciata al Comune. Puoi annunciare una modifica per telefono al 032 886 47 20, per posta al Registre des chiens (registro dei cani) o allo sportello.",
       "quellen": [
         "ne_boudry_chiens"
       ]
@@ -40,6 +43,14 @@
       "quellen": [
         "ne_boudry_police",
         "ne_boudry_vignes"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "non sui marciapiedi, nei parchi né sui parchi giochi",
+      "text": "Il regolamento di polizia ti obbliga a impedire che il tuo cane faccia i suoi bisogni sui marciapiedi, nelle passeggiate e nei parchi pubblici, nonché sui parchi giochi riservati ai bambini. Se lo fa comunque, pulisci il luogo. Versione di questo articolo: 1998.",
+      "quellen": [
+        "ne_boudry_police"
       ]
     },
     {

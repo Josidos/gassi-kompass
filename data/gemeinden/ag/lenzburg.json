@@ -1,0 +1,62 @@
+{
+  "id": "lenzburg",
+  "kanton": "ag",
+  "bfs": 4201,
+  "name": "Lenzburg",
+  "ort": "Lenzburg",
+  "in_ort": "in Lenzburg",
+  "geprueft": "2026-12-03",
+  "einleitung": "Lenzburg regelt die Hundehaltung im Polizeireglement, das seit 1. April 2026 in allen 25 Gemeinden im Einsatzgebiet der Regionalpolizei Lenzburg gilt. Für die Anmeldung deines Hundes sind die Einwohnerdienste der Stadt zuständig.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Spielplätze, Anlagen",
+      "text": "Auf verkehrsreichen Strassen und Plätzen, auf öffentlichen Spielplätzen, in Parkanlagen sowie in Sport- und Schulanlagen und an vergleichbaren Orten führst du deinen Hund an der Leine. Unbeaufsichtigt laufen lassen darfst du ihn nicht (Polizeireglement, § 17 Abs. 3).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Pflanzgärten",
+      "wert": "an der Leine, Kot einsammeln",
+      "text": "Auf dem Areal der städtischen Pflanzgärten führst du deinen Hund an der Leine, unbeaufsichtigt laufen lassen darfst du ihn dort nicht. Du sorgst dafür, dass er die Pflanzgärten nicht verunreinigt, sammelst den Kot ein und entsorgst ihn (Pflanzgartenreglement, § 16). Stand des Reglements: 24. Mai 2017.",
+      "quellen": [
+        "ag_lenzburg_pflanzgarten"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentlichen und fremden Grund sauber halten",
+      "text": "Du sorgst dafür, dass dein Hund ausserhalb besonders eingerichteter Plätze weder öffentlichen Grund noch fremden privaten Grund verunreinigt (Polizeireglement, § 17 Abs. 4).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen bei den Einwohnerdiensten",
+      "text": "Ab dem dritten Lebensmonat meldest du deinen Hund innert 10 Tagen bei den Einwohnerdiensten und in der Hundedatenbank AMICUS an. Zuständig ist die Abteilung Stadtkanzlei & Einwohnerdienste, Rathausgasse 16, 5600 Lenzburg. Eine Kopie des Heimtier-, Hunde- oder Impfausweises mit der aktuellen Mikrochip-Nummer schickst du per Mail oder Post oder bringst sie vorbei. Ist es dein erster Hund, lässt du dich zuerst bei den Einwohnerdiensten registrieren, auch online über das Smart Service Portal des Kantons. Danach erhältst du eine persönliche AMICUS-ID, mit der die Tierarztpraxis deinen Hund verknüpft. Melden musst du auch einen Namens-, Halter- oder Wohnortwechsel, eine neue Adresse und den Tod des Hundes. Für einen Hund mit erhöhtem Gefährdungspotenzial gibst du den Einwohnerdiensten eine Kopie der Halteberechtigung.",
+      "quellen": [
+        "ag_lenzburg_hundesteuer",
+        "ag_lenzburg_ersthund"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Die Hundetaxe beträgt CHF 120 pro Hund und Jahr, wie im ganzen Kanton. Eine Rechnung erhältst du, wenn du am Stichtag als Halterin oder Halter in der Hundedatenbank AMICUS registriert bist. Kaufst du deinen Hund nach dem Stichtag, zahlst du bis zum nächsten Stichtag keine Taxe. Zurückerstattet wird sie nicht, auch nicht, wenn dein Hund kurz nach dem Stichtag stirbt.",
+      "quellen": [
+        "ag_lenzburg_hundesteuer",
+        "ag_huv"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbusse CHF 100",
+      "text": "Lässt du deinen Hund unbeaufsichtigt laufen oder missachtest du die Leinenpflicht an den Orten, die das Polizeireglement nennt, kann die Polizei auf der Stelle eine Ordnungsbusse von CHF 100 erheben (Anhang I, G35). Andere Verstösse gegen das Polizeireglement ahndet der Gemeinderat, wenn keine anderen Strafbestimmungen gelten. In leichten Fällen kann es bei einer schriftlichen Verwarnung bleiben (§ 23).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    }
+  ]
+}

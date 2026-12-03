@@ -6,40 +6,57 @@
   "ort": "Le Landeron",
   "in_ort": "au Landeron",
   "geprueft": "2026-11-29",
-  "hinweis_heute": "Au Landeron, la laisse est obligatoire dans les secteurs bâtis de la commune et dans un secteur au bord du lac de Bienne.",
+  "hinweis_heute": "Au Landeron, la laisse est obligatoire dans les secteurs bâtis de la commune, dès que votre chien se trouve sur un chemin goudronné, près d'habitations ou d'un camping, et dans la zone du bord du lac de Bienne.",
   "einleitung": "Les règles locales figurent dans le règlement de police adopté par le Conseil général le 21 mars 2024 et sanctionné par le Conseil d'État le 8 mai 2024.",
   "karten": [
     {
       "titel": "Impôt sur les chiens",
-      "wert": "CHF 120 par an",
-      "text": "La taxe annuelle des chiens est de CHF 120. La Commune la facture chaque année dans le courant du mois de janvier.",
+      "wert": "CHF 120 par chien et par an",
+      "text": "La Commune perçoit une taxe de CHF 120 par chien et par an. Ce montant comprend la part de CHF 30 due à l'État. La taxe est réduite de moitié si votre chien meurt au cours du premier semestre. La Commune la facture chaque année dans le courant du mois de janvier. Version du règlement: 2024.",
       "quellen": [
+        "ne_landeron_reglement",
         "ne_landeron_chiens"
       ]
     },
     {
       "titel": "Laisse",
-      "wert": "secteurs bâtis, bord du lac de Bienne",
-      "text": "Dans les secteurs bâtis de la commune, vous devez tenir votre chien en laisse. Au bord du lac de Bienne, la laisse est obligatoire à l'intérieur du secteur dessiné en rouge sur le plan publié par la Commune. Dans les zones où les chiens peuvent être laissés en liberté, vous devez garder en permanence la maîtrise de votre chien.",
+      "wert": "secteurs bâtis, chemins goudronnés, bord du lac de Bienne",
+      "text": "Dans les secteurs bâtis de la commune, vous devez tenir votre chien en laisse. Le règlement précise que la laisse est obligatoire dès que votre chien se trouve sur un chemin goudronné, près d'habitations ou d'un camping. Au bord du lac de Bienne, la laisse est obligatoire à l'intérieur de la zone rouge du plan annexé au règlement (annexe 2). Dans les zones où les chiens peuvent être laissés en liberté, vous devez garder en permanence la maîtrise de votre chien. Si une autre personne souhaite éviter tout contact, vous respectez sa volonté, au besoin en reprenant votre chien en laisse. Version du règlement: 2024.",
       "quellen": [
-        "ne_landeron_laisse",
-        "ne_landeron_police"
+        "ne_landeron_reglement"
       ]
     },
     {
       "titel": "Accès interdit",
-      "wert": "places de sports, places de jeux, cours des collèges, massifs floraux",
-      "text": "L'accès des chiens est interdit sur les places de sports, sur les places de jeux, dans les cours des collèges et dans les massifs floraux.",
+      "wert": "places de sports, places de jeux, cours des collèges, massifs floraux, cimetière",
+      "text": "L'accès des chiens est interdit sur les places de sports, sur les places de jeux, dans les cours des collèges, y compris les zones de verdure des bâtiments scolaires, et dans les massifs floraux. Dans l'enceinte du cimetière, il est interdit d'introduire ou de laisser pénétrer des animaux domestiques. Le Conseil communal peut interdire l'accès des chiens dans d'autres espaces publics si la sécurité ou l'hygiène l'exige. Version du règlement: 2024.",
       "quellen": [
-        "ne_landeron_laisse"
+        "ne_landeron_reglement"
       ]
     },
     {
       "titel": "Annonce",
       "wert": "au bureau communal",
-      "text": "Si vous habitez la commune et détenez un ou plusieurs chiens, vous devez en faire la déclaration au bureau communal, rue du Centre 6.",
+      "text": "Si vous habitez la commune et détenez un ou plusieurs chiens, vous devez en faire la déclaration au bureau communal, rue du Centre 6. Version du règlement: 2024.",
       "quellen": [
+        "ne_landeron_reglement",
         "ne_landeron_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "sur tout le territoire communal",
+      "text": "Vous veillez à ce que votre chien ne souille pas le territoire communal. À défaut, vous prenez toutes les mesures utiles pour rendre l'endroit propre. La Commune met à disposition les moyens nécessaires au ramassage des déjections (canisettes, robidog). Les contrevenants sont dénoncés selon la procédure de dénonciations simplifiées. Si vous ne respectez pas ces règles, votre chien peut être saisi et mis en refuge. Version du règlement: 2024.",
+      "quellen": [
+        "ne_landeron_reglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 240 pour une taxe impayée, jusqu'à CHF 10 000",
+      "text": "Si vous ne payez pas la taxe des chiens dans le délai fixé, vous êtes passible d'une amende de CHF 240. La Commune prononce la sanction. Les infractions au règlement de police sont sanctionnées par une amende pouvant aller jusqu'à CHF 10 000. Les infractions aux règles sur la laisse et sur l'accès des chiens sont dénoncées selon la procédure de dénonciations simplifiées. Version du règlement: 2024.",
+      "quellen": [
+        "ne_landeron_reglement"
       ]
     }
   ]

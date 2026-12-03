@@ -32,7 +32,7 @@ Der Generator baut Französisch und Italienisch seit dem 2026-11-18. Bei zweispr
 
 ## 3. Gemeinden
 
-Die Liste steht in `backlog/gemeinden.md`, ungefähr nach Grösse. Neue Kantone tragen dort ihre grössten Gemeinden ein.
+Die Liste steht in `backlog/gemeinden.md`, ungefähr nach Grösse. Neue Kantone tragen dort ihre grössten Gemeinden ein. Was bei anderen Werkzeugen bestellt ist, steht in `backlog/zulieferung.md`: Diese Gemeinden und Dokumente nimmt der Lauf nicht vor.
 
 ## 4. Lücken in bestehenden Seiten
 

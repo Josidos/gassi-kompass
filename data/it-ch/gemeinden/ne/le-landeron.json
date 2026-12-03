@@ -3,44 +3,61 @@
   "kanton": "ne",
   "bfs": 6455,
   "uebersetzt_aus": "fr",
-  "original": "8b3edc2b2a1a",
+  "original": "ba3fecd1402b",
   "name": "Le Landeron",
   "ort": "Le Landeron",
   "in_ort": "a Le Landeron",
-  "hinweis_heute": "A Le Landeron il guinzaglio è obbligatorio nei settori edificati del comune e in un settore sulla riva del lago di Bienne.",
+  "hinweis_heute": "A Le Landeron il guinzaglio è obbligatorio nei settori edificati del comune, appena il tuo cane si trova su una strada asfaltata, vicino ad abitazioni o a un campeggio, e nella zona sulla riva del lago di Bienne.",
   "einleitung": "Le regole locali figurano nel règlement de police (regolamento di polizia), adottato dal Conseil général (consiglio generale) il 21 marzo 2024 e sanzionato dal Conseil d'État (Consiglio di Stato) l'8 maggio 2024.",
   "karten": [
     {
       "titel": "Imposta sui cani",
-      "wert": "CHF 120 all'anno",
-      "text": "La tassa annuale sui cani è di CHF 120. Il comune la fattura ogni anno nel corso del mese di gennaio.",
+      "wert": "CHF 120 per cane all'anno",
+      "text": "Il Comune riscuote una tassa di CHF 120 per cane all'anno. Questo importo comprende la quota di CHF 30 dovuta al Cantone. La tassa è ridotta della metà se il tuo cane muore nel corso del primo semestre. Il Comune la fattura ogni anno nel corso del mese di gennaio. Versione del regolamento: 2024.",
       "quellen": [
+        "ne_landeron_reglement",
         "ne_landeron_chiens"
       ]
     },
     {
       "titel": "Guinzaglio",
-      "wert": "settori edificati, riva del lago di Bienne",
-      "text": "Nei settori edificati del comune devi tenere il tuo cane al guinzaglio. Sulla riva del lago di Bienne il guinzaglio è obbligatorio all'interno del settore disegnato in rosso sulla mappa pubblicata dal comune. Nelle zone in cui i cani possono essere lasciati liberi, devi mantenere in ogni momento il controllo del tuo cane.",
+      "wert": "settori edificati, strade asfaltate, riva del lago di Bienne",
+      "text": "Nei settori edificati del comune devi tenere il tuo cane al guinzaglio. Il regolamento precisa che il guinzaglio è obbligatorio appena il tuo cane si trova su una strada asfaltata, vicino ad abitazioni o a un campeggio. Sulla riva del lago di Bienne il guinzaglio è obbligatorio all'interno della zona rossa della mappa allegata al regolamento (allegato 2). Nelle zone in cui i cani possono essere lasciati liberi, devi mantenere in ogni momento il controllo del tuo cane. Se un'altra persona desidera evitare ogni contatto, rispetti la sua volontà, se necessario riprendendo il tuo cane al guinzaglio. Versione del regolamento: 2024.",
       "quellen": [
-        "ne_landeron_laisse",
-        "ne_landeron_police"
+        "ne_landeron_reglement"
       ]
     },
     {
       "titel": "Accesso vietato",
-      "wert": "campi sportivi, parchi giochi, cortili delle scuole, aiuole",
-      "text": "L'accesso ai cani è vietato sui campi sportivi, sui parchi giochi, nei cortili delle scuole e nelle aiuole.",
+      "wert": "campi sportivi, parchi giochi, cortili delle scuole, aiuole, cimitero",
+      "text": "L'accesso ai cani è vietato sui campi sportivi, sui parchi giochi, nei cortili delle scuole, comprese le zone verdi degli edifici scolastici, e nelle aiuole. Nel recinto del cimitero è vietato introdurre o lasciare entrare animali domestici. Il Conseil communal (esecutivo comunale) può vietare l'accesso dei cani ad altri spazi pubblici se la sicurezza o l'igiene lo richiedono. Versione del regolamento: 2024.",
       "quellen": [
-        "ne_landeron_laisse"
+        "ne_landeron_reglement"
       ]
     },
     {
       "titel": "Notifica",
       "wert": "presso l'ufficio comunale",
-      "text": "Se abiti nel comune e detieni uno o più cani, devi annunciarli presso l'ufficio comunale, rue du Centre 6.",
+      "text": "Se abiti nel comune e detieni uno o più cani, devi annunciarli presso l'ufficio comunale, rue du Centre 6. Versione del regolamento: 2024.",
       "quellen": [
+        "ne_landeron_reglement",
         "ne_landeron_chiens"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "sull'intero territorio comunale",
+      "text": "Vigili affinché il tuo cane non sporchi il territorio comunale. In caso contrario, prendi tutte le misure utili per ripulire il luogo. Il Comune mette a disposizione i mezzi necessari alla raccolta degli escrementi (canisettes, robidog). I contravventori sono denunciati secondo la procédure de dénonciations simplifiées (procedura di denunce semplificate). Se non rispetti queste regole, il tuo cane può essere sequestrato e collocato in un rifugio. Versione del regolamento: 2024.",
+      "quellen": [
+        "ne_landeron_reglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 240 per tassa non pagata, fino a CHF 10 000",
+      "text": "Se non paghi la tassa sui cani entro il termine fissato, sei passibile di una multa di CHF 240. Il Comune pronuncia la sanzione. Le infrazioni al regolamento di polizia sono punite con una multa fino a CHF 10 000. Le infrazioni alle regole sul guinzaglio e sull'accesso dei cani sono denunciate secondo la procedura di denunce semplificate. Versione del regolamento: 2024.",
+      "quellen": [
+        "ne_landeron_reglement"
       ]
     }
   ]

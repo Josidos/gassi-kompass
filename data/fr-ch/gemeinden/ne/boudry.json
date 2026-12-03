@@ -5,21 +5,24 @@
   "name": "Boudry",
   "ort": "Boudry",
   "in_ort": "à Boudry",
-  "geprueft": "2026-11-29",
-  "einleitung": "Les règles locales sur les chiens figurent dans le règlement général de police du 21 mai 1987, sanctionné par le Conseil d'État le 8 juillet 1987. Son chapitre sur les chiens a été modifié en 1998 et en 2002.",
+  "geprueft": "2026-12-03",
+  "einleitung": "Les règles locales sur les chiens figurent dans le règlement général de police du 21 mai 1987, dont le chapitre sur les chiens a été modifié en 1998 et en 2002. Le montant de la taxe est fixé par un arrêté du Conseil général du 21 janvier 2005.",
   "karten": [
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 100 par chien et par an",
-      "text": "La Commune facture une taxe annuelle de CHF 100 par chien, sur la base d'un arrêté du Conseil général du 21 janvier 2005 et de la loi cantonale sur les chiens. La taxe est réduite de moitié si votre chien meurt au cours du premier semestre.",
+      "text": "La Commune facture une taxe annuelle de CHF 100 par chien. Le montant est fixé par un arrêté du Conseil général du 21 janvier 2005, auquel renvoie l'arrêté communal sur les taxes et émoluments du 12 mai 2025. La taxe est réduite de moitié si votre chien meurt au cours du premier semestre.",
       "quellen": [
+        "ne_boudry_emoluments",
+        "ne_boudry_taxechiens",
+        "ne_boudry_police",
         "ne_boudry_chiens"
       ]
     },
     {
       "titel": "Annonce",
       "wert": "à l'administration communale, route des Addoz 68",
-      "text": "Si vous acquérez un chien pour la première fois, vous vous inscrivez à l'administration communale, Service à la population, route des Addoz 68, avec le carnet de vaccination de l'animal. Vous recevez ensuite votre numéro d'identification (ID) par courrier. Vous pouvez alors faire enregistrer votre chien chez le vétérinaire de votre choix. Si vous avez déjà un ou plusieurs chiens, vous inscrivez aussi chaque nouveau chien à la Commune, pour le calcul de la taxe. Si vous donnez votre chien à un refuge ou à une nouvelle famille, vous communiquez à la Commune les noms et adresses exacts des nouveaux propriétaires, même à l'étranger. Sinon, vous restez officiellement propriétaire du chien et redevable de la taxe annuelle. C'est l'ancien propriétaire qui transfère le chien sur le compte AMICUS du nouveau propriétaire.",
+      "text": "Si vous acquérez un chien pour la première fois, vous vous inscrivez à l'administration communale, Service à la population, route des Addoz 68, avec le carnet de vaccination de l'animal. Vous recevez ensuite votre numéro d'identification (ID) par courrier. Vous pouvez alors faire enregistrer votre chien chez le vétérinaire de votre choix. Si vous avez déjà un ou plusieurs chiens, vous inscrivez aussi chaque nouveau chien à la Commune, pour le calcul de la taxe. Il en va de même si vous venez habiter à Boudry avec votre chien. Si vous donnez votre chien à un refuge ou à une nouvelle famille, vous communiquez à la Commune les noms et adresses exacts des nouveaux propriétaires, même à l'étranger. Sinon, vous restez officiellement propriétaire du chien et redevable de la taxe annuelle. C'est l'ancien propriétaire qui transfère le chien sur le compte AMICUS du nouveau propriétaire. Le décès de votre chien s'annonce aussi à la Commune. Vous pouvez annoncer un changement par téléphone au 032 886 47 20, par courrier au Registre des chiens ou au guichet.",
       "quellen": [
         "ne_boudry_chiens"
       ]
@@ -39,6 +42,14 @@
       "quellen": [
         "ne_boudry_police",
         "ne_boudry_vignes"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "pas sur les trottoirs, dans les parcs ni sur les places de jeux",
+      "text": "Le règlement de police vous oblige à empêcher votre chien de faire ses besoins sur les trottoirs, dans les promenades et les parcs publics ainsi que sur les places de jeux réservées aux enfants. S'il le fait quand même, vous nettoyez l'endroit. Version de cet article: 1998.",
+      "quellen": [
+        "ne_boudry_police"
       ]
     },
     {

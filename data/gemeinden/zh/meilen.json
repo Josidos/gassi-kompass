@@ -11,18 +11,29 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 160 pro Jahr",
-      "text": "Die Hundesteuer beträgt CHF 160 pro Jahr, der Kantonsbeitrag ist darin enthalten. Die Gemeinde stellt sie jedes Jahr im ersten Quartal mit Einzahlungsschein in Rechnung. Meldest du einen Hund neu an, schickt sie dir die Rechnung nach Eingang des Meldeformulars, wenn du im laufenden Jahr in Meilen abgabepflichtig bist.",
+      "text": "Die Hundesteuer beträgt CHF 160 pro Jahr, auch für einen zweiten Hund. Der Kantonsbeitrag von CHF 30 ist darin enthalten. Die Gemeinde stellt sie jedes Jahr im ersten Quartal mit Einzahlungsschein in Rechnung. Meldest du einen Hund neu an, schickt sie dir die Rechnung nach Eingang des Meldeformulars, wenn du im laufenden Jahr in Meilen abgabepflichtig bist.",
       "quellen": [
+        "zh_meilen_gebuehren",
         "zh_meilen_hunde"
       ]
     },
     {
       "titel": "Anmeldung",
       "wert": "Sicherheitsabteilung, CHF 20",
-      "text": "Du meldest deinen Hund bei der Sicherheitsabteilung an, Hundewesen, Dorfstrasse 100, Schalter im Gemeindehaus. Das Formular «Hundemeldung» füllst du online aus oder von Hand am Schalter. Die erstmalige Registrierung kostet CHF 20, eine verspätete Meldung CHF 40. Die Einschreibegebühr verrechnet die Gemeinde in jedem Fall. Eine Namens- oder Adressänderung meldest du direkt bei den Einwohnerdiensten. Bei einem Blindenhund und mit dem Ausweis eines ausgebildeten Dienst- oder Militärhundes bittet dich die Sicherheitsabteilung, persönlich vorbeizukommen.",
+      "text": "Du meldest deinen Hund bei der Sicherheitsabteilung an, Hundewesen, Dorfstrasse 100, Schalter im Gemeindehaus. Das Formular «Hundemeldung» füllst du online aus oder von Hand am Schalter. Meldest du den Hund innerhalb der gesetzlichen Meldefrist, kostet die erstmalige Registrierung CHF 20. Eine verspätete Registrierung kostet CHF 40. Die Einschreibegebühr verrechnet die Gemeinde in jedem Fall. Eine Namens- oder Adressänderung meldest du direkt bei den Einwohnerdiensten. Bei einem Blindenhund und mit dem Ausweis eines ausgebildeten Dienst- oder Militärhundes bittet dich die Sicherheitsabteilung, persönlich vorbeizukommen.",
       "quellen": [
         "zh_meilen_hunde",
-        "zh_meilen_hundewesen"
+        "zh_meilen_hundewesen",
+        "zh_meilen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Dorfbachplatz und Badhüsli",
+      "text": "Auf dem Dorfbachplatz, der Erholungsanlage am Dorfbach, führst du deinen Hund an der Leine. Seinen Kot musst du aufnehmen und entsorgen. Stand der Ordnung Dorfbachplatz: 2017. Das Badhüsli an der Seestrasse 74 in Feldmeilen ist ein Badehaus am See, das die Gemeinde tageweise vermietet. Hunde sind dort erlaubt, in der Anlage aber nur an der Leine. Den Kot nimmst du auf und entsorgst ihn fachgerecht.",
+      "quellen": [
+        "zh_meilen_dorfbachplatz",
+        "zh_meilen_badhuesli"
       ]
     },
     {

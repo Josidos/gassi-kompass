@@ -2,6 +2,32 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-03, Sitzung mit Joss (13:23 bis 14:10 Uhr, Opus): Lieferung Teil A, Recherche JU und TI, 13 neue Gemeinden, 8 ergänzt
+
+- Joss hat ein Paket «Teil A» geliefert (34 amtliche PDF zu 14 Gemeinden, mit Liste, Metadaten und Abschrift), dazu eine fremde Recherche zu JU, Berner Jura und TI und das Ergebnis von claude-omni. Text lokal mit `pdftotext` gelesen, acht Scans mit Tesseract erkannt, Beträge, Daten und Orte am Seitenbild geprüft. Die Herkunft haben die Unteragenten über die amtlichen Seiten bestätigt, die die Dokumente verlinken, wo das Abrufwerkzeug sie freigab. 20 Unteragenten auf Opus (je eine Gemeinde oder ein Paar), Übersetzungen vom `uebersetzer`.
+- Neu (13 Gemeinden):
+  - Lenzburg (AG): Polizeireglement der Regionalpolizei Lenzburg vom 1. April 2026 (Leinenorte, Ordnungsbusse CHF 100), Pflanzgärten, Anmeldung. In der Abnahme gestrichen: der Friedhof, weil das Polizeireglement dem nicht gelesenen Friedhofsreglement Vorrang gibt. Weggelassen: der Stichtag der Taxe (Stadt 1. Mai, Hundeverordnung 30. April).
+  - Vevey, Montreux, La Tour-de-Peilz (VD): Règlement général de police der Association Sécurité Riviera, état au 10 avril 2025 (Scan): kurze Leine auf Dämmen und Quais der Häfen, Friedhöfe, Bussen CHF 70 und CHF 150, potenziell gefährliche Hunde; je die Anmeldung beim Office de la Population, für Montreux die Steuer CHF 100 (2026 bis 2027). In der Abnahme gestrichen: die Steuer von La Tour-de-Peilz, belegt nur mit dem Préavis 23/2024.
+  - La Grande Béroche (NE): Règlement de police 2020 und Arrêtés vom 6. Dezember 2023: Leine am Sentier du Lac das ganze Jahr, in Fussgängerzonen und Gärten, Verbote (Sport- und Spielplätze, Schulhöfe, Rasen, vier Strände, Friedhöfe Bevaix und Vaumarcus), Anmeldung, Bussen. Die Steuer fehlt (Seite der Gemeinde CHF 90, das Arrêté d'exécution war nicht lesbar).
+  - Prilly (VD): Règlement de police der Association «Sécurité dans l'Ouest lausannois» (2011, hebt die Tierartikel des Polizeireglements der Gemeinde auf), Prescriptions municipales von 1999 (Leine in Parks, Verbote), Ordnungsbussen von 2018 (Kot CHF 150, Friedhof CHF 70). Die Herkunft der beiden PDF ist nicht bestätigt, prilly.ch sperrt Abrufwerkzeuge.
+  - Alle, Courroux, Courtételle (JU), aus den Seiten der Gemeinden: Leine, Verbote, Anmeldung, Taxe (Alle CHF 50, Courtételle CHF 100). In der Abnahme gekürzt: Einleitungen, die über die Website sprachen.
+  - Arbedo-Castione, Biasca, Massagno, Minusio (TI): Arbedo-Castione nach der Verordnung vom 17. März 2026 (Steuer CHF 100, Leine), Biasca nach der Verordnung vom 17. März 2026 (CHF 100, Leine im Abitato, Verbote), Massagno nach der Revision vom 4. Mai 2026 (CHF 125, Leine), Minusio nach dem Regolamento comunale von 2023 (Leine auf öffentlichen Strassen, Halsband, Anmeldung, Bussen). In der Abnahme gestrichen: die Karte «keine Freilaufzonen» von Massagno, weil die Seite der Gemeinde erkennbar veraltet ist.
+- Ergänzt mit den gelieferten Erlassen:
+  - Le Landeron: Règlement de police 2024 statt Mitteilungen (Leine auch an geteerten Wegen und am Seeufer, Friedhof, Kot, Bussen CHF 240 und bis CHF 10'000).
+  - Thônex: Reglement über die Grünanlagen (Leine auf den Wegen, Verbote, Bussen CHF 100 bis CHF 40'000). In der Abnahme gestrichen: zwei Sätze, die die kantonale Leinenpflicht wiederholten.
+  - Wallisellen: Leinenzwang im Schutzgebiet Hinterem Grindel, Ordnungsbusse CHF 100.
+  - Meilen: Leine auf dem Dorfbachplatz und im Badhüsli, Gebührentarif.
+  - Richterswil: Hundeverbot im Horn vom 1. April bis 31. Oktober nach der Polizeiverordnung, Gebühren.
+  - Unterägeri: Leinen- und Verbotsorte nach der Hundeverordnung von 2024 (wo sie dem Flyer widerspricht, gilt die Verordnung).
+  - Gland: Polizeireglement jetzt aus dem Scan belegt, neu die Steuer CHF 100 für 2026.
+  - Boudry: Taxe mit den Arrêtés von 2005 und 2025 belegt, Kot.
+- Milvignes (NE): Satz zur halben Taxe nach dem 30. Juni gestrichen. Das Reglement von 2015 widerspricht dem neueren kantonalen Gesetz (keine Taxe bei Erwerb im zweiten Halbjahr).
+- Nicht angelegt, weil zu wenig belegt oder der Erlass nicht lesbar war: Courrendlin, Saignelégier, Courgenay, Le Noirmont (JU), Ascona, Gambarogno, Collina d'Oro, Mendrisio (TI). Notizen in `backlog/gemeinden.md`.
+- Versoix: Das Règlement LC 44 561 verweist für Hunde nur auf das Kantonsrecht, nichts geändert. Val-de-Travers: Das gelieferte Reglement 020.3 verweist für die Taxe auf das bekannte Arrêté, nichts geändert.
+- claude-omni: Im Ordner lagen nur das RGPi (bytegleich mit Teil A) und eine Notiz «404» zu Lenzburg.
+- Neu: `backlog/zulieferung.md` mit den Aufträgen an andere Werkzeuge (Teil C bis G) und den Erfahrungen mit den Lieferungen. Handbuch, «Hinweise zur Recherche»: WebFetch gab den Unteragenten nur Suchtreffer frei, keine Links aus abgerufenen Seiten; Adressen über 250 Zeichen weist der Proxy ab.
+- Die neuen Quellen sind nur mit WebFetch oder als geliefertes PDF gelesen. Ob die Adressen im Browser funktionieren, zeigt die Link-Prüfung am 4. Dezember 2026.
+
 ## 2026-12-02, automatischer Lauf (08:23 Uhr, Opus): Büttikon und Haute-Sorne neu, vier Gemeinden nachgeprüft
 
 - Takt: Kein Ausbau offen (alle Kantone erfasst, 147 Gemeinden, kein Sonderlauf fällig, Themenfeld 9.4 belegt oder zurückgestellt). Heute ist Mittwoch, also Arbeitstag. Ab jetzt arbeitet der Lauf nur noch mittwochs und samstags.
@@ -102,13 +128,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
   - Abnahme der Übersetzungen: Namen wie im Original, «auf und bei» bei Rapperswil-Jona, Elision bei Thal, «genehmigt» statt «sanktioniert» bei Le Landeron.
 - Zurückgestellt: Lenzburg (AG), belegt nur Steuer, Anmeldung und Pflanzgärten; die Leinenorte und Bussen des Polizeireglements 2026 fehlen, das PDF lieferte zweimal einen Fehler. Vevey, Montreux, La Tour-de-Peilz (VD): Die geltende Fassung des Reglements der Sécurité Riviera (Änderung vom 10. April 2025) ist gefunden, aber für das Abrufwerkzeug nicht freigegeben. Hinweise in `backlog/gemeinden.md`.
 - In Arbeit, eigene Einträge folgen: 19 weitere Gemeinden in VD, GE, ZH und NE.
-
-## 2026-11-29, Sitzung mit Joss (00:21 bis 00:39 Uhr, Opus): zweite und dritte Runde Gemeinden
-
-- Über Unteragenten auf Opus, abgenommen, Übersetzungen vom `uebersetzer`:
-  - Schattdorf (UR): Hundehalteverordnung 30.31 (Stand 2007): Taxe CHF 40, für gewerbsmässige Zucht oder Haltung CHF 100, Meldung, Leine für läufige, bissige und kranke Hunde, im Wald nur Aufsicht (darum kein Hinweis im Wald-Kasten), Kot, Bussen bis CHF 1000. Seite «Hundekontrolle» für Schalter und Frist.
-  - Milvignes (NE), französisches Original: Règlement général de police vom 10. September 2020 (Leine an den Seeufern von Auvernier und Colombier, im Hafen, auf Planeyse, bei Schulen und in den Reben, Verbote am Strand von Colombier und auf Spielplätzen, Ostufer von Auvernier vom 1. Mai bis 30. September), Taxe CHF 120 (Reglement von 2015), Anmeldung in Colombier. Offen: Höchstbetrag der Bussen, im Scan nicht lesbar.
-  - Zurückgestellt: Val-de-Travers (nur zwei Angaben, Polizeireglement nicht freigegeben), Tramelan (Seiten der Gemeinde für das Abrufwerkzeug nicht lesbar), Beringen (nur Steuer und Anmeldung, das Polizeireglement wiederholt Kantonsrecht). Hinweise in `backlog/gemeinden.md`.
-- Dritte Runde (00:28 bis 00:39 Uhr), Unteragenten auf Opus: Alpnach (OW) neu (Steuer CHF 50 und CHF 70, Leine in der Wildruhezone Schlierengrat vom 1. Dezember bis 15. Juli und in Naturschutzzonen, Verbote, Anmeldung innert 10 Tagen; Quellen: Seite der Finanzverwaltung und Alpnacher Blettli 04/2025). Zurückgestellt: Bürglen und Erstfeld (Verordnungen für das Abrufwerkzeug nicht freigegeben). Hinweise in `backlog/gemeinden.md`.
-- Test: In Ordnung: 415 Seiten in 2 Breiten und die Suche.
 

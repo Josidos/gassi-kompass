@@ -1,0 +1,47 @@
+{
+  "id": "arbedo-castione",
+  "kanton": "ti",
+  "bfs": 5001,
+  "uebersetzt_aus": "it",
+  "original": "6d86c6ae0740",
+  "name": "Arbedo-Castione",
+  "ort": "Arbedo-Castione",
+  "in_ort": "in Arbedo-Castione",
+  "einleitung": "In Arbedo-Castione stehen die lokalen Regeln für Hunde in der Ordinanza municipale concernente la detenzione di animali (kommunale Verordnung über die Haltung von Tieren), die seit 17. März 2026 gilt.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Die jährliche Hundetaxe beträgt CHF 100. Von diesem Betrag gehen CHF 40 an den Kanton und CHF 25 an den Fondo soccorso animali (Fonds zur Rettung von Tieren). Die Finanzdienste der Gemeinde stellen die Taxe in der Regel bis Ende Februar aus. Im Jahr nach dem Bestehen der Abschlussprüfung eines freiwilligen Kurses wird dir die Taxe einmalig vollständig erstattet. Darum reichst du die amtliche Bescheinigung rechtzeitig bei der Cancelleria comunale (Gemeindekanzlei) ein.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza",
+        "ti_arbedocastione_cancelleria"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf Strassen, Plätzen, Schularealen, Sportplätzen und in Parks",
+      "text": "Es ist verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen, in Parks und in öffentlichen Gärten herumstreunen zu lassen. Darum müssen Hunde jeder Rasse und jedes Charakters ständig an der Leine geführt werden. In Randzonen oder auf offenem Land (Auslaufflächen) beaufsichtigst du deinen Hund ständig.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "gemäss Schildern vor Ort",
+      "text": "Das Municipio (Gemeinderat) kann Hunden jederzeit den Zutritt zu bestimmten Zonen verbieten, auch wenn sie an der Leine geführt werden. Das Verbot wird durch Schilder angezeigt.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Cancelleria comunale",
+      "text": "Die Registrierung als Hundehalterin oder Hundehalter erfolgt bei der Cancelleria comunale, Via Centro Civico 7, 6517 Arbedo, Telefon 091 820 11 40, comune@arbedocastione.ch. Stirbt dein Hund oder gibst du ihn ab, meldest du die Änderung der Cancelleria comunale. Die kommunale Verordnung sieht eine Busse vor, wenn die Meldungen in AMICUS (Adresse, Eigentum, Tod) nicht innert 10 Tagen nach dem Ereignis gemacht werden.",
+      "quellen": [
+        "ti_arbedocastione_cancelleria",
+        "ti_arbedocastione_ordinanza"
+      ]
+    }
+  ]
+}

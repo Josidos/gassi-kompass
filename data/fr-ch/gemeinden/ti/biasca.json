@@ -1,0 +1,47 @@
+{
+  "id": "biasca",
+  "kanton": "ti",
+  "bfs": 5281,
+  "uebersetzt_aus": "it",
+  "original": "1729d7338140",
+  "name": "Biasca",
+  "ort": "Biasca",
+  "in_ort": "à Biasca",
+  "hinweis_heute": "À Biasca, la laisse est obligatoire dans la localité et, pour les chiens d'une race soumise à restrictions, aussi dans les zones périphériques et en pleine campagne.",
+  "einleitung": "À Biasca, les règles locales sur les chiens figurent dans l'Ordinanza municipale concernente i cani (ordonnance municipale concernant les chiens), approuvée par le Municipio (exécutif communal) le 17 mars 2026 et affichée au tableau officiel de la commune du 23 mars au 22 avril 2026. L'ordonnance remplace toute disposition antérieure en la matière.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "Pour chaque chien que vous détenez, vous payez une taxe annuelle de CHF 100. La taxe vous est notifiée et payable dans les 30 jours. Il n'y a pas de taxe au prorata pour une partie de l'année. Pour un chien sans puce électronique ou non enregistré dans le registre des chiens, le Municipio peut facturer les taxes arriérées et signale le cas à l'autorité cantonale.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en permanence dans la localité",
+      "text": "Dans la localité de Biasca, il est absolument interdit de laisser votre chien vagabonder sans surveillance. Le chien, de quelque race et caractère que ce soit, doit donc être tenu en laisse en permanence, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les zones périphériques ou en pleine campagne, vous devez le surveiller en permanence, le rappeler et, si opportun, le mettre en laisse, afin qu'il ne puisse pas nuire à des personnes ou à d'autres animaux, ni les importuner. Pour les chiens d'une race soumise à restrictions, la laisse est obligatoire dans tous les cas. Peuvent faire exception à l'obligation de laisse et aux interdictions d'accès, pendant leur engagement, les chiens de protection et de conduite de troupeaux, les chiens de sauvetage, les chiens de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière, parcs, aires de jeux, cours d'école",
+      "text": "Les chiens ne peuvent pas entrer, même en laisse, dans les cours des écoles primaires et des écoles enfantines, dans les aires de jeux pour enfants, dans le cimetière ni dans les jardins et parcs publics. Le Municipio peut en outre interdire en tout temps l'accès aux chiens, même en laisse, sur les propriétés publiques où une signalisation appropriée l'indique clairement. L'accès aux zones interdites est puni d'une amende.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Contrôle des habitants",
+      "text": "Pour l'enregistrement dans AMICUS comme détenteur de chiens, le contrôle des habitants met à disposition un formulaire d'annonce. Contrôle des habitants: Via Lucomagno 14, 6710 Biasca, téléphone 091 874 39 03, controllo.abitanti@biasca.ch. La mort du chien doit être communiquée à AMICUS dans les 10 jours.",
+      "quellen": [
+        "ti_biasca_abitanti",
+        "ti_biasca_ordinanza"
+      ]
+    }
+  ]
+}

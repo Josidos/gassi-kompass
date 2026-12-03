@@ -1,0 +1,63 @@
+{
+  "id": "la-tour-de-peilz",
+  "kanton": "vd",
+  "bfs": 5889,
+  "name": "La Tour-de-Peilz",
+  "ort": "La Tour-de-Peilz",
+  "in_ort": "à La Tour-de-Peilz",
+  "geprueft": "2026-12-03",
+  "hinweis_heute": "À La Tour-de-Peilz, votre chien doit être tenu en laisse courte sur les digues et les quais d'un port.",
+  "einleitung": "À La Tour-de-Peilz, les règles de police sur les chiens figurent dans le règlement général de police de l'Association de communes Sécurité Riviera (ASR), du 15 avril 2010, dans son état au 10 avril 2025.",
+  "karten": [
+    {
+      "titel": "Annonce",
+      "wert": "Office de la population, Grand-Rue 50",
+      "text": "Vous annoncez votre chien à l'Office de la population, Grand-Rue 50, avec le formulaire d'inscription complété et signé et une copie du passeport ou du livret de vaccination du chien. Si vous le cédez ou le donnez, vous indiquez les coordonnées du nouveau détenteur. À sa mort, vous présentez un certificat de décès établi par un vétérinaire.",
+      "quellen": [
+        "vd_latourdepeilz_chiens",
+        "vd_latourdepeilz_population"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "laisse courte sur les digues et les quais d'un port",
+      "text": "La Tour-de-Peilz fait partie de l'Association de communes Sécurité Riviera (ASR). Selon son règlement général de police, votre chien doit être tenu en laisse courte sur les digues et les quais d'un port. Sinon, l'amende d'ordre est de CHF 70. La Municipalité peut en plus définir des lieux publics interdits aux chiens et des lieux publics où ils doivent être tenus en laisse.",
+      "quellen": [
+        "vd_asr_rgpi",
+        "vd_asr_communes"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et columbariums",
+      "text": "Le règlement général de police de l'ASR punit d'une amende d'ordre de CHF 70 le fait d'introduire un chien dans un cimetière ou un columbarium. Dans un port, seul le détenteur qui accompagne son chien sur un bateau peut le laisser aller sur les estacades. Sinon, l'amende d'ordre est aussi de CHF 70.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à ramasser immédiatement",
+      "text": "Selon le règlement général de police de l'ASR, vous devez prendre toutes les mesures utiles pour empêcher votre chien de souiller ou d'endommager les surfaces réservées aux piétons, les seuils et les façades des bâtiments, ainsi que les vasques, bacs, jardinières et autres objets de décoration placés sur la voie publique et sur les places ouvertes au public. Cela vaut aussi pour les espaces verts et les décorations florales, publics ou privés, aménagés en bordure d'une place ou d'une voie publique sans clôture. Si vous ramassez immédiatement ses crottes à ces endroits ou aux endroits protégés par une prescription de la Municipalité, vous n'êtes pas punissable.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 70 à CHF 150",
+      "text": "Déposer des excréments d'animaux sur le domaine public ou à ses abords, directement ou non, coûte une amende d'ordre de CHF 150. L'amende d'ordre est de CHF 70 si vous introduisez un chien dans un cimetière ou un columbarium, si vous laissez un chien aller sur les estacades d'un port sans être son détenteur qui l'accompagne sur un bateau, ou si vous ne le tenez pas en laisse courte sur les digues et les quais d'un port.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    },
+    {
+      "titel": "Chiens potentiellement dangereux",
+      "wert": "dès 18 ans, un seul chien sans autorisation",
+      "text": "Selon le règlement général de police de l'ASR, une personne de moins de 18 ans révolus ne peut pas promener un chien dangereux ou potentiellement dangereux sur le domaine public. Pour promener plus d'un chien dangereux ou potentiellement dangereux, il faut une autorisation spéciale de l'ASR.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    }
+  ]
+}

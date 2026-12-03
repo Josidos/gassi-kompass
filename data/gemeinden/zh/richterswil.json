@@ -10,8 +10,9 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 130 pro Jahr",
-      "text": "Die Hundesteuer beträgt CHF 130 pro Hund und Jahr. Nach der Anmeldung stellt dir die Gemeinde die Abgabe jedes Jahr in Rechnung.",
+      "text": "Die Hundesteuer beträgt CHF 130 pro Hund und Jahr (Gebührenreglement, Art. 49). Nach der Anmeldung stellt dir die Gemeinde die Abgabe jedes Jahr in Rechnung.",
       "quellen": [
+        "zh_richterswil_gebuehren",
         "zh_richterswil_hundeanmeldung"
       ]
     },
@@ -25,12 +26,20 @@
       ]
     },
     {
+      "titel": "Gebühren",
+      "wert": "Anmeldung CHF 20, verspätet CHF 40",
+      "text": "Das Gebührenreglement (Art. 49) nennt für die ordentliche Anmeldung CHF 20 und für eine verspätete Anmeldung CHF 40. Für die Meldung bei AMICUS sind CHF 30 vorgesehen. Kommst du der Ausbildungspflicht nicht nach, kostet die Verfügung der Gemeinde CHF 100.",
+      "quellen": [
+        "zh_richterswil_gebuehren"
+      ]
+    },
+    {
       "titel": "Kein Zutritt",
       "wert": "Insel Schönenwirt, Horn von April bis Oktober",
-      "text": "Auf der Insel Schönenwirt darfst du Hunde weder mitführen noch laufen lassen. Auf der Freizeitanlage Horn gilt laut der Seite der Gemeinde von April bis Ende Oktober ein generelles Hundeverbot.",
+      "text": "Auf der Insel Schönenwirt darfst du Hunde weder mitführen noch laufen lassen. Auf dem Areal der Erholungsanlage Horn gilt vom 1. April bis 31. Oktober ein generelles Hundeverbot (Polizeiverordnung, Art. 8).",
       "quellen": [
         "zh_richterswil_schoenenwirt",
-        "zh_richterswil_horn"
+        "zh_richterswil_polizeiverordnung"
       ]
     }
   ]

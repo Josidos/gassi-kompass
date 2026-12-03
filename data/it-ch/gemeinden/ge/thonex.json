@@ -3,11 +3,11 @@
   "kanton": "ge",
   "bfs": 6640,
   "uebersetzt_aus": "fr",
-  "original": "4364461eaeac",
+  "original": "4c60ad4dcff5",
   "name": "Thônex",
   "ort": "Thônex",
   "in_ort": "a Thônex",
-  "einleitung": "A Thônex ritiri il contrassegno del tuo cane allo sportello della police municipale (polizia comunale). Il Comune segnala aree di svago per cani nel Bois de Belle-Idée e lungo la Seymaz, oltre a parchi per cani nel parc Marcelly e nel parc François-Auguste Châtrier.",
+  "einleitung": "A Thônex il règlement communal relatif aux espaces verts (regolamento comunale sugli spazi verdi) del 2 febbraio 2021, modificato il 13 giugno 2023, ti obbliga a tenere il tuo cane al guinzaglio sui viali dei parchi, delle passeggiate e degli altri spazi verdi, voie verte compresa. Il Comune segnala aree di svago per cani nel Bois de Belle-Idée e lungo la Seymaz, oltre a parchi per cani nel parc Marcelly e nel parc François-Auguste Châtrier.",
   "freilaufzonen": [
     {
       "name": "Bois de Belle-Idée",
@@ -41,12 +41,28 @@
       ]
     },
     {
+      "titel": "Guinzaglio",
+      "wert": "viali degli spazi verdi, voie verte compresa",
+      "text": "Il regolamento comunale sugli spazi verdi si applica ai parchi, alle passeggiate, ai giardini pubblici, ai prati e agli altri spazi verdi, voie verte compresa. Il tuo cane ha accesso ai loro viali e sentieri se è tenuto al guinzaglio. I prati, le aiuole e le piantagioni degli spazi verdi gli sono vietati, così come i cortili scolastici, i parchi giochi e le piscine per bambini, nonché i loro immediati dintorni. Versione del regolamento: 2023.",
+      "quellen": [
+        "ge_thonex_espaces"
+      ]
+    },
+    {
       "titel": "Notifica",
       "wert": "contrassegno alla police municipale, prima del 31 marzo",
-      "text": "I contrassegni sono disponibili tutto l'anno allo sportello della police municipale (polizia comunale), avenue Tronchet, dal lunedì al venerdì dalle 8 alle 12. Presenti la conferma della registrazione del cane in AMICUS, l'attestato dell'assicurazione di responsabilità civile per chi detiene un cane dell'anno in corso e il libretto delle vaccinazioni con una vaccinazione contro la rabbia valida. Se hai appena preso il tuo cane, puoi ottenere il contrassegno nel corso dell'anno. In seguito lo rinnovi ogni anno prima del 31 marzo.",
+      "text": "I contrassegni sono disponibili tutto l'anno allo sportello della police municipale (polizia comunale), avenue Tronchet 13A, dal lunedì al venerdì dalle 8 alle 12. Presenti la conferma della registrazione del cane in AMICUS, l'attestato dell'assicurazione di responsabilità civile per chi detiene un cane dell'anno in corso e il libretto delle vaccinazioni con una vaccinazione contro la rabbia valida. Se hai appena preso il tuo cane, puoi ottenere il contrassegno nel corso dell'anno. In seguito lo rinnovi ogni anno prima del 31 marzo.",
       "quellen": [
         "ge_thonex_chiens",
         "ge_thonex_police"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 100 a CHF 40'000",
+      "text": "Se violi il regolamento comunale sugli spazi verdi, la police municipale può infliggerti una multa amministrativa da CHF 100 a CHF 40'000, stabilita in base alla gravità dell'infrazione. Può anche vietarti l'accesso ai cortili scolastici e ai parchi comunali. Questo divieto si applica immediatamente, anche in caso di ricorso. Puoi ricorrere entro 30 giorni dalla sua notifica al Conseil administratif (esecutivo comunale), per iscritto e con motivazione. Versione del regolamento: 2023.",
+      "quellen": [
+        "ge_thonex_espaces"
       ]
     }
   ]

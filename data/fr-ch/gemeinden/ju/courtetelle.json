@@ -1,0 +1,47 @@
+{
+  "id": "courtetelle",
+  "kanton": "ju",
+  "bfs": 6710,
+  "name": "Courtételle",
+  "ort": "Courtételle",
+  "in_ort": "à Courtételle",
+  "geprueft": "2026-12-03",
+  "hinweis_heute": "À Courtételle, la laisse est obligatoire sur la voie publique et dans les espaces ouverts au public.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "La commune facture la taxe des chiens chaque année aux détenteurs. Elle s'élève actuellement à CHF 100 par chien. Le tableau des taxes communales indique ce montant pour le budget 2025 comme pour le budget 2026. C'est la situation au 1er mai de chaque année qui détermine si vous devez payer la taxe. La facture est envoyée en mai.",
+      "quellen": [
+        "ju_courtetelle_chiens",
+        "ju_courtetelle_taxes",
+        "ju_courtetelle_factures"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et espaces ouverts au public",
+      "text": "Votre chien doit être tenu en laisse sur la voie publique et dans les espaces ouverts au public, notamment dans les restaurants et les jardins publics. Vous veillez à ce qu'il ne trouble d'aucune manière la tranquillité ni la salubrité publiques.",
+      "quellen": [
+        "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration communale, avec le carnet de vaccination",
+      "text": "Vous annoncez votre chien à l'administration communale, rue Emile Sanglard 5, en présentant son carnet de vaccination. Votre chien doit en plus être enregistré dans la banque de données nationale AMICUS. Vous annoncez aussi tout changement: remplacement, vente, disparition ou décès du chien. Vous pouvez le faire par le guichet virtuel sécurisé du canton du Jura.",
+      "quellen": [
+        "ju_courtetelle_chiens",
+        "ju_courtetelle_contact"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser, canisettes dans le village",
+      "text": "Des canisettes se trouvent à plusieurs endroits du village. Vous ramassez toujours les déjections de votre chien et les déposez dans les poubelles prévues à cet effet.",
+      "quellen": [
+        "ju_courtetelle_chiens"
+      ]
+    }
+  ]
+}

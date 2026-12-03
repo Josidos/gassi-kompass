@@ -3,12 +3,20 @@
   "kanton": "vd",
   "bfs": 5721,
   "uebersetzt_aus": "fr",
-  "original": "a5d8caa1c2a9",
+  "original": "e56372cd9d97",
   "name": "Gland",
   "ort": "Gland",
   "in_ort": "in Gland",
-  "einleitung": "Die Regeln zu Leine und zu Orten, die für Hunde verboten sind, stehen im Polizeireglement der Gemeinde Gland, das am 24. Juni 2010 geändert wurde. Die Gemeinde hat auch einen Hundepark am chemin du Montoly 5, wo dein Hund frei laufen darf.",
+  "einleitung": "Die Regeln zu Leine und zu Orten, die für Hunde verboten sind, stehen im Polizeireglement der Gemeinde Gland, das 1991 angenommen und 2010 geändert wurde. Die Gemeinde hat auch einen Hundepark am chemin du Montoly 5, wo dein Hund frei laufen darf.",
   "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund im Jahr 2026, Gemeindesteuer",
+      "text": "Die Gemeinde erhebt 2026 eine Gemeindesteuer von CHF 100 pro Hund. Der Betrag steht im arrêté d'imposition (Steuerbeschluss) für 2026, den der Conseil communal (Gemeindeparlament) am 2. Oktober 2025 angenommen hat. Dieser Beschluss gilt für ein Jahr, ab dem 1. Januar 2026.",
+      "quellen": [
+        "vd_gland_impot"
+      ]
+    },
     {
       "titel": "Anmeldung",
       "wert": "innert 15 Tagen, beim Contrôle des habitants",

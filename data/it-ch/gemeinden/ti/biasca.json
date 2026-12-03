@@ -1,0 +1,46 @@
+{
+  "id": "biasca",
+  "kanton": "ti",
+  "bfs": 5281,
+  "name": "Biasca",
+  "ort": "Biasca",
+  "in_ort": "a Biasca",
+  "geprueft": "2026-12-03",
+  "hinweis_heute": "A Biasca il guinzaglio è obbligatorio nell'abitato e, per i cani di razza soggetta a restrizione, anche nelle zone periferiche e in aperta campagna.",
+  "einleitung": "A Biasca le regole locali per i cani sono fissate nell'Ordinanza municipale concernente i cani, approvata dal Municipio il 17 marzo 2026 ed esposta all'albo comunale dal 23 marzo al 22 aprile 2026. L'ordinanza sostituisce ogni disposizione precedente in materia.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Per ogni cane che detieni paghi una tassa annuale di CHF 100. La tassa ti viene notificata ed è pagabile entro 30 giorni. Non ci sono tasse pro rata per una parte dell'anno. Per un cane senza microchip o non registrato nell'anagrafe canina, il Municipio può fatturare le tasse arretrate e segnala il caso all'autorità cantonale.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "costantemente nell'abitato",
+      "text": "Nell'abitato di Biasca è assolutamente vietato lasciare vagare il tuo cane incustodito. Il cane, di qualsiasi razza e indole, va quindi tenuto costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Nelle zone periferiche o in aperta campagna devi sorvegliarlo costantemente, richiamarlo e, se opportuno, metterlo al guinzaglio, perché non possa nuocere o importunare persone o altri animali. Per i cani di razza soggetta a restrizione il guinzaglio è obbligatorio in ogni caso. Possono fare eccezione all'obbligo del guinzaglio e ai divieti d'accesso, durante il loro impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della polizia, delle Guardie di confine e dell'esercito, i cani per persone con disabilità e i cani da caccia.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero, parchi, campi da gioco, piazzali scolastici",
+      "text": "I cani non possono entrare, neppure al guinzaglio, nei piazzali delle scuole elementari e delle scuole dell'infanzia, nei campi da gioco per bambini, nel cimitero e nei giardini e parchi pubblici. Il Municipio può inoltre vietare in ogni momento l'accesso ai cani, anche al guinzaglio, sulle proprietà pubbliche dove un'apposita segnaletica lo indica chiaramente. L'accesso alle aree vietate è punito con la multa.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Controllo abitanti",
+      "text": "Per la registrazione in AMICUS come proprietario di cani, il Controllo abitanti mette a disposizione un formulario di notifica. Controllo abitanti: Via Lucomagno 14, 6710 Biasca, telefono 091 874 39 03, controllo.abitanti@biasca.ch. La morte del cane va annunciata ad AMICUS entro 10 giorni.",
+      "quellen": [
+        "ti_biasca_abitanti",
+        "ti_biasca_ordinanza"
+      ]
+    }
+  ]
+}

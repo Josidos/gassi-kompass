@@ -1,0 +1,63 @@
+{
+  "id": "lenzburg",
+  "kanton": "ag",
+  "bfs": 4201,
+  "uebersetzt_aus": "de",
+  "original": "1f5de44de563",
+  "name": "Lenzburg",
+  "ort": "Lenzburg",
+  "in_ort": "a Lenzburg",
+  "einleitung": "Lenzburg disciplina la detenzione dei cani nel Polizeireglement (regolamento di polizia), in vigore dal 1° aprile 2026 in tutti i 25 Comuni dell'area d'intervento della Regionalpolizei Lenzburg (polizia regionale). Per la notifica del tuo cane sono competenti gli Einwohnerdienste (servizi per gli abitanti) della città.",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, piazze, parchi giochi, impianti",
+      "text": "Sulle strade e sulle piazze molto trafficate, sui parchi giochi pubblici, nei parchi, negli impianti sportivi e scolastici e in luoghi simili tieni il tuo cane al guinzaglio. Non devi lasciarlo vagare incustodito (Polizeireglement, § 17 cpv. 3).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Orti familiari",
+      "wert": "al guinzaglio, raccogliere gli escrementi",
+      "text": "Nell'area degli orti familiari della città tieni il tuo cane al guinzaglio e non devi lasciarlo vagare incustodito. Ti assicuri che non sporchi gli orti familiari, raccogli gli escrementi e li smaltisci (Pflanzgartenreglement, regolamento degli orti familiari, § 16). Stato del regolamento: 24 maggio 2017.",
+      "quellen": [
+        "ag_lenzburg_pflanzgarten"
+      ]
+    },
+    {
+      "titel": "Escrementi dei cani",
+      "wert": "tenere pulito il suolo pubblico e quello altrui",
+      "text": "Ti assicuri che il tuo cane, al di fuori dei luoghi appositamente allestiti, non sporchi né il suolo pubblico né il suolo privato altrui (Polizeireglement, § 17 cpv. 4).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 10 giorni agli Einwohnerdienste",
+      "text": "Dal terzo mese di vita annunci il tuo cane entro 10 giorni agli Einwohnerdienste e nella banca dati dei cani AMICUS. È competente la divisione Stadtkanzlei & Einwohnerdienste, Rathausgasse 16, 5600 Lenzburg. Una copia del passaporto per animali da compagnia, del passaporto del cane o del libretto delle vaccinazioni con l'attuale numero del microchip la invii per e-mail o per posta oppure la porti di persona. Se è il tuo primo cane, ti fai prima registrare presso gli Einwohnerdienste, anche online tramite lo Smart Service Portal del Cantone. Poi ricevi un AMICUS-ID personale, con cui lo studio veterinario collega il tuo cane. Devi annunciare anche un cambiamento di nome, di detentore o di domicilio, un nuovo indirizzo e la morte del cane. Per un cane con un potenziale di pericolo elevato consegni agli Einwohnerdienste una copia dell'autorizzazione di detenzione.",
+      "quellen": [
+        "ag_lenzburg_hundesteuer",
+        "ag_lenzburg_ersthund"
+      ]
+    },
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane e anno",
+      "text": "L'imposta sui cani è di CHF 120 per cane e anno, come in tutto il Cantone. Ricevi una fattura se alla data di riferimento sei registrato come detentore o detentrice nella banca dati AMICUS. Se acquisti il tuo cane dopo la data di riferimento, non paghi alcuna imposta fino alla data di riferimento successiva. L'imposta non viene rimborsata, nemmeno se il tuo cane muore poco dopo la data di riferimento.",
+      "quellen": [
+        "ag_lenzburg_hundesteuer",
+        "ag_huv"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multa disciplinare di CHF 100",
+      "text": "Se lasci vagare il tuo cane incustodito o non rispetti l'obbligo di guinzaglio nei luoghi che il Polizeireglement indica, la polizia può riscuotere sul posto una multa disciplinare di CHF 100 (allegato I, G35). Le altre infrazioni al Polizeireglement le punisce il Gemeinderat (consiglio comunale), se non si applicano altre disposizioni penali. Nei casi lievi può bastare un ammonimento scritto (§ 23).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "massagno",
+  "kanton": "ti",
+  "bfs": 5196,
+  "name": "Massagno",
+  "ort": "Massagno",
+  "in_ort": "a Massagno",
+  "geprueft": "2026-12-03",
+  "hinweis_heute": "A Massagno il guinzaglio è obbligatorio sulle vie e piazze pubbliche, nelle aree scolastiche, nei campi sportivi e nei parchi e giardini pubblici.",
+  "einleitung": "A Massagno le regole locali per i cani sono fissate nell'Ordinanza municipale sulla custodia dei cani e tassa annuale del 14 luglio 2014. Le ultime modifiche, decise dal Municipio il 4 maggio 2026, sono in vigore dalla fine della pubblicazione agli albi comunali, durata dal 7 maggio al 7 giugno 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 125 per cane e anno",
+      "text": "Se abiti a Massagno, paghi una tassa annuale per ogni cane di età superiore ai tre mesi. L'importo di CHF 125 per cane è fissato nell'ordinanza comunale, modificata dal Municipio il 4 maggio 2026. Per stabilire il Comune di residenza contano i dati registrati nell'anagrafe canina: aggiornarli è compito tuo.",
+      "quellen": [
+        "ti_massagno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "costantemente, per cani di ogni razza",
+      "text": "È assolutamente vietato lasciare vagare il tuo cane incustodito sulle vie e piazze pubbliche, nelle aree scolastiche, nei campi sportivi aperti o recintati e nei parchi e giardini pubblici. Il cane, di qualsiasi razza e indole, va quindi tenuto costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Nelle zone periferiche o in aperta campagna devi sorvegliarlo costantemente, richiamarlo e, se necessario, metterlo al guinzaglio, perché non possa nuocere o importunare persone o altri animali. Possono fare eccezione, durante il loro impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della polizia, dell'Ufficio federale della dogana e della sicurezza dei confini e dell'esercito, i cani per persone con disabilità e i cani da caccia.",
+      "quellen": [
+        "ti_massagno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "secondo la segnaletica",
+      "text": "Il Municipio può vietare in ogni momento l'accesso ai cani, anche al guinzaglio, in determinate zone, strade, parchi o giardini pubblici. Il divieto è indicato da un'apposita segnaletica.",
+      "quellen": [
+        "ti_massagno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Servizi finanziari del Comune",
+      "text": "Il veterinario identifica il tuo cane con il microchip. In seguito ti rechi all'Amministrazione comunale, Servizi finanziari, che ti fornisce l'ID e registra il cane nell'anagrafe canina ufficiale AMICUS. Servizi finanziari: Via Motta 53, 6908 Massagno, telefono 091 960 35 51, servizifinanziari@massagno.ch. La morte del cane va annunciata ad AMICUS entro 10 giorni.",
+      "quellen": [
+        "ti_massagno_cani",
+        "ti_massagno_finanze",
+        "ti_massagno_ordinanza"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "courroux",
+  "kanton": "ju",
+  "bfs": 6709,
+  "name": "Courroux",
+  "ort": "Courroux",
+  "in_ort": "à Courroux",
+  "geprueft": "2026-12-03",
+  "hinweis_heute": "À Courroux, la laisse est obligatoire sur la voie publique, dans les espaces ouverts au public et sur les domaines privés accessibles au public.",
+  "einleitung": "La commune mixte de Courroux règle la garde et la taxe des chiens dans un règlement communal.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et espaces ouverts au public",
+      "text": "Votre chien doit être tenu en laisse sur la voie publique, dans les espaces ouverts au public et sur les domaines privés accessibles au public. Hors de la voie publique, vous gardez votre chien en permanence sous contrôle, sous réserve des règles sur la chasse et la protection du gibier. Il est interdit de laisser votre chien vagabonder sur le domaine public.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux, pataugeoires, cimetières, écoles",
+      "text": "Les chiens sont interdits dans les emplacements de jeux pour enfants, dans les pataugeoires, dans les cimetières et dans les complexes scolaires. Les chiens pour personnes handicapées tenus en laisse font exception.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "contrôle des habitants et administration communale",
+      "text": "Si vous arrivez dans la commune avec un chien, vous le signalez lors de votre enregistrement au contrôle des habitants, pour l'inscription au registre communal. Si vous acquérez un chien, y compris un chien supplémentaire, vous l'annoncez à l'administration communale. Vous informez aussi l'administration communale lorsque vous cessez de détenir un chien, par exemple après sa mort, une vente ou un don. Pour ces annonces, la commune met des formulaires à disposition dans son guichet virtuel. Adresse: Commune mixte de Courroux, place des Mouleurs 1, 2822 Courroux.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "facturée en mai, réduite hors zone à bâtir",
+      "text": "Toute personne domiciliée dans la commune qui détient un ou plusieurs chiens paie la taxe. Seuls les chiens âgés de plus de trois mois au 1er mai y sont soumis. La taxe est réduite pour les chiens de fermes isolées, hors de la zone à bâtir. Les chiens auxiliaires de vie et les chiens affectés à un service public en sont exonérés. Si vous remplacez un chien en cours d'année, vous ne payez pas de nouvelle taxe avant la prochaine échéance officielle, mais vous faites identifier le nouveau chien et l'annoncez à l'administration communale. La commune envoie la facture de la taxe des chiens en mai.",
+      "quellen": [
+        "ju_courroux_chiens",
+        "ju_courroux_facturation"
+      ]
+    },
+    {
+      "titel": "Bruit et crottes",
+      "wert": "tranquillité publique, ramasser",
+      "text": "De jour comme de nuit, vous prenez les précautions nécessaires pour que votre chien ne trouble pas la tranquillité publique par ses aboiements ou ses hurlements. Vous veillez à ce qu'il ne souille pas la voie publique, notamment les trottoirs et les banquettes herbeuses, ni les propriétés privées. Cela vaut aussi pour la personne à qui vous l'avez confié. Vous éliminez les excréments que votre chien laisse sur la voie publique.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    }
+  ]
+}

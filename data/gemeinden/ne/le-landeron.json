@@ -3,44 +3,61 @@
   "kanton": "ne",
   "bfs": 6455,
   "uebersetzt_aus": "fr",
-  "original": "8b3edc2b2a1a",
+  "original": "ba3fecd1402b",
   "name": "Le Landeron",
   "ort": "Le Landeron",
   "in_ort": "in Le Landeron",
-  "hinweis_heute": "In Le Landeron gilt die Leinenpflicht in den bebauten Gebieten der Gemeinde und in einem Bereich am Bielersee.",
+  "hinweis_heute": "In Le Landeron gilt die Leinenpflicht in den bebauten Gebieten der Gemeinde, sobald sich dein Hund auf einem asphaltierten Weg, in der Nähe von Wohnhäusern oder eines Campingplatzes befindet, und in der Zone am Bielersee.",
   "einleitung": "Die lokalen Regeln stehen im règlement de police (Polizeireglement), das der Conseil général (Generalrat) am 21. März 2024 beschlossen und der Conseil d'État (Staatsrat) am 8. Mai 2024 genehmigt hat.",
   "karten": [
     {
       "titel": "Hundetaxe",
-      "wert": "CHF 120 pro Jahr",
-      "text": "Die jährliche Hundetaxe beträgt CHF 120. Die Gemeinde stellt sie jedes Jahr im Lauf des Monats Januar in Rechnung.",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Die Gemeinde erhebt eine Taxe von CHF 120 pro Hund und Jahr. Dieser Betrag enthält den Anteil von CHF 30 für den Kanton. Die Taxe wird halbiert, wenn dein Hund im ersten Halbjahr stirbt. Die Gemeinde stellt sie jedes Jahr im Lauf des Monats Januar in Rechnung. Fassung des Reglements: 2024.",
       "quellen": [
+        "ne_landeron_reglement",
         "ne_landeron_chiens"
       ]
     },
     {
       "titel": "Leine",
-      "wert": "bebaute Gebiete, Ufer des Bielersees",
-      "text": "In den bebauten Gebieten der Gemeinde musst du deinen Hund an der Leine führen. Am Bielersee gilt die Leinenpflicht innerhalb des Bereichs, der auf dem von der Gemeinde veröffentlichten Plan rot eingezeichnet ist. In den Zonen, in denen Hunde frei laufen dürfen, musst du deinen Hund jederzeit unter Kontrolle halten.",
+      "wert": "bebaute Gebiete, asphaltierte Wege, Ufer des Bielersees",
+      "text": "In den bebauten Gebieten der Gemeinde musst du deinen Hund an der Leine führen. Das Reglement hält fest, dass die Leinenpflicht gilt, sobald sich dein Hund auf einem asphaltierten Weg, in der Nähe von Wohnhäusern oder eines Campingplatzes befindet. Am Bielersee gilt die Leinenpflicht innerhalb der roten Zone des Plans im Anhang 2 des Reglements. In den Zonen, in denen Hunde frei laufen dürfen, musst du deinen Hund jederzeit unter Kontrolle halten. Wenn eine andere Person jeden Kontakt vermeiden möchte, respektierst du ihren Willen, nötigenfalls indem du deinen Hund wieder an die Leine nimmst. Fassung des Reglements: 2024.",
       "quellen": [
-        "ne_landeron_laisse",
-        "ne_landeron_police"
+        "ne_landeron_reglement"
       ]
     },
     {
       "titel": "Kein Zutritt",
-      "wert": "Sportplätze, Spielplätze, Schulhöfe, Blumenbeete",
-      "text": "Hunde haben keinen Zutritt zu Sportplätzen, zu Spielplätzen, zu Schulhöfen und zu Blumenbeeten.",
+      "wert": "Sportplätze, Spielplätze, Schulhöfe, Blumenbeete, Friedhof",
+      "text": "Hunde haben keinen Zutritt zu Sportplätzen, zu Spielplätzen, zu Schulhöfen, einschliesslich der Grünflächen der Schulgebäude, und zu Blumenbeeten. Auf dem Friedhofsareal ist es verboten, Haustiere hineinzubringen oder hineinzulassen. Der Conseil communal (Gemeinderat) kann Hunden den Zutritt zu weiteren öffentlichen Räumen verbieten, wenn es die Sicherheit oder die Hygiene verlangt. Fassung des Reglements: 2024.",
       "quellen": [
-        "ne_landeron_laisse"
+        "ne_landeron_reglement"
       ]
     },
     {
       "titel": "Anmeldung",
       "wert": "auf dem Gemeindebüro",
-      "text": "Wenn du in der Gemeinde wohnst und einen oder mehrere Hunde hältst, musst du sie auf dem Gemeindebüro (bureau communal) an der rue du Centre 6 anmelden.",
+      "text": "Wenn du in der Gemeinde wohnst und einen oder mehrere Hunde hältst, musst du sie auf dem Gemeindebüro (bureau communal) an der rue du Centre 6 anmelden. Fassung des Reglements: 2024.",
       "quellen": [
+        "ne_landeron_reglement",
         "ne_landeron_chiens"
+      ]
+    },
+    {
+      "titel": "Kot",
+      "wert": "auf dem ganzen Gemeindegebiet",
+      "text": "Du sorgst dafür, dass dein Hund das Gemeindegebiet nicht verschmutzt. Andernfalls triffst du alle zweckmässigen Massnahmen, um die Stelle wieder zu reinigen. Die Gemeinde stellt dir die nötigen Mittel zum Einsammeln des Kots (canisettes, robidog) zur Verfügung. Zuwiderhandelnde werden im Verfahren der dénonciations simplifiées (vereinfachte Anzeigen) angezeigt. Wenn du diese Regeln nicht einhältst, kann dein Hund beschlagnahmt und in ein Tierheim gebracht werden. Fassung des Reglements: 2024.",
+      "quellen": [
+        "ne_landeron_reglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 240 bei unbezahlter Taxe, bis CHF 10 000",
+      "text": "Wenn du die Hundetaxe nicht innert der gesetzten Frist bezahlst, droht dir eine Busse von CHF 240. Die Gemeinde spricht die Sanktion aus. Verstösse gegen das Polizeireglement werden mit einer Busse von bis zu CHF 10 000 bestraft. Verstösse gegen die Regeln zu Leine und zum Zutritt von Hunden werden im Verfahren der dénonciations simplifiées angezeigt. Fassung des Reglements: 2024.",
+      "quellen": [
+        "ne_landeron_reglement"
       ]
     }
   ]

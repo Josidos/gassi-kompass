@@ -1,0 +1,47 @@
+{
+  "id": "arbedo-castione",
+  "kanton": "ti",
+  "bfs": 5001,
+  "uebersetzt_aus": "it",
+  "original": "6d86c6ae0740",
+  "name": "Arbedo-Castione",
+  "ort": "Arbedo-Castione",
+  "in_ort": "à Arbedo-Castione",
+  "einleitung": "À Arbedo-Castione, les règles locales sur les chiens figurent dans l'Ordinanza municipale concernente la detenzione di animali (ordonnance municipale sur la détention d'animaux), en vigueur depuis le 17 mars 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "L'impôt annuel sur les chiens est de CHF 100. De ce montant, CHF 40 vont au canton et CHF 25 au Fondo soccorso animali (fonds de secours pour les animaux). Les services financiers de la commune émettent l'impôt en règle générale d'ici la fin de février. L'année qui suit la réussite de l'examen final d'un cours volontaire, l'impôt vous est remboursé entièrement, une seule fois. Pour cela, vous présentez à temps l'attestation officielle à la Cancelleria comunale (chancellerie communale).",
+      "quellen": [
+        "ti_arbedocastione_ordinanza",
+        "ti_arbedocastione_cancelleria"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, places, aires scolaires, terrains de sport et parcs",
+      "text": "Il est interdit de laisser errer des chiens sans surveillance sur la voie publique, sur les places, dans les aires scolaires, sur les terrains de sport ouverts ou clôturés, dans les parcs et dans les jardins publics. C'est pourquoi les chiens de toute race et de tout caractère doivent être tenus en laisse en permanence. Dans les zones périphériques ou en pleine campagne (aires de dégagement), vous surveillez votre chien en permanence.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "selon la signalisation sur place",
+      "text": "Le Municipio (exécutif communal) peut interdire en tout temps l'accès aux chiens dans certaines zones, même s'ils sont tenus en laisse. L'interdiction est indiquée par une signalisation.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la Cancelleria comunale",
+      "text": "L'enregistrement comme détenteur d'un chien se fait auprès de la Cancelleria comunale, Via Centro Civico 7, 6517 Arbedo, téléphone 091 820 11 40, comune@arbedocastione.ch. Si votre chien meurt ou si vous le cédez, vous annoncez le changement à la Cancelleria comunale. L'ordonnance communale prévoit une amende si les annonces dans AMICUS (adresse, propriété, décès) ne sont pas faites dans les 10 jours suivant l'événement.",
+      "quellen": [
+        "ti_arbedocastione_cancelleria",
+        "ti_arbedocastione_ordinanza"
+      ]
+    }
+  ]
+}

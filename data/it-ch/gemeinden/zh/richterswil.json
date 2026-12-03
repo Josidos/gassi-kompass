@@ -3,7 +3,7 @@
   "kanton": "zh",
   "bfs": 138,
   "uebersetzt_aus": "de",
-  "original": "930cc80283aa",
+  "original": "11d1f25f7937",
   "name": "Richterswil",
   "ort": "Richterswil",
   "in_ort": "a Richterswil",
@@ -11,8 +11,9 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 130 all'anno",
-      "text": "L'imposta sui cani ammonta a CHF 130 per cane e anno. Dopo la notifica, il Comune ti fattura il tributo ogni anno.",
+      "text": "L'imposta sui cani ammonta a CHF 130 per cane e anno (Gebührenreglement, regolamento sulle tasse, art. 49). Dopo la notifica, il Comune ti fattura il tributo ogni anno.",
       "quellen": [
+        "zh_richterswil_gebuehren",
         "zh_richterswil_hundeanmeldung"
       ]
     },
@@ -26,12 +27,20 @@
       ]
     },
     {
+      "titel": "Tasse",
+      "wert": "Notifica CHF 20, tardiva CHF 40",
+      "text": "Il Gebührenreglement (art. 49) prevede CHF 20 per la notifica ordinaria e CHF 40 per una notifica tardiva. Per la notifica ad AMICUS sono previsti CHF 30. Se non adempi l'obbligo di formazione, la decisione del Comune costa CHF 100.",
+      "quellen": [
+        "zh_richterswil_gebuehren"
+      ]
+    },
+    {
       "titel": "Accesso vietato",
       "wert": "Isola Schönenwirt, Horn da aprile a ottobre",
-      "text": "Sull'isola Schönenwirt non puoi né portare cani né lasciarli correre. Presso l'impianto per il tempo libero Horn, secondo la pagina del Comune, da aprile a fine ottobre vige un divieto generale per i cani.",
+      "text": "Sull'isola Schönenwirt non puoi né portare cani né lasciarli correre. Nell'area dell'impianto per il tempo libero Horn vige dal 1° aprile al 31 ottobre un divieto generale per i cani (Polizeiverordnung, ordinanza di polizia, art. 8).",
       "quellen": [
         "zh_richterswil_schoenenwirt",
-        "zh_richterswil_horn"
+        "zh_richterswil_polizeiverordnung"
       ]
     }
   ]

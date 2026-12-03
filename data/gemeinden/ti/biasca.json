@@ -1,0 +1,47 @@
+{
+  "id": "biasca",
+  "kanton": "ti",
+  "bfs": 5281,
+  "uebersetzt_aus": "it",
+  "original": "1729d7338140",
+  "name": "Biasca",
+  "ort": "Biasca",
+  "in_ort": "in Biasca",
+  "hinweis_heute": "In Biasca gilt die Leinenpflicht im Siedlungsgebiet und, für Hunde einer Rasse mit Einschränkungen, auch in Randzonen und auf freiem Feld.",
+  "einleitung": "In Biasca stehen die lokalen Regeln für Hunde in der Ordinanza municipale concernente i cani (Gemeindeverordnung über die Hunde), die das Municipio (Gemeinderat) am 17. März 2026 genehmigt hat und die vom 23. März bis 22. April 2026 am Anschlagbrett der Gemeinde auflag. Die Verordnung ersetzt alle früheren Bestimmungen dazu.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Für jeden Hund, den du hältst, zahlst du eine jährliche Taxe von CHF 100. Die Taxe wird dir mitgeteilt und ist innert 30 Tagen zahlbar. Es gibt keine anteiligen Taxen für einen Teil des Jahres. Für einen Hund ohne Mikrochip oder ohne Eintrag im Hunderegister kann das Municipio die rückständigen Taxen in Rechnung stellen und meldet den Fall der kantonalen Behörde.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "ständig im Siedlungsgebiet",
+      "text": "Im Siedlungsgebiet von Biasca ist es streng verboten, deinen Hund unbeaufsichtigt herumstreunen zu lassen. Der Hund, egal welcher Rasse und welchen Wesens, gehört deshalb ständig an die Leine, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. In Randzonen oder auf freiem Feld musst du ihn ständig beaufsichtigen, zurückrufen und, wenn angebracht, anleinen, damit er Personen oder andere Tiere nicht schädigen oder belästigen kann. Für Hunde einer Rasse mit Einschränkungen gilt die Leinenpflicht in jedem Fall. Von der Leinenpflicht und von den Zutrittsverboten können während ihres Einsatzes Herdenschutz- und Hirtenhunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderungen und Jagdhunde ausgenommen sein.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof, Parks, Spielplätze, Schulareale",
+      "text": "Hunde dürfen die Areale der Primarschulen und der Kindergärten, die Spielplätze für Kinder, den Friedhof und die öffentlichen Gärten und Parks auch an der Leine nicht betreten. Das Municipio kann Hunden zudem jederzeit den Zutritt, auch an der Leine, auf öffentlichem Grund verbieten, wo eine entsprechende Beschilderung dies klar anzeigt. Der Zutritt zu verbotenen Bereichen wird mit einer Busse bestraft.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerkontrolle",
+      "text": "Für die Registrierung in AMICUS als Hundehaltende oder Hundehalter stellt die Einwohnerkontrolle ein Anmeldeformular bereit. Einwohnerkontrolle: Via Lucomagno 14, 6710 Biasca, Telefon 091 874 39 03, controllo.abitanti@biasca.ch. Der Tod des Hundes ist AMICUS innert 10 Tagen zu melden.",
+      "quellen": [
+        "ti_biasca_abitanti",
+        "ti_biasca_ordinanza"
+      ]
+    }
+  ]
+}

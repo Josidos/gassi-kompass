@@ -1,0 +1,63 @@
+{
+  "id": "lenzburg",
+  "kanton": "ag",
+  "bfs": 4201,
+  "uebersetzt_aus": "de",
+  "original": "1f5de44de563",
+  "name": "Lenzburg",
+  "ort": "Lenzburg",
+  "in_ort": "à Lenzburg",
+  "einleitung": "Lenzburg règle la détention des chiens dans le Polizeireglement (règlement de police), qui s'applique depuis le 1er avril 2026 dans les 25 communes du territoire d'intervention de la Regionalpolizei Lenzburg (police régionale). Pour l'annonce de votre chien, les Einwohnerdienste (services des habitants) de la ville sont compétents.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "rues, places, places de jeux, installations",
+      "text": "Sur les rues et places à forte circulation, sur les places de jeux publiques, dans les parcs ainsi que dans les installations sportives et scolaires et en des lieux comparables, vous tenez votre chien en laisse. Vous ne devez pas le laisser courir sans surveillance (Polizeireglement, § 17 al. 3).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Jardins familiaux",
+      "wert": "en laisse, ramasser les crottes",
+      "text": "Sur l'aire des jardins familiaux de la ville, vous tenez votre chien en laisse et vous ne devez pas le laisser courir sans surveillance. Vous veillez à ce qu'il ne souille pas les jardins familiaux, ramassez les crottes et les éliminez (Pflanzgartenreglement, règlement des jardins familiaux, § 16). État du règlement: 24 mai 2017.",
+      "quellen": [
+        "ag_lenzburg_pflanzgarten"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "garder propres le domaine public et le terrain d'autrui",
+      "text": "Vous veillez à ce que votre chien ne souille ni le domaine public ni le terrain privé d'autrui en dehors des places spécialement aménagées (Polizeireglement, § 17 al. 4).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 10 jours aux Einwohnerdienste",
+      "text": "Dès le troisième mois de vie, vous annoncez votre chien dans les 10 jours aux Einwohnerdienste et dans la banque de données sur les chiens AMICUS. Le service compétent est la division Stadtkanzlei & Einwohnerdienste, Rathausgasse 16, 5600 Lenzburg. Vous envoyez par courriel ou par la poste une copie du passeport pour animaux de compagnie, du passeport du chien ou du carnet de vaccination avec le numéro actuel de la puce, ou vous l'apportez. Si c'est votre premier chien, vous vous faites d'abord enregistrer aux Einwohnerdienste, aussi en ligne via le Smart Service Portal du canton. Vous recevez ensuite un AMICUS-ID personnel, avec lequel le cabinet vétérinaire relie votre chien. Vous annoncez aussi un changement de nom, de détenteur ou de domicile, une nouvelle adresse et la mort du chien. Pour un chien présentant un potentiel de danger accru, vous remettez aux Einwohnerdienste une copie de l'autorisation de détention.",
+      "quellen": [
+        "ag_lenzburg_hundesteuer",
+        "ag_lenzburg_ersthund"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien et par an",
+      "text": "L'impôt sur les chiens s'élève à CHF 120 par chien et par an, comme dans tout le canton. Vous recevez une facture si vous êtes enregistré comme détenteur ou détentrice dans la banque de données AMICUS à la date de référence. Si vous achetez votre chien après la date de référence, vous ne payez pas d'impôt jusqu'à la prochaine date de référence. Il n'est pas remboursé, même si votre chien meurt peu après la date de référence.",
+      "quellen": [
+        "ag_lenzburg_hundesteuer",
+        "ag_huv"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende d'ordre de CHF 100",
+      "text": "Si vous laissez votre chien courir sans surveillance ou ne respectez pas l'obligation de laisse aux endroits que nomme le Polizeireglement, la police peut percevoir sur-le-champ une amende d'ordre de CHF 100 (annexe I, G35). Le Gemeinderat (conseil communal) sanctionne les autres infractions au Polizeireglement, si aucune autre disposition pénale ne s'applique. Dans les cas légers, un avertissement écrit peut suffire (§ 23).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    }
+  ]
+}

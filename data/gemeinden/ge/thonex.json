@@ -3,11 +3,11 @@
   "kanton": "ge",
   "bfs": 6640,
   "uebersetzt_aus": "fr",
-  "original": "4364461eaeac",
+  "original": "4c60ad4dcff5",
   "name": "Thônex",
   "ort": "Thônex",
   "in_ort": "in Thônex",
-  "einleitung": "In Thônex holst du die Marke deines Hundes am Schalter der police municipale (Gemeindepolizei). Die Gemeinde zeigt Freilaufzonen im Bois de Belle-Idée und entlang der Seymaz an, dazu Hundeparks im parc Marcelly und im parc François-Auguste Châtrier.",
+  "einleitung": "In Thônex verpflichtet dich das règlement communal relatif aux espaces verts (Gemeindereglement über die Grünanlagen) vom 2. Februar 2021, geändert am 13. Juni 2023, deinen Hund auf den Wegen der Parks, Promenaden und anderen Grünanlagen, die voie verte eingeschlossen, an der Leine zu führen. Die Gemeinde zeigt Freilaufzonen im Bois de Belle-Idée und entlang der Seymaz an, dazu Hundeparks im parc Marcelly und im parc François-Auguste Châtrier.",
   "freilaufzonen": [
     {
       "name": "Bois de Belle-Idée",
@@ -41,12 +41,28 @@
       ]
     },
     {
+      "titel": "Leine",
+      "wert": "Wege der Grünanlagen, die voie verte eingeschlossen",
+      "text": "Das Gemeindereglement über die Grünanlagen gilt für Parks, Promenaden, öffentliche Gärten, Rasenflächen und andere Grünanlagen, die voie verte eingeschlossen. Dein Hund hat Zutritt zu deren Wegen und Pfaden, wenn er an der Leine geführt wird. Die Rasenflächen, Blumenbeete und Anpflanzungen der Grünanlagen sind ihm verboten, ebenso die Pausenplätze, Spielplätze und Planschbecken sowie deren unmittelbare Umgebung. Fassung des Reglements: 2023.",
+      "quellen": [
+        "ge_thonex_espaces"
+      ]
+    },
+    {
       "titel": "Anmeldung",
       "wert": "Marke bei der police municipale, vor dem 31. März",
-      "text": "Die Marken gibt es das ganze Jahr am Schalter der police municipale (Gemeindepolizei), avenue Tronchet, von Montag bis Freitag von 8 bis 12 Uhr. Du legst die Bestätigung der Registrierung des Hundes in AMICUS vor, die Bestätigung der Haftpflichtversicherung für Hundehaltende des laufenden Jahres und den Impfausweis mit einer gültigen Tollwutimpfung. Wenn du deinen Hund neu angeschafft hast, kannst du die Marke im Lauf des Jahres holen. Danach erneuerst du sie jedes Jahr vor dem 31. März.",
+      "text": "Die Marken gibt es das ganze Jahr am Schalter der police municipale (Gemeindepolizei), avenue Tronchet 13A, von Montag bis Freitag von 8 bis 12 Uhr. Du legst die Bestätigung der Registrierung des Hundes in AMICUS vor, die Bestätigung der Haftpflichtversicherung für Hundehaltende des laufenden Jahres und den Impfausweis mit einer gültigen Tollwutimpfung. Wenn du deinen Hund neu angeschafft hast, kannst du die Marke im Lauf des Jahres holen. Danach erneuerst du sie jedes Jahr vor dem 31. März.",
       "quellen": [
         "ge_thonex_chiens",
         "ge_thonex_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "von CHF 100 bis CHF 40'000",
+      "text": "Wenn du gegen das Gemeindereglement über die Grünanlagen verstösst, kann dir die police municipale eine Verwaltungsbusse von CHF 100 bis CHF 40'000 auferlegen, festgelegt nach der Schwere des Verstosses. Sie kann dir auch den Zutritt zu den Pausenplätzen und zu den Gemeindeparks verbieten. Dieses Verbot gilt sofort, auch bei einer Beschwerde. Du kannst innert 30 Tagen ab der Mitteilung schriftlich und mit Begründung beim Conseil administratif (Gemeinderat) Beschwerde erheben. Fassung des Reglements: 2023.",
+      "quellen": [
+        "ge_thonex_espaces"
       ]
     }
   ]

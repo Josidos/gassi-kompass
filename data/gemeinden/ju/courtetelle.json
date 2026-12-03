@@ -1,0 +1,48 @@
+{
+  "id": "courtetelle",
+  "kanton": "ju",
+  "bfs": 6710,
+  "uebersetzt_aus": "fr",
+  "original": "5cc45e18eb5b",
+  "name": "Courtételle",
+  "ort": "Courtételle",
+  "in_ort": "in Courtételle",
+  "hinweis_heute": "In Courtételle gilt die Leinenpflicht auf öffentlichen Strassen und an öffentlich zugänglichen Orten.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Die Gemeinde stellt den Hundehaltenden die Hundetaxe jedes Jahr in Rechnung. Sie beträgt zurzeit CHF 100 pro Hund. Die Tabelle der Gemeindetaxen nennt diesen Betrag für das Budget 2025 wie für das Budget 2026. Massgebend dafür, ob du die Taxe zahlen musst, ist die Situation am 1. Mai jedes Jahres. Die Rechnung wird im Mai verschickt.",
+      "quellen": [
+        "ju_courtetelle_chiens",
+        "ju_courtetelle_taxes",
+        "ju_courtetelle_factures"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen und öffentlich zugängliche Orte",
+      "text": "Du führst deinen Hund auf öffentlichen Strassen und an öffentlich zugänglichen Orten an der Leine, insbesondere in Restaurants und in öffentlichen Gärten. Du sorgst dafür, dass er die öffentliche Ruhe und Gesundheit in keiner Weise stört.",
+      "quellen": [
+        "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeverwaltung, mit dem Impfausweis",
+      "text": "Du meldest deinen Hund bei der Gemeindeverwaltung (administration communale), rue Emile Sanglard 5, an und legst seinen Impfausweis vor. Dein Hund muss ausserdem in der nationalen Datenbank AMICUS registriert sein. Du meldest auch jede Änderung: Ersatz, Verkauf, Verschwinden oder Tod des Hundes. Du kannst das über den gesicherten virtuellen Schalter des Kantons Jura tun.",
+      "quellen": [
+        "ju_courtetelle_chiens",
+        "ju_courtetelle_contact"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln, Canisettes im Dorf",
+      "text": "An mehreren Stellen im Dorf stehen Canisettes (Hundekotstationen). Du sammelst den Kot deines Hundes immer ein und wirfst ihn in die dafür vorgesehenen Abfalleimer.",
+      "quellen": [
+        "ju_courtetelle_chiens"
+      ]
+    }
+  ]
+}
