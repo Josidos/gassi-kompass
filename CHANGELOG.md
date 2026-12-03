@@ -2,6 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-03, Sitzung mit Joss (14:17 bis 15:00 Uhr, Fable): Abholdienst gebaut
+
+- Auf das Wort von Joss («Abholdienst»): `tools/abholen.py` und die Action `.github/workflows/abholen.yml`. Sie holt die Dokumente aus `backlog/abholliste.json` direkt von der amtlichen Adresse, zieht den Text heraus (Seiten ohne Textschicht mit Tesseract) und legt ihn auf den Zweig `abholung`. Kein Modell, kein Guthaben.
+- Regeln des Dienstes: nur Adressen auf .ch und .swiss, nur lesend, eigene Kennung, `robots.txt` gilt (auch Verbote für Abrufe durch Claude), nichts wird umgangen. Die Action läuft in zwei Schritten: Der erste liest fremde Dateien und darf nichts schreiben, der zweite schreibt den Zweig und führt nichts aus.
+- Neue Ausnahme in Qualitätsregel 2 (Entscheid von Joss): Ein Text aus dem Abholdienst, der höchstens 8 Tage alt ist, gilt als im Lauf abgerufen. Bei Scans prüft der Lauf Zahlen und Namen am Seitenbild.
+- Abholliste mit 49 Einträgen angelegt: die Dokumente, an denen die Runde vom Mittag scheiterte (JU, NE, VD, TI), und offene Punkte der Ausbauliste (unter anderem Wohlen, Pratteln, Grenchen, Kloten, Arosa, Landquart, Sachseln, Düdingen, Zug, Wil). Lokal geprüft mit einem Testserver: Seite mit Links, PDF mit Text, Scan, robots.txt, tote Adresse.
+- Handbuch: Abschnitt «Abholdienst», Aufbau, Schritt 3 des Laufs, Hinweise zur Recherche. `BACKLOG.md`: Gemeinden mit bereitliegenden Dokumenten zuerst. `handbuch/freigaben.md`: die Entscheide von 13:53 Uhr (andere Werkzeuge) und 14:17 Uhr (Abholdienst).
+
 ## 2026-12-03, Sitzung mit Joss (13:23 bis 14:10 Uhr, Opus): Lieferung Teil A, Recherche JU und TI, 13 neue Gemeinden, 8 ergänzt
 
 - Joss hat ein Paket «Teil A» geliefert (34 amtliche PDF zu 14 Gemeinden, mit Liste, Metadaten und Abschrift), dazu eine fremde Recherche zu JU, Berner Jura und TI und das Ergebnis von claude-omni. Text lokal mit `pdftotext` gelesen, acht Scans mit Tesseract erkannt, Beträge, Daten und Orte am Seitenbild geprüft. Die Herkunft haben die Unteragenten über die amtlichen Seiten bestätigt, die die Dokumente verlinken, wo das Abrufwerkzeug sie freigab. 20 Unteragenten auf Opus (je eine Gemeinde oder ein Paar), Übersetzungen vom `uebersetzer`.
@@ -115,17 +123,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
   - Abnahme der Übersetzungen: Namen wie im Original, Elision im Französischen bei Richterswil, ein Satz bei Le Grand-Saconnex.
 - Zurückgestellt: Prilly (VD), prilly.ch ist für das Abrufwerkzeug nicht erreichbar. Cortaillod (NE), abgebrochen, weil das Kontingent der Websuchen aufgebraucht war.
 - Grenze dieser Sitzung: Ein Durchgang erlaubt 200 Websuchen, geteilt von allen Unteragenten. Bei 20 gleichzeitigen Unteragenten war das Kontingent nach rund einer Viertelstunde aufgebraucht.
-
-## 2026-11-29, Sitzung mit Joss (00:45 bis 01:15 Uhr, Opus): Gemeinden aus Recherchen anderer KI, erste Runde
-
-- Joss hat Recherchen anderer KI geliefert (Frage: Gemeinden, deren Hunderegeln vom Kanton abweichen). Eingetragen als Hinweise in `backlog/gemeinden.md`, Abschnitt «Kandidaten aus externer Recherche», nie als Quelle. Jede Angabe auf einer Seite stammt aus einer Quelle, die in dieser Sitzung abgerufen wurde.
-- Neu, über Unteragenten auf Opus (je eine Gemeinde), abgenommen, Übersetzungen vom `uebersetzer`:
-  - Rapperswil-Jona (SG): Polizeireglement auf rapperswil-jona.tlex.ch selbst im Browser gelesen, Änderung in Kraft seit 1. April 2026, Art. 11 (Leine in Wohnquartieren, Altstadt mit Seequai, an genannten Wegen, im Wald vom 1. April bis 31. Juli; Verbote in Friedhöfen, Kirchen, Lebensmittelgeschäften und Badeanstalten), Reglement über die Schulanlagen (2010), Seite «Hundetaxe» (CHF 140, Anmeldung beim Einwohneramt).
-  - Thal (SG): Hundereglement 2019 (Leine im Wald vom 1. Mai bis 15. Juli, an Seeufern, im Landschaftspark Wartegg; Verbote in drei Badeanstalten), Polizeireglement Stand 2023 (Leine, Kot, Lärm), Steuer CHF 120 inklusive Kantonsanteil (in der Abnahme selbst nachgeprüft).
-  - Zofingen und Oftringen (AG): gemeinsames Polizeireglement der Regionalpolizei Zofingen mit Bussenkatalog (Stand 1. Januar 2020), eine gemeinsame Quelle `ag_zofingen_polr`. Zofingen dazu das Friedhofreglement 2018 (Hundeverbot auf den städtischen Friedhöfen; beide Stellen stehen nebeneinander), Oftringen die Hundetaxe CHF 120.
-  - Unterägeri (ZG): Hundereglement 2024, Hundeflyer (Stand März 2024) und Seite «Hunde»: Steuer CHF 150 mit Ermässigungen (in der Abnahme nachgeprüft: volle IV-Rente, Ersatzhund, Rückerstattung), Leine, Verbote, Kulturland vom 16. März bis 31. Oktober.
-  - Le Landeron (NE), französisches Original: Steuer CHF 120, Anmeldung, Leine und Verbote nach Art. 136 des Règlement de police 2024, belegt mit zwei Mitteilungen der Gemeinde.
-  - Abnahme der Übersetzungen: Namen wie im Original, «auf und bei» bei Rapperswil-Jona, Elision bei Thal, «genehmigt» statt «sanktioniert» bei Le Landeron.
-- Zurückgestellt: Lenzburg (AG), belegt nur Steuer, Anmeldung und Pflanzgärten; die Leinenorte und Bussen des Polizeireglements 2026 fehlen, das PDF lieferte zweimal einen Fehler. Vevey, Montreux, La Tour-de-Peilz (VD): Die geltende Fassung des Reglements der Sécurité Riviera (Änderung vom 10. April 2025) ist gefunden, aber für das Abrufwerkzeug nicht freigegeben. Hinweise in `backlog/gemeinden.md`.
-- In Arbeit, eigene Einträge folgen: 19 weitere Gemeinden in VD, GE, ZH und NE.
 

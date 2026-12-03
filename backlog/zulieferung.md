@@ -4,6 +4,8 @@ Gehört zu `BACKLOG.md`, Abschnitt 3. Seit dem 3. Dezember 2026 lässt Joss Doku
 
 **Regel für den Lauf:** Gemeinden und Dokumente aus einem offenen Teil C oder D nimmt der Lauf nicht vor. Das Abrufwerkzeug kommt an diese Dokumente nicht heran, ein Versuch kostet nur Guthaben. Eine Lieferung wertet Claude in einer Sitzung aus und hakt den Teil danach hier ab.
 
+**Zuerst der Abholdienst** (seit 3. Dezember 2026, siehe «Abholdienst» im Handbuch): Dokumente, deren Adresse oder verlinkende Seite bekannt ist, kommen in `backlog/abholliste.json` und werden von einer GitHub Action geholt. An andere Werkzeuge oder auf die Klickliste für Joss geht nur, was der Abholdienst nicht bekommt (Stand «ROBOTS», «ABGEWIESEN», «KEIN LINK») oder dessen Adresse niemand kennt.
+
 ## Bestellt am 3. Dezember 2026
 
 - [ ] Teil C (Manus): PDF für JU (Courrendlin, Saignelégier, Courgenay, Le Noirmont, Courtételle, Alle), NE (La Grande Béroche, Boudry), BE (Tramelan), VD (Vevey, La Tour-de-Peilz, Prilly), VS (Sierre), FR (Marly) und TI (Ascona, Gambarogno, Collina d'Oro, Mendrisio, Minusio, Bellinzona, Chiasso; zweite Priorität Capriasca, Losone, Riva San Vitale, Gordola, Blenio, Caslano).

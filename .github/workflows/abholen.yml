@@ -1,0 +1,94 @@
+# Abholdienst: holt die Dokumente aus backlog/abholliste.json von ihrer amtlichen Adresse, siehe tools/abholen.py.
+# Läuft, wenn sich die Abholliste auf main ändert, dazu jeden Dienstag um 03:07 UTC und auf Befehl:
+#   gh api -X POST repos/Josidos/gassi-kompass/actions/workflows/abholen.yml/dispatches -f ref=main
+# Der Stand liegt auf dem Zweig `abholung`: abholung.json, texte/<Schlüssel>.txt und pdf/<Schlüssel>.pdf (nur Scans).
+# Der Zweig hat immer genau einen Commit. Den Zweig `main` fasst die Action nie an.
+# Der Lauf liest mit: python3 tools/abholen.py --stand und python3 tools/abholen.py --text <Schlüssel>
+# Zwei Schritte: «holen» liest fremde Dateien und darf nichts schreiben. «ablegen» schreibt den Zweig und führt
+# nichts aus, was geholt wurde.
+# Die Action wird nie rot.
+name: Dokumente abholen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - backlog/abholliste.json
+  schedule:
+    - cron: '7 3 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: abholen
+  cancel-in-progress: false
+
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: Werkzeuge für PDF und Texterkennung
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-deu tesseract-ocr-fra tesseract-ocr-ita
+      - name: Stand vom Zweig abholung holen
+        continue-on-error: true
+        run: |
+          mkdir -p stand
+          if git fetch -q --depth 1 origin abholung; then
+            git archive FETCH_HEAD | tar -x -C stand
+          fi
+      - name: Dokumente abholen
+        continue-on-error: true
+        run: python3 tools/abholen.py --holen stand aus
+      - name: Ergebnis übergeben
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: abholung
+          path: aus
+          retention-days: 3
+          if-no-files-found: error
+
+  ablegen:
+    needs: holen
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ergebnis übernehmen
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: abholung
+          path: ${{ runner.temp }}/aus
+      - name: Prüfen und auf den Zweig abholung legen
+        continue-on-error: true
+        run: |
+          aus="$RUNNER_TEMP/aus"
+          if [ ! -s "$aus/abholung.json" ]; then
+            echo "Kein Ergebnis, der Zweig bleibt, wie er ist."
+            exit 0
+          fi
+          python3 -c "import json, sys; json.load(open(sys.argv[1], encoding='utf-8'))" "$aus/abholung.json"
+          fremd=$(cd "$aus" && { find . -mindepth 1 ! -type d ! -path ./abholung.json ! -regex '\./texte/[a-z0-9_]+\.txt' ! -regex '\./pdf/[a-z0-9_]+\.pdf'; find . -type l; })
+          if [ -n "$fremd" ]; then
+            echo "Unerwartete Dateien, der Zweig bleibt, wie er ist:"
+            echo "$fremd"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan abholung-neu
+          git rm -rqf .
+          cp -r "$aus/." .
+          git add -A
+          git commit -qm "Abholdienst: Stand vom $(date -u +%F)"
+          git push -qf origin HEAD:abholung
