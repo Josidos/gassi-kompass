@@ -1,0 +1,72 @@
+{
+  "id": "pratteln",
+  "kanton": "bl",
+  "bfs": 2831,
+  "uebersetzt_aus": "de",
+  "original": "117561b04116",
+  "name": "Pratteln",
+  "ort": "Pratteln",
+  "in_ort": "à Pratteln",
+  "hinweis_heute": "À Pratteln, la laisse est obligatoire toute l'année sur les routes à fort trafic, sur les trottoirs très fréquentés, sur les places et dans les aires scolaires.",
+  "einleitung": "Pratteln règle la détention de chiens dans le Reglement über die Hundehaltung (règlement sur la détention de chiens). La redevance annuelle figure dans la Gebührenverordnung (ordonnance sur les émoluments), les amendes d'ordre dans le Polizeireglement (règlement de police).",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "routes à fort trafic, trottoirs, places, aires scolaires",
+      "text": "Vous tenez votre chien en laisse sur les routes à fort trafic, sur les trottoirs et places très fréquentés, lors de manifestations festives et publiques, dans les bâtiments publics et dans les aires scolaires. Vous ne devez pas le laisser courir librement sans surveillance. Le Gemeinderat (conseil communal) peut ordonner une obligation générale de laisse dans certains secteurs au moyen de panneaux (Hundereglement, § 5 et 6).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux, installations sportives et espaces verts, piscines, cimetières",
+      "text": "Les chiens ne sont pas admis dans les places de jeux, les installations sportives et les espaces verts, sur la piste finlandaise et le Vitaparcours, dans les piscines, dans les cimetières et dans les réserves naturelles. L'interdiction s'applique même sans panneau. Font exception les chiens guides d'aveugles et les chiens d'invalides en service (Hundereglement, § 7).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien et par an",
+      "text": "Pour chaque chien de plus de 4 mois, vous payez CHF 120 par an. À partir du 1er juillet, vous ne payez plus que la moitié pour l'année en cours. Si vous cédez le chien au premier semestre, si vous déménagez ou si le chien meurt, la moitié vous est remboursée. Si vous avez déjà payé pour l'année en cours dans une autre commune, Pratteln ne perçoit la redevance qu'ensuite. Pour un jeune chien avec un cours de jeu pour chiots et un cours d'éducation attestés, vous payez la moitié la première année.",
+      "quellen": [
+        "bl_pratteln_gebv",
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "en personne, dans les 14 jours",
+      "text": "Vous annoncez votre chien en personne et apportez les documents nécessaires, en particulier la preuve d'assurance. Vous annoncez les jeunes chiens dès qu'ils ont 4 mois, les chiens plus âgés dans les 14 jours suivant l'acquisition ou l'arrivée. Si vous déménagez, si le chien meurt ou si vous le cédez, vous annoncez sa sortie dans les 14 jours. Pour les chiens potentiellement dangereux, vous présentez en plus l'autorisation de détention cantonale (Hundereglement, § 10).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "éliminer, amende d'ordre CHF 200",
+      "text": "Vous éliminez les crottes de votre chien sur les surfaces publiques et sur les terrains privés d'autrui. Vous jetez les sachets de crottes dans un Robidog ou dans une autre poubelle publique, pas au bord des routes, sur des terrains ni en forêt (Hundereglement, § 8).",
+      "quellen": [
+        "bl_pratteln_hundereglement",
+        "bl_pratteln_polr"
+      ]
+    },
+    {
+      "titel": "Chien égaré",
+      "wert": "annoncer dans les deux jours",
+      "text": "Vous annoncez un chien échappé ou recueilli dans les deux jours à la Gemeindepolizei (police communale) et au service cantonal d'annonce des animaux trouvés. Les frais sont à la charge de la détentrice ou du détenteur du chien (Hundereglement, § 13).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amendes d'ordre de CHF 100 à CHF 200",
+      "text": "Le catalogue des amendes d'ordre du Polizeireglement indique : obligation de laisse non respectée CHF 100, laisse ordonnée non respectée CHF 200, interdiction d'accès pour les chiens violée CHF 100, crottes de chien non éliminées CHF 200, chien laissé courir librement sans surveillance CHF 100.",
+      "quellen": [
+        "bl_pratteln_polr"
+      ]
+    }
+  ]
+}

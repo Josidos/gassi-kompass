@@ -1,0 +1,55 @@
+{
+  "id": "wohlen",
+  "kanton": "ag",
+  "bfs": 4082,
+  "uebersetzt_aus": "de",
+  "original": "9e3fc6b3565b",
+  "name": "Wohlen",
+  "ort": "Wohlen",
+  "in_ort": "à Wohlen",
+  "hinweis_heute": "Le Polizeireglement (règlement de police) de Wohlen exige la laisse en forêt sans limite dans le temps, ainsi que sur les routes et places à fort trafic et sur les chemins le long de la Bünz.",
+  "einleitung": "Wohlen règle la détention de chiens dans le Polizeireglement (règlement de police) de la commune, en vigueur depuis le 1er janvier 2016. Pour l'obligation de laisse le long de la Bünz, le Gemeinderat (conseil communal) a rendu une décision spécifique. Le contrôle des chiens est assuré par la Regionalpolizei Wohlen (police régionale).",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "routes et places à fort trafic, forêt, chemins le long de la Bünz",
+      "text": "Vous ne devez pas laisser courir votre chien sans surveillance. Sur les routes et places à fort trafic et en forêt, vous le tenez en laisse. Les exceptions de la législation sur la chasse sont réservées (Polizeireglement, § 25 al. 3). Sur les chemins des deux côtés de la Bünz, la laisse est obligatoire. Les Gemeinderäte (conseils communaux) de Wohlen et de Waltenschwil l'ont ordonnée le 29 avril 2024 ; après le rejet d'un recours, elle est entrée en force (communication de la commune du 18 juin 2025). Dans des cas particuliers, le Gemeinderat peut ordonner la muselière ou la laisse pour un chien.",
+      "quellen": [
+        "ag_wohlen_polr",
+        "ag_wohlen_buenz_mm"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès de la Regionalpolizei, dès 3 mois",
+      "text": "Vous annoncez votre chien à la Regionalpolizei Wohlen (police régionale) dès qu'il a 3 mois. Si votre chien s'échappe, vous l'annoncez immédiatement par téléphone à la Regionalpolizei.",
+      "quellen": [
+        "ag_wohlen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien et par an, échéance en mai",
+      "text": "L'impôt sur les chiens est de CHF 120 par an. Il arrive à échéance chaque année en mai.",
+      "quellen": [
+        "ag_wohlen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser, amende d'ordre CHF 100",
+      "text": "Sur le domaine public, vous ramassez les crottes de votre chien et vous les éliminez de manière appropriée (Polizeireglement, § 26). La liste des amendes d'ordre du Polizeireglement indique CHF 100 pour cela.",
+      "quellen": [
+        "ag_wohlen_polr"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende d'ordre CHF 100",
+      "text": "La liste des amendes d'ordre du Polizeireglement indique CHF 100 pour la violation de l'obligation de laisse et de conduite selon le Hundegesetz (loi sur les chiens) cantonal, et CHF 100 pour des crottes de chien laissées sur place. La détention d'animaux insuffisante, les nuisances, les morsures de chien et les chiens non tenus en laisse en forêt sont dénoncés au Gemeinderat (conseil communal) ou au ministère public.",
+      "quellen": [
+        "ag_wohlen_polr"
+      ]
+    }
+  ]
+}

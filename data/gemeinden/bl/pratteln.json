@@ -1,0 +1,71 @@
+{
+  "id": "pratteln",
+  "kanton": "bl",
+  "bfs": 2831,
+  "name": "Pratteln",
+  "ort": "Pratteln",
+  "in_ort": "in Pratteln",
+  "geprueft": "2026-12-05",
+  "hinweis_heute": "In Pratteln gilt das ganze Jahr Leinenpflicht auf verkehrsreichen Strassen, stark frequentierten Gehwegen und Plätzen und auf Schularealen.",
+  "einleitung": "Pratteln regelt die Hundehaltung im Reglement über die Hundehaltung. Die jährliche Abgabe steht in der Gebührenverordnung, die Ordnungsbussen im Polizeireglement.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen, Gehwege, Plätze, Schulareale",
+      "text": "An der Leine führst du deinen Hund auf verkehrsreichen Strassen, auf stark frequentierten Gehwegen und Plätzen, bei Festanlässen und öffentlichen Veranstaltungen, in öffentlichen Gebäuden und auf Schularealen. Unbeaufsichtigt frei laufen lassen darfst du ihn nicht. Der Gemeinderat kann in bestimmten Gebieten mit Schildern eine generelle Leinenpflicht anordnen (Hundereglement, § 5 und 6).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spiel-, Sport- und Grünanlagen, Schwimmbäder, Friedhöfe",
+      "text": "Hunde sind nicht zugelassen in Spiel-, Sport- und Grünanlagen, auf der Finnenbahn und dem Vitaparcours, in Schwimmbädern, auf Friedhöfen und in Naturschutzgebieten. Das Verbot gilt auch ohne Schild. Ausgenommen sind Blindenführhunde und Invalidenhunde im Einsatz (Hundereglement, § 7).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Für jeden Hund, der älter als 4 Monate ist, zahlst du CHF 120 pro Jahr. Ab 1. Juli zahlst du für das laufende Jahr nur noch die Hälfte. Gibst du den Hund im ersten Halbjahr ab, ziehst du weg oder stirbt er, bekommst du die Hälfte zurück. Hast du in einer anderen Gemeinde schon für das laufende Jahr bezahlt, erhebt Pratteln die Abgabe erst danach. Für einen Junghund mit nachgewiesenem Welpenspielkurs und Erziehungskurs zahlst du im ersten Jahr die Hälfte.",
+      "quellen": [
+        "bl_pratteln_gebv",
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "persönlich, innert 14 Tagen",
+      "text": "Du meldest deinen Hund persönlich an und bringst die nötigen Unterlagen mit, insbesondere den Versicherungsnachweis. Junghunde meldest du an, sobald sie 4 Monate alt sind, ältere Hunde innert 14 Tagen nach der Anschaffung oder dem Zuzug. Ziehst du weg, stirbt der Hund oder gibst du ihn ab, meldest du ihn innert 14 Tagen ab. Für potenziell gefährliche Hunde zeigst du zusätzlich die kantonale Haltebewilligung vor (Hundereglement, § 10).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "beseitigen, Ordnungsbusse CHF 200",
+      "text": "Den Kot deines Hundes beseitigst du auf öffentlichem und auf fremdem privatem Areal. Säckchen mit Kot wirfst du in einen Robidog oder einen anderen öffentlichen Abfalleimer, nicht an Strassen, auf Grundstücke oder in den Wald (Hundereglement, § 8).",
+      "quellen": [
+        "bl_pratteln_hundereglement",
+        "bl_pratteln_polr"
+      ]
+    },
+    {
+      "titel": "Entlaufener Hund",
+      "wert": "innert zwei Tagen melden",
+      "text": "Einen entlaufenen oder zugelaufenen Hund meldest du innert zwei Tagen der Gemeindepolizei und der kantonalen Meldestelle für Findeltiere. Die Kosten trägt die Hundehalterin oder der Hundehalter (Hundereglement, § 13).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbussen CHF 100 bis CHF 200",
+      "text": "Der Ordnungsbussenkatalog des Polizeireglements nennt: Leinenpflicht nicht eingehalten CHF 100, verfügter Leinenzwang missachtet CHF 200, Zutrittsverbot für Hunde verletzt CHF 100, Hundekot nicht beseitigt CHF 200, Hund unbeaufsichtigt frei umherlaufen lassen CHF 100.",
+      "quellen": [
+        "bl_pratteln_polr"
+      ]
+    }
+  ]
+}

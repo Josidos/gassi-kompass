@@ -1,0 +1,54 @@
+{
+  "id": "wohlen",
+  "kanton": "ag",
+  "bfs": 4082,
+  "name": "Wohlen",
+  "ort": "Wohlen",
+  "in_ort": "in Wohlen",
+  "geprueft": "2026-12-05",
+  "hinweis_heute": "Das Polizeireglement von Wohlen verlangt die Leine im Wald ohne zeitliche Beschränkung, dazu auf verkehrsreichen Strassen und Plätzen und auf den Wegen entlang der Bünz.",
+  "einleitung": "Wohlen regelt die Hundehaltung im Polizeireglement der Gemeinde, gültig seit 1. Januar 2016. Für die Leinenpflicht an der Bünz hat der Gemeinderat eine eigene Verfügung erlassen. Die Hundekontrolle führt die Regionalpolizei Wohlen.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen und Plätze, Wald, Wege an der Bünz",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. Auf verkehrsreichen Strassen und Plätzen und im Wald führst du ihn an der Leine. Die Ausnahmen der Jagdgesetzgebung bleiben vorbehalten (Polizeireglement, § 25 Abs. 3). Auf den Wegen beidseitig entlang der Bünz gilt Leinenpflicht. Die Gemeinderäte von Wohlen und Waltenschwil haben sie am 29. April 2024 verfügt, nach der Abweisung einer Beschwerde ist sie rechtskräftig (Mitteilung der Gemeinde vom 18. Juni 2025). Der Gemeinderat kann in speziellen Fällen für einen Hund Maulkorb oder Leine anordnen.",
+      "quellen": [
+        "ag_wohlen_polr",
+        "ag_wohlen_buenz_mm"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Regionalpolizei, ab 3 Monaten",
+      "text": "Deinen Hund meldest du bei der Regionalpolizei Wohlen an, sobald er 3 Monate alt ist. Einen entlaufenen Hund meldest du der Regionalpolizei sofort telefonisch.",
+      "quellen": [
+        "ag_wohlen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund und Jahr, fällig im Mai",
+      "text": "Die Hundetaxe beträgt CHF 120 pro Jahr. Sie wird jedes Jahr im Mai fällig.",
+      "quellen": [
+        "ag_wohlen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln, Ordnungsbusse CHF 100",
+      "text": "Auf öffentlichem Grund sammelst du den Kot deines Hundes ein und entsorgst ihn zweckmässig (Polizeireglement, § 26). Die Ordnungsbussenliste des Polizeireglements nennt dafür CHF 100.",
+      "quellen": [
+        "ag_wohlen_polr"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbusse CHF 100",
+      "text": "Die Ordnungsbussenliste des Polizeireglements nennt für die Verletzung der Leinen- und Führpflicht nach dem kantonalen Hundegesetz CHF 100 und für liegen gelassenen Hundekot CHF 100. Ungenügende Tierhaltung, Belästigungen, Hundebisse und unangeleinte Hunde im Wald werden beim Gemeinderat oder bei der Staatsanwaltschaft angezeigt.",
+      "quellen": [
+        "ag_wohlen_polr"
+      ]
+    }
+  ]
+}

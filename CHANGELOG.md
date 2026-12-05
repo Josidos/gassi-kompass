@@ -2,6 +2,20 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-05, automatischer Lauf (Opus)
+
+- Takt: Samstag, Arbeitstag. Kein Punkt in Abschnitt 5 fällig, kein Themenfeld mit offenen Kantonen (9.4: nur zurückgestellte), keine Übersetzung fehlte. Darum Gemeinden aus dem Abholdienst.
+- Link-Prüfung vom 4. Dezember 2026 ausgewertet: 780 Quellen, 742 in Ordnung, 4 TOT, 34 UNKLAR. TOT: `ag_aarau_merkblatt`, `ag_aarau_anmeldung`, `ar_vet_tierbetreuung`, `vd_montreux_demarches`. Kein Ersatz in diesem Lauf: aarau.ch gibt WebFetch nicht frei (neueres Merkblatt unter asset 13067 gefunden), die neue Adresse des Veterinäramts AR (Website neu geordnet unter `tierschutz-und-tiere-halten/`) hielt die Freigabe an, für Montreux findet die Suche nur die alte Adresse, WebFetch liefert das PDF noch aus. Alle drei Dokumente in die Abholliste eingetragen, Einträge unter «Tote Links». Angaben unverändert, `geprueft` nicht angefasst.
+- Änderungswächter (Stand 30. November 2026): 13 Dateien fällig, keine nachgeprüft, weil die vier Plätze für Nachprüfungen an die toten Links gingen.
+- Neu (4 Gemeinden, Texte vom Abholdienst, Abruf 3. Dezember 2026):
+  - Pratteln (BL): Hundereglement 4.1.3 (Stand 28. Juni 2021): Leinenorte, Zutrittsverbote, Anmeldung innert 14 Tagen, entlaufene Hunde. Gebührenverordnung (Stand 1. Januar 2027): CHF 120, seit 2015 unverändert. Polizeireglement (Stand 1. Juli 2026): Ordnungsbussen CHF 100 bis CHF 200. Weggelassen: § 21 Hundereglement (Fussnote zur Aufhebung durch das VOR unklar) und der Sachkundenachweis bei der Anmeldung.
+  - Wohlen (AG): Polizeireglement gültig ab 1. Januar 2016 (auf `wohlen.ch/reglemente/384` verlinkt, heute selbst abgerufen): Leine auf verkehrsreichen Strassen und Plätzen und im Wald ohne zeitliche Beschränkung, Kot, Ordnungsbussen CHF 100. Mitteilung vom 18. Juni 2025: Leinenpflicht an der Bünz rechtskräftig. Seite «Hundekontrolle» (heute abgerufen): Anmeldung bei der Regionalpolizei ab 3 Monaten, CHF 120 fällig im Mai.
+  - Bellinzona (TI): Ordinanza municipale sulla custodia dei cani, in Kraft seit 1. Januar 2018: Taxe CHF 70 inkl. CHF 25 Kanton, Leine, aree di svago, Kot, Bussen.
+  - Capriasca (TI): Ordinanza concernente i cani vom 9. Februar 2026: Taxe CHF 120, Leine, aree di svago, Kot, Bussen über die Polizia Torre di Redde.
+- Übersetzungen: 8 Dateien vom `uebersetzer`, abgenommen.
+- Abholliste: die sieben verwendeten Einträge gestrichen, drei neue (siehe oben).
+- Nicht nachgeprüft: alles, was `--faellig` nennt (Genf, Ebikon, Arbon, Volketswil, SZ, VS beide Fassungen, Aarau, Ostermundigen, Steffisburg, GL, TG, Allschwil).
+
 ## 2026-12-03, Sitzung mit Joss (14:17 bis 15:00 Uhr, Fable): Abholdienst gebaut
 
 - Auf das Wort von Joss («Abholdienst»): `tools/abholen.py` und die Action `.github/workflows/abholen.yml`. Sie holt die Dokumente aus `backlog/abholliste.json` direkt von der amtlichen Adresse, zieht den Text heraus (Seiten ohne Textschicht mit Tesseract) und legt ihn auf den Zweig `abholung`. Kein Modell, kein Guthaben.
@@ -108,21 +122,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
   - Boudry (NE), französisches Original: Taxe CHF 100, Anmeldung bei der Verwaltung, Leine für bissige Hunde und läufige Hündinnen, Verbot auf dem Friedhof und auf Landwirtschafts- und Rebparzellen, Bussen bis CHF 10 000 (Règlement de police 1987, Hundekapitel geändert 1998 und 2002).
   - Le Locle (NE), französisches Original: Taxe CHF 120 einschliesslich Anteil des Staates (Arrêté 2021), Leine auf der voie publique, in Promenaden und Parks, Bussen bis CHF 10 000 nach dem Règlement de police et des taxis vom 30. Mai 2024, wiedergegeben im Rapport de gestion 2024 (das PDF des Reglements sperrt die Gemeinde für das Abrufwerkzeug). In der Abnahme gestrichen: die Leine im Wald, die schon beim Kanton steht.
 - Zurückgestellt: La Grande Béroche (NE), Steuer der Gemeindeseite (CHF 90) und Erlass (laut Recherche CHF 120) nicht abgeglichen, die Arrêtés zum Zugang der Hunde nicht lesbar. Val-de-Travers (NE), die Leine stützte sich nur auf eine Interpellation im Protokoll des Conseil général.
-
-## 2026-11-29, Sitzung mit Joss (01:00 bis 01:20 Uhr, Opus): Gemeinden aus Recherchen anderer KI, zweite Runde
-
-- Neu, über Unteragenten auf Opus (je eine Gemeinde nach einem gemeinsamen Auftrag), abgenommen, Übersetzungen vom `uebersetzer`:
-  - Chêne-Bougeries (GE), französisches Original: Reglement der Parks (2013, geändert bis 2023): Leine auf den Wegen der Parks, Verbote (Rasen, Beete, Pausen- und Spielplätze, Brunnen, Teiche), Busse CHF 200 und Zutrittsverbot von 1 bis 6 Monaten; Marke zwischen Januar und März im Gemeindehaus. Ohne Steuer, weil die Tabelle des Kantons für die Gemeinde keinen Wert hat.
-  - Thônex (GE), französisches Original: vier Freilaufzonen und Hundeparks, Marke bei der Gemeindepolizei, centimes additionnels 2021 bis 2025. Ohne Reglement LC 40 331 (PDF nicht abrufbar).
-  - Versoix (GE), französisches Original: sechs Orte auch an der Leine verboten, vier Freilaufzonen, Marke im Gemeindehaus, centimes additionnels.
-  - Veyrier (GE), französisches Original: Leine jederzeit auf öffentlichen Strassen und Wegen (laut Gemeinde), Reglement der öffentlichen Räume (2022, geändert 2023) mit Verboten und Verwaltungsbussen ohne Betrag, Marke gratis.
-  - Bernex (GE), französisches Original: drei Freilaufzonen, Leine und Verbote laut Faltblatt der Gemeinde, Marke im Gemeindehaus, centimes additionnels. In der Abnahme gestrichen: die Gebühr von CHF 5 für die Marke 2026 (nur für ein Jahr belegt) und ein Satz zu Feldwegen ohne Leine, der über den Wortlaut des Faltblatts hinausging.
-  - Le Grand-Saconnex (GE), französisches Original: Reglement der Parks (2013, geändert 2017): Leine in den Parks ausser in den Hundeparks, fünf verbotene Parks und Zonen, Sportplätze des Centre sportif du Blanché, drei Hundeparks, centimes additionnels, Stelle für die Marke.
-  - Wallisellen (ZH): Hundeabgabe CHF 180 (Gebührentarifreglement in Kraft seit 1. Januar 2025), Anmeldung bei den Bevölkerungsdiensten, Gebühr CHF 30 bei Aufforderung, Hundeverbot auf dem Friedhof (Verordnung 2001), Polizeiverordnung 2023 (Tierhaltung, Bewilligung für Tierheime und gewerbsmässige Tierbetreuung). Weggelassen: Leinenzwang im Naturschutzgebiet Hinderem Grindel, weil die Verordnung von 2003 durch eine von 2018 ersetzt ist, die nicht abrufbar war.
-  - Richterswil (ZH): Hundesteuer CHF 130, Anmeldung beim Einwohnerwesen, Hundeverbot auf der Insel Schönenwirt und, laut Seite der Gemeinde, von April bis Ende Oktober auf der Freizeitanlage Horn. In der Abnahme so formuliert: Die Polizeiverordnung vom 19. Juni 2024 war nicht abrufbar, eine Fassung von 2010 nannte Mai bis September.
-  - Meilen (ZH): Hundesteuer CHF 160 inklusive Kantonsbeitrag, Anmeldung bei der Sicherheitsabteilung (Gebühr CHF 20, verspätet CHF 40), Tierverbot in den Strandbädern Badi Dorf und Badi Feldmeilen, Robidog-Säcke beim Werkhof. Weggelassen: die Meldefrist, weil die Gemeinde 14 Tage nennt und der Kanton 10.
-  - Pully (VD), französisches Original: Règlement général de police intercommunal der Association Sécurité Est Lausannois (2013): Leine in Fussgängerstrassen und auf Plätzen, sonst nur für nicht genügend erzogene Hunde; Kot. Steuer CHF 100 der Gemeinde plus CHF 100 des Kantons, für 2026 bestätigt. Anmeldung innert 15 Tagen beim Office de la population.
-  - Abnahme der Übersetzungen: Namen wie im Original, Elision im Französischen bei Richterswil, ein Satz bei Le Grand-Saconnex.
-- Zurückgestellt: Prilly (VD), prilly.ch ist für das Abrufwerkzeug nicht erreichbar. Cortaillod (NE), abgebrochen, weil das Kontingent der Websuchen aufgebraucht war.
-- Grenze dieser Sitzung: Ein Durchgang erlaubt 200 Websuchen, geteilt von allen Unteragenten. Bei 20 gleichzeitigen Unteragenten war das Kontingent nach rund einer Viertelstunde aufgebraucht.
 

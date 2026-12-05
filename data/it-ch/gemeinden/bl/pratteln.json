@@ -1,0 +1,72 @@
+{
+  "id": "pratteln",
+  "kanton": "bl",
+  "bfs": 2831,
+  "uebersetzt_aus": "de",
+  "original": "117561b04116",
+  "name": "Pratteln",
+  "ort": "Pratteln",
+  "in_ort": "a Pratteln",
+  "hinweis_heute": "A Pratteln vale tutto l'anno l'obbligo di guinzaglio sulle strade molto trafficate, sui marciapiedi molto frequentati, sulle piazze e nelle aree scolastiche.",
+  "einleitung": "Pratteln disciplina la custodia dei cani nel Reglement über die Hundehaltung (regolamento sulla custodia dei cani). La tassa annuale figura nella Gebührenverordnung (ordinanza sulle tasse), le multe disciplinari nel Polizeireglement (regolamento di polizia).",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade molto trafficate, marciapiedi, piazze, aree scolastiche",
+      "text": "Tieni il tuo cane al guinzaglio sulle strade molto trafficate, sui marciapiedi e sulle piazze molto frequentati, durante feste e manifestazioni pubbliche, negli edifici pubblici e nelle aree scolastiche. Non devi lasciarlo correre libero senza sorveglianza. Il Gemeinderat (consiglio comunale) può ordinare con cartelli un obbligo generale di guinzaglio in determinate zone (Hundereglement, § 5 e 6).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "parchi giochi, impianti sportivi e aree verdi, piscine, cimiteri",
+      "text": "I cani non sono ammessi nei parchi giochi, negli impianti sportivi e nelle aree verdi, sulla pista finlandese e sul Vitaparcours, nelle piscine, nei cimiteri e nelle riserve naturali. Il divieto vale anche senza cartello. Sono esclusi i cani guida per ciechi e i cani per invalidi in servizio (Hundereglement, § 7).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane e anno",
+      "text": "Per ogni cane di età superiore a 4 mesi paghi CHF 120 all'anno. Dal 1° luglio per l'anno in corso paghi soltanto la metà. Se cedi il cane nel primo semestre, se ti trasferisci o se il cane muore, ti viene restituita la metà. Se hai già pagato per l'anno in corso in un altro Comune, Pratteln riscuote la tassa solo dopo. Per un cane giovane con un corso di gioco per cuccioli e un corso di educazione comprovati paghi la metà nel primo anno.",
+      "quellen": [
+        "bl_pratteln_gebv",
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "di persona, entro 14 giorni",
+      "text": "Notifichi il tuo cane di persona e porti con te i documenti necessari, in particolare la prova dell'assicurazione. I cani giovani li notifichi non appena hanno 4 mesi, i cani più anziani entro 14 giorni dall'acquisto o dall'arrivo. Se ti trasferisci, se il cane muore o se lo cedi, ne annunci l'uscita entro 14 giorni. Per i cani potenzialmente pericolosi presenti inoltre l'autorizzazione di detenzione cantonale (Hundereglement, § 10).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da eliminare, multa disciplinare CHF 200",
+      "text": "Elimini gli escrementi del tuo cane sulle aree pubbliche e sulle aree private altrui. I sacchetti con gli escrementi li getti in un Robidog o in un altro cestino dei rifiuti pubblico, non lungo le strade, sui terreni o nel bosco (Hundereglement, § 8).",
+      "quellen": [
+        "bl_pratteln_hundereglement",
+        "bl_pratteln_polr"
+      ]
+    },
+    {
+      "titel": "Cane smarrito",
+      "wert": "da notificare entro due giorni",
+      "text": "Un cane scappato o ritrovato lo notifichi entro due giorni alla Gemeindepolizei (polizia comunale) e al servizio cantonale di notifica per animali ritrovati. I costi sono a carico della detentrice o del detentore del cane (Hundereglement, § 13).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multe disciplinari da CHF 100 a CHF 200",
+      "text": "Il catalogo delle multe disciplinari del Polizeireglement indica: obbligo di guinzaglio non rispettato CHF 100, obbligo di guinzaglio ordinato non rispettato CHF 200, divieto di accesso per i cani violato CHF 100, escrementi di cane non eliminati CHF 200, cane lasciato correre libero senza sorveglianza CHF 100.",
+      "quellen": [
+        "bl_pratteln_polr"
+      ]
+    }
+  ]
+}
