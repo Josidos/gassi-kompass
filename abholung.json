@@ -1,0 +1,1345 @@
+{
+ "eintraege": {
+  "ag_aarau_merkblatt_neu": {
+   "abdruck": "c25bea04bed3",
+   "fuer": "Aarau (AG)",
+   "grund": "Antwort 404: Die Adresse gibt es nicht",
+   "stand": "TOT",
+   "teile": [
+    {
+     "grund": "Antwort 404: Die Adresse gibt es nicht",
+     "stand": "TOT",
+     "url": "https://www.aarau.ch/public/upload/assets/13067/Merkblatt%20f%C3%BCr%20neue%20Hundehalter_-innen.pdf"
+    }
+   ],
+   "versuch": "2026-12-05"
+  },
+  "ag_lenzburg_friedhof": {
+   "abdruck": "24b6071970f0",
+   "erstmals": "2026-12-03",
+   "fuer": "Lenzburg (AG)",
+   "geholt": "2026-12-03",
+   "hinweise": [
+    "Die Adresse ist selbst ein Dokument, das Muster in `link` wurde nicht gebraucht."
+   ],
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 1496727,
+     "erkannt": 11,
+     "scan": false,
+     "seiten": 27,
+     "stand": "OK",
+     "summe": "e580ba7ceb5850fecf45",
+     "url": "https://www.lenzburg.ch/_rtr/publikation_492796",
+     "zeichen": 40837,
+     "ziel": "https://www.lenzburg.ch/_docn/7163743/Bestattungs-_und_Friedhofreglement.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ar_vet_tierbetreuung_neu": {
+   "abdruck": "a608484422c6",
+   "erstmals": "2026-12-05",
+   "fuer": "Kanton Appenzell Ausserrhoden",
+   "geholt": "2026-12-05",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 124150,
+     "stand": "OK",
+     "summe": "f9734201c226fd7bce3a",
+     "url": "https://ar.ch/verwaltung/departement-gesundheit-und-soziales/veterinaeramt/tierschutz-und-tiere-halten/tierheime-tierpensionen-und-tierbetreuung/",
+     "zeichen": 1940,
+     "ziel": "https://ar.ch/verwaltung/departement-gesundheit-und-soziales/veterinaeramt/tierschutz-und-tiere-halten/tierheime-tierpensionen-und-tierbetreuung/"
+    }
+   ],
+   "versuch": "2026-12-05"
+  },
+  "gr_arosa_polizeigesetz": {
+   "abdruck": "75cdbcad5fa5",
+   "erstmals": "2026-12-03",
+   "fuer": "Arosa (GR)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "gr_arosa_polizeigesetz.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 3624795,
+     "erkannt": 23,
+     "scan": true,
+     "seiten": 24,
+     "stand": "OK",
+     "summe": "55de69053f39edf059ef",
+     "url": "https://www.gemeindearosa.ch/_doc/5661181",
+     "zeichen": 34884,
+     "ziel": "https://www.gemeindearosa.ch/_docn/5661181/610.100_Polizeigesetz_Arosa__ab_01.12.2024.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "gr_landquart_gesetze": {
+   "abdruck": "d42cc45fc238",
+   "erstmals": "2026-12-03",
+   "fuer": "Landquart (GR)",
+   "geholt": "2026-12-03",
+   "hinweise": [
+    "6 Links passen auf das Muster, geholt sind die ersten 4."
+   ],
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 95340,
+     "stand": "OK",
+     "summe": "6c73847bcba770e331ea",
+     "url": "https://www.landquart.ch/gesetze/gesetzesgrundlagen",
+     "zeichen": 2461,
+     "ziel": "https://www.landquart.ch/gesetze/gesetzesgrundlagen/"
+    },
+    {
+     "art": "pdf",
+     "bytes": 29369,
+     "erkannt": 0,
+     "linktext": "Bestattungs- und Friedhofwesen; Gesetz",
+     "scan": false,
+     "seiten": 7,
+     "stand": "OK",
+     "summe": "321f92c3c1b85b31e01f",
+     "url": "https://www.landquart.ch/dl/32654/?tmstv=1796304904",
+     "zeichen": 10086,
+     "ziel": "https://www.landquart.ch/dl/32654/?tmstv=1796304904"
+    },
+    {
+     "art": "pdf",
+     "bytes": 350005,
+     "erkannt": 0,
+     "linktext": "Bestattungs- und Friedhofwesen; Friedhofordnung",
+     "scan": false,
+     "seiten": 8,
+     "stand": "OK",
+     "summe": "ced67791fe97da53bd73",
+     "url": "https://www.landquart.ch/dl/1276/?tmstv=1796304904",
+     "zeichen": 14513,
+     "ziel": "https://www.landquart.ch/dl/1276/?tmstv=1796304904"
+    },
+    {
+     "art": "pdf",
+     "bytes": 116117,
+     "erkannt": 0,
+     "linktext": "Bestattungs- und Friedhofwesen; Gebührenordnung",
+     "scan": false,
+     "seiten": 3,
+     "stand": "OK",
+     "summe": "9dba21aff01d4b2bb085",
+     "url": "https://www.landquart.ch/dl/32657/?tmstv=1796304904",
+     "zeichen": 6000,
+     "ziel": "https://www.landquart.ch/dl/32657/?tmstv=1796304904"
+    },
+    {
+     "art": "pdf",
+     "bytes": 17681,
+     "erkannt": 0,
+     "linktext": "Benützungsreglement für Flur- und Waldwege in der Gemeinde Landquart",
+     "scan": false,
+     "seiten": 3,
+     "stand": "OK",
+     "summe": "fb07b6fe09b78a30c40a",
+     "url": "https://www.landquart.ch/dl/32660/?tmstv=1796304904",
+     "zeichen": 4860,
+     "ziel": "https://www.landquart.ch/dl/32660/?tmstv=1796304904"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "gr_landquart_polizei": {
+   "abdruck": "f75495899d60",
+   "erstmals": "2026-12-03",
+   "fuer": "Landquart (GR)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 95340,
+     "stand": "OK",
+     "summe": "5db5ba3a4a6dc8c3eb43",
+     "url": "https://www.landquart.ch/gesetze/gesetzesgrundlagen",
+     "zeichen": 2461,
+     "ziel": "https://www.landquart.ch/gesetze/gesetzesgrundlagen/"
+    },
+    {
+     "art": "pdf",
+     "bytes": 154076,
+     "erkannt": 0,
+     "linktext": "Polizeigesetz",
+     "scan": false,
+     "seiten": 16,
+     "stand": "OK",
+     "summe": "c1cfc59bef521c07d987",
+     "url": "https://www.landquart.ch/dl/32736/?tmstv=1796305786",
+     "zeichen": 24608,
+     "ziel": "https://www.landquart.ch/dl/32736/?tmstv=1796305786"
+    },
+    {
+     "art": "pdf",
+     "bytes": 118589,
+     "erkannt": 0,
+     "linktext": "Steuergesetz",
+     "scan": false,
+     "seiten": 6,
+     "stand": "OK",
+     "summe": "e4ec23129df2309dfcab",
+     "url": "https://www.landquart.ch/dl/32752/?tmstv=1796305786",
+     "zeichen": 6864,
+     "ziel": "https://www.landquart.ch/dl/32752/?tmstv=1796305786"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ju_alle_reglements": {
+   "abdruck": "92d3c5d32a52",
+   "erstmals": "2026-12-03",
+   "fuer": "Alle (JU)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "ju_alle_reglements.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 160507,
+     "stand": "OK",
+     "summe": "0ff44dc87cb8daca0a4d",
+     "url": "https://www.alle.ch/reglements-communaux/",
+     "zeichen": 1733,
+     "ziel": "https://www.alle.ch/reglements-communaux/"
+    },
+    {
+     "art": "seite",
+     "bytes": 162357,
+     "linktext": "Nouveaux propriétaires de chiens : Obligations d’enregistrement et avantages de l’application Animundo",
+     "stand": "OK",
+     "summe": "5a31e2c9e8006b043135",
+     "url": "https://www.alle.ch/proprietaires-de-chiens/",
+     "zeichen": 5545,
+     "ziel": "https://www.alle.ch/proprietaires-de-chiens/"
+    },
+    {
+     "art": "pdf",
+     "bytes": 37363,
+     "erkannt": 0,
+     "linktext": "Règlement - Garde et taxe des chiens",
+     "scan": false,
+     "seiten": 8,
+     "stand": "OK",
+     "summe": "df37a7b543b48ff9a2a8",
+     "url": "https://www.alle.ch/wp-content/uploads/2026/07/Re╠Cglement-Taxe-des-chiens.pdf",
+     "zeichen": 19826,
+     "ziel": "https://www.alle.ch/wp-content/uploads/2026/07/Re%E2%95%A0Cglement-Taxe-des-chiens.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 908529,
+     "erkannt": 0,
+     "linktext": "Règlement - Sécurité locale",
+     "scan": true,
+     "seiten": 18,
+     "stand": "OK",
+     "summe": "770b68d12df7404106c4",
+     "url": "https://www.alle.ch/wp-content/uploads/2025/07/SCAN-25071511560.pdf",
+     "zeichen": 46049,
+     "ziel": "https://www.alle.ch/wp-content/uploads/2025/07/SCAN-25071511560.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ju_courgenay_chiens": {
+   "abdruck": "c8dbd3560ee4",
+   "erstmals": "2026-12-03",
+   "fuer": "Courgenay (JU)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "ju_courgenay_chiens.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 313276,
+     "erkannt": 10,
+     "scan": true,
+     "seiten": 10,
+     "stand": "OK",
+     "summe": "25e3be7249506d1f7fd5",
+     "url": "https://www.courgenay.ch/_doc/2222042",
+     "zeichen": 13929,
+     "ziel": "https://www.courgenay.ch/_docn/2222042/Reglement.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-03"
+  },
+  "ju_courrendlin_chiens": {
+   "abdruck": "93a6f64a78c4",
+   "erstmals": "2026-12-03",
+   "fuer": "Courrendlin (JU)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "ju_courrendlin_chiens.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 1159587,
+     "erkannt": 0,
+     "scan": true,
+     "seiten": 11,
+     "stand": "OK",
+     "summe": "3379670e6b8639eeed37",
+     "url": "https://www.courrendlin.ch/Htdocs/Files/v/8637.pdf/Reglement-concernant-la-garde-et-la-taxe-des-chiens.pdf",
+     "zeichen": 24818,
+     "ziel": "https://www.courrendlin.ch/Htdocs/Files/v/8637.pdf/Reglement-concernant-la-garde-et-la-taxe-des-chiens.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ju_courrendlin_taxe": {
+   "abdruck": "faba31dbd27e",
+   "erstmals": "2026-12-03",
+   "fuer": "Courrendlin (JU)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 272239,
+     "stand": "OK",
+     "summe": "0cd94006357c4192aafa",
+     "url": "https://www.courrendlin.ch/fr/Administration/Caisse/Taxes-communales-Facturation/Taxe-chiens/Annonce-de-chien.html",
+     "zeichen": 3291,
+     "ziel": "https://www.courrendlin.ch/fr/Administration/Caisse/Taxes-communales-Facturation/Taxe-chiens/Annonce-de-chien.html"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ju_courroux_chiens": {
+   "abdruck": "d18b9d799211",
+   "erstmals": "2026-12-03",
+   "fuer": "Courroux (JU)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 110532,
+     "stand": "OK",
+     "summe": "5402d6046a1a5453cc15",
+     "url": "https://www.courroux.ch/fr/Administration/Chiens/Chiens.html",
+     "zeichen": 5280,
+     "ziel": "https://www.courroux.ch/fr/Administration/Chiens/Chiens.html"
+    },
+    {
+     "art": "seite",
+     "bytes": 99353,
+     "linktext": "Règlements communaux",
+     "stand": "OK",
+     "summe": "36209d338bf5b6d8f9ff",
+     "url": "https://www.courroux.ch/fr/Administration/Reglements-communaux/Reglements-communaux.html",
+     "zeichen": 1834,
+     "ziel": "https://www.courroux.ch/fr/Administration/Reglements-communaux/Reglements-communaux.html"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ju_courroux_taxes": {
+   "abdruck": "757511728a76",
+   "erstmals": "2026-12-03",
+   "fuer": "Courroux (JU)",
+   "geholt": "2026-12-03",
+   "hinweise": [
+    "7 Links passen auf das Muster, geholt sind die ersten 4."
+   ],
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 98712,
+     "stand": "OK",
+     "summe": "6135e3adfe822b7cbd2b",
+     "url": "https://www.courroux.ch/fr/Administration/Service-financier/Facturation-et-taxes/Facturation-et-taxes.html",
+     "zeichen": 1991,
+     "ziel": "https://www.courroux.ch/fr/Administration/Service-financier/Facturation-et-taxes/Facturation-et-taxes.html"
+    },
+    {
+     "art": "pdf",
+     "bytes": 368008,
+     "erkannt": 0,
+     "linktext": "Liste des taxes 2026 (PDF, 359 Ko)",
+     "scan": false,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "27f2290462555df1dfd5",
+     "url": "https://www.courroux.ch/Htdocs/Files/v/10599.pdf/Budget-2026_Impots-et-taxes_Acceptees-AC.pdf?download=1",
+     "zeichen": 3240,
+     "ziel": "https://www.courroux.ch/Htdocs/Files/v/10599.pdf/Budget-2026_Impots-et-taxes_Acceptees-AC.pdf?download=1"
+    },
+    {
+     "art": "pdf",
+     "bytes": 364250,
+     "erkannt": 0,
+     "linktext": "Liste des taxes 2025 (PDF, 355 Ko)",
+     "scan": false,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "47008cb3a68939fc9f15",
+     "url": "https://www.courroux.ch/Htdocs/Files/v/10513.pdf/Liste-des-taxes-2025.pdf?download=1",
+     "zeichen": 3265,
+     "ziel": "https://www.courroux.ch/Htdocs/Files/v/10513.pdf/Liste-des-taxes-2025.pdf?download=1"
+    },
+    {
+     "art": "pdf",
+     "bytes": 364765,
+     "erkannt": 0,
+     "linktext": "Liste des taxes 2024 (PDF, 356 Ko)",
+     "scan": false,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "e6671a6a577df5fc4cf1",
+     "url": "https://www.courroux.ch/Htdocs/Files/v/9402.pdf/Comptes-2024-Quotite-et-taxes-Acceptees-en-AC-18.12.23.pdf?download=1",
+     "zeichen": 3240,
+     "ziel": "https://www.courroux.ch/Htdocs/Files/v/9402.pdf/Comptes-2024-Quotite-et-taxes-Acceptees-en-AC-18.12.23.pdf?download=1"
+    },
+    {
+     "art": "pdf",
+     "bytes": 162596,
+     "erkannt": 0,
+     "linktext": "Liste des taxes 2023 (PDF, 158 Ko)",
+     "scan": false,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "637501bc1fb35738145a",
+     "url": "https://www.courroux.ch/Htdocs/Files/v/8301.pdf/Liste-des-taxes-2023.pdf?download=1",
+     "zeichen": 3895,
+     "ziel": "https://www.courroux.ch/Htdocs/Files/v/8301.pdf/Liste-des-taxes-2023.pdf?download=1"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ju_courtetelle_reglements": {
+   "abdruck": "b6118deef6b3",
+   "erstmals": "2026-12-03",
+   "fuer": "Courtételle (JU)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "ju_courtetelle_reglements.pdf",
+    "ju_courtetelle_reglements_2.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 58988,
+     "stand": "OK",
+     "summe": "aff855ca2c956d1b5998",
+     "url": "https://www.courtetelle.ch/fr/Administration/Reglements-communaux/Reglements-communaux.html",
+     "zeichen": 2299,
+     "ziel": "https://www.courtetelle.ch/fr/Administration/Reglements-communaux/Reglements-communaux.html"
+    },
+    {
+     "art": "pdf",
+     "bytes": 8686379,
+     "erkannt": 0,
+     "linktext": "Règlement de police locale (PDF, 8.3 Mo)",
+     "scan": true,
+     "seiten": 28,
+     "stand": "OK",
+     "summe": "ae50a0e3c0493580591c",
+     "url": "https://www.courtetelle.ch/Htdocs/Files/v/f60bf5680c0be9a16f151581b3d58eca29ab7ec8bd21f42dd6666154a11ca12a.pdf/Reglement-de-police-locale-1.pdf?download=1",
+     "zeichen": 69473,
+     "ziel": "https://www.courtetelle.ch/Htdocs/Files/v/f60bf5680c0be9a16f151581b3d58eca29ab7ec8bd21f42dd6666154a11ca12a.pdf/Reglement-de-police-locale-1.pdf?download=1"
+    },
+    {
+     "art": "pdf",
+     "bytes": 861663,
+     "erkannt": 9,
+     "linktext": "Règlement concernant la garde et la taxe sur les chiens (PDF, 841 Ko)",
+     "scan": true,
+     "seiten": 9,
+     "stand": "OK",
+     "summe": "0a5a86539ba803750891",
+     "url": "https://www.courtetelle.ch/Htdocs/Files/v/b5074945fbae9c3c59623fde769d7c18c6a981123b1410e186bc0657366b7e42.pdf/Reglement-concernant-la-garde-de-chiens-et-la-taxe-sur-les-chiens.pdf?download=1",
+     "zeichen": 13216,
+     "ziel": "https://www.courtetelle.ch/Htdocs/Files/v/b5074945fbae9c3c59623fde769d7c18c6a981123b1410e186bc0657366b7e42.pdf/Reglement-concernant-la-garde-de-chiens-et-la-taxe-sur-les-chiens.pdf?download=1"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ju_lenoirmont_reglements": {
+   "abdruck": "964b8f3295c0",
+   "erstmals": "2026-12-03",
+   "fuer": "Le Noirmont (JU)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "ju_lenoirmont_reglements.pdf",
+    "ju_lenoirmont_reglements_2.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 33828,
+     "stand": "OK",
+     "summe": "86013dc52d0663402778",
+     "url": "https://www.noirmont.ch/La-commune/Reglements",
+     "zeichen": 1154,
+     "ziel": "https://www.noirmont.ch/La-commune/Reglements"
+    },
+    {
+     "art": "pdf",
+     "bytes": 1309025,
+     "erkannt": 1,
+     "linktext": "Règlement de sécurité locale",
+     "scan": true,
+     "seiten": 24,
+     "stand": "OK",
+     "summe": "be80f4c088e405fdc5ff",
+     "url": "https://www.noirmont.ch/files/329/R%C3%A8glements/R%C3%A8glement%20s%C3%A9curit%C3%A9%20locale_2026.pdf",
+     "zeichen": 62749,
+     "ziel": "https://www.noirmont.ch/files/329/R%C3%A8glements/R%C3%A8glement%20s%C3%A9curit%C3%A9%20locale_2026.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 484966,
+     "erkannt": 9,
+     "linktext": "Règlement sur les chiens",
+     "scan": true,
+     "seiten": 9,
+     "stand": "OK",
+     "summe": "8f21cde3995de06bf0cd",
+     "url": "https://www.noirmont.ch/files/329/R%C3%A8glements/R%C3%A8glement%20chiens_2003.pdf",
+     "zeichen": 15101,
+     "ziel": "https://www.noirmont.ch/files/329/R%C3%A8glements/R%C3%A8glement%20chiens_2003.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ju_saignelegier_chiens": {
+   "abdruck": "f9a1a292ac0c",
+   "erstmals": "2026-12-03",
+   "fuer": "Saignelégier (JU)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 228414,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 10,
+     "stand": "OK",
+     "summe": "9ad918830be1b5973864",
+     "url": "https://www.saignelegier.ch/FileDownload/Download/30",
+     "zeichen": 21909,
+     "ziel": "https://www.saignelegier.ch/FileDownload/Download/30"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-03"
+  },
+  "ju_saignelegier_detenteur": {
+   "abdruck": "d9d30d690c5c",
+   "erstmals": "2026-12-03",
+   "fuer": "Saignelégier (JU)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "ju_saignelegier_detenteur.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 1462532,
+     "erkannt": 2,
+     "scan": true,
+     "seiten": 2,
+     "stand": "OK",
+     "summe": "3253b6822113a4c74a47",
+     "url": "https://www.saignelegier.ch/FileDownload/Download/268",
+     "zeichen": 3384,
+     "ziel": "https://www.saignelegier.ch/FileDownload/Download/268"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ju_saignelegier_taxes": {
+   "abdruck": "bc06f58bf259",
+   "erstmals": "2026-12-03",
+   "fuer": "Saignelégier (JU)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 56323,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 2,
+     "stand": "OK",
+     "summe": "ca13222f4b7ffce502f3",
+     "url": "https://www.saignelegier.ch/FileDownload/Download/10665",
+     "zeichen": 4590,
+     "ziel": "https://www.saignelegier.ch/FileDownload/Download/10665"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-03"
+  },
+  "ne_boudry_police": {
+   "abdruck": "d33f1e174b25",
+   "erstmals": "2026-12-03",
+   "fuer": "Boudry (NE)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 116273,
+     "stand": "OK",
+     "summe": "437c3ae4e77ca6ba11db",
+     "url": "https://www.boudry.ch/politique/recueil-systematique",
+     "zeichen": 6290,
+     "ziel": "https://www.boudry.ch/politique/recueil-systematique"
+    },
+    {
+     "art": "pdf",
+     "bytes": 175889,
+     "erkannt": 0,
+     "linktext": "Règlement de police",
+     "scan": false,
+     "seiten": 34,
+     "stand": "OK",
+     "summe": "ea00cd9ad64313bc8c88",
+     "url": "https://www.boudry.ch/fileadmin/SICO/Boudry/Documents/2026/dossiers_pdf/19870521_CG_Reglement_de_police.pdf",
+     "zeichen": 104211,
+     "ziel": "https://www.boudry.ch/fileadmin/SICO/Boudry/Documents/2026/dossiers_pdf/19870521_CG_Reglement_de_police.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ne_boudry_recueil": {
+   "abdruck": "7638dd50b4f8",
+   "erstmals": "2026-12-03",
+   "fuer": "Boudry (NE)",
+   "geholt": "2026-12-03",
+   "hinweise": [
+    "7 Links passen auf das Muster, geholt sind die ersten 4."
+   ],
+   "pdf": [
+    "ne_boudry_recueil.pdf",
+    "ne_boudry_recueil_2.pdf",
+    "ne_boudry_recueil_3.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 116273,
+     "stand": "OK",
+     "summe": "437c3ae4e77ca6ba11db",
+     "url": "https://www.boudry.ch/politique/recueil-systematique",
+     "zeichen": 7776,
+     "ziel": "https://www.boudry.ch/politique/recueil-systematique"
+    },
+    {
+     "art": "seite",
+     "bytes": 123527,
+     "linktext": "Infrastructures (piscine, place de jeux, sauna, plage, stade des Buchilles)",
+     "stand": "OK",
+     "summe": "34417b0d5bc5f8a0e8ed",
+     "url": "https://www.boudry.ch/decouverte/culture-sports-loisirs/infrastructures",
+     "zeichen": 5876,
+     "ziel": "https://www.boudry.ch/decouverte/culture-sports-loisirs/infrastructures"
+    },
+    {
+     "art": "pdf",
+     "bytes": 1467770,
+     "erkannt": 4,
+     "linktext": "Règlement général d'utilisation de la piscine de Vauvilliers",
+     "scan": true,
+     "seiten": 4,
+     "stand": "OK",
+     "summe": "fe0f49cf1d1d5ad6d7bc",
+     "url": "https://www.boudry.ch/fileadmin/SICO/Boudry/Documents/2026/dossiers_pdf/20140908_CC_Reglement_piscine-sauna_Vauvilliers.pdf",
+     "zeichen": 9419,
+     "ziel": "https://www.boudry.ch/fileadmin/SICO/Boudry/Documents/2026/dossiers_pdf/20140908_CC_Reglement_piscine-sauna_Vauvilliers.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 1669161,
+     "erkannt": 4,
+     "linktext": "Règlement installation sportives des Buchilles",
+     "scan": true,
+     "seiten": 4,
+     "stand": "OK",
+     "summe": "4ab40b163e0b1bcd306d",
+     "url": "https://www.boudry.ch/fileadmin/SICO/Boudry/Documents/2026/dossiers_pdf/20130422_CC_Reglement_installations_sportives_des_Buchilles.pdf",
+     "zeichen": 10813,
+     "ziel": "https://www.boudry.ch/fileadmin/SICO/Boudry/Documents/2026/dossiers_pdf/20130422_CC_Reglement_installations_sportives_des_Buchilles.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 2049153,
+     "erkannt": 6,
+     "linktext": "Règlement général d'utilisation des locaux des installations sportives Buchilles",
+     "scan": true,
+     "seiten": 6,
+     "stand": "OK",
+     "summe": "9e15606ce15fbc8bb69a",
+     "url": "https://www.boudry.ch/fileadmin/SICO/Boudry/Documents/2026/dossiers_pdf/20170821_CC_Reglement_general_d_utilisation_des_locaux_des_installations_sportives_des_Buchilles.pdf",
+     "zeichen": 12790,
+     "ziel": "https://www.boudry.ch/fileadmin/SICO/Boudry/Documents/2026/dossiers_pdf/20170821_CC_Reglement_general_d_utilisation_des_locaux_des_installations_sportives_des_Buchilles.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ne_grandeberoche_taxes": {
+   "abdruck": "5170cdff57f2",
+   "erstmals": "2026-12-03",
+   "fuer": "La Grande Béroche (NE)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "ne_grandeberoche_taxes.pdf",
+    "ne_grandeberoche_taxes_2.pdf",
+    "ne_grandeberoche_taxes_3.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 411693,
+     "stand": "OK",
+     "summe": "76b87a6b2e2db0a8bccd",
+     "url": "https://www.lagrandeberoche.ch/politique/recueil-systematique",
+     "zeichen": 85157,
+     "ziel": "https://www.lagrandeberoche.ch/politique/recueil-systematique"
+    },
+    {
+     "art": "pdf",
+     "bytes": 1334807,
+     "erkannt": 12,
+     "linktext": "Arrêté d'exécution concernant la perception de divers taxes et émoluments communaux",
+     "scan": true,
+     "seiten": 12,
+     "stand": "OK",
+     "summe": "a0c264873a3da6cc513b",
+     "url": "https://www.lagrandeberoche.ch/fileadmin/SICO/LaGrandeBeroche/Documents/Recueil_systematique/ARR_execution_perception_divers_taxes_et_emoluments_communaux_2023.02.08.pdf",
+     "zeichen": 19275,
+     "ziel": "https://www.lagrandeberoche.ch/fileadmin/SICO/LaGrandeBeroche/Documents/Recueil_systematique/ARR_execution_perception_divers_taxes_et_emoluments_communaux_2023.02.08.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 465393,
+     "erkannt": 10,
+     "linktext": "Règlement concernant la perception de divers taxes et émoluments communaux",
+     "scan": true,
+     "seiten": 10,
+     "stand": "OK",
+     "summe": "28f881c5338be15502ce",
+     "url": "https://www.lagrandeberoche.ch/fileadmin/SICO/LaGrandeBeroche/Documents/Recueil_systematique/Reglement_perception_divers_taxes_et_emoluments_com._sign.pdf",
+     "zeichen": 16755,
+     "ziel": "https://www.lagrandeberoche.ch/fileadmin/SICO/LaGrandeBeroche/Documents/Recueil_systematique/Reglement_perception_divers_taxes_et_emoluments_com._sign.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 697594,
+     "erkannt": 6,
+     "linktext": "Arrêté d'exécution concernant la perception des taxes et émoluments relatifs à la gestion des eaux (adduction et épuration)",
+     "scan": true,
+     "seiten": 6,
+     "stand": "OK",
+     "summe": "cd1cb481825486abb564",
+     "url": "https://www.lagrandeberoche.ch/fileadmin/SICO/LaGrandeBeroche/Documents/Recueil_systematique/Arretes_CC/ARR_taxes_et_emoluments_gestion_des_eaux_2020.10.14_aco.pdf",
+     "zeichen": 10095,
+     "ziel": "https://www.lagrandeberoche.ch/fileadmin/SICO/LaGrandeBeroche/Documents/Recueil_systematique/Arretes_CC/ARR_taxes_et_emoluments_gestion_des_eaux_2020.10.14_aco.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ow_sachseln_hunde": {
+   "abdruck": "2a0ef579c55b",
+   "erstmals": "2026-12-03",
+   "fuer": "Sachseln (OW)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 55418,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 7,
+     "stand": "OK",
+     "summe": "986abf41f94f08c78d29",
+     "url": "https://www.sachseln.ch/_doc/3260675",
+     "zeichen": 8325,
+     "ziel": "https://www.sachseln.ch/_docn/3260675/Hundesteuerverordnung.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-03"
+  },
+  "sg_wil_polizei": {
+   "abdruck": "d785e6819cf3",
+   "erstmals": "2026-12-03",
+   "fuer": "Wil (SG)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "erlass",
+     "erlass_stand": "Aktuelle Version in Kraft seit: 01.05.2025 (Beschlussdatum: 06.03.2025)",
+     "stand": "OK",
+     "summe": "8099a821fc42c3817ffb",
+     "titel": "Polizeireglement",
+     "url": "https://wil-sg.tlex.ch/app/de/texts_of_law/5.1-4",
+     "zeichen": 15924,
+     "ziel": "https://wil-sg.tlex.ch/app/de/texts_of_law/5.1-4"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "so_grenchen_hundesteuer": {
+   "abdruck": "c2b7d93c7c0b",
+   "erstmals": "2026-12-03",
+   "fuer": "Grenchen (SO)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 41569,
+     "stand": "OK",
+     "summe": "a66351c5f8e894ec175b",
+     "url": "https://www.grenchen.ch/_rtr/publikation_11966",
+     "zeichen": 2107,
+     "ziel": "https://www.grenchen.ch/reglemente/11966"
+    },
+    {
+     "art": "seite",
+     "bytes": 123457,
+     "linktext": "Reglemente(ausgewählt)",
+     "stand": "OK",
+     "summe": "afaa74cd2be01128defb",
+     "url": "https://www.grenchen.ch/reglemente",
+     "zeichen": 1830,
+     "ziel": "https://www.grenchen.ch/reglemente"
+    },
+    {
+     "grund": "Adresse nicht auf .ch oder .swiss",
+     "linktext": "Vorlesen",
+     "stand": "GESPERRT",
+     "url": "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=6577&lang=de_de&readclass=icms-i-speaker&url=https%3A%2F%2Fwww.grenchen.ch%2Freglemente%2F11966"
+    },
+    {
+     "art": "pdf",
+     "bytes": 130072,
+     "erkannt": 0,
+     "linktext": "612 Hundesteuer 2007, V 2016",
+     "scan": false,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "671bc991f9eebf23582a",
+     "url": "https://www.grenchen.ch/_doc/5542969",
+     "zeichen": 2012,
+     "ziel": "https://www.grenchen.ch/_docn/5542969/612_Hundesteuer_2007,_V_2016.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "sz_arth_hinweise": {
+   "abdruck": "dbb4889bb74c",
+   "erstmals": "2026-12-03",
+   "fuer": "Arth (SZ)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 153874,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "3e77e8516cd23bb5ee2e",
+     "url": "https://www.arth.ch/_doc/3664036",
+     "zeichen": 7080,
+     "ziel": "https://www.arth.ch/_docn/3664036/Hinweise-Hundehalter.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ti_ascona_cani": {
+   "abdruck": "36c40c57ee91",
+   "erstmals": "2026-12-03",
+   "fuer": "Ascona (TI)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "ti_ascona_cani.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 58265,
+     "stand": "OK",
+     "summe": "c0c2270499fd5a36c0c2",
+     "url": "https://www.ascona.ch/IT/Ordinanze-871ea300?param_sla=&ris_n=57&ric_caller=&fric=6159&ris_pg=2&param_cat0=0&param_cat1=0&param_textsearch=&param_data=0000-00-00&param_data1=0000-00-00&param_data2=0000-00-00&param_parint=0&catinv=&vis=1",
+     "zeichen": 148,
+     "ziel": "https://www.ascona.ch/IT/Ordinanze-871ea300?param_sla=&ris_n=57&ric_caller=&fric=6159&ris_pg=2&param_cat0=0&param_cat1=0&param_textsearch=&param_data=0000-00-00&param_data1=0000-00-00&param_data2=0000-00-00&param_parint=0&catinv=&vis=1"
+    },
+    {
+     "art": "pdf",
+     "bytes": 1601161,
+     "erkannt": 5,
+     "linktext": "1.1.4 Ordinanza municipale sulla custodia dei cani",
+     "scan": true,
+     "seiten": 5,
+     "stand": "OK",
+     "summe": "dca6daeb8bd684e0b673",
+     "url": "https://www.ascona.ch/IT/114-Ordinanza-municipale-sulla-custodia-dei-cani-0b1b0600?i=1&vis=1",
+     "zeichen": 12685,
+     "ziel": "https://www.ascona.ch/IT/114-Ordinanza-municipale-sulla-custodia-dei-cani-0b1b0600?i=1&vis=1"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ti_chiasso_cani": {
+   "abdruck": "fbcc61507dd8",
+   "erstmals": "2026-12-03",
+   "fuer": "Chiasso (TI)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "ti_chiasso_cani.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 2487007,
+     "erkannt": 6,
+     "scan": true,
+     "seiten": 6,
+     "stand": "OK",
+     "summe": "020f0fb5d615ad8fdb10",
+     "url": "https://www.chiasso.ch/wp-content/uploads/2026/06/Ordinanza-municipale-sui-cani.pdf",
+     "zeichen": 13486,
+     "ziel": "https://www.chiasso.ch/wp-content/uploads/2026/06/Ordinanza-municipale-sui-cani.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-03"
+  },
+  "ti_chiasso_info": {
+   "abdruck": "ba3d97ed9dc8",
+   "erstmals": "2026-12-03",
+   "fuer": "Chiasso (TI)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 77204,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "7a53b6015148e451c5a9",
+     "url": "https://www.chiasso.ch/wp-content/uploads/2026/08/Cani_informazioni-procedura_2026_2.pdf",
+     "zeichen": 2093,
+     "ziel": "https://www.chiasso.ch/wp-content/uploads/2026/08/Cani_informazioni-procedura_2026_2.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-03"
+  },
+  "ti_collinadoro_cani": {
+   "abdruck": "65bbd05778ea",
+   "erstmals": "2026-12-03",
+   "fuer": "Collina d'Oro (TI)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "ti_collinadoro_cani.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 295118,
+     "erkannt": 5,
+     "scan": true,
+     "seiten": 6,
+     "stand": "OK",
+     "summe": "db8f5947939935bf94e6",
+     "url": "https://www.collinadoro.swiss/Ordinanza-Custodia-e-tassa-cani-54465500?i=1",
+     "zeichen": 11894,
+     "ziel": "https://www.collinadoro.swiss/Ordinanza-Custodia-e-tassa-cani-54465500?i=1"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ti_collinadoro_svago": {
+   "abdruck": "4a65c57060b9",
+   "erstmals": "2026-12-03",
+   "fuer": "Collina d'Oro (TI)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 92814,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 2,
+     "stand": "OK",
+     "summe": "b7044cb9cdbee6ea8262",
+     "url": "https://www.collinadoro.swiss/Ordinanza-Aree-di-svago-b0b0de00?i=1",
+     "zeichen": 3949,
+     "ziel": "https://www.collinadoro.swiss/Ordinanza-Aree-di-svago-b0b0de00?i=1"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ti_gambarogno_cani": {
+   "abdruck": "26cdfe7652c2",
+   "erstmals": "2026-12-03",
+   "fuer": "Gambarogno (TI)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 89061,
+     "stand": "OK",
+     "summe": "95eb3391b8147be79123",
+     "url": "https://www.gambarogno.ch/Tutti-i-regolamenti-e-le-ordinanze-del-Comune-di-Gambarogno-b1cb9e00",
+     "zeichen": 2939,
+     "ziel": "https://www.gambarogno.ch/Tutti-i-regolamenti-e-le-ordinanze-del-Comune-di-Gambarogno-b1cb9e00"
+    },
+    {
+     "art": "pdf",
+     "bytes": 267832,
+     "erkannt": 0,
+     "linktext": "Ordinanza concernente la custodia dei cani e sulla tassa annuale (02.02.2026)",
+     "scan": false,
+     "seiten": 7,
+     "stand": "OK",
+     "summe": "06274010bc9fd72cbfff",
+     "url": "https://www.gambarogno.ch/Ordinanza-concernente-la-custodia-dei-cani-e-sulla-tassa-assuale-02022026-c7bc6000?i=1",
+     "zeichen": 13816,
+     "ziel": "https://www.gambarogno.ch/Ordinanza-concernente-la-custodia-dei-cani-e-sulla-tassa-assuale-02022026-c7bc6000?i=1"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ti_mendrisio_dokumente": {
+   "abdruck": "166ce96d9528",
+   "erstmals": "2026-12-03",
+   "fuer": "Mendrisio (TI)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 268416,
+     "stand": "OK",
+     "summe": "38e1dfe23352d3a7f1ef",
+     "url": "https://mendrisio.ch/de/home/risultati-ricerca-documenti",
+     "zeichen": 103167,
+     "ziel": "https://mendrisio.ch/de/home/risultati-ricerca-documenti"
+    },
+    {
+     "art": "pdf",
+     "bytes": 231802,
+     "erkannt": 0,
+     "linktext": "Scaricate il PDF",
+     "scan": false,
+     "seiten": 9,
+     "stand": "OK",
+     "summe": "1f0f5c99c05c11fb6f9d",
+     "url": "https://mendrisio.ch/de/dam/jcr:6bf8d267-4798-4b79-a8b7-2346cea9498a/5.50.90.02%20Ordinanza%20municipale%20concernente%20la%20custodia%20e%20le%20aree%20di%20svago%20e%20di%20sfogo%20dei%20cani.pdf",
+     "zeichen": 23109,
+     "ziel": "https://mendrisio.ch/de/dam/jcr:6bf8d267-4798-4b79-a8b7-2346cea9498a/5.50.90.02%20Ordinanza%20municipale%20concernente%20la%20custodia%20e%20le%20aree%20di%20svago%20e%20di%20sfogo%20dei%20cani.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ti_minusio_cani": {
+   "abdruck": "1ea76c2e3368",
+   "erstmals": "2026-12-03",
+   "fuer": "Minusio (TI)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 125901,
+     "stand": "OK",
+     "summe": "8ddd101727da52079035",
+     "url": "https://minusio.ch/Banca-dati-AMICUS",
+     "zeichen": 6063,
+     "ziel": "https://minusio.ch/Banca-dati-AMICUS"
+    },
+    {
+     "grund": "Antwort 404: Die Adresse gibt es nicht",
+     "linktext": "",
+     "stand": "TOT",
+     "url": "https://minusio.ch/Ordinanza-municipale-sulla-custodia-dei-cani-918cf300"
+    },
+    {
+     "art": "pdf",
+     "bytes": 165747,
+     "erkannt": 0,
+     "linktext": "",
+     "scan": false,
+     "seiten": 2,
+     "stand": "OK",
+     "summe": "701c53491817ab97a0fb",
+     "url": "https://minusio.ch/Ordinanza-municipale-per-il-controllo-degli-impianti-a-combustione-alimentati-con-olio-o-gas-e-potenza-termica-pari-o-inferiore-a-1-MW-legna-con-potenza-termica-pari-o-inferiore-a-70-kW-valida-dal-22-ciclo-a7e9b900",
+     "zeichen": 2003,
+     "ziel": "https://minusio.ch/Ordinanza-municipale-per-il-controllo-degli-impianti-a-combustione-alimentati-con-olio-o-gas-e-potenza-termica-pari-o-inferiore-a-1-MW-legna-con-potenza-termica-pari-o-inferiore-a-70-kW-valida-dal-22-ciclo-a7e9b900"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "ti_rivasanvitale_cani": {
+   "abdruck": "3b59ac938e3b",
+   "erstmals": "2026-12-03",
+   "fuer": "Riva San Vitale (TI)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 270686,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 6,
+     "stand": "OK",
+     "summe": "c25fc245daf681ea9f78",
+     "url": "https://www.rivasanvitale.ch/16-Ordinanza-sulla-custodia-dei-cani-e-sulla-tassa-annuale-aggiornamento-2026-a74d2a00",
+     "zeichen": 15385,
+     "ziel": "https://www.rivasanvitale.ch/16-Ordinanza-sulla-custodia-dei-cani-e-sulla-tassa-annuale-aggiornamento-2026-a74d2a00"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "vd_montreux_demarches_pruefen": {
+   "abdruck": "34a14a91d3b3",
+   "fuer": "Montreux (VD)",
+   "grund": "Antwort 404: Die Adresse gibt es nicht",
+   "stand": "TOT",
+   "teile": [
+    {
+     "grund": "Antwort 404: Die Adresse gibt es nicht",
+     "stand": "TOT",
+     "url": "https://www.montreux.ch/fileadmin/documents/commune-de-montreux.ch/pdf/office_de_la_population/Catalogue_des_demarches.pdf"
+    }
+   ],
+   "versuch": "2026-12-05"
+  },
+  "vd_vevey_impot": {
+   "abdruck": "8ae2e8495d03",
+   "erstmals": "2026-12-03",
+   "fuer": "Vevey (VD)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 468268,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 12,
+     "stand": "OK",
+     "summe": "1abb4b5ef604a46e271f",
+     "url": "https://www.vevey.ch/sites/default/files/2026-11/Arret%C3%A9%20d%27imposition%202026.pdf",
+     "zeichen": 28645,
+     "ziel": "https://www.vevey.ch/sites/default/files/2026-11/Arret%C3%A9%20d%27imposition%202026.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "zg_zug_badeanlagen": {
+   "abdruck": "fb1750d8898a",
+   "erstmals": "2026-12-03",
+   "fuer": "Zug (ZG)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "erlass",
+     "erlass_stand": "Aktuelle Version in Kraft seit: 01.05.2024 (Beschlussdatum: 09.04.2024)",
+     "stand": "OK",
+     "summe": "4448451354f44ec7be40",
+     "titel": "Benützungsordnung für die Seebäder",
+     "url": "https://zug.tlex.ch/app/de/texts_of_law/6.6-7",
+     "zeichen": 9455,
+     "ziel": "https://zug.tlex.ch/app/de/texts_of_law/6.6-7"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "zg_zug_friedhof": {
+   "abdruck": "7ade3f7960b5",
+   "erstmals": "2026-12-03",
+   "fuer": "Zug (ZG)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "erlass",
+     "erlass_stand": "Aktuelle Version in Kraft seit: 01.01.2024 (Beschlussdatum: 28.11.2023)",
+     "stand": "OK",
+     "summe": "97f0be5cfcf7138f4128",
+     "titel": "Benützungsordnung Friedhof St. Michael",
+     "url": "https://zug.tlex.ch/app/de/texts_of_law/8.2-1",
+     "zeichen": 16115,
+     "ziel": "https://zug.tlex.ch/app/de/texts_of_law/8.2-1"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "zh_kloten_polv": {
+   "abdruck": "441861d9de3d",
+   "erstmals": "2026-12-03",
+   "fuer": "Kloten (ZH)",
+   "geholt": "2026-12-03",
+   "pdf": [
+    "zh_kloten_polv.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 822702,
+     "erkannt": 0,
+     "scan": true,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "fb241c3f29f5a1630744",
+     "url": "https://www.kloten.ch/_doc/5437963",
+     "zeichen": 1511,
+     "ziel": "https://www.kloten.ch/_docn/5437963/StR-Beschluss_319-2024_vom_3.12.2024_mit_Unterschrift_Polizeiverordnung.pdf"
+    }
+   ],
+   "versuch": "2026-12-03"
+  },
+  "zh_richterswil_bussen": {
+   "abdruck": "25d4ac38d8de",
+   "erstmals": "2026-12-03",
+   "fuer": "Richterswil (ZH)",
+   "geholt": "2026-12-03",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 43508,
+     "stand": "OK",
+     "summe": "9b66aa0a2f9fe1d53074",
+     "url": "https://www.richterswil.ch/gk-strafrecht",
+     "zeichen": 3195,
+     "ziel": "https://www.richterswil.ch/gk-strafrecht/kapitel/2408"
+    },
+    {
+     "art": "seite",
+     "bytes": 46731,
+     "linktext": "310.11",
+     "stand": "OK",
+     "summe": "fb818c02dc19a67e4d8e",
+     "url": "https://www.richterswil.ch/_rte/information/2186071",
+     "zeichen": 2811,
+     "ziel": "https://www.richterswil.ch/gk-strafrecht/info/2186071"
+    }
+   ],
+   "versuch": "2026-12-03"
+  }
+ },
+ "robots": {
+  "https://ar.ch": {
+   "agenten": [
+    "*"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 4,
+   "stand": "gelesen"
+  },
+  "https://www.aarau.ch": {
+   "agenten": [],
+   "angewandt": [],
+   "regeln": 0,
+   "stand": "gelesen"
+  },
+  "https://www.boudry.ch": {
+   "agenten": [
+    "*",
+    "gptbot"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 4,
+   "stand": "gelesen"
+  },
+  "https://www.landquart.ch": {
+   "agenten": [],
+   "angewandt": [],
+   "regeln": 0,
+   "stand": "gelesen"
+  },
+  "https://www.montreux.ch": {
+   "stand": "keine robots.txt (404): alles erlaubt"
+  }
+ },
+ "stand": "2026-12-05",
+ "zahlen": {
+  "geblieben": 36,
+  "geholt": 1,
+  "liste": 39,
+  "nicht": 2,
+  "wartet": 0
+ }
+}
