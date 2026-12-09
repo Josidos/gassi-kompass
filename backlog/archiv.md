@@ -538,3 +538,19 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
 
 - [x] Capriasca (TI), italienisch: Ordinanza concernente i cani, Art. 9 und 10 (Hunde eingeschränkter Rassen nur einzeln, aree di sfogo mit Aufsicht) `capriasca.ch/Ordinanza-concernente-i-cani-3b4dda00`. Erledigt 2026-12-05: Seite angelegt aus der Ordinanza concernente i cani 2026 (Abholdienst).
+
+## Archiviert am 2026-12-09
+
+### BACKLOG.md, Tote Links
+
+- [x] (ersetzt 2026-12-09, neue Adresse vom Abholdienst, Inhalt unverändert) `ar_vet_tierbetreuung` (Kanton AR, Feld `gewerbe`): TOT am 4.12.2026. Das Veterinäramt hat seine Seiten unter `…/veterinaeramt/tierschutz-und-tiere-halten/` neu geordnet, die neue Adresse ist `…/tierschutz-und-tiere-halten/tierheime-tierpensionen-und-tierbetreuung/`. WebFetch hielt die Freigabe an, am 5.12.2026 in die Abholliste eingetragen (`ar_vet_tierbetreuung_neu`). Erster Lauf ohne Ersatz.
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Saignelégier (JU), französisch: zurückgestellt am 2026-11-28, erneut am 2026-12-03. Die Seite «Règlements» führt das Hundereglement (`saignelegier.ch/FileDownload/Download/30`), das Polizeireglement von 2009 verweist darauf (Art. 44). Das Abrufwerkzeug gab das Reglement, «Quotité et taxes budget 2026» (Download/10665), «Détenteur de chiens» (Download/268) und den Fragebogen für neue Hunde nicht frei. Belegt ist nur die Anmeldung beim Contrôle des habitants, Rue de la Gare 18. Nächster Versuch im Browser. Angelegt am 2026-12-09 mit dem Text vom Abholdienst.
+- [x] Mendrisio (TI), italienisch: zurückgestellt am 2026-11-28, erneut am 2026-12-03. Die Dokumentenliste der Stadt führt die OMCani (5.50.90.02) unter einer neuen Adresse (`jcr:6bf8d267…`, datiert 27. Oktober 2026), das Abrufwerkzeug gab sie nicht frei. Belegt: Registrierung bei der Polizia Città di Mendrisio, Via Franco Zorzi 1; Gebühr CHF 50 für das Zurückgeben gefundener Tiere (Gebührenverordnung 5.1.01.03); laut Medienmitteilung vom 13. November 2026 Pflicht, eine Wasserflasche mitzuführen (Art. 17 cpv. 1, Inkrafttreten nicht genannt). Die Seite «Cani» nennt noch CHF 75 und eine Busse von CHF 250, beides vor der Revision. Nicht angelegt, weil Leine, Verbote und Steuer fehlen. Nächster Versuch im Browser. Angelegt am 2026-12-09 mit dem Text vom Abholdienst.
+- [x] Gambarogno (TI), italienisch: zurückgestellt am 2026-12-03. Die Hundeverordnung fand die Suche nicht, die Liste aller Erlasse (`gambarogno.ch/Tutti-i-regolamenti-e-le-ordinanze-del-Comune-di-Gambarogno-b1cb9e00`) gab das Abrufwerkzeug nicht frei. Im Albo steht ein «Volantino custodia cani» vom 8. Februar 2024. Nächster Versuch im Browser. Angelegt am 2026-12-09 mit dem Text vom Abholdienst.
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Riva San Vitale (TI), italienisch: Ordinanza sulla custodia dei cani e sulla tassa annuale (aggiornamento 2026), Leine für alle Hunde `rivasanvitale.ch/16-Ordinanza-sulla-custodia-dei-cani-e-sulla-tassa-annuale-aggiornamento-2026-a74d2a00`. Angelegt am 2026-12-09 mit dem Text vom Abholdienst.
