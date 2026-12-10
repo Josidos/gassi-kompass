@@ -2,7 +2,7 @@
 
 Gehört zu `BACKLOG.md`, Abschnitt 3. Seit dem 3. Dezember 2026 lässt Joss Dokumente und Recherchen von anderen Werkzeugen holen (Manus, ChatGPT, Perplexity, Gemini, Grok) und schickt die Ergebnisse in eine Sitzung. Claude prüft jede Angabe selbst, bevor sie auf eine Seite kommt (Qualitätsregeln 1 und 2). Gelieferte PDF gelten wie in den Runden vom 29. November und 3. Dezember: Text lokal lesen, Scans am Bild prüfen, Herkunft über die amtliche Seite bestätigen, die das Dokument verlinkt.
 
-**Regel für den Lauf:** Gemeinden und Dokumente aus einem offenen Teil C oder D nimmt der Lauf nicht vor. Das Abrufwerkzeug kommt an diese Dokumente nicht heran, ein Versuch kostet nur Guthaben. Eine Lieferung wertet Claude in einer Sitzung aus und hakt den Teil danach hier ab.
+**Regel für den Lauf:** Gemeinden und Dokumente aus einem offenen Paket (M1 bis M3, C1 bis C3, siehe «Bestellt am 10. Dezember 2026») nimmt der Lauf nicht vor. Das Abrufwerkzeug kommt an diese Dokumente nicht heran, ein Versuch kostet nur Guthaben. Eine Lieferung wertet Claude in einer Sitzung aus und hakt den Teil danach hier ab.
 
 **Zuerst der Abholdienst** (seit 3. Dezember 2026, siehe «Abholdienst» im Handbuch): Dokumente, deren Adresse oder verlinkende Seite bekannt ist, kommen in `backlog/abholliste.json` und werden von einer GitHub Action geholt. An andere Werkzeuge oder auf die Klickliste für Joss geht nur, was der Abholdienst nicht bekommt (Stand «ROBOTS», «ABGEWIESEN», «KEIN LINK») oder dessen Adresse niemand kennt.
 
@@ -18,11 +18,25 @@ Nicht gefunden (Adresse neu suchen): Arosa, Reglement 610.110 (`gemeindearosa.ch
 
 Stand 3. Dezember 2026, 15 Uhr: Der erste Durchgang des Abholdienstes hat 41 von 49 Einträgen geholt. Teil C und Teil D sind darum gekürzt auf das, was er nicht bekam oder dessen Adresse niemand kennt (Tramelan, La Tour-de-Peilz, Prilly Steuer, Marly, Losone, Gordola, Blenio, Caslano; Amriswil, Weinfelden, Solothurn, Biberist, Freienbach, St. Moritz, Arosa Reglement, Wil Hundesteuer, Uzwil, Horgen, Kloten, Richterswil Bussen, Muri bei Bern, Münsingen, Zug Stadtratsbeschluss, Infoblatt Kanton Zug, Thayngen, Beringen, Naters, Visp, Riehen, Tafers). Die Aufzählungen unten nennen noch den ersten Umfang.
 
-- [ ] Teil C (Manus): PDF für JU (Courrendlin, Saignelégier, Courgenay, Le Noirmont, Courtételle, Alle), NE (La Grande Béroche, Boudry), BE (Tramelan), VD (Vevey, La Tour-de-Peilz, Prilly), VS (Sierre), FR (Marly) und TI (Ascona, Gambarogno, Collina d'Oro, Mendrisio, Minusio, Bellinzona, Chiasso; zweite Priorität Capriasca, Losone, Riva San Vitale, Gordola, Blenio, Caslano).
-- [ ] Teil D (ChatGPT, Agent-Modus): PDF für Wohlen, Lenzburg (Friedhof), Pratteln, Binningen, Amriswil, Weinfelden, Solothurn, Grenchen, Biberist, Freienbach, St. Moritz, Arosa, Wil, Uzwil, Horgen, Kloten, Richterswil (Bussen, Schönenwirt), Muri bei Bern, Münsingen, Stadt und Kanton Zug, Glarus Nord, Thayngen, Beringen, Arth, Landquart, Naters, Visp, Sachseln, Riehen, Tafers, Düdingen.
-- [ ] Teil E (Perplexity): neue Gemeinden in VD, VS, FR, NE und GE (je 6) und im Misox, Bergell und Puschlav; dazu die Tabelle zum Berner Jura, die der Lieferung vom 3. Dezember fehlte.
-- [ ] Teil F (Gemini, Deep Research): neue Gemeinden, Durchgang 1 ZH, BE, AG, SG, LU, Durchgang 2 TG, SO, BL, SZ, ZG, SH, GR, FR, VS (je 5).
-- [ ] Teil G (Grok): Hundesteuer 2027 aller Gemeindeseiten ausser Aargau (dort kantonal).
+- [ ] (ruht seit 10.12.2026: Neue Gemeinden braucht es vorerst nicht, der Vorrat reicht) Teil E (Perplexity): neue Gemeinden in VD, VS, FR, NE und GE (je 6) und im Misox, Bergell und Puschlav; dazu die Tabelle zum Berner Jura, die der Lieferung vom 3. Dezember fehlte.
+- [ ] (ruht seit 10.12.2026, wie Teil E) Teil F (Gemini, Deep Research): neue Gemeinden, Durchgang 1 ZH, BE, AG, SG, LU, Durchgang 2 TG, SO, BL, SZ, ZG, SH, GR, FR, VS (je 5).
+
+## Bestellt am 10. Dezember 2026
+
+Joss hat je mehrere Konten bei Manus, ChatGPT, Grok und Gemini. Darum gibt es Pakete mit getrennten Listen, keine Gemeinde steht in zwei Paketen.
+
+**Adress-Pakete (Manus, ChatGPT).** Die Werkzeuge liefern keine Dateien mehr, sondern je Dokument die Adresse und die Seite, die es verlinkt, als Semikolon-CSV im Text (Spalten: Paket, Kanton, Gemeinde, Titel, Art, Datum des Erlasses, In Kraft seit, Letzte Änderung, Adresse des Dokuments, Verlinkt auf Seite, Sprache, Artikel zu Hunden, Hundesteuer laut Dokument, Hinweise). Claude trägt die Adressen in einer Sitzung in `backlog/abholliste.json` ein, der Abholdienst holt und prüft sie. Was in der Lieferung zum Inhalt steht (Artikel, Beträge), ist nur ein Wegweiser.
+
+- [ ] Paket M1 (Manus, 14 Gemeinden): La Tour-de-Peilz (VD), Prilly (VD), Montreux (VD), Blonay - Saint-Légier (VD), Corsier-sur-Vevey (VD), Chardonne (VD), Bex (VD), Echallens (VD), Buchillon (VD), Baulmes (VD), Chavannes-des-Bois (VD), Belmont-sur-Yverdon (VD), Chalais (VS), Aire-la-Ville (GE).
+- [ ] Paket M2 (Manus, 14 Gemeinden): Tramelan (BE), La Neuveville (BE), Valbirse (BE), Tavannes (BE), Reconvilier (BE), Plateau de Diesse (BE), Péry-La Heutte (BE), Sonceboz-Sombeval (BE), Sauge (BE), Val Terbi (JU), Cortaillod (NE), Cressier (NE), Cornaux (NE), Marly (FR).
+- [ ] Paket M3 (Manus, 14 Gemeinden): Losone (TI), Gordola (TI), Blenio (TI), Caslano (TI), Paradiso (TI), Muralto (TI), Agno (TI), Stabio (TI), Morbio Inferiore (TI), Balerna (TI), Cadenazzo (TI), Tenero-Contra (TI), Monteceneri (TI), Brissago (TI).
+- [ ] Paket C1 (ChatGPT, 20 Gemeinden): Horgen (ZH), Kloten (ZH), Hinwil (ZH), Wil (SG), Uzwil (SG), Rorschach (SG), Amriswil (TG), Weinfelden (TG), Romanshorn (TG), St. Moritz (GR), Arosa (GR), Thusis (GR), Zizers (GR), Klosters (GR), Herisau (AR), Teufen (AR), Heiden (AR), Speicher (AR), Thayngen (SH), Stein am Rhein (SH).
+- [ ] Paket C2 (ChatGPT, 22 Gemeinden): Solothurn (SO), Biberist (SO), Gerlafingen (SO), Derendingen (SO), Trimbach (SO), Dornach (SO), Birsfelden (BL), Oberwil (BL), Therwil (BL), Arlesheim (BL), Münchenstein (BL), Bettingen (BS), Riehen (BS), Muri bei Bern (BE), Münsingen (BE), Zollikofen (BE), Interlaken (BE), Grindelwald (BE), Nidau (BE), Evilard/Leubringen (BE), Aarau (AG), Bremgarten (AG).
+- [ ] Paket C3 (ChatGPT, 20 Gemeinden): Stadt Zug (ZG), Kanton Zug, Menzingen (ZG), Freienbach (SZ), Stans (NW), Hergiswil (NW), Buochs (NW), Ennetbürgen (NW), Stansstad (NW), Giswil (OW), Bezirk Appenzell (AI), Schwende-Rüte (AI), Oberegg (AI), Gonten (AI), Schlatt-Haslen (AI), Tafers (FR), Zermatt (VS), Leuk (VS), Naters (VS), Visp (VS).
+
+**Pakete zur Hundesteuer 2027 (Grok S1 bis S3, Gemini S4 bis S6).** Je 27 oder 28 Gemeinden, zusammen alle 167 Gemeindeseiten ausser Aargau (Stand der Seiten: 10. Dezember 2026, 20:55 Uhr, ohne die vier Gemeinden des zweiten Durchgangs der Kette). Die Werkzeuge melden je Gemeinde, ob ein amtlicher Beschluss oder eine amtliche Seite für 2027 einen anderen Betrag nennt, mit Adresse und Zitat. Claude prüft jeden Treffer an der Quelle. Für den Kalender im Januar («alle Karten zu Hundesteuer und Hundetaxe») heisst das: zuerst die gemeldeten Gemeinden.
+
+- [ ] Pakete S1 bis S6: Hundesteuer 2027.
 
 ## Erfahrungen mit den bisherigen Lieferungen
 

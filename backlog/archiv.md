@@ -607,3 +607,11 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
 
 - [x] Courrendlin (JU), französisch: zurückgestellt am 2026-12-03. Belegt sind nur die Taxe von CHF 80 für 2026 (Präsentation und Protokoll der Gemeindeversammlung vom 8. Dezember 2025) und die Rechnung im Mai. Das Reglement (`courrendlin.ch/Htdocs/Files/v/8637.pdf/Reglement-concernant-la-garde-et-la-taxe-des-chiens.pdf`, verlinkt auf «Règlements communaux») und die Seiten «Taxe chiens» und «Détention d'animaux» gab das Abrufwerkzeug nicht frei. Nächster Versuch im Browser. Erledigt am 2026-12-10 (Kette Abholdienst, Glied 2, Texte vom Abholdienst).
+
+## Archiviert am 2026-12-10
+
+### backlog/zulieferung.md, Bestellt am 3. Dezember 2026
+
+- [x] (ersetzt am 10.12.2026 durch die Pakete M1 bis M3) Teil C (Manus): PDF für JU (Courrendlin, Saignelégier, Courgenay, Le Noirmont, Courtételle, Alle), NE (La Grande Béroche, Boudry), BE (Tramelan), VD (Vevey, La Tour-de-Peilz, Prilly), VS (Sierre), FR (Marly) und TI (Ascona, Gambarogno, Collina d'Oro, Mendrisio, Minusio, Bellinzona, Chiasso; zweite Priorität Capriasca, Losone, Riva San Vitale, Gordola, Blenio, Caslano).
+- [x] (ersetzt am 10.12.2026 durch die Pakete C1 bis C3) Teil D (ChatGPT, Agent-Modus): PDF für Wohlen, Lenzburg (Friedhof), Pratteln, Binningen, Amriswil, Weinfelden, Solothurn, Grenchen, Biberist, Freienbach, St. Moritz, Arosa, Wil, Uzwil, Horgen, Kloten, Richterswil (Bussen, Schönenwirt), Muri bei Bern, Münsingen, Stadt und Kanton Zug, Glarus Nord, Thayngen, Beringen, Arth, Landquart, Naters, Visp, Sachseln, Riehen, Tafers, Düdingen.
+- [x] (ersetzt am 10.12.2026 durch die Pakete S1 bis S6) Teil G (Grok): Hundesteuer 2027 aller Gemeindeseiten ausser Aargau (dort kantonal).
