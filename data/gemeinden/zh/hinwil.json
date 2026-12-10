@@ -1,0 +1,44 @@
+{
+  "id": "hinwil",
+  "kanton": "zh",
+  "bfs": 117,
+  "name": "Hinwil",
+  "ort": "Hinwil",
+  "in_ort": "in Hinwil",
+  "geprueft": "2026-12-11",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 180 pro Hund und Jahr",
+      "text": "Die jährliche Hundeabgabe beträgt in Hinwil CHF 180 pro Hund, darin sind CHF 30 Gebühren des Kantons enthalten. Die Hälfte zahlst du, wenn du den Hund erst nach dem 30. Juni übernimmst oder er erst dann drei Monate alt wird. Befreit sind mit Nachweis Dienst- und Militärhunde, Schweiss-, Sanitäts-, Lawinen- und Katastrophenhunde, Begleit-, Hilfs- und Therapiehunde sowie Blindenführhunde. Stirbt dein Hund, zahlst du für einen Ersatzhund bis zum Ende des Abgabejahres nichts. Schaffst du keinen Ersatzhund an und stirbt der Hund vor dem 30. Juni, bekommst du die Hälfte zurück. Den Betrag von CHF 180 nennt auch der Gebührentarif, der ab 1. Januar 2027 gilt.",
+      "quellen": [
+        "zh_hinwil_hunde",
+        "zh_hinwil_gebuehrentarif"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen bei den Einwohnerdiensten, CHF 20",
+      "text": "Hunde, die älter als drei Monate sind, meldest du innert 10 Tagen bei der Gemeindeverwaltung Hinwil, Einwohnerdienste, Dürntnerstrasse 8, an. Mitbringen: Hundeausweis (Impfpass oder Heimtierpass) und die Bestätigung der Kurse, die du schon besucht hast. Hältst du zum ersten Mal einen Hund, meldest du dich vorher bei den Einwohnerdiensten: Sie erfassen dich in der Datenbank AMICUS, erst danach kann die Tierärztin oder der Tierarzt deinen Hund registrieren. Abgabe, Übernahme, Ausfuhr und Tod des Hundes meldest du innert derselben Frist. Die Anmeldegebühr beträgt CHF 20 pro Hund.",
+      "quellen": [
+        "zh_hinwil_hunde"
+      ]
+    },
+    {
+      "titel": "Gebühren",
+      "wert": "verspätete Anmeldung: CHF 40",
+      "text": "Der Gebührentarif, der ab 1. Januar 2027 gilt, nennt für Hunde: Hundeabgabe CHF 180 pro Jahr, Anmeldegebühr CHF 20, Meldegebühr für eine verspätete Anmeldung ab 10 Tagen CHF 40. Muss die Gemeinde eine Meldung an die Hundedatenbank für dich erledigen, kostet das nach Aufwand CHF 40 bis CHF 150 (Ziff. 5.12).",
+      "quellen": [
+        "zh_hinwil_gebuehrentarif"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "aufnehmen und in die Sammelstellen",
+      "text": "Hundekot nimmst du auf und wirfst ihn in die dafür bezeichneten Sammelstellen. Wer Tiere hält, sorgt dafür, dass sie Strassen, Gehwege, Parkanlagen, landwirtschaftliche Kulturflächen und Grundstücke Dritter nicht verunreinigen (Polizeiverordnung, Art. 13).",
+      "quellen": [
+        "zh_hinwil_polizeiverordnung"
+      ]
+    }
+  ]
+}

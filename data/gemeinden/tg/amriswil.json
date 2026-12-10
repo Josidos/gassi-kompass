@@ -1,0 +1,36 @@
+{
+  "id": "amriswil",
+  "kanton": "tg",
+  "bfs": 4461,
+  "name": "Amriswil",
+  "ort": "Amriswil",
+  "in_ort": "in Amriswil",
+  "geprueft": "2026-12-11",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 80 für den ersten Hund, CHF 130 für jeden weiteren",
+      "text": "Für einen Hund zahlst du in Amriswil CHF 80 im Jahr, für jeden weiteren Hund CHF 130. Die Rechnung geht an alle, die einen Hund halten, der älter als fünf Monate ist. Mit der Hundesteuer unterhält die Stadt die Robidog-Kübel. Robidog-Säcke bekommst du gratis bei den Einwohnerdiensten (Mitteilung der Stadt vom 26. März 2026).",
+      "quellen": [
+        "tg_amriswil_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Hundekontrollstelle, Arbonerstrasse 2",
+      "text": "Jeden Hund, der älter als fünf Monate ist, meldest du bei der Hundekontrollstelle der Stadt an, auch zusätzliche oder neue Hunde. Die Hundekontrollstelle gehört zu den Einwohnerdiensten an der Arbonerstrasse 2 und ist für das An- und Abmelden der Hunde zuständig.",
+      "quellen": [
+        "tg_amriswil_hundesteuer",
+        "tg_amriswil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf der ganzen Sportanlage Tellenfeld",
+      "text": "Auf den Aussenplätzen der Sportanlagen Tellenfeld gilt auf der ganzen Anlage Leinenpflicht. Für Training und Wettkampf mit Hunden gibt es einen eigenen Hundetrainingsplatz an der Sportplatzstrasse (Betriebsreglement, Art. 28).",
+      "quellen": [
+        "tg_amriswil_tellenfeld"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "st-moritz",
+  "kanton": "gr",
+  "bfs": 3787,
+  "uebersetzt_aus": "de",
+  "original": "5662c3f96af2",
+  "name": "St. Moritz",
+  "ort": "St. Moritz",
+  "in_ort": "à St. Moritz",
+  "einleitung": "Les règles sur les chiens de la commune figurent dans le Polizeigesetz (loi sur la police) du 12 février 2017, modifié en dernier lieu le 26 novembre 2025. L'impôt sur les chiens est réglé par le Steuergesetz (loi sur les impôts) de la commune, les montants des amendes par la Verordnung über die Ordnungsbussen (ordonnance sur les amendes d'ordre), deux révisions partielles en vigueur depuis le 1er février 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 150 par chien et par an",
+      "text": "L'impôt sur les chiens est de CHF 150 par chien et par an. Vous le payez si vous habitez à St. Moritz le 1er juillet et détenez alors un chien de plus de six mois. Il n'y a pas de décompte au mois. Sont exonérés les chiens d'assistance et d'accompagnement de personnes handicapées, les chiens d'avalanche, de catastrophe et de recherche en surface d'une organisation de sauvetage reconnue, les chiens de service de l'armée, du Corps des gardes-frontière et de la police ainsi que les chiens de protection des troupeaux (Steuergesetz, art. 10a).",
+      "quellen": [
+        "gr_stmoritz_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 14 jours à la Gemeindepolizei",
+      "text": "Si vous habitez à St. Moritz, vous annoncez votre chien à la Gemeindepolizei (police communale) dans les 14 jours, dès qu'il a plus de trois mois (Polizeigesetz, art. 14).",
+      "quellen": [
+        "gr_stmoritz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "bâtiments administratifs, sites scolaires, places de jeux, installations sportives, cimetières, parcs",
+      "text": "Dans les bâtiments administratifs, sur les sites des écoles et des jardins d'enfants, sur les places de jeux pour enfants, sur les installations sportives, dans les cimetières et dans les parcs publics, vous tenez votre chien en laisse, pour autant que les chiens y soient admis. Vous ne devez le laisser courir nulle part sans surveillance. Vous éliminez les crottes immédiatement, sur tout le territoire bâti, sur le domaine public et privé, sur les terres agricoles ainsi que sur et le long des routes et des chemins, y compris les chemins de promenade et de randonnée (Polizeigesetz, art. 14).",
+      "quellen": [
+        "gr_stmoritz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "non tenu en laisse : CHF 50",
+      "text": "La Verordnung über die Ordnungsbussen indique pour les chiens : chien non tenu en laisse aux endroits où la laisse est obligatoire CHF 50, chien laissé courir sans surveillance CHF 100, crottes non éliminées immédiatement CHF 100.",
+      "quellen": [
+        "gr_stmoritz_bussen"
+      ]
+    }
+  ]
+}

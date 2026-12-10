@@ -1,0 +1,37 @@
+{
+  "id": "amriswil",
+  "kanton": "tg",
+  "bfs": 4461,
+  "uebersetzt_aus": "de",
+  "original": "8138bf4553d4",
+  "name": "Amriswil",
+  "ort": "Amriswil",
+  "in_ort": "à Amriswil",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80 pour le premier chien, CHF 130 pour chaque chien supplémentaire",
+      "text": "Pour un chien, vous payez CHF 80 par an à Amriswil, pour chaque chien supplémentaire CHF 130. La facture est envoyée à toutes les personnes qui détiennent un chien de plus de cinq mois. Avec l'impôt sur les chiens, la ville entretient les conteneurs Robidog. Vous obtenez des sacs Robidog gratuitement auprès des Einwohnerdienste (services des habitants) (communication de la ville du 26 mars 2026).",
+      "quellen": [
+        "tg_amriswil_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Hundekontrollstelle (contrôle des chiens), Arbonerstrasse 2",
+      "text": "Vous annoncez chaque chien de plus de cinq mois à la Hundekontrollstelle de la ville, y compris les chiens supplémentaires ou nouveaux. La Hundekontrollstelle fait partie des Einwohnerdienste (services des habitants) à l'Arbonerstrasse 2 et est compétente pour l'annonce de l'arrivée et du départ des chiens.",
+      "quellen": [
+        "tg_amriswil_hundesteuer",
+        "tg_amriswil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "sur toute l'installation sportive de Tellenfeld",
+      "text": "Sur les terrains extérieurs des installations sportives de Tellenfeld, la laisse est obligatoire sur toute l'installation. Pour l'entraînement et la compétition avec des chiens, il existe un terrain d'entraînement canin propre à la Sportplatzstrasse (Betriebsreglement, règlement d'exploitation, art. 28).",
+      "quellen": [
+        "tg_amriswil_tellenfeld"
+      ]
+    }
+  ]
+}

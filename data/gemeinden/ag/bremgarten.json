@@ -1,0 +1,37 @@
+{
+  "id": "bremgarten",
+  "kanton": "ag",
+  "bfs": 4063,
+  "name": "Bremgarten",
+  "ort": "Bremgarten",
+  "in_ort": "in Bremgarten",
+  "geprueft": "2026-12-11",
+  "hinweis_heute": "In Bremgarten führst du deinen Hund im Wald und am Waldrand das ganze Jahr an der Leine, ebenso auf verkehrsreichen Strassen und Plätzen.",
+  "einleitung": "Die Hunderegeln der Stadt stehen im Polizeireglement, in Kraft seit 1. Mai 2008 (Stand des Reglements: 2014), samt Anhang mit den Ordnungsbussen.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen und Plätze, Wald und Waldrand",
+      "text": "Auf verkehrsreichen Strassen und Plätzen, im Wald und am Waldrand führst du deinen Hund an der Leine, das ganze Jahr. Vorbehalten bleiben die Ausnahmen der Jagdgesetzgebung. Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. In besonderen Fällen kann der Stadtrat für einen Hund Maulkorb oder Leine anordnen. Den Kot deines Hundes sammelst du ein und entsorgst ihn (Polizeireglement, § 29).",
+      "quellen": [
+        "ag_bremgarten_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen bei der Regionalpolizei",
+      "text": "Deinen Hund meldest du innert 10 Tagen nach dem Zuzug oder der Übernahme bei der Regionalpolizei an, am Schalter mit einer Kopie des Heimtierausweises und dem Nachweis der Registrierung bei AMICUS oder online. Änderungen wie Name, Halter, Adresse oder Tod des Hundes meldest du ebenfalls innert 10 Tagen. Die Hundetaxe wird jedes Jahr Anfang Mai fällig.",
+      "quellen": [
+        "ag_bremgarten_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Leinenpflicht missachtet: CHF 50",
+      "text": "Der Anhang zum Polizeireglement nennt für Hunde: Hund unbeaufsichtigt laufen gelassen CHF 100, Leinenpflicht auf verkehrsreichen Strassen, Plätzen, im Wald und am Waldrand missachtet CHF 50, im Wiederholungsfall CHF 100, Kot auf öffentlichem Grund nicht richtig entsorgt CHF 50.",
+      "quellen": [
+        "ag_bremgarten_polizeireglement"
+      ]
+    }
+  ]
+}

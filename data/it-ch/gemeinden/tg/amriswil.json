@@ -1,0 +1,37 @@
+{
+  "id": "amriswil",
+  "kanton": "tg",
+  "bfs": 4461,
+  "uebersetzt_aus": "de",
+  "original": "8138bf4553d4",
+  "name": "Amriswil",
+  "ort": "Amriswil",
+  "in_ort": "ad Amriswil",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 80 per il primo cane, CHF 130 per ogni cane in più",
+      "text": "Per un cane paghi CHF 80 all'anno ad Amriswil, per ogni cane in più CHF 130. La fattura va a tutti coloro che detengono un cane di età superiore a cinque mesi. Con l'imposta sui cani la città mantiene i contenitori Robidog. I sacchetti Robidog li ricevi gratuitamente presso gli Einwohnerdienste (servizi agli abitanti) (comunicazione della città del 26 marzo 2026).",
+      "quellen": [
+        "tg_amriswil_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Hundekontrollstelle (controllo dei cani), Arbonerstrasse 2",
+      "text": "Ogni cane di età superiore a cinque mesi lo notifichi alla Hundekontrollstelle della città, anche i cani supplementari o nuovi. La Hundekontrollstelle fa parte degli Einwohnerdienste (servizi agli abitanti) all'Arbonerstrasse 2 ed è competente per la notifica dell'arrivo e della partenza dei cani.",
+      "quellen": [
+        "tg_amriswil_hundesteuer",
+        "tg_amriswil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "su tutto l'impianto sportivo di Tellenfeld",
+      "text": "Sui campi esterni degli impianti sportivi di Tellenfeld vige l'obbligo di guinzaglio su tutto l'impianto. Per l'allenamento e la competizione con i cani c'è un campo di addestramento canino apposito alla Sportplatzstrasse (Betriebsreglement, regolamento d'esercizio, art. 28).",
+      "quellen": [
+        "tg_amriswil_tellenfeld"
+      ]
+    }
+  ]
+}

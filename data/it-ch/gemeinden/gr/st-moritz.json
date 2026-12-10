@@ -1,0 +1,45 @@
+{
+  "id": "st-moritz",
+  "kanton": "gr",
+  "bfs": 3787,
+  "uebersetzt_aus": "de",
+  "original": "5662c3f96af2",
+  "name": "St. Moritz",
+  "ort": "St. Moritz",
+  "in_ort": "a St. Moritz",
+  "einleitung": "Le regole sui cani del Comune si trovano nel Polizeigesetz (legge sulla polizia) del 12 febbraio 2017, modificato da ultimo il 26 novembre 2025. L'imposta sui cani è regolata dallo Steuergesetz (legge sulle imposte) del Comune, gli importi delle multe dalla Verordnung über die Ordnungsbussen (ordinanza sulle multe disciplinari), due revisioni parziali in vigore dal 1° febbraio 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 150 per cane e anno",
+      "text": "L'imposta sui cani è di CHF 150 per cane e anno. La paghi se il 1° luglio abiti a St. Moritz e detieni allora un cane di età superiore a sei mesi. Non c'è un conteggio per mese. Sono esenti i cani di assistenza e di accompagnamento di persone con disabilità, i cani da valanga, da catastrofe e da ricerca in superficie di un'organizzazione di soccorso riconosciuta, i cani di servizio dell'esercito, del Corpo delle guardie di confine e della polizia nonché i cani da protezione del bestiame (Steuergesetz, art. 10a).",
+      "quellen": [
+        "gr_stmoritz_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 14 giorni alla Gemeindepolizei",
+      "text": "Se abiti a St. Moritz, notifichi il tuo cane alla Gemeindepolizei (polizia comunale) entro 14 giorni, non appena ha più di tre mesi (Polizeigesetz, art. 14).",
+      "quellen": [
+        "gr_stmoritz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "edifici amministrativi, aree scolastiche, parchi giochi, impianti sportivi, cimiteri, parchi",
+      "text": "Negli edifici amministrativi, nelle aree di scuole e scuole dell'infanzia, nei parchi giochi per bambini, negli impianti sportivi, nei cimiteri e nei parchi pubblici tieni il cane al guinzaglio, purché i cani vi siano ammessi. Non devi lasciarlo libero da nessuna parte senza sorveglianza. Gli escrementi li rimuovi subito, su tutto il territorio edificato, su suolo pubblico e privato, sui terreni agricoli nonché su strade e sentieri e lungo di essi, compresi i sentieri per passeggiate e per escursioni (Polizeigesetz, art. 14).",
+      "quellen": [
+        "gr_stmoritz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "non tenuto al guinzaglio: CHF 50",
+      "text": "La Verordnung über die Ordnungsbussen indica per i cani: cane non tenuto al guinzaglio nei luoghi con obbligo di guinzaglio CHF 50, cane lasciato libero senza sorveglianza CHF 100, escrementi non rimossi subito CHF 100.",
+      "quellen": [
+        "gr_stmoritz_bussen"
+      ]
+    }
+  ]
+}

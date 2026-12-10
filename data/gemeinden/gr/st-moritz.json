@@ -1,0 +1,44 @@
+{
+  "id": "st-moritz",
+  "kanton": "gr",
+  "bfs": 3787,
+  "name": "St. Moritz",
+  "ort": "St. Moritz",
+  "in_ort": "in St. Moritz",
+  "geprueft": "2026-12-11",
+  "einleitung": "Die Hunderegeln der Gemeinde stehen im Polizeigesetz vom 12. Februar 2017, zuletzt geändert am 26. November 2025. Die Hundesteuer regelt das Steuergesetz der Gemeinde, die Beträge der Bussen die Verordnung über die Ordnungsbussen, beide Teilrevisionen in Kraft seit 1. Februar 2026.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 150 pro Hund und Jahr",
+      "text": "Die Hundesteuer beträgt CHF 150 pro Hund und Jahr. Sie zahlst du, wenn du am 1. Juli in St. Moritz wohnst und dann einen Hund hältst, der älter als sechs Monate ist. Eine Abrechnung nach Monaten gibt es nicht. Befreit sind Hilfs- und Begleithunde von Menschen mit Behinderung, Lawinen-, Katastrophen- und Flächensuchhunde einer anerkannten Rettungsorganisation, Diensthunde von Armee, Grenzwachtkorps und Polizei sowie Herdenschutzhunde (Steuergesetz, Art. 10a).",
+      "quellen": [
+        "gr_stmoritz_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 14 Tagen bei der Gemeindepolizei",
+      "text": "Wohnst du in St. Moritz, meldest du deinen Hund der Gemeindepolizei innert 14 Tagen, sobald er älter als drei Monate ist (Polizeigesetz, Art. 14).",
+      "quellen": [
+        "gr_stmoritz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Verwaltungsgebäude, Schulareale, Spielplätze, Sportanlagen, Friedhöfe, Parks",
+      "text": "In Verwaltungsgebäuden, auf Schulhaus- und Kindergartenarealen, auf Kinderspielplätzen, auf Sportanlagen, auf Friedhöfen und in öffentlichen Parkanlagen führst du deinen Hund an der Leine, sofern Hunde dort zugelassen sind. Ohne Aufsicht darfst du ihn nirgends laufen lassen. Den Kot beseitigst du sofort, im ganzen Siedlungsgebiet auf öffentlichem und privatem Grund, auf landwirtschaftlichem Nutzland sowie auf und entlang von Strassen und Wegen, auch Spazier- und Wanderwegen (Polizeigesetz, Art. 14).",
+      "quellen": [
+        "gr_stmoritz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "nicht angeleint: CHF 50",
+      "text": "Die Verordnung über die Ordnungsbussen nennt für Hunde: Hund an den Orten mit Leinenpflicht nicht angeleint CHF 50, Hund unbeaufsichtigt laufen gelassen CHF 100, Hundekot nicht sofort beseitigt CHF 100.",
+      "quellen": [
+        "gr_stmoritz_bussen"
+      ]
+    }
+  ]
+}

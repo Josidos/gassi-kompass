@@ -1,0 +1,38 @@
+{
+  "id": "bremgarten",
+  "kanton": "ag",
+  "bfs": 4063,
+  "uebersetzt_aus": "de",
+  "original": "e5c00c00e789",
+  "name": "Bremgarten",
+  "ort": "Bremgarten",
+  "in_ort": "à Bremgarten",
+  "hinweis_heute": "À Bremgarten, vous tenez votre chien en laisse toute l'année dans la forêt et à la lisière, de même que dans les rues et sur les places à forte circulation.",
+  "einleitung": "Les règles sur les chiens de la ville figurent dans le Polizeireglement (règlement de police), en vigueur depuis le 1er mai 2008 (état du règlement : 2014), avec l'annexe contenant les amendes d'ordre.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "rues et places à forte circulation, forêt et lisière",
+      "text": "Dans les rues et sur les places à forte circulation, ainsi que dans la forêt et à la lisière, vous tenez votre chien en laisse, toute l'année. Les exceptions de la législation sur la chasse sont réservées. Vous ne devez pas laisser votre chien courir sans surveillance. Dans des cas particuliers, le Stadtrat (conseil municipal) peut ordonner la muselière ou la laisse pour un chien. Vous ramassez les crottes de votre chien et les éliminez (Polizeireglement, § 29).",
+      "quellen": [
+        "ag_bremgarten_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 10 jours à la Regionalpolizei",
+      "text": "Vous annoncez votre chien à la Regionalpolizei (police régionale) dans les 10 jours suivant votre arrivée ou la prise en charge, au guichet avec une copie du passeport pour animaux de compagnie et la preuve de l'enregistrement dans AMICUS, ou en ligne. Vous annoncez aussi dans les 10 jours les changements tels que le nom, le détenteur, l'adresse ou la mort du chien. L'impôt sur les chiens est dû chaque année début mai.",
+      "quellen": [
+        "ag_bremgarten_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "laisse obligatoire non respectée : CHF 50",
+      "text": "L'annexe au Polizeireglement indique pour les chiens : chien laissé courir sans surveillance CHF 100, laisse obligatoire non respectée dans les rues et sur les places à forte circulation, dans la forêt et à la lisière CHF 50, en cas de récidive CHF 100, crottes sur le domaine public mal éliminées CHF 50.",
+      "quellen": [
+        "ag_bremgarten_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -684,3 +684,22 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
 
 - [x] Boudry (NE), nachprüfen: Am 2026-12-03 mit den Arrêtés zur Hundetaxe (2005 und 2025) ergänzt. Offen: Der Recueil systématique verlinkt das Règlement de police vom 21. Mai 1987 unter `…/Documents/2026/dossiers_pdf/19870521_CG_Reglement_de_police.pdf`, das Abrufwerkzeug gab die Datei nicht frei. Mit der Fassung im Ordner 2022 (Quelle `ne_boudry_police`) vergleichen. Offen sind auch die Reglemente zum Schwimmbad Vauvilliers und zu den Sportanlagen Buchilles. Erledigt 2026-12-11 (Kette Vorrat, Glied 6): Fassung im Recueil 2026 abgeholt, Hundekapitel stimmt mit der Seite überein, Quelle auf die neue Adresse umgestellt. Schwimmbad Vauvilliers: Hundeverbot ergänzt. Sportanlagen Buchilles: nichts zu Hunden.
+
+## Archiviert am 2026-12-11
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Amriswil (TG): zurückgestellt am 2026-11-17. Nur die Meldestelle belegt (Hundekontrollstelle der Einwohnerdienste). Die Seite der Stadt nennt weder Steuerbetrag noch Orte, die Mitteilung zu den Hundesteuer-Rechnungen war nicht abrufbar. Erledigt am 2026-12-11 (Abholdienst): Seite mit Steuer, Hundekontrollstelle und Leine Tellenfeld.
+- [x] St. Moritz (GR): zurückgestellt am 2026-11-21. Lesbar war nur die Fassung des Polizeigesetzes von 2017 (Art. 14: Leine in Verwaltungsgebäuden, auf Schul- und Kindergartenarealen, Kinderspielplätzen, Sportanlagen, Friedhöfen und in Parkanlagen, Kot, Meldung innert 14 Tagen bei der Gemeindepolizei, Busse Fr. 50 bis 5000, Hundesteuer CHF 150 im Anhang). Die Gesetzessammlung verlinkt eine Teilrevision vom 26. November 2025, in Kraft seit 1. Februar 2026, die nicht abrufbar war. Ohne die geltende Fassung nichts veröffentlicht. Hinweis aus externer Recherche vom 29.11.2026, ungeprüft: Polizeigesetz vom 12.2.2017, Änderungen 25.2.2021 und 30.6.2022, Art. 14 Abs. 1 (Leine in Verwaltungsgebäuden, Schul- und Kindergartenarealen, Spielplätzen, Sportanlagen, Friedhöfen, Parks), amtliche Fassung 04/2025 auf gemeinde-stmoritz.ch. Erledigt am 2026-12-11: geltende Fassung des Polizeigesetzes (in Kraft seit 1. Februar 2026, Art. 14 unverändert) und Steuergesetz von der Gesetzessammlung gelesen, Seite angelegt.
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Hinwil (ZH): Natur- und Landschaftsschutzverordnung SR 760.1 vom 14. November 2018, geändert 13. September 2023, Art. 4 (Leinenzwang in den Schutzzonen I, IR und II). Erledigt am 2026-12-11 (Abholdienst): Seite mit Abgabe, Anmeldung, Gebühren, Hundekot. Die Natur- und Landschaftsschutzverordnung ist nicht gelesen, offen als Lücke.
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Bremgarten (AG): Polizeireglement 2008, Leine ganzjährig im Wald und am Waldrand (prüfen, ob noch gültig). Erledigt am 2026-12-11 (Abholdienst, Stand des Reglements 10.3.2014): Seite angelegt.
+
+### backlog/zulieferung.md, Bestellt am 10. Dezember 2026
+
+- [x] Paket C1 (ChatGPT), erster Teil, geliefert am 11.12.2026 um 00:19 Uhr und im Vorrat (Uzwil dünn, Arosa steht schon): Horgen, Hinwil (ZH), Wil, Uzwil, Rorschach (SG), Weinfelden, Romanshorn (TG), St. Moritz, Arosa, Thusis, Zizers, Klosters (GR), Stein am Rhein (SH). Geliefert am 10.12.2026 und im Vorrat ist die Ergänzung: Kloten, Amriswil, Herisau, Teufen, Heiden, Speicher, Thayngen. Uzwil: Das neue Polizeireglement ist laut Lieferung erst ein Entwurf (Referendum im ersten Quartal 2027).

@@ -1,0 +1,38 @@
+{
+  "id": "bremgarten",
+  "kanton": "ag",
+  "bfs": 4063,
+  "uebersetzt_aus": "de",
+  "original": "e5c00c00e789",
+  "name": "Bremgarten",
+  "ort": "Bremgarten",
+  "in_ort": "a Bremgarten",
+  "hinweis_heute": "A Bremgarten tieni il cane al guinzaglio tutto l'anno nel bosco e al margine del bosco, come pure su strade e piazze con molto traffico.",
+  "einleitung": "Le regole sui cani della città si trovano nel Polizeireglement (regolamento di polizia), in vigore dal 1° maggio 2008 (stato del regolamento: 2014), con l'allegato contenente le multe disciplinari.",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade e piazze con molto traffico, bosco e margine del bosco",
+      "text": "Su strade e piazze con molto traffico, nel bosco e al margine del bosco tieni il cane al guinzaglio, tutto l'anno. Restano riservate le eccezioni della legislazione sulla caccia. Non devi lasciare il cane libero senza sorveglianza. In casi particolari lo Stadtrat (municipio) può ordinare la museruola o il guinzaglio per un cane. Gli escrementi del tuo cane li raccogli e li smaltisci (Polizeireglement, § 29).",
+      "quellen": [
+        "ag_bremgarten_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 10 giorni alla Regionalpolizei",
+      "text": "Notifichi il tuo cane alla Regionalpolizei (polizia regionale) entro 10 giorni dal trasferimento o dalla presa a carico, allo sportello con una copia del passaporto per animali da compagnia e la prova della registrazione in AMICUS, oppure online. Anche le modifiche come nome, detentore, indirizzo o morte del cane le notifichi entro 10 giorni. L'imposta sui cani scade ogni anno all'inizio di maggio.",
+      "quellen": [
+        "ag_bremgarten_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "obbligo di guinzaglio non rispettato: CHF 50",
+      "text": "L'allegato al Polizeireglement indica per i cani: cane lasciato libero senza sorveglianza CHF 100, obbligo di guinzaglio non rispettato su strade e piazze con molto traffico, nel bosco e al margine del bosco CHF 50, in caso di recidiva CHF 100, escrementi su suolo pubblico smaltiti in modo non corretto CHF 50.",
+      "quellen": [
+        "ag_bremgarten_polizeireglement"
+      ]
+    }
+  ]
+}
