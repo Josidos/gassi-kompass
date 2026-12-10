@@ -1,0 +1,46 @@
+{
+  "id": "bonaduz",
+  "kanton": "gr",
+  "bfs": 3721,
+  "uebersetzt_aus": "de",
+  "original": "e5efb8bd64df",
+  "name": "Bonaduz",
+  "ort": "Bonaduz",
+  "in_ort": "a Bonaduz",
+  "hinweis_heute": "A Bonaduz il guinzaglio è obbligatorio tutto l'anno all'interno dell'area edificata del paese.",
+  "einleitung": "Le regole sui cani del Comune sono contenute nel Polizeigesetz (legge di polizia) del 27 ottobre 2022, in vigore dal 1° gennaio 2023. Gli importi delle multe disciplinari sono fissati dalla Ordnungsbussenliste (elenco delle multe disciplinari) del Gemeindevorstand (municipio) del 2 marzo 2026.",
+  "karten": [
+    {
+      "titel": "Notifica",
+      "wert": "ogni anno entro il 31 gennaio, cani nuovi entro 14 giorni",
+      "text": "Annunci ogni cane al Comune ogni anno entro il 31 gennaio. Se prendi un cane nel corso dell'anno o se cambia detentore, lo annunci entro 14 giorni. L'obbligo di notifica inizia quando il cane ha quattro mesi (Polizeigesetz, art. 15).",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nell'area edificata del paese",
+      "text": "All'interno dell'area edificata del paese tieni il tuo cane al guinzaglio. All'esterno lo tieni sempre sotto controllo e non lo lasci correre senza sorveglianza. Il Gemeindevorstand può emanare ulteriori restrizioni (Polizeigesetz, art. 17). Il Comune può catturare i cani che vagano senza sorveglianza e i cani senza una marcatura valida. Se non ritiri il tuo cane entro un mese pagando le spese per cibo, custodia e cura, il Comune può disporne (art. 16).",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "edifici pubblici",
+      "text": "Non puoi portare animali negli edifici pubblici. Fanno eccezione i cani guida e i cani d'assistenza. Il Gemeindevorstand può autorizzare eccezioni ed emanare ulteriori divieti (Polizeigesetz, art. 17). Rimuovi subito gli escrementi del tuo cane sul suolo pubblico e sul suolo privato altrui.",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "obbligo di guinzaglio non rispettato: CHF 100",
+      "text": "La Ordnungsbussenliste indica per i cani tra l'altro: obbligo di guinzaglio nell'area insediata non rispettato CHF 100, divieti di accesso per i cani non rispettati CHF 100, dovere di sorveglianza sui cani liberi non rispettato CHF 100 o CHF 150, escrementi di cane lasciati sul posto CHF 100 o CHF 200, obbligo di notifica e di registrazione non adempiuto CHF 50 o CHF 100.",
+      "quellen": [
+        "gr_bonaduz_bussen"
+      ]
+    }
+  ]
+}

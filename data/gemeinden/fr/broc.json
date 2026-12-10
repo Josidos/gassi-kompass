@@ -1,0 +1,47 @@
+{
+  "id": "broc",
+  "kanton": "fr",
+  "bfs": 2124,
+  "uebersetzt_aus": "fr",
+  "original": "e79bca6ad51c",
+  "name": "Broc",
+  "ort": "Broc",
+  "in_ort": "in Broc",
+  "hinweis_heute": "In Broc gilt das ganze Jahr Leinenpflicht in den Wohnquartieren, auf dem Weg durch die Gorges de la Jogne, entlang der Saane und auf dem Weg um den Lac de la Gruyère.",
+  "einleitung": "Das Règlement communal sur la détention et l'imposition des chiens (Gemeindereglement über die Hundehaltung und die Hundesteuer), von der Gemeindeversammlung am 29. April 2013 beschlossen und von der Direction des institutions, de l'agriculture et des forêts (Direktion für Institutionen, Land- und Forstwirtschaft) am 17. Juni 2013 genehmigt, legt die Gemeindesteuer, die Orte mit Leinenpflicht, die Orte, an denen Hunde verboten sind, und die Bussen fest.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 pro Hund und Jahr",
+      "text": "Gemeindesteuer, geschuldet von jeder Person mit Wohnsitz in Broc, die einen Hund hält. Für einen Hund, der im Lauf des Jahres geboren oder erworben wird, ist die ganze Jahressteuer geschuldet. Die Steuer wird innert drei Monaten nach der Geburt oder dem Erwerb des Hundes in Rechnung gestellt. Befreit: Assistenzhunde, Armee-, Polizei- und Wildhüterhunde, Lawinenhunde und Hunde für die Suche nach verletzten oder toten Tieren sowie aktive Rettungshunde. Steuerhinterziehung: Busse von CHF 20 bis CHF 1000, zusätzlich zur geschuldeten Steuer. Fassung des Reglements: 2013.",
+      "quellen": [
+        "fr_broc_reglement",
+        "fr_broc_impots"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Wohnquartiere, Gorges de la Jogne, Saane, Lac de la Gruyère",
+      "text": "Leinenpflicht gilt innerhalb der Wohnquartiere, auf dem Weg durch die Gorges de la Jogne vom Parkplatz am Eingang auf der Seite von Broc bis zur Staumauer, auf dem Weg entlang der Saane von der Brücke von Morlon bis zur Pumpstation der Plaine des Marches, auf Spielplätzen, in öffentlichen Gärten und Ziergärten, auf den Zuschauerbereichen der Spiel- und Sportplätze und auf dem Weg um den Lac de la Gruyère, auf dem Teil, der auf dem Gemeindegebiet liegt. Für Hunde, die von der Steuer befreit sind, gilt das nicht. Fassung des Reglements: 2013.",
+      "quellen": [
+        "fr_broc_reglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Schule, Kirche, Friedhof, Gemeindegebäude, Sportplätze",
+      "text": "Hunde sind verboten im Gebäude und auf dem Areal der Schule, auf dem Areal der Kirche, auf dem Friedhof, auf dem Areal der Chapelle des Marches, in den Gemeindegebäuden und auf den Sportplätzen. Für Hunde, die von der Steuer befreit sind, gilt das nicht. Fassung des Reglements: 2013.",
+      "quellen": [
+        "fr_broc_reglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 20 bis CHF 1000",
+      "text": "Je nach Schwere des Falls spricht der Gemeinderat eine Busse von CHF 20 bis CHF 1000 aus, wenn du deinen Hund streunen lässt, wenn du die Orte mit Leinenpflicht oder die Orte, an denen Hunde verboten sind, nicht beachtest oder wenn dein Hund öffentlichen oder privaten Grund Dritter verschmutzt. Du nimmst den Kot deines Hundes auf und entsorgst ihn in den dafür vorgesehenen Einrichtungen der Gemeinde. Du kannst innert dreissig Tagen ab der Mitteilung schriftlich beim Gemeinderat Einsprache erheben. Fassung des Reglements: 2013.",
+      "quellen": [
+        "fr_broc_reglement"
+      ]
+    }
+  ]
+}

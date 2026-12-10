@@ -1,0 +1,46 @@
+{
+  "id": "broc",
+  "kanton": "fr",
+  "bfs": 2124,
+  "name": "Broc",
+  "ort": "Broc",
+  "in_ort": "à Broc",
+  "geprueft": "2026-12-10",
+  "hinweis_heute": "À Broc, la laisse est obligatoire toute l'année dans les quartiers d'habitations, sur le sentier des Gorges de la Jogne, le long de la Sarine et sur le sentier autour du Lac de la Gruyère.",
+  "einleitung": "Le règlement communal sur la détention et l'imposition des chiens, adopté par l'Assemblée communale le 29 avril 2013 et approuvé par la Direction des institutions, de l'agriculture et des forêts le 17 juin 2013, fixe l'impôt communal, les lieux où la laisse est obligatoire, ceux où les chiens sont interdits et les amendes.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 50 par chien et par année",
+      "text": "Impôt communal, dû par toute personne domiciliée à Broc qui détient un chien. Un chien né ou acquis en cours d'année doit l'impôt annuel entier. L'impôt est facturé dans les trois mois qui suivent la naissance ou l'acquisition du chien. Les chiens d'aide, de l'armée, de la police, des gardes-faune, d'avalanches et de recherche d'animaux blessés ou morts ainsi que les chiens de sauvetage actif sont exonérés. Soustraction à l'impôt: amende de CHF 20 à CHF 1000, en plus de l'impôt dû. Version du règlement: 2013.",
+      "quellen": [
+        "fr_broc_reglement",
+        "fr_broc_impots"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "quartiers d'habitations, Gorges de la Jogne, Sarine, Lac de la Gruyère",
+      "text": "La laisse est obligatoire à l'intérieur des quartiers d'habitations, sur le sentier des Gorges de la Jogne depuis la place de parc à l'entrée côté Broc jusqu'au barrage, sur le sentier longeant la Sarine depuis le pont de Morlon jusqu'à la station de pompage de la Plaine des Marches, sur les places de jeux, dans les jardins publics et d'agrément, sur les zones spectateurs des terrains de jeux et de sport et sur le sentier autour du Lac de la Gruyère, sur la partie située sur le territoire communal. Les chiens exonérés de l'impôt ne sont pas concernés. Version du règlement: 2013.",
+      "quellen": [
+        "fr_broc_reglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "école, église, cimetière, bâtiments communaux, terrains de sport",
+      "text": "Les chiens sont interdits dans le bâtiment et l'enceinte de l'école, dans l'enceinte de l'église, au cimetière, dans l'enceinte de la chapelle des Marches, à l'intérieur des bâtiments communaux et sur les terrains de sport. Les chiens exonérés de l'impôt ne sont pas concernés. Version du règlement: 2013.",
+      "quellen": [
+        "fr_broc_reglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à CHF 1000",
+      "text": "Selon la gravité du cas, le Conseil communal prononce une amende de CHF 20 à CHF 1000 si vous laissez errer votre chien, si vous ne respectez pas les lieux où la laisse est obligatoire ou les chiens interdits, ou si votre chien souille le domaine public ou privé d'autrui. Vous ramassez les déjections de votre chien et les évacuez dans les dispositifs communaux prévus à cet effet. Vous pouvez faire réclamation par écrit auprès du Conseil communal dans les trente jours dès la notification. Version du règlement: 2013.",
+      "quellen": [
+        "fr_broc_reglement"
+      ]
+    }
+  ]
+}

@@ -643,3 +643,16 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 
 - [x] Birsfelden (BL): Reglement über die Hundehaltung Nr. 8.3-1, § 4, Stand 1. Januar 2018 (Leine auf Schularealen, Sportanlagen, Spielplätzen, in Naturschutzgebieten). Erledigt am 2026-12-10 (Kette Vorrat, Glied 2).
 - [x] Oberwil (BL): Hundereglement vom 16. Juni 2014, § 5 (Leine an verkehrsreichen Strassen). Erledigt am 2026-12-10 (Kette Vorrat, Glied 2): Reglement vom 30. März 2011 (geändert 2016), Hundegebühr CHF 140, Ordnungsbusse Leine CHF 100.
+
+## Archiviert am 2026-12-10
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Marly (FR), französisch: Règlement sur la détention et l'imposition des chiens B0-4 vom 30. August 2016, Art. 7, 8 und 15, Arrêté vom 14. Februar 2017 mit Zonenkarte (Leine auf dem öffentlichen Gemeindegebiet, Verbote in Schul-, Gemeinde- und Kirchengebäuden, Bussen CHF 20 bis 1000) (marly.ch). Zurückgestellt am 2026-12-02: Belegt ist nur die Steuer CHF 80 pro Hund und Jahr (Seite «Impôts spéciaux»). Reglement (Nummer 3-08, nicht B0-4) und Arrêté (marly.ch/fileadmin/user_upload/2016_08_30_3-08_…pdf und 2017_02_14_3-08_…pdf) gab das Abrufwerkzeug nicht frei, der Plan «zones chiens» war nicht auffindbar. Marly Info 1-2017 nennt nur das Inkrafttreten am 1. Januar 2017. Erledigt 2026-12-10 (Kette Vorrat, Glied 3).
+- [x] Bonaduz (GR): Bussenliste `bonaduz.tlex.ch/app/de/texts_of_law/5.1-2` (Leinenpflicht im Siedlungsgebiet, Art. 17 Abs. 2 des Polizeigesetzes). Erledigt 2026-12-10 (Kette Vorrat, Glied 3).
+- [x] Oberägeri (ZG): Hundehaltungs- und Hundesteuerreglement `oberaegeri.tlex.ch/app/de/texts_of_law/8.3-1` (Leine in gemeindlichen Gebäuden, öffentlichen Anlagen, Naturschutzgebieten; im Wald widersprüchlich: Sichtdistanz und ganzjährige Leine im selben Absatz; Kulturland). Erledigt 2026-12-10 (Kette Vorrat, Glied 3).
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Broc (FR), französisch: Règlement sur les chiens `https://www.broc.ch/sites/default/files/2021-01/RE_CHIENS.pdf` (Leine in Wohnquartieren, auf Wegabschnitten, Spielplätzen, Zuschauerzonen; Verbote im Schul-, Kirch- und Friedhofsbereich und auf Sportplätzen). Erledigt 2026-12-10 (Kette Vorrat, Glied 3).
+- [x] Bonaduz (GR), Ergänzung zum Eintrag oben: Polizeigesetz Art. 17 Abs. 2 als PDF `bonaduz.tlex.ch/api/de/versions/90/pdf_file` («Innerhalb des überbauten Dorfgebietes sind Hunde an der Leine zu führen»). Erledigt 2026-12-10 (Kette Vorrat, Glied 3).

@@ -1,0 +1,46 @@
+{
+  "id": "bonaduz",
+  "kanton": "gr",
+  "bfs": 3721,
+  "uebersetzt_aus": "de",
+  "original": "e5efb8bd64df",
+  "name": "Bonaduz",
+  "ort": "Bonaduz",
+  "in_ort": "à Bonaduz",
+  "hinweis_heute": "À Bonaduz, la laisse est obligatoire toute l'année à l'intérieur de la zone bâtie du village.",
+  "einleitung": "Les règles sur les chiens de la commune figurent dans le Polizeigesetz (loi de police) du 27 octobre 2022, en vigueur depuis le 1er janvier 2023. Les montants des amendes d'ordre sont fixés par la Ordnungsbussenliste (liste des amendes d'ordre) du Gemeindevorstand (municipalité) du 2 mars 2026.",
+  "karten": [
+    {
+      "titel": "Annonce",
+      "wert": "chaque année jusqu'au 31 janvier, nouveaux chiens dans les 14 jours",
+      "text": "Vous annoncez chaque chien à la commune chaque année jusqu'au 31 janvier. Si vous prenez un chien en cours d'année ou si son détenteur change, vous l'annoncez dans les 14 jours. L'obligation d'annoncer commence dès que le chien a quatre mois (Polizeigesetz, art. 15).",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans la zone bâtie du village",
+      "text": "À l'intérieur de la zone bâtie du village, vous tenez votre chien en laisse. À l'extérieur, vous le gardez en tout temps sous contrôle et ne le laissez pas courir sans surveillance. Le Gemeindevorstand peut édicter d'autres restrictions (Polizeigesetz, art. 17). La commune peut capturer les chiens qui errent sans surveillance et les chiens sans marquage valable. Si vous ne récupérez pas votre chien dans un délai d'un mois contre paiement des frais de nourriture, de garde et de soins, elle peut en disposer (art. 16).",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "bâtiments publics",
+      "text": "Vous ne pouvez pas emmener d'animaux dans les bâtiments publics. Les chiens guides et les chiens d'assistance font exception. Le Gemeindevorstand peut autoriser des exceptions et édicter d'autres interdictions (Polizeigesetz, art. 17). Vous éliminez immédiatement les crottes de votre chien sur le domaine public et sur le terrain privé d'autrui.",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "laisse non respectée: CHF 100",
+      "text": "La Ordnungsbussenliste mentionne notamment pour les chiens: laisse non respectée dans la zone d'habitation CHF 100, interdictions de séjour pour les chiens non respectées CHF 100, devoir de surveillance sur les chiens en liberté non respecté CHF 100 ou CHF 150, crottes de chien laissées sur place CHF 100 ou CHF 200, obligation d'annoncer et d'enregistrer non remplie CHF 50 ou CHF 100.",
+      "quellen": [
+        "gr_bonaduz_bussen"
+      ]
+    }
+  ]
+}

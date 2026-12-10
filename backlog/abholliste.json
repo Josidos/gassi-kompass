@@ -107,24 +107,6 @@
     "sprache": "de",
     "titel": "Erlass der Gemeinde mit Hunderegeln (Hinweis im Backlog)"
   },
-  "gr_bonaduz_erlass": {
-    "url": "https://bonaduz.tlex.ch/app/de/texts_of_law/5.1-2",
-    "fuer": "Bonaduz (GR)",
-    "sprache": "de",
-    "titel": "Erlass der Gemeinde mit Hunderegeln (Hinweis im Backlog)"
-  },
-  "gr_bonaduz_ergaenzung": {
-    "url": "https://bonaduz.tlex.ch/api/de/versions/90/pdf_file",
-    "fuer": "Bonaduz (GR)",
-    "sprache": "de",
-    "titel": "Zweiter Erlass laut Ergänzung im Backlog"
-  },
-  "zg_oberaegeri_erlass": {
-    "url": "https://oberaegeri.tlex.ch/app/de/texts_of_law/8.3-1",
-    "fuer": "Oberägeri (ZG)",
-    "sprache": "de",
-    "titel": "Erlass der Gemeinde mit Hunderegeln (Hinweis im Backlog)"
-  },
   "zg_walchwil_hunde": {
     "url": "https://walchwil.tlex.ch/api/de/versions/69/pdf_file",
     "fuer": "Walchwil (ZG)",
@@ -143,23 +125,11 @@
     "sprache": "de",
     "titel": "Polizeireglement (Hinweis im Backlog, gilt auch für Würenlos und Neuenhof)"
   },
-  "ag_ehrendingen_erlass": {
-    "url": "https://ehrendingen.tlex.ch/app/de/texts_of_law/7.1-1",
-    "fuer": "Ehrendingen (AG)",
-    "sprache": "de",
-    "titel": "Erlass der Gemeinde mit Hunderegeln (Hinweis im Backlog)"
-  },
   "so_hochwald_polizei": {
     "url": "https://www.hochwald.ch/download/OQerwHE9hLU/Polizeireglement.pdf",
     "fuer": "Hochwald (SO)",
     "sprache": "de",
     "titel": "Polizeireglement"
-  },
-  "fr_broc_chiens": {
-    "url": "https://www.broc.ch/sites/default/files/2021-01/RE_CHIENS.pdf",
-    "fuer": "Broc (FR)",
-    "sprache": "fr",
-    "titel": "Règlement sur les chiens"
   },
   "lu_willisau_rechtssammlung": {
     "url": "https://www.willisau.ch/verwaltung-politik/verwaltung/rechtssammlung/",
@@ -244,33 +214,16 @@
     "sprache": "de",
     "titel": "Reglement über die Hundehaltung"
   },
-  "fr_marly_v1": {
-    "url": "https://www.marly.ch/fileadmin/user_upload/2016_08_30_3-08_Detentention_imposition_chiens_signe.pdf",
-    "fuer": "Marly (FR)",
-    "sprache": "fr",
-    "titel": "Règlement sur la détention et l’imposition des chiens 3-08",
-    "uebersicht": "https://www.marly.ch/commune/reglements-communaux"
+  "bl_aesch_reglement": {
+    "url": "https://aesch-bl.tlex.ch/app/de/texts_of_law/8.3-1",
+    "fuer": "Aesch (BL)",
+    "sprache": "de",
+    "titel": "Reglement über das Halten von Hunden"
   },
-  "fr_marly_v2": {
-    "url": "https://www.marly.ch/fileadmin/user_upload/2017_02_14_3-08_Arrete_detent_imposition_chien_signe.pdf",
-    "fuer": "Marly (FR)",
-    "sprache": "fr",
-    "titel": "Arrêté sur la détention et l’imposition des chiens 3-08",
-    "uebersicht": "https://www.marly.ch/commune/reglements-communaux"
-  },
-  "fr_marly_v3": {
-    "url": "https://www.marly.ch/fileadmin/user_upload/marly.ch/Securite/Police_communale/zones_chiens.pdf",
-    "fuer": "Marly (FR)",
-    "sprache": "fr",
-    "titel": "Plan de répartition des zones canines",
-    "uebersicht": "https://www.marly.ch/securite/police-communale",
-    "art": "merkblatt"
-  },
-  "fr_marly_v4": {
-    "url": "https://www.marly.ch/securite/police-communale",
-    "fuer": "Marly (FR)",
-    "sprache": "fr",
-    "titel": "Police communale – avis aux propriétaires de chiens",
-    "art": "merkblatt"
+  "bl_aesch_bussen": {
+    "url": "https://aesch-bl.tlex.ch/app/de/texts_of_law/5.1-1",
+    "fuer": "Aesch (BL)",
+    "sprache": "de",
+    "titel": "Bussen (Hinweis im Backlog: CHF 100)"
   }
 }

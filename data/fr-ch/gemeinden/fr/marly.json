@@ -1,0 +1,56 @@
+{
+  "id": "marly",
+  "kanton": "fr",
+  "bfs": 2206,
+  "name": "Marly",
+  "ort": "Marly",
+  "in_ort": "à Marly",
+  "geprueft": "2026-12-10",
+  "hinweis_heute": "À Marly, la laisse est obligatoire toute l'année sur les routes et trottoirs communaux, à l'intérieur des zones habitées et sur deux tronçons des sentiers de la Gérine.",
+  "einleitung": "Le règlement communal sur la détention et l'imposition des chiens, adopté par le Conseil général le 5 octobre 2016, fixe l'impôt communal et les amendes. L'arrêté du Conseil communal du 14 février 2017, en vigueur depuis le 1er janvier 2017, désigne les lieux où la laisse est obligatoire et ceux où les chiens sont interdits.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80 par chien et par année",
+      "text": "Impôt communal, dû par toute personne domiciliée à Marly qui détient un chien. Un chien né ou acquis en cours d'année doit l'impôt annuel entier. La commune se fonde sur la banque de données AMICUS pour percevoir l'impôt. Les chiens d'aide, de l'armée, de la police, des gardes-faune, de protection de troupeaux, d'avalanches et de recherche d'animaux blessés ou morts ainsi que les chiens de sauvetage actif sont exonérés. Soustraction à l'impôt: amende de CHF 20 à CHF 1000, en plus de l'impôt dû. Version du règlement: 2016.",
+      "quellen": [
+        "fr_marly_reglement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "routes, zones habitées, écoles, cimetière, sentiers de la Gérine",
+      "text": "La laisse est obligatoire sur le domaine public communal (routes et trottoirs), aux abords immédiats des centres scolaires et dans leurs enceintes, dans le cimetière, sur les places de jeux pour enfants, dans les jardins publics et d'agrément, sur les zones spectateurs des terrains de jeux et de sport et à l'intérieur des zones habitées, sauf dans le jardin clôturé du détenteur ou de la détentrice. Elle l'est aussi sur les sentiers de la Gérine, rive sud, du lieu-dit «Le Port» jusqu'à la fin de la route de Corbaroche, direction Tinterin, et rive nord, de la passerelle du chemin des Berges jusqu'à la fin des terrains de sport. La commune publie un plan des zones. Les chiens exonérés de l'impôt ne sont pas concernés. Version de l'arrêté: 2017.",
+      "quellen": [
+        "fr_marly_arrete",
+        "fr_marly_zones"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "écoles, bâtiments communaux, église, terrains de sport",
+      "text": "Les chiens sont interdits à l'intérieur des bâtiments scolaires, à l'intérieur des bâtiments communaux, à l'intérieur de l'enceinte de l'église et à l'intérieur des terrains de jeux et de sports. Les chiens exonérés de l'impôt ne sont pas concernés. Version de l'arrêté: 2017.",
+      "quellen": [
+        "fr_marly_arrete",
+        "fr_marly_zones"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "CHF 10 pour un nouveau détenteur",
+      "text": "Si vous prenez un chien pour la première fois, vous faites enregistrer vos informations personnelles auprès de la commune avant que votre vétérinaire inscrive le chien. À Marly, la police communale gère la banque de données sur les chiens (AMICUS). L'inscription d'un nouveau détenteur coûte un émolument de CHF 10, la modification des données d'un détenteur déjà inscrit est gratuite. Changement de détenteur, exportation et mort du chien sont saisis dans AMICUS par le détenteur ou le vétérinaire. Version de l'arrêté: 2017.",
+      "quellen": [
+        "fr_marly_arrete",
+        "fr_marly_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à CHF 1000",
+      "text": "Selon la gravité du cas, le conseil communal prononce une amende de CHF 20 à CHF 1000 si vous laissez errer votre chien, si vous ne respectez pas les lieux où la laisse est obligatoire ou les chiens interdits, ou si votre chien souille le domaine public ou privé d'autrui. Vous ramassez les déjections de votre chien et les jetez dans les installations communales prévues à cet effet. Vous pouvez faire opposition par écrit auprès du conseil communal dans les dix jours dès la notification. Version du règlement: 2016.",
+      "quellen": [
+        "fr_marly_reglement"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,19 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-10, Kette Vorrat, Glied 3: Marly, Bonaduz, Broc, Oberägeri
+
+- Glied 3 der Kette (Start 23:38 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.
+- Neu (4 Gemeinden):
+  - Marly (FR), französisch, `https://gassi-kompass.ch/fr-ch/fr/marly/`: Règlement sur la détention et l'imposition des chiens (Conseil général 5. Oktober 2016) und Arrêté vom 14. Februar 2017, in Kraft seit 1. Januar 2017 (beides Scans, Abholdienst, Abruf 10. Dezember 2026, Beträge, Daten und Artikel am Seitenbild geprüft), Plan der Hundezonen, Seite «Police communale»: Steuer CHF 80, Leinenorte samt Wegen an der Gérine, Verbote, Gebühr CHF 10 für neue Halter, Bussen CHF 20 bis 1000. Art. 8 (Wald 1. April bis 15. Juli) weggelassen, weil er nur das Kantonsrecht wiederholt.
+  - Bonaduz (GR), `https://gassi-kompass.ch/gr/bonaduz/`: Polizeigesetz vom 27. Oktober 2022 (Stand 1. Januar 2023) und Ordnungsbussenliste vom 2. März 2026 (Abholdienst, Abruf 10. Dezember 2026): Meldung jährlich bis 31. Januar, Leine im überbauten Dorfgebiet, kein Zutritt zu öffentlichen Gebäuden, Bussen. Keine Hundesteuer der Gemeinde belegt. Das Polizeigesetz liegt als PDF der Version 90 vor, die Bussenliste von 2026 verweist auf dieselben Artikel.
+  - Broc (FR), französisch, `https://gassi-kompass.ch/fr-ch/fr/broc/`: Règlement communal sur la détention et l'imposition des chiens von 2013 (Abholdienst, Abruf 10. Dezember 2026), Steuer CHF 50 bestätigt auf der Seite «Impôts et taxes» (heute abgerufen): Leinenorte (Gorges de la Jogne, Sarine, Lac de la Gruyère), Verbote, Bussen CHF 20 bis 1000. Die Meldung an die Caisse communale ist weggelassen, weil das Reglement noch die Datenbank ANIS nennt.
+  - Oberägeri (ZG), `https://gassi-kompass.ch/zg/oberaegeri/`: Hundehaltungs- und Hundesteuerreglement, Stand 1. Januar 2026 (Abholdienst, Abruf 10. Dezember 2026): Steuer CHF 120, Befreiungen, Leinenorte, Kulturland. Art. 4 Abs. 2 verlangt im Wald Sichtdistanz und zugleich ganzjährige Leinenpflicht: Die Seite nennt beides wörtlich, der Hinweis oben die strengere Regel.
+- Zurückgestellt: Ehrendingen (AG), nur eine Angabe (Naturschutzzonen). Aesch (BL): Verordnung trägt nur Leinenorte, Reglement und Bussenliste in die Abholliste eingetragen.
+- Übersetzungen: 8 Dateien vom `uebersetzer`, abgenommen, nichts geändert.
+- Abholliste: neun Einträge gestrichen, zwei für Aesch neu (34 Einträge). Vorrat: Marly auf «erledigt».
+- Kein nächstes Glied ausgelöst: Nach dem Handbuch löst die Sitzung jedes Glied aus.
+
 ## 2026-12-10, Kette Vorrat, Glied 2: Zermatt, Birsfelden, Münchenstein, Oberwil
 
 - Glied 2 der Kette (Start 23:25 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.

@@ -1,0 +1,45 @@
+{
+  "id": "bonaduz",
+  "kanton": "gr",
+  "bfs": 3721,
+  "name": "Bonaduz",
+  "ort": "Bonaduz",
+  "in_ort": "in Bonaduz",
+  "geprueft": "2026-12-10",
+  "hinweis_heute": "In Bonaduz gilt innerhalb des überbauten Dorfgebiets das ganze Jahr Leinenpflicht.",
+  "einleitung": "Die Hunderegeln der Gemeinde stehen im Polizeigesetz vom 27. Oktober 2022, in Kraft seit 1. Januar 2023. Die Beträge der Ordnungsbussen legt die Ordnungsbussenliste des Gemeindevorstands vom 2. März 2026 fest.",
+  "karten": [
+    {
+      "titel": "Anmeldung",
+      "wert": "jährlich bis 31. Januar, neue Hunde innert 14 Tagen",
+      "text": "Jeden Hund meldest du jedes Jahr bis zum 31. Januar bei der Gemeinde. Übernimmst du einen Hund im Lauf des Jahres oder wechselt er den Halter, meldest du ihn innert 14 Tagen. Die Meldepflicht beginnt, sobald der Hund vier Monate alt ist (Polizeigesetz, Art. 15).",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "im überbauten Dorfgebiet",
+      "text": "Innerhalb des überbauten Dorfgebiets führst du deinen Hund an der Leine. Ausserhalb hältst du ihn jederzeit unter Kontrolle und lässt ihn nicht ohne Aufsicht laufen. Der Gemeindevorstand kann weitere Einschränkungen erlassen (Polizeigesetz, Art. 17). Unbeaufsichtigt herumstreifende Hunde und Hunde ohne gültige Kennzeichnung kann die Gemeinde einfangen. Holst du deinen Hund nicht innert einem Monat gegen Bezahlung der Auslagen für Futter, Obhut und Pflege ab, kann sie über ihn verfügen (Art. 16).",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "öffentliche Gebäude",
+      "text": "Tiere darfst du nicht in öffentliche Gebäude mitnehmen. Ausgenommen sind Führ- und Assistenzhunde. Der Gemeindevorstand kann Ausnahmen bewilligen und weitere Verbote erlassen (Polizeigesetz, Art. 17). Den Kot deines Hundes beseitigst du auf öffentlichem Grund und auf privatem Grund Dritter sofort.",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Leinenpflicht missachtet: CHF 100",
+      "text": "Die Ordnungsbussenliste nennt für Hunde unter anderem: Leinenpflicht im Siedlungsgebiet missachtet CHF 100, Aufenthaltsverbote für Hunde nicht beachtet CHF 100, Aufsichtspflicht über frei laufende Hunde missachtet CHF 100 oder CHF 150, Hundekot liegen gelassen CHF 100 oder CHF 200, Melde- und Registrierungspflicht nicht erfüllt CHF 50 oder CHF 100.",
+      "quellen": [
+        "gr_bonaduz_bussen"
+      ]
+    }
+  ]
+}
