@@ -11,6 +11,7 @@ Gehört zu `BACKLOG.md`, Abschnitt 3. Seit dem 3. Dezember 2026 lässt Joss Doku
 Was der Abholdienst nicht holen darf oder kann. Joss öffnet die Adresse im Browser, speichert das Dokument als PDF und legt es in den Ordner `gassi-zulieferung` auf seinem Laptop. Claude holt es in einer Sitzung dort ab.
 
 - [ ] Binningen (BL): Seite «Hunde» der Gemeinde auf binningen.ch (über die Suche der Website) und, falls dort verlinkt, die Gebührenordnung und die Ordnungsbussenliste (`binningen.ch/public/upload/assets/9443/…`). Gesucht: Betrag der Hundegebühr, Gebiete mit Leinenpflicht, Orte ohne Zutritt. robots.txt verbietet Programmen den Abruf.
+- [ ] St. Margrethen (SG): Hundereglement, `https://www.stmargrethen.ch/public/upload/assets/1974/Hundereglement%20v3%20Druckexemplar.pdf`. Die robots.txt der Website verbietet Programmen den Abruf (Abholdienst, 10. Dezember 2026).
 
 Nicht gefunden (Adresse neu suchen): Arosa, Reglement 610.110 (`gemeindearosa.ch/_doc/6876793` gibt 404). Mendrisio, die alte Adresse der OMCani gibt 404, die geltende Fassung kam über die Dokumentenliste der Stadt. Wil, `stadtwil.ch/gkfinanzen/kapitel/147` gibt 404.
 

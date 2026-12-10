@@ -5,7 +5,7 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 ## 2026-12-10, Sitzung, Abschluss: Kette abgenommen, Abholliste ergänzt, Aufträge an andere Werkzeuge
 
 - Kette «Abholdienst»: zwei Durchgänge in 11 und 10 Minuten, acht neue Gemeinden (Einträge unten). Die Sitzung hat die acht Originalfassungen durchgesehen und nichts geändert. Beträge und Daten aus den Scans hat sie nicht noch einmal am Dokument verglichen: Die Texte sind nach dem Streichen der Einträge nicht mehr auf dem Zweig `abholung`.
-- Abholliste: 14 Adressen eingetragen, die schon in `backlog/gemeinden.md` standen (Aesch, Sissach, Bonaduz mit zwei Erlassen, Oberägeri, Walchwil, Möhlin, Spreitenbach, Ehrendingen, Hochwald, Broc, St. Margrethen, Willisau, Beringen). 30 Einträge.
+- Abholliste: 14 Adressen eingetragen, die schon in `backlog/gemeinden.md` standen (Aesch, Sissach, Bonaduz mit zwei Erlassen, Oberägeri, Walchwil, Möhlin, Spreitenbach, Ehrendingen, Hochwald, Broc, St. Margrethen, Willisau, Beringen). 30 Einträge. Der Abholdienst hat 13 davon geholt. St. Margrethen ist für Programme gesperrt (robots): Eintrag gestrichen, das Reglement steht auf der Klickliste. 29 Einträge, alle «BEREIT».
 - Bestellt bei anderen Werkzeugen (`backlog/zulieferung.md`): Pakete M1 bis M3 (Manus) und C1 bis C3 (ChatGPT) mit Adressen für 104 Gemeinden, Pakete S1 bis S6 (Grok, Gemini) zur Hundesteuer 2027 für 167 Gemeinden. Sie ersetzen Teil C, D und G vom 3. Dezember 2026. Teil E und F ruhen.
 - Offen bei Joss: ob Link-Prüfung und Änderungswächter `robots.txt` beachten sollen, ob der Lauf täglich arbeitet, solange Dokumente bereitliegen, und ein Versuch mit Entwürfen aus anderen Werkzeugen.
 
