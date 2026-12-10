@@ -630,3 +630,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/zulieferung.md, Bestellt am 10. Dezember 2026
 
 - [x] Pakete S1 bis S6 (Grok, Gemini): alle geliefert am 10.12.2026. S3 (JU, LU, NE, OW, SG) fand keine Änderung und bei den meisten Gemeinden keine Quelle für 2027. Was aus den anderen zu prüfen ist, steht in `backlog/luecken.md` (Suchwort «Paket S»).
+
+## Archiviert am 2026-12-10
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] (2026-12-10, Kette Vorrat, Glied 1: Karte «Friedhof» aus § 11 Abs. 2 des Reglements vom 23. September 2004, Text vom Abholdienst) Lenzburg (AG), Friedhof: Das Polizeireglement nennt den Friedhof als Leinenort (§ 17 Abs. 3), gibt aber dem Bestattungs- und Friedhofsreglement Vorrang (§ 1 Abs. 2). Das Reglement (`lenzburg.ch/_rtr/publikation_492796`) gab das Abrufwerkzeug nicht frei. Bis es gelesen ist, steht der Friedhof nicht auf der Seite.

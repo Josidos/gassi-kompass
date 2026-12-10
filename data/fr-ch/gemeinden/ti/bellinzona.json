@@ -3,19 +3,19 @@
   "kanton": "ti",
   "bfs": 5002,
   "uebersetzt_aus": "it",
-  "original": "5870e0ea7c23",
+  "original": "ee6366834dcf",
   "name": "Ville de Bellinzona",
   "ort": "Bellinzona",
   "in_ort": "à Bellinzona",
   "hinweis_heute": "À Bellinzona, le chien doit être tenu en permanence en laisse sur les rues et places publiques, dans les aires scolaires, sur les terrains de sport et dans les parcs et jardins publics.",
-  "einleitung": "À Bellinzona, les règles locales sur les chiens figurent dans l'Ordinanza municipale sulla custodia dei cani (ordonnance municipale sur la garde des chiens), adoptée par le Municipio (exécutif communal) le 8 novembre 2017 et en vigueur depuis le 1er janvier 2018. État de l'ordonnance : 2018.",
+  "einleitung": "À Bellinzona, les règles locales sur les chiens figurent dans l'Ordinanza municipale sulla custodia dei cani (ordonnance municipale sur la garde des chiens), adoptée par le Municipio (exécutif communal) le 8 novembre 2017 et en vigueur depuis le 1er janvier 2018. Le 10 juin 2026, le Municipio a communiqué qu'il l'abrogeait au profit d'une nouvelle ordonnance, afin de l'adapter à la Legge cantonale sui cani (loi cantonale sur les chiens), en vigueur depuis le 1er janvier 2026. Le texte de la nouvelle ordonnance ne figure pas dans le recueil des lois de la Ville : les règles ci-dessous reprennent l'ordonnance de 2017, l'impôt et les amendes suivent le communiqué.",
   "karten": [
     {
       "titel": "Impôt sur les chiens",
-      "wert": "CHF 70 par chien et par an",
-      "text": "Pour chaque chien, vous payez une taxe annuelle de CHF 70, part cantonale de CHF 25 comprise. La taxe vous est notifiée et payable dans les 30 jours. Il n'y a pas de taxe au prorata. Vous ne payez pas la taxe pour un chien de moins de 3 mois, pour un chien mort avant le 1er avril, si vous avez pris le chien après le 30 septembre ou si, après un déménagement ou un changement de propriétaire, vous pouvez prouver que vous avez déjà payé la taxe de l'année dans la commune de provenance.",
+      "wert": "CHF 110 par chien et par an",
+      "text": "Selon le communiqué du Municipio du 10 juin 2026, avec la nouvelle ordonnance la taxe est de CHF 110 par an et par chien : CHF 45 pour la commune, CHF 40 pour le canton et un prélèvement obligatoire de CHF 25 pour le Fondo cantonale soccorso degli animali (fonds cantonal de secours aux animaux).",
       "quellen": [
-        "ti_bellinzona_ordinanza"
+        "ti_bellinzona_mitteilung_2026"
       ]
     },
     {
@@ -52,10 +52,10 @@
     },
     {
       "titel": "Amendes",
-      "wert": "de CHF 50 jusqu'à CHF 20 000",
-      "text": "Les infractions à l'ordonnance sont punies d'une amende jusqu'à CHF 20 000. Le Municipio applique ces montants minimaux : laisse non respectée CHF 100 (récidive CHF 150), crottes non ramassées CHF 250 (récidive CHF 350), accès aux zones interdites CHF 200 (récidive CHF 300), fuite du chien CHF 50 (récidive CHF 100), fuite non annoncée CHF 100 (récidive CHF 200), muselière non portée CHF 200 (récidive CHF 300), obligations d'enregistrement et d'annonce non respectées CHF 200 (récidive CHF 500). Dans les autres cas, l'amende minimale est de CHF 100 (art. 20).",
+      "wert": "amendes d'ordre pour certaines infractions",
+      "text": "Selon le communiqué du Municipio du 10 juin 2026, la loi cantonale sur les chiens prévoit désormais que certaines infractions soient punies selon la procédure des amendes d'ordre. La nouvelle ordonnance règle dans quels cas elle s'applique et quelle procédure ordinaire vaut pour les contestations et les autres infractions. La liste des amendes figure dans le Regolamento sui cani (règlement sur les chiens) du Consiglio di Stato (Conseil d'État).",
       "quellen": [
-        "ti_bellinzona_ordinanza"
+        "ti_bellinzona_mitteilung_2026"
       ]
     }
   ]

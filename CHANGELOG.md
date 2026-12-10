@@ -2,6 +2,17 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-10, Kette Vorrat, Glied 1: Bellinzona, Lenzburg, Richterswil, Grindelwald
+
+- Glied 1 der Kette (Start 23:14 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.
+- Berichtigt: Bellinzona (TI), italienische Originalfassung. Hundesteuer alt: CHF 70 inklusive CHF 25 Kanton (Ordinanza von 2017). Neu: CHF 110, davon CHF 45 Gemeinde, CHF 40 Kanton, CHF 25 Fondo cantonale soccorso degli animali, nach der Mitteilung des Municipio vom 10. Juni 2026 (Text vom Abholdienst, Abruf 10. Dezember 2026). Karte «Multe» alt: Mindestbussen nach Art. 20 der Fassung von 2017. Neu: Ordnungsbussenverfahren nach kantonalem Recht laut Mitteilung, ohne Beträge, weil Art. 20 der neuen Ordinanza das Verfahren regelt. Einleitung nennt die neue Ordinanza. Ihr Text ist nicht abrufbar: Die Gesetzessammlung der Stadt verlinkt am 10. Dezember 2026 noch die Fassung von 2017 (heute abgerufen). Die Befreiungen von der Taxe aus der alten Fassung sind weggelassen. Lücke eingetragen.
+- Ergänzt: Lenzburg (AG), Karte «Friedhof»: keine Hunde im Friedhof Rosengarten (Bestattungs- und Friedhofreglement vom 23. September 2004, in Kraft seit 1. Januar 2005, § 11 Abs. 2, Textschicht, Abruf 3. Dezember 2026, 7 Tage alt). Stand 2004 auf der Seite genannt.
+- Nicht ergänzt: Richterswil (ZH). Der Abholdienst hatte nur die Infoseite zu SRR 310.11. Das PDF (heute über Suche und Infoseite abgerufen) nennt in der Ordnungsbussenliste keinen Tatbestand zu Hunden. Lücke eingetragen.
+- Neu: Grindelwald (BE), `https://gassi-kompass.ch/be/grindelwald/`. Polizeireglement, in Kraft seit 1. Januar 2024 (Scan, Art. 15, 28, 31 und 34 am Seitenbild geprüft): Kulturland in der Vegetations-, Brut- und Setzzeit, Leinenzwang per Allgemeinverfügung, Bussen bis CHF 5000. Publikation «Hundetaxe 2026» und Seite «Hundehaltung»: CHF 100 pro Hund (Stichtag 1. August, älter als sechs Monate), Anmeldung bei der Einwohnerkontrolle.
+- Übersetzungen: 6 Dateien vom `uebersetzer`, abgenommen, nichts geändert.
+- Abholliste: sechs Einträge gestrichen (53 bleiben). Vorrat: Bellinzona und Grindelwald auf «erledigt». Nachschub nicht nötig (Dokumente für über 12 Gemeinden).
+- Kein nächstes Glied ausgelöst: Nach dem Handbuch löst die Sitzung jedes Glied aus.
+
 ## 2026-12-10, Sitzung, spät: Lieferungen der zwölf Pakete, Vorrat und Nachschub
 
 - Geliefert (alles ungeprüfte Hinweise): Adress-Pakete M1, M2, M3 (sechs von 14 Gemeinden), C1 (nur die Ergänzung), C2 und C3, dazu die Steuer-Pakete S1, S2, S4, S5 und S6. Es fehlen Paket S3 und der erste Teil von C1.

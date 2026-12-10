@@ -1,0 +1,54 @@
+{
+  "id": "grindelwald",
+  "kanton": "be",
+  "bfs": 576,
+  "name": "Grindelwald",
+  "ort": "Grindelwald",
+  "in_ort": "in Grindelwald",
+  "geprueft": "2026-12-10",
+  "einleitung": "Grindelwald regelt Hunde im Polizeireglement, das seit 1. Januar 2024 gilt. Die Hundetaxe und die Anmeldung laufen über die Einwohnerkontrolle der Gemeinde.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Die Hundetaxe beträgt CHF 100 pro Hund und Kalenderjahr. Taxpflichtig ist jeder Hund, der in Grindelwald gehalten wird und am Stichtag 1. August älter als sechs Monate ist. Die Rechnung kommt in der Regel im August automatisch. Für Hilfs- und Begleithunde von Menschen mit einer Behinderung sowie für Polizei-, Lawinen-, Sanitäts-, Militär- und Therapiehunde gelten spezielle Regelungen. Hundemarken gibt die Gemeinde keine ab.",
+      "quellen": [
+        "be_grindelwald_hundetaxe_2026",
+        "be_grindelwald_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Einwohnerkontrolle",
+      "text": "Einen neuen Hund meldest du bei der Einwohnerkontrolle an: Spillstattstrasse 2, 3818 Grindelwald, Telefon 033 854 14 14, einwohnerkontrolle@gemeinde-grindelwald.ch. Bei der Anmeldung zeigst du den Hundeausweis mit der Mikrochipnummer. Bist du zum ersten Mal Hundehalterin oder Hundehalter, registriert dich die Gemeinde in der Datenbank AMICUS, und du erhältst dein AMICUS-Login per Post oder Mail. Namens- und Adressänderungen, einen Halterwechsel und den Tod des Hundes meldest du ebenfalls der Einwohnerkontrolle.",
+      "quellen": [
+        "be_grindelwald_hundetaxe_2026",
+        "be_grindelwald_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Kulturland",
+      "wert": "in der Vegetations-, Brut- und Setzzeit verboten",
+      "text": "Während der Vegetations-, Brut- und Setzzeit ist es verboten, unberechtigt über Kulturland zu gehen oder deinen Hund darüber laufen zu lassen (Polizeireglement, Art. 15 Abs. 2).",
+      "quellen": [
+        "be_grindelwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "wo die Gemeinde es verfügt",
+      "text": "Der Bereich Sicherheit der Gemeinde kann mit einer Allgemeinverfügung Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen sind (Polizeireglement, Art. 28).",
+      "quellen": [
+        "be_grindelwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5000",
+      "text": "Wer gegen das Polizeireglement oder gestützt darauf erlassene Verfügungen der Gemeinde verstösst, wird mit einer Busse bis CHF 5000 bestraft, sofern nicht Bundesrecht oder kantonales Recht gilt. In leichten Fällen kann es bei einer Verwarnung bleiben (Art. 31).",
+      "quellen": [
+        "be_grindelwald_polizeireglement"
+      ]
+    }
+  ]
+}

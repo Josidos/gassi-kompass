@@ -1,0 +1,55 @@
+{
+  "id": "grindelwald",
+  "kanton": "be",
+  "bfs": 576,
+  "uebersetzt_aus": "de",
+  "original": "06a2db542ad2",
+  "name": "Grindelwald",
+  "ort": "Grindelwald",
+  "in_ort": "à Grindelwald",
+  "einleitung": "Grindelwald règle les chiens dans le Polizeireglement (règlement de police), qui s'applique depuis le 1er janvier 2024. L'impôt sur les chiens et l'annonce passent par le contrôle des habitants (Einwohnerkontrolle) de la commune.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "L'impôt sur les chiens s'élève à CHF 100 par chien et par année civile. Est soumis à l'impôt tout chien détenu à Grindelwald et âgé de plus de six mois à la date de référence du 1er août. La facture arrive en général automatiquement en août. Des règles particulières s'appliquent aux chiens d'assistance et d'accompagnement de personnes en situation de handicap ainsi qu'aux chiens de police, d'avalanche, sanitaires, militaires et thérapeutiques. La commune ne délivre pas de médailles pour chiens.",
+      "quellen": [
+        "be_grindelwald_hundetaxe_2026",
+        "be_grindelwald_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès de l'Einwohnerkontrolle",
+      "text": "Vous annoncez un nouveau chien auprès de l'Einwohnerkontrolle (contrôle des habitants) : Spillstattstrasse 2, 3818 Grindelwald, téléphone 033 854 14 14, einwohnerkontrolle@gemeinde-grindelwald.ch. Lors de l'annonce, vous présentez le passeport du chien avec le numéro de la puce. Si vous détenez un chien pour la première fois, la commune vous enregistre dans la banque de données AMICUS, et vous recevez votre identifiant AMICUS par la poste ou par courriel. Vous annoncez aussi à l'Einwohnerkontrolle les changements de nom et d'adresse, un changement de détenteur et la mort du chien.",
+      "quellen": [
+        "be_grindelwald_hundetaxe_2026",
+        "be_grindelwald_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Terres cultivées",
+      "wert": "interdit pendant la période de végétation, de nidification et de mise bas",
+      "text": "Pendant la période de végétation, de nidification et de mise bas, il est interdit de traverser sans autorisation des terres cultivées ou d'y laisser courir votre chien (Polizeireglement, art. 15 al. 2).",
+      "quellen": [
+        "be_grindelwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "là où la commune l'ordonne",
+      "text": "Le secteur Sécurité (Bereich Sicherheit) de la commune peut désigner par décision générale des lieux, des places et des rues où les chiens doivent être tenus en laisse (Polizeireglement, art. 28).",
+      "quellen": [
+        "be_grindelwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5000",
+      "text": "Quiconque enfreint le Polizeireglement ou les décisions de la commune prises sur cette base est puni d'une amende jusqu'à CHF 5000, pour autant que le droit fédéral ou cantonal ne s'applique pas. Dans les cas légers, un avertissement peut suffire (art. 31).",
+      "quellen": [
+        "be_grindelwald_polizeireglement"
+      ]
+    }
+  ]
+}

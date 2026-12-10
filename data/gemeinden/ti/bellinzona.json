@@ -3,19 +3,19 @@
   "kanton": "ti",
   "bfs": 5002,
   "uebersetzt_aus": "it",
-  "original": "5870e0ea7c23",
+  "original": "ee6366834dcf",
   "name": "Stadt Bellinzona",
   "ort": "Bellinzona",
   "in_ort": "in Bellinzona",
   "hinweis_heute": "In Bellinzona gehört der Hund auf öffentlichen Strassen und Plätzen, auf Schularealen, auf Sportplätzen und in öffentlichen Parks und Anlagen ständig an die Leine.",
-  "einleitung": "In Bellinzona stehen die lokalen Regeln für Hunde in der Ordinanza municipale sulla custodia dei cani (Gemeindeverordnung über die Hundehaltung), die das Municipio (Gemeinderat) am 8. November 2017 beschlossen hat und die seit 1. Januar 2018 gilt. Stand der Verordnung: 2018.",
+  "einleitung": "In Bellinzona stehen die lokalen Regeln für Hunde in der Ordinanza municipale sulla custodia dei cani (Gemeindeverordnung über die Hundehaltung), die das Municipio (Gemeinderat) am 8. November 2017 beschlossen hat und die seit 1. Januar 2018 gilt. Am 10. Juni 2026 hat das Municipio mitgeteilt, sie zugunsten einer neuen Verordnung aufzuheben, um sie an das kantonale Hundegesetz (Legge cantonale sui cani) anzupassen, das seit 1. Januar 2026 gilt. Der Text der neuen Verordnung steht nicht in der Gesetzessammlung der Stadt: Die Regeln unten geben die Verordnung von 2017 wieder, die Taxe und die Bussen folgen der Mitteilung.",
   "karten": [
     {
       "titel": "Hundesteuer",
-      "wert": "CHF 70 pro Hund und Jahr",
-      "text": "Für jeden Hund zahlst du eine jährliche Taxe von CHF 70, einschliesslich des kantonalen Anteils von CHF 25. Die Taxe wird dir mitgeteilt und ist innert 30 Tagen zahlbar. Es gibt keine anteiligen Taxen. Du zahlst die Taxe nicht für einen Hund unter 3 Monaten, für einen Hund, der vor dem 1. April gestorben ist, wenn du den Hund nach dem 30. September übernommen hast oder wenn du nach einem Umzug oder einem Eigentümerwechsel nachweisen kannst, dass du die Taxe des Jahres schon in der Herkunftsgemeinde bezahlt hast.",
+      "wert": "CHF 110 pro Hund und Jahr",
+      "text": "Nach der Mitteilung des Municipio vom 10. Juni 2026 beträgt die Taxe mit der neuen Verordnung CHF 110 pro Hund und Jahr: CHF 45 für die Gemeinde, CHF 40 für den Kanton und eine obligatorische Abgabe von CHF 25 für den Fondo cantonale soccorso degli animali (kantonaler Tierhilfefonds).",
       "quellen": [
-        "ti_bellinzona_ordinanza"
+        "ti_bellinzona_mitteilung_2026"
       ]
     },
     {
@@ -52,10 +52,10 @@
     },
     {
       "titel": "Bussen",
-      "wert": "von CHF 50 bis CHF 20'000",
-      "text": "Verstösse gegen die Verordnung werden mit einer Busse bis CHF 20'000 bestraft. Das Municipio wendet diese Mindestbeträge an: Leinenpflicht nicht eingehalten CHF 100 (im Wiederholungsfall CHF 150), Kot nicht eingesammelt CHF 250 (im Wiederholungsfall CHF 350), Zutritt zu verbotenen Bereichen CHF 200 (im Wiederholungsfall CHF 300), Entlaufen des Hundes CHF 50 (im Wiederholungsfall CHF 100), nicht gemeldetes Entlaufen CHF 100 (im Wiederholungsfall CHF 200), Maulkorb nicht getragen CHF 200 (im Wiederholungsfall CHF 300), Registrierungs- und Meldepflichten nicht eingehalten CHF 200 (im Wiederholungsfall CHF 500). In den übrigen Fällen beträgt die Mindestbusse CHF 100 (Art. 20).",
+      "wert": "Ordnungsbussen für einzelne Verstösse",
+      "text": "Nach der Mitteilung des Municipio vom 10. Juni 2026 sieht das kantonale Hundegesetz (Legge cantonale sui cani) jetzt vor, dass einzelne Verstösse im Ordnungsbussenverfahren geahndet werden. Die neue Verordnung regelt, in welchen Fällen es gilt und welches ordentliche Verfahren bei Anfechtungen und anderen Verstössen gilt. Die Liste der Bussen steht im Regolamento sui cani (Hundeverordnung) des Staatsrats (Consiglio di Stato).",
       "quellen": [
-        "ti_bellinzona_ordinanza"
+        "ti_bellinzona_mitteilung_2026"
       ]
     }
   ]
