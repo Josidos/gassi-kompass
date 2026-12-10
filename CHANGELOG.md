@@ -2,6 +2,17 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-10, Kette Abholdienst, Glied 1: Grenchen, Chiasso, Collina d'Oro, Ascona
+
+- Glied 1 der Kette (Start 20:36 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine Lücke, wie die Kette vorgibt.
+- Neu (4 Gemeinden, Texte vom Abholdienst; die drei Tessiner Ordinanze sind Scans, Beträge, Daten und Artikel am Seitenbild geprüft):
+  - Grenchen (SO): 612 Reglement Hundesteuer (Fassung 2016, Abruf 3. Dezember 2026, 7 Tage alt): Steuer vom Gemeinderat zwischen CHF 50 und 200, laut Fussnote seit 1. Januar 2017 CHF 130 (Stand 2016 auf der Seite genannt), Mahngebühr CHF 50. Dazu im Lauf abgerufen: Online-Schalter «Hundekontrolle / Hundehalter», Formular «Registrierung neue Hundehalter/in» (Einwohnerkontrolle, Bahnhofstrasse 23) und Lebenslage «Hundesteuer» (Steuerregisteramt). Ob CHF 130 noch gilt, ist nicht durch eine neuere Quelle bestätigt, Lücke eingetragen.
+  - Chiasso (TI): Ordinanza municipale sui cani (Ris. mun. 737 vom 16. Juni 2026, aufgelegt bis 18. August 2026) und Merkblatt «Detenzione cani» 2026: Taxe CHF 115, Meldungen an die Polizia comunale per E-Mail, Leine auf dem ganzen Gemeindegebiet, Verbotsorte, Kot, Mindestbussen CHF 80 bis 200. Weggelassen: die Pflicht, Wasser für Urin mitzuführen (Art. 11 cpv. 1 Satz 2) samt Busse, weil sie gesondert anfechtbar war und unklar ist, ob sie gilt; die E-Mail-Adresse, weil sie im PDF am Zeilenende getrennt ist.
+  - Collina d'Oro (TI): Ordinanza Custodia e tassa cani (Änderungen vom 26. Januar 2026) und Ordinanza Aree di svago (26. Mai 2025): Taxe CHF 100, Zahlung innert 30 Tagen, Leine, Hundeverbot auf den Fussball- und Basketballfeldern von sechs Freizeitanlagen (Busse CHF 100 bis 1000), Kot auch im Wald, Vergraben kleiner Tiere bis 10 kg.
+  - Ascona (TI): Ordinanza 1.1.4 (Ris. mun. 245 vom 3. Februar 2026, Änderungen vom 7. Juli 2026, aufgelegt bis 16. September 2026): Taxe CHF 115 (CHF 40 Kanton, CHF 25 Fondo Soccorso Animali), Fristen 30 und 15 Tage, Leine, Wasserflasche für Urin, eingefangene Hunde, Bussen bis CHF 20'000, Kot mindestens CHF 250.
+- Übersetzungen: 8 Dateien vom `uebersetzer`, abgenommen, nichts geändert.
+- Abholliste: sechs verwendete Einträge gestrichen (21 bleiben).
+
 ## 2026-12-10, Sitzung: Dokumente der Klickliste, Zug, Kette eingerichtet
 
 - Geliefert: sechs PDF der Klickliste vom 3. Dezember 2026 aus dem Ordner von Joss. Text lokal gelesen. Die zwei Ausdrucke von Webseiten (Glarus Nord, Sierre) und der Scan (Binningen) sind am Seitenbild gelesen und geprüft.

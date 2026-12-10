@@ -1,0 +1,71 @@
+{
+  "id": "chiasso",
+  "kanton": "ti",
+  "bfs": 5250,
+  "uebersetzt_aus": "it",
+  "original": "678167406228",
+  "name": "Chiasso",
+  "ort": "Chiasso",
+  "in_ort": "à Chiasso",
+  "hinweis_heute": "À Chiasso, les chiens de toute taille doivent être tenus en permanence en laisse sur tout le territoire communal.",
+  "einleitung": "À Chiasso, les règles locales sur les chiens figurent dans l'Ordinanza municipale sui cani (ordonnance municipale sur les chiens), adoptée par le Municipio (exécutif communal) le 16 juin 2026 et publiée du 18 juin au 18 août 2026. Elle remplace l'ordonnance de 2010.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 115 par chien et par an",
+      "text": "Le Municipio perçoit une taxe annuelle de CHF 115 pour chaque chien de plus de 3 mois enregistré dans AMICUS, si le propriétaire habite à Chiasso. Vous ne payez pas la taxe si le chien est mort avant le 1er avril ou si vous en avez pris possession après le 30 septembre de l'année de calcul. La taxe est perçue une fois par an : l'inscription dans la banque de données au moment de l'émission fait foi (art. 5).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la Polizia comunale, par e-mail",
+      "text": "L'arrivée d'un chien, sa mort ainsi que les changements de propriétaire et d'adresse doivent être annoncés par e-mail à la Polizia comunale (police communale). Chaque chien doit avoir une puce électronique enregistrée dans AMICUS. Pour les chiens de races soumises à autorisation, vous déposez la demande auprès de la Polizia comunale avant l'arrivée du chien. La mort du chien doit être annoncée à la banque de données dans les 10 jours (art. 14).",
+      "quellen": [
+        "ti_chiasso_procedura",
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en permanence, sur tout le territoire communal",
+      "text": "Les chiens de toute taille doivent être tenus en permanence en laisse sur tout le territoire communal. Il est interdit de laisser vagabonder des chiens sans surveillance sur le domaine public ou sur le domaine privé ouvert au passage du public. Les chiens d'une race soumise à restriction ne peuvent être conduits qu'individuellement. Font exception, pendant leur engagement, les chiens de protection du bétail, de sauvetage, de police, des gardes-frontière, de l'armée, pour personnes handicapées et de chasse (art. 9).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "espaces verts des écoles et des maisons pour personnes âgées, installations sportives",
+      "text": "Vous ne pouvez pas promener votre chien sur les espaces verts servant d'aire de détente des Scuole comunali (écoles communales) et des Case anziani (maisons pour personnes âgées), de la viale Stoppa, via Comacini, via degli Albrici, via G. Tell, via Bossi, viale Volta, via Soldini, via 1. Agosto et Piazza Boffalora, dans la zone du Bosco della Selva à Pedrinate, dans la zone du Centro sportivo di Seseglio (centre sportif), dans toutes les installations sportives et là où il y a une signalisation (art. 9).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Espaces de liberté pour chiens",
+      "wert": "sans laisse, sous surveillance",
+      "text": "Le Municipio peut définir des espaces de liberté réservés aux chiens, délimités ou clôturés et signalés. Là, le chien peut être sans laisse, mais vous devez le surveiller en permanence. Dans les zones périphériques ou en pleine campagne, vous devez le surveiller, le rappeler et, si nécessaire, le mettre en laisse (art. 10).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à ramasser immédiatement",
+      "text": "Vous ramassez immédiatement les crottes de votre chien sur le sol public ou ouvert au passage du public et aussi dans les prés et pâturages agricoles. Vous avez toujours avec vous le matériel nécessaire. Les crottes, fermées dans des sachets, vont dans les conteneurs prévus (art. 11).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "montants minimaux de CHF 80 à CHF 200",
+      "text": "Le Municipio inflige des amendes avec ces montants minimaux : CHF 80 pour laisse manquante, muselière manquante, puce électronique manquante, inscriptions ou annonces manquantes dans la banque de données et assurance responsabilité civile manquante. CHF 100 pour fuite non annoncée et trouble de la tranquillité. CHF 150 pour cours non suivis. CHF 200 pour crottes non ramassées, accès aux zones interdites, conduite non individuelle, précautions manquantes contre la fuite et obligations non respectées dans les espaces de liberté. Pour une première infraction, le Municipio peut se limiter à un avertissement (art. 15).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    }
+  ]
+}

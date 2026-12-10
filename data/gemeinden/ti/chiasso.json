@@ -1,0 +1,71 @@
+{
+  "id": "chiasso",
+  "kanton": "ti",
+  "bfs": 5250,
+  "uebersetzt_aus": "it",
+  "original": "678167406228",
+  "name": "Chiasso",
+  "ort": "Chiasso",
+  "in_ort": "in Chiasso",
+  "hinweis_heute": "In Chiasso gehören Hunde jeder Grösse auf dem ganzen Gemeindegebiet ständig an die Leine.",
+  "einleitung": "In Chiasso stehen die lokalen Regeln für Hunde in der Ordinanza municipale sui cani (Gemeindeverordnung über die Hunde), die das Municipio (Gemeinderat) am 16. Juni 2026 beschlossen hat und die vom 18. Juni bis 18. August 2026 aufgelegt war. Sie ersetzt die Verordnung von 2010.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 115 pro Hund und Jahr",
+      "text": "Das Municipio erhebt eine Jahrestaxe von CHF 115 für jeden in AMICUS registrierten Hund über 3 Monate, wenn der Eigentümer in Chiasso wohnt. Du zahlst die Taxe nicht, wenn der Hund vor dem 1. April gestorben ist oder wenn du ihn nach dem 30. September des Berechnungsjahres übernommen hast. Die Taxe wird einmal im Jahr erhoben: Massgebend ist der Eintrag in der Datenbank zum Zeitpunkt der Rechnungsstellung (Art. 5).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Polizia comunale per E-Mail",
+      "text": "Die Ankunft eines Hundes, sein Tod sowie Eigentümer- und Adressänderungen werden der Polizia comunale (Gemeindepolizei) per E-Mail gemeldet. Jeder Hund muss einen in AMICUS registrierten Mikrochip haben. Für Hunde von Rassen, die eine Bewilligung brauchen, reichst du das Gesuch bei der Polizia comunale ein, bevor der Hund ankommt. Der Tod des Hundes ist der Datenbank innert 10 Tagen zu melden (Art. 14).",
+      "quellen": [
+        "ti_chiasso_procedura",
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "ständig, auf dem ganzen Gemeindegebiet",
+      "text": "Hunde jeder Grösse gehören auf dem ganzen Gemeindegebiet ständig an die Leine. Es ist verboten, Hunde unbeaufsichtigt auf öffentlichem Grund oder auf privatem Grund, der dem öffentlichen Verkehr offensteht, herumstreunen zu lassen. Hunde einer Rasse mit Einschränkungen dürfen nur einzeln geführt werden. Ausgenommen sind im Einsatz Herdenschutzhunde, Rettungshunde, Polizeihunde, Hunde der Grenzwache, der Armee, Behindertenhunde und Jagdhunde (Art. 9).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Grünflächen von Schulen und Altersheimen, Sportanlagen",
+      "text": "Du darfst deinen Hund nicht ausführen auf den Grünflächen, die als Erholungsbereich der Scuole comunali (Gemeindeschulen) und der Case anziani (Altersheime) dienen, an der viale Stoppa, via Comacini, via degli Albrici, via G. Tell, via Bossi, viale Volta, via Soldini, via 1. Agosto und Piazza Boffalora, im Gebiet Bosco della Selva in Pedrinate, im Gebiet des Centro sportivo di Seseglio (Sportzentrum), auf allen Sportanlagen und dort, wo eine Beschilderung steht (Art. 9).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Freilaufzonen",
+      "wert": "ohne Leine, unter Aufsicht",
+      "text": "Das Municipio kann Freilaufzonen für Hunde festlegen, die abgegrenzt oder eingezäunt und signalisiert sind. Dort darf der Hund ohne Leine sein, aber du musst ihn ständig beaufsichtigen. In Randzonen oder auf freiem Feld musst du ihn beaufsichtigen, zurückrufen und, wenn nötig, anleinen (Art. 10).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort einsammeln",
+      "text": "Den Kot deines Hundes sammelst du sofort ein, auf öffentlichem Grund oder auf Grund, der dem öffentlichen Verkehr offensteht, und auch auf landwirtschaftlichen Wiesen und Weiden. Das nötige Material hast du immer bei dir. Der Kot gehört in Säckchen verschlossen in die vorgesehenen Behälter (Art. 11).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Mindestbeträge von CHF 80 bis CHF 200",
+      "text": "Das Municipio verhängt Bussen mit diesen Mindestbeträgen: CHF 80 für fehlende Leine, fehlenden Maulkorb, fehlenden Mikrochip, fehlende Einträge oder Meldungen in der Datenbank und fehlende Haftpflichtversicherung. CHF 100 für nicht gemeldetes Entlaufen und Ruhestörung. CHF 150 für nicht besuchte Kurse. CHF 200 für nicht eingesammelten Kot, Zutritt zu verbotenen Bereichen, nicht einzelnes Führen, fehlende Vorkehrungen gegen das Entlaufen und nicht eingehaltene Pflichten in den Freilaufzonen. Beim ersten Verstoss kann das Municipio es bei einer Verwarnung belassen (Art. 15).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    }
+  ]
+}

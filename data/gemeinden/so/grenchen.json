@@ -1,0 +1,37 @@
+{
+  "id": "grenchen",
+  "kanton": "so",
+  "bfs": 2546,
+  "name": "Grenchen",
+  "ort": "Grenchen",
+  "in_ort": "in Grenchen",
+  "geprueft": "2026-12-10",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 130 pro Hund und Jahr (Stand 2016)",
+      "text": "Für jeden meldepflichtigen Hund zahlst du jedes Jahr eine Hundesteuer. Den Betrag legt der Gemeinderat fest, zwischen CHF 50 und CHF 200 pro Hund und Jahr. Laut Reglement (Fassung von 2016) gilt seit dem 1. Januar 2017 ein Betrag von CHF 130 (Gemeinderatsbeschluss 2153 vom 25. Oktober 2016). Dazu kommen allfällige Abgaben nach kantonalem Recht. Zuständig ist das Steuerregisteramt der Stadt.",
+      "quellen": [
+        "so_grenchen_hundesteuer",
+        "so_grenchen_steuerregister"
+      ]
+    },
+    {
+      "titel": "Mahngebühr",
+      "wert": "CHF 50 pro Mahnung",
+      "text": "Zahlst du die Hundesteuer nicht rechtzeitig, kostet jede Mahnung CHF 50 (§ 2 Reglement Hundesteuer).",
+      "quellen": [
+        "so_grenchen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerdienste, Bahnhofstrasse 23",
+      "text": "Wer neu in Grenchen einen Hund hält, registriert sich mit dem Formular «Registrierung neue Hundehalter/in mit Wohnsitz Grenchen». Du schickst es an die Einwohnerkontrolle, Bahnhofstrasse 23, 2540 Grenchen, oder per E-Mail an die Einwohnerdienste. Diese tragen die Registrierung in AMICUS ein.",
+      "quellen": [
+        "so_grenchen_hundekontrolle",
+        "so_grenchen_formular"
+      ]
+    }
+  ]
+}

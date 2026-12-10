@@ -1,0 +1,70 @@
+{
+  "id": "chiasso",
+  "kanton": "ti",
+  "bfs": 5250,
+  "name": "Chiasso",
+  "ort": "Chiasso",
+  "in_ort": "a Chiasso",
+  "geprueft": "2026-12-10",
+  "hinweis_heute": "A Chiasso i cani di qualsiasi taglia vanno tenuti costantemente al guinzaglio su tutto il territorio comunale.",
+  "einleitung": "A Chiasso le regole locali per i cani sono fissate nell'Ordinanza municipale sui cani, adottata dal Municipio il 16 giugno 2026 e pubblicata dal 18 giugno al 18 agosto 2026. Sostituisce l'ordinanza del 2010.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 115 per cane e anno",
+      "text": "Il Municipio preleva una tassa annuale di CHF 115 per ogni cane di età superiore ai 3 mesi registrato in AMICUS, se il proprietario risiede a Chiasso. Non paghi la tassa se il cane è morto prima del 1° aprile o se ne sei entrato in possesso dopo il 30 settembre dell'anno di computo. La tassa è riscossa una volta all'anno: conta l'iscrizione nella banca dati al momento dell'emissione (art. 5).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Annuncio",
+      "wert": "alla Polizia comunale per e-mail",
+      "text": "L'arrivo di un cane, la sua morte e i cambiamenti di proprietà e d'indirizzo vanno notificati alla Polizia comunale per e-mail. Ogni cane deve avere un microchip registrato in AMICUS. Per i cani di razze soggette ad autorizzazione inoltri la domanda alla Polizia comunale prima dell'arrivo del cane. La morte del cane va annunciata alla banca dati entro 10 giorni (art. 14).",
+      "quellen": [
+        "ti_chiasso_procedura",
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "costantemente, su tutto il territorio comunale",
+      "text": "I cani di qualsiasi taglia vanno tenuti costantemente al guinzaglio su tutto il territorio comunale. È proibito lasciar vagare cani incustoditi sull'area pubblica o sull'area privata aperta al pubblico transito. I cani di razza soggetta a restrizione possono essere condotti soltanto individualmente. Fanno eccezione, durante l'impiego, i cani da protezione del bestiame, da soccorso, di polizia, delle guardie di confine, dell'esercito, per disabili e da caccia (art. 9).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Divieto di accesso",
+      "wert": "aree verdi di scuole e case anziani, strutture sportive",
+      "text": "Non puoi portare a passeggio il cane sul verde riservato ad area di svago delle Scuole comunali e delle Case anziani, di viale Stoppa, via Comacini, via degli Albrici, via G. Tell, via Bossi, viale Volta, via Soldini, via 1. Agosto e Piazza Boffalora, nell'area Bosco della Selva a Pedrinate, nella zona del Centro sportivo di Seseglio, in tutte le strutture sportive e dove c'è la segnaletica (art. 9).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Aree di svago per cani",
+      "wert": "senza guinzaglio, sotto sorveglianza",
+      "text": "Il Municipio può definire aree di svago riservate ai cani, delimitate o recintate e segnalate. Lì il cane può stare senza guinzaglio, ma devi sorvegliarlo costantemente. Nelle zone periferiche o in aperta campagna devi sorvegliarlo, richiamarlo e, se necessario, metterlo al guinzaglio (art. 10).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere subito",
+      "text": "Raccogli subito gli escrementi del tuo cane sul suolo pubblico o aperto al pubblico transito e anche nei prati e pascoli agricoli. Porta sempre con te il materiale necessario. Gli escrementi, chiusi nei sacchetti, vanno nei contenitori previsti (art. 11).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "importi minimi da CHF 80 a CHF 200",
+      "text": "Il Municipio infligge multe con questi importi minimi: CHF 80 per guinzaglio mancante, museruola mancante, microchip mancante, registrazioni o notifiche mancanti in banca dati e assicurazione di responsabilità civile mancante. CHF 100 per fuga non annunciata e disturbo della quiete. CHF 150 per corsi non frequentati. CHF 200 per escrementi non raccolti, accesso alle aree vietate, conduzione non singola, precauzioni mancanti contro la fuga e obblighi non rispettati nelle aree di svago. Per la prima infrazione il Municipio può limitarsi a un ammonimento (art. 15).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    }
+  ]
+}

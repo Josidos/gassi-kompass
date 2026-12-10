@@ -1,0 +1,53 @@
+{
+  "id": "ascona",
+  "kanton": "ti",
+  "bfs": 5091,
+  "name": "Ascona",
+  "ort": "Ascona",
+  "in_ort": "ad Ascona",
+  "geprueft": "2026-12-10",
+  "hinweis_heute": "Ad Ascona il cane va tenuto costantemente al guinzaglio sulle vie e piazze pubbliche, negli areali scolastici, sui campi sportivi e nei parchi e giardini pubblici.",
+  "einleitung": "Ad Ascona le regole locali per i cani sono fissate nell'Ordinanza municipale sulla custodia dei cani, adottata dal Municipio il 3 febbraio 2026 e modificata il 7 luglio 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 115 per cane e anno",
+      "text": "La tassa sui cani è di CHF 115 all'anno per cane. Comprende CHF 40 per il Cantone e CHF 25 per il Fondo Soccorso Animali. Paghi la fattura entro 30 giorni dalla notifica. Puoi contestarla presso il Municipio entro 15 giorni. Non ci sono tasse pro rata. Non paghi la tassa se il cane è morto prima del 1° aprile o se ne sei entrato in possesso dopo il 30 settembre dell'anno di computo (art. 16 a 18). L'importo vale dal 1° gennaio 2026 (art. 23).",
+      "quellen": [
+        "ti_ascona_ordinanza"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "costantemente, sulle vie, nelle piazze e nei parchi",
+      "text": "È vietato lasciare vagare i cani incustoditi sulle pubbliche vie e piazze, negli areali scolastici, sui campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza e indole vanno quindi tenuti costantemente al guinzaglio. I cani di razza soggetta a restrizione possono essere condotti soltanto individualmente. Il Municipio può vietare l'accesso ai cani, anche al guinzaglio, in determinate zone con una segnaletica (art. 9).",
+      "quellen": [
+        "ti_ascona_ordinanza"
+      ]
+    },
+    {
+      "titel": "Escrementi e urina",
+      "wert": "raccogliere, bottiglietta d'acqua sempre con te",
+      "text": "Raccogli subito gli escrementi del tuo cane sul suolo pubblico o aperto al pubblico transito e nei prati e pascoli agricoli, e porta sempre con te il materiale necessario. Quando accompagni il cane sul territorio comunale devi avere con te una bottiglietta o un altro contenitore con acqua, per diluire e pulire subito l'urina sul suolo pubblico, nelle aree aperte al pubblico o sulle proprietà private (art. 11).",
+      "quellen": [
+        "ti_ascona_ordinanza"
+      ]
+    },
+    {
+      "titel": "Cani incustoditi",
+      "wert": "riconsegna dopo il pagamento delle spese",
+      "text": "I cani senza custode il cui detentore è sconosciuto o irreperibile sono catturati e consegnati a una società di protezione degli animali. Riavrai il cane solo dopo aver pagato le spese di recupero, trasporto e custodia. Se il cane non viene reclamato entro 30 giorni, sono presi i provvedimenti necessari d'intesa con la società di protezione degli animali (art. 13).",
+      "quellen": [
+        "ti_ascona_ordinanza"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 20'000, escrementi almeno CHF 250",
+      "text": "Le infrazioni all'ordinanza sono punite con la multa fino a CHF 20'000. Per gli escrementi non raccolti la multa è di almeno CHF 250 (art. 20).",
+      "quellen": [
+        "ti_ascona_ordinanza"
+      ]
+    }
+  ]
+}

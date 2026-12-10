@@ -1,0 +1,38 @@
+{
+  "id": "grenchen",
+  "kanton": "so",
+  "bfs": 2546,
+  "uebersetzt_aus": "de",
+  "original": "688ba4a7f189",
+  "name": "Grenchen",
+  "ort": "Grenchen",
+  "in_ort": "a Grenchen",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 130 per cane e anno (stato 2016)",
+      "text": "Per ogni cane soggetto a notifica paghi ogni anno un'imposta sui cani. L'importo è stabilito dal Gemeinderat (consiglio comunale), tra CHF 50 e CHF 200 per cane e anno. Secondo il regolamento (versione del 2016), dal 1° gennaio 2017 vale un importo di CHF 130 (decisione 2153 del Gemeinderat del 25 ottobre 2016). Si aggiungono eventuali tributi secondo il diritto cantonale. È competente lo Steuerregisteramt (ufficio del registro fiscale) della città.",
+      "quellen": [
+        "so_grenchen_hundesteuer",
+        "so_grenchen_steuerregister"
+      ]
+    },
+    {
+      "titel": "Spese di sollecito",
+      "wert": "CHF 50 per sollecito",
+      "text": "Se non paghi l'imposta sui cani in tempo, ogni sollecito costa CHF 50 (§ 2 del Reglement Hundesteuer (regolamento sull'imposta sui cani)).",
+      "quellen": [
+        "so_grenchen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Einwohnerdienste (servizi agli abitanti), Bahnhofstrasse 23",
+      "text": "Chi detiene un cane per la prima volta a Grenchen si registra con il modulo «Registrierung neue Hundehalter/in mit Wohnsitz Grenchen» (registrazione di nuovi detentori di cani domiciliati a Grenchen). Lo invii all'Einwohnerkontrolle (controllo abitanti), Bahnhofstrasse 23, 2540 Grenchen, o per e-mail agli Einwohnerdienste. Questi registrano l'iscrizione in AMICUS.",
+      "quellen": [
+        "so_grenchen_hundekontrolle",
+        "so_grenchen_formular"
+      ]
+    }
+  ]
+}

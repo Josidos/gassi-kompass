@@ -1,0 +1,38 @@
+{
+  "id": "grenchen",
+  "kanton": "so",
+  "bfs": 2546,
+  "uebersetzt_aus": "de",
+  "original": "688ba4a7f189",
+  "name": "Grenchen",
+  "ort": "Grenchen",
+  "in_ort": "à Grenchen",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 130 par chien et par an (état 2016)",
+      "text": "Pour chaque chien soumis à l'annonce, vous payez chaque année un impôt sur les chiens. Le montant est fixé par le Gemeinderat (conseil communal), entre CHF 50 et CHF 200 par chien et par an. Selon le règlement (version de 2016), un montant de CHF 130 s'applique depuis le 1er janvier 2017 (décision 2153 du Gemeinderat du 25 octobre 2016). S'y ajoutent d'éventuelles redevances selon le droit cantonal. Le Steuerregisteramt (office du registre fiscal) de la ville est compétent.",
+      "quellen": [
+        "so_grenchen_hundesteuer",
+        "so_grenchen_steuerregister"
+      ]
+    },
+    {
+      "titel": "Frais de rappel",
+      "wert": "CHF 50 par rappel",
+      "text": "Si vous ne payez pas l'impôt sur les chiens à temps, chaque rappel coûte CHF 50 (§ 2 du Reglement Hundesteuer (règlement sur l'impôt sur les chiens)).",
+      "quellen": [
+        "so_grenchen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Einwohnerdienste (services des habitants), Bahnhofstrasse 23",
+      "text": "Quiconque détient un chien pour la première fois à Grenchen s'enregistre avec le formulaire «Registrierung neue Hundehalter/in mit Wohnsitz Grenchen» (enregistrement de nouveaux détenteurs de chiens domiciliés à Grenchen). Vous l'envoyez à l'Einwohnerkontrolle (contrôle des habitants), Bahnhofstrasse 23, 2540 Grenchen, ou par e-mail aux Einwohnerdienste. Ceux-ci saisissent l'enregistrement dans AMICUS.",
+      "quellen": [
+        "so_grenchen_hundekontrolle",
+        "so_grenchen_formular"
+      ]
+    }
+  ]
+}
