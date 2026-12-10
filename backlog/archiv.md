@@ -554,3 +554,22 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
 
 - [x] Riva San Vitale (TI), italienisch: Ordinanza sulla custodia dei cani e sulla tassa annuale (aggiornamento 2026), Leine für alle Hunde `rivasanvitale.ch/16-Ordinanza-sulla-custodia-dei-cani-e-sulla-tassa-annuale-aggiornamento-2026-a74d2a00`. Angelegt am 2026-12-09 mit dem Text vom Abholdienst.
+
+## Archiviert am 2026-12-10
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Binningen (BL): erfasst am 2026-12-10 aus dem Reglement über die Hundehaltung vom 26. Mai 1997 (Klickliste, Datei aus dem Ordner von Joss). Der Betrag der Gebühr fehlt, siehe `backlog/luecken.md`.
+- [x] Glarus Nord (GL): erfasst am 2026-12-10 aus der Seite «Hundewesen» der Gemeinde (Klickliste, Stand der Seite 3. Dezember 2026).
+- [x] Sierre (VS), französisch: erfasst am 2026-12-10 aus der Seite «Impôt sur les chiens» der Stadt (Klickliste, Stand der Seite 3. Dezember 2026). Das Règlement communal de police von 2008 bleibt weg, siehe `backlog/luecken.md`.
+
+### backlog/luecken.md, Aufgefallen beim Übersetzen (Kette Übersetzungen, 18.11.2026)
+
+- [x] Düdingen (FR): Orte mit Leinenpflicht und Hundeverbot nachgetragen am 2026-12-10 aus dem genehmigten Reglement (Generalrat 4. Oktober 2021, genehmigt 11. Januar 2022) und dem Merkblatt vom 10. Dezember 2025. Beide Dateien verlinkt die Seite `duedingen.ch/reglemente/303185`.
+
+### backlog/zulieferung.md, Klickliste für Joss
+
+- [x] (geliefert und eingearbeitet am 10.12.2026) Binningen (BL): Hundehaltungsreglement, `https://www.binningen.ch/public/upload/assets/5962/Hundehaltungsreglement.pdf`. Die robots.txt der Website verbietet Programmen den Abruf (Abholdienst, 3. Dezember 2026).
+- [x] (geliefert und eingearbeitet am 10.12.2026) Glarus Nord (GL): Seite Hundewesen, `https://www.glarus-nord.ch/online-schalter/einwohner-und-bestattungsamt/hundewesen.html/2603`. robots.txt verbietet den Abruf.
+- [x] (geliefert und eingearbeitet am 10.12.2026) Sierre (VS): Seite «Impôt sur les chiens», `https://www.sierre.ch/fr/impot-chiens-1554.html`. robots.txt verbietet den Abruf.
+- [x] (geliefert und eingearbeitet am 10.12.2026) Düdingen (FR): Reglement über die Hundehaltung und die Hundesteuer auf `https://www.duedingen.ch/reglemente`. Die Seite lädt ihre Liste mit einem Skript, der Abholdienst sieht keine Links.

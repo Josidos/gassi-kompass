@@ -5,32 +5,50 @@
   "name": "Düdingen",
   "ort": "Düdingen",
   "in_ort": "in Düdingen",
-  "geprueft": "2026-11-28",
-  "einleitung": "Düdingen erhebt eine eigene Hundesteuer, zusätzlich zur kantonalen Steuer. Das Reglement über die Hundehaltung und die Hundesteuer hat der Generalrat am 4. Oktober 2021 genehmigt.",
+  "geprueft": "2026-12-10",
+  "hinweis_heute": "In Düdingen gilt im Naherholungsgebiet Brugerawald das ganze Jahr Leinenzwang.",
+  "einleitung": "Düdingen regelt die Hundehaltung im Reglement über die Hundehaltung und die Hundesteuer. Der Generalrat hat es am 4. Oktober 2021 beschlossen, der Kanton hat es am 11. Januar 2022 genehmigt. Es legt die Zonen mit Leinenzwang und Hundeverbot, die Hundesteuer der Gemeinde und die Bussen fest.",
   "karten": [
     {
-      "titel": "Hundetaxe",
-      "wert": "CHF 100 pro Tier",
-      "text": "Gemeindesteuer, zusätzlich zur kantonalen Steuer. Die Gemeinde führt diesen Betrag unter den Steuersätzen ab 2014.",
+      "titel": "Leine",
+      "wert": "Wohnquartiere, Dorfkern, Spiel- und Schulhausplätze, Brugerawald",
+      "text": "An der Leine führst du deinen Hund in Wohnquartieren und im Dorfkern, auf allen öffentlichen Kinderspiel- und Schulhausplätzen und auf Aussensportanlagen. Ausgenommen sind Hilfshunde und Hunde, die nach Artikel 30 Absatz 2 des kantonalen Gesetzes über die Hundehaltung eingesetzt werden. Im Wald gilt der Leinenzwang vom 1. April bis 15. Juli, im Naherholungsgebiet Brugerawald das ganze Jahr. Für Naturschutzgebiete bleiben besondere Vorschriften vorbehalten (Reglement, Art. 7 und 8).",
       "quellen": [
-        "fr_duedingen_steuern",
-        "fr_duedingen_gnr_2021"
+        "fr_duedingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof, Schwimmbad, Verwaltungsgebäude, Schulhäuser, Turn- und Sporthallen",
+      "text": "Hunde sind untersagt auf dem Friedhofareal, im Schwimmbad, im Verwaltungsgebäude und im Innern von Schulhäusern, Turn- und Sporthallen. Dazu kommen öffentlich zugängliche Räumlichkeiten und Plätze der Gemeinde, die mit einem Hundeverbot gekennzeichnet sind. Ausgenommen sind Hilfshunde und Hunde, die nach Artikel 30 Absatz 2 des kantonalen Gesetzes über die Hundehaltung eingesetzt werden (Reglement, Art. 7).",
+      "quellen": [
+        "fr_duedingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Die Hundesteuer der Gemeinde beträgt CHF 100 pro Hund und Jahr. Dazu kommen die Kantonssteuer von CHF 100 und eine Verwaltungsgebühr von CHF 5. Die Rechnung läuft über das Oberamt des Sensebezirks. Wird ein Hund im Lauf des Jahres geboren oder erworben oder stirbt er, ist die ganze Jahressteuer geschuldet. Befreit sind unter anderem Hilfs-, Armee-, Polizei- und Lawinenhunde, Herdenschutzhunde und Hunde, die zur aktiven Rettung eingesetzt werden. Die Befreiung gibt es gegen eine Bescheinigung, sie gilt für die Steuer des Kantons und der Gemeinde.",
+      "quellen": [
+        "fr_duedingen_hundereglement",
+        "fr_duedingen_info"
       ]
     },
     {
       "titel": "Anmeldung",
-      "wert": "zuerst bei den Einwohnerdiensten",
-      "text": "Hältst du zum ersten Mal einen Hund, meldest du dich vorher bei den Einwohnerdiensten deines Wohnorts. Danach kann die Registrierung in der Hundedatenbank AMICUS über die Tierärztin oder den Tierarzt erfolgen.",
+      "wert": "bei der Einwohnerkontrolle",
+      "text": "Als neue Halterin oder neuer Halter wendest du dich für die Registrierung in der Datenbank AMICUS an die Gemeinde. Sie erfasst deine Daten und teilt dir die AMICUS-ID mit, die du für das Login brauchst. Einen neu erworbenen Hund registrierst du innert 10 Tagen in AMICUS. Verkauf, Übernahme, Adressänderung und Tod des Hundes meldest du innert 2 Wochen oder trägst sie selbst ein. Nach dem Reglement teilst du der Einwohnerkontrolle unverzüglich mit, dass du einen Hund hältst, und ebenso jede Änderung, die seine Registrierung betrifft (Art. 2).",
       "quellen": [
-        "fr_duedingen_amicus"
+        "fr_duedingen_info",
+        "fr_duedingen_hundereglement"
       ]
     },
     {
       "titel": "Bussen",
       "wert": "CHF 20 bis CHF 1000",
-      "text": "Das Reglement über die Hundehaltung und die Hundesteuer sieht Bussen von CHF 20 bis CHF 1000 vor, die mit Strafbefehl ausgesprochen werden.",
+      "text": "Lässt du deinen Hund streunen, missachtest du ein Hundeverbot oder den Leinenzwang in Wohnquartieren, im Dorfkern oder auf Spiel-, Schulhaus- und Sportplätzen oder entfernst du den Kot deines Hundes nicht, spricht der Gemeinderat je nach Schwere des Falls eine Busse von CHF 20 bis CHF 1000 durch Strafbefehl aus. Den Kot entsorgst du in den dafür vorgesehenen Anlagen der Gemeinde. Hinterziehst du die Hundesteuer der Gemeinde, kommt zur Steuer eine Busse im selben Rahmen dazu. Gegen den Strafbefehl kannst du innert 10 Tagen schriftlich beim Gemeinderat Einsprache erheben (Reglement, Art. 9, 15 und 16).",
       "quellen": [
-        "fr_duedingen_gnr_2021"
+        "fr_duedingen_hundereglement"
       ]
     }
   ]

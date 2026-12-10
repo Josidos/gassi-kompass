@@ -3,35 +3,53 @@
   "kanton": "fr",
   "bfs": 2293,
   "uebersetzt_aus": "de",
-  "original": "9ec07bed2dfe",
+  "original": "d416d84fe5bf",
   "name": "Düdingen",
   "ort": "Düdingen",
   "in_ort": "a Düdingen",
-  "einleitung": "Düdingen preleva una propria imposta sui cani, in aggiunta all'imposta cantonale. Il Consiglio generale ha approvato il Reglement über die Hundehaltung und die Hundesteuer (regolamento sulla detenzione e l'imposizione dei cani) il 4 ottobre 2021.",
+  "hinweis_heute": "A Düdingen vale tutto l'anno l'obbligo di guinzaglio nella zona ricreativa del Brugerawald.",
+  "einleitung": "Düdingen disciplina la custodia dei cani nel Reglement über die Hundehaltung und die Hundesteuer (regolamento sulla detenzione dei cani e sull'imposta sui cani). Il Consiglio generale lo ha adottato il 4 ottobre 2021, il Cantone lo ha approvato l'11 gennaio 2022. Stabilisce le zone con obbligo di guinzaglio e divieto per i cani, l'imposta comunale sui cani e le multe.",
   "karten": [
     {
-      "titel": "Imposta sui cani",
-      "wert": "CHF 100 per animale",
-      "text": "Imposta comunale, in aggiunta all'imposta cantonale. Il Comune indica questo importo tra le aliquote d'imposta dal 2014.",
+      "titel": "Guinzaglio",
+      "wert": "quartieri residenziali, centro del paese, parchi giochi e piazzali delle scuole, Brugerawald",
+      "text": "Tieni il tuo cane al guinzaglio nei quartieri residenziali e nel centro del paese, in tutti i parchi giochi pubblici per bambini e nei piazzali delle scuole e negli impianti sportivi all'aperto. Sono esclusi i cani d'assistenza e i cani impiegati secondo l'articolo 30 capoverso 2 della legge cantonale sulla detenzione dei cani. Nel bosco l'obbligo di guinzaglio vale dal 1° aprile al 15 luglio, nella zona ricreativa del Brugerawald tutto l'anno. Per le riserve naturali restano riservate disposizioni particolari (Reglement, art. 7 e 8).",
       "quellen": [
-        "fr_duedingen_steuern",
-        "fr_duedingen_gnr_2021"
+        "fr_duedingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero, piscina, edificio amministrativo, scuole, palestre e sale sportive",
+      "text": "I cani sono vietati nell'area del cimitero, nella piscina, nell'edificio amministrativo e all'interno di scuole, palestre e sale sportive. Si aggiungono i locali e le piazze del Comune accessibili al pubblico che sono contrassegnati da un divieto per i cani. Sono esclusi i cani d'assistenza e i cani impiegati secondo l'articolo 30 capoverso 2 della legge cantonale sulla detenzione dei cani (Reglement, art. 7).",
+      "quellen": [
+        "fr_duedingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane all'anno",
+      "text": "L'imposta comunale sui cani ammonta a CHF 100 per cane all'anno. Si aggiungono l'imposta cantonale di CHF 100 e una tassa amministrativa di CHF 5. La fattura passa tramite l'Oberamt des Sensebezirks (prefettura del distretto della Sense). Se un cane nasce, viene acquistato o muore nel corso dell'anno, è dovuta l'intera imposta annuale. Sono esenti, tra gli altri, i cani d'assistenza, dell'esercito, della polizia e da valanga, i cani da protezione del bestiame e i cani impiegati per il salvataggio attivo. L'esenzione si ottiene con un attestato e vale per l'imposta del Cantone e del Comune.",
+      "quellen": [
+        "fr_duedingen_hundereglement",
+        "fr_duedingen_info"
       ]
     },
     {
       "titel": "Notifica",
-      "wert": "prima ai servizi abitanti",
-      "text": "Se detieni un cane per la prima volta, ti annunci prima ai servizi abitanti del tuo Comune di domicilio. La registrazione nella banca dati canina AMICUS può poi avvenire tramite la o il veterinario.",
+      "wert": "presso l'ufficio controllo abitanti",
+      "text": "Come nuova detentrice o nuovo detentore ti rivolgi al Comune per la registrazione nella banca dati AMICUS. Il Comune registra i tuoi dati e ti comunica l'ID AMICUS (AMICUS-ID), che ti serve per l'accesso. Registri in AMICUS entro 10 giorni un cane acquistato di recente. Vendita, presa in carico, cambio di indirizzo e morte del cane li annunci entro 2 settimane oppure li registri tu stesso. Secondo il Reglement comunichi senza indugio all'ufficio controllo abitanti che detieni un cane, e così pure ogni modifica che riguarda la sua registrazione (art. 2).",
       "quellen": [
-        "fr_duedingen_amicus"
+        "fr_duedingen_info",
+        "fr_duedingen_hundereglement"
       ]
     },
     {
       "titel": "Multe",
       "wert": "da CHF 20 a CHF 1000",
-      "text": "Il Reglement über die Hundehaltung und die Hundesteuer prevede multe da CHF 20 a CHF 1000, pronunciate con decreto d'accusa.",
+      "text": "Se lasci vagare il tuo cane, se non rispetti un divieto per i cani o l'obbligo di guinzaglio nei quartieri residenziali, nel centro del paese o nei parchi giochi, nei piazzali delle scuole e negli impianti sportivi, oppure se non elimini gli escrementi del tuo cane, il Gemeinderat (consiglio comunale) pronuncia, secondo la gravità del caso, una multa da CHF 20 a CHF 1000 con decreto d'accusa. Gli escrementi li elimini negli impianti che il Comune prevede a tale scopo. Se eludi l'imposta comunale sui cani, all'imposta si aggiunge una multa nello stesso ambito. Contro il decreto d'accusa puoi presentare opposizione scritta al Gemeinderat entro 10 giorni (Reglement, art. 9, 15 e 16).",
       "quellen": [
-        "fr_duedingen_gnr_2021"
+        "fr_duedingen_hundereglement"
       ]
     }
   ]

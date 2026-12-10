@@ -1,0 +1,45 @@
+{
+  "id": "sierre",
+  "kanton": "vs",
+  "bfs": 6248,
+  "uebersetzt_aus": "fr",
+  "original": "2068f036e501",
+  "name": "Città di Sierre",
+  "ort": "Sierre",
+  "in_ort": "a Sierre",
+  "einleitung": "La Città di Sierre fissa l'imposta sui cani a CHF 150. Presenti i tuoi attestati all'autorità comunale. Per segnalare un morso ti rivolgi alla Police municipale (polizia municipale).",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "nelle località e nei luoghi segnalati",
+      "text": "Il tuo cane deve essere tenuto al guinzaglio nelle località e negli altri luoghi segnalati come soggetti a quest'obbligo. Ovunque altrove deve restare sotto controllo.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 150 per cane",
+      "text": "L'imposta ammonta a CHF 150 per ogni cane di età superiore a 6 mesi il cui proprietario o detentore è domiciliato nel Vallese o vi dimora per più di tre mesi all'anno. Si paga su fattura. Se acquisti un cane, esigi una quietanza: se il precedente proprietario non ha pagato l'imposta, devi farlo entro quindici giorni dall'entrata in possesso dell'animale. Senza pagamento entro il termine rischi un richiamo d'imposta e una multa fino al triplo dell'importo dell'imposta.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "attestati da presentare al Comune",
+      "text": "Presenti all'autorità comunale un attestato di assicurazione di responsabilità civile e un attestato del veterinario che certifica che il tuo cane porta un microchip dall'età di 3 mesi. I nuovi proprietari presentano inoltre un attestato di frequenza di corsi pratici e teorici. Il cambio di indirizzo o di detentore e la morte del cane si annunciano alla banca dati AMICUS.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Morsi",
+      "wert": "modulo presso la Police municipale",
+      "text": "La Città ricorda che è importante segnalare tutti i casi di morso al servizio veterinario cantonale, per prevenire gli incidenti. Per compilare il modulo previsto contatti la Police municipale.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    }
+  ]
+}

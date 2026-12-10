@@ -3,35 +3,53 @@
   "kanton": "fr",
   "bfs": 2293,
   "uebersetzt_aus": "de",
-  "original": "9ec07bed2dfe",
+  "original": "d416d84fe5bf",
   "name": "Guin",
   "ort": "Guin",
   "in_ort": "à Guin",
-  "einleitung": "Düdingen (Guin) prélève son propre impôt sur les chiens, en plus de l'impôt cantonal. Le Conseil général a approuvé le Reglement über die Hundehaltung und die Hundesteuer (règlement sur la détention et l'imposition des chiens) le 4 octobre 2021.",
+  "hinweis_heute": "À Guin, la laisse est obligatoire toute l'année dans la zone de détente du Brugerawald.",
+  "einleitung": "Guin règle la détention de chiens dans le Reglement über die Hundehaltung und die Hundesteuer (règlement sur la détention de chiens et l'impôt sur les chiens). Le Conseil général l'a adopté le 4 octobre 2021, le canton l'a approuvé le 11 janvier 2022. Il fixe les zones avec laisse obligatoire et interdiction des chiens, l'impôt communal sur les chiens et les amendes.",
   "karten": [
     {
-      "titel": "Impôt sur les chiens",
-      "wert": "CHF 100 par animal",
-      "text": "Impôt communal, en plus de l'impôt cantonal. La commune indique ce montant parmi les taux d'imposition dès 2014.",
+      "titel": "Laisse",
+      "wert": "quartiers résidentiels, centre du village, places de jeux et places d'école, Brugerawald",
+      "text": "Vous tenez votre chien en laisse dans les quartiers résidentiels et dans le centre du village, sur toutes les places de jeux publiques pour enfants et places d'école et sur les installations sportives extérieures. Font exception les chiens d'assistance et les chiens engagés selon l'article 30, alinéa 2, de la loi cantonale sur la détention des chiens. Dans la forêt, la laisse est obligatoire du 1er avril au 15 juillet, dans la zone de détente du Brugerawald toute l'année. Pour les réserves naturelles, des prescriptions particulières demeurent réservées (Reglement, art. 7 et 8).",
       "quellen": [
-        "fr_duedingen_steuern",
-        "fr_duedingen_gnr_2021"
+        "fr_duedingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière, piscine, bâtiment administratif, écoles, salles de gymnastique et de sport",
+      "text": "Les chiens sont interdits dans l'aire du cimetière, à la piscine, dans le bâtiment administratif et à l'intérieur des écoles, des salles de gymnastique et des salles de sport. S'y ajoutent les locaux et places de la commune accessibles au public qui sont signalés par une interdiction des chiens. Font exception les chiens d'assistance et les chiens engagés selon l'article 30, alinéa 2, de la loi cantonale sur la détention des chiens (Reglement, art. 7).",
+      "quellen": [
+        "fr_duedingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "L'impôt communal sur les chiens s'élève à CHF 100 par chien et par an. S'y ajoutent l'impôt cantonal de CHF 100 et un émolument administratif de CHF 5. La facture passe par la Préfecture de la Singine. Si un chien naît, est acquis ou meurt en cours d'année, l'impôt annuel entier est dû. Sont exonérés notamment les chiens d'assistance, les chiens de l'armée, de la police et d'avalanche, les chiens de protection des troupeaux et les chiens engagés pour le sauvetage actif. L'exonération est accordée sur présentation d'une attestation et vaut pour l'impôt du canton et de la commune.",
+      "quellen": [
+        "fr_duedingen_hundereglement",
+        "fr_duedingen_info"
       ]
     },
     {
       "titel": "Annonce",
-      "wert": "d'abord aux services des habitants",
-      "text": "Si vous détenez un chien pour la première fois, vous vous annoncez au préalable aux services des habitants de votre commune de domicile. L'enregistrement dans la banque de données canine AMICUS peut ensuite se faire par l'intermédiaire de votre vétérinaire.",
+      "wert": "auprès du contrôle des habitants",
+      "text": "En tant que nouvelle détentrice ou nouveau détenteur, vous vous adressez à la commune pour l'enregistrement dans la banque de données AMICUS. Elle saisit vos données et vous communique l'identifiant AMICUS (AMICUS-ID), dont vous avez besoin pour vous connecter. Vous enregistrez un chien nouvellement acquis dans AMICUS dans les 10 jours. Vous annoncez la vente, la reprise, le changement d'adresse et la mort du chien dans les 2 semaines ou vous les saisissez vous-même. Selon le Reglement, vous communiquez sans délai au contrôle des habitants que vous détenez un chien, ainsi que tout changement qui concerne son enregistrement (art. 2).",
       "quellen": [
-        "fr_duedingen_amicus"
+        "fr_duedingen_info",
+        "fr_duedingen_hundereglement"
       ]
     },
     {
       "titel": "Amendes",
       "wert": "CHF 20 à CHF 1000",
-      "text": "Le Reglement über die Hundehaltung und die Hundesteuer prévoit des amendes de CHF 20 à CHF 1000, prononcées par ordonnance pénale.",
+      "text": "Si vous laissez votre chien vagabonder, si vous ne respectez pas une interdiction des chiens ou l'obligation de laisse dans les quartiers résidentiels, dans le centre du village ou sur les places de jeux, d'école et de sport, ou si vous n'éliminez pas les crottes de votre chien, le Gemeinderat (conseil communal) prononce, selon la gravité du cas, une amende de CHF 20 à CHF 1000 par ordonnance pénale. Vous éliminez les crottes dans les installations que la commune prévoit à cet effet. Si vous soustrayez l'impôt communal sur les chiens, une amende dans le même cadre s'ajoute à l'impôt. Vous pouvez former opposition par écrit auprès du Gemeinderat contre l'ordonnance pénale dans les 10 jours (Reglement, art. 9, 15 et 16).",
       "quellen": [
-        "fr_duedingen_gnr_2021"
+        "fr_duedingen_hundereglement"
       ]
     }
   ]

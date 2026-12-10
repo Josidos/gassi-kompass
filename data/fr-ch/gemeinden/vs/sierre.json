@@ -1,0 +1,44 @@
+{
+  "id": "sierre",
+  "kanton": "vs",
+  "bfs": 6248,
+  "name": "Ville de Sierre",
+  "ort": "Sierre",
+  "in_ort": "à Sierre",
+  "geprueft": "2026-12-10",
+  "einleitung": "La Ville de Sierre fixe l'impôt sur les chiens à CHF 150. Vous présentez vos attestations à l'autorité communale. Pour signaler une morsure, vous passez par la Police municipale.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "dans les localités et dans les lieux signalés",
+      "text": "Votre chien doit être tenu en laisse dans les localités et dans les autres lieux signalés comme soumis à cette obligation. Partout ailleurs, il doit rester sous contrôle.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 150 par chien",
+      "text": "L'impôt se monte à CHF 150 pour tout chien âgé de plus de 6 mois dont le propriétaire ou le détenteur est domicilié en Valais ou y réside plus de trois mois par année. Il se paie sur facture. Si vous acquérez un chien, exigez une quittance: si l'ancien propriétaire n'a pas payé l'impôt, vous devez le faire dans les quinze jours qui suivent l'entrée en possession de l'animal. Sans paiement dans le délai, vous risquez un rappel d'impôt et une amende pouvant aller jusqu'au triple du montant de l'impôt.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "attestations à présenter à la commune",
+      "text": "Vous présentez à l'autorité communale une attestation d'assurance responsabilité civile et une attestation du vétérinaire certifiant que votre chien porte une puce électronique dès l'âge de 3 mois. Les nouveaux propriétaires produisent aussi une attestation de suivi de cours pratiques et théoriques. Les changements d'adresse ou de détenteur et le décès du chien s'annoncent à la banque de données AMICUS.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Morsures",
+      "wert": "formulaire auprès de la Police municipale",
+      "text": "La Ville rappelle qu'il est important de signaler tous les cas de morsure au service vétérinaire cantonal, afin de prévenir les accidents. Pour remplir le formulaire prévu, vous contactez la Police municipale.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    }
+  ]
+}

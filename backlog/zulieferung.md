@@ -10,10 +10,7 @@ Gehört zu `BACKLOG.md`, Abschnitt 3. Seit dem 3. Dezember 2026 lässt Joss Doku
 
 Was der Abholdienst nicht holen darf oder kann. Joss öffnet die Adresse im Browser, speichert das Dokument als PDF und legt es in den Ordner `gassi-zulieferung` auf seinem Laptop. Claude holt es in einer Sitzung dort ab.
 
-- [ ] Binningen (BL): Hundehaltungsreglement, `https://www.binningen.ch/public/upload/assets/5962/Hundehaltungsreglement.pdf`. Die robots.txt der Website verbietet Programmen den Abruf (Abholdienst, 3. Dezember 2026).
-- [ ] Glarus Nord (GL): Seite Hundewesen, `https://www.glarus-nord.ch/online-schalter/einwohner-und-bestattungsamt/hundewesen.html/2603`. robots.txt verbietet den Abruf.
-- [ ] Sierre (VS): Seite «Impôt sur les chiens», `https://www.sierre.ch/fr/impot-chiens-1554.html`. robots.txt verbietet den Abruf.
-- [ ] Düdingen (FR): Reglement über die Hundehaltung und die Hundesteuer auf `https://www.duedingen.ch/reglemente`. Die Seite lädt ihre Liste mit einem Skript, der Abholdienst sieht keine Links.
+- [ ] Binningen (BL): Seite «Hunde» der Gemeinde auf binningen.ch (über die Suche der Website) und, falls dort verlinkt, die Gebührenordnung und die Ordnungsbussenliste (`binningen.ch/public/upload/assets/9443/…`). Gesucht: Betrag der Hundegebühr, Gebiete mit Leinenpflicht, Orte ohne Zutritt. robots.txt verbietet Programmen den Abruf.
 
 Nicht gefunden (Adresse neu suchen): Arosa, Reglement 610.110 (`gemeindearosa.ch/_doc/6876793` gibt 404). Mendrisio, die alte Adresse der OMCani gibt 404, die geltende Fassung kam über die Dokumentenliste der Stadt. Wil, `stadtwil.ch/gkfinanzen/kapitel/147` gibt 404.
 
@@ -32,3 +29,4 @@ Stand 3. Dezember 2026, 15 Uhr: Der erste Durchgang des Abholdienstes hat 41 von
 - Teil A vom 3. Dezember 2026 (34 PDF zu 14 Gemeinden, Liste, Metadaten, Abschrift): sehr brauchbar. Adressen, Übersichtsseiten und Daten stimmten fast überall. Fehler: ein Dokument fehlte im ZIP (Versoix), eine «Übersicht» war die Datei selbst (Lenzburg), zwei Scans waren als Text bezeichnet (La Grande Béroche, Unterägeri), eine Aussage zum Inhalt war falsch (Wallisellen: Leinenpflicht im Gebiet Hinterem Grindel übersehen).
 - Recherche JU, BE und TI vom 3. Dezember 2026 (Tabelle mit Zitaten und Adressen): als Wegweiser brauchbar, als Quelle nicht. Mehrere Erlasse waren veraltet (Arbedo-Castione 2022 statt 2026, Massagno ohne Revision 2026, Mendrisio mit alter Adresse), eine Behauptung war falsch (Courgenay, neues Reglement). Die meisten Reglemente gab das Abrufwerkzeug trotz Adresse nicht frei: Ohne die Datei selbst wurde aus 15 Gemeinden 7 Seiten.
 - claude-omni über OmniRoute mit freien Modellen (3. Dezember 2026): 1 von 7 Aufträgen erledigt, und dieses Dokument war ein Doppel.
+- Klickliste vom 3. Dezember 2026 (sechs PDF zu vier Gemeinden, im Browser gespeichert, ausgewertet am 10. Dezember 2026): alle brauchbar, drei neue Seiten und eine Ergänzung. Zwei Dateien waren Ausdrucke von Webseiten ohne Textschicht (Glarus Nord, Sierre): am Seitenbild gelesen, Adresse und Zeitpunkt stehen im Fuss des Ausdrucks. Bei Düdingen kannte niemand die Adressen der Dateien: Die Seite `duedingen.ch/reglemente/303185` wurde im Browser gelesen, sie verlinkt die drei Dateien mit denselben Grössen. Ein Ausdruck schneidet Text ab (Sierre: Betrag ohne Einheit).

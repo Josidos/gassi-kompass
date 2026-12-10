@@ -1,0 +1,36 @@
+{
+  "id": "glarus-nord",
+  "kanton": "gl",
+  "bfs": 1630,
+  "name": "Gemeinde Glarus Nord",
+  "ort": "Glarus Nord",
+  "in_ort": "in der Gemeinde Glarus Nord",
+  "geprueft": "2026-12-10",
+  "einleitung": "In der Gemeinde Glarus Nord gelten die Regeln des Kantons Glarus. Die Gemeinde erhebt einen Teil der Hundetaxe und verlangt, dass du den Kot deines Hundes auf dem ganzen Gemeindegebiet aufnimmst. Ansprechstelle ist das Einwohneramt.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 160 pro Hund und Jahr",
+      "text": "Die Hundetaxe beträgt pro Hund und Jahr CHF 105 für die Gemeinde Glarus Nord und CHF 55 für den Kanton, zusammen CHF 160. Das Einwohneramt zieht die Taxe ein. Für Rennschlittenhunde und Zuchten gilt eine Zwingerpauschale.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "über das kantonale Serviceportal",
+      "text": "Du kannst deinen Hund im kantonalen Serviceportal anmelden. Erwirbst du einen Hund oder übernimmst du ihn für länger als drei Monate, meldest du Adress- und Handänderungen innert 10 Tagen an AMICUS. Stirbt dein Hund, meldest du das dem Einwohneramt.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "auf dem ganzen Gemeindegebiet aufnehmen",
+      "text": "Auf dem gesamten Gemeindegebiet nimmst du den Kot deines Hundes auf und entsorgst ihn ordnungsgemäss, zum Beispiel in den Robidog-Behältern. Das gilt besonders auf Strassen, Wegen, Plätzen, öffentlichen Grünanlagen, Wiesen und Äckern.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    }
+  ]
+}

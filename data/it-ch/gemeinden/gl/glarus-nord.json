@@ -1,0 +1,37 @@
+{
+  "id": "glarus-nord",
+  "kanton": "gl",
+  "bfs": 1630,
+  "uebersetzt_aus": "de",
+  "original": "ae205fe96ee0",
+  "name": "Comune di Glarona Nord",
+  "ort": "Glarona Nord",
+  "in_ort": "nel Comune di Glarona Nord",
+  "einleitung": "Nel Comune di Glarona Nord valgono le regole del Cantone di Glarona. Il Comune riscuote una parte dell'imposta sui cani e richiede che tu raccolga gli escrementi del tuo cane su tutto il territorio comunale. Il servizio di riferimento è l'Einwohneramt (ufficio controllo abitanti).",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 160 per cane all'anno",
+      "text": "L'imposta sui cani ammonta per cane e per anno a CHF 105 per il Comune di Glarona Nord e a CHF 55 per il Cantone, in totale CHF 160. L'Einwohneramt riscuote l'imposta. Per i cani da slitta da corsa e per gli allevamenti vale un forfait per canile.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "tramite il Serviceportal cantonale",
+      "text": "Puoi notificare il tuo cane nel Serviceportal (portale dei servizi) cantonale. Se acquisti un cane o lo prendi a carico per più di tre mesi, annunci ad AMICUS entro 10 giorni i cambi di indirizzo e di detentore. Se il tuo cane muore, lo comunichi all'Einwohneramt.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere su tutto il territorio comunale",
+      "text": "Su tutto il territorio comunale raccogli gli escrementi del tuo cane e li elimini correttamente, per esempio nei contenitori Robidog. Ciò vale in particolare per strade, sentieri, piazze, aree verdi pubbliche, prati e campi.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    }
+  ]
+}

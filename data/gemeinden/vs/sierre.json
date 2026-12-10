@@ -1,0 +1,45 @@
+{
+  "id": "sierre",
+  "kanton": "vs",
+  "bfs": 6248,
+  "uebersetzt_aus": "fr",
+  "original": "2068f036e501",
+  "name": "Stadt Siders",
+  "ort": "Siders",
+  "in_ort": "in Siders",
+  "einleitung": "Die Stadt Siders (französisch Sierre) legt die Hundetaxe auf CHF 150 fest. Du legst deine Bescheinigungen der Gemeindebehörde vor. Eine Bissverletzung meldest du über die Police municipale (Stadtpolizei).",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "in Ortschaften und an gekennzeichneten Orten",
+      "text": "Dein Hund muss in Ortschaften und an den anderen Orten, die als leinenpflichtig gekennzeichnet sind, an der Leine geführt werden. Überall sonst muss er unter Kontrolle bleiben.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 150 pro Hund",
+      "text": "Die Taxe beträgt CHF 150 für jeden Hund, der älter als 6 Monate ist und dessen Eigentümer oder Halter im Wallis wohnt oder sich dort mehr als drei Monate pro Jahr aufhält. Du bezahlst sie auf Rechnung. Wenn du einen Hund erwirbst, verlange eine Quittung: Hat der frühere Eigentümer die Taxe nicht bezahlt, musst du sie innert fünfzehn Tagen nach der Übernahme des Tieres bezahlen. Ohne Zahlung innert der Frist drohen eine Nachforderung der Taxe und eine Busse bis zum Dreifachen des Taxenbetrags.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Bescheinigungen bei der Gemeinde vorlegen",
+      "text": "Du legst der Gemeindebehörde eine Bescheinigung der Haftpflichtversicherung und eine Bescheinigung der Tierärztin oder des Tierarztes vor, dass dein Hund ab 3 Monaten einen Mikrochip trägt. Neue Eigentümerinnen und Eigentümer legen zusätzlich eine Bescheinigung über den Besuch praktischer und theoretischer Kurse vor. Adress- oder Halterwechsel und den Tod des Hundes meldest du der Datenbank AMICUS.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Bissverletzungen",
+      "wert": "Formular bei der Police municipale",
+      "text": "Die Stadt weist darauf hin, dass es wichtig ist, jeden Bissfall dem kantonalen Veterinärdienst zu melden, um Unfälle zu verhindern. Für das vorgesehene Formular wendest du dich an die Police municipale.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "glarus-nord",
+  "kanton": "gl",
+  "bfs": 1630,
+  "uebersetzt_aus": "de",
+  "original": "ae205fe96ee0",
+  "name": "Commune de Glaris Nord",
+  "ort": "Glaris Nord",
+  "in_ort": "dans la commune de Glaris Nord",
+  "einleitung": "Dans la commune de Glaris Nord s'appliquent les règles du canton de Glaris. La commune perçoit une partie de l'impôt sur les chiens et exige que vous ramassiez les crottes de votre chien sur tout le territoire communal. L'interlocuteur est le Einwohneramt (contrôle des habitants).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 160 par chien et par an",
+      "text": "L'impôt sur les chiens s'élève par chien et par an à CHF 105 pour la commune de Glaris Nord et à CHF 55 pour le canton, soit CHF 160 au total. Le Einwohneramt perçoit l'impôt. Un forfait par chenil s'applique aux chiens de traîneau de course et aux élevages.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "via le Serviceportal cantonal",
+      "text": "Vous pouvez annoncer votre chien dans le Serviceportal (portail de services) cantonal. Si vous acquérez un chien ou le prenez en charge pour plus de trois mois, vous annoncez les changements d'adresse et de détenteur à AMICUS dans les 10 jours. Si votre chien meurt, vous en informez le Einwohneramt.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à ramasser sur tout le territoire communal",
+      "text": "Sur l'ensemble du territoire communal, vous ramassez les crottes de votre chien et les éliminez correctement, par exemple dans les conteneurs Robidog. Cela vaut en particulier pour les routes, les chemins, les places, les espaces verts publics, les prairies et les champs.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    }
+  ]
+}
