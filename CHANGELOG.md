@@ -60,6 +60,7 @@ Alle vier Texte vom Abholdienst (abgerufen am 8. Dezember 2026, höchstens 8 Tag
 - Lieferung von Joss um 00:19 Uhr: erster Teil von Paket C1 (15 Gemeinden). Elf neu im Vorrat (Wil mit Rang 1, weil sein Polizeireglement schon bereitliegt), Uzwil dünn, Arosa steht schon, Kloten und Amriswil waren schon im Vorrat. Die zwei anderen Dateien waren schon eingeordnet.
 - Aufträge von Joss zwischen 00:13 und 00:21 Uhr (`handbuch/freigaben.md`): so schnell wie möglich fertig werden, danach die Funktionen der Ausbauliste, dazu alles auf Englisch. Reihenfolge in `BACKLOG.md`, Abschnitt 11. Die Kette läuft mit höchstens 20 statt 12 Durchgängen bis 03:00 Uhr.
 - `tools/abholen.py`: Kann das Programm die `robots.txt` einer Website nicht lesen, nennt `--robots` neu den Grund, und der nächste Versuch folgt am nächsten Tag statt nach fünf Tagen.
+- Lieferung von Joss um 00:42 Uhr: 15 Dateien im Ordner (zwei davon um 00:49 Uhr). Dreizehn ausgezogen und auf dem Zweig `geliefert` bereitgelegt (Interlaken fünf, Solothurn drei, Arlesheim, Binningen, Illnau-Effretikon, St. Margrethen, Zermatt), drei davon mit Texterkennung, weil die gespeicherten Webseiten keine Textschicht haben. Nicht verwendet: zwei Reglemente von Zermatt ohne Bestimmungen zu Hunden. `tools/abholen.py` liest mit `ABHOL_ZWEIG=geliefert` von diesem Zweig. Regel im Handbuch unter «Abholdienst», Gelieferte Dateien.
 - Stand um 00:15 Uhr: vier Durchgänge, 193 Gemeinden (vor der Kette 180).
 
 ## 2026-12-10, Kette Vorrat, Glied 4: Aesch, Sissach, Hochwald, Spreitenbach

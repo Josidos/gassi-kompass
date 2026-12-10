@@ -67,7 +67,7 @@ from wandel import ERLASS, erlass_zeilen  # noqa: E402  Erlasse aus Gesetzessamm
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LISTE = os.path.join(WURZEL, "backlog", "abholliste.json")
-ZWEIG = "abholung"
+ZWEIG = os.environ.get("ABHOL_ZWEIG", "abholung")   # «geliefert»: Texte aus gelieferten Dateien
 NAME = "gassi-kompass-abholdienst"
 AGENT = f"Mozilla/5.0 (compatible; {NAME}/1.0; +https://gassi-kompass.ch/ueber/)"
 KOPF = {
