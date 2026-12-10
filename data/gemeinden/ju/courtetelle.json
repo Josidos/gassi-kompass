@@ -3,11 +3,11 @@
   "kanton": "ju",
   "bfs": 6710,
   "uebersetzt_aus": "fr",
-  "original": "5cc45e18eb5b",
+  "original": "1afa6102784e",
   "name": "Courtételle",
   "ort": "Courtételle",
   "in_ort": "in Courtételle",
-  "hinweis_heute": "In Courtételle gilt die Leinenpflicht auf öffentlichen Strassen und an öffentlich zugänglichen Orten.",
+  "hinweis_heute": "In Courtételle gilt die Leinenpflicht im ganzen bewohnten Gebiet, auf öffentlichen Strassen und an öffentlich zugänglichen Orten.",
   "karten": [
     {
       "titel": "Hundetaxe",
@@ -21,10 +21,20 @@
     },
     {
       "titel": "Leine",
-      "wert": "öffentliche Strassen und öffentlich zugängliche Orte",
-      "text": "Du führst deinen Hund auf öffentlichen Strassen und an öffentlich zugänglichen Orten an der Leine, insbesondere in Restaurants und in öffentlichen Gärten. Du sorgst dafür, dass er die öffentliche Ruhe und Gesundheit in keiner Weise stört.",
+      "wert": "ganzes bewohntes Gebiet, öffentliche Strassen, öffentlich zugängliche Orte",
+      "text": "Das Reglement der örtlichen Polizei verlangt, dass Hunde im ganzen bewohnten Gebiet der Gemeinde an der Leine geführt werden. Das Hundereglement verlangt die Leine auf öffentlichen Strassen und an öffentlich zugänglichen Orten, insbesondere in Cafés, Restaurants und öffentlichen Gärten. Du darfst deinen Hund nicht herumstreunen lassen, die Polizei darf ihn beschlagnahmen. Wer einen gefährlichen Hund hält, muss ihm einen Maulkorb anlegen. Du sorgst dafür, dass dein Hund die öffentliche Ruhe und Gesundheit in keiner Weise stört. Fassung der Reglemente: 1992 (Polizei) und 2002 (Hunde).",
       "quellen": [
+        "ju_courtetelle_police",
+        "ju_courtetelle_reglement_chiens",
         "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof, Schulen, Spielplätze, Lebensmittelgeschäfte",
+      "text": "Hunde sind auf dem Friedhof, in Schulanlagen und auf Spielplätzen verboten. Auf Sport- und Freizeitplätzen sind Hunde von Menschen mit Behinderung an der Leine zugelassen. In Lebensmittelgeschäften, Labors, Küchen und Räumen mit öffentlicher Nutzung sind Hunde nicht zugelassen, ausgenommen die Räume von Bars, Cafés und Restaurants. Fassung des Reglements: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
       ]
     },
     {
@@ -38,10 +48,27 @@
     },
     {
       "titel": "Hundekot",
-      "wert": "einsammeln, Canisettes im Dorf",
-      "text": "An mehreren Stellen im Dorf stehen Canisettes (Hundekotstationen). Du sammelst den Kot deines Hundes immer ein und wirfst ihn in die dafür vorgesehenen Abfalleimer.",
+      "wert": "nicht auf Trottoirs, öffentlichen Plätzen und in Gärten, einsammeln",
+      "text": "Es ist verboten, deinen Hund für sein Geschäft auf Trottoirs, öffentliche Plätze und Ziergärten zu führen. An mehreren Stellen im Dorf stehen Canisettes (Hundekotstationen). Du sammelst den Kot deines Hundes immer ein und wirfst ihn in die dafür vorgesehenen Abfalleimer.",
       "quellen": [
+        "ju_courtetelle_police",
         "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "Im Auto",
+      "wert": "nicht im Kofferraum",
+      "text": "Es ist verboten, einen Hund im Kofferraum eines Autos zu transportieren. Wenn du deinen Hund im Auto lässt, parkierst du es im Schatten und sorgst für genügend Belüftung. Bei längerem Parkieren lässt du dem Hund einen mit Wasser gefüllten Behälter. Fassung des Reglements: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 1000",
+      "text": "Unter Vorbehalt besonderer Bestimmungen wird ein Verstoss gegen das Hundereglement mit einer Busse von bis zu CHF 1000 bestraft. Die Strafbestimmungen des kantonalen und des Bundesrechts bleiben vorbehalten. Fassung des Reglements: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
       ]
     }
   ]

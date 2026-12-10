@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6709,
   "uebersetzt_aus": "fr",
-  "original": "78c75b3f4ec7",
+  "original": "3a4ebedbdd9e",
   "name": "Courroux",
   "ort": "Courroux",
   "in_ort": "in Courroux",
@@ -28,17 +28,18 @@
     },
     {
       "titel": "Anmeldung",
-      "wert": "Contrôle des habitants und Administration communale",
-      "text": "Wenn du mit einem Hund in die Gemeinde ziehst, gibst du ihn bei deiner Anmeldung beim Contrôle des habitants (Einwohnerkontrolle) an, für die Eintragung im Gemeinderegister. Wenn du einen Hund erwirbst, auch einen zusätzlichen, meldest du ihn bei der Administration communale (Gemeindeverwaltung) an. Du informierst die Administration communale auch, wenn du keinen Hund mehr hältst, zum Beispiel nach seinem Tod, einem Verkauf oder einer Schenkung. Für diese Meldungen stellt die Gemeinde Formulare an ihrem virtuellen Schalter bereit. Adresse: Commune mixte de Courroux, place des Mouleurs 1, 2822 Courroux.",
+      "wert": "Contrôle des habitants und Administration communale, innert 10 Tagen",
+      "text": "Wenn du mit einem Hund in die Gemeinde ziehst, gibst du ihn bei deiner Anmeldung beim Contrôle des habitants (Einwohnerkontrolle) an, für die Eintragung im Gemeinderegister. Wenn du einen Hund erwirbst, auch einen zusätzlichen, meldest du ihn innert 10 Tagen bei der Administration communale (Gemeindeverwaltung) an. Du informierst die Administration communale auch, wenn du keinen Hund mehr hältst, zum Beispiel nach seinem Tod, einem Verkauf oder einer Schenkung. Für diese Meldungen stellt die Gemeinde Formulare an ihrem virtuellen Schalter bereit. Adresse: Commune mixte de Courroux, place des Mouleurs 1, 2822 Courroux.",
       "quellen": [
         "ju_courroux_chiens"
       ]
     },
     {
       "titel": "Hundetaxe",
-      "wert": "Rechnung im Mai, reduziert ausserhalb der Bauzone",
-      "text": "Wer in der Gemeinde wohnt und einen oder mehrere Hunde hält, bezahlt die Taxe. Nur Hunde, die am 1. Mai älter als drei Monate sind, unterstehen ihr. Die Taxe ist für Hunde auf abgelegenen Höfen ausserhalb der Bauzone reduziert. Lebenshilfehunde und Hunde im Dienst der öffentlichen Hand sind davon befreit. Wenn du im Lauf des Jahres einen Hund ersetzt, bezahlst du bis zur nächsten offiziellen Fälligkeit keine neue Taxe, lässt den neuen Hund aber kennzeichnen und meldest ihn bei der Administration communale an. Die Gemeinde verschickt die Rechnung für die Hundetaxe im Mai.",
+      "wert": "CHF 80 in den Dörfern, CHF 55 für Höfe (2026)",
+      "text": "Wer in der Gemeinde wohnt und einen oder mehrere Hunde hält, bezahlt die Taxe. 2026 beträgt sie CHF 80 in den Dörfern und CHF 55 für Höfe, nach der Liste der Taxen, die die Gemeindeversammlung am 8. Dezember 2025 angenommen hat. Der reduzierte Tarif gilt für Hunde auf abgelegenen Höfen ausserhalb der Bauzone. Nur Hunde, die am 1. Mai älter als drei Monate sind, unterstehen der Taxe. Lebenshilfehunde und Hunde im Dienst der öffentlichen Hand sind davon befreit. Wenn du im Lauf des Jahres einen Hund ersetzt, bezahlst du bis zur nächsten offiziellen Fälligkeit keine neue Taxe, lässt den neuen Hund aber kennzeichnen und meldest ihn bei der Administration communale an. Die Gemeinde verschickt die Rechnung für die Hundetaxe im Mai.",
       "quellen": [
+        "ju_courroux_taxes2026",
         "ju_courroux_chiens",
         "ju_courroux_facturation"
       ]

@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6709,
   "uebersetzt_aus": "fr",
-  "original": "78c75b3f4ec7",
+  "original": "3a4ebedbdd9e",
   "name": "Courroux",
   "ort": "Courroux",
   "in_ort": "a Courroux",
@@ -28,17 +28,18 @@
     },
     {
       "titel": "Notifica",
-      "wert": "contrôle des habitants e administration communale",
-      "text": "Se arrivi nel Comune con un cane, lo segnali al momento della registrazione al contrôle des habitants (controllo abitanti), per l'iscrizione nel registro comunale. Se acquisisci un cane, anche un cane supplementare, lo annunci all'administration communale (amministrazione comunale). Informi l'administration communale anche quando non detieni più un cane, per esempio dopo la sua morte, una vendita o una donazione. Per queste notifiche il Comune mette a disposizione dei moduli nel suo sportello virtuale. Indirizzo: Commune mixte de Courroux, place des Mouleurs 1, 2822 Courroux.",
+      "wert": "contrôle des habitants e administration communale, entro 10 giorni",
+      "text": "Se arrivi nel Comune con un cane, lo segnali al momento della registrazione al contrôle des habitants (controllo abitanti), per l'iscrizione nel registro comunale. Se acquisisci un cane, anche un cane supplementare, lo annunci all'administration communale (amministrazione comunale) entro 10 giorni. Informi l'administration communale anche quando non detieni più un cane, per esempio dopo la sua morte, una vendita o una donazione. Per queste notifiche il Comune mette a disposizione dei moduli nel suo sportello virtuale. Indirizzo: Commune mixte de Courroux, place des Mouleurs 1, 2822 Courroux.",
       "quellen": [
         "ju_courroux_chiens"
       ]
     },
     {
       "titel": "Imposta sui cani",
-      "wert": "fatturata a maggio, ridotta fuori dalla zona edificabile",
-      "text": "Chi è domiciliato nel Comune e detiene uno o più cani paga la tassa. Vi sono soggetti soltanto i cani di età superiore a tre mesi al 1° maggio. La tassa è ridotta per i cani delle fattorie isolate, fuori dalla zona edificabile. I cani di aiuto alla vita e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa prima della prossima scadenza ufficiale, ma fai identificare il nuovo cane e lo annunci all'administration communale. Il Comune invia la fattura della tassa sui cani a maggio.",
+      "wert": "CHF 80 nei villaggi, CHF 55 per le fattorie (2026)",
+      "text": "Chi è domiciliato nel Comune e detiene uno o più cani paga la tassa. Nel 2026 ammonta a CHF 80 nei villaggi e a CHF 55 per le fattorie, secondo l'elenco delle tasse accettato dall'Assemblea comunale dell'8 dicembre 2025. La tariffa ridotta vale per i cani delle fattorie isolate, fuori dalla zona edificabile. Vi sono soggetti soltanto i cani di età superiore a tre mesi al 1° maggio. I cani di aiuto alla vita e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa prima della prossima scadenza ufficiale, ma fai identificare il nuovo cane e lo annunci all'administration communale. Il Comune invia la fattura della tassa sui cani a maggio.",
       "quellen": [
+        "ju_courroux_taxes2026",
         "ju_courroux_chiens",
         "ju_courroux_facturation"
       ]

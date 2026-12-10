@@ -678,3 +678,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/luecken.md, Aufgefallen beim Übersetzen (Kette Übersetzungen, 18.11.2026)
 
 - [x] (2026-12-11, Glied 5, Abholdienst) Sachseln: Leine, Leinenpflicht im Wald mit Zeitraum, Hundekot und Bussen fehlen. Sie stehen in der Verordnung über das Halten von Hunden und die Hundesteuer vom 11. November 1991 (`https://www.sachseln.ch/_doc/3260675`, verlinkt auf `https://www.sachseln.ch/reglemente/3506`), die WebFetch am 28.11.2026 nicht freigab. Im Browser lesen und das Feld `hinweis_heute` setzen, wenn die Gemeinde im Wald strenger ist als der Kanton.
+
+## Archiviert am 2026-12-11
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Boudry (NE), nachprüfen: Am 2026-12-03 mit den Arrêtés zur Hundetaxe (2005 und 2025) ergänzt. Offen: Der Recueil systématique verlinkt das Règlement de police vom 21. Mai 1987 unter `…/Documents/2026/dossiers_pdf/19870521_CG_Reglement_de_police.pdf`, das Abrufwerkzeug gab die Datei nicht frei. Mit der Fassung im Ordner 2022 (Quelle `ne_boudry_police`) vergleichen. Offen sind auch die Reglemente zum Schwimmbad Vauvilliers und zu den Sportanlagen Buchilles. Erledigt 2026-12-11 (Kette Vorrat, Glied 6): Fassung im Recueil 2026 abgeholt, Hundekapitel stimmt mit der Seite überein, Quelle auf die neue Adresse umgestellt. Schwimmbad Vauvilliers: Hundeverbot ergänzt. Sportanlagen Buchilles: nichts zu Hunden.

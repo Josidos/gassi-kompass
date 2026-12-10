@@ -3,26 +3,28 @@
   "kanton": "ju",
   "bfs": 6771,
   "uebersetzt_aus": "fr",
-  "original": "4ad85abfc01a",
+  "original": "29850913961e",
   "name": "Alle",
   "ort": "Alle",
   "in_ort": "ad Alle",
-  "hinweis_heute": "Ad Alle l'obbligo di guinzaglio vale sulla via pubblica in zona abitata, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico.",
-  "einleitung": "Le regole locali figurano nel règlement communal concernant la garde et la taxe des chiens (regolamento comunale sulla custodia e la tassa dei cani) dell'8 luglio 2004.",
+  "hinweis_heute": "Ad Alle l'obbligo di guinzaglio vale sulla via pubblica, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico.",
+  "einleitung": "Le regole locali figurano nel règlement communal concernant la garde et la taxe des chiens (regolamento comunale sulla custodia e la tassa dei cani) dell'8 luglio 2004 e nel règlement de sécurité locale (regolamento sulla sicurezza locale), in vigore dal 1° luglio 2025.",
   "karten": [
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 50 per cane all'anno",
-      "text": "La tassa sui cani è fatturata ogni anno a chi detiene un cane. Ammonta a CHF 50 per cane.",
+      "text": "La tassa sui cani è fatturata ogni anno a chi detiene un cane. Ammonta a CHF 50 per cane. Vi sono soggetti soltanto i cani di età superiore a tre mesi al 1° maggio. I cani di aiuto alla vita e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa prima della prossima scadenza ufficiale, ma fai identificare il nuovo cane e lo annunci all'amministrazione comunale. Se non annunci il tuo cane o non paghi la tassa, il consiglio comunale può infliggerti una tassa repressiva fino al doppio della tassa annuale.",
       "quellen": [
-        "ju_alle_chiens"
+        "ju_alle_chiens",
+        "ju_alle_reglement_chiens"
       ]
     },
     {
       "titel": "Guinzaglio",
-      "wert": "via pubblica in zona abitata, spazi aperti al pubblico",
-      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica in zona abitata, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Versione del regolamento: 2004.",
+      "wert": "via pubblica, spazi aperti al pubblico",
+      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Fuori dalla via pubblica tieni il tuo cane costantemente sotto controllo, fatte salve le norme sulla caccia e sulla protezione della selvaggina. Non devi lasciare che il tuo cane vagabondi sul suolo pubblico. Versione del regolamento: 2004.",
       "quellen": [
+        "ju_alle_reglement_chiens",
         "ju_alle_chiens"
       ]
     },
@@ -31,6 +33,7 @@
       "wert": "parchi giochi, piscine per bambini, cimiteri, scuole",
       "text": "I cani sono vietati nei parchi giochi per bambini, nelle piscine per bambini, nei cimiteri e nei complessi scolastici, a eccezione dei cani di assistenza per persone con disabilità tenuti al guinzaglio. Non sono ammessi nei negozi di alimentari, nei laboratori, nelle cucine e nei locali a uso pubblico. Nei bar, nei caffè e nei ristoranti possono entrare con il consenso del gestore. Versione del regolamento: 2004.",
       "quellen": [
+        "ju_alle_reglement_chiens",
         "ju_alle_chiens"
       ]
     },
@@ -39,7 +42,34 @@
       "wert": "al secrétariat communal entro 30 giorni",
       "text": "Annunci l'acquisto del tuo cane al secrétariat communal (segreteria comunale) entro 30 giorni. Lì segnali anche direttamente ogni cambiamento di nome o di indirizzo. Indirizzo del Comune: place de la Gare 1, 2942 Alle.",
       "quellen": [
-        "ju_alle_chiens"
+        "ju_alle_chiens",
+        "ju_alle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Escrementi e rumore",
+      "wert": "raccogliere, nessuna imbrattatura di strade, piazze, fontane e stagni",
+      "text": "Eviti che il tuo cane sporchi la via pubblica, in particolare i marciapiedi e le banchine erbose, e le proprietà private. Elimini gli escrementi che lascia sulla via pubblica. Il regolamento sulla sicurezza locale del 2025 vieta inoltre di lasciare che gli animali sporchino le strade, le piazze e le fontane pubbliche nonché gli stagni. Di giorno e di notte badi che il tuo cane non disturbi la quiete pubblica con abbaiamenti o ululati.",
+      "quellen": [
+        "ju_alle_reglement_chiens",
+        "ju_alle_securite"
+      ]
+    },
+    {
+      "titel": "In auto",
+      "wert": "non nel baule chiuso",
+      "text": "È vietato trasportare un cane nel baule chiuso di un'auto. Se lasci il tuo cane in un'auto, la parcheggi all'ombra e lasci un'aerazione sufficiente. In caso di sosta prolungata lasci al cane un recipiente pieno d'acqua. Versione del regolamento: 2004.",
+      "quellen": [
+        "ju_alle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 50 a CHF 1000, regolamento sulla sicurezza da CHF 50 a CHF 5000",
+      "text": "Se violi le norme di ordine pubblico del regolamento sui cani, il consiglio comunale può infliggerti una multa da CHF 50 a CHF 1000. Un'infrazione al regolamento sulla sicurezza locale è punibile con una multa da CHF 50 a CHF 5000. Nei casi di poca gravità il consiglio comunale può limitarsi a un ammonimento scritto. Restano riservate le disposizioni penali del diritto federale e cantonale.",
+      "quellen": [
+        "ju_alle_reglement_chiens",
+        "ju_alle_securite"
       ]
     }
   ]

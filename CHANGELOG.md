@@ -2,6 +2,18 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-11, Kette Vorrat, Glied 6: Alle, Boudry, Courroux und Courtételle ergänzt
+
+- Glied 6 der Kette (Start 00:14 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt. Alle Texte vom Abholdienst (Abruf 8. Dezember 2026), Zahlen und Daten aus Scans am Seitenbild geprüft.
+- Ergänzt: Alle (JU). Règlement concernant la garde et la taxe des chiens vom 8. Juli 2004 und règlement de sécurité locale (angenommen 15. April 2025, in Kraft seit 1. Juli 2025, Scan). Neue Karten «Crottes et bruit», «En voiture» (Kofferraumverbot), «Amendes» (CHF 50 bis 1000 nach Hundereglement, CHF 50 bis 5000 nach Sicherheitsreglement). Karte Impôt um Stichtag 1. Mai, Befreiungen und taxe répressive ergänzt. Geändert, Karte Laisse und Hinweis oben: alt «sur la voie publique en milieu habité» (Webseite der Gemeinde), neu «sur la voie publique» (Art. 15 des Reglements, strenger).
+- Ergänzt: Boudry (NE). Fassung des Polizeireglements im Recueil systématique (Ordner 2026) verglichen: Hundekapitel wie auf der Seite. Quelle `ne_boudry_police` auf diese Adresse umgestellt, Übersicht neu die Seite des Recueil. Karte Laisse um Art. 106 ergänzt (Beherrschen mit Stimme oder Geste, sonst Leine; Wald 15. April bis 30. Juni, wie der Kanton). Karte Impôt um Art. 103 (Meldung jährlich vom 1. bis 31. Januar, halbe Taxe bei Erwerb nach dem 30. Juni). Karte Accès interdit um das Schwimmbad Vauvilliers (Reglement vom 8. September 2014, Art. 14 Ziff. 17, Scan). Befreiungen nach Art. 104 nicht übernommen: Sie wiederholen das kantonale Recht von 1998. Sportanlagen Buchilles: nichts zu Hunden.
+- Ergänzt: Courroux (JU). Hundetaxe 2026: CHF 80 in den Dörfern, CHF 55 für Höfe (Liste der Taxen, angenommen von der Gemeindeversammlung am 8. Dezember 2025). Die Seite «Chiens» sagt «réduite de moitié», die Liste nennt CHF 55 statt 40: Die Seite nennt nur die Beträge der Liste und «réduit», ohne «de moitié». Anmeldung innert 10 Tagen (Seite «Chiens»).
+- Ergänzt: Courtételle (JU). Règlement de police locale (18. Mai 1992, Scan): Leine im ganzen bewohnten Gebiet, Verbot, Hunde für ihr Geschäft auf Trottoirs, Plätze und Ziergärten zu führen. Hundereglement (7. Mai 2002, in Kraft 1. Januar 2003, Scan): neue Karten «Accès interdit», «En voiture», «Amendes» (bis CHF 1000).
+- `geprueft` nicht gesetzt: Die Webseiten der Gemeinden, auf die sich andere Karten stützen, wurden in diesem Glied nicht abgerufen.
+- Übersetzungen: 8 Dateien vom `uebersetzer`, abgenommen, zwei Stellen geändert (Boudry de und it: «quêter» ist stöbern, nicht betteln).
+- Abholliste: sechs Einträge gestrichen (19 Einträge).
+- Kein nächstes Glied ausgelöst: Nach dem Handbuch löst die Sitzung jedes Glied aus.
+
 ## 2026-12-11, Kette Vorrat, Glied 5: Walchwil neu, Sachseln und Arth ergänzt
 
 - Glied 5 der Kette (Start 00:02 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.

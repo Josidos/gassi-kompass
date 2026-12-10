@@ -11,7 +11,7 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 100 par chien et par an",
-      "text": "La Commune facture une taxe annuelle de CHF 100 par chien. Le montant est fixé par un arrêté du Conseil général du 21 janvier 2005, auquel renvoie l'arrêté communal sur les taxes et émoluments du 12 mai 2025. La taxe est réduite de moitié si votre chien meurt au cours du premier semestre.",
+      "text": "La Commune facture une taxe annuelle de CHF 100 par chien. Le montant est fixé par un arrêté du Conseil général du 21 janvier 2005, auquel renvoie l'arrêté communal sur les taxes et émoluments du 12 mai 2025. Selon le règlement de police, vous déclarez vos chiens chaque année du 1er au 31 janvier à l'administration communale. Si vous acquérez un chien en cours d'année, vous payez la taxe entière avant le 1er juillet et la demi-taxe après le 30 juin. Rien n'est dû si l'ancien détenteur a déjà payé la taxe de l'année. La taxe est réduite de moitié si votre chien meurt au cours du premier semestre.",
       "quellen": [
         "ne_boudry_emoluments",
         "ne_boudry_taxechiens",
@@ -29,18 +29,19 @@
     },
     {
       "titel": "Laisse",
-      "wert": "chiens hargneux et chiennes en chaleur",
-      "text": "Le règlement de police exige que les chiens hargneux soient tenus en laisse et munis d'une muselière. Pendant leurs chaleurs, les chiennes doivent être enfermées ou tenues en laisse. Version du règlement de police: 1987, chapitre sur les chiens modifié en 1998 et en 2002.",
+      "wert": "à défaut de maîtrise, en forêt du 15 avril au 30 juin, chiens hargneux",
+      "text": "Il est interdit de laisser votre chien errer, quêter, poursuivre ou chasser des animaux sauvages. Vous devez pouvoir le maîtriser à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt. Les chiens hargneux doivent être tenus en laisse et munis d'une muselière. Pendant leurs chaleurs, les chiennes doivent être enfermées ou tenues en laisse. Version du règlement de police: 1987, chapitre sur les chiens modifié en 1998 et en 2002.",
       "quellen": [
         "ne_boudry_police"
       ]
     },
     {
       "titel": "Accès interdit",
-      "wert": "cimetière, parcelles agricoles et viticoles",
-      "text": "Le règlement de police de 1987 interdit d'introduire des chiens dans le cimetière. La Commune rappelle que les parcelles agricoles et viticoles sont des propriétés privées. Leur accès est interdit à toute personne non autorisée, et il est interdit d'y laisser entrer les chiens. En dehors de la période de mise à ban des vignes, seuls les chemins cadastrés au domaine public sont libres d'accès.",
+      "wert": "cimetière, piscine de Vauvilliers, parcelles agricoles et viticoles",
+      "text": "Le règlement de police de 1987 interdit d'introduire des chiens dans le cimetière. Le règlement de la piscine de Vauvilliers de 2014 interdit d'introduire des chiens ou d'autres animaux domestiques dans le complexe de la piscine. La Commune rappelle que les parcelles agricoles et viticoles sont des propriétés privées. Leur accès est interdit à toute personne non autorisée, et il est interdit d'y laisser entrer les chiens. En dehors de la période de mise à ban des vignes, seuls les chemins cadastrés au domaine public sont libres d'accès.",
       "quellen": [
         "ne_boudry_police",
+        "ne_boudry_piscine",
         "ne_boudry_vignes"
       ]
     },

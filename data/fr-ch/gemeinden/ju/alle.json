@@ -6,22 +6,24 @@
   "ort": "Alle",
   "in_ort": "à Alle",
   "geprueft": "2026-12-03",
-  "hinweis_heute": "À Alle, la laisse est obligatoire sur la voie publique en milieu habité, dans les espaces ouverts au public et sur les domaines privés accessibles au public.",
-  "einleitung": "Les règles locales figurent dans le règlement communal concernant la garde et la taxe des chiens du 8 juillet 2004.",
+  "hinweis_heute": "À Alle, la laisse est obligatoire sur la voie publique, dans les espaces ouverts au public et sur les domaines privés accessibles au public.",
+  "einleitung": "Les règles locales figurent dans le règlement communal concernant la garde et la taxe des chiens du 8 juillet 2004 et dans le règlement de sécurité locale, en vigueur depuis le 1er juillet 2025.",
   "karten": [
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 50 par chien et par an",
-      "text": "La taxe des chiens est facturée chaque année aux détenteurs et détentrices de chiens. Elle s'élève à CHF 50 par chien.",
+      "text": "La taxe des chiens est facturée chaque année aux détenteurs et détentrices de chiens. Elle s'élève à CHF 50 par chien. Seuls les chiens âgés de plus de trois mois au 1er mai y sont soumis. Les chiens auxiliaires de vie et les chiens affectés à un service public en sont exonérés. Si vous remplacez un chien en cours d'année, vous ne payez pas de nouvelle taxe avant la prochaine échéance officielle, mais vous faites identifier le nouveau chien et l'annoncez à l'administration communale. Si vous n'annoncez pas votre chien ou ne payez pas la taxe, le conseil communal peut vous infliger une taxe répressive allant jusqu'au double de la taxe annuelle.",
       "quellen": [
-        "ju_alle_chiens"
+        "ju_alle_chiens",
+        "ju_alle_reglement_chiens"
       ]
     },
     {
       "titel": "Laisse",
-      "wert": "voie publique en milieu habité, espaces ouverts au public",
-      "text": "Votre chien doit être tenu en laisse sur la voie publique en milieu habité, dans les espaces ouverts au public et sur les domaines privés accessibles au public. Version du règlement: 2004.",
+      "wert": "voie publique, espaces ouverts au public",
+      "text": "Votre chien doit être tenu en laisse sur la voie publique, dans les espaces ouverts au public et sur les domaines privés accessibles au public. Hors de la voie publique, vous gardez votre chien en permanence sous contrôle, sous réserve des règles sur la chasse et la protection du gibier. Il est interdit de laisser votre chien vagabonder sur le domaine public. Version du règlement: 2004.",
       "quellen": [
+        "ju_alle_reglement_chiens",
         "ju_alle_chiens"
       ]
     },
@@ -30,6 +32,7 @@
       "wert": "places de jeux, pataugeoires, cimetières, écoles",
       "text": "Les chiens sont interdits dans les emplacements de jeux pour enfants, dans les pataugeoires, sur les cimetières et dans les complexes scolaires, à l'exception des chiens pour personnes handicapées tenus en laisse. Ils ne sont pas admis dans les commerces de denrées alimentaires, les laboratoires, les cuisines et les locaux à usage public. Dans les bars, cafés et restaurants, ils peuvent entrer avec l'accord du tenancier. Version du règlement: 2004.",
       "quellen": [
+        "ju_alle_reglement_chiens",
         "ju_alle_chiens"
       ]
     },
@@ -38,7 +41,34 @@
       "wert": "au secrétariat communal dans les 30 jours",
       "text": "Vous annoncez l'acquisition de votre chien au secrétariat communal dans les 30 jours. Vous y signalez aussi directement tout changement de nom ou d'adresse. Adresse de la commune: place de la Gare 1, 2942 Alle.",
       "quellen": [
-        "ju_alle_chiens"
+        "ju_alle_chiens",
+        "ju_alle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes et bruit",
+      "wert": "ramasser, pas de souillure des routes, places, fontaines et étangs",
+      "text": "Vous veillez à ce que votre chien ne souille pas la voie publique, notamment les trottoirs et les banquettes herbeuses, ni les propriétés privées. Vous éliminez les excréments qu'il laisse sur la voie publique. Le règlement de sécurité locale de 2025 interdit en outre de laisser les animaux souiller les routes, places et fontaines publiques ainsi que les étangs. De jour comme de nuit, vous veillez à ce que votre chien ne trouble pas la tranquillité publique par ses aboiements ou ses hurlements.",
+      "quellen": [
+        "ju_alle_reglement_chiens",
+        "ju_alle_securite"
+      ]
+    },
+    {
+      "titel": "En voiture",
+      "wert": "pas dans le coffre fermé",
+      "text": "Il est interdit de transporter un chien dans le coffre fermé d'une voiture. Si vous laissez votre chien dans une voiture, vous la garez à l'ombre et laissez une aération suffisante. En cas de stationnement prolongé, vous laissez au chien un récipient rempli d'eau. Version du règlement: 2004.",
+      "quellen": [
+        "ju_alle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 50 à CHF 1000, règlement de sécurité CHF 50 à CHF 5000",
+      "text": "Si vous enfreignez les règles d'ordre public du règlement sur les chiens, le conseil communal peut vous infliger une amende de CHF 50 à CHF 1000. Une infraction au règlement de sécurité locale est passible d'une amende de CHF 50 à CHF 5000. Dans les cas de peu de gravité, le conseil communal peut se borner à une réprimande écrite. Les dispositions pénales du droit fédéral et cantonal sont réservées.",
+      "quellen": [
+        "ju_alle_reglement_chiens",
+        "ju_alle_securite"
       ]
     }
   ]

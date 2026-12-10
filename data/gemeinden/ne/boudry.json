@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6404,
   "uebersetzt_aus": "fr",
-  "original": "fa8cd5a90775",
+  "original": "db16fd3213ea",
   "name": "Boudry",
   "ort": "Boudry",
   "in_ort": "in Boudry",
@@ -12,7 +12,7 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 100 pro Hund und Jahr",
-      "text": "Die Gemeinde stellt eine jährliche Taxe von CHF 100 pro Hund in Rechnung. Die Höhe legt ein Beschluss des Conseil général vom 21. Januar 2005 fest, auf den der arrêté communal sur les taxes et émoluments (Gemeindebeschluss über die Taxen und Gebühren) vom 12. Mai 2025 verweist. Die Taxe wird halbiert, wenn dein Hund im ersten Halbjahr stirbt.",
+      "text": "Die Gemeinde stellt eine jährliche Taxe von CHF 100 pro Hund in Rechnung. Die Höhe legt ein Beschluss des Conseil général vom 21. Januar 2005 fest, auf den der arrêté communal sur les taxes et émoluments (Gemeindebeschluss über die Taxen und Gebühren) vom 12. Mai 2025 verweist. Nach dem Polizeireglement meldest du deine Hunde jedes Jahr vom 1. bis 31. Januar bei der Gemeindeverwaltung an. Wenn du im Lauf des Jahres einen Hund erwirbst, bezahlst du die ganze Taxe vor dem 1. Juli und die halbe Taxe nach dem 30. Juni. Es ist nichts geschuldet, wenn der bisherige Halter die Taxe des Jahres schon bezahlt hat. Die Taxe wird halbiert, wenn dein Hund im ersten Halbjahr stirbt.",
       "quellen": [
         "ne_boudry_emoluments",
         "ne_boudry_taxechiens",
@@ -30,18 +30,19 @@
     },
     {
       "titel": "Leine",
-      "wert": "bissige oder angriffige Hunde und läufige Hündinnen",
-      "text": "Das Polizeireglement verlangt, dass bissige oder angriffige Hunde (chiens hargneux) an der Leine geführt werden und einen Maulkorb tragen. Während der Läufigkeit müssen Hündinnen eingesperrt sein oder an der Leine geführt werden. Fassung des Polizeireglements: 1987, Kapitel über die Hunde 1998 und 2002 geändert.",
+      "wert": "wenn nicht beherrscht, im Wald vom 15. April bis 30. Juni, bissige Hunde",
+      "text": "Du darfst deinen Hund nicht herumstreunen, stöbern, Wildtiere verfolgen oder jagen lassen. Du musst ihn jederzeit mit Stimme oder Geste beherrschen können. Sonst muss er an der Leine geführt werden. Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Bissige Hunde (chiens hargneux) müssen an der Leine geführt werden und einen Maulkorb tragen. Während der Läufigkeit müssen Hündinnen eingesperrt sein oder an der Leine geführt werden. Fassung des Polizeireglements: 1987, Kapitel über die Hunde 1998 und 2002 geändert.",
       "quellen": [
         "ne_boudry_police"
       ]
     },
     {
       "titel": "Kein Zutritt",
-      "wert": "Friedhof, Landwirtschafts- und Rebparzellen",
-      "text": "Das Polizeireglement von 1987 verbietet es, Hunde auf den Friedhof mitzunehmen. Die Gemeinde weist darauf hin, dass Landwirtschafts- und Rebparzellen Privatgrundstücke sind. Der Zutritt ist für alle Personen ohne Erlaubnis verboten, und es ist verboten, Hunde dort hineinzulassen. Ausserhalb der Zeit der mise à ban (Bannlegung) der Reben sind nur die im Kataster eingetragenen Wege auf öffentlichem Grund frei zugänglich.",
+      "wert": "Friedhof, Schwimmbad Vauvilliers, Landwirtschafts- und Rebparzellen",
+      "text": "Das Polizeireglement von 1987 verbietet es, Hunde auf den Friedhof mitzunehmen. Das Reglement des Schwimmbads Vauvilliers von 2014 verbietet es, Hunde oder andere Haustiere in die Badeanlage mitzunehmen. Die Gemeinde weist darauf hin, dass Landwirtschafts- und Rebparzellen Privatgrundstücke sind. Der Zutritt ist für alle Personen ohne Erlaubnis verboten, und es ist verboten, Hunde dort hineinzulassen. Ausserhalb der Zeit der mise à ban (Bannlegung) der Reben sind nur die im Kataster eingetragenen Wege auf öffentlichem Grund frei zugänglich.",
       "quellen": [
         "ne_boudry_police",
+        "ne_boudry_piscine",
         "ne_boudry_vignes"
       ]
     },

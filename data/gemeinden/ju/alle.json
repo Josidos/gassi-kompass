@@ -3,26 +3,28 @@
   "kanton": "ju",
   "bfs": 6771,
   "uebersetzt_aus": "fr",
-  "original": "4ad85abfc01a",
+  "original": "29850913961e",
   "name": "Alle",
   "ort": "Alle",
   "in_ort": "in Alle",
-  "hinweis_heute": "In Alle gilt die Leinenpflicht auf öffentlichen Strassen im bewohnten Gebiet, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind.",
-  "einleitung": "Die lokalen Regeln stehen im règlement communal concernant la garde et la taxe des chiens (Gemeindereglement über die Haltung und die Taxe der Hunde) vom 8. Juli 2004.",
+  "hinweis_heute": "In Alle gilt die Leinenpflicht auf öffentlichen Strassen, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind.",
+  "einleitung": "Die lokalen Regeln stehen im règlement communal concernant la garde et la taxe des chiens (Gemeindereglement über die Haltung und die Taxe der Hunde) vom 8. Juli 2004 und im règlement de sécurité locale (Reglement über die lokale Sicherheit), das seit dem 1. Juli 2025 in Kraft ist.",
   "karten": [
     {
       "titel": "Hundetaxe",
       "wert": "CHF 50 pro Hund und Jahr",
-      "text": "Die Hundetaxe wird jedes Jahr den Hundehaltenden in Rechnung gestellt. Sie beträgt CHF 50 pro Hund.",
+      "text": "Die Hundetaxe wird jedes Jahr den Hundehaltenden in Rechnung gestellt. Sie beträgt CHF 50 pro Hund. Nur Hunde, die am 1. Mai älter als drei Monate sind, unterstehen ihr. Lebenshilfehunde und Hunde im Dienst der öffentlichen Hand sind davon befreit. Wenn du im Lauf des Jahres einen Hund ersetzt, bezahlst du bis zur nächsten offiziellen Fälligkeit keine neue Taxe, lässt den neuen Hund aber kennzeichnen und meldest ihn bei der Gemeindeverwaltung an. Wenn du deinen Hund nicht anmeldest oder die Taxe nicht bezahlst, kann der Gemeinderat dir eine Strafgebühr bis zum Doppelten der Jahrestaxe auferlegen.",
       "quellen": [
-        "ju_alle_chiens"
+        "ju_alle_chiens",
+        "ju_alle_reglement_chiens"
       ]
     },
     {
       "titel": "Leine",
-      "wert": "öffentliche Strassen im bewohnten Gebiet, öffentlich zugängliche Orte",
-      "text": "Dein Hund muss auf öffentlichen Strassen im bewohnten Gebiet, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind, an der Leine geführt werden. Fassung des Reglements: 2004.",
+      "wert": "öffentliche Strassen, öffentlich zugängliche Orte",
+      "text": "Dein Hund muss auf öffentlichen Strassen, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind, an der Leine geführt werden. Ausserhalb der öffentlichen Strassen hast du deinen Hund ständig unter Kontrolle, unter Vorbehalt der Vorschriften über die Jagd und den Wildschutz. Du darfst deinen Hund nicht auf öffentlichem Grund herumstreunen lassen. Fassung des Reglements: 2004.",
       "quellen": [
+        "ju_alle_reglement_chiens",
         "ju_alle_chiens"
       ]
     },
@@ -31,6 +33,7 @@
       "wert": "Spielplätze, Planschbecken, Friedhöfe, Schulen",
       "text": "Hunde sind auf Kinderspielplätzen, in Planschbecken, auf Friedhöfen und in Schulanlagen verboten, ausgenommen angeleinte Assistenzhunde für Menschen mit Behinderung. In Lebensmittelgeschäften, Labors, Küchen und Räumen mit öffentlicher Nutzung sind sie nicht zugelassen. In Bars, Cafés und Restaurants dürfen sie mit dem Einverständnis der Wirtin oder des Wirts hinein. Fassung des Reglements: 2004.",
       "quellen": [
+        "ju_alle_reglement_chiens",
         "ju_alle_chiens"
       ]
     },
@@ -39,7 +42,34 @@
       "wert": "beim Secrétariat communal innert 30 Tagen",
       "text": "Du meldest den Erwerb deines Hundes innert 30 Tagen beim Secrétariat communal (Gemeindesekretariat) an. Dort meldest du auch direkt jede Änderung von Name oder Adresse. Adresse der Gemeinde: place de la Gare 1, 2942 Alle.",
       "quellen": [
-        "ju_alle_chiens"
+        "ju_alle_chiens",
+        "ju_alle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Kot und Lärm",
+      "wert": "einsammeln, keine Verschmutzung von Strassen, Plätzen, Brunnen und Weihern",
+      "text": "Du sorgst dafür, dass dein Hund öffentliche Strassen, vor allem Trottoirs und Grasstreifen, und private Grundstücke nicht verschmutzt. Du entfernst den Kot, den er auf öffentlichem Grund hinterlässt. Das Reglement über die lokale Sicherheit von 2025 verbietet ausserdem, dass Tiere öffentliche Strassen, Plätze und Brunnen sowie Weiher verschmutzen. Bei Tag und bei Nacht sorgst du dafür, dass dein Hund die öffentliche Ruhe nicht durch Bellen oder Heulen stört.",
+      "quellen": [
+        "ju_alle_reglement_chiens",
+        "ju_alle_securite"
+      ]
+    },
+    {
+      "titel": "Im Auto",
+      "wert": "nicht im geschlossenen Kofferraum",
+      "text": "Es ist verboten, einen Hund im geschlossenen Kofferraum eines Autos zu transportieren. Wenn du deinen Hund im Auto lässt, parkierst du es im Schatten und sorgst für genügend Belüftung. Bei längerem Parkieren lässt du dem Hund einen mit Wasser gefüllten Behälter. Fassung des Reglements: 2004.",
+      "quellen": [
+        "ju_alle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 50 bis CHF 1000, Sicherheitsreglement CHF 50 bis CHF 5000",
+      "text": "Wenn du gegen die Ordnungsvorschriften des Hundereglements verstösst, kann der Gemeinderat dir eine Busse von CHF 50 bis CHF 1000 auferlegen. Ein Verstoss gegen das Reglement über die lokale Sicherheit wird mit einer Busse von CHF 50 bis CHF 5000 bestraft. In leichten Fällen kann sich der Gemeinderat auf einen schriftlichen Verweis beschränken. Die Strafbestimmungen des Bundes- und des kantonalen Rechts bleiben vorbehalten.",
+      "quellen": [
+        "ju_alle_reglement_chiens",
+        "ju_alle_securite"
       ]
     }
   ]

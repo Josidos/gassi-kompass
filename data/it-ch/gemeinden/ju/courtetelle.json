@@ -3,11 +3,11 @@
   "kanton": "ju",
   "bfs": 6710,
   "uebersetzt_aus": "fr",
-  "original": "5cc45e18eb5b",
+  "original": "1afa6102784e",
   "name": "Courtételle",
   "ort": "Courtételle",
   "in_ort": "a Courtételle",
-  "hinweis_heute": "A Courtételle l'obbligo di guinzaglio vale sulla pubblica via e nei luoghi aperti al pubblico.",
+  "hinweis_heute": "A Courtételle l'obbligo di guinzaglio vale in tutta la zona abitata, sulla pubblica via e nei luoghi aperti al pubblico.",
   "karten": [
     {
       "titel": "Imposta sui cani",
@@ -21,10 +21,20 @@
     },
     {
       "titel": "Guinzaglio",
-      "wert": "pubblica via e luoghi aperti al pubblico",
-      "text": "Tieni il tuo cane al guinzaglio sulla pubblica via e nei luoghi aperti al pubblico, in particolare nei ristoranti e nei giardini pubblici. Ti assicuri che non turbi in alcun modo la quiete e la salubrità pubbliche.",
+      "wert": "tutta la zona abitata, pubblica via, luoghi aperti al pubblico",
+      "text": "Il regolamento di polizia locale richiede che i cani siano tenuti al guinzaglio in tutta la zona abitata del Comune. Il regolamento sui cani richiede il guinzaglio sulla pubblica via e nei luoghi aperti al pubblico, in particolare nei caffè, nei ristoranti e nei giardini pubblici. Non devi lasciare che il tuo cane vagabondi, la polizia è autorizzata a sequestrarlo. Chi detiene un cane pericoloso deve mettergli la museruola. Ti assicuri che il tuo cane non turbi in alcun modo la quiete e la salubrità pubbliche. Versione dei regolamenti: 1992 (polizia) e 2002 (cani).",
       "quellen": [
+        "ju_courtetelle_police",
+        "ju_courtetelle_reglement_chiens",
         "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero, scuole, parchi giochi, negozi di alimentari",
+      "text": "I cani sono vietati nel cimitero, nei complessi scolastici e nei parchi giochi. Le aree sportive e ricreative sono accessibili ai cani di persone con disabilità tenuti al guinzaglio. I cani non sono ammessi nei negozi di alimentari, nei laboratori, nelle cucine e nei locali a uso pubblico, a eccezione delle sale di bar, caffè e ristoranti. Versione del regolamento: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
       ]
     },
     {
@@ -38,10 +48,27 @@
     },
     {
       "titel": "Escrementi dei cani",
-      "wert": "raccogliere, canisettes nel villaggio",
-      "text": "In diversi punti del villaggio si trovano canisettes (stazioni per gli escrementi dei cani). Raccogli sempre gli escrementi del tuo cane e li getti nei cestini previsti a questo scopo.",
+      "wert": "non sui marciapiedi, nelle piazze pubbliche e nei giardini, raccogliere",
+      "text": "È vietato condurre il tuo cane sui marciapiedi, nelle piazze pubbliche e nei giardini ornamentali per i suoi bisogni. In diversi punti del villaggio si trovano canisettes (stazioni per gli escrementi dei cani). Raccogli sempre gli escrementi del tuo cane e li getti nei cestini previsti a questo scopo.",
       "quellen": [
+        "ju_courtetelle_police",
         "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "In auto",
+      "wert": "non nel baule",
+      "text": "È vietato trasportare un cane nel baule di un'auto. Se lasci il tuo cane in un'auto, la parcheggi all'ombra e lasci un'aerazione sufficiente. In caso di sosta prolungata lasci al cane un recipiente pieno d'acqua. Versione del regolamento: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 1000",
+      "text": "Fatte salve disposizioni particolari, un'infrazione al regolamento sui cani è punita con una multa fino a CHF 1000. Restano riservate le disposizioni penali del diritto cantonale e federale. Versione del regolamento: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
       ]
     }
   ]

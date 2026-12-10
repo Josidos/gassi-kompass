@@ -6,7 +6,7 @@
   "ort": "Courtételle",
   "in_ort": "à Courtételle",
   "geprueft": "2026-12-03",
-  "hinweis_heute": "À Courtételle, la laisse est obligatoire sur la voie publique et dans les espaces ouverts au public.",
+  "hinweis_heute": "À Courtételle, la laisse est obligatoire dans toute la zone habitée, sur la voie publique et dans les espaces ouverts au public.",
   "karten": [
     {
       "titel": "Impôt sur les chiens",
@@ -20,10 +20,20 @@
     },
     {
       "titel": "Laisse",
-      "wert": "voie publique et espaces ouverts au public",
-      "text": "Votre chien doit être tenu en laisse sur la voie publique et dans les espaces ouverts au public, notamment dans les restaurants et les jardins publics. Vous veillez à ce qu'il ne trouble d'aucune manière la tranquillité ni la salubrité publiques.",
+      "wert": "toute la zone habitée, voie publique, espaces ouverts au public",
+      "text": "Le règlement de police locale exige que les chiens soient tenus en laisse dans toute la zone habitée de la commune. Le règlement sur les chiens exige la laisse sur la voie publique et dans les espaces ouverts au public, notamment dans les cafés, les restaurants et les jardins publics. Il est interdit de laisser votre chien errer, la police est autorisée à le saisir. Le propriétaire d'un chien dangereux doit le museler. Vous veillez à ce que votre chien ne trouble d'aucune manière la tranquillité ni la salubrité publiques. Version des règlements: 1992 (police) et 2002 (chiens).",
       "quellen": [
+        "ju_courtetelle_police",
+        "ju_courtetelle_reglement_chiens",
         "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière, écoles, places de jeux, magasins d'alimentation",
+      "text": "Les chiens sont interdits dans le cimetière, dans les complexes scolaires et sur les places de jeux. Les places de sports et de loisirs sont accessibles aux chiens de personnes handicapées tenus en laisse. Les chiens ne sont pas admis dans les commerces de denrées alimentaires, les laboratoires, les cuisines et les locaux à usage public, à l'exception des salles de bars, cafés et restaurants. Version du règlement: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
       ]
     },
     {
@@ -37,10 +47,27 @@
     },
     {
       "titel": "Crottes de chien",
-      "wert": "ramasser, canisettes dans le village",
-      "text": "Des canisettes se trouvent à plusieurs endroits du village. Vous ramassez toujours les déjections de votre chien et les déposez dans les poubelles prévues à cet effet.",
+      "wert": "pas sur les trottoirs, places publiques et jardins, ramasser",
+      "text": "Il est interdit de conduire votre chien sur les trottoirs, les places publiques et les jardins d'agrément pour ses déjections. Des canisettes se trouvent à plusieurs endroits du village. Vous ramassez toujours les déjections de votre chien et les déposez dans les poubelles prévues à cet effet.",
       "quellen": [
+        "ju_courtetelle_police",
         "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "En voiture",
+      "wert": "pas dans le coffre",
+      "text": "Il est interdit de transporter un chien dans le coffre d'une voiture. Si vous laissez votre chien dans une voiture, vous la garez à l'ombre et laissez une aération suffisante. En cas de stationnement prolongé, vous laissez au chien un récipient rempli d'eau. Version du règlement: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 1000",
+      "text": "Sous réserve de dispositions particulières, une infraction au règlement sur les chiens est punie d'une amende pouvant aller jusqu'à CHF 1000. Les dispositions pénales du droit cantonal et fédéral sont réservées. Version du règlement: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
       ]
     }
   ]

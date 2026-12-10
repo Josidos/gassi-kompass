@@ -1,45 +1,10 @@
 {
-  "ju_courtetelle_reglements": {
-    "url": "https://www.courtetelle.ch/fr/Administration/Reglements-communaux/Reglements-communaux.html",
-    "fuer": "Courtételle (JU)",
-    "sprache": "fr",
-    "link": "chien|police",
-    "titel": "Hundereglement und Règlement de police"
-  },
-  "ju_alle_reglements": {
-    "url": "https://www.alle.ch/reglements-communaux/",
-    "fuer": "Alle (JU)",
-    "sprache": "fr",
-    "link": "chien|s[ée]curit[ée] locale",
-    "titel": "Règlement garde et taxe des chiens (2004), Sécurité locale (2025)"
-  },
-  "ju_courroux_chiens": {
-    "url": "https://www.courroux.ch/fr/Administration/Chiens/Chiens.html",
-    "fuer": "Courroux (JU)",
-    "sprache": "fr",
-    "link": "r[èe]glement",
-    "titel": "Règlement concernant la garde et la taxe des chiens"
-  },
-  "ju_courroux_taxes": {
-    "url": "https://www.courroux.ch/fr/Administration/Service-financier/Facturation-et-taxes/Facturation-et-taxes.html",
-    "fuer": "Courroux (JU)",
-    "sprache": "fr",
-    "link": "taxes",
-    "titel": "Liste der Taxen 2026"
-  },
   "ne_grandeberoche_taxes": {
     "url": "https://www.lagrandeberoche.ch/politique/recueil-systematique",
     "fuer": "La Grande Béroche (NE)",
     "sprache": "fr",
     "link": "ex[ée]cution.{0,40}taxes|perception.{0,40}taxes",
     "titel": "Arrêté d'exécution concernant la perception de divers taxes et émoluments communaux"
-  },
-  "ne_boudry_recueil": {
-    "url": "https://www.boudry.ch/politique/recueil-systematique",
-    "fuer": "Boudry (NE)",
-    "sprache": "fr",
-    "link": "19870521|vauvilliers|buchilles",
-    "titel": "Règlement de police (Fassung im Recueil), Vauvilliers, Buchilles"
   },
   "vd_vevey_impot": {
     "url": "https://www.vevey.ch/sites/default/files/2026-11/Arret%C3%A9%20d%27imposition%202026.pdf",
@@ -60,13 +25,6 @@
     "sprache": "de",
     "link": "polizeigesetz|friedhof|flur- und waldwege|steuergesetz",
     "titel": "Polizeigesetz, Friedhofordnung, Flur- und Waldwege, Steuergesetz"
-  },
-  "ne_boudry_police": {
-    "url": "https://www.boudry.ch/politique/recueil-systematique",
-    "link": "19870521",
-    "fuer": "Boudry (NE)",
-    "sprache": "fr",
-    "titel": "Règlement de police vom 21. Mai 1987, Fassung im Recueil systématique"
   },
   "gr_landquart_polizei": {
     "url": "https://www.landquart.ch/gesetze/gesetzesgrundlagen",
@@ -168,6 +126,110 @@
     "fuer": "Möhlin (AG)",
     "sprache": "de",
     "titel": "Dienstleistung «Hund an- oder abmelden (Hundetaxe)»",
+    "art": "merkblatt"
+  },
+  "sz_freienbach_v1": {
+    "url": "https://www.freienbach.ch/_doc/4190737",
+    "fuer": "Freienbach (SZ)",
+    "sprache": "de",
+    "titel": "Merkblatt über das Halten von Hunden",
+    "art": "merkblatt"
+  },
+  "sz_freienbach_v2": {
+    "url": "https://www.freienbach.ch/dienstleistungen/36560",
+    "fuer": "Freienbach (SZ)",
+    "sprache": "de",
+    "titel": "Hundesteuer (Dienstleistung)",
+    "art": "merkblatt"
+  },
+  "tg_amriswil_v1": {
+    "url": "https://www.amriswil.ch/aktuellesinformationen/2816581",
+    "fuer": "Amriswil (TG)",
+    "sprache": "de",
+    "titel": "Hundesteuer-Rechnungen werden verschickt",
+    "art": "merkblatt"
+  },
+  "tg_amriswil_v2": {
+    "url": "https://www.amriswil.ch/unterinstanzen/15944",
+    "fuer": "Amriswil (TG)",
+    "sprache": "de",
+    "titel": "Hundekontrollstelle",
+    "art": "merkblatt"
+  },
+  "tg_amriswil_v3": {
+    "url": "https://www.amriswil.ch/_docn/4567561/Betriebsreglement_Aussenplatze_Sportanlagen_Tellenfeld_inkl._Anhange_-_Ausgabe_2023.pdf",
+    "fuer": "Amriswil (TG)",
+    "sprache": "de",
+    "titel": "Betriebsreglement Aussenplätze Sportanlagen Tellenfeld Ausgabe 2023",
+    "uebersicht": "https://www.amriswil.ch/reglemente"
+  },
+  "vd_blonaysaintlegier_v1": {
+    "url": "https://www.blonay-saint-legier.ch/_docn/5489512/Divers_Arrêté_d%27imposition_2025-2026.PDF",
+    "fuer": "Blonay - Saint-Légier (VD)",
+    "sprache": "fr",
+    "titel": "Arrêté d'imposition pour 2025 à 2026"
+  },
+  "vd_blonaysaintlegier_v2": {
+    "url": "https://www.blonay-saint-legier.ch/prestation-communale/78605",
+    "fuer": "Blonay - Saint-Légier (VD)",
+    "sprache": "fr",
+    "titel": "Chiens",
+    "art": "merkblatt"
+  },
+  "ag_aarau_v1": {
+    "url": "https://www.aarau.ch/leben/98332",
+    "fuer": "Aarau (AG)",
+    "sprache": "de",
+    "titel": "Hundehaltung",
+    "art": "merkblatt"
+  },
+  "ag_aarau_v2": {
+    "url": "https://www.aarau.ch/_docn/7147873/Merkblatt_f%C3%BCr_neue_Hundehalter_-innen.pdf",
+    "fuer": "Aarau (AG)",
+    "sprache": "de",
+    "titel": "Merkblatt für neue Hundehalter/-innen",
+    "uebersicht": "https://www.aarau.ch/leben/98332",
+    "art": "merkblatt"
+  },
+  "bs_riehen_v1": {
+    "url": "https://www.riehen.ch/wAssets/docs/aktuelles/medienmitteilungen/KB_WildtierschutzR_Anhang.pdf",
+    "fuer": "Riehen (BS)",
+    "sprache": "de",
+    "titel": "Reglement betreffend zusätzliche Schutzmassnahmen für Wildtiere, Reglement Wildtierschutz Riehen",
+    "uebersicht": "https://www.riehen.ch/das-gruene-riehen/natur-und-umweltschutz/"
+  },
+  "bs_riehen_v2": {
+    "url": "https://media.bs.ch/original_file/2f725d1ea97f551a364bf2f58c526a40f0860cd8/merkblatt-hundesteuer-2026-27.pdf",
+    "fuer": "Riehen (BS)",
+    "sprache": "de",
+    "titel": "Merkblatt Hundesteuer 2026/27 des Kantons Basel-Stadt",
+    "art": "merkblatt"
+  },
+  "vd_gland_v1": {
+    "url": "https://www.gland.ch/toutes-les-actualites/actualite/detail/arrete-dimposition-pour-lannee-2027",
+    "fuer": "Gland (VD)",
+    "sprache": "fr",
+    "titel": "Arrêté d'imposition pour l'année 2027",
+    "art": "merkblatt"
+  },
+  "vd_montreux_v1": {
+    "url": "https://www.montreux.ch/nouvelles-et-nouveaux-habitants",
+    "fuer": "Montreux (VD)",
+    "sprache": "fr",
+    "titel": "Nouvelles et nouveaux habitants",
+    "art": "merkblatt"
+  },
+  "zg_zug_v1": {
+    "url": "https://www.stadtzug.ch/_docn/4889788/Amtliche_Sammlung_der_Ratsbeschl%C3%BCsse_Band_15.pdf",
+    "fuer": "Zug (ZG)",
+    "sprache": "de",
+    "titel": "Stadtratsbeschluss Nr. 20.19 vom 15. Januar 2019 – Leinenpflicht auf öffentlichen Anlagen"
+  },
+  "zg_zug_v2": {
+    "url": "https://stadtzug.ch/de/natur/tiere/hunde",
+    "fuer": "Zug (ZG)",
+    "sprache": "de",
+    "titel": "Hunde – Anmeldung und Hundesteuer",
     "art": "merkblatt"
   }
 }
