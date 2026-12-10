@@ -1,0 +1,46 @@
+{
+  "id": "hochwald",
+  "kanton": "so",
+  "bfs": 2475,
+  "uebersetzt_aus": "de",
+  "original": "ed23dfc67d99",
+  "name": "Hochwald",
+  "ort": "Hochwald",
+  "in_ort": "a Hochwald",
+  "hinweis_heute": "A Hochwald l'obbligo di guinzaglio vale dal 1° aprile al 31 luglio non solo nel bosco, ma anche sui prati.",
+  "einleitung": "Hochwald regola la detenzione di cani nel Polizeireglement (regolamento di polizia), in vigore dal 1° gennaio 2025. Per l'imposta sui cani dà informazioni il Meldeblatt (foglio di notifica) del Comune.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane, CHF 145 per ogni altro",
+      "text": "L'imposta sui cani è di CHF 120 per cane e di CHF 145 per ogni altro cane della stessa persona che lo detiene. Il giorno di riferimento è il 1° aprile; l'imposta viene riscossa nel corso del mese di aprile. I cani che nel giorno di riferimento non hanno ancora tre mesi sono esenti dall'imposta. Per un sollecito si aggiungono CHF 50. Stato del Meldeblatt: agosto 2022.",
+      "quellen": [
+        "so_hochwald_meldeblatt"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, piazze, cimitero, scuole, bosco e prati dal 1° aprile al 31 luglio",
+      "text": "Il tuo cane va tenuto al guinzaglio o legato sulle strade e sulle piazze a forte traffico, nel cimitero e negli impianti scolastici, di gioco e sportivi. Dal 1° aprile al 31 luglio l'obbligo di guinzaglio vale nel bosco e sui prati. Non puoi lasciare correre il tuo cane senza sorveglianza.",
+      "quellen": [
+        "so_hochwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "proprietà private senza consenso",
+      "text": "Fai in modo che il tuo cane non sporchi marciapiedi, sentieri pedonali e terreni coltivati e che non entri in proprietà private senza il consenso degli aventi diritto. Le violazioni del Polizeireglement sono punite con una multa.",
+      "quellen": [
+        "so_hochwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Meldeblatt all'amministrazione comunale",
+      "text": "Un nuovo acquisto, un cambio di detentore, modifiche e la morte del tuo cane li annunci all'amministrazione comunale con il Meldeblatt per cani, compilato in ogni parte, datato e firmato. Ne fa parte la prova di un'assicurazione di responsabilità civile che copra la detenzione del cane e anche la persona che lo sorveglia. Per i meticci indichi la razza del padre e della madre. Stato del Meldeblatt: agosto 2022.",
+      "quellen": [
+        "so_hochwald_meldeblatt"
+      ]
+    }
+  ]
+}

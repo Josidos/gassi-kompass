@@ -1,0 +1,53 @@
+{
+  "id": "spreitenbach",
+  "kanton": "ag",
+  "bfs": 4040,
+  "uebersetzt_aus": "de",
+  "original": "9c9beca8aeda",
+  "name": "Spreitenbach",
+  "ort": "Spreitenbach",
+  "in_ort": "à Spreitenbach",
+  "einleitung": "Spreitenbach règle la détention de chiens dans le Polizeireglement (règlement de police) de la Regionalpolizei Wettingen-Limmattal (police régionale). Il désigne les lieux où la laisse est obligatoire et les amendes d'ordre. Les Einwohnerdienste (services des habitants) sont compétents pour l'annonce.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "écoles, installations sportives, aires de jeux, restaurants, cimetière",
+      "text": "Votre chien doit être tenu en laisse dans les installations scolaires et sportives, y compris les jardins d'enfants, sur les surfaces publiques de jeux et de verdure, dans les établissements publics et dans les cimetières. Cela vaut dans toutes les communes de la Regionalpolizei Wettingen-Limmattal. Vous ne devez pas laisser votre chien courir sans surveillance. Vous ramassez les crottes et les éliminez de manière appropriée.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "magasins d'alimentation",
+      "text": "Vous ne devez pas emmener votre chien dans les magasins d'alimentation. Les chiens guides d'aveugles font exception. Qui le fait malgré tout paie une amende d'ordre de CHF 100.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 10 jours auprès des Einwohnerdienste",
+      "text": "Vous annoncez votre chien dans les 10 jours auprès des Einwohnerdienste et dans la banque de données sur les chiens AMICUS, de même qu'un changement de détenteur, le départ ou la mort du chien. Vous devez apporter le Hundeausweis (carte d'identité du chien), le numéro de puce et, s'il existe, votre ID de personne AMICUS. S'il manque, les Einwohnerdienste le créent.",
+      "quellen": [
+        "ag_spreitenbach_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien, facture en mai",
+      "text": "L'impôt sur les chiens est de CHF 120 par an pour chaque chien de plus de trois mois et est perçu en mai. Si vous acquérez votre chien entre le 1er mai et le 31 octobre, vous payez CHF 120, entre le 1er novembre et le 30 avril CHF 60. Les chiens de travail sont exemptés de l'impôt.",
+      "quellen": [
+        "ag_spreitenbach_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100",
+      "text": "La liste des amendes du Polizeireglement indique CHF 100 chacune pour : violer l'obligation de laisse et de conduite, ne pas ramasser les crottes, laisser courir le chien sans surveillance, violer l'obligation d'annoncer à la commune et ne pas payer l'impôt sur les chiens. Une mise en danger due à une détention d'animaux inappropriée coûte CHF 200.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    }
+  ]
+}

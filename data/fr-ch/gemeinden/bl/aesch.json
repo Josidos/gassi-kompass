@@ -1,0 +1,59 @@
+{
+  "id": "aesch",
+  "kanton": "bl",
+  "bfs": 2761,
+  "uebersetzt_aus": "de",
+  "original": "a920e0fbb5f8",
+  "name": "Aesch (BL)",
+  "ort": "Aesch",
+  "in_ort": "à Aesch",
+  "hinweis_heute": "À Aesch, votre chien doit en outre être tenu en laisse d'avril à juillet le long des rives de la Birs, et toute l'année de 22 à 6 heures.",
+  "einleitung": "Aesch règle la détention de chiens dans le Reglement über das Halten von Hunden (règlement sur la détention de chiens) et dans la Verordnung des Gemeinderats (ordonnance du conseil communal) y relative. Les amendes figurent dans la Ordnungsbussenliste (liste des amendes d'ordre) du Reglement über die öffentliche Ruhe und Ordnung (règlement sur la tranquillité et l'ordre publics).",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "routes à fort trafic, la nuit, rives de la Birs d'avril à juillet",
+      "text": "Votre chien doit être tenu en laisse sur les routes à fort trafic, sur les trottoirs et places très fréquentés, lors de manifestations publiques réunissant beaucoup de monde et, de manière générale, de 22 à 6 heures. D'avril à juillet, la laisse est obligatoire en forêt, à la lisière et le long des rives de la Birs. Le reste de l'année, elle l'est là pour les chiens qui ne peuvent pas être maîtrisés et qui quittent les chemins. La laisse s'y ajoute lorsque le Kantonstierarzt (vétérinaire cantonal) l'ordonne. Vous ne devez pas laisser votre chien courir librement sans surveillance.",
+      "quellen": [
+        "bl_aesch_hundeverordnung",
+        "bl_aesch_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "écoles, administration, places de jeux, cimetière, installations sportives",
+      "text": "Les chiens n'ont pas accès aux bâtiments et installations publics tels que les écoles, les bâtiments administratifs, les places de jeux pour enfants, le cimetière et les installations sportives. Le Gemeinderat accorde des exceptions. Vous éliminez les crottes de votre chien sur le domaine public et sur le domaine privé d'autrui, sauf dans les toilettes pour chiens.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 14 jours auprès des Einwohnerdienste (services des habitants)",
+      "text": "Après votre arrivée ou l'acquisition, vous annoncez votre chien dans les 14 jours à l'administration communale, en personne ou par téléphone. Si vous détenez un chien pour la première fois, vous vous annoncez si possible avant l'acquisition auprès des Einwohnerdienste : ils vous indiquent votre ID AMICUS, puis le vétérinaire enregistre le chien. Pour un départ, la mort ou un placement hors de la commune, vous désannoncez le chien ; vous annoncez aussi les déménagements et les changements de détenteur à l'intérieur d'Aesch.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "facture en janvier, la moitié dès le 1er juillet",
+      "text": "L'émolument pour chien est facturé chaque année en janvier, par chien. Dès le 1er juillet, vous ne payez que la moitié pour l'année en cours. En cas de changement de détenteur, de départ ou de mort du chien, rien n'est remboursé. Le Gemeinderat fixe le montant dans le tarif des émoluments ; le règlement lui laisse une fourchette de CHF 100 à 150 par chien et par an. S'y ajoute un émolument d'inscription unique de CHF 15 à 50.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 50 à 200",
+      "text": "La Ordnungsbussenliste indique CHF 100 si vous ne respectez pas l'obligation de laisse, si vous laissez votre chien courir librement sans surveillance, si vous violez une interdiction d'accès ou si vous n'éliminez pas les crottes. Une infraction aux prescriptions d'enregistrement coûte CHF 50, une infraction à une mesure ordonnée, comme une obligation de laisse, CHF 200. D'autres infractions peuvent être punies de peines allant jusqu'à CHF 1000, pour autant que le droit cantonal ne prime pas.",
+      "quellen": [
+        "bl_aesch_ruhe_ordnung",
+        "bl_aesch_hundereglement"
+      ]
+    }
+  ]
+}

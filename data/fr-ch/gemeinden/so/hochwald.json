@@ -1,0 +1,46 @@
+{
+  "id": "hochwald",
+  "kanton": "so",
+  "bfs": 2475,
+  "uebersetzt_aus": "de",
+  "original": "ed23dfc67d99",
+  "name": "Hochwald",
+  "ort": "Hochwald",
+  "in_ort": "à Hochwald",
+  "hinweis_heute": "À Hochwald, la laisse est obligatoire du 1er avril au 31 juillet non seulement en forêt, mais aussi dans les prés.",
+  "einleitung": "Hochwald règle la détention de chiens dans le Polizeireglement (règlement de police), en vigueur depuis le 1er janvier 2025. Le Meldeblatt (feuille d'annonce) de la commune renseigne sur l'impôt sur les chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien, CHF 145 pour chaque chien supplémentaire",
+      "text": "L'impôt sur les chiens est de CHF 120 par chien, et de CHF 145 pour chaque chien supplémentaire du même détenteur ou de la même détentrice. Le jour de référence est le 1er avril ; l'impôt est perçu dans le courant du mois d'avril. Les chiens qui n'ont pas encore trois mois au jour de référence sont exemptés de l'impôt. Un rappel coûte CHF 50 de plus. État du Meldeblatt : août 2022.",
+      "quellen": [
+        "so_hochwald_meldeblatt"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "routes, places, cimetière, écoles, forêt et prés du 1er avril au 31 juillet",
+      "text": "Votre chien doit être tenu en laisse ou attaché sur les routes et places à fort trafic, au cimetière et dans les installations scolaires, de jeu et de sport. Du 1er avril au 31 juillet, la laisse est obligatoire en forêt et dans les prés. Vous ne devez pas laisser votre chien courir sans surveillance.",
+      "quellen": [
+        "so_hochwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "propriétés privées sans consentement",
+      "text": "Vous veillez à ce que votre chien ne souille pas les trottoirs, les chemins piétonniers et les terres cultivées et qu'il n'entre pas dans des propriétés privées sans le consentement des ayants droit. Les infractions au Polizeireglement sont punies d'une amende.",
+      "quellen": [
+        "so_hochwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Meldeblatt à l'administration communale",
+      "text": "Vous annoncez une nouvelle acquisition, un changement de détenteur, des modifications et la mort de votre chien à l'administration communale au moyen du Meldeblatt pour chiens, entièrement rempli, daté et signé. Il faut y joindre la preuve d'une assurance responsabilité civile qui couvre la détention du chien et aussi la personne qui le surveille. Pour les croisés, vous indiquez la race du père et de la mère. État du Meldeblatt : août 2022.",
+      "quellen": [
+        "so_hochwald_meldeblatt"
+      ]
+    }
+  ]
+}

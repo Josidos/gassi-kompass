@@ -656,3 +656,15 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 
 - [x] Broc (FR), französisch: Règlement sur les chiens `https://www.broc.ch/sites/default/files/2021-01/RE_CHIENS.pdf` (Leine in Wohnquartieren, auf Wegabschnitten, Spielplätzen, Zuschauerzonen; Verbote im Schul-, Kirch- und Friedhofsbereich und auf Sportplätzen). Erledigt 2026-12-10 (Kette Vorrat, Glied 3).
 - [x] Bonaduz (GR), Ergänzung zum Eintrag oben: Polizeigesetz Art. 17 Abs. 2 als PDF `bonaduz.tlex.ch/api/de/versions/90/pdf_file` («Innerhalb des überbauten Dorfgebietes sind Hunde an der Leine zu führen»). Erledigt 2026-12-10 (Kette Vorrat, Glied 3).
+
+## Archiviert am 2026-12-10
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Aesch (BL), angelegt 2026-12-10 (Kette Vorrat, Glied 4; Betrag der Gebühr fehlt, Gebührenordnung 8.3-1.2 in der Abholliste): Verordnung zum Hundereglement `aesch-bl.tlex.ch/app/de/texts_of_law/8.3-1.1` (Leine von April bis Juli auch entlang des Birsufers), Bussen `…/5.1-1` (CHF 100). Wartet auf den Abholdienst seit 2026-12-10: Die Verordnung (bereit) trägt nur die Leinenorte, Reglement 8.3-1 und Bussen 5.1-1 sind in die Abholliste eingetragen.
+- [x] Sissach (BL), angelegt 2026-12-10 (Kette Vorrat, Glied 4): Hundereglement `sissach.tlex.ch/app/de/texts_of_law/76.2`, § 4 (Leine an verkehrsreichen Strassen).
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Sissach (BL), Ergänzung zum Eintrag oben, erledigt 2026-12-10 (die Seite der Gemeinde nennt keinen Bussenbetrag, keiner auf der Seite): Anmeldung innert 14 Tagen (§ 6), Busse durch den Gemeinderat; eine Recherche nennt CHF 200 aus einem Änderungsdokument.
+- [x] Hochwald (SO), angelegt 2026-12-10 (Kette Vorrat, Glied 4, Steuer aus dem Meldeblatt): Polizeireglement gültig ab 1. Januar 2025, § 13 (Leine vom 1. April bis 31. Juli auch auf Wiesen) `https://www.hochwald.ch/download/OQerwHE9hLU/Polizeireglement.pdf`.

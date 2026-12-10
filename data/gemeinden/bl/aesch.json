@@ -1,0 +1,58 @@
+{
+  "id": "aesch",
+  "kanton": "bl",
+  "bfs": 2761,
+  "name": "Aesch (BL)",
+  "ort": "Aesch",
+  "in_ort": "in Aesch",
+  "geprueft": "2026-12-10",
+  "hinweis_heute": "In Aesch gehört dein Hund von April bis Juli auch entlang des Birsufers an die Leine und das ganze Jahr von 22 bis 6 Uhr.",
+  "einleitung": "Aesch regelt die Hundehaltung im Reglement über das Halten von Hunden und in der Verordnung des Gemeinderats dazu. Die Bussen stehen in der Ordnungsbussenliste des Reglements über die öffentliche Ruhe und Ordnung.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen, nachts, Birsufer von April bis Juli",
+      "text": "An die Leine gehört dein Hund an verkehrsreichen Strassen, auf stark frequentierten Gehwegen und Plätzen, an öffentlichen Veranstaltungen mit grossem Menschenaufkommen und generell von 22 bis 6 Uhr. Von April bis Juli gilt die Leinenpflicht im Wald, an Waldsäumen und entlang des Birsufers. In der übrigen Zeit gilt sie dort für Hunde, die nicht unter Kontrolle gehalten werden können und die Wege verlassen. Dazu kommt die Leine, wenn der Kantonstierarzt sie anordnet. Unbeaufsichtigt frei laufen lassen darfst du deinen Hund nicht.",
+      "quellen": [
+        "bl_aesch_hundeverordnung",
+        "bl_aesch_hundereglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Schulen, Verwaltung, Spielplätze, Friedhof, Sportanlagen",
+      "text": "Hunde haben keinen Zutritt zu öffentlichen Gebäuden und Anlagen wie Schulen, Verwaltungsgebäuden, Kinderspielplätzen, dem Friedhof und Sportanlagen. Ausnahmen bewilligt der Gemeinderat. Den Kot deines Hundes beseitigst du auf öffentlichem und fremdem privatem Areal, ausser in Hundetoiletten.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 14 Tagen bei den Einwohnerdiensten",
+      "text": "Nach dem Zuzug oder der Anschaffung meldest du deinen Hund innert 14 Tagen bei der Gemeindeverwaltung an, persönlich oder telefonisch. Hältst du zum ersten Mal einen Hund, meldest du dich möglichst vor der Anschaffung bei den Einwohnerdiensten: Sie nennen dir deine AMICUS-ID, danach registriert der Tierarzt den Hund. Wegzug, Tod oder Umplatzierung ausserhalb der Gemeinde meldest du ab, Umzüge und Halterwechsel innerhalb von Aesch meldest du ebenfalls.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "Rechnung im Januar, ab 1. Juli die Hälfte",
+      "text": "Die Hundegebühr wird jedes Jahr im Januar pro Hund in Rechnung gestellt. Ab 1. Juli zahlst du für das laufende Jahr nur die Hälfte. Bei Halterwechsel, Wegzug oder Tod des Hundes gibt es kein Geld zurück. Den Betrag legt der Gemeinderat in der Gebührenordnung fest, das Reglement lässt ihm einen Rahmen von CHF 100 bis 150 pro Hund und Jahr. Dazu kommt eine einmalige Einschreibgebühr von CHF 15 bis 50.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 50 bis 200",
+      "text": "Die Ordnungsbussenliste nennt CHF 100, wenn du die Leinenpflicht nicht einhältst, deinen Hund unbeaufsichtigt frei laufen lässt, ein Zutrittsverbot verletzt oder den Kot nicht beseitigst. Ein Verstoss gegen die Registrierungsvorschriften kostet CHF 50, ein Verstoss gegen eine verfügte Massnahme wie einen Leinenzwang CHF 200. Andere Verstösse können mit Strafen bis CHF 1000 belegt werden, sofern nicht kantonales Recht vorgeht.",
+      "quellen": [
+        "bl_aesch_ruhe_ordnung",
+        "bl_aesch_hundereglement"
+      ]
+    }
+  ]
+}

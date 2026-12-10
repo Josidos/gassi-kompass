@@ -1,0 +1,59 @@
+{
+  "id": "aesch",
+  "kanton": "bl",
+  "bfs": 2761,
+  "uebersetzt_aus": "de",
+  "original": "a920e0fbb5f8",
+  "name": "Aesch (BL)",
+  "ort": "Aesch",
+  "in_ort": "ad Aesch",
+  "hinweis_heute": "Ad Aesch il tuo cane va tenuto al guinzaglio da aprile a luglio anche lungo le rive della Birs e tutto l'anno dalle 22 alle 6.",
+  "einleitung": "Aesch regola la detenzione di cani nel Reglement über das Halten von Hunden (regolamento sulla detenzione di cani) e nella Verordnung des Gemeinderats (ordinanza del consiglio comunale) relativa. Le multe figurano nella Ordnungsbussenliste (elenco delle multe disciplinari) del Reglement über die öffentliche Ruhe und Ordnung (regolamento sulla quiete e sull'ordine pubblici).",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade a forte traffico, di notte, rive della Birs da aprile a luglio",
+      "text": "Il tuo cane va tenuto al guinzaglio sulle strade a forte traffico, sui marciapiedi e nelle piazze molto frequentati, alle manifestazioni pubbliche con molta gente e, in generale, dalle 22 alle 6. Da aprile a luglio l'obbligo di guinzaglio vale nel bosco, ai margini del bosco e lungo le rive della Birs. Nel resto dell'anno vale lì per i cani che non possono essere tenuti sotto controllo e che lasciano i sentieri. Il guinzaglio si aggiunge quando il Kantonstierarzt (veterinario cantonale) lo ordina. Non puoi lasciare il tuo cane libero senza sorveglianza.",
+      "quellen": [
+        "bl_aesch_hundeverordnung",
+        "bl_aesch_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "scuole, amministrazione, parchi giochi, cimitero, impianti sportivi",
+      "text": "I cani non hanno accesso agli edifici e agli impianti pubblici come scuole, edifici amministrativi, parchi giochi per bambini, cimitero e impianti sportivi. Le eccezioni sono autorizzate dal Gemeinderat. Gli escrementi del tuo cane li elimini sull'area pubblica e su quella privata altrui, tranne nei bagni per cani.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 14 giorni presso gli Einwohnerdienste (servizi agli abitanti)",
+      "text": "Dopo il trasferimento o l'acquisto notifichi il tuo cane entro 14 giorni all'amministrazione comunale, di persona o per telefono. Se detieni un cane per la prima volta, ti annunci possibilmente prima dell'acquisto presso gli Einwohnerdienste: ti indicano il tuo ID AMICUS, poi il veterinario registra il cane. In caso di partenza, morte o collocamento fuori dal Comune annunci la cancellazione; annunci anche i traslochi e i cambi di detentore all'interno di Aesch.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Imposta sui cani",
+      "wert": "fattura a gennaio, dal 1° luglio la metà",
+      "text": "La tassa per il cane viene fatturata ogni anno a gennaio, per ogni cane. Dal 1° luglio per l'anno in corso paghi solo la metà. In caso di cambio di detentore, partenza o morte del cane non c'è alcun rimborso. L'importo è stabilito dal Gemeinderat nel tariffario delle tasse; il regolamento gli lascia un margine da CHF 100 a 150 per cane e anno. Si aggiunge una tassa d'iscrizione unica da CHF 15 a 50.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 50 a 200",
+      "text": "La Ordnungsbussenliste indica CHF 100 se non rispetti l'obbligo di guinzaglio, lasci il tuo cane libero senza sorveglianza, violi un divieto di accesso o non elimini gli escrementi. Una violazione delle norme sulla registrazione costa CHF 50, una violazione di una misura disposta, come un obbligo di guinzaglio, CHF 200. Altre violazioni possono essere punite con pene fino a CHF 1000, purché non prevalga il diritto cantonale.",
+      "quellen": [
+        "bl_aesch_ruhe_ordnung",
+        "bl_aesch_hundereglement"
+      ]
+    }
+  ]
+}

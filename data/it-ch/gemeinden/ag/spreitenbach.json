@@ -1,0 +1,53 @@
+{
+  "id": "spreitenbach",
+  "kanton": "ag",
+  "bfs": 4040,
+  "uebersetzt_aus": "de",
+  "original": "9c9beca8aeda",
+  "name": "Spreitenbach",
+  "ort": "Spreitenbach",
+  "in_ort": "a Spreitenbach",
+  "einleitung": "Spreitenbach regola la detenzione di cani nel Polizeireglement (regolamento di polizia) della Regionalpolizei Wettingen-Limmattal (polizia regionale). Indica i luoghi con obbligo di guinzaglio e le multe disciplinari. Per la notifica sono competenti gli Einwohnerdienste (servizi agli abitanti).",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "scuole, impianti sportivi, aree giochi, ristoranti, cimitero",
+      "text": "Il tuo cane va tenuto al guinzaglio negli impianti scolastici e sportivi, asili compresi, sulle aree pubbliche di gioco e verdi, nei locali di ristorazione e nelle aree cimiteriali. Vale in tutti i Comuni della Regionalpolizei Wettingen-Limmattal. Non puoi lasciare correre il tuo cane senza sorveglianza. Raccogli gli escrementi e li smaltisci in modo appropriato.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "negozi di alimentari",
+      "text": "Non puoi portare il tuo cane nei negozi di alimentari. Fanno eccezione i cani guida per ciechi. Chi lo fa comunque paga una multa disciplinare di CHF 100.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 10 giorni presso gli Einwohnerdienste",
+      "text": "Notifichi il tuo cane entro 10 giorni agli Einwohnerdienste e nella banca dati per cani AMICUS, così come un cambio di detentore, la partenza o la morte del cane. Devi portare l'Hundeausweis (carta d'identità del cane), il numero del chip e, se disponibile, il tuo ID personale AMICUS. Se manca, gli Einwohnerdienste lo creano.",
+      "quellen": [
+        "ag_spreitenbach_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane, fattura a maggio",
+      "text": "L'imposta sui cani è di CHF 120 all'anno per ogni cane di età superiore a tre mesi e viene riscossa a maggio. Se acquisti il tuo cane tra il 1° maggio e il 31 ottobre, paghi CHF 120, tra il 1° novembre e il 30 aprile CHF 60. I cani da lavoro sono esenti dall'imposta.",
+      "quellen": [
+        "ag_spreitenbach_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 100",
+      "text": "La lista delle multe del Polizeireglement indica CHF 100 ciascuna per: violare l'obbligo di guinzaglio e di conduzione, non raccogliere gli escrementi, lasciare correre il cane senza sorveglianza, violare l'obbligo di notifica al Comune e non pagare l'imposta sui cani. Un pericolo dovuto a una detenzione impropria di animali costa CHF 200.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    }
+  ]
+}

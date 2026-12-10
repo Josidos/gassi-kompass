@@ -1,0 +1,52 @@
+{
+  "id": "spreitenbach",
+  "kanton": "ag",
+  "bfs": 4040,
+  "name": "Spreitenbach",
+  "ort": "Spreitenbach",
+  "in_ort": "in Spreitenbach",
+  "geprueft": "2026-12-10",
+  "einleitung": "Spreitenbach regelt die Hundehaltung im Polizeireglement der Regionalpolizei Wettingen-Limmattal. Es nennt die Orte mit Leinenpflicht und die Ordnungsbussen. Für die Anmeldung sind die Einwohnerdienste zuständig.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Schulen, Sportanlagen, Spielflächen, Restaurants, Friedhof",
+      "text": "An die Leine gehört dein Hund in Schul- und Sportanlagen samt Kindergärten, auf öffentlichen Spiel- und Grünflächen, in Wirtschaftslokalen und auf Friedhofarealen. Das gilt in allen Gemeinden der Regionalpolizei Wettingen-Limmattal. Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. Den Kot sammelst du ein und beseitigst ihn zweckmässig.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Lebensmittelgeschäfte",
+      "text": "In Lebensmittelgeschäfte darfst du deinen Hund nicht mitnehmen. Ausgenommen sind Blindenhunde. Wer es trotzdem tut, zahlt eine Ordnungsbusse von CHF 100.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen bei den Einwohnerdiensten",
+      "text": "Du meldest deinen Hund innert 10 Tagen bei den Einwohnerdiensten und in der Hundedatenbank AMICUS an, ebenso einen Besitzerwechsel, den Wegzug oder den Tod des Hundes. Mitbringen musst du den Hundeausweis, die Chipnummer und, falls vorhanden, deine Personen-ID von AMICUS. Fehlt sie, erstellen die Einwohnerdienste sie.",
+      "quellen": [
+        "ag_spreitenbach_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund, Rechnung im Mai",
+      "text": "Die Hundetaxe beträgt CHF 120 pro Jahr für jeden Hund, der über drei Monate alt ist, und wird im Mai erhoben. Schaffst du deinen Hund zwischen 1. Mai und 31. Oktober an, zahlst du CHF 120, zwischen 1. November und 30. April CHF 60. Arbeitshunde sind von der Taxe befreit.",
+      "quellen": [
+        "ag_spreitenbach_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100",
+      "text": "Die Bussenliste des Polizeireglements nennt je CHF 100 für: Leinen- und Führpflicht verletzen, Hundekot nicht aufnehmen, Hund unbeaufsichtigt laufen lassen, Meldepflicht gegenüber der Gemeinde verletzen und Hundetaxe nicht bezahlen. Eine Gefährdung durch unsachgemässe Tierhaltung kostet CHF 200.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    }
+  ]
+}

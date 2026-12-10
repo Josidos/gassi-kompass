@@ -2,6 +2,19 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-10, Kette Vorrat, Glied 4: Aesch, Sissach, Hochwald, Spreitenbach
+
+- Glied 4 der Kette (Start 23:48 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.
+- Neu (4 Gemeinden):
+  - Aesch (BL), `https://gassi-kompass.ch/bl/aesch/`: Reglement über das Halten von Hunden (Stand 1. Oktober 2020), Verordnung zum Hundereglement (Stand 14. Juni 2022), Reglement über die öffentliche Ruhe und Ordnung mit Ordnungsbussen (seit 1. Januar 2017), alle Abholdienst, Abruf 10. Dezember 2026, dazu die Seite «Hundehaltung» (heute abgerufen): Leine an Strassen, von 22 bis 6 Uhr und von April bis Juli am Birsufer, Zutrittsverbote, Anmeldung innert 14 Tagen, Bussen CHF 50 bis 200. Betrag der Gebühr nicht belegt (nur Rahmen CHF 100 bis 150): Gebührenordnung 8.3-1.2 in die Abholliste, Lücke eingetragen.
+  - Sissach (BL), `https://gassi-kompass.ch/bl/sissach/`: Reglement über die Hundehaltung (Stand 1. Januar 2017, Abholdienst, Abruf 10. Dezember 2026) und Seite «Hundehaltung» (heute abgerufen): CHF 100 für den ersten, CHF 150 für jeden weiteren Hund, Leine an verkehrsreichen Strassen, Anmeldung innert 14 Tagen mit Haftpflicht von mindestens 3 Millionen Franken. Die CHF 200 Busse aus der Recherche stehen in keiner abgerufenen Quelle, weggelassen.
+  - Hochwald (SO), `https://gassi-kompass.ch/so/hochwald/`: Polizeireglement, in Kraft seit 1. Januar 2025 (Abholdienst, Abruf 10. Dezember 2026), Meldeblatt für Hunde, Stand August 2022 (heute abgerufen, Stand auf der Seite genannt): Steuer CHF 120, jeder weitere Hund CHF 145, Leinenorte, Leine vom 1. April bis 31. Juli auch auf Wiesen (Hinweis oben), Meldung mit Meldeblatt.
+  - Spreitenbach (AG), `https://gassi-kompass.ch/ag/spreitenbach/`: Polizeireglement Wettingen-Limmattal, Stand 12. Oktober 2026 (Abholdienst, Abruf 10. Dezember 2026), Aufgaben der Einwohnerdienste (heute abgerufen, ohne Datum): Leinenorte, kein Zutritt zu Lebensmittelgeschäften (CHF 100), Anmeldung innert 10 Tagen, Taxe CHF 120, Bussen. Anhang 2 nennt für Spreitenbach keine weiteren Leinenorte.
+- Ausgelassen: Möhlin (AG). moehlin.ch gab WebFetch nicht frei (robots.txt nicht lesbar), Taxe und Anmeldestelle nicht belegt. Polizeireglement bleibt in der Abholliste.
+- Übersetzungen: 8 Dateien vom `uebersetzer`, abgenommen, nichts geändert.
+- Abholliste: sechs Einträge gestrichen, einer neu (Aesch Gebührenordnung), 29 Einträge.
+- Kein nächstes Glied ausgelöst: Nach dem Handbuch löst die Sitzung jedes Glied aus.
+
 ## 2026-12-10, Kette Vorrat, Glied 3: Marly, Bonaduz, Broc, Oberägeri
 
 - Glied 3 der Kette (Start 23:38 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.
