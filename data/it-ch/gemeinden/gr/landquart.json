@@ -3,37 +3,66 @@
   "kanton": "gr",
   "bfs": 3955,
   "uebersetzt_aus": "de",
-  "original": "b34fa58d10a0",
+  "original": "4af1272631a5",
   "name": "Comune di Landquart",
   "ort": "Landquart",
   "in_ort": "a Landquart",
-  "einleitung": "Nel Comune di Landquart valgono le regole del Cantone dei Grigioni e il Polizeigesetz (legge di polizia) del Comune. Le pagine del Comune non indicano luoghi con obbligo di guinzaglio o divieto per i cani. Fai attenzione ai cartelli sul posto.",
+  "einleitung": "Nel Comune di Landquart valgono le regole del Cantone dei Grigioni e il Polizeigesetz (legge di polizia) del Comune del 25 novembre 2012, in vigore dal 1° gennaio 2013. Esso disciplina l'obbligo di notifica, l'imposta sui cani, il guinzaglio e i divieti.",
   "karten": [
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per cane all'anno",
-      "text": "Nel Comune di Landquart l'imposta sui cani ammonta a CHF 120 per cane all'anno. Nella stessa economia domestica e nello stesso anno civile sono dovuti al massimo CHF 600, cioè per cinque cani. Se il cane non vive tutto l'anno nel Comune, paghi in proporzione, ma almeno per tre mesi. Con un attestato sono esentati i cani di polizia, i cani da salvataggio nonché i cani guida per ciechi e i cani per persone sorde. Il Gemeindevorstand (esecutivo comunale) può esentare altri cani o ridurre l'imposta. Una domanda motivata la presenti entro il 31 marzo dell'anno fiscale.",
+      "text": "Nel Comune di Landquart l'imposta sui cani ammonta a CHF 120 per cane all'anno. Nella stessa economia domestica e nello stesso anno civile sono dovuti al massimo CHF 600, cioè cinque cani. Se il cane non vive tutto l'anno nel Comune, paghi in proporzione, ma almeno per tre mesi. L'imposta è dovuta ogni anno entro il 30 giugno. Con un attestato sono esentati i cani di polizia, i cani da salvataggio nonché i cani guida per ciechi e i cani per persone sorde. Il Gemeindevorstand (esecutivo comunale) può esentare altri cani o ridurre l'imposta. Una domanda motivata la presenti entro il 31 marzo dell'anno fiscale.",
       "quellen": [
+        "gr_landquart_polizeigesetz",
         "gr_landquart_steuern"
       ]
     },
     {
       "titel": "Notifica",
-      "wert": "Hundekontrolle (controllo dei cani), anche online",
-      "text": "Annunci l'arrivo e la partenza del tuo cane alla Hundekontrollstelle (ufficio di controllo dei cani) del Comune, anche in caso di cambio di proprietario o se il cane muore. Puoi farlo con il modulo online del Comune. La Hundekontrollstelle iscrive il cane nella banca dati del Comune. In seguito ricevi ogni anno la fattura dell'imposta sui cani. Alle domande rispondono gli Einwohnerdienste (servizi abitanti).",
+      "wert": "ogni anno entro il 31 marzo, anche online",
+      "text": "Ogni cane che vive nel Comune deve essere annunciato all'amministrazione comunale non appena ha tre mesi. La notifica avviene ogni anno entro il 31 marzo. Se un cane cambia proprietario o ti trasferisci con lui, lo annunci entro 14 giorni. Puoi farlo con il modulo online della Hundekontrollstelle (ufficio di controllo dei cani), anche per annunciare una partenza o se il cane muore. La Hundekontrollstelle iscrive il cane nella banca dati del Comune. In seguito ricevi ogni anno la fattura dell'imposta sui cani. Alle domande rispondono gli Einwohnerdienste (servizi abitanti).",
       "quellen": [
+        "gr_landquart_polizeigesetz",
         "gr_landquart_hundekontrolle",
         "gr_landquart_steuern"
       ]
     },
     {
-      "titel": "Escrementi",
-      "wert": "Robidog, sacchetti gratuiti al Public-Shop",
-      "text": "Secondo l'art. 50 del Polizeigesetz del Comune devi sorvegliare il tuo cane in modo che non disturbi nessuno con un abbaiare continuo e non sporchi né marciapiedi, né impianti pubblici, né giardini, né terreni agricoli. Così lo cita il Gemeindepolizeiamt (ufficio di polizia comunale) nella sua comunicazione dell'11 luglio 2025. Gli escrementi li getti nei contenitori Robidog. I sacchetti si trovano presso i contenitori e gratuitamente al Public-Shop del Comune. Il Comune ti prega di usare sentieri e strade durante le passeggiate e di non attraversare i campi. Nelle Mastrilser Rheinauen (zone golenali del Reno a Mastrils) chiede di tenere i cani al guinzaglio.",
+      "titel": "Guinzaglio",
+      "wert": "aree giochi, scolastiche e sportive, prati e terreni coltivati dal 15 marzo al 1° dicembre",
+      "text": "Nelle aree giochi per bambini, nelle aree scolastiche e nei campi sportivi tieni il tuo cane al guinzaglio e lì raccogli i suoi escrementi. Sulle strade pubbliche, negli impianti pubblici e, dal 15 marzo al 1° dicembre, nei prati e nei terreni coltivati non può correre libero. Non può mai correre senza sorveglianza. Un cane che morde può correre libero solo con una museruola del tutto sicura, un cane malato per niente. I cani che vagano senza sorveglianza possono essere catturati. Nelle Mastrilser Rheinauen (zone golenali del Reno a Mastrils) il Comune chiede di tenere i cani al guinzaglio.",
       "quellen": [
-        "gr_landquart_hundekot",
+        "gr_landquart_polizeigesetz",
         "gr_landquart_rheinauen"
       ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "scuole, chiese, cimiteri, uffici pubblici, sale da concerto, cinema",
+      "text": "Non puoi portare il tuo cane nei locali pubblici: scuole, chiese e cimiteri, uffici pubblici, sale da concerto e cinema. Sono esclusi i cani guida per ciechi. Anche la Friedhofordnung (regolamento cimiteriale) del Comune vieta di portare con sé i cani. Vale per tutti i cimiteri del Comune, tranne quello della Katholische Kirchgemeinde Landquart (parrocchia cattolica), che ha un proprio regolamento.",
+      "quellen": [
+        "gr_landquart_polizeigesetz",
+        "gr_landquart_friedhofordnung"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "Robidog, sacchetti gratuiti al Public-Shop",
+      "text": "Secondo il Polizeigesetz del Comune devi sorvegliare il tuo cane in modo che non disturbi nessuno con un abbaiare o un ululare continuo e non sporchi né marciapiedi, né impianti pubblici, né giardini, né terreni agricoli. Gli escrementi li getti nei contenitori Robidog. I sacchetti si trovano presso i contenitori e gratuitamente al Public-Shop del Comune. Il Comune ti prega di usare sentieri e strade durante le passeggiate e di non attraversare i campi.",
+      "quellen": [
+        "gr_landquart_polizeigesetz",
+        "gr_landquart_hundekot"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 5000",
+      "text": "Chi viola il Polizeigesetz paga una multa fino a CHF 5000. Nei casi lievi può bastare un ammonimento. Le multe fino a CHF 100 e gli ammonimenti li pronuncia il Polizeiamt (ufficio di polizia), le multe più alte il Gemeindevorstand.",
+      "quellen": [
+        "gr_landquart_polizeigesetz"
+      ]
     }
-  ]
+  ],
+  "hinweis_heute": "Nel Comune di Landquart il tuo cane non può correre libero nei prati e nei terreni coltivati dal 15 marzo al 1° dicembre."
 }

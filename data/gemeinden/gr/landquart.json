@@ -6,33 +6,62 @@
   "ort": "Landquart",
   "in_ort": "in der Gemeinde Landquart",
   "geprueft": "2026-12-02",
-  "einleitung": "In der Gemeinde Landquart gelten die Regeln des Kantons Graubünden und das Polizeigesetz der Gemeinde. Orte mit Leinenpflicht oder Hundeverbot nennen die Seiten der Gemeinde nicht. Achte auf die Tafeln vor Ort.",
+  "einleitung": "In der Gemeinde Landquart gelten die Regeln des Kantons Graubünden und das Polizeigesetz der Gemeinde vom 25. November 2012, in Kraft seit 1. Januar 2013. Es regelt Meldepflicht, Hundesteuer, Leine und Verbote.",
   "karten": [
     {
       "titel": "Hundetaxe",
       "wert": "CHF 120 pro Hund und Jahr",
-      "text": "Die Hundesteuer beträgt in der Gemeinde Landquart CHF 120 pro Hund und Jahr. Im selben Haushalt und Kalenderjahr fallen höchstens CHF 600 an, also für fünf Hunde. Lebt der Hund nicht das ganze Jahr in der Gemeinde, zahlst du anteilig, mindestens aber für drei Monate. Mit Ausweis befreit sind Polizeihunde, Rettungshunde sowie Blindenführ- und Gehörlosenhunde. Der Gemeindevorstand kann weitere Hunde befreien oder die Steuer ermässigen. Ein begründetes Gesuch reichst du bis am 31. März des Steuerjahres ein.",
+      "text": "Die Hundesteuer beträgt in der Gemeinde Landquart CHF 120 pro Hund und Jahr. Im selben Haushalt und Kalenderjahr fallen höchstens CHF 600 an, das sind fünf Hunde. Lebt der Hund nicht das ganze Jahr in der Gemeinde, zahlst du anteilig, mindestens aber für drei Monate. Die Steuer ist jedes Jahr bis am 30. Juni fällig. Mit Ausweis befreit sind Polizeihunde, Rettungshunde sowie Blindenführ- und Gehörlosenhunde. Der Gemeindevorstand kann weitere Hunde befreien oder die Steuer ermässigen. Ein begründetes Gesuch reichst du bis am 31. März des Steuerjahres ein.",
       "quellen": [
+        "gr_landquart_polizeigesetz",
         "gr_landquart_steuern"
       ]
     },
     {
       "titel": "Anmeldung",
-      "wert": "Hundekontrolle, auch online",
-      "text": "Du meldest deinen Hund bei der Hundekontrollstelle der Gemeinde an und ab, auch bei einem Besitzerwechsel oder wenn der Hund stirbt. Das geht mit dem Online-Formular der Gemeinde. Die Hundekontrollstelle trägt den Hund in die Datenbank der Gemeinde ein. Danach bekommst du jedes Jahr die Rechnung für die Hundesteuer. Fragen beantworten die Einwohnerdienste.",
+      "wert": "jedes Jahr bis 31. März, auch online",
+      "text": "Jeder Hund, der in der Gemeinde lebt, muss bei der Gemeindeverwaltung gemeldet sein, sobald er drei Monate alt ist. Die Meldung erfolgt jedes Jahr bis am 31. März. Wechselt ein Hund den Besitzer oder ziehst du mit ihm zu, meldest du ihn innert 14 Tagen. Das geht mit dem Online-Formular der Hundekontrollstelle, auch für eine Abmeldung oder wenn der Hund stirbt. Die Hundekontrollstelle trägt den Hund in die Datenbank der Gemeinde ein. Danach bekommst du jedes Jahr die Rechnung für die Hundesteuer. Fragen beantworten die Einwohnerdienste.",
       "quellen": [
+        "gr_landquart_polizeigesetz",
         "gr_landquart_hundekontrolle",
         "gr_landquart_steuern"
       ]
     },
     {
-      "titel": "Hundekot",
-      "wert": "Robidog, Beutel gratis im Public-Shop",
-      "text": "Nach Art. 50 des Polizeigesetzes der Gemeinde musst du deinen Hund so beaufsichtigen, dass er niemanden mit dauerndem Gebell belästigt und weder Trottoirs, öffentliche Anlagen, Gärten noch landwirtschaftliches Nutzland verunreinigt. So zitiert es das Gemeindepolizeiamt in seiner Mitteilung vom 11. Juli 2025. Den Kot entsorgst du in den Robidog-Behältern. Beutel gibt es bei den Sammelbehältern und unentgeltlich im Public-Shop der Gemeinde. Die Gemeinde ersucht dich, auf Spaziergängen Wege und Strassen zu benützen und nicht über die Felder zu gehen. In den Mastrilser Rheinauen bittet sie darum, Hunde an die Leine zu nehmen.",
+      "titel": "Leine",
+      "wert": "Spiel-, Schulhaus- und Sportplätze, Wiesen und Ackerland 15. März bis 1. Dezember",
+      "text": "Auf Kinderspielplätzen, Schulhausplätzen und Sportplätzen führst du deinen Hund an der Leine, und dort räumst du seinen Kot weg. Auf öffentlichen Strassen, in öffentlichen Anlagen und vom 15. März bis 1. Dezember in Wiesen und Ackerland darf er nicht frei laufen. Ohne Aufsicht darf er nie laufen. Ein bissiger Hund darf nur mit einem völlig sicheren Maulkorb frei laufen, ein kranker gar nicht. Hunde, die unbeaufsichtigt umherstreifen, können eingefangen werden. In den Mastrilser Rheinauen bittet die Gemeinde darum, Hunde an die Leine zu nehmen.",
       "quellen": [
-        "gr_landquart_hundekot",
+        "gr_landquart_polizeigesetz",
         "gr_landquart_rheinauen"
       ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Schulen, Kirchen, Friedhöfe, Amtslokale, Konzertsäle, Kinos",
+      "text": "Du darfst deinen Hund nicht in öffentliche Lokale mitnehmen: Schulen, Kirchen und Friedhöfe, Amtslokale, Konzertsäle und Kinos. Ausgenommen sind Blindenhunde. Auch die Friedhofordnung der Gemeinde verbietet, Hunde mitzuführen. Sie gilt für alle Friedhöfe der Gemeinde ausser dem Friedhof der Katholischen Kirchgemeinde Landquart, die eine eigene Ordnung hat.",
+      "quellen": [
+        "gr_landquart_polizeigesetz",
+        "gr_landquart_friedhofordnung"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Robidog, Beutel gratis im Public-Shop",
+      "text": "Nach dem Polizeigesetz der Gemeinde musst du deinen Hund so beaufsichtigen, dass er niemanden mit dauerndem Gebell oder Geheul belästigt und weder Trottoirs, öffentliche Anlagen, Gärten noch landwirtschaftliches Nutzland verunreinigt. Den Kot entsorgst du in den Robidog-Behältern. Beutel gibt es bei den Sammelbehältern und unentgeltlich im Public-Shop der Gemeinde. Die Gemeinde ersucht dich, auf Spaziergängen Wege und Strassen zu benützen und nicht über die Felder zu gehen.",
+      "quellen": [
+        "gr_landquart_polizeigesetz",
+        "gr_landquart_hundekot"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5000",
+      "text": "Wer gegen das Polizeigesetz verstösst, zahlt eine Busse bis CHF 5000. In leichten Fällen kann es bei einer Verwarnung bleiben. Bussen bis CHF 100 und Verwarnungen spricht das Polizeiamt aus, höhere Bussen der Gemeindevorstand.",
+      "quellen": [
+        "gr_landquart_polizeigesetz"
+      ]
     }
-  ]
+  ],
+  "hinweis_heute": "In der Gemeinde Landquart darf dein Hund vom 15. März bis 1. Dezember in Wiesen und Ackerland nicht frei laufen."
 }

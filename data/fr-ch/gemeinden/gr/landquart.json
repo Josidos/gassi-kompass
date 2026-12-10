@@ -3,37 +3,66 @@
   "kanton": "gr",
   "bfs": 3955,
   "uebersetzt_aus": "de",
-  "original": "b34fa58d10a0",
+  "original": "4af1272631a5",
   "name": "Commune de Landquart",
   "ort": "Landquart",
   "in_ort": "à Landquart",
-  "einleitung": "Dans la commune de Landquart s'appliquent les règles du canton des Grisons et le Polizeigesetz (loi de police) de la commune. Les pages de la commune ne mentionnent pas de lieux où la laisse est obligatoire ou les chiens interdits. Observez les panneaux sur place.",
+  "einleitung": "Dans la commune de Landquart s'appliquent les règles du canton des Grisons et le Polizeigesetz (loi de police) de la commune du 25 novembre 2012, en vigueur depuis le 1er janvier 2013. Il règle l'obligation d'annonce, l'impôt sur les chiens, la laisse et les interdictions.",
   "karten": [
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par chien et par an",
-      "text": "Dans la commune de Landquart, l'impôt sur les chiens s'élève à CHF 120 par chien et par an. Pour un même ménage et une même année civile, il est dû au maximum CHF 600, soit pour cinq chiens. Si le chien ne vit pas toute l'année dans la commune, vous payez au prorata, mais au moins pour trois mois. Sont exonérés, sur présentation d'une attestation, les chiens de police, les chiens de sauvetage ainsi que les chiens guides d'aveugles et les chiens pour personnes sourdes. Le Gemeindevorstand (exécutif communal) peut exonérer d'autres chiens ou réduire l'impôt. Vous déposez une demande motivée jusqu'au 31 mars de l'année fiscale.",
+      "text": "Dans la commune de Landquart, l'impôt sur les chiens s'élève à CHF 120 par chien et par an. Pour un même ménage et une même année civile, il est dû au maximum CHF 600, soit cinq chiens. Si le chien ne vit pas toute l'année dans la commune, vous payez au prorata, mais au moins pour trois mois. L'impôt est exigible chaque année jusqu'au 30 juin. Sont exonérés, sur présentation d'une attestation, les chiens de police, les chiens de sauvetage ainsi que les chiens guides d'aveugles et les chiens pour personnes sourdes. Le Gemeindevorstand (exécutif communal) peut exonérer d'autres chiens ou réduire l'impôt. Vous déposez une demande motivée jusqu'au 31 mars de l'année fiscale.",
       "quellen": [
+        "gr_landquart_polizeigesetz",
         "gr_landquart_steuern"
       ]
     },
     {
       "titel": "Annonce",
-      "wert": "Hundekontrolle (contrôle des chiens), aussi en ligne",
-      "text": "Vous annoncez l'arrivée et le départ de votre chien à la Hundekontrollstelle (service de contrôle des chiens) de la commune, également en cas de changement de propriétaire ou si le chien meurt. Cela se fait avec le formulaire en ligne de la commune. La Hundekontrollstelle inscrit le chien dans la banque de données de la commune. Vous recevez ensuite chaque année la facture de l'impôt sur les chiens. Les Einwohnerdienste (services des habitants) répondent aux questions.",
+      "wert": "chaque année jusqu'au 31 mars, aussi en ligne",
+      "text": "Chaque chien qui vit dans la commune doit être annoncé à l'administration communale dès qu'il a trois mois. L'annonce se fait chaque année jusqu'au 31 mars. Si un chien change de propriétaire ou si vous arrivez avec lui, vous l'annoncez dans les 14 jours. Cela se fait avec le formulaire en ligne de la Hundekontrollstelle (service de contrôle des chiens), aussi pour annoncer un départ ou si le chien meurt. La Hundekontrollstelle inscrit le chien dans la banque de données de la commune. Vous recevez ensuite chaque année la facture de l'impôt sur les chiens. Les Einwohnerdienste (services des habitants) répondent aux questions.",
       "quellen": [
+        "gr_landquart_polizeigesetz",
         "gr_landquart_hundekontrolle",
         "gr_landquart_steuern"
       ]
     },
     {
-      "titel": "Crottes de chien",
-      "wert": "Robidog, sachets gratuits au Public-Shop",
-      "text": "Selon l'art. 50 du Polizeigesetz de la commune, vous devez surveiller votre chien de manière qu'il n'importune personne par des aboiements continuels et ne souille ni les trottoirs, ni les installations publiques, ni les jardins, ni les terres agricoles. C'est ainsi que le Gemeindepolizeiamt (office de police communale) le cite dans sa communication du 11 juillet 2025. Vous jetez les crottes dans les conteneurs Robidog. Des sachets sont disponibles aux conteneurs et gratuitement au Public-Shop de la commune. La commune vous prie d'utiliser les chemins et les routes en promenade et de ne pas traverser les champs. Dans les Mastrilser Rheinauen (zones alluviales du Rhin à Mastrils), elle demande de tenir les chiens en laisse.",
+      "titel": "Laisse",
+      "wert": "places de jeux, d'école et de sport, prés et terres cultivées du 15 mars au 1er décembre",
+      "text": "Sur les places de jeux pour enfants, les places d'école et les places de sport, vous tenez votre chien en laisse, et vous y ramassez ses crottes. Il ne doit pas courir librement sur les routes publiques, dans les installations publiques et, du 15 mars au 1er décembre, dans les prés et les terres cultivées. Il ne doit jamais courir sans surveillance. Un chien mordeur ne doit courir librement qu'avec une muselière totalement sûre, un chien malade pas du tout. Les chiens qui errent sans surveillance peuvent être capturés. Dans les Mastrilser Rheinauen (zones alluviales du Rhin à Mastrils), la commune demande de tenir les chiens en laisse.",
       "quellen": [
-        "gr_landquart_hundekot",
+        "gr_landquart_polizeigesetz",
         "gr_landquart_rheinauen"
       ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "écoles, églises, cimetières, locaux officiels, salles de concert, cinémas",
+      "text": "Vous ne devez pas emmener votre chien dans des locaux publics: écoles, églises et cimetières, locaux officiels, salles de concert et cinémas. Les chiens d'aveugle sont exceptés. La Friedhofordnung (règlement des cimetières) de la commune interdit aussi d'emmener des chiens. Elle s'applique à tous les cimetières de la commune, sauf celui de la Katholische Kirchgemeinde Landquart (paroisse catholique), qui a son propre règlement.",
+      "quellen": [
+        "gr_landquart_polizeigesetz",
+        "gr_landquart_friedhofordnung"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "Robidog, sachets gratuits au Public-Shop",
+      "text": "Selon le Polizeigesetz de la commune, vous devez surveiller votre chien de manière qu'il n'importune personne par des aboiements ou des hurlements continuels et ne souille ni les trottoirs, ni les installations publiques, ni les jardins, ni les terres agricoles. Vous jetez les crottes dans les conteneurs Robidog. Des sachets sont disponibles aux conteneurs et gratuitement au Public-Shop de la commune. La commune vous prie d'utiliser les chemins et les routes en promenade et de ne pas traverser les champs.",
+      "quellen": [
+        "gr_landquart_polizeigesetz",
+        "gr_landquart_hundekot"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5000",
+      "text": "Quiconque enfreint le Polizeigesetz paie une amende jusqu'à CHF 5000. Dans les cas légers, un avertissement peut suffire. Les amendes jusqu'à CHF 100 et les avertissements sont prononcés par le Polizeiamt (office de police), les amendes plus élevées par le Gemeindevorstand.",
+      "quellen": [
+        "gr_landquart_polizeigesetz"
+      ]
     }
-  ]
+  ],
+  "hinweis_heute": "Dans la commune de Landquart, votre chien ne doit pas courir librement dans les prés et les terres cultivées du 15 mars au 1er décembre."
 }
