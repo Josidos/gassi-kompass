@@ -1,0 +1,37 @@
+{
+  "id": "zug",
+  "kanton": "zg",
+  "bfs": 1711,
+  "uebersetzt_aus": "de",
+  "original": "08e2279d91de",
+  "name": "Città di Zugo",
+  "ort": "Zugo",
+  "in_ort": "a Zugo",
+  "einleitung": "La città di Zugo disciplina i cani nelle Benützungsordnungen (regolamenti d'uso) delle sue strutture. Nei bagni del lago in estate vige il divieto per i cani; nella struttura balneare Brüggli e nel Friedhof St. Michael vige l'obbligo di guinzaglio.",
+  "karten": [
+    {
+      "titel": "Accesso vietato",
+      "wert": "Bagni del lago, dal 1° maggio al 30 settembre",
+      "text": "Dal 1° maggio al 30 settembre compreso vige il divieto per i cani al Seebad Seeliken, allo Strandbad Chamer Fussweg e nelle strutture balneari pubbliche Trubikon, Sagiplatzareal, Tellenörtli e Siehbach. Sono esclusi i cani guida per ciechi (§ 7 della Benützungsordnung für die Seebäder, regolamento d'uso dei bagni del lago).",
+      "quellen": [
+        "zg_zug_seebaeder"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "Struttura balneare Brüggli, dal 1° maggio al 30 settembre",
+      "text": "Nella struttura balneare pubblica Brüggli vige l'obbligo di guinzaglio per i cani dal 1° maggio al 30 settembre compreso (§ 7 della Benützungsordnung für die Seebäder).",
+      "quellen": [
+        "zg_zug_seebaeder"
+      ]
+    },
+    {
+      "titel": "Cimitero",
+      "wert": "Obbligo di guinzaglio su tutta l'area",
+      "text": "Su tutta l'area del Friedhof St. Michael vige per i cani l'obbligo di guinzaglio (§ 11 della Benützungsordnung Friedhof St. Michael, regolamento d'uso del cimitero St. Michael).",
+      "quellen": [
+        "zg_zug_friedhof"
+      ]
+    }
+  ]
+}

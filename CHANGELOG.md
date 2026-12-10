@@ -2,16 +2,18 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
-## 2026-12-10, Sitzung: Dokumente der Klickliste, Kette eingerichtet
+## 2026-12-10, Sitzung: Dokumente der Klickliste, Zug, Kette eingerichtet
 
 - Geliefert: sechs PDF der Klickliste vom 3. Dezember 2026 aus dem Ordner von Joss. Text lokal gelesen. Die zwei Ausdrucke von Webseiten (Glarus Nord, Sierre) und der Scan (Binningen) sind am Seitenbild gelesen und geprüft.
-- Neu (3 Gemeinden):
+- Neu (4 Gemeinden):
   - Binningen (BL): Reglement über die Hundehaltung vom 26. Mai 1997, in Kraft seit 23. Juli 1997: Leinenorte, Zutritt, Kot, Anmeldung innert 14 Tagen, Regeln der Gebühr, Bussen bis CHF 1000. Das Reglement nennt keinen Betrag der Gebühr. Weggelassen, weil unklar ist, ob die Gemeinde sie noch anwendet: Impfzeugnis bei der Anmeldung (§ 7), Hundekennzeichen (§ 8), Bewilligung für gewerbsmässige Zucht und Haltung (§ 9).
   - Glarus Nord (GL): Seite «Hundewesen» (Stand 3. Dezember 2026): Hundetaxe CHF 105 Gemeinde und CHF 55 Kanton, Anmeldung über das kantonale Serviceportal, Tod des Hundes ans Einwohneramt, Kot auf dem ganzen Gemeindegebiet aufnehmen.
   - Sierre (VS), französisch: Seite «Impôt sur les chiens» (Stand 3. Dezember 2026): CHF 150, Frist von 15 Tagen nach dem Erwerb, Bescheinigungen an die Gemeinde, Formular für Bissmeldungen bei der Police municipale, Leine in den Ortschaften. Der Satz zum Betrag bricht auf der Seite nach «150.-/» ab, darum ohne «pro Jahr». Das Règlement communal de police von 2008 bleibt weg.
+  - Zug (ZG): Benützungsordnung für die Seebäder (Stand 1. Mai 2024, § 7) und Benützungsordnung Friedhof St. Michael (Stand 1. Januar 2024, § 11), Texte vom Abholdienst, Abruf 8. Dezember 2026: Hundeverbot in sechs Seebädern vom 1. Mai bis 30. September, Leinenpflicht in der Badeanlage Brüggli im selben Zeitraum und auf dem Friedhof St. Michael. Hundesteuer und Stadtratsbeschluss von 2019 zur Leinenpflicht fehlen.
 - Ergänzt: Düdingen (FR) aus dem genehmigten Reglement über die Hundehaltung und die Hundesteuer (Generalrat 4. Oktober 2021, genehmigt 11. Januar 2022) und dem Merkblatt vom 10. Dezember 2025. Neu die Karten «Leine» und «Kein Zutritt» und der Hinweis zum Brugerawald, die Hundetaxe mit Kantonssteuer und Verwaltungsgebühr, die Bussen nach Art. 15 und 16. Herkunft im Browser bestätigt: `duedingen.ch/reglemente/303185` verlinkt die drei Dateien mit denselben Grössen. Die alten Quellen `fr_duedingen_steuern`, `fr_duedingen_gnr_2021` und `fr_duedingen_amicus` sind entfernt, keine Seite stützt sich mehr auf sie.
-- Übersetzungen: 8 Dateien vom `uebersetzer`, abgenommen, drei Stellen geändert (italienisch: «toilette per cani», «percorsi molto frequentati», «La Città ricorda»).
-- Kette «Abholdienst» eingerichtet (Entscheid von Joss vom 3. Dezember 2026, `handbuch/freigaben.md`): höchstens drei Durchgänge für die zehn Gemeinden ohne Seite, Schluss um 23:30 Uhr. Ergänzungen bestehender Seiten aus dem Abholdienst nimmt der normale Lauf, bis zu vier pro Lauf (`BACKLOG.md`, «Reihenfolge», Zeile 5).
+- Übersetzungen: 10 Dateien vom `uebersetzer`, abgenommen, drei Stellen geändert (italienisch: «toilette per cani», «percorsi molto frequentati», «La Città ricorda»).
+- Kette «Abholdienst» eingerichtet (Entscheid von Joss vom 3. Dezember 2026, `handbuch/freigaben.md`): höchstens zwei Durchgänge für acht Gemeinden ohne Seite, Schluss um 23:30 Uhr. Ergänzungen bestehender Seiten aus dem Abholdienst nimmt der normale Lauf, bis zu vier pro Lauf (`BACKLOG.md`, «Reihenfolge», Zeile 5).
+- Kloten (ZH) bleibt zurückgestellt: Der abgeholte Stadtratsbeschluss 319-2024 betrifft nur die Vorfahrtenordnung des Flughafens. Er belegt aber, dass die Polizeiverordnung von 2004 seit dem 1. Juli 2024 ersetzt ist. Eintrag aus der Abholliste gestrichen (27 bleiben).
 - Aufgefallen: Link-Prüfung und Änderungswächter beachten `robots.txt` nicht, der Abholdienst schon. Die Quellen `bl_binningen_hundereglement`, `gl_nord_hunde` und `vs_sierre_impot` liegen auf Websites, die Programmen den Abruf verbieten. Ob die zwei Werkzeuge solche Adressen künftig auslassen, entscheidet Joss.
 
 ## 2026-12-09, automatischer Lauf (Opus)

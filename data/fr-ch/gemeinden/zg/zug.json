@@ -1,0 +1,37 @@
+{
+  "id": "zug",
+  "kanton": "zg",
+  "bfs": 1711,
+  "uebersetzt_aus": "de",
+  "original": "08e2279d91de",
+  "name": "Ville de Zoug",
+  "ort": "Zoug",
+  "in_ort": "à Zoug",
+  "einleitung": "La ville de Zoug règle les chiens dans les Benützungsordnungen (règlements d'utilisation) de ses installations. Dans les bains du lac, les chiens sont interdits en été; dans l'installation de bain Brüggli et au Friedhof St. Michael, la laisse est obligatoire.",
+  "karten": [
+    {
+      "titel": "Accès interdit",
+      "wert": "Bains du lac, du 1er mai au 30 septembre",
+      "text": "Du 1er mai au 30 septembre inclus, les chiens sont interdits au Seebad Seeliken, au Strandbad Chamer Fussweg et dans les installations de bain publiques Trubikon, Sagiplatzareal, Tellenörtli et Siehbach. Les chiens guides d'aveugles sont exceptés (§ 7 de la Benützungsordnung für die Seebäder, règlement d'utilisation des bains du lac).",
+      "quellen": [
+        "zg_zug_seebaeder"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "Installation de bain Brüggli, du 1er mai au 30 septembre",
+      "text": "Dans l'installation de bain publique Brüggli, la laisse est obligatoire pour les chiens du 1er mai au 30 septembre inclus (§ 7 de la Benützungsordnung für die Seebäder).",
+      "quellen": [
+        "zg_zug_seebaeder"
+      ]
+    },
+    {
+      "titel": "Cimetière",
+      "wert": "Laisse obligatoire sur toute l'aire",
+      "text": "Sur toute l'aire du Friedhof St. Michael, la laisse est obligatoire pour les chiens (§ 11 de la Benützungsordnung Friedhof St. Michael, règlement d'utilisation du cimetière St. Michael).",
+      "quellen": [
+        "zg_zug_friedhof"
+      ]
+    }
+  ]
+}

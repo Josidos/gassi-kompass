@@ -573,3 +573,13 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 - [x] (geliefert und eingearbeitet am 10.12.2026) Glarus Nord (GL): Seite Hundewesen, `https://www.glarus-nord.ch/online-schalter/einwohner-und-bestattungsamt/hundewesen.html/2603`. robots.txt verbietet den Abruf.
 - [x] (geliefert und eingearbeitet am 10.12.2026) Sierre (VS): Seite «Impôt sur les chiens», `https://www.sierre.ch/fr/impot-chiens-1554.html`. robots.txt verbietet den Abruf.
 - [x] (geliefert und eingearbeitet am 10.12.2026) Düdingen (FR): Reglement über die Hundehaltung und die Hundesteuer auf `https://www.duedingen.ch/reglemente`. Die Seite lädt ihre Liste mit einem Skript, der Abholdienst sieht keine Links.
+
+## Archiviert am 2026-12-10
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Zug (ZG): erfasst am 2026-12-10 aus der Benützungsordnung für die Seebäder (§ 7) und der Benützungsordnung Friedhof St. Michael (§ 11), Texte vom Abholdienst. Was fehlt, steht in `backlog/luecken.md`.
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] (überholt am 10.12.2026: Die Polizeiverordnung von 2004 ist seit dem 1. Juli 2024 ersetzt) Kloten (ZH), Ergänzung zum Eintrag oben: Polizeiverordnung 2004, Art. 56, Bussenliste Ziffer 4.6 (`kloten.tlex.ch/api/de/versions/149/pdf_file`): Leine ganzjährig im Wald, in öffentlichen Anlagen, an verkehrsreichen Strassen; CHF 30.
