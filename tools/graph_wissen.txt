@@ -90,6 +90,9 @@ E | wissen_abholdienst | rationale_for | claude_abholdienst
 E | wissen_abholdienst | enforced_by | tools_abholen
 E | wissen_abholdienst | conceptually_related_to | wissen_nur_amtliche_quellen
 E | wissen_abholdienst | conceptually_related_to | wissen_aenderungswaechter
+K | wissen_nachschub | Andere Werkzeuge liefern Adressen von Dokumenten; sie liegen als Vorrat in backlog/adressen.json, und tools/nachschub.py verschiebt Gemeinden nach Rang in die Abholliste. Hinweise zum Inhalt sind nie eine Quelle | CLAUDE.md
+E | wissen_nachschub | enforced_by | tools_nachschub
+E | wissen_nachschub | conceptually_related_to | wissen_abholdienst
 
 K | wissen_graph_ist_wegweiser | Der Wissensgraph ist ein Wegweiser und keine Quelle: Für Regeln gelten die amtlichen Quellen, für den Stand die Dateien | CLAUDE.md
 E | wissen_graph_ist_wegweiser | conceptually_related_to | wissen_nur_amtliche_quellen

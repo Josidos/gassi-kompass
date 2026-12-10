@@ -615,3 +615,12 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 - [x] (ersetzt am 10.12.2026 durch die Pakete M1 bis M3) Teil C (Manus): PDF für JU (Courrendlin, Saignelégier, Courgenay, Le Noirmont, Courtételle, Alle), NE (La Grande Béroche, Boudry), BE (Tramelan), VD (Vevey, La Tour-de-Peilz, Prilly), VS (Sierre), FR (Marly) und TI (Ascona, Gambarogno, Collina d'Oro, Mendrisio, Minusio, Bellinzona, Chiasso; zweite Priorität Capriasca, Losone, Riva San Vitale, Gordola, Blenio, Caslano).
 - [x] (ersetzt am 10.12.2026 durch die Pakete C1 bis C3) Teil D (ChatGPT, Agent-Modus): PDF für Wohlen, Lenzburg (Friedhof), Pratteln, Binningen, Amriswil, Weinfelden, Solothurn, Grenchen, Biberist, Freienbach, St. Moritz, Arosa, Wil, Uzwil, Horgen, Kloten, Richterswil (Bussen, Schönenwirt), Muri bei Bern, Münsingen, Stadt und Kanton Zug, Glarus Nord, Thayngen, Beringen, Arth, Landquart, Naters, Visp, Sachseln, Riehen, Tafers, Düdingen.
 - [x] (ersetzt am 10.12.2026 durch die Pakete S1 bis S6) Teil G (Grok): Hundesteuer 2027 aller Gemeindeseiten ausser Aargau (dort kantonal).
+
+## Archiviert am 2026-12-10
+
+### backlog/zulieferung.md, Bestellt am 10. Dezember 2026
+
+- [x] Paket M1 (Manus): geliefert am 10.12.2026, 14 Gemeinden, im Vorrat `backlog/adressen.json`. Montreux und Veytaux haben laut Lieferung nicht fusioniert (Veytaux lehnte am 22. September 2024 ab): ungeprüft.
+- [x] Paket M2 (Manus): geliefert am 10.12.2026, 14 Gemeinden, im Vorrat.
+- [x] Paket C2 (ChatGPT): geliefert am 10.12.2026, 22 Gemeinden, im Vorrat. Nicht erreichbar waren Therwil, Nidau, Evilard/Leubringen und die Reglemente von Muri bei Bern.
+- [x] Paket C3 (ChatGPT): zweimal geliefert am 10.12.2026, 20 Einträge, im Vorrat. Die zweite Lieferung fand zusätzlich die Reglemente von Giswil und Tafers.

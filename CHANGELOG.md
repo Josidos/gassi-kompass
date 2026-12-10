@@ -2,6 +2,15 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-10, Sitzung, spät: Lieferungen der zwölf Pakete, Vorrat und Nachschub
+
+- Geliefert (alles ungeprüfte Hinweise): Adress-Pakete M1, M2, M3 (sechs von 14 Gemeinden), C1 (nur die Ergänzung), C2 und C3, dazu die Steuer-Pakete S1, S2, S4, S5 und S6. Es fehlen Paket S3 und der erste Teil von C1.
+- Neu: Vorrat `backlog/adressen.json` mit 174 Dokumentadressen zu 76 Gemeinden, je mit Rang und Stand. 55 Gemeinden haben Aussicht auf eine Seite oder Ergänzung, 21 sind als «duenn» vermerkt, mit Grund.
+- Neu: `tools/nachschub.py` verschiebt Gemeinden nach Rang aus dem Vorrat in die Abholliste. Der Lauf ruft es am Schluss auf (Handbuch: Aufbau, «Der Wochenlauf» Schritt 5, «Abholdienst» mit dem Punkt Nachschub, «Arbeitsteilung»). So bleiben die Texte frisch, und Webseiten liegen nie länger als 14 Tage auf dem Zweig.
+- Abholliste: erste elf Gemeinden verschoben (Bellinzona, Illnau-Effretikon, Grindelwald, Interlaken, Solothurn, Zermatt, Arlesheim, Birsfelden, Münchenstein, Oberwil, Marly), 59 Einträge.
+- Aus den Steuer-Paketen in `backlog/luecken.md`: Illnau-Effretikon (Verdacht CHF 170 seit 2026), Zürich und Regensdorf (Betrag fehlt), Solothurner Gemeinden (kantonaler Teil von CHF 35), Riehen, Zug (keine Hundesteuer seit 2020), Beschlüsse für 2027. Klickliste: Gebührenordnung Binningen.
+- Geprüft und in Ordnung: Die Kantonsseite Tessin nennt schon das neue Recht (CHF 75 bis 125, davon CHF 40 Kanton und CHF 25 Fonds), die Kantonsseite Solothurn den kantonalen Teil von CHF 35, Silenen stützt sich auf die Verordnung vom 21. Mai 2025.
+
 ## 2026-12-10, Sitzung, Abschluss: Kette abgenommen, Abholliste ergänzt, Aufträge an andere Werkzeuge
 
 - Kette «Abholdienst»: zwei Durchgänge in 11 und 10 Minuten, acht neue Gemeinden (Einträge unten). Die Sitzung hat die acht Originalfassungen durchgesehen und nichts geändert. Beträge und Daten aus den Scans hat sie nicht noch einmal am Dokument verglichen: Die Texte sind nach dem Streichen der Einträge nicht mehr auf dem Zweig `abholung`.

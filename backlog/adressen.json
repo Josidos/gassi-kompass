@@ -1,0 +1,2023 @@
+{
+ "stand": "2026-12-10",
+ "erklaerung": "Vorrat an Dokumentadressen aus den Lieferungen anderer Werkzeuge. Angaben zum Inhalt sind ungeprüfte Wegweiser. tools/nachschub.py verschiebt Gemeinden mit Stand «offen» nach Rang in die Abholliste.",
+ "gemeinden": [
+  {
+   "gemeinde": "Bellinzona",
+   "kanton": "TI",
+   "sprache": "it",
+   "paket": "S4",
+   "dokumente": [
+    {
+     "titel": "Il Municipio adegua l'Ordinanza municipale sulla custodia dei cani (Mitteilung)",
+     "art": "merkblatt",
+     "url": "https://www.bellinzona.ch/Il-Municipio-adegua-l-Ordinanza-municipale-sulla-custodia-dei-cani-d909dc00",
+     "hinweis": "Taxe neu CHF 110 (45 Gemeinde, 40 Kanton, 25 Fondo) laut Lieferung, die Seite nennt CHF 70"
+    }
+   ],
+   "seite": true,
+   "stand": "abholliste",
+   "rang": 1,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Illnau-Effretikon",
+   "kanton": "ZH",
+   "sprache": "de",
+   "paket": "S6",
+   "dokumente": [
+    {
+     "titel": "Erhöhung der Hundeabgabe per 1. Januar 2026, Genehmigung",
+     "art": "erlass",
+     "url": "https://www.ilef.ch/_doc/6305266",
+     "hinweis": "Antrag CHF 170 statt CHF 150 laut Lieferung, Beschlussteil nicht gesehen"
+    }
+   ],
+   "seite": true,
+   "stand": "abholliste",
+   "rang": 1,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Grindelwald",
+   "kanton": "BE",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Polizeireglement der Einwohnergemeinde Grindelwald",
+     "art": "erlass",
+     "url": "https://www.gemeinde-grindelwald.ch/wp-content/uploads/2024/01/Polizeireglement-PR-gueltig-ab-1.-Januar-2024.pdf",
+     "uebersicht": "https://www.gemeinde-grindelwald.ch/verwaltung/reglemente/",
+     "hinweis": "PDF direkt geöffnet. Es handelt sich um einen Scan ohne auswertbare Textebene. Hundebestimmungen und Artikel konnten daher nicht zuverlässig verifiziert werden."
+    },
+    {
+     "titel": "Publikation Hundetaxe 2026",
+     "art": "erlass",
+     "url": "https://www.gemeinde-grindelwald.ch/wp-content/uploads/2026/07/Publikation-Hundetaxe-2026.pdf",
+     "uebersicht": "https://www.gemeinde-grindelwald.ch/hundetaxe-2026/",
+     "hinweis": "CHF 100 pro Hund für 2026 | Amtliche Steuerpublikation 2026. Taxpflicht für Hunde, die am 1. August älter als sechs Monate sind."
+    },
+    {
+     "titel": "Hundehaltung",
+     "art": "merkblatt",
+     "url": "https://www.gemeinde-grindelwald.ch/dienstleistung/hundehaltung/",
+     "hinweis": "CHF 100 pro Hund und Jahr | Anmeldung und Mutationen bei der Einwohnerkontrolle."
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 1,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Interlaken",
+   "kanton": "BE",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Gemeindepolizeireglement 552.11",
+     "art": "erlass",
+     "url": "https://interlaken-gemeinde.ch/download/pictures/54/2op97kiydl3cmz32q1e4j6qt0h3xlx/552-11_gepor_belex.pdf",
+     "hinweis": "Art. 37 | Art. 37 regelt freies Laufenlassen ausserhalb ausgeschilderter Verbots- und Leinenzonen sowie die Beseitigung von Hundekot."
+    },
+    {
+     "titel": "Hundetaxereglement 916.3",
+     "art": "erlass",
+     "url": "https://interlaken-gemeinde.ch/download/pictures/0c/v3xasdvhh2rgzwuzasnf97jbkusnu4/916-3_hundetaxereglement2013_isr.pdf",
+     "uebersicht": "https://www.interlaken-gemeinde.ch/politik/reglemente/9-volkswirtschaft",
+     "hinweis": "Grundlage zur Erhebung der Hundetaxe. Den konkreten Betrag enthält die Gebührenverordnung."
+    },
+    {
+     "titel": "Gebührenverordnung 154.111",
+     "art": "erlass",
+     "url": "https://interlaken-gemeinde.ch/download/pictures/0e/9r87wydj07p113uib3cni03q5gt7lu/154-111_gebv.pdf",
+     "uebersicht": "https://www.interlaken-gemeinde.ch/politik/reglemente",
+     "hinweis": "Art. 3b | CHF 100 pro Hund und Jahr | Aktuelle Fassung der Gebührenverordnung."
+    },
+    {
+     "titel": "Hunderegistrierung",
+     "art": "merkblatt",
+     "url": "https://www.interlaken-gemeinde.ch/online-schalter/flyer-hundedatenbank-amicus",
+     "hinweis": "CHF 100 pro Jahr | Taxpflicht für Hunde, die am 1. August älter als sechs Monate sind. Seite enthält Hinweise zu Amicus und Mutationen."
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 1,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Solothurn",
+   "kanton": "SO",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Bestattungs- und Friedhofreglement SRS 8.2-1",
+     "art": "erlass",
+     "url": "https://reglemente.stadt-solothurn.ch/app/de/texts_of_law/8.2-1",
+     "uebersicht": "https://reglemente.stadt-solothurn.ch/app/de/systematic/texts_of_law",
+     "hinweis": "§ 79 | Fassung im Rechtsbestand bis 31.12.2026 ausgewiesen."
+    },
+    {
+     "titel": "Gebührentarif SRS 6.4-1",
+     "art": "erlass",
+     "url": "https://reglemente.stadt-solothurn.ch/app/de/texts_of_law/6.4-1",
+     "uebersicht": "https://reglemente.stadt-solothurn.ch/app/de/systematic/texts_of_law",
+     "hinweis": "Geprüfte Tariffassung enthält keinen Hundesteueransatz."
+    },
+    {
+     "titel": "Hundewesen",
+     "art": "merkblatt",
+     "url": "https://www.stadt-solothurn.ch/sicherheit/12328"
+    },
+    {
+     "titel": "Hundekontrolle An-, Ab- und Ummeldung sowie Hundemarke",
+     "art": "merkblatt",
+     "url": "https://www.stadt-solothurn.ch/online-schalter/28517/detail",
+     "uebersicht": "https://www.stadt-solothurn.ch/sicherheit/12328",
+     "hinweis": "CHF 135 | Die aktuelle Online-Schalterseite zeigt CHF 135."
+    },
+    {
+     "titel": "Merkblatt Anmeldung Hund",
+     "art": "merkblatt",
+     "url": "https://www.stadt-solothurn.ch/_docn/1016917/Merkblatt_Anmeldung_Hund.pdf",
+     "uebersicht": "https://www.stadt-solothurn.ch/online-schalter/28517/detail",
+     "hinweis": "CHF 100 | Das Merkblatt verweist auf eine Tarifgrundlage mit Stand 01.01.2008 und ist bezüglich der Steuerhöhe nicht mit dem aktuellen Online-Schalter konsistent."
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 1,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Zermatt",
+   "kanton": "VS",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Plan Leinenpflicht Zermatt Dorf – Zonen mit Hundeleinenzwang",
+     "art": "merkblatt",
+     "url": "https://cms.ewg-zermatt.ch/api/media/file/leinenpflicht_zermatt_dorf_8243bcbae2.pdf",
+     "uebersicht": "https://gemeinde.zermatt.ch/wohnen/hundehaltung",
+     "hinweis": "Der Plan markiert Leinenpflichtzonen und eine Freilaufzone. Er weist unter anderem Spielplätze, Parks, Friedhof, Sportplatz Chrome und Obere Matten als Bereiche mit Einschränkungen aus."
+    },
+    {
+     "titel": "Hundehaltung – Anmeldung, Pflichten und Hundetaxe",
+     "art": "merkblatt",
+     "url": "https://gemeinde.zermatt.ch/wohnen/hundehaltung",
+     "hinweis": "CHF 175 pro Jahr | Die Gemeindeseite nennt Anmeldung bei den Einwohnerdiensten, erforderliche Unterlagen und Meldepflichten bei Umzug, Halterwechsel und Tod. Die Seite ist mit © 2026 gekennzeichnet | ein gesonderter Tarifbeschluss für 2027 wurde nicht gefunden."
+    },
+    {
+     "titel": "Polizeireglement",
+     "art": "erlass",
+     "url": "https://gemeinde.zermatt.ch/pdf/reglement/Polizeireglement2022.pdf",
+     "uebersicht": "https://gemeinde.zermatt.ch/reglemente",
+     "hinweis": "Art. 17, 28, 29 (allgemeine Tierbestimmungen) | Das Reglement enthält allgemeine Bestimmungen zu Tieren, aber keine ausdrücklich hundespezifischen Leinen- oder Hundekotbestimmungen. Für die Zonen ist der separate Hundezonenplan massgeblich."
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 1,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Arlesheim",
+   "kanton": "BL",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Reglement über die Hundehaltung",
+     "art": "erlass",
+     "url": "https://www.arlesheim.ch/de/dok/auto/Hundereglement_1.pdf",
+     "hinweis": "§§ 3–7, 9 | CHF 120 bis CHF 220 pro Hund und Jahr, Einschreibegebühr CHF 50 bis CHF 100 | Fassung vom 27.10.2010. Direktes PDF geöffnet und visuell geprüft. Verlinkende Reglementeseite konnte nicht zweifelsfrei geöffnet werden."
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Birsfelden",
+   "kanton": "BL",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Reglement über die Hundehaltung der Gemeinde Birsfelden SRS 8.3-1",
+     "art": "erlass",
+     "url": "https://lex.birsfelden.ch/app/de/texts_of_law/8.3-1",
+     "uebersicht": "https://lex.birsfelden.ch/app/de/systematic/texts_of_law",
+     "hinweis": "§§ 3–6, 8–10 | CHF 150 pro Jahr | Regelt Aufsicht, Leinenpflicht, Kotaufnahme, Registrierung, Gebühren und Strafbestimmungen. Die Strafbestimmung sieht Bussen bis CHF 5000 vor."
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Münchenstein",
+   "kanton": "BL",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Reglement über die Hundehaltung der Einwohnergemeinde Münchenstein",
+     "art": "erlass",
+     "url": "https://www.muenchenstein.ch/_docn/3536222/Hundereglement_Stand_01.01.2022.pdf",
+     "uebersicht": "https://www.muenchenstein.ch/reglemente",
+     "hinweis": "§§ 3–7, 9–11bis | Stand 01.01.2022. Die Fassung enthält auch die Ordnungsbussenliste."
+    },
+    {
+     "titel": "Gebührenordnung zum Reglement über die Hundehaltung",
+     "art": "erlass",
+     "url": "https://www.muenchenstein.ch/_docn/3469295/Hundereglement_Gebuhrenordnung.pdf",
+     "uebersicht": "https://www.muenchenstein.ch/reglemente/7700",
+     "hinweis": "§ 1 | CHF 150 pro Hund und Jahr | Änderung durch Gemeinderat am 21.12.2021. In Kraft seit 01.01.2022."
+    },
+    {
+     "titel": "Hundehaltung und -gebühren",
+     "art": "merkblatt",
+     "url": "https://www.muenchenstein.ch/dienstleistungen/8242",
+     "hinweis": "CHF 150 pro Hund und Jahr | Anmeldung innert 14 Tagen nach Anschaffung oder Zuzug. Erforderlich sind Hundepass oder Impfausweis und Nachweis der Chipnummer."
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Oberwil",
+   "kanton": "BL",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Reglement über die Hundehaltung der Gemeinde Oberwil",
+     "art": "erlass",
+     "url": "https://www.oberwil.ch/_docn/1292454/Hundereglement_VS_GV_160614.pdf",
+     "uebersicht": "https://www.oberwil.ch/reglemente",
+     "hinweis": "§§ 4–7, 9, 11–12 | Hundespezifischer Erlass. Die aktuelle Reglementeliste verlinkt diese Fassung."
+    },
+    {
+     "titel": "Ordnungsbussenliste",
+     "art": "erlass",
+     "url": "https://www.oberwil.ch/_docn/3527570/Ordnungsbussenliste_20211021.pdf",
+     "uebersicht": "https://www.oberwil.ch/reglemente",
+     "hinweis": "Ziff. 24 | Die Liste enthält einen Eintrag zu Verstössen gegen den Leinenzwang."
+    },
+    {
+     "titel": "Hundekontrolle",
+     "art": "merkblatt",
+     "url": "https://www.oberwil.ch/dienstleistungen/596",
+     "uebersicht": "https://www.oberwil.ch/reglemente",
+     "hinweis": "Anmeldung und Mutationen von Hunden."
+    },
+    {
+     "titel": "Hundegebühr",
+     "art": "merkblatt",
+     "url": "https://www.oberwil.ch/dienstleistungen/68834",
+     "uebersicht": "https://www.oberwil.ch/reglemente",
+     "hinweis": "CHF 140 pro Hund und Kalenderjahr | Offizielle Gebührenseite."
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Marly",
+   "kanton": "FR",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Règlement sur la détention et l’imposition des chiens 3-08",
+     "art": "erlass",
+     "url": "https://www.marly.ch/fileadmin/user_upload/2016_08_30_3-08_Detentention_imposition_chiens_signe.pdf",
+     "uebersicht": "https://www.marly.ch/commune/reglements-communaux",
+     "hinweis": "Art. 2 bis 16, Art. 20 | CHF 80 pro Hund und Jahr | Reglement vom 30.08.2016 beziehungsweise 05.10.2016. Bussgeld CHF 20 bis CHF 1’000. Keine neuere Fassung gefunden."
+    },
+    {
+     "titel": "Arrêté sur la détention et l’imposition des chiens 3-08",
+     "art": "erlass",
+     "url": "https://www.marly.ch/fileadmin/user_upload/2017_02_14_3-08_Arrete_detent_imposition_chien_signe.pdf",
+     "uebersicht": "https://www.marly.ch/commune/reglements-communaux",
+     "hinweis": "Art. 1 bis 5 | Keine Hundesteuer, Kanzleigebühr CHF 10 oder kostenlos | Leinenpflicht an Strassen, Schulen, Friedhof, Spielplätzen, Sportanlagen und bezeichneten Wegen. Hunde in Schul- und Gemeindegebäuden sowie auf Sport- und Spielplätzen verboten."
+    },
+    {
+     "titel": "Plan de répartition des zones canines",
+     "art": "merkblatt",
+     "url": "https://www.marly.ch/fileadmin/user_upload/marly.ch/Securite/Police_communale/zones_chiens.pdf",
+     "uebersicht": "https://www.marly.ch/securite/police-communale",
+     "hinweis": "Art. 2 bis 3 der Legende | Keine Hundesteuer | Kartografische Darstellung der Zonen mit Leinenpflicht und Hundeverbot. Keine eigene Erlasswirkung angegeben."
+    },
+    {
+     "titel": "Police communale – avis aux propriétaires de chiens",
+     "art": "merkblatt",
+     "url": "https://www.marly.ch/securite/police-communale",
+     "hinweis": "Reglement 3-08: CHF 80 pro Hund und Jahr | Erstanmeldung bei der Gemeinde vor Registrierung durch den Tierarzt. Änderungen, Export und Tod über AMICUS. Keine eigene Frist angegeben."
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-10"
+  },
+  {
+   "gemeinde": "Freienbach",
+   "kanton": "SZ",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Merkblatt über das Halten von Hunden",
+     "art": "merkblatt",
+     "url": "https://www.freienbach.ch/_doc/4190737",
+     "hinweis": "Datum und Revisionsstand sind auf dem geöffneten Merkblatt nicht ausgewiesen. Enthält unter anderem Leinenregeln auf öffentlichen Anlagen und in der Naturschutzzone Frauenwinkel sowie Pflichten zur Beseitigung von Hundekot. Die Seite, welche das Merkblatt verlinkt, wurde nicht verifiziert."
+    },
+    {
+     "titel": "Hundesteuer (Dienstleistung)",
+     "art": "merkblatt",
+     "url": "https://www.freienbach.ch/dienstleistungen/36560",
+     "hinweis": "CHF 100, Nutzhund CHF 40 laut Lieferung"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 2
+  },
+  {
+   "gemeinde": "Amriswil",
+   "kanton": "TG",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Hundesteuer-Rechnungen werden verschickt",
+     "art": "merkblatt",
+     "url": "https://www.amriswil.ch/aktuellesinformationen/2816581",
+     "hinweis": "CHF 80/Jahr erster Hund, CHF 130/Jahr jeder weitere Hund | Aktuelle amtliche Mitteilung für 2026. Hunde über fünf Monate müssen bei der Hundekontrollstelle gemeldet werden."
+    },
+    {
+     "titel": "Hundekontrollstelle",
+     "art": "merkblatt",
+     "url": "https://www.amriswil.ch/unterinstanzen/15944",
+     "hinweis": "Einwohnerdienste sind für An- und Abmeldungen zuständig. Adresse Arbonerstrasse 2, 8580 Amriswil."
+    },
+    {
+     "titel": "Betriebsreglement Aussenplätze Sportanlagen Tellenfeld Ausgabe 2023",
+     "art": "erlass",
+     "url": "https://www.amriswil.ch/_docn/4567561/Betriebsreglement_Aussenplatze_Sportanlagen_Tellenfeld_inkl._Anhange_-_Ausgabe_2023.pdf",
+     "uebersicht": "https://www.amriswil.ch/reglemente",
+     "hinweis": "Art. 28 | Der kynologische Verein muss grundsätzlich den speziell errichteten Hundetrainingsplatz an der Sportplatzstrasse nutzen. Auf der übrigen Sportanlage gilt Leinenpflicht."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 2
+  },
+  {
+   "gemeinde": "Blonay - Saint-Légier",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Arrêté d'imposition pour 2025 à 2026",
+     "art": "erlass",
+     "url": "https://www.blonay-saint-legier.ch/_docn/5489512/Divers_Arrêté_d%27imposition_2025-2026.PDF",
+     "hinweis": "Art. 1 Ziff. 9, Impôt sur les chiens | CHF 100 pro Hund | Im Dokument steht die Annahme durch den Conseil communal am 24.09.2024"
+    },
+    {
+     "titel": "Chiens",
+     "art": "merkblatt",
+     "url": "https://www.blonay-saint-legier.ch/prestation-communale/78605",
+     "hinweis": "CHF 200 pro Tier | Seite nennt Formular und Impfpass oder Hundepass sowie mögliche Befreiungen"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 2
+  },
+  {
+   "gemeinde": "Aarau",
+   "kanton": "AG",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Hundehaltung",
+     "art": "merkblatt",
+     "url": "https://www.aarau.ch/leben/98332",
+     "hinweis": "CHF 120 pro Jahr | Aktuelle Seite zur Anmeldung neuer Hunde und Meldung verstorbener Hunde. Die Anmeldung ist online oder per E-Mail möglich."
+    },
+    {
+     "titel": "Merkblatt für neue Hundehalter/-innen",
+     "art": "merkblatt",
+     "url": "https://www.aarau.ch/_docn/7147873/Merkblatt_f%C3%BCr_neue_Hundehalter_-innen.pdf",
+     "uebersicht": "https://www.aarau.ch/leben/98332",
+     "hinweis": "CHF 120 pro Jahr | Neuhunde sind innert zehn Tagen beim Stadtbüro anzumelden. Das Merkblatt ist über die aktuelle Hundehaltungsseite verlinkt."
+    }
+   ],
+   "seite": true,
+   "stand": "offen",
+   "rang": 2
+  },
+  {
+   "gemeinde": "Riehen",
+   "kanton": "BS",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Reglement betreffend zusätzliche Schutzmassnahmen für Wildtiere, Reglement Wildtierschutz Riehen",
+     "art": "erlass",
+     "url": "https://www.riehen.ch/wAssets/docs/aktuelles/medienmitteilungen/KB_WildtierschutzR_Anhang.pdf",
+     "uebersicht": "https://www.riehen.ch/das-gruene-riehen/natur-und-umweltschutz/",
+     "hinweis": "§ 1 Abs. 1 | In bezeichneten Gebieten ist das Verlassen befestigter Wege sowie das Laufenlassen von Hunden abseits befestigter Wege verboten."
+    },
+    {
+     "titel": "Hundeplan Landschaftspark Wiese, Ausgabe 2025",
+     "art": "merkblatt",
+     "url": "https://www.landschaftsparkwiese.info/fileadmin/landschaftsparkwiese/30-angebote/30-infomaterial/2505_LPW_Hundeplan.pdf",
+     "uebersicht": "https://www.landschaftsparkwiese.info/angebote/infomaterial",
+     "hinweis": "2025 herausgegebener Hundeplan. Enthält Leinenpflicht, Wegegebote sowie Hunde- und Zutrittsverbote in einzelnen Anlagen."
+    },
+    {
+     "titel": "Merkblatt Hundesteuer 2026/27 des Kantons Basel-Stadt",
+     "art": "merkblatt",
+     "url": "https://media.bs.ch/original_file/2f725d1ea97f551a364bf2f58c526a40f0860cd8/merkblatt-hundesteuer-2026-27.pdf",
+     "hinweis": "CHF 150 in Riehen, CHF 160 in Basel laut Lieferung"
+    }
+   ],
+   "seite": true,
+   "stand": "offen",
+   "rang": 2
+  },
+  {
+   "gemeinde": "Gland",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "S5",
+   "dokumente": [
+    {
+     "titel": "Arrêté d'imposition pour l'année 2027",
+     "art": "merkblatt",
+     "url": "https://www.gland.ch/toutes-les-actualites/actualite/detail/arrete-dimposition-pour-lannee-2027",
+     "hinweis": "CHF 100 pro Hund für 2027 laut Lieferung"
+    }
+   ],
+   "seite": true,
+   "stand": "offen",
+   "rang": 2
+  },
+  {
+   "gemeinde": "Montreux",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Nouvelles et nouveaux habitants",
+     "art": "merkblatt",
+     "url": "https://www.montreux.ch/nouvelles-et-nouveaux-habitants",
+     "hinweis": "Keine Steuerangabe | Die Seite nennt die Meldepflicht für Erwerb, Adressänderung und Tod eines Hundes innert zwei Wochen"
+    }
+   ],
+   "seite": true,
+   "stand": "offen",
+   "rang": 2
+  },
+  {
+   "gemeinde": "Zug",
+   "kanton": "ZG",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Stadtratsbeschluss Nr. 20.19 vom 15. Januar 2019 – Leinenpflicht auf öffentlichen Anlagen",
+     "art": "erlass",
+     "url": "https://www.stadtzug.ch/_docn/4889788/Amtliche_Sammlung_der_Ratsbeschl%C3%BCsse_Band_15.pdf",
+     "hinweis": "Ziff. 1–2 | Leinenpflicht auf den städtischen Spielplätzen und den öffentlichen Seeuferanlagen Platzwehri, Vorstadtquai und Alpenquai bis Siehbach."
+    },
+    {
+     "titel": "Hunde – Anmeldung und Hundesteuer",
+     "art": "merkblatt",
+     "url": "https://stadtzug.ch/de/natur/tiere/hunde",
+     "hinweis": "Keine Hundesteuer seit 01.01.2020 | Amtliche Stadtseite nennt Anmeldung über Amicus und die Meldung der Halterdaten an die Stadt. Keine Hundesteuer für 2026 | kein gesonderter Beschluss für 2027 ausgewiesen."
+    }
+   ],
+   "seite": true,
+   "stand": "offen",
+   "rang": 2
+  },
+  {
+   "gemeinde": "Bremgarten",
+   "kanton": "AG",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Polizeireglement mit Anhang Ordnungsbussenliste",
+     "art": "erlass",
+     "url": "https://www.bremgarten.ch/_docn/973172/Polizeireglement_-_2008_mit_Anhang.pdf",
+     "hinweis": "§ 29 Abs. 3–8, § 33, Bussenliste Nr. 51–54 | Der Anhang enthält Bussen für unbeaufsichtigte Hunde, Verstösse gegen Leinenpflicht und nicht korrekt beseitigten Hundekot."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "La Neuveville",
+   "kanton": "BE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Règlement de police administrative",
+     "art": "erlass",
+     "url": "https://www.laneuveville.ch/_docn/627150/Reglement_de_police_administrative_de_la_commune_de_La_Neuveville.pdf",
+     "uebersicht": "https://www.laneuveville.ch/reglements",
+     "hinweis": "Art. 39, 40, 42 | Art. 39: jährliche Hundesteuer, Betrag im Reglement oder Budget | Reglement über Gebühren verweist auf CHF 100 bis CHF 200 | PDF und Rechtsseite geöffnet. Änderung vom 12.09.2012."
+    },
+    {
+     "titel": "Règlement sur les émoluments",
+     "art": "erlass",
+     "url": "https://www.laneuveville.ch/_docn/6695318/R%C3%A8glement_sur_les_%C3%A9moluments.pdf",
+     "uebersicht": "https://www.laneuveville.ch/reglements",
+     "hinweis": "Art. 26 | CHF 100 bis CHF 200 pro Jahr und Hund | Konkreter Betrag wird auf die Gebührenverordnung verwiesen. Gebührenverordnung 2026 verlinkt, konkreter Hundesteuerbetrag nicht bestätigt."
+    },
+    {
+     "titel": "Plaques pour chiens",
+     "art": "merkblatt",
+     "url": "https://www.laneuveville.ch/_rte/dienst/16749",
+     "uebersicht": "https://www.laneuveville.ch/prestations",
+     "hinweis": "CHF 100 pro Jahr | Anmeldung bei der Einwohnerkontrolle beziehungsweise zuständigen Gemeindestelle ab dem Alter von drei Monaten. Seite im Browser geöffnet."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Tramelan",
+   "kanton": "BE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Règlement de police administrative",
+     "art": "erlass",
+     "url": "https://www.tramelan.ch/images/pdf/962/836/2021regpoladmin.pdf",
+     "uebersicht": "https://www.tramelan.ch/index.php/fr/8-services/49-r%C3%A9vision-de-l-aménagement-local-2.html",
+     "hinweis": "Art. 38, 39, 45 | Art. 38: jährliche Hundesteuer, Betrag im Jahresbudget innerhalb der gesetzlichen Grenzen | PDF geöffnet. Einstiegsseite Droit communal war wegen 403 nicht zugänglich. Keine neuere Fassung gefunden."
+    },
+    {
+     "titel": "Règlement concernant les émoluments",
+     "art": "erlass",
+     "url": "https://tramelan.ch/images/pdf/962/325/2021regemol.pdf",
+     "uebersicht": "https://www.tramelan.ch/index.php/fr/8-services/49-r%C3%A9vision-de-l-aménagement-local-2.html",
+     "hinweis": "Art. 27 | CHF 50 bis CHF 150 pro Jahr und Hund, konkrete Höhe durch Verordnung des Gemeinderats | Revision beziehungsweise Inkrafttreten am 01.04.2013. Konkreter Betrag für 2026 oder 2027 nicht gefunden."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Tafers",
+   "kanton": "FR",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Reglement über die Hundehaltung und die Hundesteuer",
+     "art": "erlass",
+     "url": "https://www.tafers.ch/_docn/4259137/20220310_Reglement_uber_die_Hundehaltung_und_-steuer_finale..pdf",
+     "uebersicht": "https://www.tafers.ch/reglemente",
+     "hinweis": "Erlass 10.10.2022, in Kraft 01.01.2023. Art. 7 Leine, Art. 8 Wald, Art. 12 Steuer CHF 30, Art. 14 und 15 Bussen"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Cortaillod",
+   "kanton": "NE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Règlement de police",
+     "art": "erlass",
+     "url": "https://www.cortaillod.ch/fileadmin/SICO/Cortaillod/Documents/Politique/Reglements_et_arretes/Regl_Police2017_20200624_jmp.pdf",
+     "uebersicht": "https://www.cortaillod.ch/politique/reglements-et-arretes",
+     "hinweis": "Art. 10.4 bis 10.10, Art. 11.1 bis 11.2 | Jährliche Steuer, Betrag im anwendbaren Tarif nicht im Reglement | Leinen- beziehungsweise Kontrollpflicht, Verbote an Strand, Sport- und Spielplätzen sowie im Hafen. Bussgeld bis CHF 10’000."
+    },
+    {
+     "titel": "Annonce et taxe des chiens",
+     "art": "merkblatt",
+     "url": "https://www.cortaillod.ch/vie-quotidienne/animaux-nature-et-foret/chiens",
+     "hinweis": "CHF 120 pro Hund und Jahr | Anmeldung bei der Gemeindeverwaltung, AMICUS durch Tierarzt, Angaben zu Tod und Halterwechsel. Hundeverbot an Strand und Sport-/Spielplätzen."
+    },
+    {
+     "titel": "Arrêté concernant les modalités d’accès des chiens sur le Sentier du Lac",
+     "art": "erlass",
+     "url": "https://www.cortaillod.ch/fileadmin/SICO/Cortaillod/Documents/Vie_quotidienne/Animaux_et_nature/Arrete_SentierDuLacChiensEnLaisse_20250702_eg.pdf",
+     "uebersicht": "https://www.cortaillod.ch/vie-quotidienne/animaux-et-nature/chiens",
+     "hinweis": "Art. 1 bis 6 | Keine Hundesteuer | Leinenpflicht auf dem bezeichneten Abschnitt des Sentier du Lac. Plan aktualisiert am 08.07.2025."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Giswil",
+   "kanton": "OW",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Info Giswil 2/2019 – Abstimmungsresultat zum Nachtrag des Hundereglements",
+     "art": "merkblatt",
+     "url": "https://www.giswil.ch/_docn/2204000/Info_Giswil_2_2019.pdf",
+     "hinweis": "Amtliche Gemeindepublikation bestätigt die Annahme des Nachtrags und das Inkrafttreten per 01.01.2020. Dies ist nicht der vollständige Erlass und ersetzt keine aktuelle konsolidierte Fassung."
+    },
+    {
+     "titel": "Reglement über das Halten von Hunden und die Hundesteuer",
+     "art": "erlass",
+     "url": "https://www.giswil.ch/_docn/5043964/808_Reglement_%C3%BCber_das_Halten_von_Hunden_und_die_Hundesteuer.pdf",
+     "uebersicht": "https://www.giswil.ch/reglemente/484510",
+     "hinweis": "Art. 3 Betretverbote, Art. 4 Leinenpflicht, Art. 7 Kot, Art. 8 bis 15 Hundesteuer, Art. 18 Strafen. Letzte Änderung 18.12.2023, in Kraft 01.04.2024"
+    },
+    {
+     "titel": "Hundewesen (Dienstleistung)",
+     "art": "merkblatt",
+     "url": "https://giswil.ch/dienstleistungen/14888",
+     "hinweis": "CHF 90 laut Lieferung"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Thayngen",
+   "kanton": "SH",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Polizeiverordnung der Gemeinde Thayngen",
+     "art": "erlass",
+     "url": "https://thayngen.ch/CMS/get/file/c3f8ed10-2fec-4c39-a330-39d0fd9ccf19",
+     "uebersicht": "https://thayngen.ch/CMS/Webseite/Home/Gemeinde-Thayngen/Recht-und-Gesetz-3210817-DE.html",
+     "hinweis": "Art. 17 | Art. 17 regelt Tierhaltung. Hundekot auf fremdem Grund ist zu beseitigen. Hunde dürfen nicht unbeaufsichtigt laufen gelassen werden. Art. 36 enthält eine allgemeine Strafbestimmung bis CHF 1000."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Derendingen",
+   "kanton": "SO",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Polizeiverordnung",
+     "art": "erlass",
+     "url": "https://derendingen.ch/wp-content/uploads/2024/10/Polizeiverordnung.pdf",
+     "uebersicht": "https://derendingen.ch/verwaltung/downloads/",
+     "hinweis": "§ 13, § 27 | § 13 Haustierhaltung regelt unbeaufsichtigtes Laufenlassen, Leinenpflicht und Sauberkeit. § 27 enthält Strafbestimmungen."
+    },
+    {
+     "titel": "Hundesteuer",
+     "art": "merkblatt",
+     "url": "https://derendingen.ch/dienstleistung/hundesteuer/",
+     "hinweis": "CHF 120 Gemeindeanteil plus CHF 35 kantonaler Anteil, total CHF 155 | Hundehaltung, Anmeldung innert 14 Tagen und Meldepflicht bei Weitergabe oder Tod."
+    },
+    {
+     "titel": "Gebührentarif der Einwohnergemeinde Derendingen, Anhang 1",
+     "art": "erlass",
+     "url": "https://derendingen.ch/wp-content/uploads/2026/02/Gebuehrentarif-Anhang.pdf",
+     "uebersicht": "https://derendingen.ch/verwaltung/downloads/",
+     "hinweis": "CHF 120 Hundehaltungsgebühr 2026 | Der Gemeinderat legte die Änderung am 10.06.2026 rückwirkend auf den 01.01.2026 fest. Der Tarif nennt einen Gebührenrahmen von CHF 120 bis CHF 160."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Dornach",
+   "kanton": "SO",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Polizeiverordnung",
+     "art": "erlass",
+     "url": "https://www.dornach.ch/_doc/4548962",
+     "uebersicht": "https://www.dornach.ch/gesetzessammlung/sammlung/1200397",
+     "hinweis": "§ 13, § 27 | Abschnitt Haustierhaltung regelt unbeaufsichtigte Hunde, Leinenpflicht an bestimmten Orten und Sauberkeit. Strafbestimmungen in § 27."
+    },
+    {
+     "titel": "Haustiere / Hunde",
+     "art": "merkblatt",
+     "url": "https://www.dornach.ch/lebenslagen/17273",
+     "hinweis": "CHF 130 Gemeindeanteil plus CHF 35 kantonaler Anteil, total CHF 165 ab 01.01.2026 | Anmeldung, Amicus und Hundesteuer. Die Seite nennt die neue Jahresgebühr ab 2026."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Gerlafingen",
+   "kanton": "SO",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Polizeireglement der Einwohnergemeinde Gerlafingen",
+     "art": "erlass",
+     "url": "https://www.gerlafingen.ch/_docn/380787/Polizeireglement.pdf",
+     "uebersicht": "https://www.gerlafingen.ch/reglemente",
+     "hinweis": "§ 26 Abs. 2 | Regelt unbeaufsichtigtes Laufenlassen, Leinenpflicht auf verkehrsreichen Strassen und Plätzen sowie die Beseitigung von Hundekot."
+    },
+    {
+     "titel": "Hunde",
+     "art": "merkblatt",
+     "url": "https://www.gerlafingen.ch/dienstleistungen/19312",
+     "hinweis": "CHF 140 pro Hund und Jahr | Registrierung, Mutationen und Hundesteuer. Die Seite nennt die Fälligkeit für Hunde über drei Monate am Stichtag 1. April."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Caslano",
+   "kanton": "TI",
+   "sprache": "it",
+   "paket": "M3",
+   "dokumente": [
+    {
+     "titel": "Ordinanza municipale sui cani",
+     "art": "erlass",
+     "url": "https://www.caslano.ch/Ordinanza-municipale-sui-cani-del-19-maggio-2014-aggiornata-l-11-novembre-2024-e-il-31-agosto-2026-f3c0a400?i=1",
+     "uebersicht": "https://www.caslano.ch/Legislazione-vigente-e2942f00",
+     "hinweis": "Art. 1–20 | CHF 125 jährlich, Fassung 2026 | Aktuelle Fassung nach Publikation 04.09.–03.10.2026 wirksam, kein ausdrückliches Tagesdatum. Steuerjahr 2026 und Rückwirkung nicht ausdrücklich festgelegt"
+    },
+    {
+     "titel": "Regolamento del Cimitero di Caslano",
+     "art": "erlass",
+     "url": "https://www.caslano.ch/Regolamento-del-Cimitero-di-Caslano-del-22-marzo-2012-87215a00?i=1",
+     "uebersicht": "https://www.caslano.ch/Legislazione-vigente-e2942f00",
+     "hinweis": "Art. 24, 25 | Änderung vom 20.03.2013 am 18.09.2013 genehmigt"
+    },
+    {
+     "titel": "Ordinanza municipale per regolamentare l'utilizzo di Piazza Lago",
+     "art": "erlass",
+     "url": "https://www.caslano.ch/Ordinanza-per-regolamentare-l-utilizzo-di-Piazza-Lago-276ac300?i=1",
+     "uebersicht": "https://www.caslano.ch/Legislazione-vigente-e2942f00",
+     "hinweis": "Ziff. 4, 5, 9 | Ziff. 11 nennt sofortiges Inkrafttreten ohne ausdrückliches Tagesdatum"
+    },
+    {
+     "titel": "Ordinanza per regolamentare l'utilizzo del sentiero giro monte Sassalto",
+     "art": "erlass",
+     "url": "https://www.caslano.ch/Ordinanza-per-regolamentare-l-utilizzo-del-sentiero-giro-monte-Sassalto-1480ca00?i=1",
+     "uebersicht": "https://www.caslano.ch/Legislazione-vigente-e2942f00",
+     "hinweis": "Ziff. 4, 5, 6"
+    },
+    {
+     "titel": "Ordinanza municipale per l'uso degli orti comunali",
+     "art": "erlass",
+     "url": "https://www.caslano.ch/Ordinanza-municipale-per-l-uso-degli-orti-comunali-del-3-febbraio-2025-e385c000?i=1",
+     "uebersicht": "https://www.caslano.ch/Legislazione-vigente-e2942f00",
+     "hinweis": "Art. 6 lit. b | Inkrafttreten nach Publikation 05.02.–06.03.2025, kein ausdrückliches Tagesdatum"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Gordola",
+   "kanton": "TI",
+   "sprache": "it",
+   "paket": "M3",
+   "dokumente": [
+    {
+     "titel": "Ordinanza municipale concernente la custodia dei cani",
+     "art": "erlass",
+     "url": "https://www.gordola.ch/Ordinanza-municipale-concernente-la-custodia-dei-cani-af19e700?i=1",
+     "uebersicht": "https://www.gordola.ch/Ordinanze-21429b00",
+     "hinweis": "Art. 1–14, 16–17 | Inkrafttreten nach Publikation. Art. 17 nennt 15 Tage, zugleich aber 14.12.2012–13.01.2013"
+    },
+    {
+     "titel": "Ordinanza municipale concernente l'ammontare della tassa sui cani",
+     "art": "erlass",
+     "url": "https://www.gordola.ch/Ordinanza-municipale-concernente-l-ammontare-della-tassa-sui-cani-9ce6f500?i=1",
+     "uebersicht": "https://www.gordola.ch/Ordinanze-21429b00",
+     "hinweis": "Art. 1–5 | CHF 100 jährlich ab 2026 | Rückwirkendes Inkrafttreten. Unterzeichnung 10.02.2026, Publikation 11.02.–12.03.2026. Kein gesonderter Beschluss 2027 genannt"
+    },
+    {
+     "titel": "Regolamento del cimitero comunale",
+     "art": "erlass",
+     "url": "https://www.gordola.ch/Regolamento-Cimitero-comunale-aa30cc00?i=1",
+     "uebersicht": "https://www.gordola.ch/Regolamenti-79e87200",
+     "hinweis": "Art. 27 lit. a, 34 | Erlassdatum im Dokument als Sitzung vom 12./13.03.2012 angegeben"
+    },
+    {
+     "titel": "Cani – Polizia del Piano",
+     "art": "merkblatt",
+     "url": "https://poliziadelpiano.ch/Cani-87ffca00",
+     "hinweis": "Regionalpolizeiseite. Unmittelbar verlinkende amtliche Seite nicht verifiziert. Keine Angaben zu Anmeldefrist und Unterlagen"
+    },
+    {
+     "titel": "5 Regole di buona educazione per proprietari o detentori di cani",
+     "art": "merkblatt",
+     "url": "https://poliziadelpiano.ch/Volantino-Cani-a3131400",
+     "uebersicht": "https://poliziadelpiano.ch/Cani-87ffca00",
+     "hinweis": "Browser-Link startet einen erfolgreichen PDF-Download. Zweisprachig italienisch und deutsch, im Dokument undatiert. Jahreszahl 2026 nur im Dateinamen"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Losone",
+   "kanton": "TI",
+   "sprache": "it",
+   "paket": "M3",
+   "dokumente": [
+    {
+     "titel": "Ordinanza per i possessori di cani",
+     "art": "erlass",
+     "url": "https://www.losone.ch/14-Ordinanza-per-i-possessori-di-cani-7c0d0b00?i=1",
+     "uebersicht": "https://www.losone.ch/Legislazione-comunale-b98c0b00?param_sla=0&ris_n=76&ric_caller=0&fric=5188&ris_pg=2&param_cat0=0&param_cat1=0&param_textsearch=&param_data=0000-00-00&param_data1=0000-00-00&param_data2=0000-00-00&param_parint=0&catinv=",
+     "hinweis": "Art. 1–17 | Art. 14bis am 12.05.2026 aufgehoben. Inkrafttreten mit Rechtskraft nach Publikation 29.11.–13.12.2012, kein ausdrückliches Tagesdatum"
+    },
+    {
+     "titel": "Ordinanza concernente la tassa sui cani",
+     "art": "erlass",
+     "url": "https://www.losone.ch/141-Ordinanza-concernente-la-tassa-sui-cani-35aeee00?i=1&vis=1",
+     "uebersicht": "https://www.losone.ch/Legislazione-comunale-b98c0b00?vis=1",
+     "hinweis": "Art. 1–5 | CHF 100 jährlich ab 01.07.2026 | Kein gesondertes Steuerjahr 2027 genannt"
+    },
+    {
+     "titel": "Cani",
+     "art": "merkblatt",
+     "url": "https://www.losone.ch/Cani-aa549600?vis=1",
+     "hinweis": "Unmittelbar verlinkende amtliche Seite nicht verifiziert. Verlinkter Hundeordinanz-Aufruf auf dieser Seite ist defekt"
+    },
+    {
+     "titel": "Regolamento comunale sui cimiteri di Losone e Arcegno",
+     "art": "erlass",
+     "url": "https://www.losone.ch/76-Regolamento-comunale-sui-cimiteri-di-Losone-e-Arcegno-068e1000",
+     "uebersicht": "https://www.losone.ch/Legislazione-comunale-b98c0b00?param_sla=0&ris_n=76&ric_caller=0&fric=5188&ris_pg=2&param_cat0=0&param_cat1=0&param_textsearch=&param_data=0000-00-00&param_data1=0000-00-00&param_data2=0000-00-00&param_parint=0&catinv=",
+     "hinweis": "Art. 27, 33 | Browser-Aufruf startet einen erfolgreichen PDF-Download"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Muralto",
+   "kanton": "TI",
+   "sprache": "it",
+   "paket": "M3",
+   "dokumente": [
+    {
+     "titel": "Ordinanza municipale sulla custodia dei cani",
+     "art": "erlass",
+     "url": "https://www.muralto.ch/Ordinanza-Municipale-sulla-custodia-dei-cani-11cffb00?i=1&vis=1",
+     "uebersicht": "https://www.muralto.ch/Legislazione-vigente/IT-e2942f00?vis=1",
+     "hinweis": "Ziff. 1–15, 17–20 | CHF 75 jährlich ab 2026 | Rückwirkendes Inkrafttreten laut Ziff. 20. Publikation 30 Tage ab 26.01.2026. Listendatum 01.09.2026 ist kein im Erlass belegtes Änderungsdatum"
+    },
+    {
+     "titel": "Regolamento comunale del cimitero di Muralto",
+     "art": "erlass",
+     "url": "https://www.muralto.ch/Regolamento-comunale-del-cimitero-di-Muralto-a2059600?i=1&vis=1",
+     "uebersicht": "https://www.muralto.ch/Legislazione-vigente/IT-e2942f00?vis=1",
+     "hinweis": "Art. 27, 31 | Inkrafttreten mit Genehmigung laut Art. 33. CC-Beschluss 28.04.2025 und SEL-Genehmigung 28.10.2025 im Dokument bestätigt"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Paradiso",
+   "kanton": "TI",
+   "sprache": "it",
+   "paket": "M3",
+   "dokumente": [
+    {
+     "titel": "Ordinanza municipale sulla custodia dei cani",
+     "art": "erlass",
+     "url": "https://paradiso.ch/pdf/legislazione/Ordinanze%20Municipali/Ordinanza%20sulla%20custodia%20dei%20cani.pdf",
+     "uebersicht": "https://paradiso.ch/pdf/?dir=/legislazione/Ordinanze%20Municipali",
+     "hinweis": "Art. 1–21 | CHF 100 jährlich, Fassung 2026 | Inkrafttreten nach Publikation 27.02.–28.03.2026, kein ausdrückliches Tagesdatum. Ersetzt Ordinanz vom 29.05.2012. Kein gesonderter Beschluss 2027 genannt"
+    },
+    {
+     "titel": "Ordinanza municipale sull'uso dell'area Dog Park Barzaghi",
+     "art": "erlass",
+     "url": "https://paradiso.ch/pdf/legislazione/Ordinanze%20Municipali/Ordinanza%20area%20Dog%20Park%202018.pdf",
+     "uebersicht": "https://paradiso.ch/pdf/?dir=/legislazione/Ordinanze%20Municipali",
+     "hinweis": "Art. 1–10 | Inkrafttreten nach Publikation 31.08.–29.09.2015, Änderung publiziert 11.12.2017–25.01.2018. Kein ausdrückliches Tagesdatum. Aktuelle Hundeordinanz verweist weiterhin auf diesen Erlass"
+    },
+    {
+     "titel": "Formulari PARADISO – Abschnitt Cani",
+     "art": "merkblatt",
+     "url": "https://poliziaceresiosud.ch/formulari/",
+     "uebersicht": "https://poliziaceresiosud.ch/multe/",
+     "hinweis": "Abschnitt Cani im Browser aufgeklappt. Antrag für beschränkte Hunderassen verlinkt, keine allgemeine Anmeldefrist oder vollständige Unterlagenliste im sichtbaren aktuellen Inhalt"
+    },
+    {
+     "titel": "Regolamento del cimitero",
+     "art": "erlass",
+     "url": "https://paradiso.ch/pdf/legislazione/Regolamenti%20Comunali/Regolamento%20consorzio%20cimitero.pdf",
+     "uebersicht": "https://paradiso.ch/pdf/?dir=/legislazione/Regolamenti%20Comunali",
+     "hinweis": "Art. 37, 44 | Art. 47 nennt 01.06.2007 unter Genehmigungsvorbehalt. SEL-Genehmigung erst 21.08.2007. Inkrafttretensangabe deshalb widersprüchlich"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Bex",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Annonce des chiens",
+     "art": "merkblatt",
+     "url": "https://www.bex.ch/N7585/annonce-des-chiens.html",
+     "hinweis": "CHF 200 pro Hund und Jahr insgesamt | Anmeldung beim contrôle des habitants mit Formular und Impfpass innert 15 Tagen"
+    },
+    {
+     "titel": "Règlement de police",
+     "art": "erlass",
+     "url": "https://www.bex.ch/N13863/preavis-201906-annexe-rp-mise-en-page.html",
+     "uebersicht": "https://www.bex.ch/N19244/proprietaires-et-detenteurs-de-chiens-et-autres-animaux.html",
+     "hinweis": "Art. 28 bis 34 | Keine Steuerangabe | Regeln zu Leinenpflicht, Friedhöfen, Schularealen, Spielplätzen und möglichen Bussen"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Echallens",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Impôts sur les chiens",
+     "art": "merkblatt",
+     "url": "https://www.echallens.ch/ma-commune/administration-communale/bourse-communale/impots-sur-les-chiens.html",
+     "hinweis": "Keine Betragsangabe | Seite nennt unter anderem Anmeldung ab drei Monaten, Leinenpflicht und Verbote in bestimmten Anlagen"
+    },
+    {
+     "titel": "Inscription d’un chien",
+     "art": "merkblatt",
+     "url": "https://www.echallens.ch/inscription-d-un-chien.html",
+     "hinweis": "Keine Steuerangabe | Amtliches Online-Anmeldeformular"
+    },
+    {
+     "titel": "Règlements communaux",
+     "art": "merkblatt",
+     "url": "https://www.echallens.ch/ma-commune/politique/reglements-communaux.html",
+     "hinweis": "Keine Steuerangabe | Übersicht verlinkt das Règlement général de Police und das Règlement sur le cimetière"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Leuk",
+   "kanton": "VS",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Hundekontrolle der Regionalpolizei Leuk-Leukerbad",
+     "art": "merkblatt",
+     "url": "https://regionalpolizei-leuk-leukerbad.ch/hundekontrolle",
+     "hinweis": "Leinenpflicht innerorts, Ordnungsbusse CHF 200, Anmeldung innert 10 Tagen, CHF 175 laut Lieferung"
+    },
+    {
+     "titel": "Reglemente der Gemeinde (Polizeireglement 2020)",
+     "art": "erlass",
+     "url": "https://leuk.ch/de/reglemente",
+     "hinweis": "Seite mit Liste, Muster für den Link: Polizeireglement"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Menzingen",
+   "kanton": "ZG",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Reglement über das Halten von Hunden und die Erhebung der Hundesteuer",
+     "art": "erlass",
+     "url": "https://www.zg.ch/behoerden/gemeinden/menzingen/de/verwaltung/formulare/hundereglement/hundereglement/%40%40download/file/Hundereglement.pdf",
+     "uebersicht": "https://www.zg.ch/behoerden/gemeinden/menzingen/de/verwaltung/verwaltung/aemter-und-stellen/einwohnerkontrolle/hundesteuer",
+     "hinweis": "Art. 1–9 | Beschluss der Einwohnergemeindeversammlung vom 10.06.2024. In der geprüften Gemeindesammlung keine spätere Änderung gefunden."
+    },
+    {
+     "titel": "Hundesteuer – Anmeldung und Gebühren",
+     "art": "merkblatt",
+     "url": "https://www.zg.ch/behoerden/gemeinden/menzingen/de/verwaltung/verwaltung/aemter-und-stellen/einwohnerkontrolle/hundesteuer",
+     "hinweis": "CHF 120 pro Hund und Jahr | CHF 60 für landwirtschaftliche Hunde | Für weitere Hunde nennt die Seite ebenfalls CHF 120. Die Seite nennt keinen ausdrücklich auf 2026 oder 2027 bezogenen Tarifbeschluss."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "La Tour-de-Peilz",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Arrêté d'imposition pour 2025 à 2026",
+     "art": "erlass",
+     "url": "https://www.la-tour-de-peilz.ch/doc_uploads/images/Administration/pilier-public/administration/2025/Arrete-imposition-2025-2026.pdf",
+     "hinweis": "Art. 1 Ziff. 9, Impôt sur les chiens | CHF 100 pro Hund | Direkt im Browser geöffnet und gelesen"
+    }
+   ],
+   "seite": true,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Prilly",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Inscription d'un chien",
+     "art": "merkblatt",
+     "url": "https://www.prilly.ch/demarches-en-ligne/inscriptions/inscription-dun-chien",
+     "hinweis": "Keine Steuerangabe | Administration communale, Route de Cossonay 40, 1008 Prilly"
+    }
+   ],
+   "seite": true,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Naters",
+   "kanton": "VS",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Polizeireglement vom 17. September 2014",
+     "art": "erlass",
+     "url": "https://www.naters.ch/wp-content/uploads/2025/07/polizeireglement-17.09.pdf",
+     "uebersicht": "https://www.naters.ch/administratives-amtliches/infosdownload/",
+     "hinweis": "Art. 7 | Art. 13 lit. d wurde 2022 geändert. Die Änderung betrifft nicht den Hundeartikel Art. 7."
+    }
+   ],
+   "seite": true,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Visp",
+   "kanton": "VS",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Pflichtenheft Hundehalter der Regionalpolizei Visp",
+     "art": "merkblatt",
+     "url": "https://www.visp.ch/?action=get_file&id=100&resource_link_id=33e",
+     "hinweis": "CHF 195 für einen regulären Hund über sechs Monate | Dokument der Regionalpolizei Visp, datiert Januar 2024. Betrag und Zahlungsangaben beziehen sich auf den damaligen Stand | Gültigkeit als Tarif 2026 oder 2027 nicht bestätigt. Die verlinkende Regionalpolizei-Seite war durch eine CAPTCHA-Sperre nicht zugänglich."
+    }
+   ],
+   "seite": true,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Plateau de Diesse",
+   "kanton": "BE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Règlement de police communale",
+     "art": "erlass",
+     "url": "https://www.leplateaudediesse.ch/files/482/R%C3%A8glements/Administration/R%C3%A8glement%20police%20communale.pdf",
+     "uebersicht": "https://www.leplateaudediesse.ch/autorites-administration/reglements",
+     "hinweis": "Art. 45, Art. 83, Art. 84, Art. 90 | Betrag im Reglement nicht genannt | Art. 84: Leinenpflicht in Schulhöfen, Parks und Spielplätzen, keine unbeaufsichtigte Auslaufhaltung ausserhalb privater Grundstücke. PDF geöffnet."
+    },
+    {
+     "titel": "Règlement sur les émoluments",
+     "art": "erlass",
+     "url": "https://www.leplateaudediesse.ch/files/482/R%C3%A8glements/Administration/R%C3%A8glement%20sur%20les%20%C3%A9moluments.pdf",
+     "uebersicht": "https://www.leplateaudediesse.ch/autorites-administration/reglements",
+     "hinweis": "Art. 33, Tarifziffer 6 | CHF 80 pro Hund im Dorf, CHF 50 auf Bauernhöfen und abgelegenen Gebäuden | Änderungen mit Stand 01.01.2021. Kein neuerer Tarif gefunden."
+    },
+    {
+     "titel": "Règlement des cimetières",
+     "art": "erlass",
+     "url": "https://www.leplateaudediesse.ch/files/490/R%C3%A8glements/Constructions/260101-R%C3%A8glement%20cimeti%C3%A8res.pdf",
+     "uebersicht": "https://www.leplateaudediesse.ch/autorites-administration/reglements",
+     "hinweis": "Art. 6 Abs. 2, Art. 40 | Keine Hundesteuer | Hunde und andere Tiere im Friedhof verboten. Stand 01.01.2026, Genehmigungen 2025."
+    },
+    {
+     "titel": "Règlement des pâturages communaux",
+     "art": "erlass",
+     "url": "https://www.leplateaudediesse.ch/files/491/R%C3%A8glements/P%C3%A2turage/R%C3%A8glement%20p%C3%A2turages.pdf",
+     "uebersicht": "https://www.leplateaudediesse.ch/autorites-administration/reglements",
+     "hinweis": "Art. 10 | Keine Hundesteuer | Verweist bei der Nutzung von Weiden auf das kantonale Hunderecht."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Péry-La Heutte",
+   "kanton": "BE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Chiens",
+     "art": "merkblatt",
+     "url": "https://pery-laheutte.ch/chiens/",
+     "hinweis": "Betrag nicht angegeben | Anmeldung bei der Gemeinde, AMICUS-Registrierung. Hunde über drei Monate steuerpflichtig laut Webseite. Keine genaue Frist und keine vollständige Unterlagenliste."
+    },
+    {
+     "titel": "Règlement de Police communale administrative",
+     "art": "erlass",
+     "url": "https://pery-laheutte.ch/wp-content/uploads/2018/02/R%C3%A8gl.-police-communale.pdf",
+     "uebersicht": "https://pery-laheutte.ch/reglements/",
+     "hinweis": "Art. 36, Art. 39, Art. 41 | Reduktionen und Befreiungen für Dienst- und Blindenhunde, Betrag nicht festgelegt | Leinenpflicht im Dorf, Kontrolle ausserhalb des Dorfes, Kotaufnahmepflicht, Massnahmen bei aggressiven Hunden."
+    },
+    {
+     "titel": "Règlement sur les émoluments 01.01.2024",
+     "art": "erlass",
+     "url": "https://pery-laheutte.ch/wp-content/uploads/2024/02/Reglement-sur-les-emoluments-01.01.2024-1.pdf",
+     "uebersicht": "https://pery-laheutte.ch/reglements/",
+     "hinweis": "Art. 28, Art. 50 | CHF 50 bis CHF 100 pro Jahr, konkrete Höhe durch Verordnung | Widerspruch zur Hundeseite: Reglement nennt Hunde über sechs Monate, Hundeseite Hunde über drei Monate."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Reconvilier",
+   "kanton": "BE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Propriétaires de chien",
+     "art": "merkblatt",
+     "url": "https://www.reconvilier.ch/animaux/",
+     "hinweis": "Betrag nicht angegeben | Anmeldung beim Gemeindebüro. Medaille, Mikrochip und ANIS werden erwähnt. Keine formelle Frist und keine vollständige Unterlagenliste angegeben."
+    },
+    {
+     "titel": "Règlement de police locale",
+     "art": "erlass",
+     "url": "https://www.reconvilier.ch/wp-content/uploads/2020/05/reglement_de_police.pdf",
+     "uebersicht": "https://www.reconvilier.ch/reglements/",
+     "hinweis": "Art. 87, 88, 92 | Betrag jährlich durch die Gemeindeversammlung im Budget | Art. 87: Anmeldung im August und bei Erwerb, Hunde über drei Monate am 1. August, Steuer innert 30 Tagen. PDF geöffnet."
+    },
+    {
+     "titel": "Règlement concernant les émoluments 2024",
+     "art": "erlass",
+     "url": "https://www.reconvilier.ch/wp-content/uploads/2024/06/08.0005-Reglement-concernant-les-emoluments-2024-24.01.01-VersDef-sig.pdf",
+     "uebersicht": "https://www.reconvilier.ch/reglements/",
+     "hinweis": "Art. 25 | CHF 30 bis CHF 200 pro Jahr und Hund, konkrete Höhe durch Gemeinderat | Keine Änderung 2025 oder 2026 gefunden."
+    },
+    {
+     "titel": "Ordonnance de l’arrondissement de sépultures de Reconvilier-Chaindon",
+     "art": "erlass",
+     "url": "https://www.reconvilier.ch/wp-content/uploads/2024/01/07.0008.00001-Ordonnance-de-larrondissement-de-sepultures-de-Reconvilier-Chaindon-Tarifs-cimetiere-et-ensevelissements-DEF-01.01.2023.pdf",
+     "uebersicht": "https://www.reconvilier.ch/reglements/",
+     "hinweis": "Art. 2, Art. 31 | Keine Hundesteuer | Hunde im Friedhof nicht erlaubt. Verstösse können bis CHF 2’000 gebüsst werden."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Sauge",
+   "kanton": "BE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Chiens",
+     "art": "merkblatt",
+     "url": "https://sauge-jb.ch/index.php?option=com_content&view=article&id=58&Itemid=188",
+     "hinweis": "CHF 50 pro Hund, erhoben am 1. August | Anmeldung bei der Gemeindeverwaltung ab sechs Monaten. Keine Jahresangabe zur Steuer und keine separate Tarifentscheidung gefunden."
+    },
+    {
+     "titel": "Règlement de police communale",
+     "art": "erlass",
+     "url": "https://www.sauge-jb.ch/images/R%C3%A8glement_de_Police_communale_Sauge.pdf",
+     "uebersicht": "https://sauge-jb.ch/index.php?option=com_content&view=article&id=25&Itemid=128",
+     "hinweis": "Art. 45, Art. 83, Art. 84 | Betrag jährlich durch den Gemeinderat festgelegt, Webseite nennt CHF 50 | Art. 84: Leinenpflicht in Schulhöfen, Parks und Spielplätzen, Kotaufnahmepflicht, keine unbeaufsichtigte Auslaufhaltung."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Tavannes",
+   "kanton": "BE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Règlement de la police administrative",
+     "art": "erlass",
+     "url": "https://tavannes.ch/wp-content/uploads/2024/03/Regl-police.pdf",
+     "uebersicht": "https://tavannes.ch/reglements-communaux/",
+     "hinweis": "Art. 29, Art. 32 | Jährliche Hundesteuer, Betrag im Reglement oder Budget innerhalb der gesetzlichen Grenzen | PDF geöffnet. Reglementsseite weist darauf hin, dass nur angenommene und publizierte Texte rechtlich massgebend sind."
+    },
+    {
+     "titel": "Propriétaire de chiens",
+     "art": "merkblatt",
+     "url": "https://tavannes.ch/guichet-virtuel/proprietaires-de-chiens/",
+     "uebersicht": "https://tavannes.ch/guichet-virtuel/",
+     "hinweis": "1. Hund CHF 50 pro Jahr, 2. Hund CHF 60, 3. Hund CHF 70 und danach entsprechend | Anmeldung mit Identität, Adresse, Name und Rasse, Mikrochipnummer, Geschlecht, Geburtsdatum und Zuzugsdatum. Kein separater Tarif 2027 gefunden."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Aire-la-Ville",
+   "kanton": "GE",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Démarches administratives",
+     "art": "merkblatt",
+     "url": "https://www.aire-la-ville.ch/demarches-administratives/",
+     "hinweis": "Keine kommunale Steuerangabe | Abschnitt «Médailles pour chiens», ohne Frankenbetrag"
+    },
+    {
+     "titel": "Règlement relatif aux espaces publics de la Commune d'Aire-la-Ville",
+     "art": "erlass",
+     "url": "https://www.aire-la-ville.ch/wp-content/uploads/2024/07/Reglement_espaces_publics_20240507.pdf",
+     "hinweis": "Keine Steuerangabe | Adoption durch den Conseil municipal am 07.05.2024, Inkrafttreten am 01.07.2024"
+    },
+    {
+     "titel": "Règlement du cimetière",
+     "art": "erlass",
+     "url": "https://www.aire-la-ville.ch/wp-content/uploads/2022/05/401488260648148_____reglement_du_cimetiere.pdf",
+     "hinweis": "Art. 2 | Keine Steuerangabe | Verbot des Einführens von Hunden und anderen Tieren, ausgenommen Blindenhunde"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Val Terbi",
+   "kanton": "JU",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Règlement concernant la taxe et la garde des chiens",
+     "art": "erlass",
+     "url": "https://www.val-terbi.ch/Htdocs/Files/v/10223.pdf/Reglement-sur-la-taxe-et-la-garde-des-chiens_2018_version-internet_06.05.2024.pdf?download=1",
+     "uebersicht": "https://www.val-terbi.ch/fr/Administration/Reglements-communaux/Reglements-communaux.html",
+     "hinweis": "Art. 1 bis 8, Art. 13 bis 17, Art. 23, Art. 25 bis 26 | Betrag jährlich mit dem Budget festgelegt | Verbietet freies Herumlaufen sowie Hunde in Kinderspielbereichen, Planschbecken, Friedhöfen und Schulanlagen. Amende CHF 50 bis CHF 1’000."
+    },
+    {
+     "titel": "Registre des chiens",
+     "art": "merkblatt",
+     "url": "https://www.val-terbi.ch/fr/Administration/Secretariat-communal/Registre-des-chiens/Registre-des-chiens.html",
+     "hinweis": "Betrag nicht angegeben | Anmeldung und Änderungen bei der Gemeinde, AMICUS-Registrierung, Formulare vorhanden. Kontaktperson und Telefonnummer angegeben."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Cornaux",
+   "kanton": "NE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Règlement de police",
+     "art": "erlass",
+     "url": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/20210706_-_Reglement_de_police_.pdf",
+     "uebersicht": "https://www.cornaux.ch/politique/recueil-systematique/reglements-et-arretes",
+     "hinweis": "Kapitel 8, Art. 8.1 bis 8.14, Art. 10.3, Art. 11.1 bis 11.2 | Betrag innerhalb der gesetzlichen Grenzen | Jährliche Erklärung vom 1. bis 31. Januar. Kapitel 6.5 verbietet Tiere im Friedhof. Bussgeld bis CHF 10’000."
+    },
+    {
+     "titel": "Règlement concernant la perception de taxes, émoluments, amendes et locations",
+     "art": "erlass",
+     "url": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/Reglement_RTEAL.pdf",
+     "uebersicht": "https://www.cornaux.ch/politique/recueil-systematique/reglements-et-arretes",
+     "hinweis": "Art. 2.17 bis 2.18 | Hundesteuer innerhalb der kantonalen Grenzen, Betrag durch ATEAL | Reglement verweist für die jährliche Steuer auf den Ausführungstarif."
+    },
+    {
+     "titel": "Arrêté d’exécution ATEAL",
+     "art": "erlass",
+     "url": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/Arrete_execution_ATEAL_-_01.07.2024.pdf",
+     "uebersicht": "https://www.cornaux.ch/politique/recueil-systematique/reglements-et-arretes",
+     "hinweis": "Ziffer 7.1 bis 7.3 | CHF 120 pro Hund, CHF 20 Rückgabegebühr nach Fund bzw. Einweisung | Letzter ausdrücklich veröffentlichter Tarif. Kein neuerer Tarif für 2025 oder 2026 gefunden."
+    },
+    {
+     "titel": "Règlement du cimetière de Cornaux",
+     "art": "erlass",
+     "url": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/Reglement_cimetiere__RCIM__15.03.2021.pdf",
+     "uebersicht": "https://www.cornaux.ch/politique/recueil-systematique/reglements-et-arretes",
+     "hinweis": "Art. 1.5 | Keine Hundesteuer | Tiere und damit auch Hunde im Friedhof verboten."
+    },
+    {
+     "titel": "Annonce et taxe des chiens",
+     "art": "merkblatt",
+     "url": "https://www.cornaux.ch/vie-quotidienne/animaux-et-nature/annonce-et-taxe-des-chiens",
+     "hinweis": "Betrag nicht angegeben | Seite verweist nur allgemein auf die Informationen des Kantons. Keine lokale Frist oder Unterlagenliste."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Cressier",
+   "kanton": "NE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Extrait du règlement de police concernant les chiens",
+     "art": "erlass",
+     "url": "https://www.cressier-ne.ch/fileadmin/SICO/Cressier/Documents/Politique/Reglements_et_arretes/Securite_publique/Police_des_chiens/ExtraitReglementPolChien2008.pdf",
+     "uebersicht": "https://www.cressier-ne.ch/politique/recueil-systematique/securite-publique",
+     "hinweis": "Kapitel 8, Art. 8.1 bis 8.15 | Reglementarische Obergrenze CHF 150, konkrete Steuer im Erlass von 2021 CHF 100 | Jährliche Erklärung vom 1. bis 31. Januar, Leinenpflicht bei Bedarf, Waldleinenpflicht vom 15. April bis 30. Juni, Kot- und Lärmvorschriften."
+    },
+    {
+     "titel": "Arrêté relatif à la perception de la taxe des chiens",
+     "art": "erlass",
+     "url": "https://www.cressier-ne.ch/fileadmin/SICO/Cressier/Documents/vie_quotidienne/taxechiens2021.pdf",
+     "uebersicht": "https://www.cressier-ne.ch/politique/recueil-systematique/securite-publique",
+     "hinweis": "Art. 1 bis 2 | CHF 100 pro Hund und Jahr | Ersetzt die früheren Bestimmungen. Kein separater Beschluss für 2026 oder 2027 gefunden."
+    },
+    {
+     "titel": "Annonce et taxe des chiens",
+     "art": "merkblatt",
+     "url": "https://www.cressier-ne.ch/vie-quotidienne/animaux-et-nature/annonce-et-taxe-des-chiens",
+     "hinweis": "CHF 100 pro Hund und Jahr | Anmeldung bei der Gemeinde, AMICUS durch Tierarzt, Angaben zu Halterwechsel und Tod. Seit Januar 2026 wird die ePetCard erwähnt."
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Blenio",
+   "kanton": "TI",
+   "sprache": "it",
+   "paket": "M3",
+   "dokumente": [
+    {
+     "titel": "Ordinanza municipale concernente la tenuta e la tassazione dei cani",
+     "art": "erlass",
+     "url": "https://www.comuneblenio.ch/Tenuta-e-tassazione-dei-cani-91f6b800?i=1",
+     "uebersicht": "https://www.comuneblenio.ch/Regolamenti-e-ordinanze-d4101100",
+     "hinweis": "Art. 1–12 | CHF 115 jährlich ab 2026 | Wirksam nach Ablauf der 30-tägigen Publikation ab 17.04.2026 mit Rückwirkung auf 01.01.2026. Kein gesonderter Beschluss 2027 genannt"
+    },
+    {
+     "titel": "Regolamento del Comune di Blenio",
+     "art": "erlass",
+     "url": "https://www.comuneblenio.ch/Regolamento-del-Comune-di-Blenio-5be5a700?i=1",
+     "uebersicht": "https://www.comuneblenio.ch/Regolamenti-e-ordinanze-d4101100",
+     "hinweis": "Art. 54, 64 | Letzte Änderung vom 10.07.2023 durch SEL am 23.10.2023 genehmigt"
+    },
+    {
+     "titel": "Regolamento Piscina Pubblica Centro POLI",
+     "art": "erlass",
+     "url": "https://www.centropoliblenio.ch/Centro-POLI-Regolamento-piscina-cd70f300",
+     "uebersicht": "https://www.centropoliblenio.ch/Piscina-laghetto-e1d4ff00",
+     "hinweis": "Ziff. 3.2, 3.4 Nr. 3, 4.11, 4.12 | Kommunale Anlage. Browser-Link startet einen erfolgreichen PDF-Download. Keine ausdrücklichen Erlass- oder Inkrafttretensdaten, Dateiname 20250411 kein Datumsbeleg"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Belmont-sur-Yverdon",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Règles de vie avec son chien",
+     "art": "merkblatt",
+     "url": "https://www.belmont-sur-yverdon.ch/formalit%C3%A9s/chiens/r%C3%A8gles-de-vie",
+     "hinweis": "Keine Steuerangabe | Regeln zu Halsband, Kotaufnahme, Friedhofs- und Spielplatzverbot sowie Leinenpflicht"
+    },
+    {
+     "titel": "Règlement de police",
+     "art": "erlass",
+     "url": "https://www.belmont-sur-yverdon.ch/_files/ugd/7622f6_f858a3e969584987964105a3fe788b92.pdf",
+     "uebersicht": "https://www.belmont-sur-yverdon.ch/formalit%C3%A9s/chiens/r%C3%A8gles-de-vie",
+     "hinweis": "Keine Steuerangabe | Aktuell auf der Gemeindeseite verlinkte Fassung"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Buchillon",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Gestion des chiens",
+     "art": "merkblatt",
+     "url": "https://buchillon.ch/gestion-des-chiens",
+     "hinweis": "CHF 100 kantonaler Anteil plus CHF 100 kommunaler Anteil | Meldung von Erwerb, Übertragung, Adressänderung und Tod innert 14 Tagen"
+    },
+    {
+     "titel": "Règlement de police",
+     "art": "erlass",
+     "url": "https://buchillon.ch/uploads/593d176f50c236d3270c395022d17508/documents/rgl_police_1638258015.pdf",
+     "uebersicht": "https://buchillon.ch/reglements-communaux",
+     "hinweis": "Keine Steuerangabe | PDF geöffnet, konkrete Hundeartikel konnten wegen fehlender Textextraktion nicht vollständig ausgelesen werden"
+    },
+    {
+     "titel": "Règlement communal concernant la perception de l’impôt communal sur les chiens",
+     "art": "erlass",
+     "url": "https://buchillon.ch/uploads/593d176f50c236d3270c395022d17508/documents/rgl_impot-chiens_1638258058.pdf",
+     "uebersicht": "https://buchillon.ch/reglements-communaux",
+     "hinweis": "Art. 1 bis 4 | Betrag wird durch Arrêté d’imposition festgelegt | Annahme durch die Municipalité am 15.09.2009 und Genehmigung durch den Conseil communal am 29.09.2009"
+    },
+    {
+     "titel": "Arrêté d’imposition pour 2026 à 2026",
+     "art": "erlass",
+     "url": "https://buchillon.ch/uploads/593d176f50c236d3270c395022d17508/documents/8_2025_arre-te-_imposition_2026_annexe_1758207377.pdf",
+     "hinweis": "Art. 9, Impôt sur les chiens | CHF 100 pro Hund | Amtliches PDF geöffnet und gelesen"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Chavannes-des-Bois",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Inscription de chiens",
+     "art": "merkblatt",
+     "url": "https://chavannes-des-bois.ch/inscription-de-chiens",
+     "hinweis": "CHF 80 kommunaler Anteil plus CHF 100 kantonaler Anteil | Anmeldung innert 15 Tagen bei Erwerb oder Zuzug"
+    },
+    {
+     "titel": "Règlement de police communal, annexe 1",
+     "art": "erlass",
+     "url": "https://chavannes-des-bois.ch/uploads/259479d231a141052ca23d35569c56f9/documents/Reglement_police_-_annexe_1_1686205514.pdf",
+     "uebersicht": "https://chavannes-des-bois.ch/inscription-de-chiens",
+     "hinweis": "Keine Steuerangabe | Hundeverbot im Friedhof oder Columbarium mit Ordnungsbusse von CHF 70, Verweis auf Art. 68 des Polizeireglements"
+    },
+    {
+     "titel": "Arrêté d'imposition pour 2026 à 2026",
+     "art": "erlass",
+     "url": "https://chavannes-des-bois.ch/uploads/259479d231a141052ca23d35569c56f9/documents/Arrete_d-imposition_2026_1760101475.pdf",
+     "hinweis": "Position 9, Impôt sur les chiens | CHF 80 pro Hund | Geltung laut Titel für 2026"
+    },
+    {
+     "titel": "Arrêté d'imposition pour 2027 à 2027",
+     "art": "erlass",
+     "url": "https://chavannes-des-bois.ch/uploads/259479d231a141052ca23d35569c56f9/documents/Arrete_d-imposition_2027_1791447060.pdf",
+     "hinweis": "Position 9, Impôt sur les chiens | CHF 80 pro Hund | Geltung laut Titel für 2027"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 4
+  },
+  {
+   "gemeinde": "Gonten",
+   "kanton": "AI",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Hundewesen – Anmeldung und Hundetaxe",
+     "art": "merkblatt",
+     "url": "https://www.gonten.ch/bezirk/dienstleistungen/hundewesen",
+     "hinweis": "CHF 80 pro Hund, CHF 50 für Hofhunde, CHF 160 für einen zweiten Hund im gleichen Haushalt | Die amtliche Bezirksseite nennt diese Beträge, jedoch kein Tarifjahr und keinen gesonderten Beschluss für 2026 oder 2027."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Steuersätze und Meldepflicht",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Oberegg",
+   "kanton": "AI",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Rondom de St. Anton 2/2026 – Hinweis an Hundehalterinnen und Hundehalter",
+     "art": "erlass",
+     "url": "https://www.oberegg.ch/public/upload/assets/4719/Rondom%202-2026%20Web.pdf?fp=1",
+     "hinweis": "2026: CHF 80 pro Hund über drei Monate, CHF 50 für landwirtschaftliche Hofhunde, CHF 160 für einen zweiten Hund im gleichen Haushalt | Publikation des Bezirks. Die Mitteilung erklärt den Tarif für 2026 als unverändert. Ein Tarif für 2027 ist nicht genannt."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Tarif 2026",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Schwende-Rüte",
+   "kanton": "AI",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Hunde – Meldepflicht und Hundesteuer",
+     "art": "merkblatt",
+     "url": "https://schwende-ruete.ch/themen",
+     "hinweis": "Kein Betrag genannt | Der Bezirk bezeichnet sich als zuständig für die Hundesteuer und nennt Meldungen bei Neuerwerb, Umzug, Tod und Abgabe sowie die Aktualisierung der Amicus-Daten. Verweist für die materiellen Regeln auf kantonales Recht, das hier nicht aufgenommen wird."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "kein Betrag, kein Erlass",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Heiden",
+   "kanton": "AR",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Bestattungsreglement mit Gebührentarif",
+     "art": "erlass",
+     "url": "https://www.heiden.ch/_docn/4322456/Bestattungsreglement_mit_Gebuhrentarif.pdf",
+     "uebersicht": "https://www.heiden.ch/reglemente",
+     "hinweis": "Art. 10 Abs. 2 lit. b | Das Mitbringen von Hunden auf den Friedhof ist verboten. Änderung vom 25.09.2018 betrifft den Gebührentarif."
+    },
+    {
+     "titel": "Hundekontrolle",
+     "art": "merkblatt",
+     "url": "https://www.heiden.ch/dienstleistungen/19413",
+     "hinweis": "Die Gemeinde verweist ausdrücklich auf das kantonale Veterinäramt als zuständige Stelle für Hundekontrolle und Registrierung."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Hundeverbot auf dem Friedhof",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Herisau",
+   "kanton": "AR",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Reglement über das Bestattungs- und Friedhofwesen SRV 64",
+     "art": "erlass",
+     "url": "https://www.herisau.ch/_docn/1291151/SRV_64.pdf",
+     "uebersicht": "https://www.herisau.ch/gk-technischedienste/info/66066",
+     "hinweis": "Art. 14 | Das Mitbringen von Hunden auf den Friedhof ist untersagt. Die Revision 2016 änderte andere Artikel, nicht Art. 14."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Hundeverbot auf dem Friedhof",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Speicher",
+   "kanton": "AR",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Nutzungsordnung der öffentlichen Anlagen der Gemeinde Speicher",
+     "art": "erlass",
+     "url": "https://www.speicher.ch/_docn/5156248/Nutzungsordnung_der_%C3%B6ffentlichen_Anlagen_der_Gemeinde_Speicher.pdf",
+     "uebersicht": "https://www.speicher.ch/publikationen/91983",
+     "hinweis": "Art. 16 Abs. 5, Art. 20 Abs. 3 | Hunde und andere Tiere dürfen in den betroffenen Gebäuden und Anlagen nicht mitgeführt werden. Kein separates Inkrafttretensdatum auf der Publikationsseite ausgewiesen."
+    },
+    {
+     "titel": "Bestattungs- und Friedhofreglement",
+     "art": "erlass",
+     "url": "https://www.speicher.ch/_docn/18736/Bestattungs-_und_Friedhofreglement_23.10.2011.pdf",
+     "uebersicht": "https://www.speicher.ch/publikationen/1272",
+     "hinweis": "Art. 15 | Das Mitbringen von Hunden auf dem Friedhof ist ausdrücklich verboten. Reglement 1996, teilrevidiert am 23.10.2011."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Anlagen und Friedhof, kein Betrag",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Teufen",
+   "kanton": "AR",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Haus- und Betriebsordnung der Gemeinde Teufen Sporthalle Landhaus",
+     "art": "erlass",
+     "url": "https://www.teufen.ch/_docn/7132720/2026_Haus-_und_Betriebsordnung-SH_Landhaus_Sig.pdf",
+     "uebersicht": "https://teufen.ch/reglemente",
+     "hinweis": "Art. 12 | Art. 12 Abs. 1: Tiere in gemeindeeigenen Anlagen grundsätzlich nicht gestattet. Abs. 2: Hunde im Aussenbereich ausschliesslich an der Leine."
+    },
+    {
+     "titel": "Haus- und Betriebsordnung der Gemeinde Teufen Lindensaal",
+     "art": "erlass",
+     "url": "https://www.teufen.ch/_docn/7132687/2026_Haus-_und_Betriebsordnung-Lindensaal_Sig.pdf",
+     "uebersicht": "https://teufen.ch/reglemente",
+     "hinweis": "Art. 12 | Art. 12 Abs. 1: Tiere in gemeindeeigenen Anlagen grundsätzlich nicht gestattet. Abs. 2: Hunde im Aussenbereich ausschliesslich an der Leine."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur zwei Hausordnungen von Anlagen",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Muri bei Bern",
+   "kanton": "BE",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Hunde",
+     "art": "merkblatt",
+     "url": "https://muri-guemligen.ch/wohnen-arbeiten/umwelt/pflanzen-und-tiere/hunde.html/166",
+     "hinweis": "CHF 100 pro Hund und Kalenderjahr | Hundetaxe für am 1. August über sechs Monate alte Hunde. Anmeldung und Mutationen über die Gemeinde."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Seite mit Betrag, Ortspolizeireglement nicht erreichbar",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Sonceboz-Sombeval",
+   "kanton": "BE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Chiens",
+     "art": "merkblatt",
+     "url": "https://www.sonceboz.ch/chiens/",
+     "hinweis": "CHF 50 pro Hund und Jahr ab sechs Monaten | Anmeldung bei der Gemeindestelle oder am virtuellen Schalter. Mikrochip und AMICUS-Registrierung erforderlich. Formulare für Anmeldung, Tod, Verlust und Verkauf."
+    },
+    {
+     "titel": "Modification du règlement sur les émoluments, taxe des chiens",
+     "art": "erlass",
+     "url": "https://www.sonceboz.ch/wp-content/uploads/2026/09/Modification-reglement-sur-les-emoluments-taxe-des-chiens-1.pdf",
+     "uebersicht": "https://www.sonceboz.ch/chiens/",
+     "hinweis": "Art. 42a | CHF 50 bis CHF 100 pro Jahr, konkrete Höhe im Jahresbudget | Inhaltlich Änderung aus 2012, nur unter einem Upload-Pfad 2026 abgelegt."
+    },
+    {
+     "titel": "Rapport préliminaire au budget 2027",
+     "art": "erlass",
+     "url": "https://www.sonceboz.ch/wp-content/uploads/2026/11/Budget-2027-version-AM.pdf",
+     "uebersicht": "https://www.sonceboz.ch/chiens/",
+     "hinweis": "Abschnitt 2.1, Konto 9103.4033.00 | Budgetansatz CHF 50 pro Hund für 2027, CHF 7’500 erwartete Einnahmen | Vorläufiger Budgetbericht. Gemeindeversammlung musste noch entscheiden."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Betrag und Anmeldung, kein Polizeireglement",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Valbirse",
+   "kanton": "BE",
+   "sprache": "fr",
+   "paket": "M2",
+   "dokumente": [
+    {
+     "titel": "Règlement de police locale",
+     "art": "erlass",
+     "url": "https://www.valbirse.ch/upload/files/pdf/Regl/R%C3%A8glement_de_police_locale.pdf",
+     "uebersicht": "https://www.valbirse.ch/1080-administration-reglements-et-taxes",
+     "hinweis": "Art. 78 bis 82, Art. 81, Art. 86 | Steuer fällig am 1. August, Betrag jährlich durch die Gemeindeversammlung im Budget | Offiziell gelistet, aber PDF stammt erkennbar aus Bévilard. Keine aktuelle post-fusionale Fassung gefunden."
+    },
+    {
+     "titel": "Règlement concernant les émoluments",
+     "art": "erlass",
+     "url": "https://www.valbirse.ch/upload/files/pdf/Regl/R%C3%A8glement_concernant_les_%C3%A9molume.pdf",
+     "uebersicht": "https://www.valbirse.ch/1080-administration-reglements-et-taxes",
+     "hinweis": "Art. 29 | CHF 50 bis CHF 200 pro Jahr und Hund, konkrete Höhe durch Gebührentarif | Offizielles PDF geöffnet. Konkreter Tarif 2026 oder 2027 nicht gefunden."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "verlinktes Polizeireglement stammt von Bévilard (1984), Geltung für die fusionierte Gemeinde unklar",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Zollikofen",
+   "kanton": "BE",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Reglement über die Hundetaxe",
+     "art": "erlass",
+     "url": "https://www.zollikofen.ch/_docn/4358881/Reglement_Hundetaxe.pdf",
+     "hinweis": "Art. 1–7 | CHF 50 bis CHF 200 pro Jahr als Gebührenrahmen | Die konkrete Höhe wird gemäss Art. 7 durch den Gemeinderat festgelegt. Direktlink auf der offiziellen Gemeinde-Domain geöffnet."
+    },
+    {
+     "titel": "Hundetaxe",
+     "art": "merkblatt",
+     "url": "https://www.zollikofen.ch/hundehaltung/11989?_display-mode=a11y",
+     "uebersicht": "https://www.zollikofen.ch/reglemente",
+     "hinweis": "CHF 100 pro Hund | Für bestimmte Dienst- und Spezialhunde wird eine reduzierte Taxe von CHF 20 genannt."
+    },
+    {
+     "titel": "Registrierung Hunde",
+     "art": "merkblatt",
+     "url": "https://www.zollikofen.ch/hundehaltung/11983?_display-mode=a11y",
+     "uebersicht": "https://www.zollikofen.ch/hundehaltung/11989?_display-mode=a11y",
+     "hinweis": "Neuhunde sind ab drei Monaten anzumelden. Mutationen sind innert Monatsfrist der Gemeinde und Amicus zu melden."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Taxe und Registrierung, Reglement öffentliche Sicherheit nicht geöffnet",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Bettingen",
+   "kanton": "BS",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Beschluss der Einwohnergemeindeversammlung betreffend Festsetzung der Hundesteuer",
+     "art": "erlass",
+     "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeE%20365.100",
+     "hinweis": "CHF 120 für den ersten Hund und CHF 240 für jeden weiteren Hund je Person, Haushalt oder Betrieb | Aktuelle Fassung der amtlichen Erlass-Sammlung führt den Beschluss weiterhin als in Kraft."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Steuerbeschluss von 1993",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Buochs",
+   "kanton": "NW",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Reglement über die Benützung der Räumlichkeiten, Anlagen und Plätze",
+     "art": "erlass",
+     "url": "https://buochs.ch/_doc/6375752",
+     "uebersicht": "https://www.buochs.ch/reglemente",
+     "hinweis": "Art. 34 Abs. 4: Hunde auf Spielplätzen verboten, auf Sportplätzen und in Schulanlagen an der Leine. Gültig ab 01.01.2026"
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur eine lokale Angabe (Benützungsreglement Art. 34), Steuer beim Kanton",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Biberist",
+   "kanton": "SO",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "R 512 Reglement über das Bestattungs- und Friedhofwesen der Einwohnergemeinde Biberist",
+     "art": "erlass",
+     "url": "https://www.biberist.ch/de/verwaltung/dokumente/dokumente/R_512_Reglement-ueber-das-Friedhof-und-Bestattungswesen-der-EWG-Biberist_sign.pdf",
+     "uebersicht": "https://www.biberist.ch/de/verwaltung/dokumente/",
+     "hinweis": "§ 15 Abs. 4, § 31 | Genehmigung durch das Volkswirtschaftsdepartement am 25.03.2025. § 15 Abs. 4 regelt das Mitführen von Hunden auf dem Friedhof und bei der Aufbahrungshalle."
+    },
+    {
+     "titel": "Umstellung auf digitale ePetCard",
+     "art": "merkblatt",
+     "url": "https://www.biberist.ch/de/verwaltung/dokumente/dokumente/Informationen_ePetCard_2026.pdf",
+     "uebersicht": "https://www.biberist.ch/de/verwaltung/dokumente/",
+     "hinweis": "Ersthundehaltende melden sich vorgängig bei den Einwohnerdiensten. Das Dokument beschreibt die Umstellung auf die digitale ePetCard und die Amicus-Meldeprozesse."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Friedhof und Merkblatt ePetCard, Polizeireglement und Steuer fehlen",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Trimbach",
+   "kanton": "SO",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Hundesteuer",
+     "art": "merkblatt",
+     "url": "https://www.trimbach.ch/index.php?apid=338043075",
+     "uebersicht": "https://www.trimbach.ch/index.php?apid=378861156",
+     "hinweis": "CHF 100 Gemeindeanteil plus CHF 35 kantonaler Anteil, total CHF 135 | Offizielle Hundesteuerseite. Die Seite nennt keinen separaten Steuerbeschluss für 2027."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Steuerbetrag",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Baulmes",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Reglements et formulaires",
+     "art": "merkblatt",
+     "url": "https://www.baulmes.ch/fr/19/reglements-et-formulaires",
+     "hinweis": "Keine Steuerangabe | Amtliche Übersicht geöffnet, das verlinkte Règlement de police von November 1985 wurde nicht als Original-PDF geöffnet"
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Übersichtsseite",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Chardonne",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Formulaire d’annonce de chien",
+     "art": "merkblatt",
+     "url": "https://www.chardonne.ch/les-services/formulaire-annonce-chien_pdf/",
+     "uebersicht": "https://www.chardonne.ch/les-services/",
+     "hinweis": "Formulaire d’annonce de chien | Keine Steuerangabe | Das Formular-PDF wurde von der amtlichen Gemeindeseite geöffnet"
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Formular, Adresse unsauber",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Chalais",
+   "kanton": "VS",
+   "sprache": "fr",
+   "paket": "M1",
+   "dokumente": [
+    {
+     "titel": "Enregistrement chien",
+     "art": "merkblatt",
+     "url": "https://www.chalais.ch/commune/enregistrement-chien-1025.html",
+     "hinweis": "CHF 170 pro Jahr | Anmeldung mit Haftpflichtnachweis, Impfpass und Chipnachweis, Hinweise zu Amicus und Änderungen"
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur Seite zur Anmeldung mit Betrag, Polizeireglement fehlt",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Kanton Zug",
+   "kanton": "ZG",
+   "sprache": "de",
+   "paket": "C3",
+   "dokumente": [
+    {
+     "titel": "Infoblatt Hundereglemente der Gemeinden im Kanton Zug",
+     "art": "merkblatt",
+     "url": "https://cdn.zg.ch/dam/jcr%3Af9793485-4f58-4f82-9db4-a13b6cb095c1/Infoblatt%20Hundereglemente%20Januar%202026.pdf",
+     "uebersicht": "https://zg.ch/de/natur-umwelt-tiere/veterinaerwesen/hunde",
+     "hinweis": "Achtung: Der Dateiname nennt Januar 2026 | der ausgelesene Dokumenttext weist einen abweichenden Stand Oktober 2026 aus."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "Infoblatt des Kantons, kein Dokument einer Gemeinde",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Kloten",
+   "kanton": "ZH",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Polizeiverordnung der Stadt Kloten SRS 5.1-1",
+     "art": "erlass",
+     "url": "https://kloten.tlex.ch/app/de/texts_of_law/5.1-1",
+     "uebersicht": "https://kloten.ch/_rtr/amt_3739",
+     "hinweis": "Volltext geprüft. Keine ausdrücklichen Hundebestimmungen. Allgemeine Bestimmungen zum Schutz von Tieren. Änderung vom 06.05.2025 mit Wirkung 01.10.2025 betrifft Art. 8 Abs. 5 und Anhang A."
+    },
+    {
+     "titel": "Allgemeines Gebührenreglement SRS 6.4-1.1",
+     "art": "erlass",
+     "url": "https://kloten.tlex.ch/app/de/texts_of_law/6.4-1.1",
+     "hinweis": "Art. 13 | CHF 200/Jahr | Aktuelle Version der Erlass-Sammlung. Hundesteuer ausdrücklich in Art. 13."
+    },
+    {
+     "titel": "Hunderegistrierung",
+     "art": "merkblatt",
+     "url": "https://www.kloten.ch/dienstleistungen/23865",
+     "hinweis": "CHF 200/Jahr | Anmeldung innert 10 Tagen nach Übernahme. Hunde über drei Monate sind anzumelden. Zuständig ist die Abteilung Sicherheit. Für persönliche Anmeldung Heimtierpass mitbringen."
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "Polizeiverordnung 5.1-1 ohne Hundebestimmungen: es bleiben Abgabe CHF 200 und Anmeldung, zwei Angaben",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Münsingen",
+   "kanton": "BE",
+   "sprache": "de",
+   "paket": "C2",
+   "dokumente": [
+    {
+     "titel": "Reglement öffentliche Sicherheit, Fassung 2021",
+     "art": "erlass",
+     "url": "https://www.muensingen.ch/wAssets/docs/dienstleistungen/Reglemente-Verordnungen-Gebuehren/Sicherheit-Reglement-oeffentliche-Sicherheit-2021.pdf",
+     "uebersicht": "https://www.muensingen.ch/de/verwaltung/dokumente/reglemente-und-verordnungen/",
+     "hinweis": "PDF geprüft. Keine Hundebestimmungen im Dokument gefunden."
+    },
+    {
+     "titel": "Verordnung öffentliche Sicherheit, Fassung 2026",
+     "art": "erlass",
+     "url": "https://www.muensingen.ch/wAssets/docs/dienstleistungen/Reglemente-Verordnungen-Gebuehren/Sicherheit-Verordnung-oeffentliche-Sicherheit-2026.pdf",
+     "uebersicht": "https://www.muensingen.ch/de/verwaltung/dokumente/reglemente-und-verordnungen/",
+     "hinweis": "PDF aus der aktuellen Reglementeliste geöffnet. Keine Hundebestimmungen im Dokument gefunden."
+    }
+   ],
+   "seite": true,
+   "stand": "duenn",
+   "grund": "die zwei Sicherheitserlasse enthalten keine Hundebestimmungen: nichts zu ergänzen",
+   "rang": 9
+  }
+ ]
+}
