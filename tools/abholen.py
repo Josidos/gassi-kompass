@@ -244,7 +244,7 @@ class Robots:
             if e.code in (401, 403):
                 self.auskunft[basis] = {"stand": f"robots.txt abgewiesen ({e.code}): nichts geholt"}
                 return False            # die Website weist Programme ab: nichts holen
-            if 400 <= e.code < 500:
+            if 400 <= e.code < 500 and e.code != 429:   # 429: zu viele Abrufe, heute nichts holen
                 self.auskunft[basis] = {"stand": f"keine robots.txt ({e.code}): alles erlaubt"}
                 return ([], None)       # keine robots.txt: alles erlaubt
             self.auskunft[basis] = {"stand": f"robots.txt nicht lesbar ({e.code})"}
