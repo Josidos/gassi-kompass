@@ -3,11 +3,11 @@
   "kanton": "ow",
   "bfs": 1406,
   "uebersetzt_aus": "de",
-  "original": "b3dd585fd6f7",
+  "original": "5de8220acbba",
   "name": "Comune di Sachseln",
   "ort": "Sachseln",
   "in_ort": "a Sachseln",
-  "einleitung": "A Sachseln vale la Verordnung über das Halten von Hunden und die Hundesteuer (ordinanza sulla detenzione dei cani e sull'imposta sui cani) dell'11 novembre 1991. Per l'imposta sui cani e la notifica è competente la Finanzverwaltung (amministrazione delle finanze) del Comune.",
+  "einleitung": "A Sachseln vale la Verordnung über das Halten von Hunden und die Hundesteuer (ordinanza sulla detenzione dei cani e sull'imposta sui cani) dell'11 novembre 1991, modificata da ultimo con un Nachtrag (complemento) dell'11 febbraio 2008. Per l'imposta sui cani e la notifica è competente la Finanzverwaltung (amministrazione delle finanze) del Comune.",
   "karten": [
     {
       "titel": "Imposta sui cani",
@@ -27,12 +27,30 @@
       ]
     },
     {
-      "titel": "Accesso vietato",
-      "wert": "locali interni degli impianti scolastici",
-      "text": "Nei locali interni degli impianti scolastici del Comune non puoi portare il tuo cane. Stato delle disposizioni: 2019.",
+      "titel": "Guinzaglio",
+      "wert": "strade, sentieri, bosco, locali, impianti",
+      "text": "Tieni il tuo cane al guinzaglio corto nei locali accessibili al pubblico come ristoranti e negozi, negli impianti pubblici, sulle strade e sui sentieri, nei boschi e lungo i boschi nonché sui sentieri escursionistici attraverso alpeggi caricati. Fanno eccezione i cani impiegati con il bestiame. Le cagne in calore, i cani che mordono e i cani malati sono sempre al guinzaglio, quelli che mordono inoltre con la museruola (art. 3). Fuori dal tuo fondo non devi lasciare il tuo cane libero di correre; resta riservata la legislazione sulla caccia (art. 4). Stato dell'ordinanza: 2008.",
       "quellen": [
+        "ow_sachseln_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri, stabilimenti balneari, parchi giochi, campi sportivi",
+      "text": "Niente cani nei cimiteri, negli stabilimenti balneari e negli impianti ospedalieri, sui parchi giochi pubblici per bambini e sui campi pubblici di gioco e di sport. Per le manifestazioni cinosportive sono possibili eccezioni (art. 2 della Hundeverordnung, stato 2008). Nei locali interni degli impianti scolastici del Comune non puoi portare il tuo cane (stato delle disposizioni: 2019).",
+      "quellen": [
+        "ow_sachseln_hundeverordnung",
         "ow_sachseln_benuetzung"
       ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire",
+      "text": "Se porti il tuo cane in locali e impianti accessibili al pubblico, su strade e sentieri pubblici o attraverso zone agricole sfruttate intensivamente, raccogli i suoi escrementi e li smaltisci. Fanno eccezione i cani per ciechi e i cani da caccia durante la caccia (art. 7). Le infrazioni all'ordinanza sono punite con l'arresto o con la multa (art. 18).",
+      "quellen": [
+        "ow_sachseln_hundeverordnung"
+      ]
     }
-  ]
+  ],
+  "hinweis_heute": "A Sachseln il tuo cane va tenuto al guinzaglio corto tutto l'anno nel bosco e lungo i boschi."
 }

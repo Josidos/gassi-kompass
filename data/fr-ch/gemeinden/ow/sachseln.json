@@ -3,11 +3,11 @@
   "kanton": "ow",
   "bfs": 1406,
   "uebersetzt_aus": "de",
-  "original": "b3dd585fd6f7",
+  "original": "5de8220acbba",
   "name": "Commune de Sachseln",
   "ort": "Sachseln",
   "in_ort": "à Sachseln",
-  "einleitung": "À Sachseln s'applique la Verordnung über das Halten von Hunden und die Hundesteuer (ordonnance sur la détention des chiens et l'impôt sur les chiens) du 11 novembre 1991. La Finanzverwaltung (administration des finances) de la commune est compétente pour l'impôt sur les chiens et l'annonce.",
+  "einleitung": "À Sachseln s'applique la Verordnung über das Halten von Hunden und die Hundesteuer (ordonnance sur la détention des chiens et l'impôt sur les chiens) du 11 novembre 1991, modifiée en dernier lieu par un Nachtrag (complément) du 11 février 2008. La Finanzverwaltung (administration des finances) de la commune est compétente pour l'impôt sur les chiens et l'annonce.",
   "karten": [
     {
       "titel": "Impôt sur les chiens",
@@ -27,12 +27,30 @@
       ]
     },
     {
-      "titel": "Accès interdit",
-      "wert": "locaux intérieurs des installations scolaires",
-      "text": "Vous ne pouvez pas emmener votre chien dans les locaux intérieurs des installations scolaires de la commune. État des dispositions: 2019.",
+      "titel": "Laisse",
+      "wert": "rues, chemins de promenade, forêt, locaux, installations",
+      "text": "Vous tenez votre chien en laisse courte dans les locaux accessibles au public tels que restaurants et magasins, dans les installations publiques, sur les rues et les chemins de promenade, dans les forêts et le long de celles-ci ainsi que sur les chemins de randonnée à travers les alpages occupés. Font exception les chiens employés avec le bétail. Les chiennes en chaleur, les chiens mordeurs et les chiens malades sont toujours en laisse, les chiens mordeurs en outre avec une muselière (art. 3). En dehors de votre propre terrain, vous ne devez pas laisser votre chien courir librement; la législation sur la chasse est réservée (art. 4). État de l'ordonnance: 2008.",
       "quellen": [
+        "ow_sachseln_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, établissements de bains, places de jeux, terrains de sport",
+      "text": "Pas de chiens dans les cimetières, les établissements de bains et les installations hospitalières, sur les places de jeux publiques pour enfants et sur les terrains publics de jeux et de sport. Des exceptions sont possibles pour les manifestations de sport canin (art. 2 de la Hundeverordnung, état 2008). Vous ne pouvez pas emmener votre chien dans les locaux intérieurs des installations scolaires de la commune (état des dispositions: 2019).",
+      "quellen": [
+        "ow_sachseln_hundeverordnung",
         "ow_sachseln_benuetzung"
       ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser et éliminer",
+      "text": "Si vous promenez votre chien dans des locaux et installations accessibles au public, sur les rues et chemins de promenade publics ou à travers une zone agricole exploitée intensivement, vous ramassez ses crottes et vous les éliminez. Font exception les chiens d'aveugle et les chiens de chasse à la chasse (art. 7). Les infractions à l'ordonnance sont punies des arrêts ou de l'amende (art. 18).",
+      "quellen": [
+        "ow_sachseln_hundeverordnung"
+      ]
     }
-  ]
+  ],
+  "hinweis_heute": "À Sachseln, votre chien doit être tenu en laisse courte toute l'année en forêt et le long des forêts."
 }

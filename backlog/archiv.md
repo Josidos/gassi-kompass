@@ -668,3 +668,13 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 
 - [x] Sissach (BL), Ergänzung zum Eintrag oben, erledigt 2026-12-10 (die Seite der Gemeinde nennt keinen Bussenbetrag, keiner auf der Seite): Anmeldung innert 14 Tagen (§ 6), Busse durch den Gemeinderat; eine Recherche nennt CHF 200 aus einem Änderungsdokument.
 - [x] Hochwald (SO), angelegt 2026-12-10 (Kette Vorrat, Glied 4, Steuer aus dem Meldeblatt): Polizeireglement gültig ab 1. Januar 2025, § 13 (Leine vom 1. April bis 31. Juli auch auf Wiesen) `https://www.hochwald.ch/download/OQerwHE9hLU/Polizeireglement.pdf`.
+
+## Archiviert am 2026-12-11
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Walchwil (2026-12-11, Glied 5: `https://gassi-kompass.ch/zg/walchwil/`). - [ ] Menzingen (ZG): Walchwil Reglement über das Halten von Hunden (PDF `walchwil.tlex.ch/api/de/versions/69/pdf_file`: Leine in gemeindlichen Gebäuden, öffentlichen Anlagen, Naturschutzgebieten, Kulturland). Menzingen Reglement (Leine im öffentlichen Raum, auf Wegen entlang von Kulturland vom 1. März bis 31. Oktober).
+
+### backlog/luecken.md, Aufgefallen beim Übersetzen (Kette Übersetzungen, 18.11.2026)
+
+- [x] (2026-12-11, Glied 5, Abholdienst) Sachseln: Leine, Leinenpflicht im Wald mit Zeitraum, Hundekot und Bussen fehlen. Sie stehen in der Verordnung über das Halten von Hunden und die Hundesteuer vom 11. November 1991 (`https://www.sachseln.ch/_doc/3260675`, verlinkt auf `https://www.sachseln.ch/reglemente/3506`), die WebFetch am 28.11.2026 nicht freigab. Im Browser lesen und das Feld `hinweis_heute` setzen, wenn die Gemeinde im Wald strenger ist als der Kanton.

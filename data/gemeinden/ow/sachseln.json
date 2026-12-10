@@ -6,7 +6,7 @@
   "ort": "Sachseln",
   "in_ort": "in Sachseln",
   "geprueft": "2026-11-28",
-  "einleitung": "In Sachseln gilt die Verordnung über das Halten von Hunden und die Hundesteuer vom 11. November 1991. Für Hundesteuer und Anmeldung ist die Finanzverwaltung der Gemeinde zuständig.",
+  "einleitung": "In Sachseln gilt die Verordnung über das Halten von Hunden und die Hundesteuer vom 11. November 1991, zuletzt geändert durch einen Nachtrag vom 11. Februar 2008. Für Hundesteuer und Anmeldung ist die Finanzverwaltung der Gemeinde zuständig.",
   "karten": [
     {
       "titel": "Hundetaxe",
@@ -26,12 +26,30 @@
       ]
     },
     {
-      "titel": "Kein Zutritt",
-      "wert": "Innenräume der Schulanlagen",
-      "text": "In die Innenräume der Schulanlagen der Gemeinde darfst du deinen Hund nicht mitnehmen. Stand der Bestimmungen: 2019.",
+      "titel": "Leine",
+      "wert": "Strassen, Spazierwege, Wald, Lokale, Anlagen",
+      "text": "An der kurzen Leine führst du deinen Hund in öffentlich zugänglichen Lokalen wie Wirtschaften und Läden, in öffentlichen Anlagen, auf Strassen und Spazierwegen, in und entlang den Wäldern sowie auf Wanderwegen durch besetzte Alpen. Ausgenommen sind Hunde beim Viehbetrieb. Läufige, bissige und kranke Hunde sind immer an der Leine, bissige zudem mit Maulkorb (Art. 3). Ausserhalb deines eigenen Grundstücks darfst du deinen Hund nicht frei herumlaufen lassen, vorbehalten bleibt die Jagdgesetzgebung (Art. 4). Stand der Verordnung: 2008.",
       "quellen": [
+        "ow_sachseln_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe, Badeanstalten, Spielplätze, Sportfelder",
+      "text": "Keine Hunde in Friedhöfen, Badeanstalten und Spitalanlagen, auf öffentlichen Kinderspielplätzen und auf öffentlichen Spiel- und Sportfeldern. Für hundesportliche Veranstaltungen sind Ausnahmen möglich (Art. 2 der Hundeverordnung, Stand 2008). In die Innenräume der Schulanlagen der Gemeinde darfst du deinen Hund nicht mitnehmen (Stand der Bestimmungen: 2019).",
+      "quellen": [
+        "ow_sachseln_hundeverordnung",
         "ow_sachseln_benuetzung"
       ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "aufnehmen und beseitigen",
+      "text": "Führst du deinen Hund in öffentlich zugänglichen Lokalen und Anlagen, auf öffentlichen Strassen und Spazierwegen oder durch intensiv genutztes Landwirtschaftsgebiet, nimmst du seinen Kot auf und beseitigst ihn. Ausgenommen sind Blindenhunde und Jagdhunde auf der Jagd (Art. 7). Verstösse gegen die Verordnung werden mit Haft oder Busse bestraft (Art. 18).",
+      "quellen": [
+        "ow_sachseln_hundeverordnung"
+      ]
     }
-  ]
+  ],
+  "hinweis_heute": "In Sachseln gehört dein Hund in und entlang den Wäldern das ganze Jahr an die kurze Leine."
 }

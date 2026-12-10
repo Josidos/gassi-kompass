@@ -2,6 +2,18 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-11, Kette Vorrat, Glied 5: Walchwil neu, Sachseln und Arth ergänzt
+
+- Glied 5 der Kette (Start 00:02 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.
+- Neu: Walchwil (ZG), `https://gassi-kompass.ch/zg/walchwil/`. Reglement über das Halten von Hunden und die Erhebung der Hundesteuer vom 21. Juni 2022, Stand 1. Januar 2023, nur Erstfassung (Abholdienst, Abruf 10. Dezember 2026): Steuer CHF 120 mit Halbierungen und Befreiungen, Leine in gemeindlichen Gebäuden, öffentlichen Anlagen und Naturschutzgebieten, im Wald, am Waldrand und in landwirtschaftlichen Kulturen das ganze Jahr Leine oder direkte Aufsicht auf kurzer Distanz (Hinweis oben), Hundekot.
+- Ergänzt: Sachseln (OW). Hundeverordnung vom 11. November 1991, zuletzt geändert 11. Februar 2008 (Abholdienst, Abruf 8. Dezember 2026, Übersicht verlinkt sie): neue Karten «Leine» (kurze Leine auf Strassen, Spazierwegen, in und entlang den Wäldern, Wanderwege durch besetzte Alpen, Hinweis oben) und «Hundekot» (samt Strafe «Haft oder Busse»), Karte «Kein Zutritt» um Friedhöfe, Badeanstalten, Spitalanlagen, Kinderspielplätze und Sportfelder erweitert. Stand 2008 auf der Seite genannt. `geprueft` nicht gesetzt, die Karte Hundetaxe stützt sich auf eine Webseite, die nicht abgerufen wurde.
+- Ergänzt: Arth (SZ). Broschüre «Wichtige Hinweise für Hundehalter» (ohne Datum, Abholdienst, Abruf 8. Dezember 2026): anteilsmässige Steuer bei Beginn im Lauf des Jahres, Befreiungen, Meldung innert 10 Tagen. Widerspruch zur Seite «Hundesteuer» bei weiteren Nutzhunden nicht übernommen, Lücke eingetragen.
+- Nicht ergänzt: Aesch (BL). Die Gebührenordnung (CHF 100 pro Hund, Einschreibung CHF 20) gilt laut Sammlung nur bis 31. Dezember 2026, im Zweifel weggelassen. Eintrag bleibt in der Abholliste.
+- Zurückgestellt: Wil (SG), Betrag der Hundesteuer weiter nicht belegt (stadtwil.ch client_error), nur zwei lokale Angaben. Willisau (LU), die Rechtssammlung hat kein Hunde- oder Polizeireglement, nur das Friedhofverbot. Möhlin (AG), moehlin.ch für WebFetch weiter gesperrt (robots.txt nicht lesbar), Seite «Hundetaxe» neu in der Abholliste.
+- Übersetzungen: 6 Dateien vom `uebersetzer`, abgenommen, zwei Stellen geändert (Sachseln fr und it: «Hunde beim Viehbetrieb»).
+- Abholliste: fünf Einträge gestrichen, einer neu (25 Einträge).
+- Kein nächstes Glied ausgelöst: Nach dem Handbuch löst die Sitzung jedes Glied aus.
+
 ## 2026-12-11, Sitzung in der Nacht: Auszug für lange Texte
 
 - Anlass: Frage von Joss um 23:54 Uhr, wie der Seitenbau weniger Guthaben kostet. Das Guthaben geht vor allem in das, was ein Durchgang bei jedem Schritt mitträgt: Handbuch, Ausbauliste und abgeholte Texte.
