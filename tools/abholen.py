@@ -24,6 +24,7 @@ Aufrufe:
   python3 tools/abholen.py --stand                    für den Lauf: was liegt bereit, was ging nicht?
   python3 tools/abholen.py --text <Schlüssel>         druckt den Text eines Dokuments vom Zweig
   python3 tools/abholen.py --text <Schlüssel> --suche <Wort> [--umfeld <Zeilen>]   nur die Stellen mit dem Wort
+  python3 tools/abholen.py --auszug <Schlüssel>       lange Texte: nur die Stellen zu Hunden, Tieren, Bussen, Inkrafttreten
   python3 tools/abholen.py --pdf <Schlüssel> <Ordner> legt die PDF eines Scans in den Ordner (für das Seitenbild)
   python3 tools/abholen.py --robots                   was robots.txt je Website sagt und was davon gilt
   python3 tools/abholen.py --pruefe                   prüft backlog/abholliste.json
@@ -893,6 +894,134 @@ def zeige_text(key, wort=None, umfeld=4):
         letzte = i
 
 
+AUSZUG_ZEICHEN = 14000              # so viel druckt --auszug höchstens, kürzere Texte ganz
+AUSZUG_ANFANG = 8                   # so viele Zeilen vom Anfang jedes Teils (Titel, Datum)
+AUSZUG_HUND = (r"hund(?!ert)|chien|canin|canid|\bcan(?:e|i|ile|in[aeio])\b|\bleine|anlein|angeleint|\blaisses?\b|"
+               r"guinzaglio|maulk[oö]rb|museli[èe]re|museruol|amicus|\bkot\b|versäuber|robidog|déjection|crotte|"
+               r"deiezion|escrement")
+AUSZUG_RAHMEN = (r"\btiere?n?\b|haustier|tierhalt|\banima(?:l|ux|le|li)\b|busse|strafbestimm|widerhandlung|"
+                 r"\bamendes?\b|contravention|infraction|\bmult[ae]\b|contravvenzion|sanzion|in\s+kraft|inkraft|"
+                 r"en vigueur|in vigore|aufgehoben|abrog")
+
+
+def _fenster(z, muster, breite=240):
+    """Lange Zeilen: nur die Umgebung der Treffer. Kurze Zeilen bleiben ganz."""
+    if len(z) <= 2 * breite + 80:
+        return z
+    spannen = []
+    for m in muster.finditer(z):
+        a, b = max(0, m.start() - breite), min(len(z), m.end() + breite)
+        if spannen and a <= spannen[-1][1]:
+            spannen[-1][1] = b
+        else:
+            spannen.append([a, b])
+    if not spannen:
+        return z[:breite].rstrip() + " […]"
+    text = " […] ".join(z[a:b].strip() for a, b in spannen)
+    return ("[…] " if spannen[0][0] else "") + text + (" […]" if spannen[-1][1] < len(z) else "")
+
+
+def zeige_auszug(key, grenze=AUSZUG_ZEICHEN):
+    """Für lange Texte: Kopf, Anfang jedes Teils und die Stellen zu Hunden, dazu Tiere, Bussen und Inkrafttreten.
+
+    Braucht kein Modell und spart dem Lauf das Lesen ganzer Polizeireglemente und Sammlungen. Der Auszug ist ein
+    Wegweiser: Was auf die Seite kommt, liest der Lauf an der Stelle nach (--suche), bei einem Scan am Seitenbild.
+    """
+    try:
+        zeilen = vom_zweig(f"texte/{key}.txt").splitlines()
+    except Exception as e:
+        print(f"Kein Text für «{key}» auf dem Zweig «{ZWEIG}» ({type(e).__name__}). "
+              f"python3 tools/abholen.py --stand zeigt, was der Abholdienst geholt hat.")
+        return
+    tag = next((z.split(": ", 1)[1] for z in zeilen[:8] if z.startswith("Geholt: ")), "")
+    kopf = next((i for i, z in enumerate(zeilen) if z.startswith("-" * 100)), len(zeilen))
+    print("\n".join(zeilen[:kopf]).rstrip())
+    tage = alter(tag)
+    if tage > FRISCH_TAGE:
+        print(f"ACHTUNG: Der Abruf ist {tage} Tage alt, mehr als {FRISCH_TAGE}. Der Text gilt nicht als im Lauf "
+              f"abgerufen.")
+    print()
+    rumpf = zeilen[kopf:]
+    gesamt = sum(len(z) + 1 for z in rumpf)
+    if gesamt <= grenze + 2000:
+        print("\n".join(rumpf))
+        print(f"\nAuszug: Der Text ist kurz ({gesamt} Zeichen) und steht hier ganz.")
+        return
+
+    def marke(z):
+        return z.startswith(("Teil ", "=== Seite ", "-" * 20))
+
+    hund = re.compile(AUSZUG_HUND, re.I)
+    rahmen = re.compile(AUSZUG_RAHMEN, re.I)
+    beide = re.compile(AUSZUG_HUND + "|" + AUSZUG_RAHMEN, re.I)
+    teil, seite, anfang = {}, {}, set()
+    jetzt_teil, jetzt_seite, n = "", "", 0
+    for i, z in enumerate(rumpf):
+        if z.startswith("Teil "):
+            jetzt_teil, jetzt_seite, n = z, "", 0
+        elif z.startswith("=== Seite "):
+            jetzt_seite = z
+        elif z.strip() and not marke(z) and n < AUSZUG_ANFANG:
+            anfang.add(i)
+            n += 1
+        teil[i], seite[i] = jetzt_teil, jetzt_seite
+    haupt = [i for i, z in enumerate(rumpf) if not marke(z) and hund.search(z)]
+    neben = [i for i, z in enumerate(rumpf) if not marke(z) and not hund.search(z) and rahmen.search(z)]
+
+    def umfeld(treffer, weite):
+        s = set()
+        for i in treffer:
+            s.update(j for j in range(max(0, i - weite), min(len(rumpf), i + weite + 1))
+                     if rumpf[j].strip() and not marke(rumpf[j]))
+        return s
+
+    kurz = {}
+
+    def zeile(i):
+        if i not in kurz:
+            kurz[i] = _fenster(rumpf[i], beide)
+        return kurz[i]
+
+    wahl, summe = [], 0
+    for i in sorted(anfang | umfeld(haupt, 2)):          # zuerst alles zu Hunden, der Reihe nach
+        if summe + len(zeile(i)) + 1 > grenze:
+            break
+        wahl.append(i)
+        summe += len(zeile(i)) + 1
+    gewaehlt = set(wahl)
+    if all(i in gewaehlt for i in haupt):
+        for i in neben:                                  # dann Tiere, Bussen, Inkrafttreten, solange Platz ist
+            block = sorted(umfeld([i], 1) - gewaehlt)
+            preis = sum(len(zeile(j)) + 1 for j in block)
+            if summe + preis > grenze:
+                continue
+            gewaehlt.update(block)
+            summe += preis
+    letzte, letzter_teil, letzte_seite = -2, None, None
+    for i in sorted(gewaehlt):
+        if i != letzte + 1:
+            print("…")
+        if teil[i] != letzter_teil:
+            if teil[i]:
+                print(teil[i])
+            letzter_teil, letzte_seite = teil[i], None
+        if seite[i] and seite[i] != letzte_seite:
+            print(seite[i])
+            letzte_seite = seite[i]
+        print(zeile(i))
+        letzte = i
+    fehlt_hund = sum(1 for i in haupt if i not in gewaehlt)
+    fehlt_neben = sum(1 for i in neben if i not in gewaehlt)
+    print()
+    print(f"Auszug: {summe} von {gesamt} Zeichen. {len(haupt)} Zeilen zu Hunden, {len(neben)} weitere zu Tieren, "
+          f"Bussen und Inkrafttreten.")
+    if not haupt:
+        print("Keine Zeile nennt Hunde (gesucht: Hund, chien, cane, Leine, laisse, guinzaglio, Maulkorb, Kot, AMICUS).")
+    if fehlt_hund or fehlt_neben:
+        print(f"ACHTUNG, gekürzt: {fehlt_hund} Zeilen zu Hunden und {fehlt_neben} weitere stehen hier nicht.")
+    print(f"Nachlesen: python3 tools/abholen.py --text {key} --suche <Wort> [--umfeld <Zeilen>]")
+
+
 def schreibe_pdf(key, ordner):
     try:
         stand = json.loads(vom_zweig("abholung.json"))
@@ -947,6 +1076,9 @@ def main():
         return 0
     if "--robots" in args:
         zeige_robots()
+        return 0
+    if "--auszug" in args:
+        zeige_auszug(args[args.index("--auszug") + 1])
         return 0
     if "--text" in args:
         key = args[args.index("--text") + 1]

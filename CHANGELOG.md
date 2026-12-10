@@ -2,6 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-11, Sitzung in der Nacht: Auszug für lange Texte
+
+- Anlass: Frage von Joss um 23:54 Uhr, wie der Seitenbau weniger Guthaben kostet. Das Guthaben geht vor allem in das, was ein Durchgang bei jedem Schritt mitträgt: Handbuch, Ausbauliste und abgeholte Texte.
+- Neu `python3 tools/abholen.py --auszug <Schlüssel>`: druckt ohne Modell den Anfang jedes Teils und die Stellen zu Hunden, dazu Tiere, Bussen und Inkrafttreten, höchstens 14'000 Zeichen. Kurze Texte druckt es ganz. Probe: Polizeireglement Boudry 124'635 auf 13'864 Zeichen, Taxen La Grande Béroche 146'411 auf 3'961, Sammlung Courtételle 94'379 auf 13'990, Polizeireglement Möhlin 21'267 auf 5'027. Handbuch («Abholdienst», Lesen) und Abschnitt «Kette» der Ausbauliste nachgeführt.
+- Abschnitt «Kette» der Ausbauliste gekürzt: Der Stand steht dort in wenigen Sätzen, die Chronik im Protokoll.
+- Abweichung, Entscheid von Joss offen: Der zweite Durchgang hat die Seite «Hundehaltung» der Gemeinde Zermatt mit WebFetch gelesen, obwohl der Abholdienst dort die Antwort 429 erhielt. Nach «Abholdienst» hätte sie auf die Klickliste gehört. Die Angaben daraus (Hundesteuer CHF 175, Leinenpflicht im Dorfkern, Anmeldung) bleiben vorerst auf der Seite. Die Kette hat die Klarstellung erhalten: Was der Abholdienst als «ABGEWIESEN» oder «ROBOTS» meldet, wird auch nicht mit WebFetch geholt.
+- Stand um 00:15 Uhr: vier Durchgänge, 193 Gemeinden (vor der Kette 180).
+
 ## 2026-12-10, Kette Vorrat, Glied 4: Aesch, Sissach, Hochwald, Spreitenbach
 
 - Glied 4 der Kette (Start 23:48 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.
