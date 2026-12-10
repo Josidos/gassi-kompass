@@ -20,7 +20,7 @@ Bleibt ein Kanton nach einem Lauf unvollständig (Entwurf unter `data/entwurf/`)
 
 ## Kette
 
-Name: Kette Vorrat. Höchstens 12 Glieder. Schluss: 11. Dezember 2026, 03:00 Uhr Schweizer Zeit. Von Joss am 10. Dezember 2026 um 22:30 Uhr freigegeben («mache jetzt soviel bis kredit leer ist», `handbuch/freigaben.md`). Wie ein Glied arbeitet, steht in `handbuch/kette-parallel.md` unter «Kette». Jedes Glied löst die Sitzung aus: Ein Glied ruft `fire_trigger` nicht auf und löst nichts aus.
+Name: Kette Vorrat. Höchstens 20 Glieder (am 11.12.2026 um 00:13 Uhr von 12 erhöht: Joss will so schnell wie möglich fertig werden). Schluss: 11. Dezember 2026, 03:00 Uhr Schweizer Zeit. Von Joss am 10. Dezember 2026 um 22:30 Uhr freigegeben («mache jetzt soviel bis kredit leer ist», `handbuch/freigaben.md`). Wie ein Glied arbeitet, steht in `handbuch/kette-parallel.md` unter «Kette». Jedes Glied löst die Sitzung aus: Ein Glied ruft `fire_trigger` nicht auf und löst nichts aus.
 
 Wer ein Glied ist: jeder Lauf, der zwischen dem 10. Dezember 2026, 22:35 Uhr, und dem 11. Dezember 2026, 03:00 Uhr, startet (prüfen mit `TZ=Europe/Zurich date '+%Y-%m-%d %H:%M'`). Die Zusatznachricht «Glied N» trifft oft erst später ein und ändert daran nichts. Für ein Glied gilt der Takt des automatischen Laufs nicht. Es prüft nichts nach, wertet keine Link-Prüfung aus und nimmt keine andere Lücke vor. Ein Lauf, der zu einer anderen Zeit startet, ist kein Glied. Nach der Schluss-Zeit gilt die Kette als beendet: Der nächste Lauf trägt hier wieder «keine Kette» ein, löscht eine liegengebliebene Zeile der Kette in `data/protokoll/auftraege.md` und arbeitet nach «Reihenfolge».
 
@@ -124,3 +124,11 @@ Entscheid von Joss vom 27.11.2026, 01:50 Uhr: zuerst die Seite so vollständig u
 6. [ ] Impressum und Datenschutzerklärung. Braucht den Entscheid von Joss, welche Angaben zu seiner Person erscheinen. Vor dem ersten bezahlten Eintrag nötig. Entscheid von Joss vom 27.11.2026, 12:33 Uhr: «Impressum für später, ja». Vor dem Bau legt Claude ihm den Wortlaut vor, mit genau den Angaben zu seiner Person, die erscheinen würden. In die Datenschutzerklärung gehören die Karte der Hundezonen (Kartenbilder von swisstopo) und GitHub Pages als Hoster. Stand 28.11.2026: Der Wortlaut von Impressum und Datenschutzerklärung liegt Joss vor (private Seite «Impressum-Entwurf»). Sein Entscheid von 03:00 Uhr: «Ich will noch kein Impressum.» Nichts veröffentlichen, nicht nachfragen, bis er es wieder aufnimmt.
 
 Solange Punkt 1 offen ist, arbeitet der Lauf täglich (Handbuch, «Der Wochenlauf»).
+
+## 11. «Komplett» nach Joss (11.12.2026)
+
+Wortlaut in `handbuch/freigaben.md`, Eintrag vom 11.12.2026, 00:13 bis 00:21 Uhr. Reihenfolge:
+
+1. [ ] Vorrat zu Seiten: Abholliste und `backlog/adressen.json` abarbeiten («Reihenfolge», Punkt 5, und Kette). Fertig, wenn `python3 tools/nachschub.py --liste` keine Gemeinde mit Stand «offen» mehr nennt und kein Dokument mehr «BEREIT» ist.
+2. [ ] Englisch als vierte Sprache unter `/en/`, alle Seiten als gekennzeichnete Übersetzung. Zuerst ein Sonderlauf am Generator (Abschnitt 5), dann die Übersetzungen mit dem Unteragenten `uebersetzer`. Noch nicht fällig: Die Vorgabe `backlog/vorgabe-englisch.md` schreibt Claude in einer Sitzung (Adressen, Wortliste, Kennzeichnung, Tests, Obergrenze je Lauf). Bis dahin baut kein Lauf etwas davon.
+3. [ ] Funktionen der Ausbauliste, jede als eigener Sonderlauf mit Vorgabe, in dieser Reihenfolge: Themenfelder 3 bis 5 (Abschnitt 9), «Standort verwenden» und Favoriten, Hundezonen der Stadt Zürich als Liste mit Filter, kurze Zusammenfassung zuoberst auf Gemeindeseiten, Anleitungen für besondere Lagen (`backlog/spaeter.md`, Rückmeldung aus Sicht eines Hundehalters). Was dort ein eigenes Wort von Joss braucht («SEO», «Offline», Karten weiterer Städte, Hundeakte, Inhalte ohne amtliche Quelle, App) oder am Impressum hängt, bleibt, bis er es sagt.

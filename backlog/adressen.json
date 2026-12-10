@@ -552,8 +552,9 @@
     }
    ],
    "seite": false,
-   "stand": "offen",
-   "rang": 3
+   "stand": "abholliste",
+   "rang": 3,
+   "seit": "2026-12-11"
   },
   {
    "gemeinde": "La Neuveville",
@@ -2035,6 +2036,348 @@
    "stand": "duenn",
    "grund": "die zwei Sicherheitserlasse enthalten keine Hundebestimmungen: nichts zu ergänzen",
    "rang": 9
+  },
+  {
+   "gemeinde": "Horgen",
+   "kanton": "ZH",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Allgemeine Polizeiverordnung der Gemeinde Horgen",
+     "art": "erlass",
+     "url": "https://www.horgen.ch/public/upload/assets/445/2012_Polizeiverordnung.pdf?fp=3",
+     "uebersicht": "https://www.horgen.ch/ueber-horgen/verwaltung/allgemeine-unterlagen.html/331/opendcategory/234",
+     "hinweis": "Art. 11, 13, 39 | PDF-Dateiname verweist auf 2012, ein konsolidierter Stand ist im Dokument nicht eindeutig ausgewiesen"
+    },
+    {
+     "titel": "Gebührentarif Gemeinde Horgen",
+     "art": "erlass",
+     "url": "https://www.horgen.ch/public/upload/assets/1135/Geb%C3%BChrentarif%20Gemeinde%20Horgen.pdf?fp=7",
+     "uebersicht": "https://www.horgen.ch/ueber-horgen/verwaltung/allgemeine-unterlagen.html/331/opendcategory/234",
+     "hinweis": "Keine eigene Position Hundesteuer im geöffneten Tarif gefunden, Gemeindeseite nennt separat CHF 130"
+    },
+    {
+     "titel": "Hunde",
+     "art": "merkblatt",
+     "url": "https://www.horgen.ch/ueber-horgen/verwaltung/dienstleistungen-a-z.html/118/service/446",
+     "hinweis": "CHF 130/Jahr | Betrag auf der Seite genannt, aber ohne ausdrückliches Steuerjahr"
+    },
+    {
+     "titel": "Hundekontrolle: Anmeldung",
+     "art": "merkblatt",
+     "url": "https://www.horgen.ch/ueber-horgen/verwaltung/online-schalter/produkt-details.html/109/product/67",
+     "hinweis": "Anmeldung bei der Hundekontrolle, AMICUS und Meldefrist sind beschrieben"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-11"
+  },
+  {
+   "gemeinde": "Hinwil",
+   "kanton": "ZH",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Polizeiverordnung der Politischen Gemeinde Hinwil, SR 510.1",
+     "art": "erlass",
+     "url": "https://www.hinwil.ch/_docn/7104001/510.1_Polizeiverordnung,_01.07.2026.pdf",
+     "uebersicht": "https://www.hinwil.ch/departemente/802",
+     "hinweis": "Art. 10, 13, 34 | Art. 10 Tierhaltung, Art. 13 Verunreinigung durch Tiere und Hundekot, Art. 34 Ordnungsbussen"
+    },
+    {
+     "titel": "Hundehaltung und Hundekontrolle",
+     "art": "merkblatt",
+     "url": "https://www.hinwil.ch/aemter/9977",
+     "hinweis": "CHF 180/Jahr | Zusätzlich Angaben zu Anmeldung, AMICUS und Frist, Jahresbetrag ohne separate Jahreskennzeichnung"
+    },
+    {
+     "titel": "Gebührentarif der Politischen Gemeinde Hinwil, SR 600.11",
+     "art": "erlass",
+     "url": "https://www.hinwil.ch/_docn/7293187/600.11_Geb%C3%BChrentarif,_01.01.2027.pdf",
+     "uebersicht": "https://www.hinwil.ch/finanzsteuern/info/3014392",
+     "hinweis": "Ziff. 5.12 | CHF 180/Jahr pro Hund ab 2027 | Tarif nennt zusätzlich Anmeldegebühr CHF 20 und verspätete Anmeldung CHF 40"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-11"
+  },
+  {
+   "gemeinde": "Wil",
+   "kanton": "SG",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Hundesteuer",
+     "art": "merkblatt",
+     "url": "https://www.stadtwil.ch/topics/wohnen/hundesteuer",
+     "hinweis": "CHF 120/Jahr | Nur b wie beauftragt, Webseite weist keinen getrennten Beschluss für 2026 oder 2027 aus"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 1,
+   "seit": "2026-12-11"
+  },
+  {
+   "gemeinde": "Uzwil",
+   "kanton": "SG",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Hundelösung",
+     "art": "merkblatt",
+     "url": "https://www.uzwil.ch/de/politik-verwaltung/dienstleistungen/hundeloesung-951",
+     "hinweis": "CHF 120/Jahr | Seite bezeichnet CHF 120 als neuen Ansatz ab 2020, kein gesonderter Tarifbeschluss 2026 oder 2027 verifiziert"
+    }
+   ],
+   "seite": false,
+   "stand": "duenn",
+   "grund": "nur die Seite zur Hundesteuer (CHF 120), das neue Polizeireglement ist noch nicht beschlossen (Referendum im ersten Quartal 2027 erwartet)",
+   "rang": 9
+  },
+  {
+   "gemeinde": "Rorschach",
+   "kanton": "SG",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Hundehaltung und Anmeldung",
+     "art": "merkblatt",
+     "url": "https://rorschach.ch/onlinedienst/hundehaltung/?sfag_ctx=39",
+     "hinweis": "Anmeldung am Front Office, Heimtierausweis und AMICUS werden erwähnt"
+    },
+    {
+     "titel": "Aufhebung Hundereglement und Anpassung Hundesteuer",
+     "art": "merkblatt",
+     "url": "https://stadtinfo.rorschach.ch/stadtrat/aufhebung-hundereglement-und-anpassung-hundesteuer/",
+     "hinweis": "CHF 120/Jahr ab 01.01.2026 | Amtliche Information über Aufhebung des Hundereglements und neue Verfügung, Fliesstext enthält zusätzlich den historischen Betrag CHF 100"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-11"
+  },
+  {
+   "gemeinde": "Weinfelden",
+   "kanton": "TG",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Hundewissen kompakt",
+     "art": "merkblatt",
+     "url": "https://www.weinfelden.ch/public/upload/assets/6107/24_07_01_Brosch%C3%BCre_Hundewissen_kompakt.pdf?fp=1",
+     "uebersicht": "https://www.weinfelden.ch/gemeinde/news/aktuell.html/310/news/7121",
+     "hinweis": "CHF 100/Jahr erster Hund, CHF 160/Jahr jeder weitere Hund | Broschüre vom 01.07.2024, 2026 oder 2027 nicht separat bestätigt"
+    },
+    {
+     "titel": "Hundekontrolle Anmeldung für Hundebesitzer",
+     "art": "merkblatt",
+     "url": "https://www.weinfelden.ch/public/upload/assets/4801/Hundekontrolle%20Anmeldung%20f%C3%BCr%20Hundebesitzer.pdf?fp=1",
+     "hinweis": "Formular mit Angaben zum Halter und Hund, Chipnummer sowie Heimtierausweis"
+    },
+    {
+     "titel": "Einwohnerdienste und Hundekontrolle",
+     "art": "merkblatt",
+     "url": "https://www.weinfelden.ch/services/verwaltung/verwaltung/einwohnerdienste.html/254",
+     "hinweis": "Einwohnerdienste führen die Hundekontrolle"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-11"
+  },
+  {
+   "gemeinde": "Romanshorn",
+   "kanton": "TG",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Hundehaltung",
+     "art": "merkblatt",
+     "url": "https://www.romanshorn.ch/service/dienstleistungen-a-z.html/242/service/390",
+     "hinweis": "Anmeldung, Heimtierausweis, Versicherung, Ausbildung und AMICUS, verweist für den Steuerbetrag auf den Gebührentarif"
+    },
+    {
+     "titel": "Merkblatt Hundehaltung",
+     "art": "merkblatt",
+     "url": "https://www.romanshorn.ch/public/upload/assets/11365/Merkblatt%20Hundehaltung.pdf?fp=3",
+     "uebersicht": "https://www.romanshorn.ch/service/dienstleistungen-a-z.html/242/service/390",
+     "hinweis": "CHF 100/Jahr erster Hund, CHF 162.50/Jahr jeder weitere Hund | Version vom 03.05.2025"
+    },
+    {
+     "titel": "Gebührentarif ab 1. Januar 2026",
+     "art": "erlass",
+     "url": "https://www.romanshorn.ch/public/upload/assets/12577/Geb%C3%BChrentarif%20ab%201.%20Januar%202026.pdf?fp=2",
+     "uebersicht": "https://www.romanshorn.ch/politik/reglemente-und-verordnungen.html/229",
+     "hinweis": "Ziff. 700–702 | CHF 100/Jahr erster Hund, CHF 162.50/Jahr jeder weitere Hund | Ziff. 702 nennt zusätzlich CHF 500 für gewerbsmässige Zucht"
+    },
+    {
+     "titel": "Platzordnung Hundewiese",
+     "art": "erlass",
+     "url": "https://www.romanshorn.ch/public/upload/assets/10628/Platzordnung%20Hundewiese.pdf?fp=1",
+     "uebersicht": "https://www.romanshorn.ch/leben-wohnen/leben/hundewiese.html/682",
+     "hinweis": "Regelt Öffnungszeiten, Kotbeseitigung, Parkierung und Sanktionen bei Parkverstössen, kein Erlassdatum im PDF"
+    },
+    {
+     "titel": "Hundewiese",
+     "art": "merkblatt",
+     "url": "https://www.romanshorn.ch/leben-wohnen/leben/hundewiese.html/682",
+     "hinweis": "Freilauffläche, Leinenpflicht auf dem signalisierten Zugangsweg und saisonale Schliessungen"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-11"
+  },
+  {
+   "gemeinde": "St. Moritz",
+   "kanton": "GR",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Polizeigesetz der Gemeinde St. Moritz, Ausgabe 04/2025",
+     "art": "erlass",
+     "url": "https://www.gemeinde-stmoritz.ch/fileadmin/user_upload/bilder/gesetzessammlung/7.7._Polizeigesetz_042025.pdf",
+     "uebersicht": "https://www.gemeinde-stmoritz.ch/online-schalter/gesetze-quartierplaene",
+     "hinweis": "Art. 14, Art. 10a Steuergesetz | CHF 150/Jahr pro Hund | PDF enthält Hunderegeln und den Verweis auf Art. 10a des Gemeindesteuergesetzes, spätere Teilrevisionen separat beachten"
+    },
+    {
+     "titel": "Verordnung über die Ordnungsbussen, Teilrevision vom 26.11.2025",
+     "art": "erlass",
+     "url": "https://www.gemeinde-stmoritz.ch/fileadmin/user_upload/dokumente/pdf/gesetze/7.7.1_VO-Ordnungsbussen_Teilrevision_vom_26.11.2025_in_Kraft_am_01.02.2026.pdf",
+     "uebersicht": "https://www.gemeinde-stmoritz.ch/online-schalter/gesetze-quartierplaene",
+     "hinweis": "Art. 14 Abs. 1–3 PolG | Hundebussen CHF 50 für fehlendes Anleinen an bezeichneten Orten, CHF 100 für unbeaufsichtigtes Laufenlassen und CHF 100 für nicht beseitigten Kot"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-11"
+  },
+  {
+   "gemeinde": "Thusis",
+   "kanton": "GR",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Polizeigesetz der Gemeinde Thusis",
+     "art": "erlass",
+     "url": "https://thusis.ch/wp-content/uploads/2024/01/Polizeigesetz-der-Gemeinde-Thusis-ab-01.01.2024.pdf",
+     "uebersicht": "https://thusis.ch/politik/gesetzesammlung/",
+     "hinweis": "Art. 21, 22 | Art. 22 regelt Zutrittsverbote, Leinenpflicht, Aufsicht und Kotbeseitigung"
+    },
+    {
+     "titel": "Hundesteuer",
+     "art": "merkblatt",
+     "url": "https://thusis.ch/finanzen/hundesteuer/",
+     "hinweis": "CHF 100/Jahr erster Hund, CHF 180/Jahr jeder weitere Hund | Seite nennt auch Meldepflicht und Chipnummer, aber kein gesondertes Steuerjahr"
+    },
+    {
+     "titel": "Ordnungsbussenliste der Gemeinde Thusis",
+     "art": "erlass",
+     "url": "https://thusis.ch/wp-content/uploads/2024/01/2026.08.17-Ordnungsbussenliste-Gemeinde-Thusis-in-Kraft.pdf",
+     "uebersicht": "https://thusis.ch/politik/gesetzesammlung/",
+     "hinweis": "Art. 22 Abs. 1–4 PolG | Hundebussen CHF 100 bei Zutrittsverbot auf Spielplätzen und Friedhöfen, CHF 50 bei fehlendem Anleinen, CHF 100 bei fehlender Aufsicht und CHF 100 für liegengelassenen Hundekot"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Zizers",
+   "kanton": "GR",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Polizeigesetz der Gemeinde Zizers",
+     "art": "erlass",
+     "url": "https://www.zizers.ch/wp-content/uploads/2026/07/Polizeigesetz-nach-Beschluss-14.06.2026.pdf",
+     "uebersicht": "https://zizers.ch/gesetze-und-verordnungen/",
+     "hinweis": "Art. 18 | CHF 150–300/Jahr gesetzlicher Rahmen | Der Gemeindevorstand legt den konkreten Jahresansatz fest, kein gesonderter Ansatz 2026 oder 2027 gefunden"
+    },
+    {
+     "titel": "Ordnungsbussenverordnung Zizers 2026",
+     "art": "erlass",
+     "url": "https://www.zizers.ch/wp-content/uploads/2026/07/Ordnungsbussenverordnung-Zizers-2026.pdf",
+     "uebersicht": "https://zizers.ch/gesetze-und-verordnungen/",
+     "hinweis": "Art. 18 Abs. 1, 2, 4, 5 PolG | Bussen für fehlende Aufsicht CHF 150, Leinenverstoss CHF 100, Hundekot CHF 100 und fehlende Registrierung CHF 150, Datum im geöffneten PDF nicht eindeutig ausgewiesen"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Klosters",
+   "kanton": "GR",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Gemeindesteuergesetz",
+     "art": "erlass",
+     "url": "https://www.gemeindeklosters.ch/_doc/4931992",
+     "uebersicht": "https://www.gemeindeklosters.ch/reglemente",
+     "hinweis": "Art. 11–14 | CHF 100/Jahr erster Hund, CHF 150/Jahr jeder weitere Hund im selben Haushalt | Steuer gilt für Hunde über drei Monate, keine neuere Gebührenanpassung identifiziert"
+    },
+    {
+     "titel": "Einwohnerdienste, Hundekontrolle",
+     "art": "merkblatt",
+     "url": "https://www.gemeindeklosters.ch/aemter/9726",
+     "hinweis": "Einwohnerdienste sind für Hunderegistrierungen und AMICUS-Mutationen zuständig"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
+  },
+  {
+   "gemeinde": "Stein am Rhein",
+   "kanton": "SH",
+   "sprache": "de",
+   "paket": "C1",
+   "dokumente": [
+    {
+     "titel": "Polizeiverordnung der Stadt Stein am Rhein, Rechtsbuch 354.111",
+     "art": "erlass",
+     "url": "https://www.steinamrhein.ch/public/upload/assets/1943/354-111%20Polizeiverordnung.pdf?fp=2",
+     "uebersicht": "https://www.steinamrhein.ch/politik/rechtsbuch.html/373/opendcategory/257",
+     "hinweis": "Art. 23 | Leinenpflicht in Waldgebieten während der Setz- und Brutzeit vom 15. April bis 30. Juni, Kotbeseitigung, Aufsicht und mögliche Zutrittsverbote"
+    },
+    {
+     "titel": "Merkblatt Hundekontrolle",
+     "art": "merkblatt",
+     "url": "https://www.steinamrhein.ch/public/upload/assets/2562/Merkblatt_Hundekontrolle.pdf",
+     "hinweis": "CHF 150/Jahr erster Hund, CHF 200/Jahr jeder weitere Hund | Dokument undatiert, Betrag daher für 2026 oder 2027 nicht abschliessend bestätigt"
+    },
+    {
+     "titel": "Anmeldung Hund",
+     "art": "merkblatt",
+     "url": "https://www.steinamrhein.ch/verwaltung/online-schalter.html/401/product/293",
+     "hinweis": "Anmeldung innert 30 Tagen, Kopie Hundepass und Anschaffungsdatum erforderlich, Änderungen sind ebenfalls zu melden"
+    }
+   ],
+   "seite": false,
+   "stand": "offen",
+   "rang": 3
   }
  ]
 }

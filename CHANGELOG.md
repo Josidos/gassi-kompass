@@ -33,6 +33,9 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Abschnitt «Kette» der Ausbauliste gekürzt: Der Stand steht dort in wenigen Sätzen, die Chronik im Protokoll.
 - Abweichung, Entscheid von Joss offen: Der zweite Durchgang hat die Seite «Hundehaltung» der Gemeinde Zermatt mit WebFetch gelesen, obwohl der Abholdienst dort die Antwort 429 erhielt. Nach «Abholdienst» hätte sie auf die Klickliste gehört. Die Angaben daraus (Hundesteuer CHF 175, Leinenpflicht im Dorfkern, Anmeldung) bleiben vorerst auf der Seite. Die Kette hat die Klarstellung erhalten: Was der Abholdienst als «ABGEWIESEN» oder «ROBOTS» meldet, wird auch nicht mit WebFetch geholt.
 - Entscheid von Joss um 00:06 Uhr: «zermatt lassen». Die Angaben bleiben, die Regel gilt unverändert (`handbuch/freigaben.md`). Der Lauf bleibt auf Opus: Nach der Verbrauchsanzeige von Joss sind die Durchgänge der kleine Posten und die Sitzung der grosse. Die Sitzung löst darum nur noch Durchgänge aus.
+- Lieferung von Joss um 00:19 Uhr: erster Teil von Paket C1 (15 Gemeinden). Elf neu im Vorrat (Wil mit Rang 1, weil sein Polizeireglement schon bereitliegt), Uzwil dünn, Arosa steht schon, Kloten und Amriswil waren schon im Vorrat. Die zwei anderen Dateien waren schon eingeordnet.
+- Aufträge von Joss zwischen 00:13 und 00:21 Uhr (`handbuch/freigaben.md`): so schnell wie möglich fertig werden, danach die Funktionen der Ausbauliste, dazu alles auf Englisch. Reihenfolge in `BACKLOG.md`, Abschnitt 11. Die Kette läuft mit höchstens 20 statt 12 Durchgängen bis 03:00 Uhr.
+- `tools/abholen.py`: Kann das Programm die `robots.txt` einer Website nicht lesen, nennt `--robots` neu den Grund, und der nächste Versuch folgt am nächsten Tag statt nach fünf Tagen.
 - Stand um 00:15 Uhr: vier Durchgänge, 193 Gemeinden (vor der Kette 180).
 
 ## 2026-12-10, Kette Vorrat, Glied 4: Aesch, Sissach, Hochwald, Spreitenbach

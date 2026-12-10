@@ -25,7 +25,7 @@ Aus dem Vergleich mit anderen Seiten. Erst angehen, wenn alle Kantone erfasst si
 ## Später, nur nach Freigabe von Joss
 
 - «SEO» (Stichwort für Joss, vorgemerkt am 28.11.2026): Durchsicht der Seiten für Suchmaschinen mit fünf Skills aus `coreyhaines31/marketingskills` (MIT): seo-audit, programmatic-seo, schema, site-architecture, ai-seo. Claude liest die fünf Dateien im Original, ein Unteragent geht die Seiten damit durch, die Befunde gehen an Joss. Eingebaut werden höchstens diese fünf.
-- Englisch und weitere Sprachen
+- Englisch: am 11.12.2026 von Joss freigegeben, siehe `BACKLOG.md`, Abschnitt 11. Weitere Sprachen: nicht freigegeben.
 - Anzeigen und Affiliate-Links
 - Impressum und Datenschutzerklärung
 - Idee von Joss vom 26.11.2026 für ein späteres Update: das Ganze als App für App Store und Play Store, gestaltet mit Impeccable. Braucht Entwicklerkonten auf seinen Namen (Apple jährlich, Google einmalig) und damit sein Geld und seine Angaben. Apple lehnt Apps ab, die nur eine Website einpacken: Die App braucht eigenen Nutzen, zum Beispiel Regeln am Standort, den Wald-Status von heute, gemerkte Orte, Benutzung ohne Netz. Vorschlag für die Reihenfolge: zuerst die Website installierbar machen (Web-App mit Symbol und Offline-Lesen, ohne Konten und Kosten), danach die Stores. Erst nach seinem Entscheid. Am 27.11.2026 hat Joss die installierbare Web-App abgelehnt («ich will keine Web-App»). Eine App für die Stores bleibt eine Idee für später.

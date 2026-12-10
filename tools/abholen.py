@@ -37,6 +37,7 @@ Regeln beim Holen:
     verbietet, holt das Programm nicht (Stand «ROBOTS»). Weist ein Server den Abruf ab (401, 403, 429),
     heisst der Stand «ABGEWIESEN». Nichts davon wird umgangen.
   - Geholt wird ein Eintrag, wenn er neu oder geändert ist oder der letzte Versuch 5 Tage her ist.
+    War robots.txt nicht lesbar, folgt der nächste Versuch schon am nächsten Tag.
   - Zwischen zwei Abrufen bei derselben Website liegen mindestens 2 Sekunden.
   - PDF: Text aus der Textschicht, Seite für Seite. Seiten ohne Text liest die Texterkennung (Tesseract).
     Ist ein PDF ein Scan, bleibt die Datei auf dem Zweig, damit der Lauf Zahlen am Seitenbild prüfen kann.
@@ -251,7 +252,8 @@ class Robots:
             self.auskunft[basis] = {"stand": f"robots.txt nicht lesbar ({e.code})"}
             return None
         except Exception as e:
-            self.auskunft[basis] = {"stand": f"robots.txt nicht lesbar ({type(e).__name__})"}
+            grund = str(getattr(e, "reason", "") or e)[:90]
+            self.auskunft[basis] = {"stand": f"robots.txt nicht lesbar ({type(e).__name__}: {grund})"}
             return None
 
     def regeln(self, url):
@@ -721,7 +723,8 @@ def holen(stand_ordner, ziel):
                 neu[key] = vorher
                 zahl["geblieben"] += 1
                 continue
-            if alter(vorher.get("versuch")) < ERNEUERN_TAGE:
+            bald = "robots.txt nicht lesbar" in json.dumps(vorher, ensure_ascii=False)   # am nächsten Tag wieder
+            if alter(vorher.get("versuch")) < (1 if bald else ERNEUERN_TAGE):
                 uebernimm(key, vorher)
                 zahl["geblieben"] += 1
                 continue
