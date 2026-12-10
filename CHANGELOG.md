@@ -2,6 +2,17 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-10, Kette Abholdienst, Glied 2: Courrendlin, Courgenay, Le Noirmont, Arosa
+
+- Glied 2 der Kette (Start 20:49 Uhr), letztes Glied. Kein Nachprüfen, keine Link-Prüfung, keine Lücke, wie die Kette vorgibt. Kette beendet, in `BACKLOG.md` wieder «keine Kette».
+- Neu (4 Gemeinden, Texte vom Abholdienst, Abruf 8. Dezember 2026; alle vier Erlasse sind Scans, Beträge, Daten, Fristen und Artikel am Seitenbild geprüft):
+  - Courrendlin (JU), französisch: Règlement concernant la garde et la taxe des chiens vom 24. Juni 2019, in Kraft seit 25. Juni 2019 (auf «Règlements communaux» verlinkt, heute abgerufen): Leine auf der voie publique, Verbote auf Spielplätzen, Planschbecken, Friedhöfen und in Schulanlagen, Anmeldung innert 10 Tagen, Verlust an die Gemeindeverwaltung, Bussen CHF 50 bis 5000. Seite «Annonce de chien» (Merkblatt): Taxe CHF 80 im Mai, Anmeldung am Guichet virtuel oder an der Gemeindekasse mit Impfausweis und Chipnummer. Die Seite nennt bei Friedhöfen, Schulen und Spielplätzen Leinenpflicht statt Verbot: übernommen ist das Reglement, Lücke eingetragen.
+  - Courgenay (JU), französisch: Reglement vom 30. Mai 2005, genehmigt am 26. August 2005 (OCR las «28»): Leine, Verbote, Anmeldung innert 30 Tagen, Verlust an die Police locale, Bussen CHF 50 bis 1000. Dazu heute abgerufen: Seite «Taxes communales» (CHF 45 im Ort, CHF 35 ausserhalb, ohne Jahr) und Seite «Chiens» (Meldung an AMICUS innert 10 Tagen).
+  - Le Noirmont (JU), französisch: Règlement sur les chiens vom 19. Februar 2003, genehmigt am 24. April 2003: Leine, Verbote samt Umgebung der Schulanlagen, Anmeldung innert 30 Tagen, Rückerstattung von CHF 20 der Taxe nach einem Erziehungskurs, Verlust an die Police locale, Bussen CHF 50 bis 1000. Règlement de sécurité locale (16. Dezember 2024, geändert 15. Juni 2026), Art. 21: verweist auf das Hundereglement, Verbot, Strassen, Plätze, Brunnen und Teiche verschmutzen zu lassen. Betrag der Taxe nicht belegt.
+  - Arosa (GR): Polizeigesetz 610.100 vom 3. März 2024, in Kraft seit 1. Dezember 2024, Art. 42 bis 44 und 57: Meldung bei der Gemeindepolizei innert 14 Tagen, Hundesteuer höchstens CHF 300 (Betrag legt der Gemeindevorstand fest, nicht belegt), Leine unter anderem im Wald, an Waldrändern, in Wildruhezonen und auf Weiden ohne Jahreszeit, Verbote in Gebäuden, Kotpflicht überall, Bussen CHF 50 bis 5000. Das Reglement 610.110 gab erneut client_error.
+- Übersetzungen: 8 Dateien vom `uebersetzer`, abgenommen, eine Stelle geändert (Courgenay de und it: erfundener Name «Tarif der Gemeindetaxen» gestrichen).
+- Abholliste: fünf verwendete Einträge gestrichen (16 bleiben).
+
 ## 2026-12-10, Kette Abholdienst, Glied 1: Grenchen, Chiasso, Collina d'Oro, Ascona
 
 - Glied 1 der Kette (Start 20:36 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine Lücke, wie die Kette vorgibt.

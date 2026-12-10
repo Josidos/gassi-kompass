@@ -1,0 +1,62 @@
+{
+  "id": "arosa",
+  "kanton": "gr",
+  "bfs": 3921,
+  "uebersetzt_aus": "de",
+  "original": "5ed8bcbd21de",
+  "name": "Commune d'Arosa",
+  "ort": "Arosa",
+  "in_ort": "dans la commune d'Arosa",
+  "hinweis_heute": "Dans la commune d'Arosa, votre chien doit être tenu en laisse en forêt, à la lisière, dans les zones de tranquillité pour la faune et dans les zones pâturées, sans que le Polizeigesetz (loi de police) indique de saison.",
+  "einleitung": "La commune d'Arosa règle les chiens dans son Polizeigesetz (loi de police) du 3 mars 2024, en vigueur depuis le 1er décembre 2024. Le Gemeindevorstand (exécutif communal) peut imposer la laisse pour d'autres zones et les signale sur place.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "en forêt, à la lisière, dans les zones de tranquillité pour la faune, sur les pâturages",
+      "text": "Vous ne pouvez pas laisser votre chien courir sans surveillance. Vous le tenez en laisse dans les périmètres des écoles et des jardins d'enfants, sur les places de jeux et les installations sportives, dans les établissements de restauration, dans les parcs publics, en forêt, à la lisière, dans les zones de tranquillité pour la faune et dans les zones pâturées (art. 44 al. 1 et 2). Pour d'autres zones, le Gemeindevorstand (exécutif communal) peut imposer la laisse. Ces zones sont signalées (art. 44 al. 3).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "administration, écoles, bains, églises, cimetières",
+      "text": "Vous ne pouvez emmener aucun chien dans les bâtiments administratifs et scolaires, dans les piscines, les églises, les cimetières, les salles de concert, les théâtres et les cinémas. Les chiens guides et d'assistance font exception. Le Gemeindevorstand peut autoriser des exceptions (art. 44 al. 4).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 14 jours à la Gemeindepolizei (police communale)",
+      "text": "Si vous habitez à Arosa ou y séjournez sans interruption plus de 3 mois, vous annoncez à la Gemeindepolizei dans les 14 jours: un nouveau chien, un changement de détenteur, votre départ et la mort du chien. L'obligation d'annoncer commence dès que le chien a quatre mois (art. 42).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 300 au plus par chien et par an",
+      "text": "Vous payez un impôt annuel pour chaque chien. Le Gemeindevorstand en fixe le montant chaque année jusqu'à fin décembre pour l'année suivante. Il s'élève à CHF 300 au plus par chien. Si vous ne détenez pas le chien toute l'année, vous payez au prorata, mais au moins pour quatre mois. Les chiens formés à des fonctions particulières et reconnus sont exonérés (art. 43).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à ramasser sur tout le territoire communal",
+      "text": "Sur tout le territoire communal, vous devez ramasser et éliminer les crottes de votre chien. Les chiens de protection des troupeaux et les chiens de conduite en service font exception (art. 44 al. 6).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "de CHF 50 à CHF 5000",
+      "text": "Quiconque enfreint le Polizeigesetz ou les règlements et décisions fondés sur celui-ci est puni d'une amende de CHF 50 à CHF 5000. Dans les cas légers, un avertissement peut suffire (art. 57).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "arosa",
+  "kanton": "gr",
+  "bfs": 3921,
+  "name": "Gemeinde Arosa",
+  "ort": "Arosa",
+  "in_ort": "in der Gemeinde Arosa",
+  "geprueft": "2026-12-10",
+  "hinweis_heute": "In der Gemeinde Arosa gehört dein Hund im Wald, an Waldrändern, in Wildruhezonen und in beweideten Gebieten an die Leine, ohne dass das Polizeigesetz eine Jahreszeit nennt.",
+  "einleitung": "Die Gemeinde Arosa regelt Hunde in ihrem Polizeigesetz vom 3. März 2024, in Kraft seit 1. Dezember 2024. Der Gemeindevorstand kann für weitere Gebiete eine Leinenpflicht verfügen und kennzeichnet sie vor Ort.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "im Wald, an Waldrändern, in Wildruhezonen, auf Weiden",
+      "text": "Du darfst deinen Hund nicht ohne Aufsicht laufen lassen. An der Leine führst du ihn auf Schulhaus- und Kindergartenarealen, auf Spielplätzen und Sportanlagen, in Gastwirtschaftsbetrieben, in öffentlichen Parkanlagen, im Wald, an Waldrändern, in Wildruhezonen und in beweideten Gebieten (Art. 44 Abs. 1 und 2). Für weitere Gebiete kann der Gemeindevorstand eine Leinenpflicht verfügen. Diese Gebiete sind gekennzeichnet (Art. 44 Abs. 3).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Verwaltung, Schulen, Bäder, Kirchen, Friedhöfe",
+      "text": "In Verwaltungs- und Schulgebäude, in Schwimmanlagen, Kirchen, Friedhöfe, Konzertsäle, Theater und Kinos darfst du keinen Hund mitnehmen. Führ- und Assistenzhunde sind ausgenommen. Der Gemeindevorstand kann Ausnahmen bewilligen (Art. 44 Abs. 4).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 14 Tagen bei der Gemeindepolizei",
+      "text": "Wohnst du in Arosa oder hältst du dich ununterbrochen mehr als 3 Monate hier auf, meldest du der Gemeindepolizei innert 14 Tagen: einen neuen Hund, einen Halterwechsel, deinen Wegzug und den Tod des Hundes. Die Meldepflicht beginnt, sobald der Hund vier Monate alt ist (Art. 42).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "höchstens CHF 300 pro Hund und Jahr",
+      "text": "Für jeden Hund zahlst du eine jährliche Steuer. Ihre Höhe bestimmt der Gemeindevorstand jeweils bis Ende Dezember für das folgende Jahr. Sie beträgt höchstens CHF 300 pro Hund. Hältst du den Hund nicht das ganze Jahr, zahlst du anteilig, mindestens aber für vier Monate. Für besondere Funktionen ausgebildete und anerkannte Hunde sind befreit (Art. 43).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "auf dem ganzen Gemeindegebiet aufnehmen",
+      "text": "Auf dem ganzen Gemeindegebiet musst du den Kot deines Hundes aufnehmen und entsorgen. Ausgenommen sind Herdenschutz- und Hütehunde im Einsatz (Art. 44 Abs. 6).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 50 bis CHF 5000",
+      "text": "Wer gegen das Polizeigesetz oder die darauf gestützten Reglemente und Verfügungen verstösst, wird mit einer Busse von CHF 50 bis CHF 5000 bestraft. In leichten Fällen kann es bei einer Verwarnung bleiben (Art. 57).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    }
+  ]
+}
