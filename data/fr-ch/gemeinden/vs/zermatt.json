@@ -1,0 +1,59 @@
+{
+  "id": "zermatt",
+  "kanton": "vs",
+  "bfs": 6300,
+  "uebersetzt_aus": "de",
+  "original": "91be474fcf30",
+  "name": "Zermatt",
+  "ort": "Zermatt",
+  "in_ort": "à Zermatt",
+  "einleitung": "Dans le village de Zermatt, les chiens doivent être tenus en laisse. Le plan «Leinenpflicht Zermatt Dorf» (laisse obligatoire dans le village de Zermatt) de la commune montre où exactement, ainsi que des zones interdites et un espace de liberté pour chiens. L'impôt sur les chiens et l'annonce passent par les Einwohnerdienste (services aux habitants).",
+  "freilaufzonen": [
+    {
+      "name": "Entre la Vispa et la Schluhmattstrasse",
+      "marken": [
+        "dans le village"
+      ],
+      "text": "Le plan de la commune montre un espace de liberté pour chiens entre la Vispa et la Schluhmattstrasse."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "vs_zermatt_leinenplan"
+  ],
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 175 par an",
+      "text": "L'impôt sur les chiens s'élève à CHF 175 par an. La commune le facture chaque année. Si vous emménagez à Zermatt avec un chien, vous apportez à l'annonce la quittance de l'impôt sur les chiens que vous avez déjà payé pour l'année en cours.",
+      "quellen": [
+        "vs_zermatt_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans le centre du village et sur les chemins publics",
+      "text": "La laisse est obligatoire dans le centre du village et sur les chemins publics. La zone avec laisse obligatoire figure sur le plan «Leinenpflicht Zermatt Dorf»: sur le plan, elle va de Spiss à Tuftra.",
+      "quellen": [
+        "vs_zermatt_hundehaltung",
+        "vs_zermatt_leinenplan"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux, cours d'école, parcs, cimetière",
+      "text": "Le plan de la commune montre ces zones interdites: les places de jeux pour enfants Obere Matten, les cours d'école, les parcs et le cimetière, la place de jeux pour enfants et le parc «Winkelmatten» ainsi que le Sportplatz Chrome. Les crottes de chien vont dans les ordures ménagères, pas dans le compost. Vous ne laissez pas les sachets dans la nature ni en forêt.",
+      "quellen": [
+        "vs_zermatt_leinenplan",
+        "vs_zermatt_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès des Einwohnerdienste",
+      "text": "Si vous habitez à Zermatt et détenez un chien, vous l'annoncez aux Einwohnerdienste, Kirchplatz 3, 3920 Zermatt. Vous devez apporter le passeport du chien et une attestation suisse valable de l'assurance responsabilité civile, en cas de changement de commune ou de canton en plus la quittance de l'impôt sur les chiens de l'année en cours.",
+      "quellen": [
+        "vs_zermatt_hundehaltung"
+      ]
+    }
+  ]
+}

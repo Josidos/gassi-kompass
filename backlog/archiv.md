@@ -636,3 +636,10 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
 
 - [x] (2026-12-10, Kette Vorrat, Glied 1: Karte «Friedhof» aus § 11 Abs. 2 des Reglements vom 23. September 2004, Text vom Abholdienst) Lenzburg (AG), Friedhof: Das Polizeireglement nennt den Friedhof als Leinenort (§ 17 Abs. 3), gibt aber dem Bestattungs- und Friedhofsreglement Vorrang (§ 1 Abs. 2). Das Reglement (`lenzburg.ch/_rtr/publikation_492796`) gab das Abrufwerkzeug nicht frei. Bis es gelesen ist, steht der Friedhof nicht auf der Seite.
+
+## Archiviert am 2026-12-10
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Birsfelden (BL): Reglement über die Hundehaltung Nr. 8.3-1, § 4, Stand 1. Januar 2018 (Leine auf Schularealen, Sportanlagen, Spielplätzen, in Naturschutzgebieten). Erledigt am 2026-12-10 (Kette Vorrat, Glied 2).
+- [x] Oberwil (BL): Hundereglement vom 16. Juni 2014, § 5 (Leine an verkehrsreichen Strassen). Erledigt am 2026-12-10 (Kette Vorrat, Glied 2): Reglement vom 30. März 2011 (geändert 2016), Hundegebühr CHF 140, Ordnungsbusse Leine CHF 100.

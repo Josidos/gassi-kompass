@@ -1,0 +1,58 @@
+{
+  "id": "zermatt",
+  "kanton": "vs",
+  "bfs": 6300,
+  "name": "Zermatt",
+  "ort": "Zermatt",
+  "in_ort": "in Zermatt",
+  "geprueft": "2026-12-10",
+  "einleitung": "Im Dorf Zermatt gilt für Hunde Leinenpflicht. Wo genau, zeigt der Plan «Leinenpflicht Zermatt Dorf» der Gemeinde, dazu Verbotszonen und eine Freilaufzone. Hundesteuer und Anmeldung laufen über die Einwohnerdienste.",
+  "freilaufzonen": [
+    {
+      "name": "Zwischen Vispa und Schluhmattstrasse",
+      "marken": [
+        "im Dorf"
+      ],
+      "text": "Der Plan der Gemeinde zeigt eine Freilaufzone zwischen der Vispa und der Schluhmattstrasse."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "vs_zermatt_leinenplan"
+  ],
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 175 pro Jahr",
+      "text": "Die Hundesteuer beträgt CHF 175 pro Jahr. Die Gemeinde stellt sie jährlich in Rechnung. Ziehst du mit Hund nach Zermatt, bringst du zur Anmeldung die Quittung der Hundesteuer mit, die du für das laufende Jahr schon bezahlt hast.",
+      "quellen": [
+        "vs_zermatt_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "im Dorfkern und auf öffentlichen Wegen",
+      "text": "Im Dorfkern und auf öffentlichen Wegen gilt Leinenpflicht. Die Zone mit Leinenpflicht zeigt der Plan «Leinenpflicht Zermatt Dorf»: Sie reicht auf dem Plan von Spiss bis Tuftra.",
+      "quellen": [
+        "vs_zermatt_hundehaltung",
+        "vs_zermatt_leinenplan"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze, Schulplätze, Parkanlagen, Friedhof",
+      "text": "Der Plan der Gemeinde zeigt diese Verbotszonen: die Kinderspielplätze Obere Matten, Schulplätze, Parkanlagen und den Friedhof, den Kinderspielplatz und die Parkanlage «Winkelmatten» sowie den Sportplatz Chrome. Hundekot gehört in den Kehricht, nicht in den Kompost. Die Beutel lässt du nicht in der Natur oder im Wald liegen.",
+      "quellen": [
+        "vs_zermatt_leinenplan",
+        "vs_zermatt_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei den Einwohnerdiensten",
+      "text": "Wer in Zermatt wohnt und einen Hund hält, meldet ihn bei den Einwohnerdiensten an, Kirchplatz 3, 3920 Zermatt. Mitbringen musst du den Hundepass und einen gültigen schweizerischen Nachweis der Haftpflichtversicherung, bei einem Orts- oder Kantonswechsel dazu die Quittung der Hundesteuer des laufenden Jahres.",
+      "quellen": [
+        "vs_zermatt_hundehaltung"
+      ]
+    }
+  ]
+}

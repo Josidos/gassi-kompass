@@ -1,0 +1,48 @@
+{
+  "id": "muenchenstein",
+  "kanton": "bl",
+  "bfs": 2769,
+  "uebersetzt_aus": "de",
+  "original": "229ccbd3d3e7",
+  "name": "Münchenstein",
+  "ort": "Münchenstein",
+  "in_ort": "à Münchenstein",
+  "einleitung": "Münchenstein règle la détention de chiens dans le Reglement über die Hundehaltung (règlement sur la détention de chiens), en vigueur depuis le 1er janvier 2006 (état au 1er janvier 2022). L'émolument est fixé par la Gebührenordnung (règlement des émoluments) du Gemeinderat (conseil communal), les amendes d'ordre figurent dans l'annexe du règlement.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 150 par chien et par an",
+      "text": "L'émolument est de CHF 150 par chien et par an. Il est perçu par année civile. Si vous annoncez votre chien après le 30 juin, vous payez la moitié. En cas de changement de détenteur, de départ ou de décès du chien, rien n'est remboursé. Les frais de rappel sont de CHF 30.",
+      "quellen": [
+        "bl_muenchenstein_gebuehren",
+        "bl_muenchenstein_hundereglement",
+        "bl_muenchenstein_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "routes, pistes cyclables, installations sportives, aires scolaires",
+      "text": "Votre chien doit être tenu en laisse sur les routes à fort trafic et sur les pistes cyclables, dans les installations sportives, les aires scolaires et les réserves naturelles, pendant la période de nidification et de mise bas du 1er avril au 31 juillet en forêt et dans les zones proches de la forêt, et lorsque les autorités l'ordonnent. Un chien que vous ne pouvez pas tenir sous contrôle, vous le tenez toujours en laisse. Vous ne pouvez jamais le laisser courir en liberté sans surveillance. Vous ramassez les crottes sur le domaine public et sur le terrain privé d'autrui, les sachets vont dans une poubelle publique.",
+      "quellen": [
+        "bl_muenchenstein_hundereglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 14 jours auprès de l'administration communale",
+      "text": "Vous annoncez votre chien à l'administration communale dans les 14 jours suivant l'arrivée ou l'acquisition. Vous devez remettre le passeport du chien ou le carnet de vaccination, une confirmation de l'assurance responsabilité civile avec une somme de couverture d'au moins 3 millions de francs et la preuve du numéro de la puce. Vous devez désannoncer le chien en cas de départ, de changement de place et de décès. Vous annoncez à la commune un chien échappé ou un chien recueilli dans les deux jours.",
+      "quellen": [
+        "bl_muenchenstein_hundehaltung",
+        "bl_muenchenstein_hundereglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 à 300, sinon jusqu'à CHF 5000",
+      "text": "L'amende d'ordre est de CHF 100 si vous ne respectez pas la laisse obligatoire ou un accès interdit ou si vous annoncez votre chien en retard, de CHF 150 si vous le laissez courir sans surveillance, de CHF 200 si vous ne ramassez pas immédiatement les crottes ou si vous éliminez mal les sachets, et de CHF 300 si vous ne l'annoncez pas du tout. D'autres infractions peuvent être punies d'amendes de CHF 200 à CHF 5000. Les amendes d'ordre sont infligées par la Gemeindepolizei Münchenstein (police communale de Münchenstein), la Polizei Basel-Landschaft (police de Bâle-Campagne) et la Fluraufsicht (surveillance des champs).",
+      "quellen": [
+        "bl_muenchenstein_hundereglement"
+      ]
+    }
+  ]
+}

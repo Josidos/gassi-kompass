@@ -1,0 +1,47 @@
+{
+  "id": "muenchenstein",
+  "kanton": "bl",
+  "bfs": 2769,
+  "name": "Münchenstein",
+  "ort": "Münchenstein",
+  "in_ort": "in Münchenstein",
+  "geprueft": "2026-12-10",
+  "einleitung": "Münchenstein regelt die Hundehaltung im Reglement über die Hundehaltung, das seit 1. Januar 2006 gilt (Stand 1. Januar 2022). Die Gebühr legt die Gebührenordnung des Gemeinderats fest, die Ordnungsbussen stehen im Anhang des Reglements.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 150 pro Hund und Jahr",
+      "text": "Die Gebühr beträgt CHF 150 pro Hund und Jahr. Sie wird pro Kalenderjahr erhoben. Meldest du deinen Hund nach dem 30. Juni an, zahlst du die Hälfte. Bei Halterwechsel, Wegzug oder Tod des Hundes gibt es kein Geld zurück. Die Mahngebühr beträgt CHF 30.",
+      "quellen": [
+        "bl_muenchenstein_gebuehren",
+        "bl_muenchenstein_hundereglement",
+        "bl_muenchenstein_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Velowege, Sportanlagen, Schulareale",
+      "text": "An die Leine gehört dein Hund an verkehrsreichen Strassen und auf Velowegen, auf Sportanlagen, Schularealen und in Naturschutzgebieten, während der Brut- und Setzzeit vom 1. April bis 31. Juli im Wald und in waldnahen Gebieten und wenn die Behörden es anordnen. Einen Hund, den du nicht unter Kontrolle halten kannst, führst du immer an der Leine. Unbeaufsichtigt frei laufen lassen darfst du ihn nie. Den Kot nimmst du auf öffentlichem und fremdem privatem Areal auf, die Säcke gehören in einen öffentlichen Abfallbehälter.",
+      "quellen": [
+        "bl_muenchenstein_hundereglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 14 Tagen bei der Gemeindeverwaltung",
+      "text": "Du meldest deinen Hund innert 14 Tagen nach Zuzug oder Anschaffung bei der Gemeindeverwaltung an. Einreichen musst du den Hundepass oder den Impfausweis, eine Bestätigung der Haftpflichtversicherung mit einer Deckungssumme von mindestens 3 Millionen Franken und den Nachweis der Chipnummer. Abmelden musst du den Hund bei Wegzug, Umplatzierung und Tod. Einen entlaufenen oder einen zugelaufenen Hund meldest du der Gemeinde innert zwei Tagen.",
+      "quellen": [
+        "bl_muenchenstein_hundehaltung",
+        "bl_muenchenstein_hundereglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 bis 300, sonst bis CHF 5000",
+      "text": "Die Ordnungsbusse beträgt CHF 100, wenn du die Leinenpflicht oder ein Zutrittsverbot missachtest oder deinen Hund verspätet anmeldest, CHF 150, wenn du ihn unbeaufsichtigt laufen lässt, CHF 200, wenn du den Kot nicht sofort einsammelst oder die Kotsäcke falsch entsorgst, und CHF 300, wenn du ihn gar nicht anmeldest. Andere Verstösse können mit Bussen von CHF 200 bis CHF 5000 bestraft werden. Ordnungsbussen verteilen die Gemeindepolizei Münchenstein, die Polizei Basel-Landschaft und die Fluraufsicht.",
+      "quellen": [
+        "bl_muenchenstein_hundereglement"
+      ]
+    }
+  ]
+}

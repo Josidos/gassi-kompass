@@ -1,0 +1,46 @@
+{
+  "id": "oberwil",
+  "kanton": "bl",
+  "bfs": 2771,
+  "name": "Oberwil (BL)",
+  "ort": "Oberwil",
+  "in_ort": "in Oberwil",
+  "geprueft": "2026-12-10",
+  "einleitung": "Oberwil regelt die Hundehaltung im Reglement über die Hundehaltung, das seit 1. Juli 2011 gilt und 2016 geändert wurde. Die Busse für einen Verstoss gegen den Leinenzwang steht in der Ordnungsbussenliste zum Polizeireglement.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 140 pro Hund und Jahr",
+      "text": "Die Hundegebühr beträgt CHF 140 pro Hund und Jahr, der erste Hofhund ist gebührenfrei. Sie wird pro Kalenderjahr erhoben, im ersten Jahr anteilmässig ab Beginn der Gebührenpflicht. Bei Halterwechsel und Wegzug gibt es kein Geld zurück. Stirbt der Hund bis zum 30. Juni, erhältst du die Hälfte der Jahresgebühr zurück, wenn du eine Bestätigung über den Todeszeitpunkt vorlegst. Hast du für deinen Hund schon in einer anderen Gemeinde oder einem anderen Kanton Gebühren bezahlt, zahlst du in Oberwil erst ab dem Folgejahr. Das Reglement lässt dem Gemeinderat einen Rahmen von CHF 110 bis 180.",
+      "quellen": [
+        "bl_oberwil_hundegebuehr",
+        "bl_oberwil_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen, Wald von April bis Juli",
+      "text": "An die Leine gehört dein Hund an verkehrsreichen Strassen, während der Hauptsetz- und Brutzeit von April bis Juli im Wald und an den Waldsäumen und wenn der Kantonstierarzt es anordnet. In der übrigen Zeit gilt die Leinenpflicht für Hunde, die nicht unter Kontrolle gehalten werden können und die Wege verlassen. Unbeaufsichtigt frei laufen lassen darfst du deinen Hund nie. Den Kot nimmst du auf öffentlichem und fremdem privatem Areal auf, ausser in Hundetoiletten.",
+      "quellen": [
+        "bl_oberwil_hundereglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 14 Tagen bei den Einwohnerdiensten",
+      "text": "Du meldest deinen Hund innert 14 Tagen bei den Einwohnerdiensten an, Hauptstrasse 24, 4104 Oberwil. Die Gemeinde verlangt dafür das Impfbüchlein und eine Kopie der Police der Haftpflichtversicherung. Auch Hunde mit Spezialausbildung und Hofhunde sind meldepflichtig. Die Weitergabe oder den Tod des Hundes meldest du ebenfalls innert 14 Tagen.",
+      "quellen": [
+        "bl_oberwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 für die Leine, sonst bis CHF 5000",
+      "text": "Wer den Leinenzwang missachtet, zahlt eine Ordnungsbusse von CHF 100. Andere Verstösse gegen das Reglement können mit Bussen bis CHF 5000 bestraft werden, sofern nicht kantonales Recht vorgeht.",
+      "quellen": [
+        "bl_oberwil_bussen",
+        "bl_oberwil_hundereglement"
+      ]
+    }
+  ]
+}

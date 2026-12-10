@@ -2,6 +2,19 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-10, Kette Vorrat, Glied 2: Zermatt, Birsfelden, Münchenstein, Oberwil
+
+- Glied 2 der Kette (Start 23:25 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.
+- Neu (4 Gemeinden):
+  - Zermatt (VS), `https://gassi-kompass.ch/vs/zermatt/`: Plan «Leinenpflicht Zermatt Dorf» (Scan ohne Datum, Abholdienst, Abruf 10. Dezember 2026, am Seitenbild geprüft): Zone mit Leinenpflicht im Dorf, Verbotszonen (Kinderspielplätze Obere Matten, Schulplätze, Parkanlagen und Friedhof, Kinderspielplatz und Parkanlage Winkelmatten, Sportplatz Chrome), Freilaufzone zwischen Vispa und Schluhmattstrasse. Seite «Hundehaltung» der Einwohnerdienste (heute abgerufen, verlinkt den Plan): Hundesteuer CHF 175 pro Jahr, Leinenpflicht im Dorfkern und auf öffentlichen Wegen, Anmeldung mit Unterlagen.
+  - Birsfelden (BL), `https://gassi-kompass.ch/bl/birsfelden/`: Reglement über die Hundehaltung SRS 8.3-1, in Kraft seit 1. Januar 2018 (Abholdienst, Abruf 10. Dezember 2026): Gebühr CHF 150, Leine auf Schularealen, Sportanlagen, Spielplätzen und in Naturschutzgebieten, Anmeldung innert 14 Tagen, Bussen bis CHF 5000.
+  - Münchenstein (BL), `https://gassi-kompass.ch/bl/muenchenstein/`: Reglement über die Hundehaltung (Stand 1. Januar 2022) mit Ordnungsbussenliste, Gebührenordnung (Stand 1. Januar 2022) und Seite «Hundehaltung und -gebühren» (alle Abholdienst, Abruf 10. Dezember 2026): CHF 150, halbe Gebühr nach dem 30. Juni, Leinenorte, Anmeldung innert 14 Tagen, Ordnungsbussen CHF 100 bis 300. Birsufer, Verwaltungsgebäude und Friedhof aus der Recherche stehen in der geltenden Fassung nicht mehr.
+  - Oberwil (BL), `https://gassi-kompass.ch/bl/oberwil/`: Reglement über die Hundehaltung vom 30. März 2011 (geändert 2016), Seiten «Hundegebühr» und «Hundekontrolle», Ordnungsbussenliste vom 21. Oktober 2021 (alle Abholdienst, Abruf 10. Dezember 2026): CHF 140, Leine an verkehrsreichen Strassen, Anmeldung innert 14 Tagen bei den Einwohnerdiensten, Ordnungsbusse Leine CHF 100. Weggelassen: Sachkundenachweis nach § 3 des Reglements, weil die Seite der Gemeinde ihn zur Anmeldung nicht verlangt. Lücke eingetragen.
+- Zurückgestellt: Solothurn (SO), zum zweiten Mal. Gebührentarif ohne Hund, Friedhofreglement gilt nur bis 31. Dezember 2026, Betrag der Hundesteuer weiterhin nicht belegt.
+- Übersetzungen: 8 Dateien vom `uebersetzer`, abgenommen, zwei Stellen geändert (Birsfelden fr und it: «nach Aufwand»; Münchenstein fr und it: «Ordnungsbussen verhängen»).
+- Abholliste: zwölf Einträge gestrichen (41 bleiben), darunter Zermatt v2 und v3 (429): Polizeireglement auf der Klickliste. Vorrat: vier Gemeinden auf «erledigt». Nachschub nicht nötig (Dokumente für 28 Gemeinden).
+- Kein nächstes Glied ausgelöst: Nach dem Handbuch löst die Sitzung jedes Glied aus.
+
 ## 2026-12-10, Kette Vorrat, Glied 1: Bellinzona, Lenzburg, Richterswil, Grindelwald
 
 - Glied 1 der Kette (Start 23:14 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.

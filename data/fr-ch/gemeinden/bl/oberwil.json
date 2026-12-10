@@ -1,0 +1,47 @@
+{
+  "id": "oberwil",
+  "kanton": "bl",
+  "bfs": 2771,
+  "uebersetzt_aus": "de",
+  "original": "420b103330c5",
+  "name": "Oberwil (BL)",
+  "ort": "Oberwil",
+  "in_ort": "à Oberwil",
+  "einleitung": "Oberwil règle la détention de chiens dans le Reglement über die Hundehaltung (règlement sur la détention de chiens), en vigueur depuis le 1er juillet 2011 et modifié en 2016. L'amende pour une infraction à la laisse obligatoire figure dans la Ordnungsbussenliste zum Polizeireglement (liste des amendes d'ordre du règlement de police).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 140 par chien et par an",
+      "text": "L'émolument pour les chiens est de CHF 140 par chien et par an, le premier chien de ferme est exempté. Il est perçu par année civile, la première année au prorata à partir du début de l'assujettissement. En cas de changement de détenteur et de départ, rien n'est remboursé. Si le chien meurt jusqu'au 30 juin, vous recevez la moitié de l'émolument annuel en retour si vous présentez une confirmation de la date du décès. Si vous avez déjà payé des émoluments pour votre chien dans une autre commune ou un autre canton, vous ne payez à Oberwil qu'à partir de l'année suivante. Le règlement laisse au Gemeinderat (conseil communal) une marge de CHF 110 à 180.",
+      "quellen": [
+        "bl_oberwil_hundegebuehr",
+        "bl_oberwil_hundereglement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "routes à fort trafic, forêt d'avril à juillet",
+      "text": "Votre chien doit être tenu en laisse sur les routes à fort trafic, pendant la période principale de mise bas et de nidification d'avril à juillet en forêt et en lisière et lorsque le vétérinaire cantonal l'ordonne. Le reste du temps, la laisse est obligatoire pour les chiens qui ne peuvent pas être tenus sous contrôle et qui quittent les chemins. Vous ne pouvez jamais laisser courir votre chien en liberté sans surveillance. Vous ramassez les crottes sur le domaine public et sur le terrain privé d'autrui, sauf dans les toilettes pour chiens.",
+      "quellen": [
+        "bl_oberwil_hundereglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 14 jours auprès des Einwohnerdienste",
+      "text": "Vous annoncez votre chien dans les 14 jours aux Einwohnerdienste (services aux habitants), Hauptstrasse 24, 4104 Oberwil. La commune demande pour cela le carnet de vaccination et une copie de la police de l'assurance responsabilité civile. Les chiens avec une formation spéciale et les chiens de ferme doivent aussi être annoncés. Vous annoncez également la remise ou le décès du chien dans les 14 jours.",
+      "quellen": [
+        "bl_oberwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 pour la laisse, sinon jusqu'à CHF 5000",
+      "text": "Quiconque ne respecte pas la laisse obligatoire paie une amende d'ordre de CHF 100. D'autres infractions au règlement peuvent être punies d'amendes allant jusqu'à CHF 5000, pour autant que le droit cantonal ne prime pas.",
+      "quellen": [
+        "bl_oberwil_bussen",
+        "bl_oberwil_hundereglement"
+      ]
+    }
+  ]
+}

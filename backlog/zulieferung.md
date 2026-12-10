@@ -12,6 +12,7 @@ Was der Abholdienst nicht holen darf oder kann. Joss öffnet die Adresse im Brow
 
 - [ ] Binningen (BL): Seite «Hunde» der Gemeinde auf binningen.ch (über die Suche der Website) und, falls dort verlinkt, die Gebührenordnung und die Ordnungsbussenliste (`binningen.ch/public/upload/assets/9443/…`). Gesucht: Betrag der Hundegebühr, Gebiete mit Leinenpflicht, Orte ohne Zutritt. robots.txt verbietet Programmen den Abruf.
 - [ ] St. Margrethen (SG): Hundereglement, `https://www.stmargrethen.ch/public/upload/assets/1974/Hundereglement%20v3%20Druckexemplar.pdf`. Die robots.txt der Website verbietet Programmen den Abruf (Abholdienst, 10. Dezember 2026).
+- [ ] Zermatt (VS): Polizeireglement, `https://gemeinde.zermatt.ch/pdf/reglement/Polizeireglement2022.pdf` (Übersicht `gemeinde.zermatt.ch/reglemente`). Der Server antwortete dem Abholdienst mit 429 (10. Dezember 2026). Gesucht: Bestimmungen zu Hunden und Bussen. Die Seite Zermatt steht schon, das Reglement wäre eine Ergänzung.
 - [ ] Binningen (BL): Gebührenordnung, `https://www.binningen.ch/public/upload/assets/5989/Geb%C3%BChrenordnung.pdf`. Laut Paket S1 steht dort «Erster und jeder weitere Hund CHF 140». robots.txt verbietet Programmen den Abruf.
 
 Nicht gefunden (Adresse neu suchen): Arosa, Reglement 610.110 (`gemeindearosa.ch/_doc/6876793` gibt 404). Mendrisio, die alte Adresse der OMCani gibt 404, die geltende Fassung kam über die Dokumentenliste der Stadt. Wil, `stadtwil.ch/gkfinanzen/kapitel/147` gibt 404.

@@ -1,0 +1,59 @@
+{
+  "id": "zermatt",
+  "kanton": "vs",
+  "bfs": 6300,
+  "uebersetzt_aus": "de",
+  "original": "91be474fcf30",
+  "name": "Zermatt",
+  "ort": "Zermatt",
+  "in_ort": "a Zermatt",
+  "einleitung": "Nel villaggio di Zermatt vige l'obbligo di guinzaglio per i cani. Il piano «Leinenpflicht Zermatt Dorf» (obbligo di guinzaglio nel villaggio di Zermatt) del Comune mostra dove esattamente, insieme a zone vietate e a un'area di svago per cani. L'imposta sui cani e la notifica passano dagli Einwohnerdienste (servizi agli abitanti).",
+  "freilaufzonen": [
+    {
+      "name": "Tra la Vispa e la Schluhmattstrasse",
+      "marken": [
+        "nel villaggio"
+      ],
+      "text": "Il piano del Comune mostra un'area di svago per cani tra la Vispa e la Schluhmattstrasse."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "vs_zermatt_leinenplan"
+  ],
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 175 all'anno",
+      "text": "L'imposta sui cani ammonta a CHF 175 all'anno. Il Comune la fattura ogni anno. Se ti trasferisci a Zermatt con il cane, alla notifica porti la ricevuta dell'imposta sui cani che hai già pagato per l'anno in corso.",
+      "quellen": [
+        "vs_zermatt_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nel centro del villaggio e sui sentieri pubblici",
+      "text": "Nel centro del villaggio e sui sentieri pubblici vige l'obbligo di guinzaglio. La zona con obbligo di guinzaglio è indicata nel piano «Leinenpflicht Zermatt Dorf»: sul piano va da Spiss a Tuftra.",
+      "quellen": [
+        "vs_zermatt_hundehaltung",
+        "vs_zermatt_leinenplan"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "parchi giochi, aree scolastiche, parchi, cimitero",
+      "text": "Il piano del Comune mostra queste zone vietate: i parchi giochi per bambini Obere Matten, le aree scolastiche, i parchi e il cimitero, il parco giochi per bambini e il parco «Winkelmatten» nonché il Sportplatz Chrome. Gli escrementi dei cani vanno nei rifiuti, non nel compost. Non lasci i sacchetti nella natura né nel bosco.",
+      "quellen": [
+        "vs_zermatt_leinenplan",
+        "vs_zermatt_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso gli Einwohnerdienste",
+      "text": "Se abiti a Zermatt e detieni un cane, lo annunci agli Einwohnerdienste, Kirchplatz 3, 3920 Zermatt. Devi portare il passaporto del cane e un attestato svizzero valido dell'assicurazione di responsabilità civile, in caso di cambio di Comune o di Cantone anche la ricevuta dell'imposta sui cani dell'anno in corso.",
+      "quellen": [
+        "vs_zermatt_hundehaltung"
+      ]
+    }
+  ]
+}
