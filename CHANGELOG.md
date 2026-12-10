@@ -9,6 +9,8 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Neu: `tools/nachschub.py` verschiebt Gemeinden nach Rang aus dem Vorrat in die Abholliste. Der Lauf ruft es am Schluss auf (Handbuch: Aufbau, «Der Wochenlauf» Schritt 5, «Abholdienst» mit dem Punkt Nachschub, «Arbeitsteilung»). So bleiben die Texte frisch, und Webseiten liegen nie länger als 14 Tage auf dem Zweig.
 - Abholliste: erste elf Gemeinden verschoben (Bellinzona, Illnau-Effretikon, Grindelwald, Interlaken, Solothurn, Zermatt, Arlesheim, Birsfelden, Münchenstein, Oberwil, Marly), 59 Einträge.
 - Aus den Steuer-Paketen in `backlog/luecken.md`: Illnau-Effretikon (Verdacht CHF 170 seit 2026), Zürich und Regensdorf (Betrag fehlt), Solothurner Gemeinden (kantonaler Teil von CHF 35), Riehen, Zug (keine Hundesteuer seit 2020), Beschlüsse für 2027. Klickliste: Gebührenordnung Binningen.
+- Entscheid von Joss um 22:30 Uhr (`handbuch/freigaben.md`): Der Lauf arbeitet täglich, solange der Abholdienst Dokumente bereit hat oder der Vorrat nicht leer ist (Handbuch und Auftrag des Laufs, Bedingung e). Dazu die Kette «Vorrat» für diese Nacht: höchstens zwölf Durchgänge zu vier Gemeinden, bis die Nutzungsgrenze erreicht ist, Schluss 03:00 Uhr. Der erste Durchgang berichtigt Bellinzona und prüft Illnau-Effretikon.
+- Paket S3 (Grok) nachgeliefert: keine Änderung gefunden.
 - Geprüft und in Ordnung: Die Kantonsseite Tessin nennt schon das neue Recht (CHF 75 bis 125, davon CHF 40 Kanton und CHF 25 Fonds), die Kantonsseite Solothurn den kantonalen Teil von CHF 35, Silenen stützt sich auf die Verordnung vom 21. Mai 2025.
 
 ## 2026-12-10, Sitzung, Abschluss: Kette abgenommen, Abholliste ergänzt, Aufträge an andere Werkzeuge

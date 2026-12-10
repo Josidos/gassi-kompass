@@ -34,8 +34,6 @@ Joss hat je mehrere Konten bei Manus, ChatGPT, Grok und Gemini. Darum gibt es Pa
 
 **Pakete zur Hundesteuer 2027 (Grok S1 bis S3, Gemini S4 bis S6).** Je 27 oder 28 Gemeinden, zusammen alle 167 Gemeindeseiten ausser Aargau (Stand der Seiten: 10. Dezember 2026, 20:55 Uhr, ohne die vier Gemeinden des zweiten Durchgangs der Kette). Die Werkzeuge melden je Gemeinde, ob ein amtlicher Beschluss oder eine amtliche Seite für 2027 einen anderen Betrag nennt, mit Adresse und Zitat. Claude prüft jeden Treffer an der Quelle. Für den Kalender im Januar («alle Karten zu Hundesteuer und Hundetaxe») heisst das: zuerst die gemeldeten Gemeinden.
 
-- [ ] Paket S3 (Grok): fehlt noch (JU, LU, NE, OW, SG). Geliefert am 10.12.2026: S1, S2 (Grok), S4, S5, S6 (Gemini). Was daraus zu prüfen ist, steht in `backlog/luecken.md` (Suchwort «Paket S»).
-
 ## Erfahrungen mit den bisherigen Lieferungen
 
 - Teil A vom 3. Dezember 2026 (34 PDF zu 14 Gemeinden, Liste, Metadaten, Abschrift): sehr brauchbar. Adressen, Übersichtsseiten und Daten stimmten fast überall. Fehler: ein Dokument fehlte im ZIP (Versoix), eine «Übersicht» war die Datei selbst (Lenzburg), zwei Scans waren als Text bezeichnet (La Grande Béroche, Unterägeri), eine Aussage zum Inhalt war falsch (Wallisellen: Leinenpflicht im Gebiet Hinterem Grindel übersehen).

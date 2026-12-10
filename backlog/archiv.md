@@ -624,3 +624,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 - [x] Paket M2 (Manus): geliefert am 10.12.2026, 14 Gemeinden, im Vorrat.
 - [x] Paket C2 (ChatGPT): geliefert am 10.12.2026, 22 Gemeinden, im Vorrat. Nicht erreichbar waren Therwil, Nidau, Evilard/Leubringen und die Reglemente von Muri bei Bern.
 - [x] Paket C3 (ChatGPT): zweimal geliefert am 10.12.2026, 20 Einträge, im Vorrat. Die zweite Lieferung fand zusätzlich die Reglemente von Giswil und Tafers.
+
+## Archiviert am 2026-12-10
+
+### backlog/zulieferung.md, Bestellt am 10. Dezember 2026
+
+- [x] Pakete S1 bis S6 (Grok, Gemini): alle geliefert am 10.12.2026. S3 (JU, LU, NE, OW, SG) fand keine Änderung und bei den meisten Gemeinden keine Quelle für 2027. Was aus den anderen zu prüfen ist, steht in `backlog/luecken.md` (Suchwort «Paket S»).
