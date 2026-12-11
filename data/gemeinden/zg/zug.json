@@ -9,6 +9,14 @@
   "einleitung": "Die Stadt Zug regelt Hunde in den Benützungsordnungen ihrer Anlagen. In den Seebädern gilt im Sommer ein Hundeverbot, in der Badeanlage Brüggli und auf dem Friedhof St. Michael die Leinenpflicht.",
   "karten": [
     {
+      "titel": "Hundetaxe",
+      "wert": "keine seit 1. Januar 2020",
+      "text": "Die Stadt Zug erhebt seit dem 1. Januar 2020 keine Hundesteuer mehr.",
+      "quellen": [
+        "zg_zug_hunde"
+      ]
+    },
+    {
       "titel": "Kein Zutritt",
       "wert": "Seebäder, 1. Mai bis 30. September",
       "text": "Vom 1. Mai bis und mit 30. September gilt ein Hundeverbot im Seebad Seeliken, im Strandbad Chamer Fussweg und in den öffentlichen Badeanlagen Trubikon, Sagiplatzareal, Tellenörtli und Siehbach. Ausgenommen sind Blindenführhunde (Benützungsordnung für die Seebäder, § 7).",
@@ -30,6 +38,14 @@
       "text": "Auf dem ganzen Areal des Friedhofs St. Michael gilt für Hunde die Leinenpflicht (Benützungsordnung Friedhof St. Michael, § 11).",
       "quellen": [
         "zg_zug_friedhof"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Empfang Stadthaus",
+      "text": "Hältst du zum ersten Mal einen Hund, registrierst du dich am Empfang im Stadthaus an der Gubelstrasse 22 oder per E-Mail. Die Stadt erfasst dich in der Hundedatenbank AMICUS, danach bekommst du deine Identifikationsnummer und die Zugangsdaten. Eine neue Wohnadresse oder einen neuen Namen meldest du der Stadt, alle anderen Änderungen erfasst du selbst in AMICUS.",
+      "quellen": [
+        "zg_zug_hunde"
       ]
     }
   ]
