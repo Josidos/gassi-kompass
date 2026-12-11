@@ -1,0 +1,44 @@
+{
+  "id": "leuk",
+  "kanton": "vs",
+  "bfs": 6110,
+  "name": "Leuk",
+  "ort": "Leuk",
+  "in_ort": "in Leuk",
+  "geprueft": "2026-12-11",
+  "hinweis_heute": "In Leuk gilt innerorts Leinenpflicht, ebenso im Naturpark Pfyn-Finges.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "innerorts und im Naturpark Pfyn-Finges",
+      "text": "Innerhalb der Ortschaften führst du deinen Hund an der Leine. Ausserorts muss dein Hund unter Kontrolle sein. Im Naturpark Pfyn-Finges gilt Leinenpflicht. Den Hundekot nimmst du auf und entsorgst ihn in den dafür vorgesehenen Einrichtungen.",
+      "quellen": [
+        "vs_leuk_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 175 pro Hund und Jahr",
+      "text": "Die Hundetaxe beträgt laut der Regionalpolizei Leuk-Leukerbad derzeit CHF 175 pro Hund und Jahr. Sie wird jährlich Ende März fällig und mit Rechnung erhoben, Hundemarken gibt es nicht mehr. Du zahlst sie für jeden Hund ab dem sechsten Lebensmonat. Wird dein Hund nach dem 31. Oktober und bis zum 30. April taxpflichtig, zahlst du die halbe Taxe. Gibst du die Hundehaltung zwischen dem 1. Januar und dem 30. Juni auf und meldest das innert 10 Tagen, erhältst du auf Antrag die Hälfte zurück. Ziehst du nach bezahlter Taxe innerhalb des Kantons um, zahlst du für das laufende Jahr nichts mehr. Einzelne Hunde wie Blindenführhunde, Schweisshunde und Diensthunde sind befreit (§ 22 der kantonalen Hundeverordnung). Den Nachweis legst du der Gemeinde jedes Jahr vor der Rechnung vor.",
+      "quellen": [
+        "vs_leuk_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen bei der Gemeinde",
+      "text": "Ziehst du zu oder schaffst du einen neuen Hund an, meldest du ihn innert 10 Tagen persönlich bei der Gemeinde an. Mitbringen musst du eine Kopie des Heimtierausweises und einen Nachweis der Registrierung in AMICUS. Namens-, Halter- und Wohnortswechsel, Adressänderung und Tod des Hundes meldest du innert 10 Tagen der Gemeinde und AMICUS.",
+      "quellen": [
+        "vs_leuk_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 200 ohne Leine innerorts",
+      "text": "Führst du deinen Hund innerorts nicht an der Leine, droht eine Ordnungsbusse von CHF 200 oder ein Gemeindestrafverbal.",
+      "quellen": [
+        "vs_leuk_hundekontrolle"
+      ]
+    }
+  ]
+}
