@@ -1,0 +1,53 @@
+{
+  "id": "thusis",
+  "kanton": "gr",
+  "bfs": 3668,
+  "name": "Gemeinde Thusis",
+  "ort": "Thusis",
+  "in_ort": "in Thusis",
+  "geprueft": "2026-12-11",
+  "einleitung": "Die Regeln für Hunde stehen im Polizeigesetz der Gemeinde Thusis, das seit dem 1. Januar 2024 gilt. Die Beträge der Ordnungsbussen legt die Ordnungsbussenliste vom 17. August 2026 fest.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100, weiterer Hund CHF 180",
+      "text": "Für Hunde, die älter als drei Monate sind und in Thusis gehalten werden, zahlst du eine Hundesteuer. Sie beträgt CHF 100 pro Jahr für den ersten Hund und CHF 180 für jeden weiteren Hund im selben Haushalt. Hältst du den Hund nicht das ganze Jahr in Thusis, zahlst du anteilig, mindestens aber für drei Monate. Befreit sind unter anderem Diensthunde von Armee, Grenzwachtkorps und Polizei, Lawinen- und Katastrophenhunde, Blindenführ- und Gehörlosenhunde, Herdenschutzhunde sowie Schweisshunde mit gültiger Nachsuchebewilligung des Kantons.",
+      "quellen": [
+        "gr_thusis_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Verwaltung, Schulen, Sportanlagen, Parks",
+      "text": "An der Leine führst du deinen Hund in Verwaltungsgebäuden, auf Schulhaus- und Kindergartenarealen, auf Sportanlagen und in öffentlichen Parkanlagen. Ohne Aufsicht darf dein Hund nie laufen. Den Kot beseitigst du sofort, im ganzen Siedlungsgebiet, auf Landwirtschaftsland und auf und entlang von Strassen und Wegen, auch Spazier- und Wanderwegen.",
+      "quellen": [
+        "gr_thusis_polg"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze und Friedhöfe",
+      "text": "Auf Kinderspielplätzen und Friedhöfen sind Hunde verboten. Ausgenommen sind Invaliden- und Diensthunde.",
+      "quellen": [
+        "gr_thusis_polg"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 30 Tagen",
+      "text": "Deinen Hund meldest du innert 30 Tagen der Gemeinde. Dazu brauchst du eine Kopie des Hundepasses mit der Chipnummer und den Angaben zum Hund. Das geht auch mit den Formularen im Onlineschalter der Gemeinde. Auch Todesfall, Besitzerwechsel und Namensänderung teilst du der Gemeinde mit.",
+      "quellen": [
+        "gr_thusis_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 50 bis CHF 100",
+      "text": "Hund auf einem Kinderspielplatz oder Friedhof: CHF 100. Hund nicht an der Leine, wo sie Pflicht ist: CHF 50. Frei laufender Hund ohne Aufsicht: CHF 100. Hundekot liegen gelassen: CHF 100. Diese Ordnungsbussen gelten seit dem 17. August 2026. Im ordentlichen Verfahren reicht die Busse von CHF 50 bis CHF 5000.",
+      "quellen": [
+        "gr_thusis_obl",
+        "gr_thusis_polg"
+      ]
+    }
+  ]
+}
