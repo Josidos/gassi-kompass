@@ -1,0 +1,51 @@
+{
+  "id": "caslano",
+  "kanton": "ti",
+  "bfs": 5171,
+  "name": "Caslano",
+  "ort": "Caslano",
+  "in_ort": "a Caslano",
+  "geprueft": "2026-12-11",
+  "hinweis_heute": "A Caslano il tuo cane va tenuto costantemente al guinzaglio sulle pubbliche vie e piazze, negli areali scolastici, sui campi sportivi e nei parchi e giardini pubblici.",
+  "einleitung": "A Caslano le regole locali per i cani sono fissate nell'Ordinanza municipale sui cani del 19 maggio 2014, aggiornata l'11 novembre 2024 e il 31 agosto 2026. Altre ordinanze valgono per Piazza Lago, per il sentiero giro monte Sassalto, per il cimitero e per gli orti comunali.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 125 per cane e anno",
+      "text": "Il Comune preleva una tassa annuale di CHF 125 per ogni cane registrato all'anagrafe canina con residenza a Caslano. La paga il proprietario del cane, entro 30 giorni dalla notifica. Non paghi la tassa per un cane di età inferiore ai 3 mesi, per un cane morto prima del 1° aprile o se sei entrato in possesso del cane dopo il 30 settembre. Se il cane è morto prima del 1° aprile, puoi chiedere il rimborso della tassa pagata.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "costantemente, anche in Piazza Lago e sul sentiero del Sassalto",
+      "text": "È vietato lasciar vagare i cani incustoditi sulle pubbliche vie, piazze, areali scolastici, campi sportivi e nei parchi e giardini pubblici. I cani di qualsiasi razza e indole vanno tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Nelle aree di svago per cani delimitate e segnalate il cane può stare senza guinzaglio. In Piazza Lago e sul sentiero giro monte Sassalto i cani vanno tassativamente tenuti al guinzaglio e devi rimuovere subito gli escrementi. Versione delle ordinanze di Piazza Lago e del Sassalto: 2004 e 2006.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani",
+        "ti_caslano_piazza_lago",
+        "ti_caslano_sassalto"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero e orti comunali",
+      "text": "Nell'area del cimitero è vietato introdurre animali di qualsiasi specie. Negli orti comunali in Via Orti l'accesso a cani o altri animali è vietato. Il Municipio può inoltre vietare l'accesso ai cani in determinate zone, strade, parchi o giardini pubblici con una segnaletica, anche se sono al guinzaglio. Versione del regolamento del cimitero: 2013.",
+      "quellen": [
+        "ti_caslano_cimitero",
+        "ti_caslano_orti",
+        "ti_caslano_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 10 000",
+      "text": "Le infrazioni all'ordinanza sui cani sono punite con una multa fino a CHF 10 000, per esempio se il cane non è al guinzaglio, se scappa o se entra in aree vietate. Se non raccogli gli escrementi, la multa è di almeno CHF 100. In Piazza Lago e sul sentiero giro monte Sassalto la multa va da CHF 50 a CHF 2000.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani",
+        "ti_caslano_piazza_lago",
+        "ti_caslano_sassalto"
+      ]
+    }
+  ]
+}

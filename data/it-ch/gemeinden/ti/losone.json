@@ -1,0 +1,61 @@
+{
+  "id": "losone",
+  "kanton": "ti",
+  "bfs": 5115,
+  "name": "Losone",
+  "ort": "Losone",
+  "in_ort": "a Losone",
+  "geprueft": "2026-12-11",
+  "einleitung": "A Losone le regole locali per i cani sono fissate nell'Ordinanza per i possessori di cani del 27 novembre 2012 e nell'Ordinanza municipale concernente la tassa sui cani, in vigore dal 1° luglio 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Dal 1° luglio 2026 il Comune preleva una tassa annuale di CHF 100 per ogni cane di età superiore a 3 mesi registrato all'anagrafe canina con residenza a Losone. La paga il proprietario del cane, entro 30 giorni dalla notifica. Eventuali contestazioni sull'importo le presenti al Municipio entro 15 giorni dalla notifica della fattura.",
+      "quellen": [
+        "ti_losone_tassa"
+      ]
+    },
+    {
+      "titel": "Aree di svago per cani",
+      "wert": "lungo la Maggia e zona Canaa",
+      "text": "A Losone ci sono due aree libere per cani, dove il tuo cane può correre senza guinzaglio. Una si trova lungo la sponda losonese del fiume Maggia, tra il Parco del Meriggio e il Ponte Maggia. L'altra è la zona Canaa, ai margini del Parco forestale Collina di Maia, raggiungibile dal nucleo storico di San Giorgio. Anche lì devi sorvegliare costantemente il tuo cane.",
+      "quellen": [
+        "ti_losone_cani",
+        "ti_losone_ordinanza"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nei luoghi frequentati",
+      "text": "È vietato lasciar vagare i cani incustoditi sulle pubbliche vie, piazze, aree scolastiche, campi sportivi, parchi o giardini pubblici. Nei luoghi frequentati dal pubblico o da altri animali il tuo cane va tenuto costantemente al guinzaglio. Il Municipio può vietare l'accesso ai cani in determinate zone, strade, parchi o giardini pubblici con una segnaletica.",
+      "quellen": [
+        "ti_losone_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri di Losone e Arcegno",
+      "text": "Nei cimiteri di Losone e Arcegno è vietato introdurre animali, salvo come ausilio alle persone invalide. Versione del regolamento: 2010.",
+      "quellen": [
+        "ti_losone_cimiteri"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "alla Polizia comunale",
+      "text": "Se diventi proprietario di un cane per la prima volta, ti registri presso la Polizia comunale di Losone, Via Municipio 7. La polizia inserisce i tuoi dati nella banca dati Amicus e ti dà un numero ID da consegnare al veterinario. Se cedi il cane, tu e il nuovo proprietario vi annunciate alla Polizia comunale. Se vieni ad abitare a Losone con il tuo cane, ti annunci in polizia per aggiornare il domicilio del cane.",
+      "quellen": [
+        "ti_losone_cani"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 10 000",
+      "text": "Le infrazioni all'ordinanza sui cani sono punite con una multa fino a CHF 10 000, per esempio se il cane non è al guinzaglio, se scappa, se non raccogli gli escrementi o se il cane entra in aree vietate.",
+      "quellen": [
+        "ti_losone_ordinanza"
+      ]
+    }
+  ]
+}

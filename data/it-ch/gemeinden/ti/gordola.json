@@ -1,0 +1,45 @@
+{
+  "id": "gordola",
+  "kanton": "ti",
+  "bfs": 5108,
+  "name": "Gordola",
+  "ort": "Gordola",
+  "in_ort": "a Gordola",
+  "geprueft": "2026-12-11",
+  "hinweis_heute": "A Gordola il tuo cane va tenuto costantemente al guinzaglio sulle pubbliche vie, sui sentieri di montagna, sulle piazze, nelle aree scolastiche, sui campi sportivi e nei parchi e giardini pubblici.",
+  "einleitung": "A Gordola le regole locali per i cani sono fissate nell'Ordinanza municipale concernente la custodia dei cani del 10 dicembre 2012 e nell'Ordinanza municipale concernente l'ammontare della tassa sui cani, in vigore dal 1° gennaio 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Il Comune preleva una tassa annuale di CHF 100 per ogni cane registrato all'anagrafe canina il cui proprietario risiede a Gordola. La paga il proprietario del cane, entro 30 giorni dalla notifica. Contro la fattura puoi fare reclamo scritto al Municipio entro 30 giorni dalla notifica. L'importo vale dal 1° gennaio 2026.",
+      "quellen": [
+        "ti_gordola_tassa"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "su vie, sentieri di montagna, piazze, scuole e parchi",
+      "text": "I cani di qualsiasi razza e indole vanno tenuti costantemente al guinzaglio sulle pubbliche vie, sui sentieri di montagna, sulle piazze, nelle aree scolastiche, sui campi sportivi e nei parchi e giardini pubblici, in particolare nei luoghi frequentati dal pubblico o da altri animali. Il Municipio può vietare l'accesso ai cani in determinate zone, strade, giardini e parchi pubblici. Questi luoghi sono segnalati. Versione dell'ordinanza: 2012.",
+      "quellen": [
+        "ti_gordola_custodia"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero",
+      "text": "L'accesso al cimitero comunale è vietato agli animali. Versione del regolamento: 2012.",
+      "quellen": [
+        "ti_gordola_cimitero"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 20 000",
+      "text": "Le infrazioni all'ordinanza sulla custodia dei cani sono punite con una multa fino a CHF 20 000, per esempio se il cane non è al guinzaglio, se scappa o se entra in aree vietate. Se non raccogli gli escrementi, la multa è di almeno CHF 250. Versione dell'ordinanza: 2012.",
+      "quellen": [
+        "ti_gordola_custodia"
+      ]
+    }
+  ]
+}
