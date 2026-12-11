@@ -1,0 +1,46 @@
+{
+  "id": "buchillon",
+  "kanton": "vd",
+  "bfs": 5623,
+  "name": "Buchillon",
+  "ort": "Buchillon",
+  "in_ort": "à Buchillon",
+  "geprueft": "2026-12-11",
+  "einleitung": "Les règles sur la laisse et les lieux interdits aux chiens figurent dans le règlement de police de Buchillon, approuvé par le Conseil d'Etat en 2001.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 de part cantonale et CHF 100 de part communale",
+      "text": "D'après la commune, l'impôt sur les chiens s'élève à CHF 100 pour la part cantonale et à CHF 100 pour la part communale. L'impôt communal est dû par tout propriétaire ou détenteur de chien domicilié dans la commune. Le chien détenu au 1er janvier est déterminant, et l'impôt est perçu chaque année. Les propriétaires de chiens d'aveugles et de chiens d'avalanche en sont exonérés. La Municipalité peut accorder d'autres exonérations.",
+      "quellen": [
+        "vd_buchillon_chiens",
+        "vd_buchillon_impot"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 14 jours, à l'administration communale",
+      "text": "D'après la commune, vous annoncez dans les 14 jours à l'administration communale et dans Amicus l'acquisition ou la cession d'un chien, un changement d'adresse et la mort de votre chien. L'annonce se fait avec le formulaire de la commune et une copie du carnet de vaccination. Si vous avez un chien pour la première fois, le Contrôle des habitants vous enregistre comme détenteur dans Amicus. Votre chien porte un collier avec le nom et le domicile du propriétaire.",
+      "quellen": [
+        "vd_buchillon_chiens",
+        "vd_buchillon_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "jardins, parcs publics, terrains de sport et bains publics",
+      "text": "Dans les jardins, les parcs publics, sur les terrains de sport et dans les bains publics, vous tenez votre chien en laisse. Sur la voie publique et dans les lieux accessibles au public, la laisse est obligatoire, sauf si votre chien est assez dressé pour ne jamais importuner autrui. La Municipalité peut fixer d'autres lieux où la laisse est obligatoire. Vous empêchez votre chien d'errer sur le domaine public et de salir la voie publique, notamment les trottoirs, les parcs et les promenades. État du règlement: 2001.",
+      "quellen": [
+        "vd_buchillon_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière",
+      "text": "Il est interdit de laisser pénétrer des animaux dans le cimetière. La Municipalité peut interdire l'accès aux chiens dans d'autres lieux et locaux. État du règlement: 2001.",
+      "quellen": [
+        "vd_buchillon_police"
+      ]
+    }
+  ]
+}
