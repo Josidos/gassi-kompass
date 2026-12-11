@@ -9,6 +9,14 @@
   "einleitung": "Riehen liegt am Wald und am Landschaftspark Wiese. Zur Leinenpflicht des Kantons kommen hier Ausnahmen im Landschaftspark und ein Wegegebot der Gemeinde in den Stellimatten.",
   "karten": [
     {
+      "titel": "Hundetaxe",
+      "wert": "CHF 150 pro Jahr (2026/27)",
+      "text": "In Riehen beträgt die Hundesteuer CHF 150 pro Jahr für einen Hund (Merkblatt Hundesteuer 2026/27 des Veterinäramts). Steuerpflichtig sind Hunde, die älter als 3 Monate sind. Für jeden weiteren Hund im gleichen Haushalt zahlst du die doppelte Steuer, auch wenn ihn eine andere Person im Haushalt hält. Beziehst du Ergänzungsleistungen oder regelmässig Sozialhilfe, sinkt die Steuer für den ersten Hund um 70 Prozent. AHV- oder IV-Renten allein geben keine Reduktion.",
+      "quellen": [
+        "bs_steuer"
+      ]
+    },
+    {
       "titel": "Leine",
       "wert": "Wald und Lange Erlen: 1. April bis 31. Juli, dazu sieben Orte",
       "text": "Vom 1. April bis 31. Juli führst du deinen Hund im Wald, an den Waldrändern und auf den angrenzenden Wiesen an der Leine. Das gilt im ganzen Kanton und auch in den Langen Erlen. Die betroffenen Gebiete sind mit Hinweistafeln gekennzeichnet. Stand der Mitteilung der Gemeinde: 21. März 2024. Dazu nennt die Liste «Hundeverbots- und Leinenpflichtzonen» des Gesundheitsdepartements in Riehen sieben Orte mit Leinenpflicht: Amphibienweiher, Brunnwegli, Frühmesswegli (Bahnhofstrasse bis Wettsteinstrasse), Hellringwegli, Im Bettingertäli (Fussweg zwischen Bettingerstrasse und Wenkenmattweg), Wenkenhofpark (auf der Wegachse Wenkenmattweg-Hellring, auf dem Zugangsweg zu Reithalle und Café und auf den Fusswegen der Terrassenanlage westlich der Bettingerstrasse) und Wettsteinanlage (Promenade zwischen Kilchgässli und Sieglinweg). Die Liste nennt kein Datum.",
@@ -38,10 +46,11 @@
     {
       "titel": "Wegegebot",
       "wert": "Stellimatten: das ganze Jahr auf den Wegen bleiben",
-      "text": "In den Stellimatten dürfen Mensch und Hund die Wege das ganze Jahr nicht verlassen. Der Gemeinderat Riehen hat dieses Wegegebot am 27. Februar 2024 beschlossen (Reglement Wildtierschutz Riehen), es gilt seit 1. April 2024. Auch in den Naturschutzgebieten Entenweiher und Eisweiher gilt das ganze Jahr ein Wegegebot. Dort stehen Hinweisschilder.",
+      "text": "In den Stellimatten dürfen Mensch und Hund die Wege das ganze Jahr nicht verlassen. In diesen Gebieten darfst du die befestigten Wege nicht verlassen und deinen Hund abseits davon nicht laufen lassen. Der Gemeinderat Riehen hat dieses Wegegebot am 27. Februar 2024 beschlossen (Reglement Wildtierschutz Riehen), es gilt seit 1. April 2024. Auch in den Naturschutzgebieten Entenweiher und Eisweiher gilt das ganze Jahr ein Wegegebot. Dort stehen Hinweisschilder.",
       "quellen": [
         "bs_riehen_mm_2024",
-        "bs_riehen_schutz"
+        "bs_riehen_schutz",
+        "bs_riehen_wildtierschutz"
       ]
     }
   ]
