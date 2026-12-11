@@ -1,0 +1,53 @@
+{
+  "id": "bex",
+  "kanton": "vd",
+  "bfs": 5402,
+  "name": "Bex",
+  "ort": "Bex",
+  "in_ort": "à Bex",
+  "geprueft": "2026-12-11",
+  "einleitung": "Les règles sur la laisse et les lieux interdits aux chiens figurent dans le règlement de police de Bex, adopté par le Conseil communal en 2019.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 200 par chien et par an, impôts cantonal et communal",
+      "text": "Selon la commune, un impôt cantonal et communal de CHF 200 est perçu par chien et par année. Si vous touchez des prestations complémentaires AVS/AI, vous êtes exonéré des deux impôts pour un seul chien, sur présentation d'une attestation valable. Si vous touchez des prestations du revenu d'insertion (RI), vous êtes exonéré de l'impôt cantonal, mais vous payez l'impôt communal.",
+      "quellen": [
+        "vd_bex_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 15 jours, au Contrôle des habitants",
+      "text": "Vous déclarez votre chien au Contrôle des habitants avec le formulaire «inscription d'un chien» et une copie du carnet de vaccination. La commune perçoit un émolument de CHF 10 pour chaque nouveau chien enregistré. Une acquisition, un changement de propriétaire ou le décès d'un chien en cours d'année s'annonce dans les 15 jours au Contrôle des habitants. Votre chien porte un collier avec le nom et le domicile du propriétaire. Un chien errant doit être annoncé à la police.",
+      "quellen": [
+        "vd_bex_chiens",
+        "vd_bex_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et lieux accessibles au public",
+      "text": "Sur la voie publique ou dans un lieu accessible au public, vous tenez votre chien en laisse. Il est interdit de laisser divaguer les animaux sur la voie publique. État du règlement: 2019.",
+      "quellen": [
+        "vd_bex_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, préaux et terrains scolaires, places de jeux",
+      "text": "Vous ne pouvez pas introduire votre chien dans les cimetières, les préaux et terrains scolaires et sur les places de jeux. La Municipalité peut interdire l'accès aux chiens dans les lieux où se déroulent des manifestations publiques. Vous empêchez votre chien de souiller la voie publique et de salir les parcs et promenades, les marchés, les places de sports, les espaces verts, les prés, les champs et les pâturages. Les sachets utilisés se déposent exclusivement dans les poubelles et conteneurs publics. État du règlement: 2019.",
+      "quellen": [
+        "vd_bex_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 pour des excréments sur le domaine public",
+      "text": "Sur le domaine public ou à ses abords, déposer, répandre ou déverser des excréments animaux est puni d'une amende d'ordre de CHF 100. Les autres infractions au règlement de police sont passibles d'une amende dans les limites fixées par la loi sur les contraventions. État du règlement: 2019.",
+      "quellen": [
+        "vd_bex_police"
+      ]
+    }
+  ]
+}
