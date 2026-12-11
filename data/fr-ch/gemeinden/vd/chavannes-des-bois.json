@@ -1,0 +1,53 @@
+{
+  "id": "chavannes-des-bois",
+  "kanton": "vd",
+  "bfs": 5708,
+  "name": "Chavannes-des-Bois",
+  "ort": "Chavannes-des-Bois",
+  "in_ort": "à Chavannes-des-Bois",
+  "geprueft": "2026-12-11",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80 d'impôt communal et CHF 100 d'impôt cantonal par chien",
+      "text": "D'après la commune, un impôt cantonal de CHF 100 et un impôt communal de CHF 80 sont perçus par chien et par an. Les arrêtés d'imposition fixent l'impôt communal à CHF 80 par chien pour 2026 et pour 2027. L'impôt d'un chien vendu ou donné en cours d'année est entièrement dû par la personne qui en était propriétaire au 1er janvier.",
+      "quellen": [
+        "vd_chavannesdesbois_chiens",
+        "vd_chavannesdesbois_impot2026",
+        "vd_chavannesdesbois_impot2027"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 15 jours, à l'administration communale",
+      "text": "D'après la commune, vous annoncez l'acquisition ou l'arrivée d'un chien en cours d'année à l'administration communale dans les 15 jours, avec le formulaire de la commune. Vous signalez aussi le décès, la disparition, la vente ou le don d'un chien. Votre chien porte un collier avec le nom et le domicile du propriétaire.",
+      "quellen": [
+        "vd_chavannesdesbois_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique, jardins, parcs publics, terrains de sport",
+      "text": "D'après la commune, le règlement de police prévoit que sur la voie publique ou dans un lieu accessible au public, vous tenez votre chien en laisse. Dans les jardins, les parcs publics et sur les terrains de sport, la laisse est aussi obligatoire.",
+      "quellen": [
+        "vd_chavannesdesbois_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et magasins d'alimentation",
+      "text": "D'après la commune, le règlement de police interdit d'introduire des chiens dans les cimetières et dans les magasins d'alimentation.",
+      "quellen": [
+        "vd_chavannesdesbois_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 150 pour des excréments, CHF 70 au cimetière",
+      "text": "Sur le domaine public ou à ses abords, déposer des excréments animaux ou ne pas ramasser ceux de votre chien est puni d'une amende d'ordre de CHF 150. Introduire un chien ou un autre animal dans un cimetière ou un columbarium est puni d'une amende d'ordre de CHF 70. Les amendes figurent dans l'annexe 1 du règlement de police, adoptée par le Conseil communal le 20 mars 2023.",
+      "quellen": [
+        "vd_chavannesdesbois_police"
+      ]
+    }
+  ]
+}
