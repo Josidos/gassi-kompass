@@ -1,0 +1,43 @@
+{
+  "id": "dornach",
+  "kanton": "so",
+  "bfs": 2473,
+  "name": "Dornach",
+  "ort": "Dornach",
+  "in_ort": "in Dornach",
+  "geprueft": "2026-12-11",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 165 pro Hund und Jahr",
+      "text": "Ab 1. Januar 2026 beträgt die Hundesteuer in Dornach CHF 165 pro Hund und Jahr. Darin ist eine kantonale Abgabe von CHF 35 enthalten. Du zahlst sie für jeden Hund, den du am Stichtag 1. April hältst. Die Gemeinde stellt sie jedes Jahr in Rechnung. Befreit sind Hunde unter drei Monaten, Diensthunde von Armee, Polizei und Grenzwachtkorps, Blindenführhunde und Hunde, für die du die Abgaben schon in einer anderen Gemeinde oder einem anderen Kanton bezahlt hast.",
+      "quellen": [
+        "so_dornach_hunde"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Wald, Friedhöfe, Schul-, Spiel- und Sportanlagen",
+      "text": "Hunde dürfen in Dornach nie unbeaufsichtigt laufen. An der Leine führst du deinen Hund auf verkehrsreichen Strassen und Plätzen, in den Wäldern, in Friedhöfen, Badeanstalten sowie in Schul-, Spiel- und Sportanlagen. Trottoirs, Fusswege und Kulturland darf dein Hund nicht verunreinigen, und anhaltendes Gebell darf die Nachbarschaft nicht stören (§ 13 der Polizeiverordnung, Stand 1. Januar 2023).",
+      "quellen": [
+        "so_dornach_polizei"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerkontrolle Dornach",
+      "text": "Hast du noch nie einen Hund gehalten, meldest du dich zuerst bei der Einwohnerkontrolle der Gemeinde. Sie erfasst dich in der Hundedatenbank AMICUS, deine Zugangsdaten kommen per Post oder E-Mail. Danach registriert die Tierärztin oder der Tierarzt deinen Hund. Bei der Anmeldung weist du nach, dass du eine Haftpflichtversicherung hast. Weitergabe, Übernahme, Export und Tod des Hundes meldest du innert 10 Tagen in AMICUS. Namens- und Adressänderungen meldest du direkt der Gemeinde.",
+      "quellen": [
+        "so_dornach_hunde"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Geldbusse durch den Friedensrichter",
+      "text": "Wer die Polizeiverordnung vorsätzlich oder fahrlässig übertritt, wird mit einer Geldbusse im Rahmen der Spruchkompetenz des Friedensrichters bestraft. In leichteren Fällen und bei Jugendlichen unter 18 Jahren kann eine Verwarnung durch den Gemeinderat an die Stelle der Verzeigung treten (§ 23 der Polizeiverordnung).",
+      "quellen": [
+        "so_dornach_polizei"
+      ]
+    }
+  ]
+}
