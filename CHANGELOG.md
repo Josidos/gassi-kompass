@@ -2,6 +2,15 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-11, Parallel-Lauf vorrat-7: Tavannes, Sauge neu, Péry-La Heutte, Reconvilier zu dünn
+
+- Parallel-Lauf der Staffel «Vorrat» (Unteragent auf Opus, nur aus den Texten des Abholdienstes), eingesammelt von der Sitzung.
+- Neu: Tavannes (BE), französische Originalfassung `data/fr-ch/gemeinden/be/tavannes.json`. Hundetaxe CHF 50, CHF 60, CHF 70 je weiterem Hund (Seite der Gemeinde), Anmeldung bei der Gemeinde mit Mikrochip, Leine in Gaststätten, Bussen bis CHF 5000 (Polizeireglement, von der Gemeindeversammlung am 8. Dezember 2008 angenommen, Stand genannt). Abholdienst, Abruf vom 11. Dezember 2026. Neue Quellen: `be_tavannes_police`, `be_tavannes_chiens`.
+- Neu: Sauge (BE), französische Originalfassung `data/fr-ch/gemeinden/be/sauge.json`. Hundetaxe CHF 50 (Seite der Gemeinde), fällig am 1. August, Leine auf Schulhöfen, in Parks und auf Spielplätzen, Anmeldung ab 6 Monaten jährlich im Juli, Bussen bis CHF 5000 (Polizeireglement, von der Gemeindeversammlung am 27. November 2017 angenommen, Stand genannt). Die Gemeindeseite nennt noch eine Kurspflicht für Hundehaltende: nicht übernommen, die Kantonsseite (Hundegesetz) nennt keine Kurspflicht. Abholdienst, Abruf vom 11. Dezember 2026. Neue Quellen: `be_sauge_police`, `be_sauge_chiens`.
+- Zu dünn: Péry-La Heutte (BE). Das Règlement sur les émoluments (in Kraft 1. Januar 2024, Scan) nennt für die Hundetaxe nur den Rahmen CHF 50 bis CHF 100, den Betrag legt eine Verordnung des Gemeinderats fest (nicht abgeholt). Das Polizeireglement (Leine im Dorf, Bussen bis CHF 5000) ist das der früheren Gemeinde Péry, angenommen am 5. Dezember 2011, vor der Fusion mit La Heutte: ob und wo es in der heutigen Gemeinde gilt, belegt kein abgeholter Text. Sicher lokal bleibt nur das Betretverbot der Felder vom 1. April bis 31. Oktober (Seite der Gemeinde). Keine Datei.
+- Zu dünn: Reconvilier (BE). Das Règlement concernant les émoluments 2024 (Scan) nennt für die Hundetaxe nur den Rahmen CHF 30 bis CHF 200, den Betrag setzt der Gemeinderat im Tarif fest (nicht abgeholt). Das Polizeireglement (angenommen am 12. Juni 1982, zuletzt geändert am 2. Juni 1997) hat keine Leinenregel, nur die Anmeldung im August und Bussen bis CHF 1000. Dazu das Hundeverbot auf dem Friedhof (Verordnung des Bestattungskreises Reconvilier-Chaindon, in Kraft 1. März 2023, Scan). Mit Mühe drei Angaben, ohne Betrag der Taxe und ohne Leine: keine Datei.
+- Abnahme durch die Sitzung: 33 Zitate wörtlich im abgeholten Text gefunden (Programm), die Seiten Tavannes und Sauge gelesen, keine Änderung nötig. Péry-La Heutte und Reconvilier bleiben ohne Seite.
+
 ## 2026-12-11, Parallel-Lauf vorrat-6: Thusis neu, Klosters zu dünn, Riehen, Zug ergänzt
 
 - Parallel-Lauf der Staffel «Vorrat» (Unteragent auf Opus, nur aus den Texten des Abholdienstes), eingesammelt von der Sitzung.
