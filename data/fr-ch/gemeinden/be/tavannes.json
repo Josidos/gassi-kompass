@@ -1,0 +1,46 @@
+{
+  "id": "tavannes",
+  "kanton": "be",
+  "bfs": 713,
+  "name": "Tavannes",
+  "ort": "Tavannes",
+  "in_ort": "à Tavannes",
+  "geprueft": "2026-12-11",
+  "einleitung": "Les règles locales figurent dans le règlement de la police administrative, approuvé par l'assemblée municipale le 8 décembre 2008, et sur la page de la commune consacrée aux propriétaires de chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 50 pour le 1er chien",
+      "text": "La taxe des chiens est annuelle. Elle se monte à CHF 50 par an pour le 1er chien, CHF 60 pour le 2e chien et CHF 70 pour le 3e chien, et ainsi de suite. Pour ne plus payer la taxe, vous désinscrivez votre chien auprès de la commune (séparation, décès).",
+      "quellen": [
+        "be_tavannes_chiens",
+        "be_tavannes_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans les restaurants",
+      "text": "Votre chien ne doit pas se promener en liberté et sans surveillance sur l'espace public. Vous ramassez ses crottes. À l'extérieur du domaine bâti, votre chien doit rester constamment à votre vue, et vous devez être capable de le rappeler et de le tenir sous votre contrôle. Dans les établissements de restauration où les chiens sont tolérés, vous le tenez en laisse. Pour un chien dangereux ou agressif, l'autorité de police administrative peut ordonner d'autres mesures. État du règlement: 2008.",
+      "quellen": [
+        "be_tavannes_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la commune",
+      "text": "Vous annoncez votre chien à la commune avec le formulaire «Inscription d'un nouveau chien». Votre chien doit porter une puce électronique. Au guichet de l'administration communale, vous pouvez recevoir une médaille de la commune et des sacs Robidog.",
+      "quellen": [
+        "be_tavannes_chiens",
+        "be_tavannes_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5000",
+      "text": "Si vous enfreignez le règlement de la police administrative, vous êtes passible d'une amende de CHF 5000 au plus, pour autant qu'aucune disposition pénale fédérale ou cantonale ne soit applicable. En cas d'infraction mineure, un avertissement peut remplacer l'amende. Un recours contre une amende doit être déposé dans les 10 jours. État du règlement: 2008.",
+      "quellen": [
+        "be_tavannes_police"
+      ]
+    }
+  ]
+}
