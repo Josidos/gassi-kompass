@@ -751,3 +751,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 
 - [x] Dornach (SO): Hundesteuer CHF 165 ab 1. Januar 2026 inklusive CHF 35 Kanton. Ganzjährige Leine im Wald nur laut Lokalmedium: Polizeireglement Dornach lesen. Erledigt 2026-12-11 (Parallel-Lauf vorrat-2).
 - [x] Tafers (FR): Reglement über die Hundehaltung vom 10. Oktober 2022, in Kraft seit 1. Januar 2023: Leine ganzjährig auf Trottoirs, öffentlichen Plätzen, Spielplätzen, Schulhausarealen und Friedhöfen (Art. 7 Abs. 2), Gemeindesteuer CHF 30 (Art. 12), Bussen CHF 20 bis 1'000 (Art. 14). Plaffeien (FR): Gemeindesteuer CHF 40. Erledigt 2026-12-11 (Parallel-Lauf vorrat-1).
+
+## Archiviert am 2026-12-11
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Losone (TI), italienisch: Ordinanza per i possessori di cani Nr. 1.4, Art. 10, zwei Freilaufzonen (Maggia-Ufer zwischen Parco del Meriggio und Ponte Maggia, Zone Canaa) (losone.ch). Erledigt 2026-12-11 (Parallel-Lauf vorrat-3).

@@ -56,7 +56,6 @@ Joss hat am 29. November 2026 zwei Recherchen einer anderen KI geliefert (Frage:
 - [ ] Sauge (BE), französisch: Règlement de police communale 01_2018, Art. 84 Abs. 2 (Leine in öffentlichen Anlagen und Parks).
 - [ ] Val Terbi (JU), französisch: Règlement sur la taxe et la garde des chiens (Leine auf der voie publique, Verbote auf Spielplätzen, Friedhöfen, Schulanlagen).
 - [ ] Rorschach (SG): Verfügung des Stadtrats (Stadtbericht vom 16. April 2025): Leine an der Seepromenade, Hundeverbot auf allen Schulanlagen. Volltext der Verfügung fehlt.
-- [ ] Losone (TI), italienisch: Ordinanza per i possessori di cani Nr. 1.4, Art. 10, zwei Freilaufzonen (Maggia-Ufer zwischen Parco del Meriggio und Ponte Maggia, Zone Canaa) (losone.ch).
 - [ ] Buchillon, Baulmes, Chavannes-des-Bois, Belmont-sur-Yverdon (VD), französisch: Règlements de police (2001, 1985, ohne Datum, 2004) mit Leinenorten und Verboten, Belmont mit ganzjähriger Leine im Bois des Râpes. Alle alt, Gültigkeit prüfen.
 - [ ] Chalais (VS), französisch: Règlement communal de police, Art. 11 («Les chiens doivent être tenus en laisse»), Datum fehlt.
 - [ ] Dittingen und Titterten (BL): nur Gemeindeanzeiger 2026 mit Verweis aufs Hundereglement (Leine ganzjährig in Naturschutzgebieten und auf Kulturland). Kleine Gemeinden, zuletzt.
