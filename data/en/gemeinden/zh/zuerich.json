@@ -1,0 +1,96 @@
+{
+  "id": "zuerich",
+  "kanton": "zh",
+  "bfs": 261,
+  "uebersetzt_aus": "de",
+  "original": "e6c999d5714a",
+  "name": "City of Zurich",
+  "ort": "Zurich",
+  "in_ort": "in the city of Zurich",
+  "hinweis_heute": "In the city of Zurich, dogs must also be kept on a leash (lead) in most places, at least during the day. The signs on site are what counts.",
+  "einleitung": "The city decides by ruling (Verfügung) where dogs may run free, where a leash is required and where dogs are banned.",
+  "freilaufzonen": [
+    {
+      "name": "Aubrugg",
+      "marken": [],
+      "text": "According to the dataset, previously a fenced dog toilet area."
+    },
+    {
+      "name": "Bachwiesen",
+      "marken": [],
+      "text": "Retention area next to the community centre."
+    },
+    {
+      "name": "Casino Zürichhorn",
+      "marken": [],
+      "text": "Off-leash area at the Casino Zürichhorn."
+    },
+    {
+      "name": "Merkuranlage",
+      "marken": [],
+      "text": "According to the dataset, open to dogs for years already."
+    },
+    {
+      "name": "Neufrankengasse",
+      "marken": [],
+      "text": "According to the dataset, previously a fenced dog toilet area."
+    },
+    {
+      "name": "St. Moritzanlage",
+      "marken": [],
+      "text": "According to the dataset, open to dogs for years."
+    },
+    {
+      "name": "Winkelwiese",
+      "marken": [],
+      "text": "According to the dataset, a dog toilet meadow for years already."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "zh_zonen"
+  ],
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "mostly compulsory, at least during the day",
+      "text": "In most places in the city, dogs must be kept on a leash, at least during the day. Look out for the signs on site.",
+      "quellen": [
+        "zh_stadt"
+      ]
+    },
+    {
+      "titel": "Zones",
+      "wert": "7 off-leash areas, 69 areas with leash requirement",
+      "text": "Off-leash areas, leash zones and dog ban zones are listed in the city's dataset «Hundezonen» (dog zones), as of 27.11.2026. It lists 7 off-leash areas, 69 areas with a leash requirement and 652 areas where dogs are banned, including cemeteries, playgrounds, kindergartens, school grounds, baths and sports grounds. In some parks, dogs are banned from parts of the area such as playgrounds. There are signs at the main entrances.",
+      "quellen": [
+        "zh_zonen"
+      ],
+      "mehr": {
+        "titel": "Where the city requires a leash",
+        "punkte": [
+          "All year: Artergut, Hardeggsteg, Koch-Park, Stadelhoferanlage, Ueberlandpark, Jugendtreff Oerlikon on Dörflistrasse, Quartierzentrum Langmauerstrasse, Quartiertreff Enge, Quartiertreff Hirslanden and at the community centres Affoltern, Bachwiesen, Buchegg, Grünau, Heuried, Hirzenbach, Leimbach, Riesbach, Schindlergut, Seebach, Wipkingen and Wollishofen.",
+          "All year from 10 to 22 h: Bäckeranlage, Belvoirpark, Birchwald, Bullingerhof, Felsenrainanlage, Heiligfeld, Husi Wipkingen with Quartierwiese and Kreisgebäude, Josefwiese, Kasernenareal, Klingenanlage, Kloster-Fahr-Weg, Kollerwiese Wiedinghügel, Landenberganlage, Lindenhof, Muraltengut, Oerliker Park, Pfingstweidpark, Platzspitz, Rietberg and Rieterpark, Schneeligut, Stolzewieseanlage, Urania-Parkanlage, Zeughaushof.",
+          "From 1 April to 30 September: Werdinsel.",
+          "From 1 April to 30 September from 10 to 22 h: Arboretum, Bürkliterrasse, General-Guisan-Quai, Mythenquai with Hafen Enge, Landiwiese, Saffa-Insel, Rote Fabrik, Bootshafen Wollishofen, Landungsstelle at Wollishofen station, Savera-Areal, roof garden of the Schiffsgesellschaft, Seeuferweg Kibag, Utoquai, Seefeldquai, Seefeldpark, Höschgasse at the Museum Bellerive, Zürichhorn and Seeanlage Tiefenbrunnen."
+        ]
+      }
+    },
+    {
+      "titel": "Registration and tax",
+      "wert": "Stadtpolizei Zürich",
+      "text": "The Stadtpolizei (city police) is responsible for the compulsory registration and deregistration and for the dog tax. You register dogs older than 3 months within 10 days using the registration form.",
+      "quellen": [
+        "zh_stadt",
+        "zh_stadt_kontrolle"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 130 per dog, plus the cantonal contribution",
+      "text": "For each dog and calendar year you pay the city a dog tax of CHF 130. On top of this comes the cantonal contribution: the city's implementing regulations (Vollzugsvorschriften) state CHF 30 for it. The registration fee is CHF 20, or CHF 40 for late registration. After a proven voluntary course with a recognised specialist from the list of the cantonal veterinary office, the tax paid to the city is reduced once by half. If you receive supplementary benefits to AHV/IV (old-age and disability insurance) or social assistance for living costs, the tax paid to the city is waived on application for at most one dog per household. Status of the implementing regulations: in force since 1 September 2017.",
+      "quellen": [
+        "zh_stadt_vollzug"
+      ]
+    }
+  ]
+}

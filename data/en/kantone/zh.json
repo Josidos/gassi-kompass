@@ -1,0 +1,180 @@
+{
+  "id": "zh",
+  "uebersetzt_aus": "de",
+  "original": "55b0a33e2682",
+  "kurz": "ZH",
+  "wald": {
+    "saison": true,
+    "von": "04-01",
+    "bis": "07-31",
+    "wo": "in the forest and up to 50 metres from the forest edge",
+    "quellen": [
+      "zh_vet"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in buildings open to the public",
+      "on busy roads",
+      "on public transport, at railway stations and at stops",
+      "wherever a sign requires it",
+      "in the forest and up to 50 metres from the forest edge, 1 April to 31 July"
+    ],
+    "quellen": [
+      "zh_stadt",
+      "zh_vet"
+    ]
+  },
+  "verbot": {
+    "punkte": [
+      "cemeteries",
+      "public baths",
+      "school playgrounds",
+      "other places under the Hundegesetz (Dog Act)"
+    ],
+    "quellen": [
+      "zh_vet"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "at least CHF 1 million",
+      "text": "Applies to all dogs, regardless of size and breed.",
+      "quellen": [
+        "zh_vet"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Theory and practice",
+      "text": "Theory course with exam (about 2 hours) for everyone who has never had a dog or has not had one for over 10 years: at the earliest 1 year before, at the latest 2 months after the start. Practical course for every dog: at least 6 lessons, start at the earliest at 6 months of age, completion at the latest 12 months after taking on the dog. This also applies if you move to the canton. The training must take place with a dog trainer who has a permit from the Veterinäramt (cantonal veterinary office). The office keeps two lists of them, alphabetical and by postcode (as of 30 October 2026).",
+      "quellen": [
+        "zh_vet"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "10 days",
+      "ton": "note",
+      "wert": "Municipality and AMICUS",
+      "text": "Within 10 days of taking on the dog, report it to your municipality of residence and register it in your name in the AMICUS dog database. You register dogs older than 3 months with the municipality. Within the same period, you report to it a change of name or address, the transfer of the dog to another owner and the death of the dog.",
+      "quellen": [
+        "zh_vet",
+        "zh_hundeg"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 70 to 200, depending on the municipality",
+      "text": "For every dog you pay a yearly levy to your municipality of residence. It is CHF 70 to CHF 200 per calendar year, and the municipality sets the amount. If your dog only turns 3 months old after 30 June, or you only start keeping it in the canton after that date, you pay half. The municipality can reduce the levy once if you have voluntarily attended a recognised dog training, and in cases of hardship it can waive it in full or in part on a reasoned application. If your dog dies, you pay no levy for a replacement dog until the end of the levy year, but a registration fee is still possible. Without a replacement dog, you get half the levy back if the dog died before 30 June.",
+      "mehr": {
+        "titel": "Who does not pay the levy",
+        "punkte": [
+          "service dogs of the police and prison staff",
+          "military dogs and service dogs of the border guard corps",
+          "trained tracking, medical, avalanche and disaster dogs, insofar as there is a public interest in keeping them",
+          "assistance dogs for people with motor disabilities and therapy dogs, if appropriate training and regular use are proven",
+          "guide dogs for the blind from a guide dog school recognised by the Invalidenversicherung (disability insurance)",
+          "dogs for which the levy has already been paid in another municipality of the canton or in another canton",
+          "dogs that stay in the canton for less than 3 months"
+        ]
+      },
+      "quellen": [
+        "zh_vet",
+        "zh_hundeg"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Bans",
+      "ton": "must",
+      "wert": "Rassetypenliste II (breed type list II)",
+      "text": "Banned breeds include the American Staffordshire Terrier, Pit Bull Terrier, Bull Terrier and American Bully, as well as crossbreeds with a share of 10 % or more. Rottweiler: newly acquiring one has been banned since 1 January 2025. On a visit, at most 30 days per year, and outdoors on a leash (lead) and with a muzzle.",
+      "mehr": {
+        "titel": "Show the whole list",
+        "punkte": [
+          "American Bull Terrier",
+          "American Bully",
+          "American Bully XXL",
+          "American Pit Bull Terrier",
+          "American Pocket Bully",
+          "American Staffordshire Terrier",
+          "Bandog",
+          "Basicdog",
+          "Bull Terrier",
+          "Pit Bull Terrier",
+          "Rottweiler (since 1.1.2025)",
+          "Staffordshire Bull Terrier",
+          "Swiss Blue Bully",
+          "Swiss Champagner Bully"
+        ]
+      },
+      "quellen": [
+        "zh_rassen"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Dog mess and noise",
+      "text": "Dispose of dog mess properly and avoid noise nuisance. Avoid places where dogs are not allowed.",
+      "quellen": [
+        "zh_vet"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "1.4. to 31.7., up to 50 metres from the forest edge",
+    "haft": "compulsory, at least CHF 1 million",
+    "kurs": "theory for first-time owners, practice for every dog",
+    "rassen": "list of banned breeds, Rottweiler since 2025",
+    "steuer": "CHF 70 to 200, depending on the municipality",
+    "anm": "within 10 days, municipality and AMICUS"
+  },
+  "umzug": {
+    "text": "The course requirement also applies if you move to the canton. Dogs on the Rassetypenliste II may not move to the canton.",
+    "quellen": [
+      "zh_vet",
+      "srf"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Zurich, the Veterinäramt runs the reporting office for found animals. You report a dog you have found there, and you can also report your missing dog there. The easiest way to do both is online with the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre).",
+    "punkte": [
+      "Dog found: you must report the find to the reporting office for found animals of your canton of residence. Reporting online with the STMZ fulfils this obligation.",
+      "Dog missing: you can report it as missing to the reporting office for found animals of your canton of residence, most easily online with the STMZ.",
+      "By phone or email: 0848 848 244, Monday to Friday from 10 am to 12 noon, or findeltiere@veta.zh.ch.",
+      "Reporting online with the STMZ is free of charge. If you report by phone, call charges apply.",
+      "If you cannot look after the dog you have found yourself, you must take it to an animal shelter or a similar facility.",
+      "If the owner cannot be found within two months, you can keep the dog if you have looked after it during this time and would like to adopt it. The reporting office releases it once this period has expired."
+    ],
+    "quellen": [
+      "zh_findel",
+      "zh_fund",
+      "zh_vermisst"
+    ]
+  },
+  "gewerbe": {
+    "text": "If you run an animal care service in the canton of Zurich, for example day care for pets or dog sitting, you need a permit from the cantonal Veterinäramt from six animals per day. If you want to offer the compulsory dog courses, you also need a permit from the Veterinäramt.",
+    "punkte": [
+      "Animal care with at most five animals per day is exempt. Under care, the Veterinäramt also lists dog walking services.",
+      "You submit the application, fully completed and signed, to the cantonal Veterinäramt. For a first permit, the office expects four to ten weeks.",
+      "Dog training: the permit requires that you have passed the theoretical and the practical exam (§ 16d para. 1 let. b Hundeverordnung, Dog Ordinance).",
+      "The compulsory training for dog owners must take place with a dog trainer who has a permit. The Veterinäramt publishes the list of dog trainers with a permit."
+    ],
+    "quellen": [
+      "zh_gewerbe",
+      "zh_betreuung",
+      "zh_ausbildner",
+      "zh_vet"
+    ]
+  }
+}

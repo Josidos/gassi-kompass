@@ -1,0 +1,145 @@
+{
+  "uebersetzt_aus": "de",
+  "original": "68a8c4a0b7d0",
+  "karten": [
+    {
+      "titel": "Chip and registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Microchip and AMICUS",
+      "text": "Every dog must be identified with a microchip and registered in the AMICUS database. In Switzerland, only a vet may insert the chip. The practice also registers the dog.",
+      "mehr": {
+        "titel": "What you must report",
+        "punkte": [
+          "New address or new name: report it to the municipality",
+          "Giving away, taking on or death of the dog: report it directly in AMICUS"
+        ]
+      },
+      "quellen": [
+        "ch_blv_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "With your municipality of residence",
+      "text": "If you have a dog, you register it with your municipality of residence. Depending on the place, the municipality or the canton is responsible for registration and dog tax. Your municipality will tell you who it is where you live.",
+      "quellen": [
+        "ch_chch_steuer"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Around CHF 100 to 200 per year",
+      "text": "A tax is due for the dog. The amount depends on the place and can depend on the size or weight of the dog. The bill comes every year. Guide dogs for the blind and rescue dogs are often exempt.",
+      "quellen": [
+        "ch_chch_steuer"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "No compulsory federal course",
+      "text": "The compulsory certificate of competence (Sachkundenachweis) applied from 1 September 2008 to 31 December 2016. It was abolished on 1 January 2017. The Confederation recommends a voluntary course to everyone keeping a dog for the first time. Some cantons require their own courses.",
+      "quellen": [
+        "ch_blv_hunde"
+      ]
+    },
+    {
+      "titel": "Dog from abroad",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "To the vet within 10 days",
+      "text": "After import, a vet must check the identification within 10 days and report the dog in AMICUS. Importing dogs with cropped ears or a docked tail is prohibited.",
+      "quellen": [
+        "ch_blv_hunde"
+      ]
+    },
+    {
+      "titel": "Keeping",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Daily exercise and contact",
+      "text": "Dogs must be exercised outdoors every day and need daily contact with people and, where possible, with other dogs. Fresh water must be available at all times. Puppies stay with their mother and littermates for at least eight weeks.",
+      "mehr": {
+        "titel": "Tethered or in a kennel run",
+        "punkte": [
+          "Tethered dogs need at least 20 m² on a running line and at least five hours a day off the chain",
+          "A kennel run or a running chain does not count as exercise",
+          "Dogs that live outdoors need a hut or a sheltered space and a raised lying area"
+        ]
+      },
+      "quellen": [
+        "ch_blv_hunde"
+      ]
+    },
+    {
+      "titel": "Aids",
+      "marke": "Ban",
+      "ton": "must",
+      "wert": "No prong collar, no electricity",
+      "text": "Prong collars, slip collars without a stop and devices that work with electricity, unpleasant noises or chemical substances are prohibited. The only exception is for specialists with a cantonal permit. A muzzle must not prevent panting. Cropping ears or docking tails is also prohibited.",
+      "quellen": [
+        "ch_blv_hunde"
+      ]
+    },
+    {
+      "titel": "Federal game reserves",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Dogs on a leash (lead)",
+      "text": "In the federal game reserves (eidgenössische Jagdbanngebiete), dogs must be kept on a leash. Switzerland has 43 such areas. The Bundesamt für Umwelt (BAFU, Federal Office for the Environment) shows where they are on a map and in a list with a description of each area.",
+      "quellen": [
+        "ch_bafu_jagdbann"
+      ]
+    },
+    {
+      "titel": "Travel",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Pet passport, chip, rabies vaccination",
+      "text": "To travel abroad, your dog needs at least a pet passport, a microchip and a valid rabies vaccination. In addition, there are the rules of the country of destination and the conditions for re-entry.",
+      "quellen": [
+        "ch_blv_hunde"
+      ]
+    },
+    {
+      "id": "vermisst",
+      "titel": "Lost or found",
+      "marke": "Note",
+      "ton": "note",
+      "wert": "Schweizerische Tiermeldezentrale",
+      "text": "For missing cats and dogs and for strays that turn up, the authorities' portal ch.ch refers to the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre). Which reporting office is responsible in your canton is on the canton pages.",
+      "quellen": [
+        "ch_chch_fund"
+      ]
+    },
+    {
+      "id": "gewerbe",
+      "titel": "Caring for dogs as a profession",
+      "marke": "Permit",
+      "ton": "must",
+      "wert": "More than 5 animals per day",
+      "text": "If you care for other people's animals on a commercial basis, you need a permit from the cantonal veterinary office as soon as there are more than 5 animals per day (24 hours). This applies to animal shelters and boarding kennels with more than 5 places and to care services such as pet sitting, dog day care or dog walking. Up to 5 animals belonging to others, no permit is needed. The application goes to the cantonal animal welfare office with the form before you start. The permit is valid for at most 10 years.",
+      "mehr": {
+        "titel": "Training and breeding",
+        "punkte": [
+          "Up to 5 dogs: animal welfare law does not require any training for caring for dogs",
+          "6 to 19 animals or places: specialist training independent of profession (fachspezifische berufsunabhängige Ausbildung, FBA) with at least 40 hours of course and 360 hours of practical work",
+          "More than 19 animals or places: care under the responsibility of a trained animal keeper",
+          "Breeding: if you give away more than 20 dogs or more than three litters per year, you need a cantonal permit and an FBA recognised by the BLV (Federal Food Safety and Veterinary Office)",
+          "Dog walking: the veterinary office of your canton of residence will tell you whether you need a permit. In some cantons, training is compulsory for walking several dogs at the same time",
+          "In some cantons, further requirements apply under the dog law"
+        ]
+      },
+      "quellen": [
+        "ch_blv_betreuung",
+        "ch_blv_hunde"
+      ]
+    }
+  ]
+}

@@ -794,3 +794,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/luecken.md, Aufgefallen beim Übersetzen (Kette Übersetzungen, 18.11.2026)
 
 - [x] Gland (VD): Die Seite zum Arrêté d'imposition 2027 verlinkt das PDF, der Abholdienst holte nur die Seite. Am 2026-12-11 neu in der Abholliste: `vd_gland_arrete2027`. Damit im Januar 2027 die Karte Steuer nachführen. Erledigt 2026-12-11 (Parallel-Lauf vorrat-9): CHF 100 auch für 2027 belegt.
+
+## Archiviert am 2026-12-11
+
+### BACKLOG.md, 5. Umbauten am Generator
+
+- [x] **Englisch als vierte Sprache** (erledigt 2026-12-11, Sonderlauf: Gerüst unter `/en/`, Probedateien `data/en/schweiz.json`, `data/en/kantone/zh.json`, `data/en/gemeinden/zh/zuerich.json`, Beschreibung in `handbuch/generator.md` unter «Englisch»). Auftrag von Joss vom 11.12.2026, 00:21 Uhr. Die übrigen 250 Übersetzungen macht die Kette «Englisch», die Claude in einer Sitzung einrichtet.

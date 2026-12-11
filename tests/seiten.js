@@ -15,7 +15,7 @@
 // Karte (plus Freilaufzonen), die sechs Karten des Kantons in einem details und sechs Kurzzeilen auf Anker der Kantonsseite.
 // Kantonsseiten und Seiten des Bundes haben genau eine Sprungleiste (nav.sprung) mit mindestens drei Links auf Ziele,
 // die es genau einmal gibt, und eine Übersicht vor den Karten. Jede Karte hat ein h3.
-// Sprachen: Seiten unter /fr-ch/ tragen lang="fr-CH", unter /it-ch/ lang="it-CH", alle anderen lang="de-CH".
+// Sprachen: Seiten unter /fr-ch/ tragen lang="fr-CH", unter /it-ch/ lang="it-CH", unter /en/ lang="en", alle anderen lang="de-CH".
 // hreflang muss in beide Richtungen stimmen, und die Ortssuche jeder Startseite wird mitgeprüft.
 // Übersetzte Seiten (Feld uebersetzt_aus) tragen den Hinweis «Übersetzung», Originalfassungen nicht.
 // Karte der Hundezonen (Adressen auf /karte/): Vor dem Klick auf «Karte laden» ruft die Seite nichts Fremdes ab.
@@ -30,7 +30,7 @@ const ROOT = path.resolve(__dirname, '..');
 const TYP = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain' };
 const lies = (...teile) => JSON.parse(fs.readFileSync(path.join(ROOT, ...teile), 'utf8'));
 // Sprachen in der Reihenfolge, in der die Suche ausweicht: [Sprache, Präfix der Adresse, Datenordner, lang im HTML]
-const SPRACHEN = [['de', '', ['data'], 'de-CH'], ['fr', '/fr-ch', ['data', 'fr-ch'], 'fr-CH'], ['it', '/it-ch', ['data', 'it-ch'], 'it-CH']];
+const SPRACHEN = [['de', '', ['data'], 'de-CH'], ['fr', '/fr-ch', ['data', 'fr-ch'], 'fr-CH'], ['it', '/it-ch', ['data', 'it-ch'], 'it-CH'], ['en', '/en', ['data', 'en'], 'en']];
 const sollLang = s => (SPRACHEN.find(x => x[1] && s.startsWith(x[1] + '/')) || SPRACHEN[0])[3];
 // Themen aus build.py: Zahl der Themenseiten und die wahlweisen Felder der Kantone mit eigener Themenseite
 const THEMEN_PY = fs.readFileSync(path.join(ROOT, 'build.py'), 'utf8').match(/^THEMEN = \[([\s\S]*?)^\]/m)[1];
@@ -73,6 +73,7 @@ function datei(url) {
   // Übersetzte Seiten (Feld uebersetzt_aus in der Datendatei) tragen den Hinweis «Übersetzung», alle anderen nicht.
   const uebersetzt = new Set();
   for (const [, pre, dir] of SPRACHEN) {
+    if (fs.existsSync(path.join(ROOT, ...dir, 'schweiz.json')) && lies(...dir, 'schweiz.json').uebersetzt_aus) uebersetzt.add(`${pre}/schweiz/`);
     for (const f of ordner(...dir, 'kantone')) if (f.endsWith('.json') && lies(...dir, 'kantone', f).uebersetzt_aus) uebersetzt.add(`${pre}/${f.slice(0, -5)}/`);
     for (const kt of ordner(...dir, 'gemeinden')) {
       for (const f of ordner(...dir, 'gemeinden', kt)) if (f.endsWith('.json') && lies(...dir, 'gemeinden', kt, f).uebersetzt_aus) uebersetzt.add(`${pre}/${kt}/${f.slice(0, -5)}/`);
@@ -127,7 +128,7 @@ function datei(url) {
         const st = await page.evaluate(() => ({ kantone: document.querySelectorAll('.raster a').length, themen: document.querySelectorAll('.topics a').length, gemeinden: document.querySelectorAll('.index a').length, tabellen: document.querySelectorAll('table').length }));
         if (st.kantone !== 26 || st.themen !== THEMEN || !st.gemeinden || st.tabellen) fehler.push(`${wo}: Startseite mit ${st.kantone} Kantonstafeln, ${st.themen} Thementafeln, ${st.gemeinden} Links im Gemeindeverzeichnis, ${st.tabellen} Tabellen (soll: 26, ${THEMEN}, mindestens 1, 0)`);
       }
-      const kt = s.match(/^(\/fr-ch|\/it-ch)?\/([a-z]{2})\/$/);
+      const kt = s.match(/^(\/fr-ch|\/it-ch|\/en)?\/([a-z]{2})\/$/);
       if (kt) {
         const dir = SPRACHEN.find(x => x[1] === (kt[1] || ''))[2];
         if (fs.existsSync(path.join(ROOT, ...dir, 'kantone', kt[2] + '.json'))) {
@@ -155,7 +156,7 @@ function datei(url) {
       // Kantonsseite und Seite des Bundes: genau eine Sprungleiste mit mindestens drei Links, jedes Ziel genau einmal,
       // und die Übersicht vor den Karten (Kanton: sechs Zeilen, Bund: eine je Karte). Andere Seiten haben keine Sprungleiste.
       const istKt = kt && fs.existsSync(path.join(ROOT, ...SPRACHEN.find(x => x[1] === (kt[1] || ''))[2], 'kantone', kt[2] + '.json'));
-      const istBund = /^(\/fr-ch|\/it-ch)?\/schweiz\/$/.test(s);
+      const istBund = /^(\/fr-ch|\/it-ch|\/en)?\/schweiz\/$/.test(s);
       const sp = await page.evaluate(() => {
         const n = document.querySelectorAll('nav.sprung');
         const links = n.length ? [...n[0].querySelectorAll('a')].map(x => x.getAttribute('href')) : [];
@@ -180,7 +181,7 @@ function datei(url) {
       if (ohneH3) fehler.push(`${wo}: ${ohneH3} Karten ohne Überschrift h3`);
       // Gemeindeseite: «Auf einen Blick» mit einer Zeile je lokaler Karte (plus Freilaufzonen), jedes Ziel genau einmal.
       // Die sechs Karten des Kantons stehen in einem details, die sechs Kurzzeilen führen auf Anker der Kantonsseite.
-      const gm = s.match(/^(\/fr-ch|\/it-ch)?\/([a-z]{2})\/([a-z0-9-]+)\/$/);
+      const gm = s.match(/^(\/fr-ch|\/it-ch|\/en)?\/([a-z]{2})\/([a-z0-9-]+)\/$/);
       if (gm) {
         const dir = SPRACHEN.find(x => x[1] === (gm[1] || ''))[2];
         const df = path.join(ROOT, ...dir, 'gemeinden', gm[2], gm[3] + '.json');
@@ -462,7 +463,7 @@ function datei(url) {
     const g = eigene.find(x => x.l === l);
     if (g && !(await suchHier(name(g))).some(x => x.href === `${pre}/${g.kanton}/${g.id}/`)) fehler.push(`${pre}/: Suche «${name(g)}» führt nicht auf ${pre}/${g.kanton}/${g.id}/`);
     const nurDe = erfasst.find(kt => kantonSeite[kt] === `/${kt}/` && !fs.existsSync(path.join(ROOT, pre.slice(1), kt, 'index.html')));
-    const wort = { fr: 'muselière', it: 'museruola' }[l];
+    const wort = { fr: 'muselière', it: 'museruola', en: 'muzzle' }[l];
     if (wort && !(await seitenSuche(p, wort)).length) fehler.push(`${pre}/: Suche «${wort}» findet keine Seite`);
     if (nurDe && !(await suchHier(nurDe)).some(x => x.href === `/${nurDe}/`)) fehler.push(`${pre}/: Kürzel «${nurDe}» führt nicht auf die deutsche Seite /${nurDe}/`);
     if (await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth) > 0) fehler.push(`${pre}/: Die Trefferliste läuft seitlich über`);

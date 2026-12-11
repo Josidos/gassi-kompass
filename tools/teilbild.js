@@ -1,5 +1,5 @@
 // Erzeugt die Vorschaubilder für geteilte Links (og:image), eines je Sprache:
-// assets/teilen-de.png, assets/teilen-fr.png, assets/teilen-it.png (1200 x 630).
+// assets/teilen-de.png, assets/teilen-fr.png, assets/teilen-it.png, assets/teilen-en.png (1200 x 630).
 // Aufruf: node tools/teilbild.js   Nur nötig, wenn sich Texte, Farben oder Schriften ändern.
 // Farben und Schriften aus DESIGN.md: Einband-Moosgrün, Kürzel im Rost-Quadrat, Archivo schmal, Source Serif 4.
 const { chromium } = require('playwright');
@@ -13,6 +13,7 @@ const TEXTE = {
   de: ['Was gilt für deinen Hund hier?', 'Hunderegeln der Schweiz nach Kanton und Gemeinde. Mit amtlicher Quelle zu jeder Angabe.'],
   fr: ['Quelles règles pour votre chien ici ?', 'Les règles pour les chiens en Suisse, par canton et par commune. Avec la source officielle de chaque indication.'],
   it: ['Cosa vale qui per il tuo cane?', 'Le regole per i cani in Svizzera, per Cantone e Comune. Con la fonte ufficiale per ogni indicazione.'],
+  en: ['What applies to your dog here?', 'Dog rules in Switzerland by canton and municipality. With the official source for every piece of information.'],
 };
 const seite = (lang, [titel, satz]) => `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><style>
 @font-face{font-family:"Archivo";src:url("${schrift('archivo.woff2')}") format("woff2");font-weight:100 900;font-stretch:62% 125%}

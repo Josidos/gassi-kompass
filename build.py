@@ -45,18 +45,23 @@ TAGE = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 TOENE = {"must", "none", "note", "free"}
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 MMTT = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$")
-RESERVIERT = {"assets", "data", "tests", "tools", "ueber", "schweiz", "thema", "quellen", "fr-ch", "it-ch"}
+RESERVIERT = {"assets", "data", "tests", "tools", "ueber", "schweiz", "thema", "quellen", "fr-ch", "it-ch", "en"}
 VERGLEICH = [("wald", "Leine im Wald"), ("haft", "Haftpflicht"), ("kurs", "Kurs"),
              ("rassen", "Rassen"), ("steuer", "Hundesteuer"), ("anm", "Anmeldung")]
 # Sprachen der Seite. Deutsch an der Wurzel, die anderen unter ihrem Präfix. Nicht /fr/: das ist Freiburg.
-SPRACHEN = ["de", "fr", "it"]
-PRAEFIX = {"de": "", "fr": "/fr-ch", "it": "/it-ch"}
-HTMLLANG = {"de": "de-CH", "fr": "fr-CH", "it": "it-CH"}
+# Englisch (seit 11. Dezember 2026) ist nie eine Originalfassung: Jede englische Datei ist eine Übersetzung, und eine
+# englische Seite entsteht nur, wenn ihre Datei da ist (siehe «Englisch» in handbuch/generator.md).
+SPRACHEN = ["de", "fr", "it", "en"]
+PRAEFIX = {"de": "", "fr": "/fr-ch", "it": "/it-ch", "en": "/en"}
+HTMLLANG = {"de": "de-CH", "fr": "fr-CH", "it": "it-CH", "en": "en"}
+OG_LOCALE = {"de": "de_CH", "fr": "fr_CH", "it": "it_CH", "en": "en_GB"}
+NUR_UEBERSETZT = {"en"}  # Sprachen ohne Originalfassungen: Es gibt keine amtlichen Quellen in dieser Sprache
 # Die sechs Karten jedes Kantons, in dieser Reihenfolge. Die Themenseiten greifen über die Position zu.
 KARTEN_TITEL = {
     "de": ["Haftpflicht", "Kurs", "Anmeldung", "Hundesteuer", "Rassen", "Unterwegs"],
     "fr": ["Responsabilité civile", "Cours", "Annonce", "Impôt sur les chiens", "Races", "En promenade"],
     "it": ["Responsabilità civile", "Corso", "Notifica", "Imposta sui cani", "Razze", "A passeggio"],
+    "en": ["Liability insurance", "Course", "Registration", "Dog tax", "Breeds", "Out and about"],
 }
 # Themenseiten unter /thema/<id>/ und in den anderen Sprachen unter /fr-ch/thema/<id>/ und /it-ch/thema/<id>/:
 # Vergleich aller Kantone, die es in der Sprache der Seite gibt, erzeugt aus den Kantonsdateien.
@@ -94,7 +99,7 @@ MIN_LOKAL = 3  # so viele belegte lokale Angaben braucht eine Gemeinde für eine
 # Feste Dateien, die nie fehlen dürfen: Domain, Pages-Schalter, Bestätigung für die Google Search Console,
 # Schlüssel für IndexNow (tools/indexnow.py) und die Vorschaubilder für geteilte Links (tools/teilbild.js)
 FEST = ["CNAME", ".nojekyll", "google49e2be530ce3822a.html", "153c0b46fbcd82162492ea0b2d9f2b72.txt",
-        "assets/teilen-de.png", "assets/teilen-fr.png", "assets/teilen-it.png"]
+        "assets/teilen-de.png", "assets/teilen-fr.png", "assets/teilen-it.png", "assets/teilen-en.png"]
 # Kontaktadresse des Projekts, von Joss freigegeben (siehe CLAUDE.md, «Freigaben»). Keine andere Adresse einsetzen.
 KONTAKT = "kontakt@gassi-kompass.ch"
 # Alle 26 Kantone. Für Kantone ohne Datei in data/kantone/ führt die Seite zu den Regeln des Bundes.
@@ -120,6 +125,12 @@ KANTONSNAMEN = {
            "ne": "Neuchâtel", "nw": "Nidvaldo", "ow": "Obvaldo", "sh": "Sciaffusa", "sz": "Svitto",
            "so": "Soletta", "sg": "San Gallo", "ti": "Ticino", "tg": "Turgovia", "ur": "Uri",
            "vd": "Vaud", "vs": "Vallese", "zg": "Zugo", "zh": "Zurigo"},
+    "en": {"ag": "Aargau", "ar": "Appenzell Ausserrhoden", "ai": "Appenzell Innerrhoden",
+           "bl": "Basel-Landschaft", "bs": "Basel-Stadt", "be": "Bern", "fr": "Fribourg", "ge": "Geneva",
+           "gl": "Glarus", "gr": "Graubünden", "ju": "Jura", "lu": "Lucerne", "ne": "Neuchâtel",
+           "nw": "Nidwalden", "ow": "Obwalden", "sh": "Schaffhausen", "sz": "Schwyz", "so": "Solothurn",
+           "sg": "St Gallen", "ti": "Ticino", "tg": "Thurgau", "ur": "Uri", "vd": "Vaud", "vs": "Valais",
+           "zg": "Zug", "zh": "Zurich"},
 }
 # Die drei Formen des Kantonsnamens, die die Seiten brauchen. In Originalfassungen stehen sie in der
 # Datei (name, im, des). Bei Übersetzungen setzt der Generator sie aus dieser Tabelle ein.
@@ -132,6 +143,8 @@ def kantonsformen(lang, kid):
     n = KANTONSNAMEN[lang][kid]
     if lang == "de":
         return {"name": f"Kanton {n}", "im": f"im Kanton {n}", "des": f"des Kantons {n}"}
+    if lang == "en":
+        return {"name": f"Canton of {n}", "im": f"in the canton of {n}", "des": f"of the canton of {n}"}
     if lang == "fr":
         v = _FR_VOR.get(kid, "de ")
         return {"name": f"Canton {v}{n}", "im": f"dans le canton {v}{n}", "des": f"du canton {v}{n}"}
@@ -168,7 +181,7 @@ e = html.escape
 TEXTE = {
     "de": {
         "name": "Deutsch",
-        "sprache": {"de": "deutsch", "fr": "französisch", "it": "italienisch"},
+        "sprache": {"de": "deutsch", "fr": "französisch", "it": "italienisch", "en": "englisch"},
         "ueb": {"fr": "Übersetzung aus dem Französischen. Die amtlichen Quellen sind auf Französisch.",
                 "it": "Übersetzung aus dem Italienischen. Die amtlichen Quellen sind auf Italienisch."},
         "ueb_link": {"fr": "Zur Originalfassung auf Französisch", "it": "Zur Originalfassung auf Italienisch"},
@@ -252,7 +265,7 @@ TEXTE = {
             "lokal": "lokale Regeln",
             "kanton": "Regeln des Kantons",
             "bund": "Regeln des Bundes",
-            "in-de": "auf Deutsch", "in-fr": "auf Französisch", "in-it": "auf Italienisch",
+            "in-de": "auf Deutsch", "in-fr": "auf Französisch", "in-it": "auf Italienisch", "in-en": "auf Englisch",
             "seiten_h": "Auf den Seiten gefunden",
             "s_lade": "Die Seiten werden durchsucht.",
             "s_eins": "Auf 1 Seite gefunden.", "s_treffer": "Auf {n} Seiten gefunden.",
@@ -418,7 +431,7 @@ TEXTE = {
     },
     "fr": {
         "name": "Français",
-        "sprache": {"de": "en allemand", "fr": "en français", "it": "en italien"},
+        "sprache": {"de": "en allemand", "fr": "en français", "it": "en italien", "en": "en anglais"},
         "ueb": {"de": "Traduction de l'allemand. Les sources officielles sont en allemand.",
                 "it": "Traduction de l'italien. Les sources officielles sont en italien."},
         "ueb_link": {"de": "Version originale en allemand", "it": "Version originale en italien"},
@@ -504,7 +517,7 @@ TEXTE = {
             "lokal": "règles locales",
             "kanton": "règles du canton",
             "bund": "règles fédérales",
-            "in-de": "en allemand", "in-fr": "en français", "in-it": "en italien",
+            "in-de": "en allemand", "in-fr": "en français", "in-it": "en italien", "in-en": "en anglais",
             "seiten_h": "Trouvé dans les pages",
             "s_lade": "Recherche dans les pages en cours.",
             "s_eins": "Trouvé sur 1 page.", "s_treffer": "Trouvé sur {n} pages.",
@@ -670,7 +683,7 @@ TEXTE = {
     },
     "it": {
         "name": "Italiano",
-        "sprache": {"de": "in tedesco", "fr": "in francese", "it": "in italiano"},
+        "sprache": {"de": "in tedesco", "fr": "in francese", "it": "in italiano", "en": "in inglese"},
         "ueb": {"de": "Traduzione dal tedesco. Le fonti ufficiali sono in tedesco.",
                 "fr": "Traduzione dal francese. Le fonti ufficiali sono in francese."},
         "ueb_link": {"de": "Versione originale in tedesco", "fr": "Versione originale in francese"},
@@ -756,7 +769,7 @@ TEXTE = {
             "lokal": "regole locali",
             "kanton": "regole del Cantone",
             "bund": "regole federali",
-            "in-de": "in tedesco", "in-fr": "in francese", "in-it": "in italiano",
+            "in-de": "in tedesco", "in-fr": "in francese", "in-it": "in italiano", "in-en": "in inglese",
             "seiten_h": "Trovato nelle pagine",
             "s_lade": "Ricerca nelle pagine in corso.",
             "s_eins": "Trovato in 1 pagina.", "s_treffer": "Trovato in {n} pagine.",
@@ -1068,6 +1081,309 @@ TEXTE["it"]["karte"] = {
     },
 }
 
+# Englisch (seit 11. Dezember 2026, Vorgabe backlog/vorgabe-englisch.md): jede Seite eine gekennzeichnete Übersetzung.
+# Britische Rechtschreibung, «leash» als Hauptwort, Beträge «CHF 120», Daten «1 April».
+TEXTE["en"] = {
+    "name": "English",
+    "sprache": {"de": "in German", "fr": "in French", "it": "in Italian", "en": "in English"},
+    "ueb": {l: "This page is a translation. The official sources are in German, French or Italian. If in doubt, the original version applies."
+            for l in ("de", "fr", "it")},
+    "ueb_link": {"de": "Original version in German", "fr": "Original version in French", "it": "Original version in Italian"},
+    # Hinweis auf den englischen Seiten ohne eigene Datei (Startseite, Themen, Quellen, «About», Karte, Fehlerseite)
+    "ueb_seite": "The pages in English are translations. The official sources are in German, French or Italian. If in doubt, the original version applies.",
+    "durchsicht": "A summary of these rules was reviewed {wer} on {datum}. Later additions are not part of this review. This site is a private service.",
+    "ueb_alt": "The original version has been changed since and is more recent than this translation.",
+    "monate": ["January", "February", "March", "April", "May", "June", "July", "August",
+               "September", "October", "November", "December"],
+    "mon3": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "wochentage": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "start": "Home", "pfad": "Breadcrumb", "sprachwahl": "Language",
+    "teilbild": "Gassi-Kompass: dog rules in Switzerland by canton and municipality",
+    "stempel": "Checked on {d}",
+    "quelle": "Source:", "quellen": "Sources:",
+    "sprung": {"label": "On this page", "wald": "Forest", "leine": "Leash and access", "pflichten": "Obligations",
+               "neuer-hund": "New dog", "vermisst": "Lost dog", "gewerbe": "Professional", "gemeinden": "Municipalities",
+               "themen": "Topics", "kantone": "Cantons", "quellen": "Sources"},
+    "fuss_recht": "<strong>Not legal advice.</strong> The law, the ordinance and the signs on site are binding. Gassi-Kompass is a private project and not a service of a canton or a municipality.",
+    "fuss_fehler": "Is something wrong or missing? Write to {mail}.",
+    "betreff": "Note on ",
+    "fuss_quellen": "Information on this page checked on {d}. Sources:",
+    "fuss_alle": "Show all {n} sources",
+    "fussnav": "Footer navigation",
+    "nav_suche": "Search a place or keyword", "nav_schweiz": "All of Switzerland", "nav_vergleich": "Cantons compared",
+    "nav_ueber": "About this site",
+    "nav_quellen": "All sources",
+    "qv": {
+        "titel": "Official sources on dog rules in Switzerland: cantonal dog laws",
+        "beschr": "All official sources used by Gassi-Kompass: cantonal dog laws and ordinances, municipal regulations and federal pages, each with a link and the pages that cite it.",
+        "pfad": "Sources", "h1": "Official sources",
+        "lede": "Here you will find all the sources the pages of Gassi-Kompass are based on, with a link to the source and to the pages that cite it. The source itself is always what counts. The sources are in German, French or Italian.",
+        "label": "Search a source", "beispiel": "e.g. Hundegesetz, Winterthur",
+        "wahl": "Scope", "alle": "All", "sort": "Sort", "nach_kanton": "By canton", "nach_name": "By name",
+        "bund": "Confederation", "kanton": "Canton", "zitiert": "Cited on", "abgeglichen": "Last checked on {d}",
+        "s_alle": "{n} sources", "s_teil": "{n} of {m} sources", "s_eins": "1 of {m} sources",
+        "g_eins": "1 source", "g_viele": "{n} sources",
+        "s_keine": "No source found. Check the spelling or choose “All”.",
+    },
+    "kanton_kurz": "Canton {kurz}",
+    "n_gemeinden": ["1 municipality", "{n} municipalities"],
+    "fakten": ["cantons", "municipalities with local rules", "linked sources"],
+    "wald_kopf": "Leash in the forest",
+    "wald_band": "Leash",
+    "wald_gross": "Leash requirement in the forest from {von} to {bis}",
+    "wald_text": "Applies every year {wo}. Outside this period your dog must still stay under control, and signs on site take precedence.",
+    "wald_unter": "Marked: leash requirement in the forest, {von} to {bis}",
+    "wald_aria": "Year bar: leash requirement in the forest from {von} to {bis}.",
+    "wald_ohne_gross": "No fixed leash period in the forest",
+    "wald_immer_gross": "Leash requirement in the forest all year",
+    "wald_immer_unter": "Marked: leash requirement in the forest, all year",
+    "wald_immer_aria": "Year bar: leash requirement in the forest all year.",
+    "wald_ohne_unter": "No seasonal leash requirement {im}",
+    "wald_ohne_aria": "Year bar without a seasonal leash requirement.",
+    "heute": {
+        "heute": "today", "datum": "{wt} {t} {mon} {j}", "punkt": "", "erster": "",
+        "tage": ["1 day", "{n} days"], "tagen": ["1 day", "{n} days"],
+        "in_gross": "Leash requirement in the forest today",
+        "in_text": "Until {bis}, dogs must be kept on a leash {wo}. ",
+        "letzter": "Today is the last day.", "noch": "{n} to go.",
+        "aus_gross": "No leash requirement in the forest today",
+        "aus_text": "The leash requirement {wo} applies again from {von} {{j}}, in {{n}}. Until then your dog must still stay under control, and signs on site take precedence.",
+    },
+    "regeln_h2": "Leash and access", "leine_chip": "Leash", "leine_h3": "Always on a leash",
+    "verbot_chip": "Ban", "verbot_h3": "No dogs allowed",
+    "pflichten_h2": "Obligations for dog owners",
+    "umzug": "Moving to the {name}:",
+    "vermisst_h2": "Dog lost or found {im}",
+    "gewerbe_h2": "Caring for and training dogs professionally {im}",
+    "gewerbe_bund": "From how many animals or places a care service, an animal shelter or a breeder needs a permit is set for all of Switzerland by the federal Animal Welfare Ordinance.",
+    "gewerbe_bund_link": "Federal rules",
+    "neu_h2": "A new dog {im}: the steps",
+    "neu_p": "Have you taken on a dog or are you about to? Here is the information on this page in the order in which it becomes important for you. Details and sources are under each point.",
+    "neu_wald": "Leash in the forest",
+    "blick_wald": "What applies in the forest {im}", "kt_alle": "All details and sources",
+    "zum_inhalt": "Skip to content",
+    "lokal_h2": "Additional rules {in_ort}", "freilauf": "Off-leash areas",
+    "suche": {
+        "lade": "Loading the list of places.",
+        "fehler": "The place search cannot be loaded right now. Choose your canton below.",
+        "treffer": "{n} results",
+        "viele": "The first {max} of {n} results. Keep typing to narrow it down.",
+        "kt": "Canton of {name}",
+        "gemeinde": "Municipality of {name}",
+        "lokal": "local rules",
+        "kanton": "rules of the canton",
+        "bund": "federal rules",
+        "in-de": "in German", "in-fr": "in French", "in-it": "in Italian", "in-en": "in English",
+        "seiten_h": "Found on the pages",
+        "s_lade": "Searching the pages.",
+        "s_eins": "Found on 1 page.", "s_treffer": "Found on {n} pages.",
+        "s_viele": "Found on {n} pages, here are the first {max}.",
+        "nichts": "Nothing found. Check the spelling, try another word or choose your canton below.",
+        "s_fehler": "The search of the pages cannot be loaded right now.",
+        "s_kantone": "Mentioned for {n} cantons",
+        "s_ohne": "Nothing on the pages for the other words.",
+    },
+    "suche_label": "Place, postcode or keyword",
+    "suche_beispiel": "e.g. Wettingen, 5430 or muzzle",
+    "suche_noscript": "The search needs JavaScript. Without JavaScript, choose your canton below.",
+    "start_h1": "What applies to your dog here?",
+    "start_lede": "Enter your municipality, your postcode or a keyword such as dog tax. You will see what applies there: the federal rules, the rules of your canton and, where they exist, the local rules of your municipality. Every piece of information comes with its official source.",
+    "start_kt_h2": "All 26 cantons",
+    "start_kt_p": "Choose your canton. What federal law requires for all dogs is under <a href=\"{schweiz}\">All of Switzerland</a>{in_sprache}.",
+    "start_gm_h2": "Municipalities with local rules",
+    "start_gm_p": "For these municipalities you will also find local information, for example dog tax, leash zones or off-leash areas. Everywhere else the rules of the canton apply.",
+    "start_vg_h2": "Compare cantons",
+    "start_vg_p": "Each topic canton by canton. Useful if you are moving or want to know how it is regulated elsewhere.",
+    "vg_kanton": "Canton",
+    "start_titel": "Dog rules in Switzerland by canton and municipality | Gassi-Kompass",
+    "start_beschr": "Enter a municipality or postcode and see what applies to dogs: leash rules, liability insurance, courses and dog tax. With the official source for every piece of information.",
+    "kt_h1": "Dog rules {im}",
+    "kt_lede": "These rules apply in all municipalities {des}. Municipalities can set additional places where dogs must be on a leash or are not allowed.",
+    "kt_hinweis": "We do not have local information for this place yet. This page shows the rules that apply everywhere {im}. The municipality may have additional rules.",
+    "kt_gm_h2": "Local rules {im}",
+    "kt_gm_p": "If your municipality is missing, the rules on this page and the signs on site apply.",
+    "link_schweiz": "What also applies throughout Switzerland",
+    "kt_themen_h2": "One topic, all cantons", "kt_themen_p": "How the other cantons regulate it.",
+    "gm_kanton": "All rules {des}", "gm_weiter_h2": "Read on",
+    "link_suche": "Search another place",
+    "kt_titel": "Dog rules {im}: leash, dog tax, courses, breeds | Gassi-Kompass",
+    "kt_beschr": "What applies to dogs {im}: leash rules, places where dogs are not allowed, liability insurance, courses, dog tax and breed rules. With the official source for every piece of information.",
+    "gm_h1": "Dog rules {in_ort}",
+    "gm_weitere": "Other places {im}", "gm_uebrige": "Other municipalities",
+    "gm_titel": "Dog rules {in_ort}: dog tax, leash, off-limits areas | Gassi-Kompass",
+    "gm_beschr": "What applies to dogs {in_ort}: local rules, leash rules, dog tax and the regulations {des}. With the official source for every piece of information.",
+    "bund": {
+        "h1": "What applies throughout Switzerland",
+        "lede": "These federal rules apply in every canton and every municipality. Leash rules, liability insurance, breed lists and courses differ from canton to canton and are on the canton pages.",
+        "h2": "Obligations for all dog owners",
+        "kt_h2": "Plus your canton",
+        "kt_p": "Leash rules, liability insurance, courses and breed lists are set by your canton. Choose it.",
+        "suche": "Search a municipality or postcode",
+        "hinweis": "The canton of {kanton} does not have its own page yet. This page shows what applies throughout Switzerland. The canton and the municipality may have additional rules.",
+        "titel": "Dog rules in Switzerland: what applies in all cantons | Gassi-Kompass",
+        "beschr": "What federal law requires for all dogs in Switzerland: microchip, AMICUS, registration, dog tax, keeping and banned aids. With the official source for every piece of information."
+    },
+    "thema": {
+        "h1": "{name}: all cantons compared",
+        "titel": "{name}: all cantons compared | Gassi-Kompass",
+        "teil": "Cantons compared on this page: {n}. You will find the others further down.",
+        "bund": "What federal law requires for all dogs is under <a href=\"{schweiz}\">All of Switzerland</a>{in_sprache}.",
+        "uebersetzt": "",
+        "ueberblick_h2": "{spalte} by canton",
+        "blick": "At a glance",
+        "andere": "Other cantons, on their page in the language of the canton:",
+        "liste_p": "Choose a canton for details and sources. Municipalities may have additional rules.",
+        "zum_kanton": "All rules {im}",
+        "uebrige": "The other cantons, with all rules on their page:",
+        "alle_kt": "All rules of each canton are on its page:",
+        "weitere_h2": "More topics",
+        "alle": "all cantons",
+        "wald_zahl": "In {m} of the {n} cantons dogs must be kept on a leash in the forest on fixed dates{zeit}.",
+        "wald_zeit": ", everywhere from {von} to {bis}",
+        "wald_immer_zahl": " In {g} of the {n} cantons this applies all year.",
+        "wald_immer_wert": "All year",
+        "wald_rest": " For the others, cantonal law sets no fixed leash period. What applies there, for example municipal rules, is on the canton page.",
+        "wald_wert": "{von} to {bis}",
+        "wald_text": "Leash requirement every year {wo}.",
+        "wald_ohne": "no fixed period"
+    },
+    "themen": {
+        "leinenpflicht-wald": {
+            "name": "Leash requirement in the forest",
+            "spalte": "Leash in the forest",
+            "kurz": "Where and from when to when dogs must be on a leash in the forest.",
+            "beschr": "Leash requirement in the forest in Switzerland: in which cantons it applies, from when to when and how far from the forest edge. With the official source for every piece of information."
+        },
+        "haftpflicht": {
+            "name": "Liability insurance for dogs",
+            "spalte": "Liability insurance",
+            "kurz": "Where insurance is compulsory and what cover is required.",
+            "pflicht": "In {m} of the {n} cantons liability insurance for dogs is compulsory.",
+            "beschr": "Liability insurance for dogs in Switzerland: in which cantons it is compulsory and what cover is required. With the official source for every piece of information."
+        },
+        "hundekurs": {
+            "name": "Compulsory courses for dog owners",
+            "spalte": "Course",
+            "kurz": "Where a course is compulsory, for whom and by when.",
+            "pflicht": "In {m} of the {n} cantons a course for dog owners is compulsory. For the others, the canton page says whether a course is required for certain dogs.",
+            "beschr": "Dog training courses in Switzerland: in which cantons a course is compulsory, for whom and by when. With the official source for every piece of information."
+        },
+        "rassen": {
+            "name": "Breed lists and dog bans",
+            "spalte": "Breeds",
+            "kurz": "Which cantons ban breeds or require a permit.",
+            "pflicht": "In {m} of the {n} cantons certain breeds require a permit or are banned.",
+            "beschr": "Listed dogs in Switzerland: which cantons ban breeds or require a permit and which breeds are affected. With the official source for every piece of information."
+        },
+        "hundesteuer": {
+            "name": "Dog tax",
+            "spalte": "Dog tax",
+            "kurz": "What a dog costs per year and who sets the amount.",
+            "sonst": "Depending on the canton, the canton or the municipality sets the amount.",
+            "beschr": "Dog tax in Switzerland: what a dog costs per year and who sets the amount, canton by canton. With the official source for every piece of information."
+        },
+        "gewerbe": {
+            "name": "Caring for and training dogs professionally",
+            "kurz": "When dog boarding, dog sitting or breeding needs a permit and where you apply for it.",
+            "unter": "by canton",
+            "h1": "Caring for and training dogs professionally: permits",
+            "titel": "Dog boarding, dog sitter, dog school: permits by canton | Gassi-Kompass",
+            "lede": "What applies if you care for, walk or train other people's dogs for payment or breed dogs: when a permit is needed and where you apply for it.",
+            "bund_h2": "Throughout Switzerland",
+            "kt_h2": "By canton",
+            "kt_p": "Choose a canton for details and sources.",
+            "beschr": "Dog boarding, dog day care, dog sitters and dog schools in Switzerland: when a permit is needed and where you apply for it. With the official source for every piece of information."
+        },
+        "vermisst": {
+            "name": "Dog lost or found",
+            "kurz": "Where you report a runaway or a found dog.",
+            "unter": "by canton",
+            "h1": "Dog lost or found: where to report it",
+            "titel": "Dog lost or found: where to report it by canton | Gassi-Kompass",
+            "lede": "Where you report a runaway dog as missing and whom you must tell about a dog you have found. The reporting office differs from canton to canton.",
+            "bund_h2": "Throughout Switzerland",
+            "kt_h2": "By canton",
+            "kt_p": "Choose a canton for details and sources.",
+            "beschr": "Dog run away or found: where to report it in Switzerland, canton by canton. With the official source for every piece of information."
+        },
+        "anmeldung": {
+            "name": "Registering a dog",
+            "spalte": "Registration",
+            "kurz": "Where and by when you register your dog.",
+            "sonst": "Where and by when you must register your dog differs from canton to canton.",
+            "beschr": "Registering a dog in Switzerland: where and by when, canton by canton. With the official source for every piece of information."
+        }
+    },
+    "nf": {
+        "h1": "This page does not exist",
+        "lede": "The address may have changed. Search for your place right here or go to the home page.",
+        "start": "Go to the home page",
+        "kurz": "This page does not exist.",
+        "titel": "Page not found | Gassi-Kompass"
+    },
+    "ueber": {
+        "h1": "About Gassi-Kompass",
+        "lede": "Gassi-Kompass brings together the rules for dogs in Switzerland in one place: by canton and by municipality, with the official source for every piece of information.",
+        "teile": [
+            ("Where the information comes from", "All information comes from official sources: federal information, cantonal laws and ordinances, information sheets from the veterinary offices, websites and open data of the municipalities. Where a political decision is documented only in the media, this is stated with the source."),
+            ("In which language", "Each page is compiled from the official sources in an official language of the place: German, French or Italian. The pages in English are translations. This is stated at the top of each page, with a link to the original version. The names of the sources stay in the original language. The translations are made automatically with the help of AI, and every number is compared with the original version. If in doubt, the original version applies."),
+            ("How the place search works", "The search knows all municipalities, localities and postcodes in Switzerland and assigns them to their canton. It shows you the most precise page that already exists for your place: the municipality, otherwise the canton, otherwise the federal rules. It is based on the {swisstopo}official directory of localities</a>. Source: Federal Office of Topography swisstopo."),
+            ("How it is checked", "The information is compiled automatically with the help of AI and regularly compared with the sources. Every page shows when it was last checked. A municipality only gets its own page if at least three pieces of local information are backed by an official source."),
+            ("Reporting errors", "Is a piece of information no longer correct, or is something missing? Write to {mail}. Please name the place and, if you have it, the official source."),
+            ("What this site is not", "Gassi-Kompass is not legal advice and not a service of a canton or a municipality. The law, the ordinance and the signs on site are binding. Rules can change, and mistakes are possible. If in doubt, the linked source applies."),
+        ],
+        "schluss": "Gassi-Kompass is a private project from Switzerland.",
+        "titel": "About Gassi-Kompass: sources and checks",
+        "beschr": "Where the information on Gassi-Kompass comes from, how it is checked and what the site is not.",
+    },
+}
+TEXTE["en"]["karte"] = {
+    "pfad": "Map",
+    "h1": "Map of dog zones {in_ort}",
+    "titel": "Map of dog zones {in_ort}: off-leash areas, leash requirement, dog bans | Gassi-Kompass",
+    "beschr": "Where dogs may run free {in_ort}, where they must be on a leash and where they are not allowed: {n} areas from the official dataset on the map, with your location if you wish.",
+    "lede": "Where your dog may run free, where it must be on a leash and where it is not allowed. The map shows the {n} areas from the city's dataset, as of {stand}.",
+    "h2": "Dog zones on the map",
+    "wahl": "Show on the map",
+    "anzahl": {"frei": "{n} off-leash areas", "leine": "{n} areas with leash requirement", "verbot": "{n} areas where dogs are banned"},
+    "einwilligung": "The map loads map images from the Federal Office of Topography swisstopo. Its server learns your IP address in the process. Until you load the map, this page requests nothing from other servers.",
+    "laden": "Load map",
+    "ohne_js": "The map needs JavaScript. The off-leash areas and the places with a leash requirement are listed on the page “{seite}”.",
+    "standort_hinweis": "Your location stays in your browser. The site does not store or send it.",
+    "nachweis": "Map image: © swisstopo. Dog zones: the city's dataset, as of {stand}.",
+    "h2_frei": "Off-leash areas {in_ort}",
+    "frei_p": "Tap a name and the map shows the zone.",
+    "h2_lesen": "How to read the map",
+    "h3_farben": "Colours and lines",
+    "farben": [("frei", "Green: off-leash area. Dogs may run free here."),
+               ("leine", "Rust with a solid line: leash requirement all year."),
+               ("zeit", "Rust with a dashed line: leash requirement at certain times. Which ones is shown when you tap."),
+               ("verbot", "Dark: dog ban. Dogs are not allowed here.")],
+    "h3_grenzen": "What the map does not show",
+    "grenzen": ["The leash requirement in the forest and the other rules of the canton. They apply in addition.",
+                "Decisions more recent than the dataset (as of {stand}).",
+                "The exact boundaries: the outlines are simplified to about 1 metre. On site, the signs at the entrances apply."],
+    "zurueck": "All dog rules {in_ort}",
+    "link": "Map of dog zones {in_ort}",
+    "js": {
+        "blatt": "Map of dog zones",
+        "laedt": "Loading the map.",
+        "fehler": "The map could not be loaded. Please try again later.",
+        "bereit": "Tap an area to see its name and rule.",
+        "standort": "Show my location", "standort_aus": "Hide my location",
+        "standort_da": "Your location is shown.",
+        "standort_aussen": "Your location is outside the map.",
+        "standort_fehlt": "Location is not permitted or not available.",
+        "schliessen": "Close", "bemerkung": "Note from the city (in German)",
+        "zone": {"7": "Off-leash area: dogs may run free here.",
+                 "3": "Leash requirement all year.",
+                 "8": "Leash requirement all year from 10 am to 10 pm.",
+                 "9": "Leash requirement from 1 April to 30 September.",
+                 "12": "Leash requirement from 1 April to 30 September from 10 am to 10 pm.",
+                 "1": "Dog ban: dogs are not allowed here."},
+    },
+}
+
 ZAHLEN = {}       # Umfang der Seite für die Startseite, gesetzt in main(): {"quellen": Zahl der verlinkten Quellen}
 LANG = "de"       # Sprache der Seite, die gerade entsteht. Wird mit sprache() gesetzt.
 S = TEXTE["de"]   # Texte dieser Sprache
@@ -1115,19 +1431,28 @@ def pruefsumme(d):
 
 
 def schluessel(art, d):
-    """Woran man dieselbe Seite in einer anderen Sprache erkennt. art: 'k' Kanton, 'g' Gemeinde."""
+    """Woran man dieselbe Seite in einer anderen Sprache erkennt. art: 'k' Kanton, 'g' Gemeinde, 'b' Bund."""
+    if art == "b":
+        return "schweiz"
     return d.get("id") if art == "k" else (d.get("kanton"), d.get("id"))
+
+
+def dateien_von(welt, lang, art):
+    """Dateien einer Art in einer Sprache als Liste. Beim Bund ('b') ist es höchstens eine (schweiz.json)."""
+    if art == "b":
+        return [welt[lang]["b"]] if welt[lang].get("b") else []
+    return welt[lang][art]
 
 
 def verbinde(welt):
     """Verbindet jede Übersetzung mit ihrer Originalfassung ('_original'). Die Übersetzung übernimmt
     das Prüfdatum der Originalfassung und, bei Kantonen, die Namensformen aus kantonsformen().
     '_veraltet' ist gesetzt, wenn sich die Originalfassung seit der Übersetzung geändert hat."""
-    for art in ("k", "g"):
-        originale = {l: {schluessel(art, d): d for d in welt[l][art] if "uebersetzt_aus" not in d}
+    for art in ("k", "g", "b"):
+        originale = {l: {schluessel(art, d): d for d in dateien_von(welt, l, art) if "uebersetzt_aus" not in d}
                      for l in SPRACHEN}
         for lang in SPRACHEN:
-            for d in welt[lang][art]:
+            for d in dateien_von(welt, lang, art):
                 if "uebersetzt_aus" not in d:
                     continue
                 if art == "k" and d.get("id") in KANTONSNAMEN[lang]:
@@ -1146,10 +1471,10 @@ def fehlende(welt):
     Veraltete zuerst, Kantone vor Gemeinden, grosse Kantone zuerst."""
     rang = {kid: i for i, kid in enumerate(KANTONE_GROESSE)}
     zeilen = []
-    for art in ("k", "g"):
+    for art in ("k", "g", "b"):
         da = {}
         for l in SPRACHEN:
-            for d in welt[l][art]:
+            for d in dateien_von(welt, l, art):
                 da.setdefault(schluessel(art, d), {})[l] = d
         for key in sorted(da, key=lambda x: (rang.get(x if art == "k" else x[0], 99), str(x))):
             fassungen = da[key]
@@ -1160,11 +1485,13 @@ def fehlende(welt):
             rel = (ROOT / o["_datei"]).relative_to(datenordner(orig[0]))
             for l in SPRACHEN:
                 ziel = str((datenordner(l) / rel).relative_to(ROOT))
+                if art == "b" and l not in NUR_UEBERSETZT:
+                    continue  # Der Bund hat in Deutsch, Französisch und Italienisch je eine Originalfassung
                 if l not in fassungen:
                     zeilen.append(("fehlt", art, l, ziel, orig[0], o["_datei"], pruefsumme(o)))
                 elif fassungen[l].get("_veraltet"):
                     zeilen.append(("veraltet", art, l, ziel, orig[0], o["_datei"], pruefsumme(o)))
-    zeilen.sort(key=lambda z: (z[0] != "veraltet", z[1] != "k"))
+    zeilen.sort(key=lambda z: (z[0] != "veraltet", {"b": 0, "k": 1}.get(z[1], 2)))
     return zeilen
 
 
@@ -1193,14 +1520,12 @@ def lade():
         ordner = datenordner(lang)
         kantone = [lies(p) for p in sorted((ordner / "kantone").glob("*.json"))]
         gemeinden = [lies(p) for p in sorted((ordner / "gemeinden").glob("*/*.json"))]
-        welt[lang] = {"k": kantone, "g": gemeinden}
+        pfad = ordner / "schweiz.json"  # Regeln des Bundes, wenn es die Datei in dieser Sprache gibt
+        welt[lang] = {"k": kantone, "g": gemeinden, "b": lies(pfad) if pfad.is_file() else None}
     verbinde(welt)
     for lang in SPRACHEN:  # alphabetisch nach dem Namen in der Sprache der Seite, ohne Akzente
         welt[lang]["k"].sort(key=lambda k: ohne_akzent(KANTONSNAMEN[lang].get(k.get("id"), str(k.get("name", "")))))
         welt[lang]["g"].sort(key=lambda g: ohne_akzent(str(g.get("ort", ""))))
-    for lang in SPRACHEN:  # Regeln des Bundes: je Sprache eine Originalfassung, wenn es sie gibt
-        pfad = datenordner(lang) / "schweiz.json"
-        welt[lang]["b"] = lies(pfad) if pfad.is_file() else None
     orte = json.loads((DATA / "orte.json").read_text("utf-8"))
     return quellen, welt, welt["de"]["b"], orte
 
@@ -1255,7 +1580,7 @@ def pruefe_uebersetzung(d, art, lang, welt, fehler):
         return
     key = schluessel(art, d)
     originale = [l for l in SPRACHEN
-                 if any(schluessel(art, x) == key and "uebersetzt_aus" not in x for x in welt[l][art])]
+                 if any(schluessel(art, x) == key and "uebersetzt_aus" not in x for x in dateien_von(welt, l, art))]
     o = d.get("_original")
     if not o:
         fehler.append(f"{wo}: keine Originalfassung in der Sprache '{aus}' gefunden")
@@ -1471,10 +1796,13 @@ def pruefe(quellen, welt, bund, orte):
                 fehler.append(f"{wo}: weniger als {MIN_LOKAL} belegte lokale Angaben. "
                               "Für diese Gemeinde keine eigene Seite anlegen.")
     for lang in SPRACHEN:
-        for art in ("k", "g"):
-            for d in welt[lang][art]:
+        for art in ("k", "g", "b"):
+            for d in dateien_von(welt, lang, art):
                 if "uebersetzt_aus" in d:
                     pruefe_uebersetzung(d, art, lang, welt, fehler)
+                elif lang in NUR_UEBERSETZT:
+                    fehler.append(f"{d['_datei']}: In dieser Sprache gibt es keine Originalfassung. "
+                                  "Die Datei braucht 'uebersetzt_aus' und 'original'.")
     if not bund:
         fehler.append("data/schweiz.json fehlt")
     for b in (welt[lang].get("b") for lang in SPRACHEN):
@@ -1588,7 +1916,7 @@ def tag_monat(mmtt, lang="de"):
     if lang == "de":
         return f"{t}. {monat}"
     erster = TEXTE[lang]["heute"]["erster"]
-    return f"{erster if t == 1 else t} {monat}"
+    return f"{erster if t == 1 and erster else t} {monat}"
 
 
 def daten_wald(w):
@@ -1795,10 +2123,18 @@ def hinweis_uebersetzung(d, art):
     aus = d.get("uebersetzt_aus")
     if not aus:
         return ""
-    ziel = k_pfad(aus, d["id"]) if art == "k" else g_pfad(aus, d)
+    ziel = {"k": lambda: k_pfad(aus, d["id"]), "g": lambda: g_pfad(aus, d),
+            "b": lambda: PRAEFIX[aus] + "/schweiz/"}[art]()
     alt = f' <strong>{S["ueb_alt"]}</strong>' if d.get("_veraltet") else ""
     return (f'<p class="transl" data-uebersetzung>{S["ueb"][aus]}{alt} '
             f'<a href="{ziel}" hreflang="{HTMLLANG[aus]}">{S["ueb_link"][aus]}</a></p>')
+
+
+def hinweis_seite():
+    """Sprachen ohne Originalfassungen (Englisch): Hinweis auf den Seiten ohne eigene Datendatei (Startseite,
+    Themen, Quellen, «Über diese Seite», Karte, Fehlerseite), dass die Seiten Übersetzungen sind. Text 'ueb_seite'.
+    Kein data-uebersetzung: Das tragen nur Seiten, deren Datei übersetzt ist."""
+    return f'<p class="transl">{e(S["ueb_seite"])}</p>' if S.get("ueb_seite") else ""
 
 
 def hinweis_durchsicht(k):
@@ -1914,6 +2250,23 @@ SYNONYME = {
            ["multa", "multe", "contravvenzione", "sanzione"],
            ["svago", "sgambamento", "sgambatura", "liberta"],
            ["trasloco", "traslocare", "trasferimento", "arrivo"]],
+    # Englisch: Gruppen wie oben. «dog» steht auf jeder Seite und ist darum ein Stoppwort.
+    "en": [["tax", "taxes", "fee", "fees", "tag", "=cost", "=costs", "=price", "=much"],
+           ["leash", "leashes", "lead", "leashed", "=leashing"],
+           ["muzzle", "muzzled", "muzzles"],
+           ["faeces", "feces", "poo", "poop", "droppings", "mess", "excrement", "bag", "bags"],
+           ["breed", "breeds", "list", "listed", "dangerous", "pitbull", "=fighting"],
+           ["insurance", "insured", "liability"],
+           ["course", "courses", "training", "trainer", "certificate", "=school"],
+           ["registration", "register", "registered", "amicus", "microchip", "chip"],
+           ["lost", "missing", "runaway", "stray", "=found", "=escaped"],
+           ["boarding", "kennel", "kennels", "daycare", "sitter", "sitting", "walker", "walking", "professional",
+            "=pet"],
+           ["breeding", "breeder", "breeders", "professional"],
+           ["forest", "woods", "woodland"],
+           ["fine", "fines", "penalty", "penalties"],
+           ["free", "=off", "=run"],
+           ["moving", "move", "relocation", "=arrival"]],
 }
 # Wörter, die in einer Frage nichts eingrenzen: das Wort für Hund (jede Seite handelt von Hunden) und
 # Funktionswörter. Die Suche auf den Seiten lässt sie weg, solange ein anderes Wort übrig bleibt: Aus «Wo darf
@@ -1930,6 +2283,8 @@ STOPPWOERTER = {
     "it": ["cane", "cani", "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "di", "del", "della", "dei",
            "delle", "a", "al", "alla", "da", "in", "nel", "nella", "con", "su", "per", "e", "o", "mio", "mia", "che",
            "come", "dove", "posso", "si", "puo", "devo", "quando"],
+    "en": ["dog", "dogs", "my", "the", "a", "an", "of", "in", "on", "at", "to", "for", "with", "and", "or", "is",
+           "are", "where", "what", "when", "how", "can", "must", "do", "does", "i", "it", "there", "rules", "rule"],
 }
 # Zeichen Text je Abschnitt im Verzeichnis der Suche. Der längste Abschnitt hat rund 2300 Zeichen: Die Grenze
 # schneidet heute nichts ab, damit die Suche jedes Wort der Seite findet und auf den Themenseiten richtig zählt,
@@ -2309,7 +2664,7 @@ def seite(pfad, titel, beschr, inhalt, krumen, stand, benutzt, Q, index=True, al
 <meta property="og:description" content="{e(beschr)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{pfad}">
-<meta property="og:locale" content="{HTMLLANG[LANG].replace("-", "_")}">
+<meta property="og:locale" content="{OG_LOCALE[LANG]}">
 <meta property="og:site_name" content="Gassi-Kompass">
 <meta property="og:image" content="{SITE}/assets/teilen-{LANG}.png">
 <meta property="og:image:width" content="1200">
@@ -2363,6 +2718,7 @@ def seite_start(Q):
 <h1>{S["start_h1"]}</h1>
 {suche()}
 <p class="lede">{S["start_lede"]}</p>
+{hinweis_seite()}
 <ul class="facts">{fakten}</ul>
 </section>
 <section class="sec" id="orte">
@@ -2394,6 +2750,7 @@ def seite_schweiz(Q):
     inhalt = f"""<section class="hero"><!--KRUMEN-->
 <h1>{b["h1"]}</h1>
 <p class="lede">{b["lede"]}</p>
+{hinweis_uebersetzung(bund, "b")}
 <p class="callout" data-ort-hinweis data-kantone="{e(offen)}" data-text="{e(b["hinweis"])}" hidden></p>
 </section>
 {sprungleiste(["pflichten", "kantone", "quellen"])}
@@ -2504,6 +2861,7 @@ def seite_karte(g, k, geo, Q):
     inhalt = f"""<section class="hero"><!--KRUMEN-->
 <h1>{e(K["h1"].format(**f))}</h1>
 <p class="lede">{e(K["lede"].format(**f))}</p>
+{hinweis_seite()}
 </section>
 <section class="sec karte" data-karte data-stand="start" data-daten="{daten}" data-texte="{e(json.dumps(K["js"], ensure_ascii=False))}">
 <div class="sec-head"><h2>{e(K["h2"])}</h2></div>
@@ -2591,11 +2949,13 @@ def seite_thema(t, Q):
         zeilen.append(kt_zeile(k, Q, benutzt, kopf, inhalt, quellen=c["quellen"]))
     teil = T["teil"].format(n=n) + " " if len(erfasste()) > n else ""
     bund = T["bund"].format(schweiz=bpfad, in_sprache=in_sprache(bl))
-    uebersetzt = f'\n<p class="transl">{T["uebersetzt"]}</p>' if any("uebersetzt_aus" in k for k in kantone) else ""
+    uebersetzt = (f'\n<p class="transl">{T["uebersetzt"]}</p>'
+                  if T["uebersetzt"] and any("uebersetzt_aus" in k for k in kantone) else "")
     pfad = thema_pfad(t["id"])
     inhalt = f"""<section class="hero thema"><!--KRUMEN-->
 <h1>{e(T["h1"].format(name=tt["name"]))}</h1>
 <p class="lede">{e(teil)}{e(zahl)} {bund}</p>
+{hinweis_seite()}
 </section>
 <section class="sec">
 <div class="sec-head"><h2>{e(T["ueberblick_h2"].format(spalte=tt["spalte"]))}</h2><p>{T["liste_p"]}</p></div>
@@ -2633,7 +2993,7 @@ def seite_thema_feld(t, Q):
         zeilen.append(kt_zeile(k, Q, benutzt, "", f'<p>{e(v["text"])}</p>{punkte}', attr=f" data-{t['feld']}",
                                quellen=v["quellen"]))
     uebersetzt = (f'\n<p class="transl">{S["thema"]["uebersetzt"]}</p>'
-                  if any("uebersetzt_aus" in k for k in kantone) else "")
+                  if S["thema"]["uebersetzt"] and any("uebersetzt_aus" in k for k in kantone) else "")
     ohne = uebrige_kantone([k for k in W[LANG]["k"] if not k.get(t["feld"])])
     unten = (f'<section class="sec"><div class="sec-head"><h2>{tt["kt_h2"]}</h2><p>{tt["kt_p"]}</p></div>'
              f'<div class="kt-liste nur-name" data-kt-liste>{"".join(zeilen)}</div>'
@@ -2644,6 +3004,7 @@ def seite_thema_feld(t, Q):
     inhalt = f"""<section class="hero thema"><!--KRUMEN-->
 <h1>{e(tt["h1"])}</h1>
 <p class="lede">{e(tt["lede"])}</p>
+{hinweis_seite()}
 </section>
 {oben}
 {unten}
@@ -2669,6 +3030,7 @@ def seite_ueber(Q):
     inhalt = f"""<section class="hero"><!--KRUMEN-->
 <h1>{u["h1"]}</h1>
 <p class="lede">{u["lede"]}</p>
+{hinweis_seite()}
 </section>
 <section class="prose">
 {teile}
@@ -2786,6 +3148,7 @@ def seite_quellen(Q):
 <p class="search-status" id="q-status" role="status"></p>
 </div>
 <p class="lede">{qv["lede"]}</p>
+{hinweis_seite()}
 </section>
 <section class="sec">
 <ul class="q-liste" data-q-liste>{"".join(zeilen)}</ul>
