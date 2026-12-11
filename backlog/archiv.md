@@ -703,3 +703,25 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/zulieferung.md, Bestellt am 10. Dezember 2026
 
 - [x] Paket C1 (ChatGPT), erster Teil, geliefert am 11.12.2026 um 00:19 Uhr und im Vorrat (Uzwil dünn, Arosa steht schon): Horgen, Hinwil (ZH), Wil, Uzwil, Rorschach (SG), Weinfelden, Romanshorn (TG), St. Moritz, Arosa, Thusis, Zizers, Klosters (GR), Stein am Rhein (SH). Geliefert am 10.12.2026 und im Vorrat ist die Ergänzung: Kloten, Amriswil, Herisau, Teufen, Heiden, Speicher, Thayngen. Uzwil: Das neue Polizeireglement ist laut Lieferung erst ein Entwurf (Referendum im ersten Quartal 2027).
+
+## Archiviert am 2026-12-11
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] St. Margrethen (SG), erledigt am 2026-12-11 (Kette Vorrat, Glied 9; die vier Spielplätze im Anhang unter «Leinenpflicht» widersprechen dem Verbot in Art. 4 und sind weggelassen): Hundereglement Art. 3 und 4 `https://www.stmargrethen.ch/public/upload/assets/1974/Hundereglement%20v3%20Druckexemplar.pdf` (Leine auf verkehrsreichen Strassen, Wegen, Trottoirs, Plätzen, in Naturschutzgebieten; Verbote auf Friedhöfen, Pausenplätzen, im Strandbad Bruggerhorn, auf Sportfeldern und Spielplätzen).
+
+### backlog/luecken.md, Offene Lücken
+
+- [x] `data/fr-ch/gemeinden/ne/la-grande-beroche.json`: Die Steuer fehlt. Erledigt am 2026-12-11 (Kette Vorrat, Glied 8): CHF 90, Ziff. 4.7, am Seitenbild geprüft. Die Seite der Gemeinde nennt CHF 90, das Taxreglement vom 11. Dezember 2017 keinen Betrag. Der Abholdienst hat das «Arrêté d'exécution concernant la perception de divers taxes et émoluments communaux» geholt (`python3 tools/abholen.py --text ne_grandeberoche_taxes --suche chien`): Ziffer 4.7 nennt laut Texterkennung «Taxe annuelle par chien CHF 90.00». Es ist ein Scan: Betrag, Datum und Stand am Seitenbild prüfen, dann die Karte ergänzen.
+- [x] Gemeinde Landquart: Polizeigesetz, Steuergesetz, Friedhofordnung und Benützungsreglement für Flur- und Waldwege im Wortlaut lesen (landquart.ch/gesetze/gesetzesgrundlagen, am 2026-11-18 nicht abrufbar). Bisher ist Art. 50 Polizeigesetz nur über die Mitteilung des Gemeindepolizeiamts belegt. Meldefrist, Leinenpflicht, Verbote und Bussen ergänzen. Erledigt am 2026-12-11 (Kette Vorrat, Glied 8): Polizeigesetz 2012 Art. 46 bis 55 und Friedhofordnung 2014 über den Abholdienst gelesen, Steuergesetz nennt keine Hundesteuer, Flur- und Waldwege nennen keine Hunde.
+
+### backlog/luecken.md, Aufgefallen beim Übersetzen (Kette Übersetzungen, 18.11.2026)
+
+- [x] `data/gemeinden/gr/landquart.json`, Karte Hundetaxe: «höchstens CHF 600, also für fünf Hunde». Der Zusatz ist eine eigene Rechnung, mit der Quelle vergleichen. Erledigt am 2026-12-11: Art. 47 Polizeigesetz nennt «Fr. 600.-- (5 Tiere)».
+
+### backlog/zulieferung.md, Klickliste für Joss
+
+- [x] St. Margrethen (SG): Hundereglement, `https://www.stmargrethen.ch/public/upload/assets/1974/Hundereglement%20v3%20Druckexemplar.pdf`. Die robots.txt der Website verbietet Programmen den Abruf (Abholdienst, 10. Dezember 2026). Geliefert am 11.12.2026 um 00:49 Uhr, Text auf dem Zweig `geliefert` (`sg_stmargrethen_hundereglement`).
+- [x] Zermatt (VS): Polizeireglement, `https://gemeinde.zermatt.ch/pdf/reglement/Polizeireglement2022.pdf` (Übersicht `gemeinde.zermatt.ch/reglemente`). Der Server antwortete dem Abholdienst mit 429 (10. Dezember 2026). Gesucht: Bestimmungen zu Hunden und Bussen. Die Seite Zermatt steht schon, das Reglement wäre eine Ergänzung. Geliefert am 11.12.2026 um 00:49 Uhr, Text auf dem Zweig `geliefert` (`vs_zermatt_polizeireglement`).
+- [x] Binningen (BL): Gebührenordnung, `https://www.binningen.ch/public/upload/assets/5989/Geb%C3%BChrenordnung.pdf`. Laut Paket S1 steht dort «Erster und jeder weitere Hund CHF 140». robots.txt verbietet Programmen den Abruf. Geliefert am 11.12.2026, Text auf dem Zweig `geliefert` (`bl_binningen_gebuehren`).
+- [x] Dokumente, bei denen die Website am 10.12.2026 die Verbindung des Abholdienstes nicht annahm: Interlaken (vier, `be_interlaken_v1` bis `v4`), Solothurn (drei, `so_solothurn_v3` bis `v5`), Illnau-Effretikon (`zh_illnaueffretikon_v1`), Arlesheim (`bl_arlesheim_v1`). Die Adressen stehen in `backlog/abholliste.json`, Joss hat die Links am 11.12.2026 erhalten. Der Abholdienst versucht es täglich weiter. Legt Joss die Dateien in seinen Ordner, liest Claude sie in einer Sitzung dort. Geliefert am 11.12.2026 um 00:42 Uhr, Text auf dem Zweig `geliefert`.

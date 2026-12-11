@@ -3,12 +3,12 @@
   "kanton": "bl",
   "bfs": 2765,
   "uebersetzt_aus": "de",
-  "original": "e5509aa8d9a6",
+  "original": "a9c4e91f1ceb",
   "name": "Binningen",
   "ort": "Binningen",
   "in_ort": "a Binningen",
   "hinweis_heute": "A Binningen vale tutto l'anno l'obbligo di guinzaglio sulle strade molto trafficate, sui percorsi molto frequentati e in prossimità di animali al pascolo. Stato del regolamento: 1997.",
-  "einleitung": "Binningen disciplina la custodia dei cani nel Reglement über die Hundehaltung (regolamento sulla custodia dei cani) del 26 maggio 1997, in vigore dal 23 luglio 1997. Indica i luoghi con obbligo di guinzaglio, le regole per la notifica e la tassa e le multe. L'importo della tassa lo fissa il Gemeinderat (consiglio comunale), nel regolamento non figura.",
+  "einleitung": "Binningen disciplina la custodia dei cani nel Reglement über die Hundehaltung (regolamento sulla custodia dei cani) del 26 maggio 1997, in vigore dal 23 luglio 1997. Indica i luoghi con obbligo di guinzaglio, le regole per la notifica e la tassa e le multe. L'importo della tassa lo fissa il Gemeinderat (consiglio comunale) nella Gebührenordnung (regolamento sulle tasse; versione del 4 febbraio 2025).",
   "karten": [
     {
       "titel": "Guinzaglio",
@@ -44,9 +44,10 @@
     },
     {
       "titel": "Imposta sui cani",
-      "wert": "importo fissato dal Gemeinderat",
-      "text": "Il Gemeinderat riscuote tasse che coprono i costi, ogni volta per un anno civile. Il regolamento non indica alcun importo. In caso di cambio di detentore, di partenza o di morte del cane non viene rimborsato nulla. Se per un cane detenuto da poco a Binningen hai già pagato altrove, il Comune riscuote la tassa solo dopo la scadenza del periodo pagato. Non c'è tassa per i cani di servizio dell'esercito, della polizia e del Corpo delle guardie di confine, per i cani guida per ciechi e per il primo cane nelle aziende agricole. Nei casi di rigore il Gemeinderat può condonare la tassa in tutto o in parte (Reglement, § 10).",
+      "wert": "CHF 140 per cane e anno",
+      "text": "La tassa annuale è di CHF 140 per il primo cane e per ogni cane successivo. Nelle aziende agricole il primo cane da fattoria è esente da tassa, ogni cane successivo costa CHF 140. Per i cani da protezione, da traccia, sanitari e per le catastrofi addestrati (AKZ) valgono CHF 70 per cane. Non paghi alcuna tassa per i cani guida per ciechi, i cani da terapia e i cani da allevamento; per un allevamento a titolo professionale vale un forfait di CHF 400. A ciò si aggiunge per ogni cane il contrassegno a CHF 20 (Gebührenordnung, § 27). La tassa vale per un anno civile. In caso di cambio di detentore, di partenza o di morte del cane non viene rimborsato nulla. Se per un cane detenuto da poco a Binningen hai già pagato altrove, il Comune riscuote la tassa solo dopo la scadenza del periodo pagato. Non c'è tassa nemmeno per i cani di servizio dell'esercito, della polizia e del Corpo delle guardie di confine. Nei casi di rigore il Gemeinderat può condonare la tassa in tutto o in parte (Reglement, § 10).",
       "quellen": [
+        "bl_binningen_gebuehren",
         "bl_binningen_hundereglement"
       ]
     },

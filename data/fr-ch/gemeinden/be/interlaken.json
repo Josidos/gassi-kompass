@@ -1,0 +1,63 @@
+{
+  "id": "interlaken",
+  "kanton": "be",
+  "bfs": 581,
+  "uebersetzt_aus": "de",
+  "original": "b13346c64595",
+  "name": "Interlaken",
+  "ort": "Interlaken",
+  "in_ort": "à Interlaken",
+  "einleitung": "Interlaken règle les chiens dans le Gemeindepolizeireglement (règlement de police communal; version actuelle depuis le 1er avril 2025) et dans le Hundetaxereglement (règlement sur l'impôt sur les chiens) de 2013. Le montant de l'impôt sur les chiens est fixé par le Gemeinderat (conseil communal) dans la Gebührenverordnung (ordonnance sur les émoluments). L'annonce et l'impôt passent par l'administration communale.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "L'impôt sur les chiens est de CHF 100 par chien et par an, le même pour tous les chiens. Est assujetti à l'impôt quiconque habite à Interlaken avec un chien le 1er août, et ce pour chaque chien de plus de six mois ce jour-là. La commune envoie la facture chaque année en été. Quiconque soustrait l'impôt sur les chiens le paie a posteriori et reçoit une amende (Hundetaxereglement, art. 2 à 5, Gebührenverordnung, art. 3b).",
+      "quellen": [
+        "be_interlaken_gebuehren",
+        "be_interlaken_hundetaxe",
+        "be_interlaken_registrierung"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "avec le formulaire auprès de l'administration communale",
+      "text": "Vous annoncez un nouveau chien à l'administration communale avec le formulaire «Hunderegistrierung» (enregistrement du chien), General-Guisan-Strasse 43, 3800 Interlaken. Le formulaire demande la date de naissance, la race et le sexe et exige une copie du carnet de vaccination ou le numéro de la puce électronique. Avec le même formulaire, vous annoncez le départ du chien lorsqu'il meurt, change de détenteur ou que vous déménagez. Vous communiquez en outre les modifications à la banque de données AMICUS.",
+      "quellen": [
+        "be_interlaken_registrierung"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "là où c'est signalé",
+      "text": "Sur le domaine public, vous pouvez laisser votre chien courir librement à votre appréciation, pour autant que le Hundegesetz cantonal (loi sur les chiens) n'exige pas autre chose. Là où une laisse obligatoire ou un accès interdit aux chiens est signalé, vous le tenez en laisse ou vous le tenez à l'écart (Gemeindepolizeireglement, art. 37).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "jardins d'enfants et écoles publiques: ne pas laisser courir en liberté",
+      "text": "Sur les installations des jardins d'enfants et des écoles publiques d'Interlaken, il est interdit de laisser courir des chiens (Gemeindepolizeireglement, art. 9a).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser",
+      "text": "Vous ramassez les crottes de votre chien, sauf dans les toilettes pour chiens. Quiconque détient des animaux est réputé responsable lorsque leurs déjections souillent le domaine public et doit procéder immédiatement au nettoyage (Gemeindepolizeireglement, art. 9 et 37).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5000",
+      "text": "Quiconque enfreint le Gemeindepolizeireglement ou des décisions rendues sur cette base est puni d'une amende allant jusqu'à CHF 5000, pour autant que le droit fédéral ou cantonal ne s'applique pas. Dans les cas bénins, il peut en rester à un avertissement (art. 44).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    }
+  ]
+}

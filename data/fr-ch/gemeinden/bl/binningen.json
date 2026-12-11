@@ -3,12 +3,12 @@
   "kanton": "bl",
   "bfs": 2765,
   "uebersetzt_aus": "de",
-  "original": "e5509aa8d9a6",
+  "original": "a9c4e91f1ceb",
   "name": "Binningen",
   "ort": "Binningen",
   "in_ort": "à Binningen",
   "hinweis_heute": "À Binningen, la laisse est obligatoire toute l'année sur les routes à fort trafic, sur les chemins très fréquentés et à proximité d'animaux au pâturage. État du règlement: 1997.",
-  "einleitung": "Binningen règle la détention de chiens dans le Reglement über die Hundehaltung (règlement sur la détention de chiens) du 26 mai 1997, en vigueur depuis le 23 juillet 1997. Il désigne les lieux où la laisse est obligatoire, les règles d'annonce et de redevance et les amendes. Le montant de la redevance est fixé par le Gemeinderat (conseil communal), il ne figure pas dans le règlement.",
+  "einleitung": "Binningen règle la détention de chiens dans le Reglement über die Hundehaltung (règlement sur la détention de chiens) du 26 mai 1997, en vigueur depuis le 23 juillet 1997. Il désigne les lieux où la laisse est obligatoire, les règles d'annonce et de redevance et les amendes. Le montant de la redevance est fixé par le Gemeinderat (conseil communal) dans la Gebührenordnung (règlement sur les émoluments; version du 4 février 2025).",
   "karten": [
     {
       "titel": "Laisse",
@@ -44,9 +44,10 @@
     },
     {
       "titel": "Impôt sur les chiens",
-      "wert": "montant fixé par le Gemeinderat",
-      "text": "Le Gemeinderat perçoit des redevances couvrant les coûts, chaque fois pour une année civile. Le règlement n'indique aucun montant. En cas de changement de détenteur, de départ ou de mort du chien, rien n'est remboursé. Si vous avez déjà payé ailleurs pour un chien nouvellement détenu à Binningen, la commune ne perçoit la redevance qu'à l'expiration de la période payée. Il n'y a pas de redevance pour les chiens de service de l'armée, de la police et du Corps des gardes-frontière, pour les chiens guides d'aveugles et pour le premier chien sur les exploitations agricoles. Dans les cas de rigueur, le Gemeinderat peut remettre la redevance en tout ou en partie (Reglement, § 10).",
+      "wert": "CHF 140 par chien et par an",
+      "text": "La redevance annuelle est de CHF 140 pour le premier chien et pour chaque chien supplémentaire. Sur les exploitations agricoles, le premier chien de ferme est exempt de redevance, chaque chien supplémentaire coûte CHF 140. Pour les chiens de protection, de pistage, sanitaires et de catastrophe formés (AKZ), CHF 70 par chien s'appliquent. Vous ne payez aucune redevance pour les chiens guides d'aveugles, les chiens thérapeutiques et les chiens d'élevage; pour un élevage à titre professionnel, un forfait de CHF 400 s'applique. S'y ajoute pour chaque chien la marque de contrôle à CHF 20 (Gebührenordnung, § 27). La redevance vaut pour une année civile. En cas de changement de détenteur, de départ ou de mort du chien, rien n'est remboursé. Si vous avez déjà payé ailleurs pour un chien nouvellement détenu à Binningen, la commune ne perçoit la redevance qu'à l'expiration de la période payée. Il n'y a pas non plus de redevance pour les chiens de service de l'armée, de la police et du Corps des gardes-frontière. Dans les cas de rigueur, le Gemeinderat peut remettre la redevance en tout ou en partie (Reglement, § 10).",
       "quellen": [
+        "bl_binningen_gebuehren",
         "bl_binningen_hundereglement"
       ]
     },

@@ -1,0 +1,62 @@
+{
+  "id": "interlaken",
+  "kanton": "be",
+  "bfs": 581,
+  "name": "Interlaken",
+  "ort": "Interlaken",
+  "in_ort": "in Interlaken",
+  "geprueft": "2026-12-11",
+  "einleitung": "Interlaken regelt Hunde im Gemeindepolizeireglement (aktuelle Version seit 1. April 2025) und im Hundetaxereglement von 2013. Den Betrag der Hundetaxe legt der Gemeinderat in der Gebührenverordnung fest. Anmeldung und Taxe laufen über die Gemeindeverwaltung.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Die Hundetaxe beträgt CHF 100 pro Hund und Jahr, für alle Hunde gleich. Taxpflichtig ist, wer am 1. August mit Hund in Interlaken wohnt, und zwar für jeden Hund, der an diesem Tag älter als sechs Monate ist. Die Rechnung stellt die Gemeinde jeweils im Sommer. Wer Hundetaxen hinterzieht, zahlt sie nach und erhält eine Busse (Hundetaxereglement, Art. 2 bis 5, Gebührenverordnung, Art. 3b).",
+      "quellen": [
+        "be_interlaken_gebuehren",
+        "be_interlaken_hundetaxe",
+        "be_interlaken_registrierung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "mit Formular bei der Gemeindeverwaltung",
+      "text": "Einen neuen Hund meldest du mit dem Formular «Hunderegistrierung» bei der Gemeindeverwaltung an, General-Guisan-Strasse 43, 3800 Interlaken. Das Formular fragt nach Wurfdatum, Rasse und Geschlecht und verlangt eine Kopie des Impfausweises oder die Mikrochipnummer. Mit demselben Formular meldest du den Hund ab, wenn er stirbt, den Besitzer wechselt oder du wegziehst. Änderungen teilst du zusätzlich der Datenbank AMICUS mit.",
+      "quellen": [
+        "be_interlaken_registrierung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "wo signalisiert",
+      "text": "Auf öffentlichem Grund darfst du deinen Hund nach eigenem Ermessen frei laufen lassen, soweit das kantonale Hundegesetz nichts anderes verlangt. Wo ein Leinenzwang oder ein Zutrittsverbot für Hunde signalisiert ist, nimmst du ihn an die Leine oder hältst ihn fern (Gemeindepolizeireglement, Art. 37).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Kindergärten und Volksschulen: nicht frei laufen lassen",
+      "text": "Auf den Anlagen der Kindergärten und der Volksschulen von Interlaken ist es verboten, Hunde laufen zu lassen (Gemeindepolizeireglement, Art. 9a).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "wegräumen",
+      "text": "Den Kot deines Hundes räumst du weg, ausser in Hundetoiletten. Wer Tiere hält, gilt als verantwortlich, wenn ihre Ausscheidungen öffentlichen Grund beschmutzen, und muss die Reinigung sofort vornehmen (Gemeindepolizeireglement, Art. 9 und 37).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5000",
+      "text": "Wer gegen das Gemeindepolizeireglement oder gestützt darauf erlassene Verfügungen verstösst, wird mit einer Busse bis CHF 5000 bestraft, sofern nicht Bundesrecht oder kantonales Recht gilt. In leichten Fällen kann es bei einer Verwarnung bleiben (Art. 44).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    }
+  ]
+}

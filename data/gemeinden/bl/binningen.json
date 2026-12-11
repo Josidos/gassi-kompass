@@ -7,7 +7,7 @@
   "in_ort": "in Binningen",
   "geprueft": "2026-12-10",
   "hinweis_heute": "In Binningen gilt das ganze Jahr Leinenpflicht an verkehrsreichen Strassen, an stark begangenen Wegen und in der Nähe weidender Tiere. Stand des Reglements: 1997.",
-  "einleitung": "Binningen regelt die Hundehaltung im Reglement über die Hundehaltung vom 26. Mai 1997, in Kraft seit dem 23. Juli 1997. Es nennt die Orte mit Leinenpflicht, die Regeln für Anmeldung und Gebühr und die Bussen. Den Betrag der Gebühr legt der Gemeinderat fest, im Reglement steht er nicht.",
+  "einleitung": "Binningen regelt die Hundehaltung im Reglement über die Hundehaltung vom 26. Mai 1997, in Kraft seit dem 23. Juli 1997. Es nennt die Orte mit Leinenpflicht, die Regeln für Anmeldung und Gebühr und die Bussen. Den Betrag der Gebühr legt der Gemeinderat in der Gebührenordnung fest (Fassung vom 4. Februar 2025).",
   "karten": [
     {
       "titel": "Leine",
@@ -43,9 +43,10 @@
     },
     {
       "titel": "Hundetaxe",
-      "wert": "Betrag legt der Gemeinderat fest",
-      "text": "Der Gemeinderat erhebt kostendeckende Gebühren, jeweils für ein Kalenderjahr. Einen Betrag nennt das Reglement nicht. Bei Halterwechsel, Wegzug oder Tod des Hundes wird nichts zurückerstattet. Hast du für einen neu in Binningen gehaltenen Hund anderswo schon bezahlt, erhebt die Gemeinde die Gebühr erst nach Ablauf der bezahlten Periode. Keine Gebühr gibt es für Diensthunde der Armee, der Polizei und des Grenzwachtkorps, für Blindenführhunde und für den ersten Hund auf landwirtschaftlich genutzten Höfen. In Härtefällen kann der Gemeinderat die Gebühr ganz oder teilweise erlassen (Reglement, § 10).",
+      "wert": "CHF 140 pro Hund und Jahr",
+      "text": "Die Jahresgebühr beträgt CHF 140 für den ersten und jeden weiteren Hund. Auf Höfen ist der erste Hofhund gebührenfrei, jeder weitere kostet CHF 140. Für ausgebildete Schutz-, Fährten-, Sanitäts- und Katastrophenhunde (AKZ) gilt CHF 70 pro Hund. Keine Gebühr zahlst du für Blindenhunde, Therapiehunde und Zuchthunde, für eine gewerbsmässige Zucht gilt eine Pauschale von CHF 400. Dazu kommt für jeden Hund das Kennzeichen für CHF 20 (Gebührenordnung, § 27). Die Gebühr gilt für ein Kalenderjahr. Bei Halterwechsel, Wegzug oder Tod des Hundes wird nichts zurückerstattet. Hast du für einen neu in Binningen gehaltenen Hund anderswo schon bezahlt, erhebt die Gemeinde die Gebühr erst nach Ablauf der bezahlten Periode. Keine Gebühr gibt es auch für Diensthunde der Armee, der Polizei und des Grenzwachtkorps. In Härtefällen kann der Gemeinderat die Gebühr ganz oder teilweise erlassen (Reglement, § 10).",
       "quellen": [
+        "bl_binningen_gebuehren",
         "bl_binningen_hundereglement"
       ]
     },
