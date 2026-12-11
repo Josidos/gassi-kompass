@@ -3,12 +3,20 @@
   "kanton": "zg",
   "bfs": 1711,
   "uebersetzt_aus": "de",
-  "original": "08e2279d91de",
+  "original": "b14f41e42a6c",
   "name": "Ville de Zoug",
   "ort": "Zoug",
   "in_ort": "à Zoug",
   "einleitung": "La ville de Zoug règle les chiens dans les Benützungsordnungen (règlements d'utilisation) de ses installations. Dans les bains du lac, les chiens sont interdits en été; dans l'installation de bain Brüggli et au Friedhof St. Michael, la laisse est obligatoire.",
   "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "aucun depuis le 1er janvier 2020",
+      "text": "La ville de Zoug ne perçoit plus d'impôt sur les chiens depuis le 1er janvier 2020.",
+      "quellen": [
+        "zg_zug_hunde"
+      ]
+    },
     {
       "titel": "Accès interdit",
       "wert": "Bains du lac, du 1er mai au 30 septembre",
@@ -31,6 +39,14 @@
       "text": "Sur toute l'aire du Friedhof St. Michael, la laisse est obligatoire pour les chiens (§ 11 de la Benützungsordnung Friedhof St. Michael, règlement d'utilisation du cimetière St. Michael).",
       "quellen": [
         "zg_zug_friedhof"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Réception du Stadthaus (hôtel de ville)",
+      "text": "Si vous détenez un chien pour la première fois, vous vous enregistrez à la réception du Stadthaus (hôtel de ville), Gubelstrasse 22, ou par e-mail. La ville vous saisit dans la base de données des chiens AMICUS, puis vous recevez votre numéro d'identification et vos données d'accès. Vous annoncez à la ville une nouvelle adresse de domicile ou un nouveau nom, toutes les autres modifications, vous les saisissez vous-même dans AMICUS.",
+      "quellen": [
+        "zg_zug_hunde"
       ]
     }
   ]

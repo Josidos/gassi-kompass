@@ -3,12 +3,20 @@
   "kanton": "bs",
   "bfs": 2703,
   "uebersetzt_aus": "de",
-  "original": "bd34dcff3a90",
+  "original": "df42030a1e19",
   "name": "Riehen",
   "ort": "Riehen",
   "in_ort": "à Riehen",
   "einleitung": "Riehen se trouve au bord de la forêt et du Landschaftspark Wiese (parc paysager de la Wiese). À la laisse obligatoire du canton s'ajoutent ici des exceptions dans le parc paysager et une obligation de rester sur les chemins décidée par la commune aux Stellimatten.",
   "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 150 par an (2026/27)",
+      "text": "À Riehen, l'impôt sur les chiens se monte à CHF 150 par an pour un chien (Merkblatt Hundesteuer 2026/27, notice sur l'impôt sur les chiens, du Veterinäramt, office vétérinaire). Les chiens de plus de 3 mois sont soumis à l'impôt. Pour chaque chien supplémentaire du même ménage, vous payez le double de l'impôt, même si une autre personne du ménage le détient. Si vous percevez des prestations complémentaires ou l'aide sociale de manière régulière, l'impôt pour le premier chien baisse de 70 pour cent. Les rentes AVS ou AI seules ne donnent pas de réduction.",
+      "quellen": [
+        "bs_steuer"
+      ]
+    },
     {
       "titel": "Laisse",
       "wert": "Forêt et Lange Erlen: du 1er avril au 31 juillet, plus sept lieux",
@@ -39,10 +47,11 @@
     {
       "titel": "Obligation de rester sur les chemins",
       "wert": "Stellimatten: rester sur les chemins toute l'année",
-      "text": "Aux Stellimatten, les personnes et les chiens ne doivent pas quitter les chemins, toute l'année. Le Gemeinderat (conseil communal) de Riehen a décidé cette obligation le 27 février 2024 (Reglement Wildtierschutz Riehen), elle s'applique depuis le 1er avril 2024. Dans les réserves naturelles Entenweiher et Eisweiher, il est aussi obligatoire de rester sur les chemins toute l'année. Des panneaux y sont posés.",
+      "text": "Aux Stellimatten, les personnes et les chiens ne doivent pas quitter les chemins, toute l'année. Dans ces zones, vous n'avez pas le droit de quitter les chemins aménagés ni de laisser courir votre chien en dehors. Le Gemeinderat (conseil communal) de Riehen a décidé cette obligation le 27 février 2024 (Reglement Wildtierschutz Riehen), elle s'applique depuis le 1er avril 2024. Dans les réserves naturelles Entenweiher et Eisweiher, il est aussi obligatoire de rester sur les chemins toute l'année. Des panneaux y sont posés.",
       "quellen": [
         "bs_riehen_mm_2024",
-        "bs_riehen_schutz"
+        "bs_riehen_schutz",
+        "bs_riehen_wildtierschutz"
       ]
     }
   ]

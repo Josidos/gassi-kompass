@@ -3,12 +3,20 @@
   "kanton": "bs",
   "bfs": 2703,
   "uebersetzt_aus": "de",
-  "original": "bd34dcff3a90",
+  "original": "df42030a1e19",
   "name": "Riehen",
   "ort": "Riehen",
   "in_ort": "a Riehen",
   "einleitung": "Riehen si trova accanto al bosco e al Landschaftspark Wiese (parco paesaggistico della Wiese). All'obbligo di guinzaglio del Cantone si aggiungono qui eccezioni nel parco paesaggistico e un obbligo di restare sui sentieri deciso dal Comune agli Stellimatten.",
   "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 150 all'anno (2026/27)",
+      "text": "A Riehen l'imposta sui cani è di CHF 150 all'anno per un cane (Merkblatt Hundesteuer 2026/27, promemoria sull'imposta sui cani, del Veterinäramt, ufficio veterinario). Sono soggetti all'imposta i cani di età superiore a 3 mesi. Per ogni altro cane della stessa economia domestica paghi il doppio dell'imposta, anche se lo detiene un'altra persona dell'economia domestica. Se percepisci prestazioni complementari o regolarmente l'aiuto sociale, l'imposta per il primo cane scende del 70 per cento. Le sole rendite AVS o AI non danno diritto a una riduzione.",
+      "quellen": [
+        "bs_steuer"
+      ]
+    },
     {
       "titel": "Guinzaglio",
       "wert": "Bosco e Lange Erlen: dal 1° aprile al 31 luglio, inoltre sette luoghi",
@@ -39,10 +47,11 @@
     {
       "titel": "Obbligo di restare sui sentieri",
       "wert": "Stellimatten: restare sui sentieri tutto l'anno",
-      "text": "Agli Stellimatten persone e cani non possono lasciare i sentieri, tutto l'anno. Il Gemeinderat (municipio) di Riehen ha deciso questo obbligo il 27 febbraio 2024 (Reglement Wildtierschutz Riehen), vale dal 1° aprile 2024. Anche nelle riserve naturali Entenweiher ed Eisweiher vale tutto l'anno l'obbligo di restare sui sentieri. Vi sono posati dei cartelli.",
+      "text": "Agli Stellimatten persone e cani non possono lasciare i sentieri, tutto l'anno. In queste zone non puoi lasciare i sentieri consolidati né lasciar correre il tuo cane al di fuori di essi. Il Gemeinderat (municipio) di Riehen ha deciso questo obbligo il 27 febbraio 2024 (Reglement Wildtierschutz Riehen), vale dal 1° aprile 2024. Anche nelle riserve naturali Entenweiher ed Eisweiher vale tutto l'anno l'obbligo di restare sui sentieri. Vi sono posati dei cartelli.",
       "quellen": [
         "bs_riehen_mm_2024",
-        "bs_riehen_schutz"
+        "bs_riehen_schutz",
+        "bs_riehen_wildtierschutz"
       ]
     }
   ]

@@ -1,0 +1,47 @@
+{
+  "id": "tavannes",
+  "kanton": "be",
+  "bfs": 713,
+  "uebersetzt_aus": "fr",
+  "original": "96fd043af836",
+  "name": "Tavannes",
+  "ort": "Tavannes",
+  "in_ort": "in Tavannes",
+  "einleitung": "Die lokalen Regeln stehen im règlement de la police administrative (Reglement über die Verwaltungspolizei), das die Gemeindeversammlung am 8. Dezember 2008 genehmigt hat, und auf der Seite der Gemeinde für Hundehaltende.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 für den 1. Hund",
+      "text": "Die Hundetaxe ist jährlich. Sie beträgt CHF 50 pro Jahr für den 1. Hund, CHF 60 für den 2. Hund und CHF 70 für den 3. Hund und so weiter. Um keine Taxe mehr zu zahlen, meldest du deinen Hund bei der Gemeinde ab (Trennung, Tod).",
+      "quellen": [
+        "be_tavannes_chiens",
+        "be_tavannes_police"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "in Restaurants",
+      "text": "Dein Hund darf sich im öffentlichen Raum nicht frei und unbeaufsichtigt bewegen. Du nimmst seinen Kot auf. Ausserhalb des überbauten Gebiets muss dein Hund ständig in deiner Sichtweite bleiben, und du musst in der Lage sein, ihn zurückzurufen und unter deiner Kontrolle zu halten. In Gaststätten, in denen Hunde geduldet werden, führst du ihn an der Leine. Bei einem gefährlichen oder aggressiven Hund kann die Behörde der Verwaltungspolizei andere Massnahmen anordnen. Stand des Reglements: 2008.",
+      "quellen": [
+        "be_tavannes_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde",
+      "text": "Du meldest deinen Hund mit dem Formular «Inscription d'un nouveau chien» (Anmeldung eines neuen Hundes) bei der Gemeinde an. Dein Hund muss einen Mikrochip tragen. Am Schalter der Gemeindeverwaltung kannst du eine Gemeindemarke und Robidog-Säckchen erhalten.",
+      "quellen": [
+        "be_tavannes_chiens",
+        "be_tavannes_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5000",
+      "text": "Wenn du gegen das règlement de la police administrative verstösst, droht dir eine Busse von höchstens CHF 5000, sofern keine Strafbestimmung des Bundes oder des Kantons anwendbar ist. Bei einem geringfügigen Verstoss kann eine Verwarnung die Busse ersetzen. Eine Beschwerde gegen eine Busse muss innert 10 Tagen eingereicht werden. Stand des Reglements: 2008.",
+      "quellen": [
+        "be_tavannes_police"
+      ]
+    }
+  ]
+}
