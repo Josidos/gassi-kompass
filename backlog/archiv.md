@@ -776,3 +776,21 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
 
 - [x] Val Terbi (JU), französisch: Règlement sur la taxe et la garde des chiens (Leine auf der voie publique, Verbote auf Spielplätzen, Friedhöfen, Schulanlagen). Erledigt 2026-12-11 (Parallel-Lauf vorrat-8).
+
+## Archiviert am 2026-12-11
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Vevey und La Tour-de-Peilz (VD), Steuer der Gemeinde fehlt. Vevey: Arrêté d'imposition 2026 (`vevey.ch/sites/default/files/2026-11/Arret%C3%A9%20d%27imposition%202026.pdf`, verlinkt auf der Seite «Service des finances») gab das Abrufwerkzeug nicht frei. La Tour-de-Peilz: belegt ist nur der Antrag im Préavis 23/2024 (CHF 100 für 2025 und 2026), nicht der angenommene Beschluss. Weitere Gemeinden der ASR mit demselben Reglement: Blonay - Saint-Légier, Chardonne, Corseaux, Corsier-sur-Vevey, Jongny, Veytaux. Vevey erledigt am 2026-12-11 (Kette Vorrat, Glied 8): CHF 150 aus dem Arrêté d'imposition 2026 über den Abholdienst. Offen bleibt La Tour-de-Peilz. La Tour-de-Peilz erledigt am 2026-12-11 (Parallel-Lauf vorrat-9): CHF 100 für 2025 und 2026 aus dem beschlossenen Arrêté d'imposition, 2027 steht in `backlog/luecken.md`.
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Zermatt, Leuk (VS): Zermatt erledigt am 2026-12-10 (Kette Vorrat, Glied 2): Plan «Leinenpflicht Zermatt Dorf» und Seite «Hundehaltung» (CHF 175). Zermatt Plan «Zonen mit Hundeleinenzwang», Hundetaxe CHF 175. Leuk Hundetaxe CHF 175, Leine im Naturpark Pfyn-Finges, Ordnungsbusse CHF 200. Achtung: Die Seite der Regionalpolizei Leuk-Leukerbad enthält laut Recherche Textbausteine aus dem Aargauer Recht. Leuk erledigt am 2026-12-11 (Parallel-Lauf vorrat-2). Die Warnung stimmt: Die Seite der Regionalpolizei nennt «HuG» und «HuV» vom 1. Mai 2012 und «§ 22 HuV». Auf der Seite stehen darum nur Leine, Busse und Betrag der Taxe (`CHANGELOG.md`, 2026-12-11). Das Polizeireglement der Gemeinde steht auf der Klickliste.
+
+### backlog/luecken.md, Offene Lücken
+
+- [x] `data/fr-ch/gemeinden/vd/gland.json`, Karte Steuer: gilt nur für 2026 (Arrêté d'imposition 2026). Im Januar 2027 das Arrêté für 2027 suchen und den Betrag nachführen oder die Karte entfernen. Erledigt 2026-12-11 (Parallel-Lauf vorrat-9): CHF 100 auch für 2027 belegt.
+
+### backlog/luecken.md, Aufgefallen beim Übersetzen (Kette Übersetzungen, 18.11.2026)
+
+- [x] Gland (VD): Die Seite zum Arrêté d'imposition 2027 verlinkt das PDF, der Abholdienst holte nur die Seite. Am 2026-12-11 neu in der Abholliste: `vd_gland_arrete2027`. Damit im Januar 2027 die Karte Steuer nachführen. Erledigt 2026-12-11 (Parallel-Lauf vorrat-9): CHF 100 auch für 2027 belegt.

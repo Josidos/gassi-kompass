@@ -4,7 +4,6 @@ Gehört zu `BACKLOG.md`. Abschnitt 4: was auf bestehenden Seiten noch fehlt oder
 
 ## Offene Lücken
 
-- [ ] `data/fr-ch/gemeinden/vd/gland.json`, Karte Steuer: gilt nur für 2026 (Arrêté d'imposition 2026). Im Januar 2027 das Arrêté für 2027 suchen und den Betrag nachführen oder die Karte entfernen.
 - [ ] `data/fr-ch/gemeinden/vd/prilly.json`: Steuer der Gemeinde und Anmeldestelle fehlen. Die Herkunft der beiden PDF ist seit dem 3. Dezember 2026 bestätigt: Der Abholdienst holte sie von der Seite «Règlements communaux», bytegleich mit den gelieferten Dateien (die robots.txt von prilly.ch verbietet nichts). Die Seite «Inscription d'un chien» ist ein Formular ohne lesbaren Text, die Seite «Impositions & Taxes» verlinkt kein Arrêté d'imposition: bestellt in Teil C.
 - [ ] Kanton Zürich: Die Ordnungsbussenliste von Meilen (510.11, Fussnote 7) nennt für Verunreinigung durch Hunde eine Busse von CHF 50 nach kantonalem Recht. Prüfen, ob sie auf die Kantonsseite gehört.
 - [ ] `data/it-ch/gemeinden/ti/lugano.json` und `locarno.json`, Karte «Notifica»: Der Satz zum Zuzug aus einem anderen Kanton oder Land steht in den Verordnungen von Biasca und Massagno nur im Artikel über Hunde mit Bewilligung (Rassen mit Restriktion). Prüfen, ob er auch in Lugano und Locarno nur dort steht.
@@ -217,4 +216,11 @@ Die Glieder der Kette haben jede Originalfassung Satz für Satz gelesen und noti
 - Hinwil (ZH): Natur- und Landschaftsschutzverordnung SR 760.1 vom 14. November 2018, geändert 13. September 2023, Art. 4 (Leinenzwang in den Schutzzonen I, IR und II) noch nicht gelesen. Hundetaxe: Bremgarten (AG) nennt auf der Seite «Hundehaltung» keinen Betrag.
 - [ ] Minusio (TI): Die «Ordinanza municipale sulla custodia dei cani» (2017, Verbote, Zonen) gibt beim Abholdienst 404 (`minusio.ch/Ordinanza-municipale-sulla-custodia-dei-cani-918cf300`, 8.12.2026). Neue Adresse auf der Seite «Banca dati AMICUS» oder unter «Ordinanze» suchen.
 - [ ] Montreux (VD): Die Seite «Nouvelles et nouveaux habitants» (Abholdienst, 10.12.2026) nennt nur die Meldepflicht des Kantons (zwei Wochen, AMICUS), keinen Ersatz für den toten Katalog `vd_montreux_demarches`. Eintrag gestrichen (2026-12-11, Kette Vorrat, Glied 10).
-- [ ] Gland (VD): Die Seite zum Arrêté d'imposition 2027 verlinkt das PDF, der Abholdienst holte nur die Seite. Am 2026-12-11 neu in der Abholliste: `vd_gland_arrete2027`. Damit im Januar 2027 die Karte Steuer nachführen.
+- [ ] La Tour-de-Peilz (VD), `data/fr-ch/gemeinden/vd/la-tour-de-peilz.json`, Karte Steuer: gilt für 2025 und 2026 (Arrêté d'imposition 2025 à 2026). Im Januar 2027 das Arrêté für 2027 suchen und den Betrag nachführen.
+- [ ] Leuk (VS), `data/gemeinden/vs/leuk.json`: Taxe (CHF 175) und Leinenregeln stützen sich nur auf die Seite der Regionalpolizei Leuk-Leukerbad, die Aargauer Recht mischt (2026-12-11). Mit dem Polizeireglement der Gemeinde von 2020 belegen (Klickliste) und die Karte Anmeldung wieder aufnehmen.
+- [ ] Tramelan (BE), `data/fr-ch/gemeinden/be/tramelan.json`, Karte Hundetaxe: nennt nur den Rahmen CHF 50 bis 150. Die Ordonnance des Conseil municipal mit dem Betrag suchen (Seite «Droit communal» auf tramelan.ch).
+- [ ] Val Terbi (JU), `data/fr-ch/gemeinden/ju/val-terbi.json`, Karte Hundetaxe: ohne Betrag, der Conseil général legt ihn mit dem Budget fest. Beschluss oder Budget suchen.
+- [ ] Belmont-sur-Yverdon (VD), `data/fr-ch/gemeinden/vd/belmont-sur-yverdon.json`: Betrag der Hundesteuer fehlt (arrêté d'imposition). Friedhof nicht auf der Seite: Art. 65 des Polizeireglements von 2004 verbietet Hunde, Art. 89 erlaubt sie an der Leine.
+- [ ] Zug (ZG), `data/gemeinden/zg/zug.json`: Stadtratsbeschluss Nr. 20.19 vom 15. Januar 2019 (Leinenpflicht auf Spielplätzen und an den Seeuferanlagen) suchen, Amtliche Sammlung der Ratsbeschlüsse, Band 15.
+- [ ] Plateau de Diesse (BE), `data/fr-ch/gemeinden/be/plateau-de-diesse.json`, Karte Hundetaxe: Tarif mit Stand 2021. Im Januar prüfen, ob es einen neueren gibt.
+- [ ] Prilly (VD), `data/fr-ch/gemeinden/vd/prilly.json`: Steuer der Gemeinde fehlt weiter (arrêté d'imposition).
