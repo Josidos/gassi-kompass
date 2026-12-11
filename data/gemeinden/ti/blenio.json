@@ -1,0 +1,46 @@
+{
+  "id": "blenio",
+  "kanton": "ti",
+  "bfs": 5049,
+  "uebersetzt_aus": "it",
+  "original": "3259364689da",
+  "name": "Blenio",
+  "ort": "Blenio",
+  "in_ort": "in Blenio",
+  "hinweis_heute": "In Blenio gehört dein Hund in allen öffentlichen Bereichen der Gemeinde an die Leine, die höchstens 2 Meter lang ist.",
+  "einleitung": "In Blenio stehen die lokalen Regeln für Hunde in der Ordinanza municipale concernente la tenuta e la tassazione dei cani (Gemeindeverordnung über das Halten und die Besteuerung von Hunden) vom 17. April 2026, rückwirkend in Kraft seit dem 1. Januar 2026.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 115 pro Hund und Jahr",
+      "text": "Wenn du in Blenio wohnst und einen Hund hältst, der älter als 3 Monate ist, zahlst du eine jährliche Taxe von CHF 115 für jeden Hund. Von diesem Betrag gehen CHF 25 an den Fondo cantonale per il soccorso degli animali (kantonaler Fonds für die Tierhilfe), CHF 40 an den Kanton und CHF 50 an die Gemeinde. Wenn du den Wohnsitz wechselst oder der Hund im Lauf des Jahres den Besitzer wechselt, ist die Taxe nur einmal geschuldet: Es genügt, die Quittung vorzulegen. Stirbt der Hund im ersten Quartal des Jahres, kannst du bei der Gemeinde innert 30 Tagen nach dem Tod die Rückerstattung verlangen.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "in allen öffentlichen Bereichen",
+      "text": "In den öffentlichen Bereichen der Gemeinde gehört dein Hund an die Leine, gehalten von einer erwachsenen Person, die ihn führen kann. Die Leine darf nicht länger als 2 Meter sein. Das Municipio (Gemeinderat) kann mit einer Beschilderung weitere Zonen mit verschärfter Leinenpflicht bezeichnen, zum Beispiel Märkte, Veranstaltungen und Kinderspielplätze.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "öffentliches Schwimmbad Centro POLI",
+      "text": "Im Bereich rund um das öffentliche Schwimmbad des Centro POLI ist es verboten, Hunde und Tiere jeder Art mitzubringen. Ausgenommen sind Führhunde für sehbehinderte Personen und Hunde, die von der Polizei oder von privaten Sicherheitsdiensten im Dienst eingesetzt werden.",
+      "quellen": [
+        "ti_blenio_piscina"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 10'000",
+      "text": "Verstösse gegen die Hundeverordnung werden mit einer Busse bis CHF 10'000 bestraft. Das Municipio verfolgt insbesondere die fehlende Registrierung des Hundes, die Missachtung der Pflichten beim Führen des Hundes, die nicht gemeldete Flucht des Hundes und nicht aufgenommenen Kot.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    }
+  ]
+}

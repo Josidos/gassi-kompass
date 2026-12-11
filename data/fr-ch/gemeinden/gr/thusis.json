@@ -1,0 +1,54 @@
+{
+  "id": "thusis",
+  "kanton": "gr",
+  "bfs": 3668,
+  "uebersetzt_aus": "de",
+  "original": "ff34b342207f",
+  "name": "Commune de Thusis",
+  "ort": "Thusis",
+  "in_ort": "à Thusis",
+  "einleitung": "Les règles pour les chiens figurent dans le Polizeigesetz der Gemeinde Thusis (loi de police de la commune de Thusis), en vigueur depuis le 1er janvier 2024. Les montants des amendes d'ordre sont fixés par l'Ordnungsbussenliste (liste des amendes d'ordre) du 17 août 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100, chien supplémentaire CHF 180",
+      "text": "Pour les chiens de plus de trois mois détenus à Thusis, vous payez un impôt sur les chiens. Il s'élève à CHF 100 par an pour le premier chien et à CHF 180 pour chaque chien supplémentaire du même ménage. Si vous ne détenez pas le chien à Thusis toute l'année, vous payez au prorata, mais au minimum pour trois mois. Sont exonérés notamment les chiens de service de l'armée, du Corps des gardes-frontière et de la police, les chiens d'avalanche et de catastrophe, les chiens guides d'aveugles et les chiens pour personnes sourdes, les chiens de protection des troupeaux ainsi que les chiens de rouge munis d'une autorisation de recherche valable du canton.",
+      "quellen": [
+        "gr_thusis_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "administration, écoles, installations sportives, parcs",
+      "text": "Vous tenez votre chien en laisse dans les bâtiments administratifs, sur les terrains des écoles et des jardins d'enfants, dans les installations sportives et dans les parcs publics. Votre chien ne doit jamais courir sans surveillance. Vous ramassez immédiatement les crottes, dans toute la zone d'habitation, sur les terres agricoles ainsi que sur et le long des routes et chemins, y compris les chemins de promenade et de randonnée.",
+      "quellen": [
+        "gr_thusis_polg"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux et cimetières",
+      "text": "Les chiens sont interdits sur les places de jeux pour enfants et dans les cimetières. Font exception les chiens accompagnant des personnes invalides et les chiens de service.",
+      "quellen": [
+        "gr_thusis_polg"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 30 jours",
+      "text": "Vous annoncez votre chien à la commune dans les 30 jours. Pour cela, vous avez besoin d'une copie du passeport du chien avec le numéro de puce et les indications sur le chien. Cela est aussi possible avec les formulaires du guichet en ligne de la commune. Vous communiquez aussi à la commune un décès, un changement de propriétaire et un changement de nom.",
+      "quellen": [
+        "gr_thusis_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 50 à CHF 100",
+      "text": "Chien sur une place de jeux pour enfants ou dans un cimetière: CHF 100. Chien pas en laisse là où elle est obligatoire: CHF 50. Chien en liberté sans surveillance: CHF 100. Crottes de chien laissées sur place: CHF 100. Ces amendes d'ordre s'appliquent depuis le 17 août 2026. Dans la procédure ordinaire, l'amende va de CHF 50 à CHF 5000.",
+      "quellen": [
+        "gr_thusis_obl",
+        "gr_thusis_polg"
+      ]
+    }
+  ]
+}

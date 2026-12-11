@@ -1,0 +1,53 @@
+{
+  "id": "muralto",
+  "kanton": "ti",
+  "bfs": 5120,
+  "uebersetzt_aus": "it",
+  "original": "ce51e99ed195",
+  "name": "Muralto",
+  "ort": "Muralto",
+  "in_ort": "in Muralto",
+  "einleitung": "In Muralto stehen die lokalen Regeln für Hunde in der Ordinanza municipale sulla custodia dei cani (Gemeindeverordnung über die Hundehaltung), in Kraft seit dem 1. Januar 2026.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 75 pro Hund und Jahr",
+      "text": "Wenn du in Muralto wohnst und einen Hund hältst, der älter als drei Monate ist, zahlst du eine jährliche Taxe von CHF 75 für jeden Hund. Der Betrag enthält den Anteil des Kantons. Die Taxe ist innert 30 Tagen nach der Mitteilung zu bezahlen. Eine anteilmässige Berechnung gibt es nicht. Eventuelle Einsprachen reichst du innert 30 Tagen nach der Mitteilung der Rechnung beim Municipio (Gemeinderat) ein.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "an Orten mit Publikum",
+      "text": "Es ist verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, Sportplätzen, in öffentlichen Parks und Gärten herumstreunen zu lassen. Besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gehört dein Hund ständig an die Leine. Das Municipio kann Hunden mit einer Beschilderung den Zutritt, auch an der Leine, in bestimmten Zonen, Strassen, öffentlichen Parks oder Gärten verbieten.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof von Muralto",
+      "text": "Auf dem Friedhof von Muralto ist es absolut verboten, Tiere mitzubringen.",
+      "quellen": [
+        "ti_muralto_cimitero"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde",
+      "text": "Wenn du mit deinem Hund aus einem anderen Kanton oder aus einem anderen Land nach Muralto ziehst, meldest du ihn sofort der Gemeinde. Läuft der Hund weg, meldest du es sofort den kantonalen und kommunalen Polizeiorganen.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 200 bis CHF 20'000",
+      "text": "Verstösse gegen die Hundeverordnung werden mit einer Busse bis CHF 20'000 bestraft. Für die in der Verordnung aufgeführten Verstösse beträgt die Mindestbusse CHF 200: darunter der Hund ohne Leine, das Weglaufen des Hundes, nicht aufgenommener Kot und der Zutritt zu verbotenen Bereichen.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "paradiso",
+  "kanton": "ti",
+  "bfs": 5210,
+  "uebersetzt_aus": "it",
+  "original": "cb21dcf11b34",
+  "name": "Paradiso",
+  "ort": "Paradiso",
+  "in_ort": "à Paradiso",
+  "einleitung": "À Paradiso, les règles locales pour les chiens figurent dans l'Ordinanza municipale sulla custodia dei cani (ordonnance municipale sur la garde des chiens) du 23 février 2026 et dans l'Ordinanza municipale sull'uso dell'area Dog Park Barzaghi (ordonnance municipale sur l'utilisation de la zone Dog Park Barzaghi).",
+  "freilaufzonen": [
+    {
+      "name": "Dog Park Barzaghi",
+      "marken": [
+        "clôturée",
+        "réservée aux résidents"
+      ],
+      "text": "Zone verte clôturée sur la parcelle 154 RFD Paradiso, signalée par le panneau «Area Dog Park Barzaghi». Votre chien peut y rester sans laisse, sous votre surveillance active. La zone est réservée à celles et ceux qui détiennent ou conduisent un chien et qui sont domiciliés ou résidents dans la commune. Vous entrez et sortez avec le chien en laisse et vous refermez aussitôt la barrière. Si la zone est déjà occupée, vous demandez la permission aux personnes présentes. Si d'autres chiens attendent, vous pouvez rester 30 minutes au maximum. Les mineurs de moins de 16 ans entrent seulement accompagnés d'un adulte et seulement si le seul chien présent dans la zone est le leur. Vous ramassez les crottes et rebouchez les trous. Les horaires sont indiqués sur les panneaux à l'extérieur de la zone. Les infractions sont punies d'une amende pouvant aller jusqu'à CHF 10 000. État de l'ordonnance: 2017."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ti_paradiso_dogpark",
+    "ti_paradiso_cani"
+  ],
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "Si vous êtes domicilié à Paradiso et que vous détenez un chien de plus de 3 mois, vous payez une taxe annuelle de CHF 100 pour chaque chien enregistré dans le registre canin. De ce montant, la commune reverse CHF 40 au canton et CHF 25 au Fondo soccorso animali (fonds de secours aux animaux). La facture doit être payée dans les 30 jours, sans paiement échelonné. Vous présentez d'éventuelles réclamations au Municipio (exécutif communal) dans les 15 jours suivant la notification de la facture.",
+      "quellen": [
+        "ti_paradiso_cani"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans les lieux fréquentés",
+      "text": "Il est interdit de laisser des chiens vagabonder sans surveillance sur les voies publiques, les places, les zones scolaires, les terrains de sport, les parcs, les jardins et les plates-bandes publics. Dans les lieux fréquentés par le public ou par d'autres animaux en particulier, votre chien doit être tenu en laisse en permanence et, si les circonstances l'exigent, muni d'une muselière. Le Municipio peut, par une signalisation, interdire l'accès aux chiens, même en laisse, dans certaines zones, rues, parcs, jardins ou plates-bandes.",
+      "quellen": [
+        "ti_paradiso_cani"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière communal",
+      "text": "L'accès au cimetière communal de Paradiso est interdit aux animaux. État du règlement: 2007.",
+      "quellen": [
+        "ti_paradiso_cimitero"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la Polizia Ceresio Sud",
+      "text": "Si vous avez un chien et que vous êtes domicilié à Paradiso, vous vous enregistrez auprès de la Polizia Ceresio Sud. Pour le premier chien, la police crée votre numéro ID personnel dans la base de données Amicus, que vous présentez ensuite au vétérinaire pour enregistrer le chien. Si vous transférez votre domicile à Paradiso depuis une autre commune ou un autre canton, vous vous annoncez à la Polizia Ceresio Sud. Si vous cédez le chien, vous et le nouveau propriétaire vous annoncez à la police. Si vous importez un chien de l'étranger, vous l'annoncez à la police dans les 10 jours suivant l'importation.",
+      "quellen": [
+        "ti_paradiso_polizia"
+      ]
+    }
+  ]
+}

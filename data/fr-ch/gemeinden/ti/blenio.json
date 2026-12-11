@@ -1,0 +1,46 @@
+{
+  "id": "blenio",
+  "kanton": "ti",
+  "bfs": 5049,
+  "uebersetzt_aus": "it",
+  "original": "3259364689da",
+  "name": "Blenio",
+  "ort": "Blenio",
+  "in_ort": "à Blenio",
+  "hinweis_heute": "À Blenio, votre chien doit être tenu en laisse, longue de 2 mètres au maximum, dans toutes les zones publiques de la commune.",
+  "einleitung": "À Blenio, les règles locales pour les chiens figurent dans l'Ordinanza municipale concernente la tenuta e la tassazione dei cani (ordonnance municipale sur la détention et la taxation des chiens) du 17 avril 2026, en vigueur avec effet rétroactif au 1er janvier 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 115 par chien et par an",
+      "text": "Si vous êtes domicilié à Blenio et que vous détenez un chien de plus de 3 mois, vous payez une taxe annuelle de CHF 115 pour chaque chien. De ce montant, CHF 25 vont au Fondo cantonale per il soccorso degli animali (fonds cantonal pour le secours aux animaux), CHF 40 au canton et CHF 50 à la commune. Si vous changez de domicile ou si le chien change de propriétaire durant l'année, la taxe n'est due qu'une seule fois: il suffit de présenter le justificatif. Si le chien meurt au cours du premier trimestre de l'année, vous pouvez demander à la commune le remboursement dans les 30 jours suivant le décès.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans toutes les zones publiques",
+      "text": "Dans les zones publiques de la commune, votre chien doit être tenu en laisse par une personne adulte en mesure de le maîtriser. La laisse ne doit pas dépasser 2 mètres. Le Municipio (exécutif communal) peut indiquer par une signalisation d'autres zones où la laisse est obligatoire de manière renforcée, par exemple les marchés, les manifestations et les places de jeux pour enfants.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "piscine publique du Centro POLI",
+      "text": "Dans la zone autour de la piscine publique du Centro POLI, il est interdit d'introduire des chiens et des animaux de toute sorte. Font exception les chiens guides pour personnes malvoyantes et les chiens employés en service par la police ou par des services de surveillance privés.",
+      "quellen": [
+        "ti_blenio_piscina"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 10 000",
+      "text": "Les infractions à l'ordonnance sur les chiens sont punies d'une amende pouvant aller jusqu'à CHF 10 000. Le Municipio poursuit en particulier l'absence d'enregistrement du chien, le non-respect des obligations de conduite, la fuite non signalée et les crottes non ramassées.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    }
+  ]
+}

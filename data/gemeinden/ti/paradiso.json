@@ -1,0 +1,59 @@
+{
+  "id": "paradiso",
+  "kanton": "ti",
+  "bfs": 5210,
+  "uebersetzt_aus": "it",
+  "original": "cb21dcf11b34",
+  "name": "Paradiso",
+  "ort": "Paradiso",
+  "in_ort": "in Paradiso",
+  "einleitung": "In Paradiso stehen die lokalen Regeln für Hunde in der Ordinanza municipale sulla custodia dei cani (Gemeindeverordnung über die Hundehaltung) vom 23. Februar 2026 und in der Ordinanza municipale sull'uso dell'area Dog Park Barzaghi (Gemeindeverordnung über die Nutzung des Areals Dog Park Barzaghi).",
+  "freilaufzonen": [
+    {
+      "name": "Dog Park Barzaghi",
+      "marken": [
+        "eingezäunt",
+        "nur für Ansässige"
+      ],
+      "text": "Eingezäunte Grünfläche auf der Parzelle 154 RFD Paradiso, mit dem Schild «Area Dog Park Barzaghi» gekennzeichnet. Dort darf dein Hund unter deiner aktiven Aufsicht ohne Leine sein. Das Areal ist Personen vorbehalten, die einen Hund halten oder führen und in der Gemeinde wohnhaft oder ansässig sind. Beim Betreten und Verlassen führst du den Hund an der Leine und schliesst das Tor sofort. Ist das Areal schon besetzt, fragst du die Anwesenden um Erlaubnis. Warten andere Hunde, darfst du höchstens 30 Minuten bleiben. Minderjährige unter 16 Jahren dürfen nur in Begleitung einer erwachsenen Person hinein und nur, wenn sich im Areal nur der eigene Hund befindet. Du nimmst den Kot auf und schliesst die Löcher wieder. Die Öffnungszeiten stehen auf den Schildern ausserhalb des Areals. Verstösse werden mit einer Busse bis CHF 10'000 bestraft. Stand der Verordnung: 2017."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ti_paradiso_dogpark",
+    "ti_paradiso_cani"
+  ],
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Wenn du in Paradiso wohnst und einen Hund hältst, der älter als 3 Monate ist, zahlst du eine jährliche Taxe von CHF 100 für jeden im Hunderegister eingetragenen Hund. Von diesem Betrag leitet die Gemeinde CHF 40 an den Kanton und CHF 25 an den Fondo soccorso animali (Fonds für die Tierhilfe) weiter. Die Rechnung ist innert 30 Tagen zu bezahlen, ohne Raten. Eventuelle Einsprachen reichst du innert 15 Tagen nach der Zustellung der Rechnung beim Municipio (Gemeinderat) ein.",
+      "quellen": [
+        "ti_paradiso_cani"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "an Orten mit Publikum",
+      "text": "Es ist verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, Sportplätzen, in öffentlichen Parks, Gärten und Blumenbeeten herumstreunen zu lassen. Besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gehört dein Hund ständig an die Leine und, wenn die Umstände es verlangen, mit Maulkorb. Das Municipio kann Hunden mit einer Beschilderung den Zutritt, auch an der Leine, in bestimmten Zonen, Strassen, Parks, Gärten oder Blumenbeeten verbieten.",
+      "quellen": [
+        "ti_paradiso_cani"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Gemeindefriedhof",
+      "text": "Der Zutritt zum Gemeindefriedhof von Paradiso ist für Tiere verboten. Stand des Reglements: 2007.",
+      "quellen": [
+        "ti_paradiso_cimitero"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Polizia Ceresio Sud",
+      "text": "Wenn du einen Hund hältst und in Paradiso wohnst, registrierst du dich bei der Polizia Ceresio Sud. Für den ersten Hund erstellt die Polizei deine persönliche ID-Nummer in der Datenbank Amicus, die du dann der Tierärztin oder dem Tierarzt vorlegst, um den Hund zu registrieren. Wenn du deinen Wohnsitz von einer anderen Gemeinde oder einem anderen Kanton nach Paradiso verlegst, meldest du dich bei der Polizia Ceresio Sud. Gibst du den Hund ab, meldet ihr euch beide, du und der neue Eigentümer, bei der Polizei. Importierst du einen Hund aus dem Ausland, meldest du ihn der Polizei innert 10 Tagen nach der Einfuhr.",
+      "quellen": [
+        "ti_paradiso_polizia"
+      ]
+    }
+  ]
+}

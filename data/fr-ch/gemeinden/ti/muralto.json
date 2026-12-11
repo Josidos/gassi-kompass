@@ -1,0 +1,53 @@
+{
+  "id": "muralto",
+  "kanton": "ti",
+  "bfs": 5120,
+  "uebersetzt_aus": "it",
+  "original": "ce51e99ed195",
+  "name": "Muralto",
+  "ort": "Muralto",
+  "in_ort": "à Muralto",
+  "einleitung": "À Muralto, les règles locales pour les chiens figurent dans l'Ordinanza municipale sulla custodia dei cani (ordonnance municipale sur la garde des chiens), en vigueur depuis le 1er janvier 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 75 par chien et par an",
+      "text": "Si vous habitez à Muralto et que vous détenez un chien de plus de trois mois, vous payez une taxe annuelle de CHF 75 pour chaque chien. Le montant comprend la part cantonale. La taxe doit être payée dans les 30 jours suivant la notification. Il n'y a pas de taxe au prorata. Vous présentez d'éventuelles contestations au Municipio (exécutif communal) dans les 30 jours suivant la notification de la facture.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans les lieux fréquentés",
+      "text": "Il est interdit de laisser des chiens vagabonder sans surveillance sur les voies publiques, les places, les zones scolaires, les terrains de sport, les parcs et les jardins publics. Dans les lieux fréquentés par le public ou par d'autres animaux en particulier, votre chien doit être tenu en laisse en permanence. Le Municipio peut, par une signalisation, interdire l'accès aux chiens, même en laisse, dans certaines zones, rues, parcs ou jardins publics.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière de Muralto",
+      "text": "Dans le cimetière de Muralto, il est absolument interdit d'introduire des animaux.",
+      "quellen": [
+        "ti_muralto_cimitero"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la commune",
+      "text": "Si vous arrivez à Muralto avec votre chien depuis un autre canton ou un autre pays, vous l'annoncez immédiatement à la commune. Si le chien s'échappe, vous le signalez immédiatement aux organes de police cantonaux et communaux.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "de CHF 200 à CHF 20 000",
+      "text": "Les infractions à l'ordonnance sur les chiens sont punies d'une amende pouvant aller jusqu'à CHF 20 000. Pour les infractions énumérées dans l'ordonnance, l'amende minimale est de CHF 200: parmi elles, le chien sans laisse, la fuite du chien, les crottes non ramassées et l'accès aux zones interdites.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "thusis",
+  "kanton": "gr",
+  "bfs": 3668,
+  "uebersetzt_aus": "de",
+  "original": "ff34b342207f",
+  "name": "Comune di Thusis",
+  "ort": "Thusis",
+  "in_ort": "a Thusis",
+  "einleitung": "Le regole per i cani sono fissate nel Polizeigesetz der Gemeinde Thusis (legge di polizia del Comune di Thusis), in vigore dal 1° gennaio 2024. Gli importi delle multe disciplinari sono stabiliti dall'Ordnungsbussenliste (elenco delle multe disciplinari) del 17 agosto 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100, ogni altro cane CHF 180",
+      "text": "Per i cani di età superiore a tre mesi detenuti a Thusis paghi un'imposta sui cani. Ammonta a CHF 100 all'anno per il primo cane e a CHF 180 per ogni altro cane nella stessa economia domestica. Se non detieni il cane a Thusis per tutto l'anno, paghi in proporzione, ma almeno per tre mesi. Sono esentati tra l'altro i cani di servizio dell'esercito, del Corpo delle guardie di confine e della polizia, i cani da valanga e da catastrofe, i cani guida per ciechi e per persone non udenti, i cani da protezione del bestiame nonché i cani da traccia con una valida autorizzazione di ricerca del Cantone.",
+      "quellen": [
+        "gr_thusis_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "amministrazione, scuole, impianti sportivi, parchi",
+      "text": "Tieni il tuo cane al guinzaglio negli edifici dell'amministrazione, nelle aree delle scuole e delle scuole dell'infanzia, negli impianti sportivi e nei parchi pubblici. Il tuo cane non deve mai correre senza sorveglianza. Raccogli subito gli escrementi, in tutta l'area abitata, sui terreni agricoli e sulle strade e sui sentieri e lungo di essi, compresi i sentieri per passeggiate ed escursioni.",
+      "quellen": [
+        "gr_thusis_polg"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "aree gioco e cimiteri",
+      "text": "Nelle aree gioco per bambini e nei cimiteri i cani sono vietati. Sono esclusi i cani per invalidi e i cani di servizio.",
+      "quellen": [
+        "gr_thusis_polg"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 30 giorni",
+      "text": "Notifichi il tuo cane al Comune entro 30 giorni. Ti serve una copia del passaporto del cane con il numero del chip e i dati sul cane. Puoi farlo anche con i moduli dello sportello online del Comune. Comunichi al Comune anche la morte, il cambio di proprietario e il cambio di nome.",
+      "quellen": [
+        "gr_thusis_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 50 a CHF 100",
+      "text": "Cane in un'area gioco per bambini o in un cimitero: CHF 100. Cane senza guinzaglio dove è obbligatorio: CHF 50. Cane libero senza sorveglianza: CHF 100. Escrementi del cane lasciati sul posto: CHF 100. Queste multe disciplinari valgono dal 17 agosto 2026. Nella procedura ordinaria la multa va da CHF 50 a CHF 5000.",
+      "quellen": [
+        "gr_thusis_obl",
+        "gr_thusis_polg"
+      ]
+    }
+  ]
+}
