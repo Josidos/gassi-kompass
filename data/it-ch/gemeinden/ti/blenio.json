@@ -1,0 +1,45 @@
+{
+  "id": "blenio",
+  "kanton": "ti",
+  "bfs": 5049,
+  "name": "Blenio",
+  "ort": "Blenio",
+  "in_ort": "a Blenio",
+  "geprueft": "2026-12-11",
+  "hinweis_heute": "A Blenio il tuo cane va tenuto al guinzaglio, lungo al massimo 2 metri, in tutte le aree pubbliche del Comune.",
+  "einleitung": "A Blenio le regole locali per i cani sono fissate nell'Ordinanza municipale concernente la tenuta e la tassazione dei cani del 17 aprile 2026, in vigore con effetto retroattivo al 1° gennaio 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 115 per cane e anno",
+      "text": "Se sei domiciliato a Blenio e hai un cane di età superiore a 3 mesi, paghi una tassa annuale di CHF 115 per ogni cane. Di questo importo vanno CHF 25 al Fondo cantonale per il soccorso degli animali, CHF 40 allo Stato e CHF 50 al Comune. Se cambi domicilio o il cane cambia proprietario durante l'anno, la tassa è dovuta una sola volta: basta presentare la ricevuta. Se il cane muore nel primo trimestre dell'anno, puoi chiedere al Comune il rimborso entro 30 giorni dal decesso.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "in tutte le aree pubbliche",
+      "text": "Nelle aree pubbliche del Comune il tuo cane va tenuto al guinzaglio da una persona adulta in grado di gestirlo. Il guinzaglio non deve superare 2 metri. Il Municipio può indicare con una segnaletica altre zone con obbligo di guinzaglio rafforzato, per esempio mercati, manifestazioni e aree gioco per bambini.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "piscina pubblica Centro POLI",
+      "text": "Nell'area circostante la piscina pubblica del Centro POLI è vietato introdurre cani e animali di qualsiasi tipo. Fanno eccezione i cani guida per persone ipovedenti e i cani impiegati in servizio dalla polizia o da servizi di vigilanza privata.",
+      "quellen": [
+        "ti_blenio_piscina"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 10 000",
+      "text": "Le infrazioni all'ordinanza sui cani sono punite con una multa fino a CHF 10 000. Il Municipio persegue in particolare la mancata registrazione del cane, il mancato rispetto degli obblighi di conduzione, la fuga non segnalata e gli escrementi non raccolti.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    }
+  ]
+}
