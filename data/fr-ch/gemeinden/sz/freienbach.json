@@ -1,0 +1,53 @@
+{
+  "id": "freienbach",
+  "kanton": "sz",
+  "bfs": 1322,
+  "uebersetzt_aus": "de",
+  "original": "7a06e9a70973",
+  "name": "Commune de Freienbach",
+  "ort": "Freienbach",
+  "in_ort": "à Freienbach",
+  "einleitung": "À Freienbach s'appliquent les règles du canton de Schwytz : laisse dans les installations publiques, sur les places, chemins et routes publics. S'y ajoutent l'obligation absolue de laisse dans la réserve naturelle Frauenwinkel et des règles pour les installations sportives. La notice de la commune ne porte pas de date.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100, chien d'utilité CHF 40",
+      "text": "Le Steueramt (service des impôts) facture l'impôt sur les chiens chaque année. Il est de CHF 100 pour un chien et de CHF 40 pour un chien d'utilité. Pour chaque chien supplémentaire, il est de CHF 100 de plus que l'impôt de base. Sont considérés comme chiens d'utilité les chiens de trait et de conduite de troupeau dans l'agriculture ainsi que les chiens de chasse. Sont exonérés les détenteurs de chiens d'armée, d'avalanche, de police, de catastrophe, de recherche au sang et d'aveugle formés, qui sont engagés conformément à leur formation. Les chiots sont imposables à partir du cinquième mois.",
+      "quellen": [
+        "sz_freienbach_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "Frauenwinkel, parcours Vita et piste finlandaise Schwerziwald/Eichholz",
+      "text": "Dans la réserve naturelle Frauenwinkel, la laisse est absolument obligatoire. Des rangers y veillent à la tranquillité et à l'ordre, vous suivez leurs instructions. Quiconque ne respecte pas les règles est dénoncé. Sur le parcours Vita et sur la piste finlandaise du Schwerziwald/Eichholz, vous tenez impérativement votre chien en laisse. S'y ajoute la règle du canton : laisse dans les installations publiques, sur les places, chemins et routes publics.",
+      "quellen": [
+        "sz_freienbach_merkblatt"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "piste circulaire et piste finlandaise des installations sportives",
+      "text": "Les chiens n'ont pas leur place sur une piste circulaire ou une piste finlandaise des installations sportives. Dans les installations sportives, vous ne pouvez emmener votre chien que dans la zone des spectateurs.",
+      "quellen": [
+        "sz_freienbach_merkblatt"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès du Steueramt",
+      "text": "Si vous détenez un chien pour la première fois, vous vous annoncez d'abord au Steueramt Freienbach (service des impôts). Il saisit vos données personnelles dans la banque de données AMICUS pour les chiens, les données d'utilisateur arrivent par la poste ou par e-mail. Ensuite, le vétérinaire enregistre le chien. Vous communiquez les changements de nom et d'adresse directement au Steueramt, les modifications des données du chien au vétérinaire.",
+      "quellen": [
+        "sz_freienbach_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "environ 70 Robidogs",
+      "text": "Vous ramassez les crottes de votre chien et les éliminez, sur terrain public comme sur terrain privé. Dans la commune, il y a environ 70 Robidogs (distributeurs de sacs pour crottes de chien), ainsi que des installations de propreté pour chiens. Où elles se trouvent, le service de protection de l'environnement de la commune vous le dit.",
+      "quellen": [
+        "sz_freienbach_merkblatt"
+      ]
+    }
+  ]
+}

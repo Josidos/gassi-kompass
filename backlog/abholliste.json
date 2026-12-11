@@ -12,12 +12,6 @@
     "titel": "Seite Hundekontrolle",
     "art": "merkblatt"
   },
-  "zh_illnaueffretikon_v1": {
-    "url": "https://www.ilef.ch/_doc/6305266",
-    "fuer": "Illnau-Effretikon (ZH)",
-    "sprache": "de",
-    "titel": "Erhöhung der Hundeabgabe per 1. Januar 2026, Genehmigung"
-  },
   "bl_aesch_gebuehren": {
     "url": "https://aesch-bl.tlex.ch/app/de/texts_of_law/8.3-1.2",
     "fuer": "Aesch (BL)",
@@ -29,35 +23,6 @@
     "fuer": "Möhlin (AG)",
     "sprache": "de",
     "titel": "Dienstleistung «Hund an- oder abmelden (Hundetaxe)»",
-    "art": "merkblatt"
-  },
-  "sz_freienbach_v1": {
-    "url": "https://www.freienbach.ch/_doc/4190737",
-    "fuer": "Freienbach (SZ)",
-    "sprache": "de",
-    "titel": "Merkblatt über das Halten von Hunden",
-    "art": "merkblatt"
-  },
-  "sz_freienbach_v2": {
-    "url": "https://www.freienbach.ch/dienstleistungen/36560",
-    "fuer": "Freienbach (SZ)",
-    "sprache": "de",
-    "titel": "Hundesteuer (Dienstleistung)",
-    "art": "merkblatt"
-  },
-  "ag_aarau_v1": {
-    "url": "https://www.aarau.ch/leben/98332",
-    "fuer": "Aarau (AG)",
-    "sprache": "de",
-    "titel": "Hundehaltung",
-    "art": "merkblatt"
-  },
-  "ag_aarau_v2": {
-    "url": "https://www.aarau.ch/_docn/7147873/Merkblatt_f%C3%BCr_neue_Hundehalter_-innen.pdf",
-    "fuer": "Aarau (AG)",
-    "sprache": "de",
-    "titel": "Merkblatt für neue Hundehalter/-innen",
-    "uebersicht": "https://www.aarau.ch/leben/98332",
     "art": "merkblatt"
   },
   "bs_riehen_v1": {
@@ -72,20 +37,6 @@
     "fuer": "Riehen (BS)",
     "sprache": "de",
     "titel": "Merkblatt Hundesteuer 2026/27 des Kantons Basel-Stadt",
-    "art": "merkblatt"
-  },
-  "vd_gland_v1": {
-    "url": "https://www.gland.ch/toutes-les-actualites/actualite/detail/arrete-dimposition-pour-lannee-2027",
-    "fuer": "Gland (VD)",
-    "sprache": "fr",
-    "titel": "Arrêté d'imposition pour l'année 2027",
-    "art": "merkblatt"
-  },
-  "vd_montreux_v1": {
-    "url": "https://www.montreux.ch/nouvelles-et-nouveaux-habitants",
-    "fuer": "Montreux (VD)",
-    "sprache": "fr",
-    "titel": "Nouvelles et nouveaux habitants",
     "art": "merkblatt"
   },
   "zg_zug_v2": {
@@ -833,5 +784,12 @@
     "fuer": "Chavannes-des-Bois (VD)",
     "sprache": "fr",
     "titel": "Arrêté d'imposition pour 2027 à 2027"
+  },
+  "vd_gland_arrete2027": {
+    "url": "https://www.gland.ch/fileadmin/user_upload/Arrete_d_imposition_2027_signe_par_CC.pdf",
+    "uebersicht": "https://www.gland.ch/toutes-les-actualites/actualite/detail/arrete-dimposition-pour-lannee-2027",
+    "fuer": "Gland (VD)",
+    "sprache": "fr",
+    "titel": "Arrêté d'imposition pour l'année 2027"
   }
 }

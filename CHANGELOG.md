@@ -2,6 +2,17 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-11, Kette Vorrat, Glied 10: Freienbach neu, Illnau-Effretikon und Aarau ergänzt
+
+- Glied 10 der Kette (Start 01:06 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke.
+- Neu: Freienbach (SZ), `https://gassi-kompass.ch/sz/freienbach/`. Seite «Hundesteuer» des Steueramts (CHF 100, Nutzhund CHF 40, jeder weitere Hund CHF 100 mehr, Anmeldung beim Steueramt) und Merkblatt über das Halten von Hunden, ohne Datum (Scan, Namen und Zahlen am Seitenbild geprüft): absolute Leinenpflicht im Naturschutzgebiet Frauenwinkel, Leine auf Vitaparcours und Finnenbahn Schwerziwald/Eichholz, keine Hunde auf Rundbahn und Finnenbahn der Sportanlagen, rund 70 Robidogs. Beides Abholdienst, Abruf 11. Dezember 2026.
+- Ergänzt: Illnau-Effretikon (ZH), Karte Hundetaxe. Alt: CHF 150, nach dem 30. Juni CHF 75 (Gebührenreglement Stand 2019). Neu: CHF 170 inklusive Abgabe an den Kanton, nach dem 30. Juni CHF 85, Ermässigung CHF 50 bei nachgewiesenem freiwilligem Kurs (Beschluss des Stadtrats Nr. 2025-238 vom 6. November 2025, gültig ab 1. Januar 2026, von Joss geliefert). Meldegebühr und Vermittlung bleiben mit Stand 2019.
+- Tote Links ersetzt: Aarau, `ag_aarau_merkblatt` und `ag_aarau_anmeldung` zeigen neu auf das Merkblatt `_docn/7147873` und die Seite «Hundehaltung» (Abholdienst, Abruf 10. Dezember 2026). Angaben unverändert (Anmeldung innert 10 Tagen, CHF 120, Rechnung im Mai), «Stand des Merkblatts: März 2021» entfernt, das neue Merkblatt ist undatiert. Die Link-Prüfung prüft die neuen Adressen am Freitag.
+- Zermatt (VS): Das gelieferte Polizeireglement (Urversammlung 8. Juni 2021, homologiert 26. Januar 2022) hat keine Bestimmung zu Hunden. Seite unverändert.
+- Nicht ergänzt: Montreux (VD), die Seite «Nouvelles et nouveaux habitants» wiederholt nur das Recht des Kantons. Gland (VD): Der Abholdienst holte nur die Seite zum Arrêté 2027, das PDF steht neu in der Abholliste (`vd_gland_arrete2027`).
+- Übersetzungen: 6 Dateien vom `uebersetzer`, abgenommen, nichts geändert.
+- Abholliste: sieben Einträge gestrichen, einer neu (114 Einträge). Vorrat: Stand von sechs Gemeinden auf «erledigt» gesetzt (auch Interlaken und Arlesheim aus Glied 9).
+
 ## 2026-12-11, Kette Vorrat, Glied 9: Interlaken, Arlesheim, St. Margrethen neu, Binningen ergänzt
 
 - Glied 9 der Kette (Start 00:53 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke. Alle Texte von Joss geliefert (Zweig `geliefert`, Abruf von der amtlichen Adresse am 11. Dezember 2026). Scans am Seitenbild geprüft.

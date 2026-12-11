@@ -725,3 +725,18 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 - [x] Zermatt (VS): Polizeireglement, `https://gemeinde.zermatt.ch/pdf/reglement/Polizeireglement2022.pdf` (Übersicht `gemeinde.zermatt.ch/reglemente`). Der Server antwortete dem Abholdienst mit 429 (10. Dezember 2026). Gesucht: Bestimmungen zu Hunden und Bussen. Die Seite Zermatt steht schon, das Reglement wäre eine Ergänzung. Geliefert am 11.12.2026 um 00:49 Uhr, Text auf dem Zweig `geliefert` (`vs_zermatt_polizeireglement`).
 - [x] Binningen (BL): Gebührenordnung, `https://www.binningen.ch/public/upload/assets/5989/Geb%C3%BChrenordnung.pdf`. Laut Paket S1 steht dort «Erster und jeder weitere Hund CHF 140». robots.txt verbietet Programmen den Abruf. Geliefert am 11.12.2026, Text auf dem Zweig `geliefert` (`bl_binningen_gebuehren`).
 - [x] Dokumente, bei denen die Website am 10.12.2026 die Verbindung des Abholdienstes nicht annahm: Interlaken (vier, `be_interlaken_v1` bis `v4`), Solothurn (drei, `so_solothurn_v3` bis `v5`), Illnau-Effretikon (`zh_illnaueffretikon_v1`), Arlesheim (`bl_arlesheim_v1`). Die Adressen stehen in `backlog/abholliste.json`, Joss hat die Links am 11.12.2026 erhalten. Der Abholdienst versucht es täglich weiter. Legt Joss die Dateien in seinen Ordner, liest Claude sie in einer Sitzung dort. Geliefert am 11.12.2026 um 00:42 Uhr, Text auf dem Zweig `geliefert`.
+
+## Archiviert am 2026-12-11
+
+### BACKLOG.md, Tote Links
+
+- [x] `ag_aarau_merkblatt` und `ag_aarau_anmeldung` (Aarau, Karten Anmeldung und Hundetaxe): ersetzt am 11.12.2026 (Kette Vorrat, Glied 10) durch die Seite «Hundehaltung» (`aarau.ch/leben/98332`) und das Merkblatt `_docn/7147873`, beide vom Abholdienst, Angaben unverändert. TOT am 4.12.2026. Die Suche fand ein neueres Merkblatt (`aarau.ch/public/upload/assets/13067/…`, Juli 2024), aarau.ch gibt WebFetch nicht frei. Am 5.12.2026 in die Abholliste eingetragen (`ag_aarau_merkblatt_neu`), der Abholdienst meldet auch diese Adresse als TOT (404), Eintrag gestrichen. Zweiter Lauf ohne Ersatz (9.12.2026: Suche findet nur die toten Adressen und ein Merkblatt AMICUS von 2019).
+
+### backlog/gemeinden.md, Gemeinden nach Grösse
+
+- [x] Freienbach (SZ): erledigt am 2026-12-11 (Kette Vorrat, Glied 10, Merkblatt und Seite «Hundesteuer» vom Abholdienst). Früher: zurückgestellt am 2026-11-17. Das Merkblatt Hundehaltung der Gemeinde ist ein PDF ohne lesbaren Text, die Seite dazu war nicht abrufbar.
+
+### backlog/luecken.md, Aufgefallen beim Übersetzen (Kette Übersetzungen, 18.11.2026)
+
+- [x] Illnau-Effretikon (ZH), Paket S6 (erledigt 2026-12-11, Kette Vorrat, Glied 10: CHF 170, nach dem 30. Juni CHF 85, Kursermässigung CHF 50): Die Seite nennt CHF 150 mit Stand 2019. Laut Lieferung beantragte der Stadtrat im Sparpaket 2026, die Hundeabgabe per 1. Januar 2026 auf CHF 170 zu erhöhen (`ilef.ch/_doc/6305266`, auf der Abholliste, Rang 1). Beschluss und geltendes Gebührenreglement prüfen, Betrag anpassen.
+- [x] Zermatt (VS): erledigt 2026-12-11 (Kette Vorrat, Glied 10): Das von Joss gelieferte Polizeireglement (Urversammlung 8. Juni 2021, homologiert 26. Januar 2022) enthält keine Bestimmung zu Hunden, nur allgemeine Bussen von CHF 10 bis 5000. Seite unverändert. Früher: Polizeireglement 2022 nicht gelesen (Abholdienst: Antwort 429), steht auf der Klickliste in `backlog/zulieferung.md`. Der Plan «Leinenpflicht Zermatt Dorf» trägt kein Datum (2026-12-10, Kette Vorrat, Glied 2). Entscheid von Joss vom 11. Dezember 2026, 00:06 Uhr: «zermatt lassen». Die Angaben aus der Seite «Hundehaltung» (Quelle `vs_zermatt_hundehaltung`) bleiben. Die Regel gilt unverändert: Was der Abholdienst als «ABGEWIESEN» oder «ROBOTS» meldet, holt kein anderes Werkzeug.

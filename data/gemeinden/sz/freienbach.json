@@ -1,0 +1,52 @@
+{
+  "id": "freienbach",
+  "kanton": "sz",
+  "bfs": 1322,
+  "name": "Gemeinde Freienbach",
+  "ort": "Freienbach",
+  "in_ort": "in der Gemeinde Freienbach",
+  "geprueft": "2026-12-11",
+  "einleitung": "In Freienbach gelten die Regeln des Kantons Schwyz: Leine in öffentlichen Anlagen, auf öffentlichen Plätzen, Wegen und Strassen. Dazu kommen die absolute Leinenpflicht im Naturschutzgebiet Frauenwinkel und Regeln für die Sportanlagen. Das Merkblatt der Gemeinde trägt kein Datum.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100, Nutzhund CHF 40",
+      "text": "Das Steueramt stellt die Hundesteuer jedes Jahr in Rechnung. Sie beträgt CHF 100 für einen Hund und CHF 40 für einen Nutzhund. Für jeden weiteren Hund sind es CHF 100 mehr als die Grundsteuer. Als Nutzhunde gelten Zug- und Triebhunde in der Landwirtschaft sowie Jagdhunde. Befreit sind die Halterinnen und Halter von ausgebildeten Armee-, Lawinen-, Polizei-, Katastrophen-, Schweiss- und Blindenhunden, die ihrer Ausbildung entsprechend eingesetzt werden. Welpen sind ab dem fünften Monat steuerpflichtig.",
+      "quellen": [
+        "sz_freienbach_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Frauenwinkel, Vitaparcours und Finnenbahn Schwerziwald/Eichholz",
+      "text": "Im Naturschutzgebiet Frauenwinkel gilt eine absolute Leinenpflicht. Dort sorgen Ranger für Ruhe und Ordnung, ihren Anweisungen folgst du. Wer sich nicht an die Regeln hält, wird verzeigt. Auf dem Vitaparcours und auf der Finnenbahn im Schwerziwald/Eichholz hältst du deinen Hund unbedingt an der Leine. Dazu kommt die Regel des Kantons: Leine in öffentlichen Anlagen, auf öffentlichen Plätzen, Wegen und Strassen.",
+      "quellen": [
+        "sz_freienbach_merkblatt"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Rundbahn und Finnenbahn der Sportanlagen",
+      "text": "Auf eine Rundbahn oder eine Finnenbahn in den Sportanlagen gehören keine Hunde. In den Sportanlagen darfst du deinen Hund nur im Zuschauerbereich mitführen.",
+      "quellen": [
+        "sz_freienbach_merkblatt"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim Steueramt",
+      "text": "Hältst du zum ersten Mal einen Hund, meldest du dich zuerst beim Steueramt Freienbach. Es erfasst deine Personalien in der Hundedatenbank AMICUS, die Benutzerdaten kommen per Post oder E-Mail. Danach registriert der Tierarzt den Hund. Namens- und Adressänderungen gibst du direkt dem Steueramt bekannt, Änderungen der Hundedaten dem Tierarzt.",
+      "quellen": [
+        "sz_freienbach_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "rund 70 Robidogs",
+      "text": "Den Kot deines Hundes nimmst du auf und beseitigst ihn, auf öffentlichem wie auf privatem Gelände. In der Gemeinde stehen rund 70 Robidogs, dazu gibt es Hundeversäuberungsanlagen. Wo sie stehen, sagt dir die Umweltschutzstelle der Gemeinde.",
+      "quellen": [
+        "sz_freienbach_merkblatt"
+      ]
+    }
+  ]
+}
