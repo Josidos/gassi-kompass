@@ -1,0 +1,46 @@
+{
+  "id": "gordola",
+  "kanton": "ti",
+  "bfs": 5108,
+  "uebersetzt_aus": "it",
+  "original": "2b19faec223e",
+  "name": "Gordola",
+  "ort": "Gordola",
+  "in_ort": "à Gordola",
+  "hinweis_heute": "À Gordola, votre chien doit être tenu en permanence en laisse sur les rues publiques, les sentiers de montagne, les places, dans les aires scolaires, sur les terrains de sport et dans les parcs et jardins publics.",
+  "einleitung": "À Gordola, les règles locales sur les chiens figurent dans l'Ordinanza municipale concernente la custodia dei cani (ordonnance municipale concernant la garde des chiens) du 10 décembre 2012 et dans l'Ordinanza municipale concernente l'ammontare della tassa sui cani (ordonnance municipale concernant le montant de la taxe sur les chiens), en vigueur depuis le 1er janvier 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "La commune perçoit une taxe annuelle de CHF 100 pour chaque chien enregistré dans le registre des chiens dont le propriétaire réside à Gordola. Elle est payée par le propriétaire du chien, dans les 30 jours suivant la notification. Vous pouvez déposer une réclamation écrite contre la facture auprès du Municipio (exécutif communal) dans les 30 jours suivant la notification. Le montant est valable depuis le 1er janvier 2026.",
+      "quellen": [
+        "ti_gordola_tassa"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "sur les rues, sentiers de montagne, places, écoles et parcs",
+      "text": "Les chiens de toute race et de tout caractère doivent être tenus en permanence en laisse sur les rues publiques, les sentiers de montagne, les places, dans les aires scolaires, sur les terrains de sport et dans les parcs et jardins publics, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Le Municipio peut interdire l'accès aux chiens dans certaines zones, rues, jardins et parcs publics. Ces lieux sont signalés. État de l'ordonnance: 2012.",
+      "quellen": [
+        "ti_gordola_custodia"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière",
+      "text": "L'accès au cimetière communal est interdit aux animaux. État du règlement: 2012.",
+      "quellen": [
+        "ti_gordola_cimitero"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 20 000",
+      "text": "Les infractions à l'ordonnance sur la garde des chiens sont punies d'une amende jusqu'à CHF 20 000, par exemple si le chien n'est pas en laisse, s'il s'échappe ou s'il entre dans des zones interdites. Si vous ne ramassez pas les crottes, l'amende est d'au moins CHF 250. État de l'ordonnance: 2012.",
+      "quellen": [
+        "ti_gordola_custodia"
+      ]
+    }
+  ]
+}

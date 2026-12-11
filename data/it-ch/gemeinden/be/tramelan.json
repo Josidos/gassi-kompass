@@ -1,0 +1,46 @@
+{
+  "id": "tramelan",
+  "kanton": "be",
+  "bfs": 446,
+  "uebersetzt_aus": "fr",
+  "original": "90e6363fdaf9",
+  "name": "Tramelan",
+  "ort": "Tramelan",
+  "in_ort": "a Tramelan",
+  "hinweis_heute": "A Tramelan il tuo cane va tenuto al guinzaglio tutto l'anno nell'area edificata.",
+  "einleitung": "Le regole locali figurano nel règlement de police administrative (regolamento di polizia amministrativa) e nel règlement concernant les émoluments (regolamento sugli emolumenti), stato di entrambi i regolamenti: 2021.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "tra CHF 50 e CHF 150 all'anno",
+      "text": "Sei soggetto alla tassa sui cani se al 1° agosto hai il domicilio nel Comune. Il Conseil municipal (consiglio comunale) fissa l'importo in un'ordinanza, in una forchetta da CHF 50 a CHF 150. L'importo varia secondo la categoria: fattoria isolata e gestita o resto del territorio comunale. Stato del regolamento: 2021.",
+      "quellen": [
+        "be_tramelan_emoluments"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nell'area edificata",
+      "text": "Nell'area edificata tieni il tuo cane al guinzaglio e raccogli i suoi escrementi. Al di fuori dell'area edificata il tuo cane deve restare costantemente in vista e sotto il tuo controllo. Negli esercizi di ristorazione in cui i cani sono tollerati lo tieni rigorosamente al guinzaglio. Per un cane aggressivo o pericoloso l'autorità comunale può ordinare la museruola o altre misure. Per un cane da guardia è necessario un attestato di addestramento. Stato del regolamento: 2021.",
+      "quellen": [
+        "be_tramelan_police"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "obbligatoria",
+      "text": "Se sei proprietario o detentore di un cane, hai l'obbligo di annunciarlo. Per ogni cane è dovuta una tassa annuale. Stato del regolamento: 2021.",
+      "quellen": [
+        "be_tramelan_police"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 5000",
+      "text": "Se violi il règlement de police administrative, per esempio le regole sul guinzaglio, rischi una multa di al massimo CHF 5000. Sono fatte salve le sanzioni previste dal diritto cantonale e federale. In caso di infrazione di lieve entità, un avvertimento può sostituire la multa. Stato del regolamento: 2021.",
+      "quellen": [
+        "be_tramelan_police"
+      ]
+    }
+  ]
+}

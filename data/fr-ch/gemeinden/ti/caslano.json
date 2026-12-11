@@ -1,0 +1,52 @@
+{
+  "id": "caslano",
+  "kanton": "ti",
+  "bfs": 5171,
+  "uebersetzt_aus": "it",
+  "original": "5f7da8634e93",
+  "name": "Caslano",
+  "ort": "Caslano",
+  "in_ort": "à Caslano",
+  "hinweis_heute": "À Caslano, votre chien doit être tenu en permanence en laisse sur les rues et places publiques, dans les aires scolaires, sur les terrains de sport et dans les parcs et jardins publics.",
+  "einleitung": "À Caslano, les règles locales sur les chiens figurent dans l'Ordinanza municipale sui cani (ordonnance municipale sur les chiens) du 19 mai 2014, mise à jour le 11 novembre 2024 et le 31 août 2026. D'autres ordonnances s'appliquent à la Piazza Lago, au sentier autour du Monte Sassalto, au cimetière et aux jardins communaux.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 125 par chien et par an",
+      "text": "La commune perçoit une taxe annuelle de CHF 125 pour chaque chien enregistré dans le registre des chiens avec résidence à Caslano. Elle est payée par le propriétaire du chien, dans les 30 jours suivant la notification. Vous ne payez pas la taxe pour un chien de moins de 3 mois, pour un chien mort avant le 1er avril ou si vous avez pris possession du chien après le 30 septembre. Si le chien est mort avant le 1er avril, vous pouvez demander le remboursement de la taxe payée.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en permanence, aussi sur la Piazza Lago et sur le sentier du Sassalto",
+      "text": "Il est interdit de laisser vagabonder des chiens sans surveillance sur les rues, places, aires scolaires, terrains de sport et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent être tenus en permanence en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les espaces de liberté pour chiens délimités et signalés, le chien peut être sans laisse. Sur la Piazza Lago et sur le sentier autour du Monte Sassalto, les chiens doivent impérativement être tenus en laisse et vous devez ramasser immédiatement les crottes. État des ordonnances de la Piazza Lago et du Sassalto: 2004 et 2006.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani",
+        "ti_caslano_piazza_lago",
+        "ti_caslano_sassalto"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière et jardins communaux",
+      "text": "Dans l'aire du cimetière, il est interdit d'introduire des animaux de toute espèce. Dans les jardins communaux de la Via Orti, l'accès aux chiens ou à d'autres animaux est interdit. Le Municipio (exécutif communal) peut en outre interdire l'accès aux chiens, même en laisse, dans certaines zones, rues, parcs ou jardins publics au moyen d'une signalisation. État du règlement du cimetière: 2013.",
+      "quellen": [
+        "ti_caslano_cimitero",
+        "ti_caslano_orti",
+        "ti_caslano_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 10 000",
+      "text": "Les infractions à l'ordonnance sur les chiens sont punies d'une amende jusqu'à CHF 10 000, par exemple si le chien n'est pas en laisse, s'il s'échappe ou s'il entre dans des zones interdites. Si vous ne ramassez pas les crottes, l'amende est d'au moins CHF 100. Sur la Piazza Lago et sur le sentier autour du Monte Sassalto, l'amende va de CHF 50 à CHF 2000.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani",
+        "ti_caslano_piazza_lago",
+        "ti_caslano_sassalto"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gordola",
+  "kanton": "ti",
+  "bfs": 5108,
+  "uebersetzt_aus": "it",
+  "original": "2b19faec223e",
+  "name": "Gordola",
+  "ort": "Gordola",
+  "in_ort": "in Gordola",
+  "hinweis_heute": "In Gordola gehört dein Hund auf öffentlichen Strassen, auf Bergwegen, auf Plätzen, auf Schularealen, auf Sportplätzen und in öffentlichen Parks und Anlagen ständig an die Leine.",
+  "einleitung": "In Gordola stehen die lokalen Regeln für Hunde in der Ordinanza municipale concernente la custodia dei cani (Gemeindeverordnung über die Hundehaltung) vom 10. Dezember 2012 und in der Ordinanza municipale concernente l'ammontare della tassa sui cani (Gemeindeverordnung über die Höhe der Hundetaxe), in Kraft seit dem 1. Januar 2026.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Die Gemeinde erhebt eine Jahrestaxe von CHF 100 für jeden im Hunderegister eingetragenen Hund, dessen Eigentümer in Gordola wohnt. Sie wird von der Eigentümerin oder vom Eigentümer des Hundes bezahlt, innert 30 Tagen nach der Mitteilung. Gegen die Rechnung kannst du innert 30 Tagen nach der Mitteilung schriftlich beim Municipio (Gemeinderat) Einsprache erheben. Der Betrag gilt seit dem 1. Januar 2026.",
+      "quellen": [
+        "ti_gordola_tassa"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf Strassen, Bergwegen, Plätzen, bei Schulen und in Parks",
+      "text": "Hunde jeder Rasse und jeden Wesens gehören ständig an die Leine, auf öffentlichen Strassen, auf Bergwegen, auf Plätzen, auf Schularealen, auf Sportplätzen und in öffentlichen Parks und Anlagen, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Das Municipio kann Hunden den Zutritt in bestimmten Zonen, Strassen, öffentlichen Gärten und Parks verbieten. Diese Orte sind beschildert. Stand der Verordnung: 2012.",
+      "quellen": [
+        "ti_gordola_custodia"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Der Zutritt zum Gemeindefriedhof ist für Tiere verboten. Stand des Reglements: 2012.",
+      "quellen": [
+        "ti_gordola_cimitero"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 20'000",
+      "text": "Verstösse gegen die Verordnung über die Hundehaltung werden mit einer Busse bis CHF 20'000 bestraft, zum Beispiel wenn der Hund nicht an der Leine ist, wegläuft oder in verbotene Zonen gelangt. Nimmst du den Kot nicht auf, beträgt die Busse mindestens CHF 250. Stand der Verordnung: 2012.",
+      "quellen": [
+        "ti_gordola_custodia"
+      ]
+    }
+  ]
+}

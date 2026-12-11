@@ -1,0 +1,48 @@
+{
+  "id": "la-neuveville",
+  "kanton": "be",
+  "bfs": 723,
+  "uebersetzt_aus": "fr",
+  "original": "9fa1bc9f7dec",
+  "name": "La Neuveville",
+  "ort": "La Neuveville",
+  "in_ort": "a La Neuveville",
+  "hinweis_heute": "A La Neuveville il tuo cane va tenuto al guinzaglio tutto l'anno in città e nell'area edificata.",
+  "einleitung": "Le regole locali figurano nel règlement de police administrative (regolamento di polizia amministrativa, stato: 2012) e nel règlement sur les émoluments (regolamento sugli emolumenti), in vigore dal 1° gennaio 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e per anno",
+      "text": "Secondo il Comune, la tassa annuale sui cani ammonta a CHF 100. Va pagata nel mese di maggio. Sei soggetto alla tassa se al 1° agosto hai il domicilio nel Comune. Il Conseil municipal (consiglio comunale) fissa l'importo in un'ordinanza, tra CHF 100 e CHF 200 all'anno per cane. L'importo è lo stesso per tutti i cani.",
+      "quellen": [
+        "be_laneuveville_plaques",
+        "be_laneuveville_emoluments"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "in città e nell'area edificata",
+      "text": "In città e nell'area edificata tieni il tuo cane al guinzaglio e raccogli i suoi escrementi. Al di fuori dell'area edificata il tuo cane deve restare costantemente in vista e sotto il tuo controllo. Negli esercizi di ristorazione in cui i cani sono tollerati lo tieni rigorosamente al guinzaglio. Per un cane aggressivo o pericoloso l'autorità comunale può ordinare la museruola o altre misure. Per un cane da guardia è necessario un attestato di addestramento. Stato del regolamento: 2012.",
+      "quellen": [
+        "be_laneuveville_police"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "alla polizia, a partire da 3 mesi",
+      "text": "Annunci il tuo cane alla polizia non appena ha 3 mesi. Il servizio competente del Comune è il Contrôle des habitants, impôts, police administrative (controllo abitanti, imposte, polizia amministrativa). Se il tuo cane scappa, lo segnali immediatamente alla polizia. La polizia non può accogliere cani vaganti.",
+      "quellen": [
+        "be_laneuveville_plaques",
+        "be_laneuveville_police"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 5000",
+      "text": "Se violi il règlement de police administrative, per esempio le regole sul guinzaglio, rischi una multa di al massimo CHF 5000. Sono fatte salve le sanzioni previste dal diritto cantonale e federale. In caso di infrazione di lieve entità, un avvertimento può sostituire la multa. Stato del regolamento: 2012.",
+      "quellen": [
+        "be_laneuveville_police"
+      ]
+    }
+  ]
+}

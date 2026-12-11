@@ -1,0 +1,46 @@
+{
+  "id": "tramelan",
+  "kanton": "be",
+  "bfs": 446,
+  "uebersetzt_aus": "fr",
+  "original": "90e6363fdaf9",
+  "name": "Tramelan",
+  "ort": "Tramelan",
+  "in_ort": "in Tramelan",
+  "hinweis_heute": "In Tramelan muss dein Hund das ganze Jahr über im überbauten Gebiet an der Leine geführt werden.",
+  "einleitung": "Die lokalen Regeln stehen im règlement de police administrative (Reglement über die Verwaltungspolizei) und im règlement concernant les émoluments (Gebührenreglement), Stand beider Reglemente: 2021.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "zwischen CHF 50 und CHF 150 pro Jahr",
+      "text": "Du bist taxpflichtig, wenn du am 1. August in der Gemeinde wohnst. Der Conseil municipal (Gemeinderat) legt den Betrag in einer Verordnung fest, in einem Rahmen von CHF 50 bis CHF 150. Der Betrag hängt von der Kategorie ab: abgelegener, bewirtschafteter Hof oder übriges Gemeindegebiet. Stand des Reglements: 2021.",
+      "quellen": [
+        "be_tramelan_emoluments"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "im überbauten Gebiet",
+      "text": "Im überbauten Gebiet führst du deinen Hund an der Leine und nimmst seinen Kot auf. Ausserhalb des überbauten Gebiets muss dein Hund ständig in deiner Sichtweite und unter deiner Kontrolle bleiben. In Gaststätten, in denen Hunde geduldet werden, führst du ihn strikt an der Leine. Bei einem aggressiven oder gefährlichen Hund kann die Gemeindebehörde einen Maulkorb oder andere Massnahmen anordnen. Für einen Wachhund ist ein Ausbildungsnachweis nötig. Stand des Reglements: 2021.",
+      "quellen": [
+        "be_tramelan_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Pflicht",
+      "text": "Wenn du einen Hund besitzt oder hältst, musst du ihn anmelden. Für jeden Hund wird eine Jahrestaxe fällig. Stand des Reglements: 2021.",
+      "quellen": [
+        "be_tramelan_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5000",
+      "text": "Wenn du gegen das règlement de police administrative verstösst, zum Beispiel gegen die Leinenregeln, droht dir eine Busse von höchstens CHF 5000. Strafen nach kantonalem Recht und nach Bundesrecht bleiben vorbehalten. Bei einem geringfügigen Verstoss kann eine Verwarnung die Busse ersetzen. Stand des Reglements: 2021.",
+      "quellen": [
+        "be_tramelan_police"
+      ]
+    }
+  ]
+}

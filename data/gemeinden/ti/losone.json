@@ -1,0 +1,62 @@
+{
+  "id": "losone",
+  "kanton": "ti",
+  "bfs": 5115,
+  "uebersetzt_aus": "it",
+  "original": "8e4a69633d14",
+  "name": "Losone",
+  "ort": "Losone",
+  "in_ort": "in Losone",
+  "einleitung": "In Losone stehen die lokalen Regeln für Hunde in der Ordinanza per i possessori di cani (Verordnung für Hundehaltende) vom 27. November 2012 und in der Ordinanza municipale concernente la tassa sui cani (Gemeindeverordnung über die Hundetaxe), in Kraft seit dem 1. Juli 2026.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Seit dem 1. Juli 2026 erhebt die Gemeinde eine Jahrestaxe von CHF 100 für jeden im Hunderegister eingetragenen Hund über 3 Monate mit Wohnsitz in Losone. Sie wird von der Eigentümerin oder vom Eigentümer des Hundes bezahlt, innert 30 Tagen nach der Mitteilung. Eventuelle Einwände gegen den Betrag reichst du innert 15 Tagen nach der Mitteilung der Rechnung beim Municipio (Gemeinderat) ein.",
+      "quellen": [
+        "ti_losone_tassa"
+      ]
+    },
+    {
+      "titel": "Freilaufzonen",
+      "wert": "entlang der Maggia und Zone Canaa",
+      "text": "In Losone gibt es zwei freie Zonen für Hunde, in denen dein Hund ohne Leine rennen darf. Eine liegt am Losoneser Ufer des Flusses Maggia, zwischen dem Parco del Meriggio und dem Ponte Maggia. Die andere ist die Zone Canaa am Rand des Parco forestale Collina di Maia, erreichbar vom historischen Dorfkern von San Giorgio. Auch dort musst du deinen Hund ständig beaufsichtigen.",
+      "quellen": [
+        "ti_losone_cani",
+        "ti_losone_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "an Orten mit Publikum",
+      "text": "Es ist verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, Sportplätzen, in öffentlichen Parks oder Anlagen herumstreunen zu lassen. An Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gehört dein Hund ständig an die Leine. Das Municipio kann Hunden den Zutritt in bestimmten Zonen, Strassen, öffentlichen Parks oder Anlagen mit einer Beschilderung verbieten.",
+      "quellen": [
+        "ti_losone_ordinanza"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe von Losone und Arcegno",
+      "text": "Auf den Friedhöfen von Losone und Arcegno ist es verboten, Tiere mitzubringen, ausser als Hilfe für Menschen mit Behinderung. Stand des Reglements: 2010.",
+      "quellen": [
+        "ti_losone_cimiteri"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindepolizei",
+      "text": "Wenn du zum ersten Mal einen Hund hältst, registrierst du dich bei der Polizia comunale (Gemeindepolizei) von Losone, Via Municipio 7. Die Polizei erfasst deine Daten in der Datenbank Amicus und gibt dir eine ID-Nummer, die du der Tierärztin oder dem Tierarzt übergibst. Gibst du den Hund ab, meldet ihr euch, du und der neue Eigentümer, bei der Polizia comunale. Ziehst du mit deinem Hund nach Losone, meldest du dich bei der Polizei, damit der Wohnsitz des Hundes aktualisiert wird.",
+      "quellen": [
+        "ti_losone_cani"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 10'000",
+      "text": "Verstösse gegen die Hundeverordnung werden mit einer Busse bis CHF 10'000 bestraft, zum Beispiel wenn der Hund nicht an der Leine ist, wegläuft, du den Kot nicht aufnimmst oder der Hund in verbotene Zonen gelangt.",
+      "quellen": [
+        "ti_losone_ordinanza"
+      ]
+    }
+  ]
+}

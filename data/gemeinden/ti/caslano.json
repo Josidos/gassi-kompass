@@ -1,0 +1,52 @@
+{
+  "id": "caslano",
+  "kanton": "ti",
+  "bfs": 5171,
+  "uebersetzt_aus": "it",
+  "original": "5f7da8634e93",
+  "name": "Caslano",
+  "ort": "Caslano",
+  "in_ort": "in Caslano",
+  "hinweis_heute": "In Caslano gehört dein Hund auf öffentlichen Strassen und Plätzen, auf Schularealen, auf Sportplätzen und in öffentlichen Parks und Anlagen ständig an die Leine.",
+  "einleitung": "In Caslano stehen die lokalen Regeln für Hunde in der Ordinanza municipale sui cani (Gemeindeverordnung über die Hunde) vom 19. Mai 2014, aktualisiert am 11. November 2024 und am 31. August 2026. Weitere Verordnungen gelten für die Piazza Lago, für den Weg rund um den Monte Sassalto, für den Friedhof und für die Gemeindegärten.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 125 pro Hund und Jahr",
+      "text": "Die Gemeinde erhebt eine Jahrestaxe von CHF 125 für jeden im Hunderegister eingetragenen Hund mit Wohnsitz in Caslano. Sie wird von der Eigentümerin oder vom Eigentümer des Hundes bezahlt, innert 30 Tagen nach der Mitteilung. Du zahlst die Taxe nicht für einen Hund unter 3 Monaten, für einen Hund, der vor dem 1. April gestorben ist, oder wenn du den Hund nach dem 30. September übernommen hast. Ist der Hund vor dem 1. April gestorben, kannst du die Rückerstattung der bezahlten Taxe verlangen.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "ständig, auch auf der Piazza Lago und auf dem Weg am Sassalto",
+      "text": "Es ist verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, Sportplätzen und in öffentlichen Parks und Anlagen herumstreunen zu lassen. Hunde jeder Rasse und jeden Wesens gehören ständig an die Leine, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. In abgegrenzten und signalisierten Freilaufzonen darf der Hund ohne Leine sein. Auf der Piazza Lago und auf dem Weg rund um den Monte Sassalto gehören Hunde zwingend an die Leine, und du musst den Kot sofort entfernen. Stand der Verordnungen für die Piazza Lago und den Sassalto: 2004 und 2006.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani",
+        "ti_caslano_piazza_lago",
+        "ti_caslano_sassalto"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof und Gemeindegärten",
+      "text": "Auf dem Friedhofsareal ist es verboten, Tiere jeder Art mitzubringen. In den Gemeindegärten an der Via Orti ist der Zutritt für Hunde oder andere Tiere verboten. Das Municipio (Gemeinderat) kann ausserdem Hunden den Zutritt in bestimmten Zonen, Strassen, öffentlichen Parks oder Anlagen mit einer Beschilderung verbieten, auch wenn sie an der Leine sind. Stand des Friedhofsreglements: 2013.",
+      "quellen": [
+        "ti_caslano_cimitero",
+        "ti_caslano_orti",
+        "ti_caslano_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 10'000",
+      "text": "Verstösse gegen die Hundeverordnung werden mit einer Busse bis CHF 10'000 bestraft, zum Beispiel wenn der Hund nicht an der Leine ist, wegläuft oder in verbotene Zonen gelangt. Nimmst du den Kot nicht auf, beträgt die Busse mindestens CHF 100. Auf der Piazza Lago und auf dem Weg rund um den Monte Sassalto beträgt die Busse CHF 50 bis CHF 2000.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani",
+        "ti_caslano_piazza_lago",
+        "ti_caslano_sassalto"
+      ]
+    }
+  ]
+}

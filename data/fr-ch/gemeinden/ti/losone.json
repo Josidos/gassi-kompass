@@ -1,0 +1,62 @@
+{
+  "id": "losone",
+  "kanton": "ti",
+  "bfs": 5115,
+  "uebersetzt_aus": "it",
+  "original": "8e4a69633d14",
+  "name": "Losone",
+  "ort": "Losone",
+  "in_ort": "à Losone",
+  "einleitung": "À Losone, les règles locales sur les chiens figurent dans l'Ordinanza per i possessori di cani (ordonnance pour les détenteurs de chiens) du 27 novembre 2012 et dans l'Ordinanza municipale concernente la tassa sui cani (ordonnance municipale concernant la taxe sur les chiens), en vigueur depuis le 1er juillet 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "Depuis le 1er juillet 2026, la commune perçoit une taxe annuelle de CHF 100 pour chaque chien de plus de 3 mois enregistré dans le registre des chiens avec résidence à Losone. Elle est payée par le propriétaire du chien, dans les 30 jours suivant la notification. Vous présentez au Municipio (exécutif communal) les éventuelles contestations sur le montant dans les 15 jours suivant la notification de la facture.",
+      "quellen": [
+        "ti_losone_tassa"
+      ]
+    },
+    {
+      "titel": "Espaces de liberté pour chiens",
+      "wert": "le long de la Maggia et zone Canaa",
+      "text": "À Losone, il y a deux espaces libres pour chiens, où votre chien peut courir sans laisse. L'un se trouve sur la rive losonaise de la rivière Maggia, entre le Parco del Meriggio et le Ponte Maggia. L'autre est la zone Canaa, en bordure du Parco forestale Collina di Maia, accessible depuis le noyau historique de San Giorgio. Là aussi, vous devez surveiller constamment votre chien.",
+      "quellen": [
+        "ti_losone_cani",
+        "ti_losone_ordinanza"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans les lieux fréquentés",
+      "text": "Il est interdit de laisser vagabonder des chiens sans surveillance sur les rues, places, aires scolaires, terrains de sport, parcs ou jardins publics. Dans les lieux fréquentés par le public ou par d'autres animaux, votre chien doit être tenu en permanence en laisse. Le Municipio peut interdire l'accès aux chiens dans certaines zones, rues, parcs ou jardins publics au moyen d'une signalisation.",
+      "quellen": [
+        "ti_losone_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières de Losone et d'Arcegno",
+      "text": "Dans les cimetières de Losone et d'Arcegno, il est interdit d'introduire des animaux, sauf comme aide aux personnes handicapées. État du règlement: 2010.",
+      "quellen": [
+        "ti_losone_cimiteri"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la Polizia comunale",
+      "text": "Si vous devenez propriétaire d'un chien pour la première fois, vous vous enregistrez auprès de la Polizia comunale (police communale) de Losone, Via Municipio 7. La police saisit vos données dans la banque de données Amicus et vous remet un numéro d'identification à transmettre au vétérinaire. Si vous cédez le chien, vous et le nouveau propriétaire vous annoncez à la Polizia comunale. Si vous venez habiter à Losone avec votre chien, vous vous annoncez à la police pour mettre à jour le domicile du chien.",
+      "quellen": [
+        "ti_losone_cani"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 10 000",
+      "text": "Les infractions à l'ordonnance sur les chiens sont punies d'une amende jusqu'à CHF 10 000, par exemple si le chien n'est pas en laisse, s'il s'échappe, si vous ne ramassez pas les crottes ou si le chien entre dans des zones interdites.",
+      "quellen": [
+        "ti_losone_ordinanza"
+      ]
+    }
+  ]
+}
