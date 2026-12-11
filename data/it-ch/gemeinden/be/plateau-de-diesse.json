@@ -1,0 +1,54 @@
+{
+  "id": "plateau-de-diesse",
+  "kanton": "be",
+  "bfs": 726,
+  "uebersetzt_aus": "fr",
+  "original": "eb7b61f19853",
+  "name": "Plateau de Diesse",
+  "ort": "Plateau de Diesse",
+  "in_ort": "a Plateau de Diesse",
+  "einleitung": "Le regole locali si trovano nel règlement de police communale (regolamento di polizia comunale) del 1° ottobre 2015, approvato dall'Assemblée communale (assemblea comunale) il 15 settembre 2015, nel règlement sur les émoluments (regolamento sugli emolumenti, stato al 1° gennaio 2021) e nel règlement des cimetières (regolamento dei cimiteri, stato al 1° gennaio 2026).",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 80 in paese, CHF 50 per cascine ed edifici isolati",
+      "text": "La tassa annuale per i cani ammonta a CHF 80 per cane in paese e a CHF 50 per cane per cascine ed edifici isolati, secondo la tariffa degli emolumenti in vigore dal 1° gennaio 2018. La paghi se il 1° agosto sei domiciliato nel Comune e il tuo cane ha più di 6 mesi. La tassa scade il 1° agosto e si paga entro trenta giorni alla cassa comunale. Il contrassegno di controllo vale come quietanza. Una riduzione o un'esenzione è possibile per motivi sociali, per i cani per ciechi e per alcuni cani di servizio e di salvataggio. Stato della tariffa: 2021.",
+      "quellen": [
+        "be_plateaudediesse_emoluments",
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "cortili scolastici, parchi, aree di gioco",
+      "text": "Negli spazi pubblici attrezzati, come i cortili scolastici, i parchi e le aree di gioco, devi tenere il tuo cane al guinzaglio. Al di fuori della tua proprietà privata non puoi lasciare correre il tuo cane senza sorveglianza. Un cane lasciato all'esterno porta un collare con un contrassegno di controllo valido. I collari con le punte sono vietati. Se il tuo cane fa i suoi bisogni al di fuori dei luoghi adatti, raccogli subito gli escrementi. Stato del regolamento: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri di Diesse, Lamboing e Prêles",
+      "text": "È vietato introdurre cani o altri animali nei cimiteri del Comune, a Diesse, a Lamboing e a Prêles.",
+      "quellen": [
+        "be_plateaudediesse_cimetieres"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "ogni anno in agosto, all'autorità di polizia comunale",
+      "text": "Il controllo dei cani è svolto dall'autorità di polizia comunale. Annunci il tuo cane ogni anno in agosto, secondo l'avviso pubblicato nella Feuille officielle d'avis (foglio ufficiale d'avvisi), e in caso di cambiamento di proprietario. Vanno annunciati i cani di età superiore a 3 mesi al 1° agosto. Stato del regolamento: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 5000",
+      "text": "Se violi il regolamento di polizia comunale, rischi una multa di CHF 5000 al massimo, a condizione che non si applichi nessuna disposizione penale federale o cantonale. In caso di infrazione lieve, un semplice avvertimento può sostituire la multa. Per un cane aggressivo, l'autorità di polizia comunale può ordinare un controllo veterinario, l'uso della museruola o altre misure, a tue spese. Stato del regolamento: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    }
+  ]
+}

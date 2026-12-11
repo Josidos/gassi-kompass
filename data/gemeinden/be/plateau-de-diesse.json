@@ -1,0 +1,54 @@
+{
+  "id": "plateau-de-diesse",
+  "kanton": "be",
+  "bfs": 726,
+  "uebersetzt_aus": "fr",
+  "original": "eb7b61f19853",
+  "name": "Plateau de Diesse",
+  "ort": "Plateau de Diesse",
+  "in_ort": "in Plateau de Diesse",
+  "einleitung": "Die örtlichen Regeln stehen im règlement de police communale (Gemeindepolizeireglement) vom 1. Oktober 2015, das die Assemblée communale (Gemeindeversammlung) am 15. September 2015 angenommen hat, im règlement sur les émoluments (Gebührenreglement, Stand 1. Januar 2021) und im règlement des cimetières (Friedhofsreglement, Stand 1. Januar 2026).",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 80 im Dorf, CHF 50 für Bauernhöfe und abgelegene Gebäude",
+      "text": "Die jährliche Hundetaxe beträgt CHF 80 pro Hund im Dorf und CHF 50 pro Hund für Bauernhöfe und abgelegene Gebäude, nach dem Gebührentarif, der seit dem 1. Januar 2018 gilt. Du bezahlst die Taxe, wenn du am 1. August in der Gemeinde wohnst und dein Hund älter als 6 Monate ist. Die Taxe wird am 1. August fällig und innert dreissig Tagen bei der Gemeindekasse bezahlt. Die Kontrollmarke gilt als Quittung. Aus sozialen Gründen, für Blindenhunde und für bestimmte Dienst- und Rettungshunde ist eine Ermässigung oder Befreiung möglich. Stand des Tarifs: 2021.",
+      "quellen": [
+        "be_plateaudediesse_emoluments",
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Schulhöfe, Parks, Spielplätze",
+      "text": "In den gestalteten öffentlichen Räumen wie Schulhöfen, Parks und Spielplätzen musst du deinen Hund an der Leine führen. Ausserhalb deines Privatgrundstücks darfst du deinen Hund nicht unbeaufsichtigt laufen lassen. Ein Hund, der draussen gelassen wird, trägt ein Halsband mit gültiger Kontrollmarke. Stachelhalsbänder sind verboten. Wenn dein Hund sein Geschäft ausserhalb der dafür geeigneten Stellen verrichtet, entfernst du den Kot sofort. Stand des Reglements: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe von Diesse, Lamboing und Prêles",
+      "text": "Hunde und andere Tiere dürfen nicht auf die Friedhöfe der Gemeinde in Diesse, Lamboing und Prêles mitgenommen werden.",
+      "quellen": [
+        "be_plateaudediesse_cimetieres"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "jedes Jahr im August, bei der Gemeindepolizeibehörde",
+      "text": "Die Hundekontrolle führt die Gemeindepolizeibehörde durch. Du meldest deinen Hund jedes Jahr im August gemäss der Mitteilung in der Feuille officielle d'avis (Amtsanzeiger) an, ausserdem bei einem Besitzerwechsel. Anzumelden sind Hunde, die am 1. August älter als 3 Monate sind. Stand des Reglements: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5000",
+      "text": "Wenn du gegen das Gemeindepolizeireglement verstösst, droht dir eine Busse von höchstens CHF 5000, sofern keine Strafbestimmung des Bundes oder des Kantons anwendbar ist. Bei einem leichten Verstoss kann eine blosse Verwarnung die Busse ersetzen. Bei einem aggressiven Hund kann die Gemeindepolizeibehörde auf deine Kosten eine tierärztliche Kontrolle, einen Maulkorb oder andere Massnahmen anordnen. Stand des Reglements: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    }
+  ]
+}
