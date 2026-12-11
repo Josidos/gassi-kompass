@@ -4,7 +4,6 @@ Hier steht, welche Kantone, Gemeinden und Dateien an Parallel-Läufe vergeben si
 
 Staffel «Vorrat» vom 11. Dezember 2026: Die Sitzung vergibt den Rest des Vorrats an Unteragenten auf Opus, höchstens zwei gleichzeitig, jede Gemeinde wird einzeln veröffentlicht (`BACKLOG.md`, «Kette»).
 
-- vorrat-4: La Neuveville (BE), Tramelan (BE), Bex (VD), Echallens (VD). Vergeben 03:55 Uhr, Schluss 07:00 Uhr.
 - vorrat-5: Muralto (TI), Paradiso (TI), Blenio (TI). Vergeben 03:55 Uhr, Schluss 07:00 Uhr.
 - vorrat-6: Thusis (GR), Klosters (GR), Ergänzungen Riehen (BS) und Zug (ZG). Vergeben 03:55 Uhr, Schluss 07:00 Uhr.
 - vorrat-7: Tavannes (BE), Sauge (BE), Péry-La Heutte (BE), Reconvilier (BE). Vergeben 03:55 Uhr, Schluss 07:00 Uhr.

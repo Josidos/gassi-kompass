@@ -20,7 +20,7 @@ Bleibt ein Kanton nach einem Lauf unvollständig (Entwurf unter `data/entwurf/`)
 
 ## Kette
 
-keine Kette.
+keine Kette
 
 Die Kette Vorrat endete am 11. Dezember 2026 nach Glied 10 (01:17 Uhr). Ein Glied kann nur die Sitzung auslösen. Der Unteragent, der das in der Nacht übernehmen sollte, blieb von 01:43 bis 03:40 Uhr an einer Rückfrage der Umgebung hängen, die nur Joss beantworten kann. Seit 03:55 Uhr verarbeitet die Sitzung den Rest des Vorrats als Parallel-Läufe nach `handbuch/kette-parallel.md`: Aufträge `vorrat-1` bis `vorrat-10` in `data/protokoll/auftraege.md`, höchstens zwei gleichzeitig, jeder in einer eigenen Arbeitskopie, nur aus den Texten des Abholdienstes, Schluss 07:00 Uhr. Grundlage: «volle Kontrolle» von Joss vom 11.12.2026, 01:11 Uhr (`handbuch/freigaben.md`). Die Sitzung nimmt jede Lieferung ab und sammelt sie ein. Was beim Lauf von 08:23 Uhr noch unter `data/protokoll/` liegt, sammelt er nach dem Handbuch ein.
 
