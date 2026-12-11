@@ -1,0 +1,46 @@
+{
+  "id": "derendingen",
+  "kanton": "so",
+  "bfs": 2517,
+  "uebersetzt_aus": "de",
+  "original": "5ae3dd308e00",
+  "name": "Derendingen",
+  "ort": "Derendingen",
+  "in_ort": "à Derendingen",
+  "einleitung": "Derendingen perçoit un émolument communal de détention de chiens et le prélève en avril par une facture. L'annonce passe par les Einwohnerdienste (services des habitants). La laisse obligatoire de la commune figure dans la Polizeiverordnung (ordonnance de police), que le Regierungsrat (gouvernement cantonal) a approuvée en 1982. État de la Polizeiverordnung : 1982.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien et par an",
+      "text": "L'émolument communal de détention de chiens est de CHF 120 par chien. S'y ajoute un émolument du canton. Sont assujettis tous les chiens qui ont au moins 3 mois au jour de référence du 1er avril. La commune envoie la facture en avril de l'année en cours, une visite à l'administration n'est pas nécessaire. Fin mars, elle informe par des annonces dans l'Anzeiger. Si vous ne payez pas malgré 2 rappels, la commune dépose une dénonciation auprès du Friedensrichter (juge de paix).",
+      "quellen": [
+        "so_derendingen_gebuehrentarif",
+        "so_derendingen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 14 jours auprès des Einwohnerdienste",
+      "text": "Vous annoncez un chien nouvellement acquis dans les 14 jours aux Einwohnerdienste. Apportez le passeport pour animaux de compagnie ou le carnet de vaccination, ainsi que des indications sur vous et sur le chien : nom, race, sexe, date de naissance, signes distinctifs et numéro de la puce électronique. Vous annoncez de même la remise ou la mort du chien. Si vous n'avez pas encore d'ID de personne pour AMICUS, mais que vous êtes enregistré auprès de la commune comme détentrice ou détenteur de chien, vous l'obtenez auprès de la commune.",
+      "quellen": [
+        "so_derendingen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "routes et places à fort trafic",
+      "text": "Sur les routes et places à fort trafic, vous tenez votre chien en laisse. Vous ne pouvez pas le laisser courir sans surveillance. Vous veillez à ce qu'il ne salisse pas les routes, trottoirs, chemins piétonniers, installations et terres cultivées et à ce qu'il ne dérange pas le voisinage par des aboiements persistants (Polizeiverordnung, § 13).",
+      "quellen": [
+        "so_derendingen_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende prononcée par le Friedensrichter",
+      "text": "Les infractions à la Polizeiverordnung, commises intentionnellement ou par négligence, sont punies d'une amende dans les limites de la compétence de jugement du Friedensrichter. Dans les cas bénins et pour les jeunes de moins de 18 ans, un avertissement peut remplacer la dénonciation (Polizeiverordnung, § 27).",
+      "quellen": [
+        "so_derendingen_polizeiverordnung"
+      ]
+    }
+  ]
+}

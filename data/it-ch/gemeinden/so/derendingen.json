@@ -1,0 +1,46 @@
+{
+  "id": "derendingen",
+  "kanton": "so",
+  "bfs": 2517,
+  "uebersetzt_aus": "de",
+  "original": "5ae3dd308e00",
+  "name": "Derendingen",
+  "ort": "Derendingen",
+  "in_ort": "a Derendingen",
+  "einleitung": "Derendingen riscuote una tassa comunale per la detenzione di cani e la incassa in aprile con una fattura. La notifica passa dagli Einwohnerdienste (servizi abitanti). L'obbligo di guinzaglio del Comune figura nella Polizeiverordnung (ordinanza di polizia), che il Regierungsrat (governo cantonale) ha approvato nel 1982. Stato della Polizeiverordnung: 1982.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane e anno",
+      "text": "La tassa comunale per la detenzione di cani è di CHF 120 per cane. A questa si aggiunge una tassa del Cantone. Sono soggetti a tassa tutti i cani che il giorno di riferimento, il 1° aprile, hanno almeno 3 mesi. Il Comune emette la fattura in aprile dell'anno in corso, non occorre recarsi all'amministrazione. Alla fine di marzo informa con inserzioni nell'Anzeiger. Se non paghi nonostante 2 solleciti, il Comune presenta denuncia al Friedensrichter (giudice di pace).",
+      "quellen": [
+        "so_derendingen_gebuehrentarif",
+        "so_derendingen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 14 giorni presso gli Einwohnerdienste",
+      "text": "Annunci un cane appena acquistato entro 14 giorni agli Einwohnerdienste. Porta il passaporto per animali da compagnia o il libretto delle vaccinazioni, inoltre indicazioni su di te e sul cane: nome, razza, sesso, data di nascita, segni particolari e numero del microchip. Annunci allo stesso modo la cessione o la morte del cane. Se non hai ancora un ID personale per AMICUS, ma sei registrato presso il Comune come detentore di cani, lo ottieni presso il Comune.",
+      "quellen": [
+        "so_derendingen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade e piazze molto trafficate",
+      "text": "Sulle strade e piazze molto trafficate tieni il cane al guinzaglio. Non puoi lasciarlo correre senza sorveglianza. Ti assicuri che non sporchi strade, marciapiedi, sentieri, impianti e terreni coltivati e che non disturbi il vicinato con abbaiare prolungato (Polizeiverordnung, § 13).",
+      "quellen": [
+        "so_derendingen_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multa pronunciata dal Friedensrichter",
+      "text": "Le infrazioni alla Polizeiverordnung, commesse intenzionalmente o per negligenza, sono punite con una multa nei limiti della competenza decisionale del Friedensrichter. Nei casi lievi e per i giovani sotto i 18 anni, un ammonimento può sostituire la denuncia (Polizeiverordnung, § 27).",
+      "quellen": [
+        "so_derendingen_polizeiverordnung"
+      ]
+    }
+  ]
+}
