@@ -770,3 +770,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
 
 - [x] Sauge (BE), französisch: Règlement de police communale 01_2018, Art. 84 Abs. 2 (Leine in öffentlichen Anlagen und Parks). Erledigt 2026-12-11 (Parallel-Lauf vorrat-7).
+
+## Archiviert am 2026-12-11
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Val Terbi (JU), französisch: Règlement sur la taxe et la garde des chiens (Leine auf der voie publique, Verbote auf Spielplätzen, Friedhöfen, Schulanlagen). Erledigt 2026-12-11 (Parallel-Lauf vorrat-8).
