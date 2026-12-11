@@ -1,0 +1,58 @@
+{
+  "id": "paradiso",
+  "kanton": "ti",
+  "bfs": 5210,
+  "name": "Paradiso",
+  "ort": "Paradiso",
+  "in_ort": "a Paradiso",
+  "geprueft": "2026-12-11",
+  "einleitung": "A Paradiso le regole locali per i cani sono fissate nell'Ordinanza municipale sulla custodia dei cani del 23 febbraio 2026 e nell'Ordinanza municipale sull'uso dell'area Dog Park Barzaghi.",
+  "freilaufzonen": [
+    {
+      "name": "Dog Park Barzaghi",
+      "marken": [
+        "recintata",
+        "solo per residenti"
+      ],
+      "text": "Area verde recintata al mappale 154 RFD Paradiso, segnalata con il cartello «Area Dog Park Barzaghi». Lì il tuo cane può stare senza guinzaglio, sotto la tua sorveglianza attiva. L'area è riservata a chi detiene o conduce un cane ed è domiciliato o residente nel Comune. Entri e esci con il cane al guinzaglio e chiudi subito il cancello. Se l'area è già occupata, chiedi il permesso a chi c'è. Se altri cani aspettano, puoi restare al massimo 30 minuti. I minori di 16 anni entrano solo accompagnati da un adulto e solo se nell'area c'è soltanto il proprio cane. Raccogli gli escrementi e richiudi le buche. Gli orari sono indicati sui cartelli all'esterno dell'area. Le infrazioni sono punite con una multa fino a CHF 10 000. Versione dell'ordinanza: 2017."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ti_paradiso_dogpark",
+    "ti_paradiso_cani"
+  ],
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Se sei domiciliato a Paradiso e hai un cane di età superiore ai 3 mesi, paghi una tassa annuale di CHF 100 per ogni cane registrato all'anagrafe canina. Di questo importo il Comune riversa CHF 40 al Cantone e CHF 25 al Fondo soccorso animali. La fattura va pagata entro 30 giorni, senza rate. Eventuali reclami li presenti al Municipio entro 15 giorni dalla notificazione della fattura.",
+      "quellen": [
+        "ti_paradiso_cani"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nei luoghi frequentati",
+      "text": "È vietato lasciar vagare i cani incustoditi sulle pubbliche vie, piazze, areali scolastici, campi sportivi, parchi, giardini e aiuole pubblici. In particolare nei luoghi frequentati dal pubblico o da altri animali il tuo cane va tenuto costantemente al guinzaglio e, se le circostanze lo richiedono, con la museruola. Il Municipio può vietare l'accesso ai cani, anche al guinzaglio, in determinate zone, strade, parchi, giardini o aiuole con una segnaletica.",
+      "quellen": [
+        "ti_paradiso_cani"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero comunale",
+      "text": "L'accesso al cimitero comunale di Paradiso è vietato agli animali. Versione del regolamento: 2007.",
+      "quellen": [
+        "ti_paradiso_cimitero"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "alla Polizia Ceresio Sud",
+      "text": "Se hai un cane e sei domiciliato a Paradiso, ti registri presso la Polizia Ceresio Sud. Per il primo cane la polizia crea il tuo numero ID personale nella banca dati Amicus, che poi presenti al veterinario per registrare il cane. Se trasferisci il domicilio a Paradiso da un altro Comune o Cantone, ti annunci alla Polizia Ceresio Sud. Se cedi il cane, tu e il nuovo proprietario vi annunciate alla polizia. Se importi un cane dall'estero, lo annunci alla polizia entro 10 giorni dall'importazione.",
+      "quellen": [
+        "ti_paradiso_polizia"
+      ]
+    }
+  ]
+}
