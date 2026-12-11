@@ -1,0 +1,43 @@
+{
+  "id": "gerlafingen",
+  "kanton": "so",
+  "bfs": 2519,
+  "name": "Gerlafingen",
+  "ort": "Gerlafingen",
+  "in_ort": "in Gerlafingen",
+  "geprueft": "2026-12-11",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 140 pro Hund und Jahr",
+      "text": "Die Hundeabgabe beträgt in Gerlafingen CHF 140 pro Hund und Jahr. Du zahlst sie für jeden Hund, der am 1. April des Jahres älter als 3 Monate ist. Eine Hundemarke gibt die Gemeinde seit 2017 nicht mehr ab.",
+      "quellen": [
+        "so_gerlafingen_hunde"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen, Plätze und Wald",
+      "text": "Hunde dürfen in Gerlafingen nicht unbeaufsichtigt laufen. Auf verkehrsreichen Strassen, auf Plätzen und im Wald führst du deinen Hund an der Leine. Das Polizeireglement ergänzt dazu in Klammern «resp. auf öffentlichem Grund». Den Kot deines Hundes sammelst du ein und entsorgst ihn, auf öffentlichem Grund wie auf privatem Grund von anderen (§ 26.2 des Polizeireglements, in Kraft seit 1. Januar 2008).",
+      "quellen": [
+        "so_gerlafingen_polizei"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerdienste Gerlafingen",
+      "text": "Hältst du einen Hund, der älter als 3 Monate ist, meldest du ihn der Einwohnergemeinde, ebenso die Weitergabe oder den Tod des Hundes. Für das Register der Gemeinde gibst du an: Name, Vorname und Wohnadresse, den Nachweis der Registrierung in AMICUS, die genaue Rasse (bei Mischlingen die Rassen der Elterntiere), bei bewilligungspflichtigen Rassen die Bewilligungsnummer des Kantons und ob du züchten willst. Zuständig sind die Einwohnerdienste, Telefon 032 674 44 55.",
+      "quellen": [
+        "so_gerlafingen_hunde"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Busse durch den Friedensrichter",
+      "text": "Verstösse gegen das Polizeireglement werden im Rahmen der Zuständigkeit des Friedensrichters gebüsst. In besonders leichten Fällen kann statt einer Busse eine Verwarnung ausgesprochen werden. Das Ordnungsbussenverfahren bleibt vorbehalten (§§ 31, 32 und 38 des Polizeireglements).",
+      "quellen": [
+        "so_gerlafingen_polizei"
+      ]
+    }
+  ]
+}
