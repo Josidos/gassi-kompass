@@ -1,0 +1,47 @@
+{
+  "id": "la-neuveville",
+  "kanton": "be",
+  "bfs": 723,
+  "name": "La Neuveville",
+  "ort": "La Neuveville",
+  "in_ort": "à La Neuveville",
+  "geprueft": "2026-12-11",
+  "hinweis_heute": "À La Neuveville, votre chien doit être tenu en laisse toute l'année en ville et sur le domaine bâti.",
+  "einleitung": "Les règles locales figurent dans le règlement de police administrative (état: 2012) et dans le règlement sur les émoluments, en vigueur depuis le 1er janvier 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "Selon la commune, la taxe canine annuelle se monte à CHF 100. Elle est à payer au mois de mai. Vous êtes soumis à la taxe si vous êtes domicilié dans la commune au 1er août. Le Conseil municipal fixe le montant dans une ordonnance, entre CHF 100 et CHF 200 par an et par chien. Le montant est le même pour tous les chiens.",
+      "quellen": [
+        "be_laneuveville_plaques",
+        "be_laneuveville_emoluments"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en ville et sur le domaine bâti",
+      "text": "En ville et sur le domaine bâti, vous tenez votre chien en laisse et vous ramassez ses déjections. À l'extérieur du domaine bâti, votre chien doit rester constamment à votre vue et sous votre contrôle. Dans les établissements de restauration où les chiens sont tolérés, vous le tenez strictement en laisse. Pour un chien agressif ou dangereux, l'autorité communale peut ordonner le port d'une muselière ou d'autres mesures. Pour un chien de garde, une attestation de dressage est nécessaire. État du règlement: 2012.",
+      "quellen": [
+        "be_laneuveville_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la police, dès 3 mois",
+      "text": "Vous annoncez votre chien à la police dès qu'il est âgé de 3 mois. Le service compétent de la commune est le Contrôle des habitants, impôts, police administrative. Si votre chien s'échappe, vous le signalez immédiatement à la police. La police ne peut pas recueillir de chiens errants.",
+      "quellen": [
+        "be_laneuveville_plaques",
+        "be_laneuveville_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5000",
+      "text": "Si vous enfreignez le règlement de police administrative, par exemple les règles sur la laisse, vous êtes passible d'une amende de CHF 5000 au plus. Les sanctions prévues par le droit cantonal et fédéral sont réservées. En cas d'infraction mineure, un avertissement peut remplacer l'amende. État du règlement: 2012.",
+      "quellen": [
+        "be_laneuveville_police"
+      ]
+    }
+  ]
+}
