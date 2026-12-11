@@ -3,7 +3,7 @@
   "kanton": "vd",
   "bfs": 5721,
   "uebersetzt_aus": "fr",
-  "original": "e56372cd9d97",
+  "original": "b1640a9542fa",
   "name": "Gland",
   "ort": "Gland",
   "in_ort": "in Gland",
@@ -11,10 +11,11 @@
   "karten": [
     {
       "titel": "Hundesteuer",
-      "wert": "CHF 100 pro Hund im Jahr 2026, Gemeindesteuer",
-      "text": "Die Gemeinde erhebt 2026 eine Gemeindesteuer von CHF 100 pro Hund. Der Betrag steht im arrêté d'imposition (Steuerbeschluss) für 2026, den der Conseil communal (Gemeindeparlament) am 2. Oktober 2025 angenommen hat. Dieser Beschluss gilt für ein Jahr, ab dem 1. Januar 2026.",
+      "wert": "CHF 100 pro Hund in den Jahren 2026 und 2027, Gemeindesteuer",
+      "text": "Die Gemeinde erhebt 2026 eine Gemeindesteuer von CHF 100 pro Hund. Der Betrag steht im arrêté d'imposition (Steuerbeschluss) für 2026, den der Conseil communal (Gemeindeparlament) am 2. Oktober 2025 angenommen hat. Dieser Beschluss gilt für ein Jahr, ab dem 1. Januar 2026. Auch für 2027 legt der arrêté d'imposition, den der Conseil communal am 1. Oktober 2026 angenommen hat, die Hundesteuer auf CHF 100 pro Hund fest, für ein Jahr ab dem 1. Januar 2027.",
       "quellen": [
-        "vd_gland_impot"
+        "vd_gland_impot",
+        "vd_gland_impot2027"
       ]
     },
     {

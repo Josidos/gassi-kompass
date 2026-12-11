@@ -3,7 +3,7 @@
   "kanton": "vd",
   "bfs": 5721,
   "uebersetzt_aus": "fr",
-  "original": "e56372cd9d97",
+  "original": "b1640a9542fa",
   "name": "Gland",
   "ort": "Gland",
   "in_ort": "a Gland",
@@ -11,10 +11,11 @@
   "karten": [
     {
       "titel": "Imposta sui cani",
-      "wert": "CHF 100 per cane nel 2026, imposta comunale",
-      "text": "Nel 2026 il Comune preleva un'imposta comunale di CHF 100 per cane. L'importo figura nell'arrêté d'imposition (decreto d'imposizione) per il 2026, adottato dal Conseil communal (consiglio comunale) il 2 ottobre 2025. Questo decreto vale per un anno, dal 1° gennaio 2026.",
+      "wert": "CHF 100 per cane nel 2026 e nel 2027, imposta comunale",
+      "text": "Nel 2026 il Comune preleva un'imposta comunale di CHF 100 per cane. L'importo figura nell'arrêté d'imposition (decreto d'imposizione) per il 2026, adottato dal Conseil communal (consiglio comunale) il 2 ottobre 2025. Questo decreto vale per un anno, dal 1° gennaio 2026. Anche per il 2027 l'arrêté d'imposition adottato dal Conseil communal il 1° ottobre 2026 fissa l'imposta sui cani a CHF 100 per cane, per un anno dal 1° gennaio 2027.",
       "quellen": [
-        "vd_gland_impot"
+        "vd_gland_impot",
+        "vd_gland_impot2027"
       ]
     },
     {

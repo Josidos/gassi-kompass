@@ -3,7 +3,7 @@
   "kanton": "vd",
   "bfs": 5589,
   "uebersetzt_aus": "fr",
-  "original": "443504c930bb",
+  "original": "0c9dcdd5a2a1",
   "name": "Prilly",
   "ort": "Prilly",
   "in_ort": "in Prilly",
@@ -27,6 +27,14 @@
       "quellen": [
         "vd_prilly_chiens",
         "vd_ecublens_intercommunal"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "online, Formular «Inscription d'un chien»",
+      "text": "Laut Gemeinde kannst du deinen Hund online mit dem Formular «Inscription d'un chien» auf der Website der Ville de Prilly anmelden. Den Tod oder Wegzug eines Hundes meldest du mit dem Formular «Déclarer un décès/départ d'un chien».",
+      "quellen": [
+        "vd_prilly_inscription"
       ]
     },
     {
