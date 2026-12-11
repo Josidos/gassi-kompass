@@ -2,6 +2,15 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-11, Parallel-Lauf vorrat-6: Thusis neu, Klosters zu dünn, Riehen, Zug ergänzt
+
+- Parallel-Lauf der Staffel «Vorrat» (Unteragent auf Opus, nur aus den Texten des Abholdienstes), eingesammelt von der Sitzung.
+- Neu: Thusis (GR), `data/gemeinden/gr/thusis.json`. Hundesteuer CHF 100 und CHF 180 (Webseite Finanzen), Leine und Verbot aus Art. 22 Polizeigesetz (in Kraft 1. Januar 2024), Anmeldung innert 30 Tagen, Ordnungsbussen CHF 50 und CHF 100 (Liste vom 17. August 2026). Abholdienst, Abruf vom 11. Dezember 2026. Neue Quellen: `gr_thusis_polg`, `gr_thusis_hundesteuer`, `gr_thusis_obl`.
+- Zu dünn: Klosters (GR). Das Gemeindesteuergesetz (Stand 1. Januar 2021) belegt nur die Hundesteuer (CHF 100, weiterer Hund CHF 150, Vorstand kann der Teuerung anpassen) und die Meldung innert 30 Tagen, die Seite der Einwohnerdienste nur die Zuständigkeit. Keine Regeln zu Leine, Verboten oder Bussen. Keine Datei.
+- Ergänzt: Riehen (BS), `data/gemeinden/bs/riehen.json`. Neue Karte Hundetaxe: CHF 150 pro Jahr, weiterer Hund doppelt, 70 Prozent Reduktion bei EL oder Sozialhilfe (Merkblatt Hundesteuer 2026/27, Quelle `bs_steuer`). Karte Wegegebot: Satz aus § 1 Reglement Wildtierschutz Riehen vom 27. Februar 2024 (befestigte Wege nicht verlassen, Hund abseits nicht laufen lassen), neue Quelle `bs_riehen_wildtierschutz`. Der Plan im Anhang ist nur ein Bild ohne lesbare Gebietsnamen, «tagsüber» und Bussen bleiben offen. `geprueft` nicht geändert, Übersetzungen fr und it nachführen.
+- Ergänzt: Zug (ZG), `data/gemeinden/zg/zug.json`. Neue Karten Hundetaxe (seit 1. Januar 2020 keine Hundesteuer) und Anmeldung (Erstregistrierung am Empfang Stadthaus, Gubelstrasse 22, oder per E-Mail), neue Quelle `zg_zug_hunde`. `geprueft` nicht geändert, Übersetzungen fr und it nachführen.
+- Abnahme durch die Sitzung: 33 Zitate wörtlich im abgeholten Text gefunden (Programm), die neue Seite Thusis und die Änderungen an Riehen und Zug gelesen, keine Änderung nötig. Klosters bleibt ohne Seite (nur Steuerbetrag und Meldefrist belegt).
+
 ## 2026-12-11, Parallel-Lauf vorrat-5: Muralto, Paradiso, Blenio neu
 
 - Parallel-Lauf der Staffel «Vorrat» (Unteragent auf Opus, nur aus den Texten des Abholdienstes), eingesammelt von der Sitzung.
@@ -69,15 +78,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Übersetzungen: 8 Dateien vom `uebersetzer`, abgenommen, nichts geändert.
 - Abholliste: neun Einträge gestrichen (Interlaken, Arlesheim, Solothurn), 16 Einträge.
 - Kein nächstes Glied ausgelöst: Nach dem Handbuch löst die Sitzung jedes Glied aus.
-
-## 2026-12-11, Kette Vorrat, Glied 8: La Grande Béroche, Landquart, Minusio und Vevey ergänzt
-
-Alle vier Texte vom Abholdienst (abgerufen am 8. Dezember 2026, höchstens 8 Tage alt). Keine neue Seite, 198 Gemeinden.
-
-- La Grande Béroche (NE), Karte «Impôt sur les chiens» neu: CHF 90 pro Hund und Jahr, Ziff. 4.7 des Arrêté d'exécution concernant la perception de divers taxes et émoluments communaux vom 1. Februar 2023 (in Kraft seit 1. Februar 2023). Scan: Betrag, Ziffer und Daten am Seitenbild geprüft. Lücke abgehakt.
-- Landquart (GR): Polizeigesetz vom 25. November 2012 (in Kraft 1. Januar 2013) und Friedhofordnung (in Kraft 19. Mai 2014) im Wortlaut gelesen. Neu: Karten Leine (Spiel-, Schulhaus- und Sportplätze an der Leine, auf Strassen und in Anlagen sowie vom 15. März bis 1. Dezember in Wiesen und Ackerland nicht frei laufen lassen), Kein Zutritt (öffentliche Lokale wie Schulen, Kirchen, Friedhöfe, Amtslokale, Konzertsäle, Kinos), Bussen (bis CHF 5000), Hinweis im Wald-Kasten. Anmeldung: jährlich bis 31. März, Besitzerwechsel innert 14 Tagen, ab drei Monaten (neu). Hundetaxe: Fälligkeit 30. Juni ergänzt, «höchstens CHF 600 (fünf Hunde)» jetzt mit Art. 47 belegt. Einleitung alt: «Orte mit Leinenpflicht oder Hundeverbot nennen die Seiten der Gemeinde nicht.», neu: Polizeigesetz als Grundlage. Steuergesetz und Reglement Flur- und Waldwege nennen keine Hunde.
-- Minusio (TI), Karte «Imposta sui cani» neu: CHF 90 pro Hund und Jahr, Ordinanza municipale concernente la tassa sui cani vom 19. Januar 2026, in Kraft seit 1. Januar 2026. Der Server liefert sie unter einer Adresse, deren Name eine andere Verordnung nennt; der Inhalt ist die Hundetaxe. Die Ordinanza sulla custodia dei cani (2017) gab 404, neue Lücke.
-- Vevey (VD), Karte «Impôt sur les chiens» neu: CHF 150 pro Hund, CHF 30 bei Tod, Verkauf oder Erwerb im zweiten Halbjahr, Befreiungen. Arrêté d'imposition 2026 (Préavis 29/2025), vom Conseil communal am 2. Oktober 2025 angenommen.
-- Übersetzungen: 8 Dateien vom Unteragenten `uebersetzer`, abgenommen, vier Stellen nachgebessert (Minusio: «notifica» ist die Zustellung der Taxe, nicht die Anmeldung; Vevey: Erwerb im zweiten Halbjahr).
-- Abholliste: fünf verwendete Einträge gestrichen. `geprueft` nicht gesetzt, weil nur ergänzt, nicht alle Quellen nachgeprüft.
 
