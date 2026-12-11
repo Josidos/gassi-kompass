@@ -764,3 +764,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 
 - [x] Tramelan (BE), französisch: zurückgestellt am 2026-11-29. Belegt ist nur, dass die Police administrative AMICUS nachführt (Rapport de gestion 2025, S. 27 und 28). Règlement de police und Règlement concernant les émoluments (Revision vom 25. Februar 2013, enthält laut Protokoll des Conseil général die taxe des chiens) nicht gefunden. Die HTML-Seiten von tramelan.ch (Droit communal, Inspectorat de police, Sécurité publique) liefern dem Abrufwerkzeug «client_error», die PDF unter `www.tramelan.ch/images/` gehen. Nächster Versuch: Seite «Droit communal» im Browser öffnen und die PDF-Adressen der beiden Reglemente übernehmen. Hinweis aus externer Recherche vom 3.12.2026, ungeprüft: Tramelan nennt nur den Rahmen CHF 50 bis 150, Reglement von 2011. Erledigt 2026-12-11 (Parallel-Lauf vorrat-4).
 - [x] La Neuveville (BE), französisch. Hinweis aus externer Recherche vom 3.12.2026, ungeprüft: Steuer CHF 100, Reglement von 2010. Erledigt 2026-12-11 (Parallel-Lauf vorrat-4).
+
+## Archiviert am 2026-12-11
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Sauge (BE), französisch: Règlement de police communale 01_2018, Art. 84 Abs. 2 (Leine in öffentlichen Anlagen und Parks). Erledigt 2026-12-11 (Parallel-Lauf vorrat-7).
