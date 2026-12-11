@@ -1,0 +1,53 @@
+{
+  "id": "plateau-de-diesse",
+  "kanton": "be",
+  "bfs": 726,
+  "name": "Plateau de Diesse",
+  "ort": "Plateau de Diesse",
+  "in_ort": "au Plateau de Diesse",
+  "geprueft": "2026-12-11",
+  "einleitung": "Les règles locales figurent dans le règlement de police communale du 1er octobre 2015, accepté par l'Assemblée communale le 15 septembre 2015, dans le règlement sur les émoluments (état au 1er janvier 2021) et dans le règlement des cimetières (état au 1er janvier 2026).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80 au village, CHF 50 pour les fermes et bâtiments isolés",
+      "text": "La taxe annuelle des chiens se monte à CHF 80 par chien au village et à CHF 50 par chien pour les fermes et les bâtiments isolés, selon le tarif des émoluments en vigueur depuis le 1er janvier 2018. Vous êtes soumis à la taxe si vous êtes domicilié dans la commune au 1er août et si votre chien est âgé de plus de 6 mois. La taxe arrive à échéance le 1er août et se paie dans les trente jours à la caisse communale. Le timbre de contrôle fait office de quittance. Une réduction ou une exonération est possible pour des raisons sociales, pour les chiens d'aveugles et pour certains chiens de service et de sauvetage. État du tarif: 2021.",
+      "quellen": [
+        "be_plateaudediesse_emoluments",
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "cours d'école, parcs, aires de jeu",
+      "text": "Dans les espaces publics aménagés, comme les cours d'école, les parcs et les aires de jeu, votre chien doit être tenu en laisse. En dehors de votre propriété privée, il est interdit de laisser votre chien courir sans surveillance. Un chien laissé à l'extérieur porte un collier avec un timbre de contrôle valide. Les colliers à pointes sont interdits. Si votre chien fait ses besoins en dehors des endroits appropriés, vous enlevez immédiatement les excréments. État du règlement: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières de Diesse, Lamboing et Prêles",
+      "text": "Il est interdit d'introduire des chiens ou tout autre animal dans les cimetières de la commune, à Diesse, à Lamboing et à Prêles.",
+      "quellen": [
+        "be_plateaudediesse_cimetieres"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "chaque année en août, à l'autorité de police communale",
+      "text": "Le contrôle des chiens est effectué par l'autorité de police communale. Vous annoncez votre chien tous les ans au mois d'août, selon l'avis de la Feuille officielle d'avis, ainsi qu'en cas de changement de propriétaire. Doivent être annoncés les chiens âgés de plus de 3 mois au 1er août. État du règlement: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5000",
+      "text": "Si vous enfreignez le règlement de police communale, vous êtes passible d'une amende de CHF 5000 au plus, pour autant qu'aucune disposition pénale fédérale ou cantonale ne soit applicable. En cas d'infraction mineure, un simple avertissement peut remplacer l'amende. Pour un chien agressif, l'autorité de police communale peut ordonner un contrôle vétérinaire, le port d'une muselière ou d'autres mesures, à vos frais. État du règlement: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    }
+  ]
+}
