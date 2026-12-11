@@ -2,6 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-11, Parallel-Lauf vorrat-5: Muralto, Paradiso, Blenio neu
+
+- Parallel-Lauf der Staffel «Vorrat» (Unteragent auf Opus, nur aus den Texten des Abholdienstes), eingesammelt von der Sitzung.
+- Neu: Muralto (TI), italienische Originalfassung `data/it-ch/gemeinden/ti/muralto.json`. Imposta sui cani CHF 75 (Ordinanza municipale sulla custodia dei cani, Ris. mun. no. 42 del 21.01.2026, in vigore dal 1° gennaio 2026), multe da CHF 200 a CHF 20 000, divieto di animali nel cimitero (Regolamento del cimitero, approvato 2025). Beide Dokumente sind Scans, alle Zahlen und Daten am Seitenbild geprüft. Quellen `ti_muralto_cani`, `ti_muralto_cimitero` in `data/quellen/vorrat-5.json`. Übersicht verlinkt die Dokumente laut Abholdienst nicht, darum ohne `uebersicht`.
+- Neu: Paradiso (TI), italienische Originalfassung `data/it-ch/gemeinden/ti/paradiso.json`. Imposta sui cani CHF 100 (Ordinanza municipale sulla custodia dei cani del 23.02.2026, ersetzt die Ordinanza von 2012), Dog Park Barzaghi (Ordinanza 2015, aktualisiert 2017; die Ordinanza 2026 verweist in Art. 11 ausdrücklich darauf, darum als geltend übernommen), Tierverbot im Friedhof (Regolamento del cimitero 2007, Stand genannt), Notifica laut Seite der Polizia Ceresio Sud. Bussen nach Ordinanza 2026 nur über das kantonale RCani, darum keine Karte «Multe». Quellen `ti_paradiso_cani`, `ti_paradiso_dogpark`, `ti_paradiso_cimitero`, `ti_paradiso_polizia`.
+- Neu: Blenio (TI), italienische Originalfassung `data/it-ch/gemeinden/ti/blenio.json`. Imposta sui cani CHF 115 (davon CHF 50 an die Gemeinde), Leine in allen öffentlichen Bereichen der Gemeinde, höchstens 2 m (darum `hinweis_heute`), Bussen bis CHF 10 000, alles aus der Ordinanza municipale concernente la tenuta e la tassazione dei cani vom 17.04.2026 (Scan, am Seitenbild geprüft; ersetzt die Ordinanzen von 2007 und 2014). Hundeverbot im Bereich des öffentlichen Bads Centro POLI (Regolamento piscina, ohne Datum, nennt eine Risikoanalyse vom Februar 2025). Das Regolamento del Comune (ROC, ti_blenio_v2) wurde mit Auszug und Suche gelesen und wiederholt nur die Leinenpflicht, darum nicht als Quelle verwendet. Quellen `ti_blenio_cani`, `ti_blenio_piscina`.
+- Abnahme durch die Sitzung: 65 Zitate wörtlich im abgeholten Text gefunden (Programm), alle Karten gelesen, keine Änderung. Die Seiten Muralto und Paradiso gingen um 04:29 Uhr mit dem Bau für vorrat-4 online, zwei Minuten bevor die Sitzung sie gelesen hatte. Seither prüft ein Programm vor jedem Bau, dass jede neue oder geänderte Originalfassung abgenommen ist.
+
 ## 2026-12-11, Parallel-Lauf vorrat-4: La Neuveville, Tramelan, Bex neu, Echallens zu dünn
 
 - Parallel-Lauf der Staffel «Vorrat» (Unteragent auf Opus, nur aus den Texten des Abholdienstes), eingesammelt von der Sitzung.
@@ -72,17 +80,4 @@ Alle vier Texte vom Abholdienst (abgerufen am 8. Dezember 2026, höchstens 8 Tag
 - Vevey (VD), Karte «Impôt sur les chiens» neu: CHF 150 pro Hund, CHF 30 bei Tod, Verkauf oder Erwerb im zweiten Halbjahr, Befreiungen. Arrêté d'imposition 2026 (Préavis 29/2025), vom Conseil communal am 2. Oktober 2025 angenommen.
 - Übersetzungen: 8 Dateien vom Unteragenten `uebersetzer`, abgenommen, vier Stellen nachgebessert (Minusio: «notifica» ist die Zustellung der Taxe, nicht die Anmeldung; Vevey: Erwerb im zweiten Halbjahr).
 - Abholliste: fünf verwendete Einträge gestrichen. `geprueft` nicht gesetzt, weil nur ergänzt, nicht alle Quellen nachgeprüft.
-
-## 2026-12-11, Kette Vorrat, Glied 7: Amriswil, Hinwil, St. Moritz, Bremgarten
-
-- Glied 7 der Kette (Start 00:30 Uhr). Kein Nachprüfen, keine Link-Prüfung, keine andere Lücke, wie die Kette vorgibt.
-- Neu (4 Gemeinden):
-  - Amriswil (TG), `https://gassi-kompass.ch/tg/amriswil/`: Mitteilung der Stadt vom 26. März 2026 (CHF 80 für den ersten, CHF 130 für jeden weiteren Hund, Meldung ab fünf Monaten), Seite «Hundekontrollstelle», Betriebsreglement Sportanlagen Tellenfeld (in Kraft seit 1. Juli 2023, Art. 28: Leine auf der ganzen Anlage). Alles Abholdienst, Abruf 10. Dezember 2026.
-  - Hinwil (ZH), `https://gassi-kompass.ch/zh/hinwil/`: Seite «Hunde» (Abgabe CHF 180 inklusive CHF 30 des Kantons, Anmeldung innert 10 Tagen, Gebühr CHF 20), Gebührentarif ab 1. Januar 2027 (Ziff. 5.12, verspätete Anmeldung CHF 40), Polizeiverordnung, Teilrevision in Kraft seit 1. Juli 2026 (Art. 13 Hundekot). Abholdienst, Abruf 10. Dezember 2026.
-  - St. Moritz (GR), `https://gassi-kompass.ch/gr/st-moritz/`: Die Abholliste hatte die Ausgabe 04/2025 des Polizeigesetzes. Die Gesetzessammlung verlinkt die Fassung mit der Teilrevision vom 26. November 2025 (in Kraft seit 1. Februar 2026), heute mit WebFetch gelesen: Art. 14 unverändert (Leinenorte, Aufsicht, Kot, Meldung innert 14 Tagen bei der Gemeindepolizei). Steuergesetz Art. 10a (CHF 150, Stichtag 1. Juli) heute gelesen. Ordnungsbussen CHF 50 und CHF 100 aus der Verordnung (Abholdienst).
-  - Bremgarten (AG), `https://gassi-kompass.ch/ag/bremgarten/`: Polizeireglement, in Kraft seit 1. Mai 2008, Stand 10. März 2014 (Abholdienst): Leine auf verkehrsreichen Strassen, Plätzen, im Wald und am Waldrand das ganze Jahr (Hinweis oben), Bussen CHF 50 bis 100. Seite «Hundehaltung» (heute gelesen): Anmeldung innert 10 Tagen bei der Regionalpolizei, Hundetaxe fällig Anfang Mai, Betrag nicht genannt.
-- Zurückgestellt: Blonay - Saint-Légier (VD), nur Steuer (CHF 200, davon CHF 100 der Gemeinde laut Arrêté d'imposition, Scan am Text geprüft) und Annonce belegt.
-- Abholliste: 23 Einträge gestrichen (verwendete, Blonay, dazu ROBOTS Horgen, Weinfelden, Romanshorn, ABGEWIESEN `sg_rorschach_v1`, TOT `zg_zug_v1`), 30 Einträge. Die gesperrten stehen auf der Klickliste in `backlog/zulieferung.md`.
-- Übersetzungen: 8 Dateien vom `uebersetzer`, abgenommen, nichts geändert.
-- Kein nächstes Glied ausgelöst: Nach dem Handbuch löst die Sitzung jedes Glied aus.
 
