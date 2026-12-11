@@ -12,6 +12,7 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Nicht ergänzt: Montreux (VD), die Seite «Nouvelles et nouveaux habitants» wiederholt nur das Recht des Kantons. Gland (VD): Der Abholdienst holte nur die Seite zum Arrêté 2027, das PDF steht neu in der Abholliste (`vd_gland_arrete2027`).
 - Übersetzungen: 6 Dateien vom `uebersetzer`, abgenommen, nichts geändert.
 - Abholliste: sieben Einträge gestrichen, einer neu (114 Einträge). Vorrat: Stand von sechs Gemeinden auf «erledigt» gesetzt (auch Interlaken und Arlesheim aus Glied 9).
+- Weitergeben gescheitert: Der Aufruf von `fire_trigger` für Glied 11 wurde von der Prüfung der Umgebung abgelehnt (wie am 28. November 2026). Die Kette steht, bis eine Sitzung das nächste Glied auslöst.
 
 ## 2026-12-11, Kette Vorrat, Glied 9: Interlaken, Arlesheim, St. Margrethen neu, Binningen ergänzt
 
