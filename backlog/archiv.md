@@ -740,3 +740,14 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 
 - [x] Illnau-Effretikon (ZH), Paket S6 (erledigt 2026-12-11, Kette Vorrat, Glied 10: CHF 170, nach dem 30. Juni CHF 85, Kursermässigung CHF 50): Die Seite nennt CHF 150 mit Stand 2019. Laut Lieferung beantragte der Stadtrat im Sparpaket 2026, die Hundeabgabe per 1. Januar 2026 auf CHF 170 zu erhöhen (`ilef.ch/_doc/6305266`, auf der Abholliste, Rang 1). Beschluss und geltendes Gebührenreglement prüfen, Betrag anpassen.
 - [x] Zermatt (VS): erledigt 2026-12-11 (Kette Vorrat, Glied 10): Das von Joss gelieferte Polizeireglement (Urversammlung 8. Juni 2021, homologiert 26. Januar 2022) enthält keine Bestimmung zu Hunden, nur allgemeine Bussen von CHF 10 bis 5000. Seite unverändert. Früher: Polizeireglement 2022 nicht gelesen (Abholdienst: Antwort 429), steht auf der Klickliste in `backlog/zulieferung.md`. Der Plan «Leinenpflicht Zermatt Dorf» trägt kein Datum (2026-12-10, Kette Vorrat, Glied 2). Entscheid von Joss vom 11. Dezember 2026, 00:06 Uhr: «zermatt lassen». Die Angaben aus der Seite «Hundehaltung» (Quelle `vs_zermatt_hundehaltung`) bleiben. Die Regel gilt unverändert: Was der Abholdienst als «ABGEWIESEN» oder «ROBOTS» meldet, holt kein anderes Werkzeug.
+
+## Archiviert am 2026-12-11
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Giswil (OW): Nachtrag zum Reglement über das Halten von Hunden und die Hundesteuer vom 17. September 2018, in Kraft seit 1. Januar 2020, Art. 3, 4 und 18 (Leine auf öffentlichen Plätzen, Strassen, Trottoirs, Spazierwegen; Verbote) (giswil.ch). Erledigt 2026-12-11 (Parallel-Lauf vorrat-1).
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Dornach (SO): Hundesteuer CHF 165 ab 1. Januar 2026 inklusive CHF 35 Kanton. Ganzjährige Leine im Wald nur laut Lokalmedium: Polizeireglement Dornach lesen. Erledigt 2026-12-11 (Parallel-Lauf vorrat-2).
+- [x] Tafers (FR): Reglement über die Hundehaltung vom 10. Oktober 2022, in Kraft seit 1. Januar 2023: Leine ganzjährig auf Trottoirs, öffentlichen Plätzen, Spielplätzen, Schulhausarealen und Friedhöfen (Art. 7 Abs. 2), Gemeindesteuer CHF 30 (Art. 12), Bussen CHF 20 bis 1'000 (Art. 14). Plaffeien (FR): Gemeindesteuer CHF 40. Erledigt 2026-12-11 (Parallel-Lauf vorrat-1).

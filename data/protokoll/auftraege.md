@@ -4,8 +4,6 @@ Hier steht, welche Kantone, Gemeinden und Dateien an Parallel-Läufe vergeben si
 
 Staffel «Vorrat» vom 11. Dezember 2026: Die Sitzung vergibt den Rest des Vorrats an Unteragenten auf Opus, höchstens zwei gleichzeitig, jede Gemeinde wird einzeln veröffentlicht (`BACKLOG.md`, «Kette»).
 
-- vorrat-1: Tafers (FR), Thayngen (SH), Giswil (OW), Derendingen (SO). Vergeben 03:55 Uhr, Schluss 07:00 Uhr.
-- vorrat-2: Dornach (SO), Gerlafingen (SO), Leuk (VS), Menzingen (ZG). Vergeben 03:55 Uhr, Schluss 07:00 Uhr.
 - vorrat-3: Caslano (TI), Gordola (TI), Losone (TI). Vergeben 03:55 Uhr, Schluss 07:00 Uhr.
 - vorrat-4: La Neuveville (BE), Tramelan (BE), Bex (VD), Echallens (VD). Vergeben 03:55 Uhr, Schluss 07:00 Uhr.
 - vorrat-5: Muralto (TI), Paradiso (TI), Blenio (TI). Vergeben 03:55 Uhr, Schluss 07:00 Uhr.
