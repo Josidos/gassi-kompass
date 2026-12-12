@@ -110,27 +110,6 @@
     "titel": "Annonce et taxe des chiens",
     "art": "merkblatt"
   },
-  "vd_echallens_lettre2026": {
-    "url": "https://www.echallens.ch/images/Lettre_d_accompagnement_taxe_sur_chien_2026.pdf",
-    "fuer": "Echallens (VD)",
-    "sprache": "fr",
-    "titel": "Lettre d'accompagnement taxe sur chien 2026 (Betrag der Hundesteuer)",
-    "art": "merkblatt"
-  },
-  "vd_echallens_rgp": {
-    "url": "https://www.echallens.ch/ma-commune/politique/reglements-communaux.html",
-    "link": "police",
-    "fuer": "Echallens (VD)",
-    "sprache": "fr",
-    "titel": "Règlement général de Police samt Ajout art. 66 al. 5"
-  },
-  "vd_buchillon_zones": {
-    "url": "https://buchillon.ch/uploads/593d176f50c236d3270c395022d17508/documents/Zones_accessibles_pour_les_chiens_2024_zoom_1707739955.pdf",
-    "fuer": "Buchillon (VD)",
-    "sprache": "fr",
-    "titel": "Plan des zones accessibles aux chiens 2024 (Ergänzung)",
-    "art": "merkblatt"
-  },
   "gr_klosters_polizeigesetz": {
     "url": "https://www.gemeindeklosters.ch/reglemente",
     "link": "polizei",
@@ -151,5 +130,40 @@
     "fuer": "Péry-La Heutte (BE)",
     "sprache": "fr",
     "titel": "Ordonnance sur les émoluments (Betrag der Hundetaxe) und Übergangsregel der Fusion"
+  },
+  "vd_echallens_rgp": {
+    "url": "https://www.echallens.ch/images/Communiqu%C3%A9s_officiels/Images/R%C3%A8glement_police_14.01.2021-modifi%C3%A9_le_24.06.2021.pdf",
+    "uebersicht": "https://www.echallens.ch/ma-commune/politique/reglements-communaux.html",
+    "fuer": "Echallens (VD)",
+    "sprache": "fr",
+    "titel": "Règlement général de Police (RGP), 14.01.2021, modifié le 24.06.2021"
+  },
+  "vd_echallens_rgp_ajout": {
+    "url": "https://www.echallens.ch/images/Ajout_alin%C3%A9a_5_article_66_RGP.pdf",
+    "uebersicht": "https://www.echallens.ch/ma-commune/politique/reglements-communaux.html",
+    "fuer": "Echallens (VD)",
+    "sprache": "fr",
+    "titel": "Règlement général de Police (RGP), ajout de l'al. 5 à l'art. 66"
+  },
+  "be_reconvilier_police": {
+    "url": "https://www.reconvilier.ch/wp-content/uploads/2022/12/07.0003-Reglement-de-police-adminsitrative-2022-Vers-definitive-AM-22.06.27.pdf",
+    "uebersicht": "https://www.reconvilier.ch/reglements/",
+    "fuer": "Reconvilier (BE)",
+    "sprache": "fr",
+    "titel": "Règlement de police administrative 2022"
+  },
+  "be_perylaheutte_ordonnance": {
+    "url": "https://pery-laheutte.ch/wp-content/uploads/2018/04/ordonnance-emoluments.pdf",
+    "uebersicht": "https://pery-laheutte.ch/reglements/",
+    "fuer": "Péry-La Heutte (BE)",
+    "sprache": "fr",
+    "titel": "Ordonnance sur les émoluments (Betrag der Hundetaxe)"
+  },
+  "vs_saviese_biniis": {
+    "url": "https://www.saviese.ch/fr/place-biniis-4621.html",
+    "fuer": "Savièse (VS)",
+    "sprache": "fr",
+    "titel": "Place des Biniis (Ersatz für die tote Seite vs_saviese_binii)",
+    "art": "merkblatt"
   }
 }
