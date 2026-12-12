@@ -1,0 +1,848 @@
+{
+ "eintraege": {
+  "ag_moehlin_hundetaxe": {
+   "abdruck": "b9c43d789593",
+   "erstmals": "2026-12-12",
+   "fuer": "Möhlin (AG)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 84901,
+     "stand": "OK",
+     "summe": "cfbb49a13dceb85b9498",
+     "url": "https://www.moehlin.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=35",
+     "zeichen": 6505,
+     "ziel": "https://www.moehlin.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=35"
+    }
+   ],
+   "versuch": "2026-12-12"
+  },
+  "ag_moehlin_polizei": {
+   "abdruck": "5f8c59c7922c",
+   "erstmals": "2026-12-10",
+   "fuer": "Möhlin (AG)",
+   "geholt": "2026-12-10",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "erlass",
+     "erlass_stand": "Aktuelle Version in Kraft seit: 01.09.2026 (Beschlussdatum: 03.08.2026)",
+     "stand": "OK",
+     "summe": "bba60ff7726049f7be7d",
+     "titel": "Polizeireglement der Gemeinden im Einzugsgebiet der Regionalpolizei Unteres Fricktal",
+     "url": "https://rheinfelden.tlex.ch/app/de/texts_of_law/5.1-1",
+     "zeichen": 21002,
+     "ziel": "https://rheinfelden.tlex.ch/app/de/texts_of_law/5.1-1"
+    }
+   ],
+   "versuch": "2026-12-10"
+  },
+  "be_perylaheutte_ordonnance": {
+   "abdruck": "5915d7133e97",
+   "erstmals": "2026-12-12",
+   "fuer": "Péry-La Heutte (BE)",
+   "geholt": "2026-12-12",
+   "pdf": [
+    "be_perylaheutte_ordonnance.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 403802,
+     "erkannt": 1,
+     "scan": true,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "41c7d54aab7b765874ae",
+     "url": "https://pery-laheutte.ch/wp-content/uploads/2018/04/ordonnance-emoluments.pdf",
+     "zeichen": 643,
+     "ziel": "https://pery-laheutte.ch/wp-content/uploads/2018/04/ordonnance-emoluments.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "be_perylaheutte_tarif": {
+   "abdruck": "8d21051e15ad",
+   "erstmals": "2026-12-11",
+   "fuer": "Péry-La Heutte (BE)",
+   "geholt": "2026-12-11",
+   "hinweise": [
+    "9 Links passen auf das Muster, geholt sind die ersten 4."
+   ],
+   "pdf": [
+    "be_perylaheutte_tarif.pdf",
+    "be_perylaheutte_tarif_2.pdf",
+    "be_perylaheutte_tarif_3.pdf",
+    "be_perylaheutte_tarif_4.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 99184,
+     "stand": "OK",
+     "summe": "770f67ec8aec28c503ca",
+     "url": "https://pery-laheutte.ch/reglements/",
+     "zeichen": 2870,
+     "ziel": "https://pery-laheutte.ch/reglements/"
+    },
+    {
+     "art": "pdf",
+     "bytes": 138710,
+     "erkannt": 2,
+     "linktext": "Ordonnance du 21.03.2024 sur le cimetière (tarifs) entrée en vigueur 01.04.2024",
+     "scan": true,
+     "seiten": 2,
+     "stand": "OK",
+     "summe": "25b6ba05338fd7e4bceb",
+     "url": "https://pery-laheutte.ch/wp-content/uploads/2024/08/2024-08-19-11-27-50_v.bessire.pdf",
+     "zeichen": 1654,
+     "ziel": "https://pery-laheutte.ch/wp-content/uploads/2024/08/2024-08-19-11-27-50_v.bessire.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 1058251,
+     "erkannt": 6,
+     "linktext": "Tarif des émoluments pour le contrôle des installations de combustion",
+     "scan": true,
+     "seiten": 6,
+     "stand": "OK",
+     "summe": "0b2c48ab98cc2c9ad045",
+     "url": "https://pery-laheutte.ch/wp-content/uploads/2018/04/tarif-inst.-combustion.pdf",
+     "zeichen": 9790,
+     "ziel": "https://pery-laheutte.ch/wp-content/uploads/2018/04/tarif-inst.-combustion.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 1092881,
+     "erkannt": 5,
+     "linktext": "Règlement tarifaire relatif au règlement sur les déchets",
+     "scan": true,
+     "seiten": 5,
+     "stand": "OK",
+     "summe": "491f257894192a010c40",
+     "url": "https://pery-laheutte.ch/wp-content/uploads/2023/07/Reglement-tarifaire-relatif-au-reglement-sur-les-dechets.pdf",
+     "zeichen": 7133,
+     "ziel": "https://pery-laheutte.ch/wp-content/uploads/2023/07/Reglement-tarifaire-relatif-au-reglement-sur-les-dechets.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 1228275,
+     "erkannt": 3,
+     "linktext": "Ordonnance sur le tarif des déchets",
+     "scan": true,
+     "seiten": 3,
+     "stand": "OK",
+     "summe": "efc0789ebcd1fe3ec73c",
+     "url": "https://pery-laheutte.ch/wp-content/uploads/2023/07/Ordonnance-sur-le-tarif-des-dechets.pdf",
+     "zeichen": 3468,
+     "ziel": "https://pery-laheutte.ch/wp-content/uploads/2023/07/Ordonnance-sur-le-tarif-des-dechets.pdf"
+    }
+   ],
+   "versuch": "2026-12-11"
+  },
+  "be_reconvilier_police": {
+   "abdruck": "c90b9fcad34e",
+   "erstmals": "2026-12-12",
+   "fuer": "Reconvilier (BE)",
+   "geholt": "2026-12-12",
+   "pdf": [
+    "be_reconvilier_police.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 2266540,
+     "erkannt": 7,
+     "scan": true,
+     "seiten": 7,
+     "stand": "OK",
+     "summe": "e406ca33ba550dab5217",
+     "url": "https://www.reconvilier.ch/wp-content/uploads/2022/12/07.0003-Reglement-de-police-adminsitrative-2022-Vers-definitive-AM-22.06.27.pdf",
+     "zeichen": 11404,
+     "ziel": "https://www.reconvilier.ch/wp-content/uploads/2022/12/07.0003-Reglement-de-police-adminsitrative-2022-Vers-definitive-AM-22.06.27.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "be_reconvilier_tarif": {
+   "abdruck": "9009d0c2ee82",
+   "erstmals": "2026-12-11",
+   "fuer": "Reconvilier (BE)",
+   "geholt": "2026-12-11",
+   "hinweise": [
+    "12 Links passen auf das Muster, geholt sind die ersten 4."
+   ],
+   "pdf": [
+    "be_reconvilier_tarif.pdf",
+    "be_reconvilier_tarif_2.pdf",
+    "be_reconvilier_tarif_3.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 319356,
+     "stand": "OK",
+     "summe": "59e9f4a4ab68f0fd30fb",
+     "url": "https://www.reconvilier.ch/reglements/",
+     "zeichen": 7402,
+     "ziel": "https://www.reconvilier.ch/reglements/"
+    },
+    {
+     "art": "pdf",
+     "bytes": 4577646,
+     "erkannt": 14,
+     "linktext": "Règlement concernant les émoluments",
+     "scan": true,
+     "seiten": 14,
+     "stand": "OK",
+     "summe": "c09c380c05bf574589e1",
+     "url": "https://www.reconvilier.ch/wp-content/uploads/2024/06/08.0005-Reglement-concernant-les-emoluments-2024-24.01.01-VersDef-sig.pdf",
+     "zeichen": 19019,
+     "ziel": "https://www.reconvilier.ch/wp-content/uploads/2024/06/08.0005-Reglement-concernant-les-emoluments-2024-24.01.01-VersDef-sig.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 809072,
+     "erkannt": 3,
+     "linktext": "Ordonnance sur les tarifs des émoluments",
+     "scan": true,
+     "seiten": 3,
+     "stand": "OK",
+     "summe": "5629d8249ed361f66689",
+     "url": "https://www.reconvilier.ch/wp-content/uploads/2024/03/08.0005-Ordonnance-sur-les-emoluments-2024-24.01.01-VersDef-sig.pdf",
+     "zeichen": 2417,
+     "ziel": "https://www.reconvilier.ch/wp-content/uploads/2024/03/08.0005-Ordonnance-sur-les-emoluments-2024-24.01.01-VersDef-sig.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 559510,
+     "erkannt": 0,
+     "linktext": "Tarif de location des biens communaux à usage public",
+     "scan": false,
+     "seiten": 11,
+     "stand": "OK",
+     "summe": "7c0d0e92e78ae589258f",
+     "url": "https://www.reconvilier.ch/wp-content/uploads/2021/04/08.0009-tarif-de-location-des-biens-communaux-des-07.06.2018.pdf",
+     "zeichen": 25636,
+     "ziel": "https://www.reconvilier.ch/wp-content/uploads/2021/04/08.0009-tarif-de-location-des-biens-communaux-des-07.06.2018.pdf"
+    },
+    {
+     "art": "pdf",
+     "bytes": 963071,
+     "erkannt": 3,
+     "linktext": "Ordonnance fixant le tarif pour la prise en charge des enfants durant les vacances scolaires",
+     "scan": true,
+     "seiten": 3,
+     "stand": "OK",
+     "summe": "eed3e6438b67879ee9a8",
+     "url": "https://www.reconvilier.ch/wp-content/uploads/2024/09/05.0010.0001-Ordonnance-tarif-prise-en-charge-enfant-vacances-scolaires-EJC-10.08.30-Vers-01-10.pdf",
+     "zeichen": 2764,
+     "ziel": "https://www.reconvilier.ch/wp-content/uploads/2024/09/05.0010.0001-Ordonnance-tarif-prise-en-charge-enfant-vacances-scolaires-EJC-10.08.30-Vers-01-10.pdf"
+    }
+   ],
+   "versuch": "2026-12-11"
+  },
+  "gr_klosters_polizeigesetz": {
+   "abdruck": "7437819f6ef6",
+   "fuer": "Klosters (GR)",
+   "grund": "robots.txt nicht lesbar, darum heute kein Abruf",
+   "stand": "FEHLER",
+   "teile": [
+    {
+     "grund": "robots.txt nicht lesbar, darum heute kein Abruf",
+     "stand": "FEHLER",
+     "url": "https://www.gemeindeklosters.ch/reglemente"
+    }
+   ],
+   "versuch": "2026-12-12"
+  },
+  "gr_zizers_v1": {
+   "abdruck": "def4a6325a74",
+   "erstmals": "2026-12-12",
+   "fuer": "Zizers (GR)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 118967,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 15,
+     "stand": "OK",
+     "summe": "c64504714fd0b0e38ca6",
+     "url": "https://www.zizers.ch/wp-content/uploads/2026/07/Polizeigesetz-nach-Beschluss-14.06.2026.pdf",
+     "zeichen": 27239,
+     "ziel": "https://www.zizers.ch/wp-content/uploads/2026/07/Polizeigesetz-nach-Beschluss-14.06.2026.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "gr_zizers_v2": {
+   "abdruck": "e10d0d6b9c90",
+   "erstmals": "2026-12-12",
+   "fuer": "Zizers (GR)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 116611,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 8,
+     "stand": "OK",
+     "summe": "1213356eaa4076234d10",
+     "url": "https://www.zizers.ch/wp-content/uploads/2026/07/Ordnungsbussenverordnung-Zizers-2026.pdf",
+     "zeichen": 12899,
+     "ziel": "https://www.zizers.ch/wp-content/uploads/2026/07/Ordnungsbussenverordnung-Zizers-2026.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "ne_cornaux_v1": {
+   "abdruck": "f8ad63405e76",
+   "erstmals": "2026-12-12",
+   "fuer": "Cornaux (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 541371,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 47,
+     "stand": "OK",
+     "summe": "ca6d6563bb703fddb0eb",
+     "url": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/20210706_-_Reglement_de_police_.pdf",
+     "zeichen": 110080,
+     "ziel": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/20210706_-_Reglement_de_police_.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "ne_cornaux_v2": {
+   "abdruck": "f3beb6547c6d",
+   "erstmals": "2026-12-12",
+   "fuer": "Cornaux (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 457669,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 15,
+     "stand": "OK",
+     "summe": "c3b6e4bbcb1ea20028b8",
+     "url": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/Reglement_RTEAL.pdf",
+     "zeichen": 46694,
+     "ziel": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/Reglement_RTEAL.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "ne_cornaux_v3": {
+   "abdruck": "a4fa2c35e3bf",
+   "erstmals": "2026-12-12",
+   "fuer": "Cornaux (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 778895,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 18,
+     "stand": "OK",
+     "summe": "ceb2cde0b6d5e61b8f3b",
+     "url": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/Arrete_execution_ATEAL_-_01.07.2024.pdf",
+     "zeichen": 43425,
+     "ziel": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/Arrete_execution_ATEAL_-_01.07.2024.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "ne_cornaux_v4": {
+   "abdruck": "75c120b0d40c",
+   "erstmals": "2026-12-12",
+   "fuer": "Cornaux (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [
+    "ne_cornaux_v4.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 5906842,
+     "erkannt": 12,
+     "scan": true,
+     "seiten": 12,
+     "stand": "OK",
+     "summe": "ef35b475097cad0b11d9",
+     "url": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/Reglement_cimetiere__RCIM__15.03.2021.pdf",
+     "zeichen": 19910,
+     "ziel": "https://www.cornaux.ch/fileadmin/SICO/Cornaux/Documents/Reglements_et_arretes/Reglement_cimetiere__RCIM__15.03.2021.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "ne_cornaux_v5": {
+   "abdruck": "b78c13d5461c",
+   "erstmals": "2026-12-12",
+   "fuer": "Cornaux (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 77983,
+     "stand": "OK",
+     "summe": "ad11ac499a6af29413ca",
+     "url": "https://www.cornaux.ch/vie-quotidienne/animaux-et-nature/annonce-et-taxe-des-chiens",
+     "zeichen": 166,
+     "ziel": "https://www.cornaux.ch/vie-quotidienne/animaux-et-nature/annonce-et-taxe-des-chiens"
+    }
+   ],
+   "versuch": "2026-12-12"
+  },
+  "ne_cortaillod_v1": {
+   "abdruck": "2df4793267a8",
+   "erstmals": "2026-12-12",
+   "fuer": "Cortaillod (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 789908,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 37,
+     "stand": "OK",
+     "summe": "90d803ed54a076ffec8f",
+     "url": "https://www.cortaillod.ch/fileadmin/SICO/Cortaillod/Documents/Politique/Reglements_et_arretes/Regl_Police2017_20200624_jmp.pdf",
+     "zeichen": 81953,
+     "ziel": "https://www.cortaillod.ch/fileadmin/SICO/Cortaillod/Documents/Politique/Reglements_et_arretes/Regl_Police2017_20200624_jmp.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "ne_cortaillod_v2": {
+   "abdruck": "76a1f9c78dd4",
+   "erstmals": "2026-12-12",
+   "fuer": "Cortaillod (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 126744,
+     "stand": "OK",
+     "summe": "bb57bb74bd8d85adf193",
+     "url": "https://www.cortaillod.ch/vie-quotidienne/animaux-nature-et-foret/chiens",
+     "zeichen": 4424,
+     "ziel": "https://www.cortaillod.ch/vie-quotidienne/animaux-nature-et-foret/chiens"
+    }
+   ],
+   "versuch": "2026-12-12"
+  },
+  "ne_cortaillod_v3": {
+   "abdruck": "6387e88c2507",
+   "erstmals": "2026-12-12",
+   "fuer": "Cortaillod (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [
+    "ne_cortaillod_v3.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 385447,
+     "erkannt": 1,
+     "scan": true,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "9e42d108e688aad243ae",
+     "url": "https://www.cortaillod.ch/fileadmin/SICO/Cortaillod/Documents/Vie_quotidienne/Animaux_et_nature/Arrete_SentierDuLacChiensEnLaisse_20250702_eg.pdf",
+     "zeichen": 1638,
+     "ziel": "https://www.cortaillod.ch/fileadmin/SICO/Cortaillod/Documents/Vie_quotidienne/Animaux_et_nature/Arrete_SentierDuLacChiensEnLaisse_20250702_eg.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "ne_cressier_v1": {
+   "abdruck": "1466fefdb0d5",
+   "erstmals": "2026-12-12",
+   "fuer": "Cressier (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 44215,
+     "erkannt": 0,
+     "scan": false,
+     "seiten": 3,
+     "stand": "OK",
+     "summe": "f968ac6e585afb6f8e90",
+     "url": "https://www.cressier-ne.ch/fileadmin/SICO/Cressier/Documents/Politique/Reglements_et_arretes/Securite_publique/Police_des_chiens/ExtraitReglementPolChien2008.pdf",
+     "zeichen": 12378,
+     "ziel": "https://www.cressier-ne.ch/fileadmin/SICO/Cressier/Documents/Politique/Reglements_et_arretes/Securite_publique/Police_des_chiens/ExtraitReglementPolChien2008.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "ne_cressier_v2": {
+   "abdruck": "42f6eaa507f6",
+   "erstmals": "2026-12-12",
+   "fuer": "Cressier (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [
+    "ne_cressier_v2.pdf"
+   ],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "pdf",
+     "bytes": 38841,
+     "erkannt": 1,
+     "scan": true,
+     "seiten": 1,
+     "stand": "OK",
+     "summe": "fd10276122a1d0fe5287",
+     "url": "https://www.cressier-ne.ch/fileadmin/SICO/Cressier/Documents/vie_quotidienne/taxechiens2021.pdf",
+     "zeichen": 918,
+     "ziel": "https://www.cressier-ne.ch/fileadmin/SICO/Cressier/Documents/vie_quotidienne/taxechiens2021.pdf"
+    }
+   ],
+   "verlinkt": true,
+   "versuch": "2026-12-12"
+  },
+  "ne_cressier_v3": {
+   "abdruck": "5929bcc95b56",
+   "erstmals": "2026-12-12",
+   "fuer": "Cressier (NE)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 92675,
+     "stand": "OK",
+     "summe": "a8a7df4955a16d33b0d7",
+     "url": "https://www.cressier-ne.ch/vie-quotidienne/animaux-et-nature/annonce-et-taxe-des-chiens",
+     "zeichen": 3440,
+     "ziel": "https://www.cressier-ne.ch/vie-quotidienne/animaux-et-nature/annonce-et-taxe-des-chiens"
+    }
+   ],
+   "versuch": "2026-12-12"
+  },
+  "sg_rorschach_v2": {
+   "abdruck": "00a9c02ec032",
+   "fuer": "Rorschach (SG)",
+   "grund": "robots.txt nicht lesbar, darum heute kein Abruf",
+   "stand": "FEHLER",
+   "teile": [
+    {
+     "grund": "robots.txt nicht lesbar, darum heute kein Abruf",
+     "stand": "FEHLER",
+     "url": "https://stadtinfo.rorschach.ch/stadtrat/aufhebung-hundereglement-und-anpassung-hundesteuer/"
+    }
+   ],
+   "versuch": "2026-12-12"
+  },
+  "vd_echallens_rgp": {
+   "abdruck": "b66606e92479",
+   "fuer": "Echallens (VD)",
+   "grund": "robots.txt der Website verbietet den Abruf",
+   "stand": "ROBOTS",
+   "teile": [
+    {
+     "grund": "robots.txt der Website verbietet den Abruf",
+     "stand": "ROBOTS",
+     "url": "https://www.echallens.ch/images/Communiqu%C3%A9s_officiels/Images/R%C3%A8glement_police_14.01.2021-modifi%C3%A9_le_24.06.2021.pdf"
+    }
+   ],
+   "versuch": "2026-12-12"
+  },
+  "vd_echallens_rgp_ajout": {
+   "abdruck": "2031939f5ed8",
+   "fuer": "Echallens (VD)",
+   "grund": "robots.txt der Website verbietet den Abruf",
+   "stand": "ROBOTS",
+   "teile": [
+    {
+     "grund": "robots.txt der Website verbietet den Abruf",
+     "stand": "ROBOTS",
+     "url": "https://www.echallens.ch/images/Ajout_alin%C3%A9a_5_article_66_RGP.pdf"
+    }
+   ],
+   "versuch": "2026-12-12"
+  },
+  "vs_saviese_biniis": {
+   "abdruck": "9651ed66d0a2",
+   "erstmals": "2026-12-12",
+   "fuer": "Savièse (VS)",
+   "geholt": "2026-12-12",
+   "pdf": [],
+   "stand": "OK",
+   "teile": [
+    {
+     "art": "seite",
+     "bytes": 35545,
+     "stand": "OK",
+     "summe": "4bf08e7cd8e602b79851",
+     "url": "https://www.saviese.ch/fr/place-biniis-4621.html",
+     "zeichen": 2680,
+     "ziel": "https://www.saviese.ch/fr/place-biniis-4621.html"
+    }
+   ],
+   "versuch": "2026-12-12"
+  }
+ },
+ "robots": {
+  "https://pery-laheutte.ch": {
+   "agenten": [
+    "*"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 0,
+   "stand": "gelesen"
+  },
+  "https://rheinfelden.tlex.ch": {
+   "agenten": [
+    "*"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 38,
+   "stand": "gelesen"
+  },
+  "https://stadtinfo.rorschach.ch": {
+   "stand": "robots.txt nicht lesbar (RemoteDisconnected: Remote end closed connection without response)"
+  },
+  "https://www.cornaux.ch": {
+   "agenten": [
+    "*",
+    "gptbot"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 4,
+   "stand": "gelesen"
+  },
+  "https://www.cortaillod.ch": {
+   "agenten": [
+    "*",
+    "gptbot"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 4,
+   "stand": "gelesen"
+  },
+  "https://www.cressier-ne.ch": {
+   "agenten": [
+    "*",
+    "gptbot"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 4,
+   "stand": "gelesen"
+  },
+  "https://www.echallens.ch": {
+   "agenten": [
+    "*",
+    "gptbot",
+    "oai-searchbot"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 16,
+   "stand": "gelesen"
+  },
+  "https://www.gemeindeklosters.ch": {
+   "stand": "robots.txt nicht lesbar (URLError: timed out)"
+  },
+  "https://www.moehlin.ch": {
+   "agenten": [
+    "*",
+    "ahrefsbot",
+    "aqua_products",
+    "asterias",
+    "b2w/0.1",
+    "backdoorbot/1.0",
+    "bingbot",
+    "blexbot",
+    "blowfish/1.0",
+    "bookmark search tool",
+    "botalot",
+    "builtbottough",
+    "bullseye/1.0",
+    "bunnyslippers",
+    "cheesebot",
+    "cherrypicker",
+    "cherrypickerelite/1.0",
+    "cherrypickerse/1.0",
+    "copyrightcheck",
+    "cosmos",
+    "crescent",
+    "crescent internet toolpak http ole control v.1.0",
+    "dittospyder",
+    "emailcollector",
+    "emailsiphon",
+    "emailwolf",
+    "erocrawler",
+    "extractorpro",
+    "fairad client",
+    "flaming attackbot",
+    "foobot",
+    "gaisbot",
+    "getright/4.2",
+    "grub",
+    "grub-client",
+    "harvest/1.5",
+    "hloader",
+    "httplib",
+    "humanlinks",
+    "ia_archiver",
+    "ia_archiver/1.6",
+    "infonavirobot",
+    "iron33/1.0.2",
+    "jennybot",
+    "kenjin spider",
+    "keyword density/0.9",
+    "larbin",
+    "lexibot",
+    "libweb/clshttp",
+    "linkextractorpro",
+    "linkscan/8.1a unix",
+    "linkwalker",
+    "lnspiderguy",
+    "looksmart",
+    "lwp-trivial",
+    "lwp-trivial/1.34",
+    "mata hari",
+    "mauibot",
+    "microsoft url control",
+    "microsoft url control - 5.01.4511",
+    "microsoft url control - 6.00.8169",
+    "miixpc",
+    "miixpc/4.2",
+    "mister pix",
+    "moget",
+    "moget/2.1",
+    "mozilla/4.0 (compatible; bullseye; windows 95)",
+    "msiecrawler",
+    "netants",
+    "netmechanic",
+    "nicerspro",
+    "offline explorer",
+    "openbot",
+    "openfind",
+    "openfind data gathere",
+    "oracle ultra search",
+    "perman",
+    "propowerbot/2.14",
+    "prowebwalker",
+    "psbot"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 2,
+   "stand": "gelesen"
+  },
+  "https://www.reconvilier.ch": {
+   "agenten": [
+    "*"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 0,
+   "stand": "gelesen"
+  },
+  "https://www.saviese.ch": {
+   "agenten": [
+    "*"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 4,
+   "stand": "gelesen"
+  },
+  "https://www.zizers.ch": {
+   "agenten": [
+    "*"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 13,
+   "stand": "gelesen"
+  },
+  "https://zizers.ch": {
+   "agenten": [
+    "*"
+   ],
+   "angewandt": [
+    "*"
+   ],
+   "regeln": 13,
+   "stand": "gelesen"
+  }
+ },
+ "stand": "2026-12-12",
+ "zahlen": {
+  "geblieben": 3,
+  "geholt": 17,
+  "liste": 24,
+  "nicht": 4,
+  "wartet": 0
+ }
+}
