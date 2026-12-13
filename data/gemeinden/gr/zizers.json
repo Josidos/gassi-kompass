@@ -1,0 +1,53 @@
+{
+  "id": "zizers",
+  "kanton": "gr",
+  "bfs": 3947,
+  "name": "Gemeinde Zizers",
+  "ort": "Zizers",
+  "in_ort": "in Zizers",
+  "geprueft": "2026-12-13",
+  "hinweis_heute": "In Zizers gehört dein Hund im ganzen Wohngebiet und in Wildruhezonen an die Leine.",
+  "einleitung": "Die Regeln für Hunde stehen in Art. 18 des Polizeigesetzes der Gemeinde Zizers, das seit dem 1. Januar 2009 gilt (zuletzt geändert per 1. Juli 2026). Die Beträge der Ordnungsbussen legt die Ordnungsbussenverordnung des Gemeindevorstands fest, zuletzt überarbeitet am 30. September 2024.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 150 bis 300 pro Hund und Jahr",
+      "text": "Für jeden Hund, der älter als 6 Monate ist und in Zizers gehalten wird, zahlst du eine Hundesteuer. Die Höhe legt der Gemeindevorstand jedes Jahr fest, im Rahmen von CHF 150 bis CHF 300 pro Hund und Jahr. Hältst du den Hund nicht das ganze Jahr in Zizers, zahlst du nur anteilig. Die Steuer ist per 31. Januar für das laufende Jahr fällig, die Gemeindeverwaltung stellt sie in Rechnung. Für Zuchtbetriebe legt der Gemeindevorstand jährliche Pauschalen fest. Befreit sind Blinden-, Katastrophen-, Lawinen-, Militär-, Polizei-, Sanitäts- und Schweisshunde, wenn du mit dem Leistungsheft der Schweizerischen Kynologischen Gesellschaft oder einer gleichwertigen Organisation jedes Jahr mindestens eine bestandene Prüfung nachweist.",
+      "quellen": [
+        "gr_zizers_polg"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "ganzes Wohngebiet und Wildruhezonen",
+      "text": "Im ganzen Wohngebiet führst du deinen Hund an der Leine, ausser auf deinem eigenen privaten Bereich. Auch in Wildruhezonen gilt die Leinenpflicht. Auf dem ganzen Gemeindegebiet ist es verboten, Hunde ohne Aufsicht frei laufen zu lassen. Auch ausserhalb dieser Gebiete stellst du sicher, dass dein Hund Menschen und Tiere weder gefährdet noch belästigt.",
+      "quellen": [
+        "gr_zizers_polg"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "auf dem ganzen Gemeindegebiet sofort beseitigen",
+      "text": "Hundekot beseitigst du auf dem ganzen Gemeindegebiet sofort, auf öffentlichem Grund und auf privatem Grund Dritter. Vermeidbaren Lärm, auch Hundegebell, verursachst du nicht.",
+      "quellen": [
+        "gr_zizers_polg"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde",
+      "text": "Jeder Hund, der in Zizers gehalten wird, muss der Gemeinde gemeldet werden.",
+      "quellen": [
+        "gr_zizers_polg"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 bis 150",
+      "text": "Die Ordnungsbussenverordnung der Gemeinde sieht vor: CHF 150, wenn du einen Hund ohne Aufsicht frei laufen lässt. CHF 100, wenn du die Leinenpflicht im Siedlungsgebiet oder in Wildruhezonen missachtest. CHF 100, wenn du Hundekot liegen lässt. CHF 150, wenn du die Melde- und Registrierungspflicht nicht erfüllst. CHF 150 für Störungen der öffentlichen Ruhe, auch durch Hundegebell.",
+      "quellen": [
+        "gr_zizers_bussen"
+      ]
+    }
+  ]
+}

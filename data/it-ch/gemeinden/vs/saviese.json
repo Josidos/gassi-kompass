@@ -3,11 +3,10 @@
   "kanton": "vs",
   "bfs": 6265,
   "uebersetzt_aus": "fr",
-  "original": "2e8030054e79",
+  "original": "4ec6855cef6e",
   "name": "Savièse",
   "ort": "Savièse",
   "in_ort": "a Savièse",
-  "hinweis_heute": "A Savièse, chi usa la place des Binii tiene il cane al guinzaglio in ogni momento.",
   "einleitung": "Il Règlement de police (regolamento di polizia) di Savièse, omologato dal Conseil d'Etat (Consiglio di Stato) il 16 aprile 2025, riprende le regole del Cantone sul guinzaglio. Il Règlement relatif au domaine public (regolamento sul demanio pubblico), omologato il 18 settembre 2024, vieta ai cani l'accesso a determinati luoghi pubblici.",
   "karten": [
     {
@@ -30,10 +29,9 @@
     },
     {
       "titel": "Guinzaglio",
-      "wert": "in ogni momento sulla place des Binii",
-      "text": "Sulla place des Binii, l'ex piazza d'armi dell'esercito svizzero, il Comune chiede a chi usa la zona di tenere il cane al guinzaglio in ogni momento. Altrove il Règlement de police riprende i luoghi in cui il Cantone impone il guinzaglio, salvo decisione contraria dell'autorità comunale.",
+      "wert": "come il Cantone, salvo decisione comunale",
+      "text": "Il Règlement de police riprende i luoghi in cui il Cantone impone il guinzaglio, salvo decisione contraria dell'autorità comunale.",
       "quellen": [
-        "vs_saviese_binii",
         "vs_saviese_police"
       ]
     },

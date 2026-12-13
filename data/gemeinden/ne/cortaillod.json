@@ -1,0 +1,68 @@
+{
+  "id": "cortaillod",
+  "kanton": "ne",
+  "bfs": 6408,
+  "uebersetzt_aus": "fr",
+  "original": "7318c88c7cbb",
+  "name": "Cortaillod",
+  "ort": "Cortaillod",
+  "in_ort": "in Cortaillod",
+  "hinweis_heute": "In Cortaillod müssen Hunde auf dem Sentier du Lac an der Leine geführt werden.",
+  "einleitung": "Die lokalen Regeln für Hunde stehen in Kapitel X des règlement de police (Polizeireglement) vom 25. April 2017 (Fassung vom Juni 2020) und in einem arrêté (Beschluss) des Conseil communal (Gemeinderat) über den Sentier du Lac, der seit dem 1. September 2025 gilt.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Die jährliche Taxe beträgt CHF 120 pro Hund. Dieser Betrag enthält den Anteil der Taxe für den Staat sowie die Kosten für die Registrierung. Die Taxe ist jährlich und unteilbar. Sie wird um die Hälfte ermässigt, wenn der Hund im ersten Halbjahr stirbt: Die Gemeinde erstattet die Hälfte der Taxe zurück, wenn der Tod bis zum 30. Juni eintritt. Für einen Hund, der aus einer anderen Neuenburger Gemeinde zuzieht und für den die Taxe schon bezahlt wurde, ist die Taxe nicht geschuldet. Hunde unter drei Monaten, Assistenzhunde, vom Bund unterstützte Herdenschutzhunde und weitere im Reglement aufgezählte Hunde sind befreit. Bezahlst du nicht fristgerecht, wirst du aufgefordert, es innert acht Tagen zu tun.",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeverwaltung, chemin des Draizes 2",
+      "text": "Wer in der Gemeinde wohnt und einen Hund erwirbt, meldet ihn unverzüglich bei der Gemeindeverwaltung (Administration communale), chemin des Draizes 2, an. Hattest du noch nie einen Hund, meldest du deinen Hund bei der Gemeinde an, mit seinem Impfausweis, falls er schon einen hat. Die Gemeinde eröffnet dir ein Konto in der Datenbank AMICUS, danach registriert eine Tierärztin oder ein Tierarzt deinen Hund dort. Hast du schon einen Hund oder ein AMICUS-Konto, lässt du den neuen Hund von einer Tierärztin oder einem Tierarzt registrieren und informierst die Gemeinde. Ein Besitzerwechsel wird der Gemeinde mit Name und Adresse des neuen Besitzers gemeldet. Ein Todesfall wird von der Tierärztin oder dem Tierarzt in AMICUS oder bei der Gemeinde mit einem Nachweis gemeldet. Nicht angemeldete Hunde werden dem Service de la consommation et des affaires vétérinaires (Dienststelle für Konsumentenschutz und Veterinärwesen) gemeldet.",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf dem Sentier du Lac, bei fehlender Kontrolle",
+      "text": "Auf dem Sentier du Lac, dem Fussweg am Ufer des Neuenburgersees auf dem Gebiet von Cortaillod, müssen Hunde an der Leine geführt werden, um die wild lebenden Tiere zu schützen. Die betroffene Strecke steht auf dem Plan, der Teil des Beschlusses vom 28. Juli 2025 ist. Anderswo musst du deinen Hund jederzeit mit Stimme oder Geste kontrollieren können. Sonst muss er an der Leine geführt werden. Es ist verboten, deinen Hund streunen, stöbern oder wilde Tiere verfolgen oder jagen zu lassen.",
+      "quellen": [
+        "ne_cortaillod_sentier",
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Strand, Sport- und Spielplätze, Baden im Hafen",
+      "text": "Der Zutritt zum Strand sowie zu Sport- und Spielplätzen ist Hunden verboten. Das Baden von Hunden ist im Hafen verboten.",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentlicher Grund, Wiesen, Weiden, Reben",
+      "text": "Du sorgst dafür, dass dein Hund den öffentlichen Grund, die Wiesen, die Weiden sowie Reb- und Landwirtschaftsland nicht verschmutzt. Andernfalls triffst du alle zweckmässigen Massnahmen, um die Stelle wieder zu reinigen. Wenn das Bellen deines Hundes die Nachbarn stört, ergreifst du die nötigen Massnahmen, damit es aufhört.",
+      "quellen": [
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 10 000",
+      "text": "Ein Verstoss gegen das Polizeireglement kann mit einer Busse von bis zu CHF 10 000 bestraft werden. Strengere Bestimmungen des kantonalen und des eidgenössischen Rechts bleiben vorbehalten. Ein Verstoss gegen den Beschluss über den Sentier du Lac wird nach der kantonalen Gesetzgebung bestraft.",
+      "quellen": [
+        "ne_cortaillod_police",
+        "ne_cortaillod_sentier"
+      ]
+    }
+  ]
+}

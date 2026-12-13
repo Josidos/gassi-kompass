@@ -3,11 +3,10 @@
   "kanton": "vs",
   "bfs": 6265,
   "uebersetzt_aus": "fr",
-  "original": "2e8030054e79",
+  "original": "4ec6855cef6e",
   "name": "Savièse",
   "ort": "Savièse",
   "in_ort": "in Savièse",
-  "hinweis_heute": "In Savièse gehört dein Hund auf der place des Binii jederzeit an die Leine.",
   "einleitung": "Das Règlement de police (Polizeireglement) von Savièse, vom Conseil d'Etat (Staatsrat) am 16. April 2025 homologiert, übernimmt die Regeln des Kantons zur Leine. Das Règlement relatif au domaine public (Reglement über den öffentlichen Grund), homologiert am 18. September 2024, verbietet Hunden den Zutritt zu bestimmten öffentlichen Orten.",
   "karten": [
     {
@@ -30,10 +29,9 @@
     },
     {
       "titel": "Leine",
-      "wert": "jederzeit auf der place des Binii",
-      "text": "Auf der place des Binii, dem ehemaligen Waffenplatz der Schweizer Armee, verlangt die Gemeinde von den Nutzenden des Gebiets, den Hund jederzeit an der Leine zu halten. Anderswo übernimmt das Règlement de police die Orte, an denen der Kanton die Leine vorschreibt, ausser die Gemeindebehörde entscheidet anders.",
+      "wert": "wie im Kanton, ausser die Gemeinde entscheidet anders",
+      "text": "Das Règlement de police übernimmt die Orte, an denen der Kanton die Leine vorschreibt, ausser die Gemeindebehörde entscheidet anders.",
       "quellen": [
-        "vs_saviese_binii",
         "vs_saviese_police"
       ]
     },

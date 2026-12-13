@@ -806,3 +806,13 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### BACKLOG.md, Tote Links
 
 - [x] `vd_montreux_demarches` (Montreux, Karte Annonce): TOT am 4.12.2026, die Suche findet nur dieselbe Adresse, WebFetch liefert das PDF noch aus. Am 5.12.2026 in die Abholliste eingetragen (`vd_montreux_demarches_pruefen`): Der Abholdienst bestätigt 404, Eintrag gestrichen. Zweiter Lauf ohne Ersatz (9.12.2026: Suche findet nur die tote Adresse, die Seiten «Population» und «Administration générale et population» liessen sich nicht abrufen). Die Karte «Annonce» stützt sich auch auf `vd_montreux_population`. Nächster Ansatz: Angaben, die nur der Katalog trägt, streichen, wenn sich die Seite des Office de la population lesen lässt. Ersetzt am 12.12.2026: Karte «Annonce» stützt sich jetzt auf das Formular für Hundehaltende (`vd_montreux_formulaire`, Int007.pdf) und die Seite des Office de la population. Gestrichen, weil nur der Katalog sie trug: Versand per Mail oder Post, Kopie von Impfausweis und Ausweis, Versand der Fiche AMICUS. (erledigt 2026-12-12)
+
+## Archiviert am 2026-12-13
+
+### BACKLOG.md, Tote Links
+
+- [x] `vs_saviese_binii` (Savièse, Karte Laisse): VERDACHT am 11.12.2026. Erledigt 2026-12-13: Die neue Seite «Place des Biniis» meldet nur die Schliessung im Winter und nichts zu Hunden, die alte Adresse führt auf die Startseite, die Suche fand keinen Ersatz. Satz zur Leine auf der place des Binii und `hinweis_heute` gestrichen, Quelle entfernt.
+
+### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
+
+- [x] Cortaillod, Cressier, Cornaux (NE), französisch: noch nicht bearbeitet (Cortaillod abgebrochen, weil das Kontingent der Websuchen aufgebraucht war). Hinweise in der Recherche zu NE vom 29.11.2026, unter anderem Cortaillod Règlement de police vom 25. April 2017, Stand 24. Juni 2020. Erledigt 2026-12-13: alle drei angelegt aus den Texten des Abholdienstes.

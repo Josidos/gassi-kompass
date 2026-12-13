@@ -1,0 +1,67 @@
+{
+  "id": "cortaillod",
+  "kanton": "ne",
+  "bfs": 6408,
+  "name": "Cortaillod",
+  "ort": "Cortaillod",
+  "in_ort": "à Cortaillod",
+  "geprueft": "2026-12-13",
+  "hinweis_heute": "À Cortaillod, les chiens sont tenus en laisse sur le Sentier du Lac.",
+  "einleitung": "Les règles locales sur les chiens figurent au chapitre X du règlement de police du 25 avril 2017 (version de juin 2020) et dans un arrêté du Conseil communal sur le Sentier du Lac, en vigueur depuis le 1er septembre 2025.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien et par an",
+      "text": "La taxe annuelle se monte à CHF 120 par chien. Ce montant comprend la part de la taxe due à l'Etat ainsi que les frais d'enregistrement. La taxe est annuelle et indivisible. Elle est réduite de moitié si le chien meurt au cours du premier semestre: la Commune rembourse la moitié de la taxe si le décès intervient jusqu'au 30 juin. La taxe n'est pas due pour un chien transféré d'une autre commune neuchâteloise qui a déjà payé la taxe. Les chiens de moins de trois mois, les chiens d'assistance, les chiens de protection des troupeaux subventionnés par la Confédération et d'autres chiens énumérés par le règlement sont exonérés. Si vous ne payez pas dans le délai, vous êtes mis en demeure de le faire dans les huit jours.",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'Administration communale, chemin des Draizes 2",
+      "text": "Toute personne domiciliée dans la Commune qui acquiert un chien l'annonce sans délai à l'Administration communale, chemin des Draizes 2. Si vous n'avez jamais eu de chien, vous annoncez votre chien à la Commune avec son carnet de vaccination s'il en a déjà un. La Commune vous ouvre un compte dans la base de données AMICUS, puis un vétérinaire y enregistre votre chien. Si vous avez déjà un chien ou un compte AMICUS, vous faites enregistrer le nouveau chien par un vétérinaire et vous en informez la Commune. Un changement de propriétaire s'annonce à la Commune avec le nom et l'adresse du nouveau propriétaire. Un décès s'annonce par le vétérinaire dans AMICUS ou à la Commune avec un justificatif. Les chiens non déclarés sont dénoncés au Service de la consommation et des affaires vétérinaires.",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "sur le Sentier du Lac, à défaut de maîtrise",
+      "text": "Sur le Sentier du Lac, l'itinéraire pédestre qui longe la rive du lac de Neuchâtel sur le territoire de Cortaillod, les chiens doivent être tenus en laisse, afin de protéger la faune sauvage. Le tronçon concerné figure sur le plan qui fait partie de l'arrêté du 28 juillet 2025. Ailleurs, vous devez pouvoir maîtriser votre chien à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Il est interdit de laisser votre chien errer, quêter, poursuivre ou chasser des animaux sauvages.",
+      "quellen": [
+        "ne_cortaillod_sentier",
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "plage, places de sports et de jeux, baignade dans le port",
+      "text": "L'accès à la plage ainsi qu'aux places de sports et de jeux est interdit aux chiens. La baignade des chiens est interdite dans le port.",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "domaine public, prés, pâturages, vignes",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public, les prés, les pâturages et les domaines viticoles et agricoles. Sinon, vous prenez toutes les mesures utiles pour rendre l'endroit propre. Si les aboiements de votre chien incommodent les voisins, vous prenez les mesures nécessaires pour les faire cesser.",
+      "quellen": [
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 10 000",
+      "text": "Une infraction au règlement de police est passible d'une amende pouvant aller jusqu'à CHF 10 000. Les dispositions plus sévères du droit cantonal et fédéral sont réservées. Une infraction à l'arrêté sur le Sentier du Lac est punie selon la législation cantonale.",
+      "quellen": [
+        "ne_cortaillod_police",
+        "ne_cortaillod_sentier"
+      ]
+    }
+  ]
+}

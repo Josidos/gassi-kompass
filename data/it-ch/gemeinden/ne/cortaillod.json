@@ -1,0 +1,68 @@
+{
+  "id": "cortaillod",
+  "kanton": "ne",
+  "bfs": 6408,
+  "uebersetzt_aus": "fr",
+  "original": "7318c88c7cbb",
+  "name": "Cortaillod",
+  "ort": "Cortaillod",
+  "in_ort": "a Cortaillod",
+  "hinweis_heute": "A Cortaillod i cani vanno tenuti al guinzaglio sul Sentier du Lac.",
+  "einleitung": "Le regole locali sui cani si trovano nel capitolo X del règlement de police (regolamento di polizia) del 25 aprile 2017 (versione di giugno 2020) e in un arrêté (decreto) del Conseil communal (esecutivo comunale) sul Sentier du Lac, in vigore dal 1° settembre 2025.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane all'anno",
+      "text": "La tassa annuale ammonta a CHF 120 per cane. Questo importo comprende la quota di tassa dovuta allo Stato e le spese di registrazione. La tassa è annuale e indivisibile. È ridotta della metà se il cane muore nel corso del primo semestre: il Comune rimborsa metà della tassa se il decesso avviene entro il 30 giugno. La tassa non è dovuta per un cane trasferito da un altro Comune neocastellano che ha già pagato la tassa. I cani di meno di tre mesi, i cani di assistenza, i cani da protezione del bestiame sovvenzionati dalla Confederazione e altri cani elencati dal regolamento sono esenti. Se non paghi entro il termine, vieni diffidato a farlo entro otto giorni.",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "all'Administration communale, chemin des Draizes 2",
+      "text": "Chi è domiciliato nel Comune e acquista un cane lo annuncia senza indugio all'Administration communale (amministrazione comunale), chemin des Draizes 2. Se non hai mai avuto un cane, annunci il tuo cane al Comune con il suo libretto delle vaccinazioni, se ne ha già uno. Il Comune ti apre un conto nella banca dati AMICUS, poi un veterinario vi registra il tuo cane. Se hai già un cane o un conto AMICUS, fai registrare il nuovo cane da un veterinario e ne informi il Comune. Un cambiamento di proprietario si annuncia al Comune con il nome e l'indirizzo del nuovo proprietario. Un decesso si annuncia tramite il veterinario in AMICUS o al Comune con un giustificativo. I cani non dichiarati sono denunciati al Service de la consommation et des affaires vétérinaires (servizio dei consumatori e degli affari veterinari).",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "sul Sentier du Lac, senza controllo",
+      "text": "Sul Sentier du Lac, l'itinerario pedonale che costeggia la riva del lago di Neuchâtel sul territorio di Cortaillod, i cani devono essere tenuti al guinzaglio, per proteggere la fauna selvatica. Il tratto interessato figura sulla mappa che fa parte del decreto del 28 luglio 2025. Altrove devi poter controllare il tuo cane in ogni momento con la voce o con un gesto. Altrimenti deve essere tenuto al guinzaglio. È vietato lasciare vagare o andare in cerca di selvaggina il tuo cane, o lasciargli inseguire o cacciare animali selvatici.",
+      "quellen": [
+        "ne_cortaillod_sentier",
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "spiaggia, campi sportivi e parchi giochi, bagno nel porto",
+      "text": "L'accesso alla spiaggia, ai campi sportivi e ai parchi giochi è vietato ai cani. Il bagno dei cani è vietato nel porto.",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "suolo pubblico, prati, pascoli, vigne",
+      "text": "Ti assicuri che il tuo cane non sporchi il suolo pubblico, i prati, i pascoli e i terreni viticoli e agricoli. Altrimenti prendi tutte le misure utili per pulire il luogo. Se l'abbaiare del tuo cane disturba i vicini, prendi le misure necessarie per farlo cessare.",
+      "quellen": [
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 10 000",
+      "text": "Un'infrazione al regolamento di polizia è punibile con una multa fino a CHF 10 000. Sono fatte salve le disposizioni più severe del diritto cantonale e federale. Un'infrazione al decreto sul Sentier du Lac è punita secondo la legislazione cantonale.",
+      "quellen": [
+        "ne_cortaillod_police",
+        "ne_cortaillod_sentier"
+      ]
+    }
+  ]
+}

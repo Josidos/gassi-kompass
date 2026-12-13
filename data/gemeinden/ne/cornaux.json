@@ -1,0 +1,65 @@
+{
+  "id": "cornaux",
+  "kanton": "ne",
+  "bfs": 6451,
+  "uebersetzt_aus": "fr",
+  "original": "da8fedeae3d8",
+  "name": "Cornaux",
+  "ort": "Cornaux",
+  "in_ort": "in Cornaux",
+  "einleitung": "Die lokalen Regeln für Hunde stehen in Kapitel 8 des règlement de police (Polizeireglement), das der Conseil général (Generalrat) am 27. September 2010 beschlossen hat (Stand 15. März 2021). Die Höhe der Taxe legt der arrêté d'exécution sur les taxes et émoluments (Vollzugsbeschluss über Taxen und Gebühren) fest, der seit dem 1. Juli 2024 gilt.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Die Hundetaxe beträgt CHF 120. Dieser Betrag enthält den Anteil der Taxe für den Staat sowie die Kosten für die Registrierung und die Halsbandmarke. Erwirbst du im Lauf des Jahres einen Hund, zahlst du die ganze Taxe, wenn der Erwerb vor dem 1. Juli erfolgt, und die halbe Taxe, wenn er nach dem 30. Juni erfolgt. Nichts ist geschuldet, wenn der bisherige Halter die Taxe für das Jahr schon bezahlt hat oder wenn der Hund aus einer anderen Neuenburger Gemeinde stammt, in der die Taxe schon bezahlt wurde. Stirbt dein Hund im ersten Halbjahr, wird die Taxe um die Hälfte ermässigt. Für einen Hund, der nach dem 31. Januar abgegeben wird oder nach dem 30. Juni stirbt, wird nichts zurückerstattet.",
+      "quellen": [
+        "ne_cornaux_ateal",
+        "ne_cornaux_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "jedes Jahr vom 1. bis 31. Januar, auf dem Gemeindebüro",
+      "text": "Wenn du in Cornaux wohnst und einen oder mehrere Hunde hältst, meldest du sie jedes Jahr vom 1. bis 31. Januar auf dem Gemeindebüro (bureau communal) an und bezahlst die Taxe. Bezahlst du die Taxe nicht fristgerecht, wirst du aufgefordert, es innert acht Tagen zu tun.",
+      "quellen": [
+        "ne_cornaux_police"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "im Wald vom 15. April bis 30. Juni, bei fehlender Kontrolle, bissige Hunde",
+      "text": "Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Das ganze Jahr musst du deinen Hund jederzeit mit Stimme oder Geste kontrollieren können. Sonst muss er an der Leine geführt werden. Es ist verboten, deinen Hund streunen zu lassen oder wilde Tiere verfolgen oder jagen zu lassen. Bissige Hunde müssen an der Leine geführt werden und einen Maulkorb tragen. Während der Läufigkeit müssen Hündinnen eingesperrt oder an der Leine geführt werden.",
+      "quellen": [
+        "ne_cornaux_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Es ist verboten, Tiere auf das Friedhofsareal mitzubringen oder hineinzulassen. Das Polizeireglement und das Friedhofsreglement vom 15. März 2021 sagen beide dasselbe.",
+      "quellen": [
+        "ne_cornaux_police",
+        "ne_cornaux_cimetiere"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "nicht auf öffentlichem Grund",
+      "text": "Du sorgst dafür, dass dein Hund den öffentlichen Grund nicht verschmutzt. Andernfalls triffst du alle zweckmässigen Massnahmen, um die Stelle wieder zu reinigen. Die Höhe der Busse legt der Gemeinderat (Conseil communal) mit einem Beschluss fest. Wenn das Bellen deines Hundes die Nachbarn stört, wirst du aufgefordert, die nötigen Massnahmen zu ergreifen, damit es aufhört.",
+      "quellen": [
+        "ne_cornaux_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 10 000",
+      "text": "Ein Verstoss gegen das Polizeireglement kann mit einer Busse von bis zu CHF 10 000 bestraft werden. Strengere Bestimmungen des kantonalen und des eidgenössischen Rechts bleiben vorbehalten. Wird dein Hund in Verwahrung (fourrière) genommen, beträgt die Rückgabetaxe CHF 20, dazu kommen die Unterhalts- und Transportkosten.",
+      "quellen": [
+        "ne_cornaux_police",
+        "ne_cornaux_ateal",
+        "ne_cornaux_rteal"
+      ]
+    }
+  ]
+}

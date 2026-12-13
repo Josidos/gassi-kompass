@@ -1,0 +1,47 @@
+{
+  "id": "cressier",
+  "kanton": "ne",
+  "bfs": 6452,
+  "name": "Cressier",
+  "ort": "Cressier",
+  "in_ort": "à Cressier",
+  "geprueft": "2026-12-13",
+  "einleitung": "Les règles locales sur les chiens figurent au chapitre 8 du règlement de police, adopté par le Conseil général le 30 octobre 2008. Le montant de la taxe est fixé par un arrêté du Conseil général du 11 décembre 2021, en vigueur depuis le 1er janvier 2022.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "Tous les détenteurs de chiens paient une taxe annuelle de CHF 100 pour chaque chien. Cette taxe comprend la taxe due à l'Etat ainsi que les frais d'enregistrement. Si votre chien meurt, la Commune rembourse la moitié de la taxe annuelle si le décès intervient jusqu'au 30 juin. Selon le règlement de police, si vous acquérez un chien en cours d'année, vous payez la taxe entière avant le 1er juillet et la demi-taxe après le 30 juin. Rien n'est dû si l'ancien détenteur a déjà payé la taxe de l'année ou si le chien vient d'une autre commune neuchâteloise où la taxe a déjà été payée. Version du règlement de police: 2008.",
+      "quellen": [
+        "ne_cressier_taxe",
+        "ne_cressier_chiens",
+        "ne_cressier_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'Administration communale, rue Vallier 4",
+      "text": "Si vous habitez Cressier et avez un chien, vous l'annoncez à l'Administration communale, rue Vallier 4. Si vous n'avez jamais eu de chien, vous annoncez votre chien à la Commune avec son carnet de vaccination s'il en a déjà un. La Commune vous ouvre un compte dans la base de données AMICUS, puis un vétérinaire y enregistre votre chien. Si vous avez déjà un chien ou un compte AMICUS, vous faites enregistrer le nouveau chien par un vétérinaire et vous en informez la Commune. Un changement de propriétaire s'annonce à la Commune avec le nom et l'adresse du nouveau propriétaire. Un décès s'annonce par le vétérinaire dans AMICUS ou à la Commune avec un justificatif. Le règlement de police prévoit en outre une déclaration chaque année, du 1er au 31 janvier, au bureau communal.",
+      "quellen": [
+        "ne_cressier_chiens",
+        "ne_cressier_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en forêt du 15 avril au 30 juin, à défaut de maîtrise, chiens hargneux",
+      "text": "Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt. Toute l'année, vous devez pouvoir maîtriser votre chien à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Il est interdit de laisser votre chien errer, poursuivre ou chasser des animaux sauvages. Les chiens hargneux doivent être tenus en laisse et munis d'une muselière. Pendant le temps du rut, les chiennes doivent être enfermées ou tenues en laisse. Un chien dont le détenteur ne respecte pas ces règles peut être saisi et mis en fourrière. Version du règlement de police: 2008.",
+      "quellen": [
+        "ne_cressier_police"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "pas sur le domaine public",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public. Sinon, vous prenez toutes les mesures utiles pour rendre l'endroit propre. Le montant de l'amende est fixé par arrêté du Conseil communal. Si les aboiements de votre chien incommodent les voisins, vous êtes invité à prendre les mesures nécessaires pour les faire cesser. Version du règlement de police: 2008.",
+      "quellen": [
+        "ne_cressier_police"
+      ]
+    }
+  ]
+}
