@@ -1,0 +1,45 @@
+{
+  "id": "rorschach",
+  "kanton": "sg",
+  "bfs": 3215,
+  "name": "Rorschach",
+  "ort": "Rorschach",
+  "in_ort": "in Rorschach",
+  "geprueft": "2026-12-14",
+  "einleitung": "Rorschach hat sein Hundereglement von 1994 aufgehoben, es gilt das kantonale Hundegesetz. Leinenpflicht und Hundeverbot regelt der Stadtrat mit einer Verfügung (Mitteilung vom 16. April 2025).",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund",
+      "text": "Seit dem 1. Januar 2026 kostet die Hundesteuer CHF 120 pro Hund, inklusive Kantonsanteil von CHF 10. Für jeden weiteren Hund im selben Haushalt gibt es keine höhere Steuer mehr. Die Steuer wird einmal pro Jahr erhoben, eine Hundemarke gibt es nicht mehr.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde",
+        "sg_rorschach_hund"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Seepromenade",
+      "text": "An der Seepromenade gehört dein Hund an die Leine. Der Stadtrat hält diese Leinenpflicht mit einer Verfügung aufrecht.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "städtische Schulanlagen",
+      "text": "Auf allen städtischen Schulanlagen haben Hunde keinen Zutritt. Das Verbot ist signalisiert und stützt sich auf die Verfügung des Stadtrats.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim Front-Office",
+      "text": "Du meldest deinen Hund mit dem Heimtierausweis beim Front-Office (Einwohneramt) an der Hauptstrasse 29 an. Das Front-Office registriert dich als Halterin oder Halter in der Hundedatenbank AMICUS. Danach lässt du die Daten des Hundes beim Tierarzt in AMICUS erfassen.",
+      "quellen": [
+        "sg_rorschach_hund"
+      ]
+    }
+  ]
+}

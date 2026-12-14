@@ -1,0 +1,54 @@
+{
+  "id": "moehlin",
+  "kanton": "ag",
+  "bfs": 4254,
+  "uebersetzt_aus": "de",
+  "original": "9e2bd52591d3",
+  "name": "Möhlin",
+  "ort": "Möhlin",
+  "in_ort": "in Möhlin",
+  "hinweis_heute": "À Möhlin, selon le Polizeireglement (règlement de police), votre chien doit être tenu en laisse en forêt, et pas seulement du 1er avril au 31 juillet.",
+  "einleitung": "Möhlin règle la détention de chiens dans le Polizeireglement (règlement de police) commun des communes de la Regionalpolizei Unteres Fricktal (police régionale du Bas-Fricktal). Les Zentrale Dienste (services centraux) de la commune sont compétents pour l'annonce et l'impôt sur les chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par année canine",
+      "text": "La taxe des chiens se monte à CHF 120 pour l'année canine. Dans le canton d'Argovie, elle dure de mai à avril. Ce qui vaut en cas d'arrivée, de décès du chien et d'exonération de l'impôt sur les chiens figure dans la feuille d'information de la commune.",
+      "quellen": [
+        "ag_moehlin_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 10 jours à la commune",
+      "text": "Vous faites enregistrer votre chien dans les 10 jours auprès de la commune et dans la banque de données AMICUS. Cela vaut aussi pour les nouveaux noms et adresses, le changement de détentrice ou détenteur, le départ et le décès du chien. Vous l'annoncez à la commune avec le formulaire d'annonce ou personnellement au guichet du bureau communal, Hauptstrasse 36. Si vous détenez un chien pour la première fois, vous vous faites enregistrer auprès des Zentrale Dienste ou en ligne via le Smart Service Portal dans AMICUS. Pour un chien venu de l'étranger, vous remettez une copie du passeport du chien avec le timbre des douanes. Pour un chien présentant un potentiel de danger accru, vous présentez à la commune, sans y être invité, l'autorisation de détention provisoire puis définitive.",
+      "quellen": [
+        "ag_moehlin_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, chemins, installations, forêt",
+      "text": "Votre chien doit être tenu en laisse sur les routes à fort trafic, sur les pistes cyclables, les chemins piétons et les places, au cimetière, dans les installations publiques de jeux, de sport, scolaires et les parcs, et en forêt. Le droit de la chasse demeure réservé. Vous ne devez pas laisser courir votre chien sans surveillance.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser",
+      "text": "En dehors des places spécialement aménagées, votre chien ne doit pas souiller le terrain public ni le terrain privé d'autrui. Vous ramassez les crottes et les éliminez de manière appropriée.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 500, dépôt dès CHF 50",
+      "text": "Le conseil communal punit les infractions au règlement de police d'amendes allant jusqu'à CHF 500. Si vous reconnaissez une infraction, vous pouvez payer un dépôt d'amende contre quittance : CHF 50 si vous laissez courir votre chien sans surveillance ou si vous ne le tenez pas en laisse là où cela est exigé, en forêt pendant la période de reproduction et de mise bas. Le dérangement dû à une détention d'animaux inappropriée coûte CHF 100. L'amende peut malgré tout être fixée par ordonnance pénale.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    }
+  ]
+}

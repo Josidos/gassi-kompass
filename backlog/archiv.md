@@ -816,3 +816,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Zweite Lieferung (29.11.2026, ungeprüft)
 
 - [x] Cortaillod, Cressier, Cornaux (NE), französisch: noch nicht bearbeitet (Cortaillod abgebrochen, weil das Kontingent der Websuchen aufgebraucht war). Hinweise in der Recherche zu NE vom 29.11.2026, unter anderem Cortaillod Règlement de police vom 25. April 2017, Stand 24. Juni 2020. Erledigt 2026-12-13: alle drei angelegt aus den Texten des Abholdienstes.
+
+## Archiviert am 2026-12-14
+
+### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
+
+- [x] Rorschach (SG): Verfügung des Stadtrats (Stadtbericht vom 16. April 2025): Leine an der Seepromenade, Hundeverbot auf allen Schulanlagen. Volltext der Verfügung fehlt. Erledigt 2026-12-14: Seite aus Mitteilung des Stadtrats vom 16. April 2025 (Steuer CHF 120, Leine Seepromenade, Verbot Schulanlagen) und Seite «Hundelösung» (Anmeldung).

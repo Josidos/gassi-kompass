@@ -1,0 +1,39 @@
+{
+  "id": "reconvilier",
+  "kanton": "be",
+  "bfs": 703,
+  "uebersetzt_aus": "fr",
+  "original": "5e807323afb5",
+  "name": "Reconvilier",
+  "ort": "Reconvilier",
+  "in_ort": "à Reconvilier",
+  "hinweis_heute": "A Reconvilier il règlement de la police administrative (regolamento di polizia amministrativa) prevede che i cani siano tenuti al guinzaglio, tranne nei luoghi designati dal Consiglio comunale.",
+  "einleitung": "Le regole locali figurano nel règlement de la police administrative (regolamento di polizia amministrativa), adottato dall'assemblea comunale il 27 giugno 2022, e nel regolamento e nell'ordonnance sur les émoluments (ordinanza sugli emolumenti) del 2024.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 80 per cane",
+      "text": "La tassa sui cani ammonta a CHF 80 per cane e per anno. È dovuta da chi detiene un cane ed è domiciliato nel Comune al 1° agosto. Il Consiglio comunale fissa l'importo in una forbice da CHF 30 a CHF 200, uguale per tutti i cani.",
+      "quellen": [
+        "be_reconvilier_ordonnance",
+        "be_reconvilier_emoluments"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "al guinzaglio",
+      "text": "I cani sono tenuti al guinzaglio. Con una decisione di portata generale, il Consiglio comunale può designare i luoghi, le piazze e le strade in cui i cani non devono essere tenuti al guinzaglio. Gli escrementi del tuo cane non devono sporcare gli spazi pubblici. Il tuo cane non deve disturbare la quiete pubblica con abbaiamenti continui. Per un cane pericoloso o aggressivo il Comune può ordinare altre misure.",
+      "quellen": [
+        "be_reconvilier_police"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "all'ufficio comunale",
+      "text": "Notifichi l'arrivo di un nuovo cane all'ufficio comunale. In seguito ricevi una medaglietta del Comune.",
+      "quellen": [
+        "be_reconvilier_animaux"
+      ]
+    }
+  ]
+}

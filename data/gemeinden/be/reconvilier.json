@@ -1,0 +1,39 @@
+{
+  "id": "reconvilier",
+  "kanton": "be",
+  "bfs": 703,
+  "uebersetzt_aus": "fr",
+  "original": "5e807323afb5",
+  "name": "Reconvilier",
+  "ort": "Reconvilier",
+  "in_ort": "à Reconvilier",
+  "hinweis_heute": "In Reconvilier sieht das Reglement der Verwaltungspolizei (règlement de la police administrative) vor, dass Hunde an der Leine geführt werden, ausser an Orten, die der Gemeinderat bezeichnet.",
+  "einleitung": "Die örtlichen Regeln stehen im Reglement der Verwaltungspolizei (règlement de la police administrative), das die Gemeindeversammlung am 27. Juni 2022 beschlossen hat, und im Reglement und in der Gebührenverordnung (ordonnance sur les émoluments) von 2024.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 80 pro Hund",
+      "text": "Die Hundetaxe beträgt CHF 80 pro Hund und Jahr. Sie ist von den Hundehaltenden geschuldet, die am 1. August in der Gemeinde wohnen. Der Gemeinderat legt den Betrag in einem Rahmen von CHF 30 bis CHF 200 fest, für alle Hunde gleich.",
+      "quellen": [
+        "be_reconvilier_ordonnance",
+        "be_reconvilier_emoluments"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "an der Leine",
+      "text": "Hunde werden an der Leine geführt. Mit einer Allgemeinverfügung kann der Gemeinderat die Orte, Plätze und Strassen bezeichnen, an denen Hunde nicht an der Leine geführt werden müssen. Der Kot deines Hundes darf öffentliche Räume nicht verunreinigen. Dein Hund darf die öffentliche Ruhe nicht durch dauerndes Bellen stören. Bei einem gefährlichen oder aggressiven Hund kann die Gemeinde weitere Massnahmen anordnen.",
+      "quellen": [
+        "be_reconvilier_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim Gemeindebüro",
+      "text": "Du meldest die Ankunft eines neuen Hundes dem Gemeindebüro. Danach erhältst du eine Marke der Gemeinde.",
+      "quellen": [
+        "be_reconvilier_animaux"
+      ]
+    }
+  ]
+}

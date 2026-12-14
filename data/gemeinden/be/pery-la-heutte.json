@@ -1,0 +1,47 @@
+{
+  "id": "pery-la-heutte",
+  "kanton": "be",
+  "bfs": 450,
+  "uebersetzt_aus": "fr",
+  "original": "6331b996ee60",
+  "name": "Péry-La Heutte",
+  "ort": "Péry-La Heutte",
+  "in_ort": "à Péry-La Heutte",
+  "einleitung": "Die örtlichen Regeln stehen auf der Hundeseite der Gemeinde, in der Gebührenverordnung (ordonnance sur les émoluments) und in der Feldsperre (mise à ban des champs).",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 pro Hund",
+      "text": "Die Hundetaxe beträgt CHF 50 pro Hund, nach der Verordnung des Gemeinderats vom 16. November 2015, in Kraft seit dem 1. Januar 2016. Sie ist geschuldet für Hunde, die älter als 3 Monate sind und deren Halterin oder Halter am 1. August in der Gemeinde wohnt. Keine Taxe fällt an für Assistenz- und Begleithunde von Menschen mit Behinderungen, für vorübergehend in einem Tierheim untergebrachte Hunde und für Hunde, die im selben Jahr schon in einer anderen Gemeinde besteuert wurden. Stand der Verordnung: 2015.",
+      "quellen": [
+        "be_perylaheutte_ordonnance",
+        "be_perylaheutte_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde",
+      "text": "Du meldest den Erwerb eines neuen Hundes der Gemeinde. Bist du neue Halterin oder neuer Halter, lässt du dich von der Gemeinde in der Datenbank Amicus registrieren. Deine Zugangsdaten erhältst du per E-Mail oder per Post.",
+      "quellen": [
+        "be_perylaheutte_chiens"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Felder ab 1. April",
+      "text": "Die Felder, Kulturland wie Weiden, sind ab dem 1. April jedes Jahres gesperrt. Der Zutritt ist zu Fuss, zu Pferd, mit dem Velo und mit anderen Fahrzeugen verboten, und Hunde und andere Haustiere sind ausgeschlossen. Die Hundeseite der Gemeinde nennt eine Sperrzeit vom 1. April bis 31. Oktober. Bei Verstössen kündigt die Gemeinde Bussen an.",
+      "quellen": [
+        "be_perylaheutte_champs",
+        "be_perylaheutte_chiens"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "rund 50 Abfalleimer",
+      "text": "In der Gemeinde stehen rund 50 Abfalleimer, die meisten mit Hundekotbeuteln. Bei Nichtbeachtung können Bussen verhängt werden.",
+      "quellen": [
+        "be_perylaheutte_chiens"
+      ]
+    }
+  ]
+}

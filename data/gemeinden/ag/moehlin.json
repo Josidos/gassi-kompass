@@ -1,0 +1,53 @@
+{
+  "id": "moehlin",
+  "kanton": "ag",
+  "bfs": 4254,
+  "name": "Möhlin",
+  "ort": "Möhlin",
+  "in_ort": "in Möhlin",
+  "geprueft": "2026-12-14",
+  "hinweis_heute": "In Möhlin gehört dein Hund laut Polizeireglement im Wald an die Leine, nicht nur vom 1. April bis 31. Juli.",
+  "einleitung": "Möhlin regelt die Hundehaltung im gemeinsamen Polizeireglement der Gemeinden der Regionalpolizei Unteres Fricktal. Für Anmeldung und Hundetaxe sind die Zentralen Dienste der Gemeinde zuständig.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hundejahr",
+      "text": "Die Hundetaxe beträgt CHF 120 für das Hundejahr. Es dauert im Kanton Aargau von Mai bis April. Was bei Zuzug, Tod des Hundes und Befreiung von der Hundesteuer gilt, steht im Informationsblatt der Gemeinde.",
+      "quellen": [
+        "ag_moehlin_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen bei der Gemeinde",
+      "text": "Du lässt deinen Hund innert 10 Tagen bei der Gemeinde und in der Hundedatenbank AMICUS registrieren. Das gilt auch für neue Namen und Adressen, Halterwechsel, Wegzug und Tod des Hundes. Bei der Gemeinde meldest du ihn mit dem Anmeldeformular oder persönlich am Schalter im Gemeindebüro an, Hauptstrasse 36. Bist du zum ersten Mal Hundehalterin oder Hundehalter, lässt du dich bei den Zentralen Diensten oder online über das Smart Service Portal in AMICUS registrieren. Für einen Hund aus dem Ausland reichst du eine Kopie des Hundepasses mit Zollstempel ein. Für einen Hund mit erhöhtem Gefährdungspotenzial legst du der Gemeinde die provisorische und danach die definitive Halteberechtigung unaufgefordert vor.",
+      "quellen": [
+        "ag_moehlin_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Wege, Anlagen, Wald",
+      "text": "An die Leine gehört dein Hund auf verkehrsreichen Strassen, auf Rad- und Gehwegen und Plätzen, auf dem Friedhof, in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen und im Wald. Vorbehalten bleibt das Jagdrecht. Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln",
+      "text": "Ausserhalb besonders eingerichteter Plätze darf dein Hund öffentlichen und fremden privaten Grund nicht verunreinigen. Den Kot sammelst du ein und entsorgst ihn zweckmässig.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 500, Depositum ab CHF 50",
+      "text": "Verstösse gegen das Polizeireglement bestraft der Gemeinderat mit Bussen bis CHF 500. Anerkennst du einen Verstoss, kannst du gegen Quittung ein Bussendepositum bezahlen: CHF 50, wenn du deinen Hund unbeaufsichtigt laufen lässt oder ihn dort nicht an der Leine führst, wo das verlangt ist, im Wald während der Brut- und Setzzeit. CHF 100 kostet die Belästigung durch unsachgemässe Tierhaltung. Die Busse kann trotzdem mit einem Strafbefehl festgesetzt werden.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    }
+  ]
+}

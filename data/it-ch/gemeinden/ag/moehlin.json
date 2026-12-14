@@ -1,0 +1,54 @@
+{
+  "id": "moehlin",
+  "kanton": "ag",
+  "bfs": 4254,
+  "uebersetzt_aus": "de",
+  "original": "9e2bd52591d3",
+  "name": "Möhlin",
+  "ort": "Möhlin",
+  "in_ort": "in Möhlin",
+  "hinweis_heute": "A Möhlin, secondo il Polizeireglement (regolamento di polizia), nel bosco il tuo cane va tenuto al guinzaglio, non solo dal 1° aprile al 31 luglio.",
+  "einleitung": "Möhlin disciplina la detenzione di cani nel Polizeireglement (regolamento di polizia) comune dei Comuni della Regionalpolizei Unteres Fricktal (polizia regionale del Basso Fricktal). Per la notifica e l'imposta sui cani sono competenti i Zentrale Dienste (servizi centrali) del Comune.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per anno canino",
+      "text": "La tassa sui cani ammonta a CHF 120 per l'anno canino. Nel Cantone Argovia dura da maggio ad aprile. Ciò che vale in caso di trasferimento, di morte del cane e di esenzione dall'imposta sui cani è indicato nel foglio informativo del Comune.",
+      "quellen": [
+        "ag_moehlin_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 10 giorni al Comune",
+      "text": "Fai registrare il tuo cane entro 10 giorni presso il Comune e nella banca dati AMICUS. Questo vale anche per nuovi nomi e indirizzi, cambio di detentore, partenza e morte del cane. Lo notifichi al Comune con il modulo di notifica o di persona allo sportello dell'ufficio comunale, Hauptstrasse 36. Se detieni un cane per la prima volta, ti fai registrare presso i Zentrale Dienste o online tramite lo Smart Service Portal in AMICUS. Per un cane proveniente dall'estero presenti una copia del passaporto del cane con il timbro doganale. Per un cane con un potenziale di pericolo elevato presenti al Comune, senza essere invitato, l'autorizzazione di detenzione provvisoria e poi definitiva.",
+      "quellen": [
+        "ag_moehlin_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, sentieri, impianti, bosco",
+      "text": "Il tuo cane va tenuto al guinzaglio sulle strade molto trafficate, sulle piste ciclabili, sui marciapiedi e sulle piazze, nel cimitero, negli impianti pubblici per giochi, sport e scuole, nei parchi e nel bosco. Rimane riservato il diritto di caccia. Non puoi lasciare correre il tuo cane senza sorveglianza.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Escrementi dei cani",
+      "wert": "raccogliere",
+      "text": "Al di fuori delle aree appositamente attrezzate, il tuo cane non deve sporcare il suolo pubblico né il suolo privato altrui. Raccogli gli escrementi e li smaltisci in modo appropriato.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 500, deposito da CHF 50",
+      "text": "Il Consiglio comunale punisce le infrazioni al regolamento di polizia con multe fino a CHF 500. Se riconosci un'infrazione, puoi pagare un deposito della multa contro ricevuta: CHF 50 se lasci correre il tuo cane senza sorveglianza o non lo tieni al guinzaglio dove è richiesto, nel bosco durante il periodo di riproduzione e di nidificazione. La molestia causata da una detenzione impropria di animali costa CHF 100. La multa può comunque essere stabilita con un decreto d'accusa.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    }
+  ]
+}

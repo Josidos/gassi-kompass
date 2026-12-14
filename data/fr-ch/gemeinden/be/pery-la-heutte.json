@@ -1,0 +1,46 @@
+{
+  "id": "pery-la-heutte",
+  "kanton": "be",
+  "bfs": 450,
+  "name": "Péry-La Heutte",
+  "ort": "Péry-La Heutte",
+  "in_ort": "à Péry-La Heutte",
+  "geprueft": "2026-12-14",
+  "einleitung": "Les règles locales figurent sur la page de la commune consacrée aux chiens, dans l'ordonnance sur les émoluments et dans la mise à ban des champs.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 50 par chien",
+      "text": "La taxe des chiens se monte à CHF 50 par chien, selon l'ordonnance du conseil municipal du 16 novembre 2015, en vigueur depuis le 1er janvier 2016. Elle est due pour les chiens âgés de plus de 3 mois dont la détentrice ou le détenteur est domicilié dans la commune au 1er août. Pas de taxe pour les chiens d'assistance et d'accompagnement de personnes handicapées, pour les chiens placés temporairement dans un refuge et pour les chiens déjà taxés la même année dans une autre commune. État de l'ordonnance: 2015.",
+      "quellen": [
+        "be_perylaheutte_ordonnance",
+        "be_perylaheutte_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la commune",
+      "text": "Vous annoncez l'acquisition d'un nouveau chien à la commune. Si vous êtes nouvelle détentrice ou nouveau détenteur, vous vous faites enregistrer par la commune dans la banque de données Amicus. Vous recevez vos données d'accès par e-mail ou par courrier.",
+      "quellen": [
+        "be_perylaheutte_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "champs dès le 1er avril",
+      "text": "Les champs, terres cultivées comme pâturages, sont mis à ban à compter du 1er avril de chaque année. L'accès est interdit à pied, à cheval, à vélo et avec d'autres véhicules, et les chiens et autres animaux domestiques en sont exclus. La page de la commune consacrée aux chiens indique une période de mise à ban du 1er avril au 31 octobre. En cas d'infraction, la commune annonce des amendes.",
+      "quellen": [
+        "be_perylaheutte_champs",
+        "be_perylaheutte_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "environ 50 poubelles",
+      "text": "Environ 50 poubelles, la plupart avec des sacs pour crottes de chien, sont installées dans la commune. En cas de non-respect, des amendes peuvent être infligées.",
+      "quellen": [
+        "be_perylaheutte_chiens"
+      ]
+    }
+  ]
+}

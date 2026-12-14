@@ -1,0 +1,46 @@
+{
+  "id": "rorschach",
+  "kanton": "sg",
+  "bfs": 3215,
+  "uebersetzt_aus": "de",
+  "original": "f1219961289d",
+  "name": "Rorschach",
+  "ort": "Rorschach",
+  "in_ort": "in Rorschach",
+  "einleitung": "Rorschach ha abrogato il suo Hundereglement (regolamento sui cani) del 1994, vale la Hundegesetz (legge sui cani) cantonale. Obbligo di guinzaglio e divieto per i cani sono disciplinati dallo Stadtrat (Consiglio comunale) con una decisione (comunicazione del 16 aprile 2025).",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane",
+      "text": "Dal 1° gennaio 2026 l'imposta sui cani è di CHF 120 per cane, quota cantonale di CHF 10 inclusa. Per ogni ulteriore cane nella stessa economia domestica non c'è più un'imposta più alta. L'imposta viene riscossa una volta all'anno, la medaglietta per cani non esiste più.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde",
+        "sg_rorschach_hund"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "Seepromenade",
+      "text": "Sulla Seepromenade il tuo cane va tenuto al guinzaglio. Lo Stadtrat mantiene questo obbligo di guinzaglio con una decisione.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "impianti scolastici della città",
+      "text": "In tutti gli impianti scolastici della città i cani non hanno accesso. Il divieto è segnalato e si basa sulla decisione dello Stadtrat.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "al Front-Office",
+      "text": "Notifichi il tuo cane con il libretto di identificazione per animali da compagnia al Front-Office (controllo abitanti), Hauptstrasse 29. Il Front-Office ti registra come detentore nella banca dati AMICUS. In seguito fai registrare i dati del cane in AMICUS presso il veterinario.",
+      "quellen": [
+        "sg_rorschach_hund"
+      ]
+    }
+  ]
+}

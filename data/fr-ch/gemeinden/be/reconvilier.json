@@ -1,0 +1,38 @@
+{
+  "id": "reconvilier",
+  "kanton": "be",
+  "bfs": 703,
+  "name": "Reconvilier",
+  "ort": "Reconvilier",
+  "in_ort": "à Reconvilier",
+  "geprueft": "2026-12-14",
+  "hinweis_heute": "À Reconvilier, le règlement de la police administrative prévoit que les chiens sont tenus en laisse, sauf aux endroits que le conseil municipal désigne.",
+  "einleitung": "Les règles locales figurent dans le règlement de la police administrative, adopté par l'assemblée municipale le 27 juin 2022, et dans le règlement et l'ordonnance sur les émoluments de 2024.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80 par chien",
+      "text": "La taxe des chiens se monte à CHF 80 par chien et par an. Elle est due par les détentrices et détenteurs de chiens domiciliés dans la commune au 1er août. Le conseil municipal fixe le montant dans une fourchette de CHF 30 à CHF 200, identique pour tous les chiens.",
+      "quellen": [
+        "be_reconvilier_ordonnance",
+        "be_reconvilier_emoluments"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en laisse",
+      "text": "Les chiens sont tenus en laisse. Par une décision de portée générale, le conseil municipal peut désigner les lieux, places et rues où les chiens ne doivent pas être tenus en laisse. Les déjections de votre chien ne doivent pas souiller les espaces publics. Votre chien ne doit pas troubler la tranquillité publique par des aboiements continus. Pour un chien dangereux ou agressif, la commune peut ordonner d'autres mesures.",
+      "quellen": [
+        "be_reconvilier_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au bureau municipal",
+      "text": "Vous annoncez l'arrivée d'un nouveau chien au bureau municipal. Vous recevez ensuite une médaille de la commune.",
+      "quellen": [
+        "be_reconvilier_animaux"
+      ]
+    }
+  ]
+}

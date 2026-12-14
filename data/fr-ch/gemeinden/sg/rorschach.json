@@ -1,0 +1,46 @@
+{
+  "id": "rorschach",
+  "kanton": "sg",
+  "bfs": 3215,
+  "uebersetzt_aus": "de",
+  "original": "f1219961289d",
+  "name": "Rorschach",
+  "ort": "Rorschach",
+  "in_ort": "in Rorschach",
+  "einleitung": "Rorschach a abrogé son Hundereglement (règlement sur les chiens) de 1994, la Hundegesetz (loi sur les chiens) cantonale s'applique. Le Stadtrat (conseil municipal) règle l'obligation de laisse et l'interdiction des chiens par une décision (communiqué du 16 avril 2025).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien",
+      "text": "Depuis le 1er janvier 2026, l'impôt sur les chiens est de CHF 120 par chien, part cantonale de CHF 10 comprise. Il n'y a plus d'impôt plus élevé pour chaque chien supplémentaire dans le même ménage. L'impôt est perçu une fois par an, il n'y a plus de médaille pour chien.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde",
+        "sg_rorschach_hund"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "Seepromenade",
+      "text": "Votre chien doit être tenu en laisse à la Seepromenade. Le Stadtrat maintient cette obligation de laisse par une décision.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "installations scolaires de la ville",
+      "text": "Sur toutes les installations scolaires de la ville, les chiens n'ont pas accès. L'interdiction est signalée et repose sur la décision du Stadtrat.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au Front-Office",
+      "text": "Vous annoncez votre chien au Front-Office (contrôle des habitants), Hauptstrasse 29, avec le carnet de santé de l'animal de compagnie. Le Front-Office vous enregistre comme détentrice ou détenteur dans la banque de données AMICUS. Ensuite, vous faites saisir les données du chien dans AMICUS chez le vétérinaire.",
+      "quellen": [
+        "sg_rorschach_hund"
+      ]
+    }
+  ]
+}
