@@ -414,6 +414,35 @@ thead th a{text-underline-offset:2px}
   .kt-zeile>summary .kt-kurz{grid-column:1/-1;grid-row:2}
   .kt-zeile>summary::after{grid-column:3;grid-row:1}
 }
+/* Zwei Kantone vergleichen (/vergleich/): zwei Auswahlfelder wie die Ortssuche, darunter Linien wie die Zeilen der
+   Themenseiten. Am Bildschirm drei Spalten (Thema, Kanton, Kanton), unter 640px je Thema ein Block mit beiden Kantonen
+   untereinander, dann steht der Name des Kantons sichtbar vor der Marke. Der Vermerk ist eine Marke «Hinweis». */
+.vg-wahl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 24px;max-width:620px;min-width:0}
+.vg-feld{display:grid;gap:8px;min-width:0}
+.vg-feld label{font-family:var(--sans);font-size:.95rem;font-weight:700}
+.vg-feld select{font:inherit;font-family:var(--sans);font-size:1.05rem;min-height:48px;padding:10px 12px;border-radius:var(--r);border:2px solid var(--ink);background:var(--sheet);color:var(--ink);width:100%;cursor:pointer}
+.vg-feld select:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.vg-status{grid-column:1/-1}
+.vg-liste{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);font-size:.95rem}
+.vg-kopf,.vg-zeile{display:grid;grid-template-columns:minmax(0,22%) minmax(0,1fr) minmax(0,1fr);column-gap:24px}
+.vg-kopf{padding:9px 0;border-bottom:1px solid var(--rule);font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--ink-2);font-weight:700}
+.vg-zeile{align-items:start;padding:12px 0 13px;border-bottom:1px solid var(--rule-soft)}
+.vg-zeile:last-child{border-bottom:0}
+.vg-thema{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 8px;font-size:1rem;font-weight:700;font-stretch:90%;line-height:1.35}
+.vg-zelle{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;min-width:0}
+.vg-zelle>p{flex-basis:100%;margin:0;min-width:0}
+.vg-kt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.vg-kurz{color:var(--ink-2)}
+.vg-link{font-size:.88rem}
+.vg-hinweis{margin:0;color:var(--ink-2);max-width:64ch;font-size:.95rem}
+.topics.vg-start{border-top:0}
+@media (max-width:640px){
+  .vg-wahl{grid-template-columns:minmax(0,1fr)}
+  .vg-kopf{display:none}
+  .vg-zeile{grid-template-columns:minmax(0,1fr);row-gap:10px}
+  .vg-kt{position:static;width:auto;height:auto;overflow:visible;clip-path:none;font-family:var(--sans);font-weight:700;font-stretch:90%;color:var(--ink)}
+  .vg-zelle+.vg-zelle{border-top:1px dotted var(--rule);padding-top:10px}
+}
 
 /* Telefon: Monatskürzel enger, Einband kompakter */
 @media (max-width:480px){
@@ -578,6 +607,8 @@ thead th a{text-underline-offset:2px}
   h1{font-size:20pt;line-height:1.15}
   .foot ol a[href^="http"]::after,.q-lang a[href^="http"]::after{content:"\A" attr(href);white-space:pre-wrap;overflow-wrap:anywhere;font-family:var(--sans);font-size:8pt;font-weight:400;color:var(--ink-2)}
   .kt-zeile>summary::after,.q-g::after{display:none}
+  .vg-wahl{display:none!important}
+  .vg-zeile{break-inside:avoid}
   .track,.track *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .q,.blick li,tr,.chip{break-inside:avoid}
   h1,h2,h3,summary{break-after:avoid}

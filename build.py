@@ -46,6 +46,7 @@ TOENE = {"must", "none", "note", "free"}
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 MMTT = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$")
 RESERVIERT = {"assets", "data", "tests", "tools", "ueber", "schweiz", "thema", "quellen", "fr-ch", "it-ch", "en"}
+RESERVIERT |= {"vergleich"}  # Zwei Kantone vergleichen (seite_vergleich)
 VERGLEICH = [("wald", "Leine im Wald"), ("haft", "Haftpflicht"), ("kurs", "Kurs"),
              ("rassen", "Rassen"), ("steuer", "Hundesteuer"), ("anm", "Anmeldung")]
 # Sprachen der Seite. Deutsch an der Wurzel, die anderen unter ihrem Präfix. Nicht /fr/: das ist Freiburg.
@@ -2050,7 +2051,7 @@ def pflichten(k, Q, benutzt):
     titel = f'{S["pflichten_h2"]} {k["im"]}'
     return (f'<section class="sec" id="pflichten"><div class="sec-head">'
             f'<h2>{e(titel)}</h2></div>{blick(kurz_zeilen(k), titel, marken=True)}'
-            f'<div class="cards">{karten}</div>{umzug}</section>')
+            f'<div class="cards">{karten}</div>{umzug}{vergleich_verweis(k, bei_umzug=True)}</section>')
 
 
 def sprungleiste(ziele):
@@ -2310,6 +2311,7 @@ class SuchLeser(html.parser.HTMLParser):
     WEG_TAGS = {"script", "style", "nav", "noscript", "svg", "button", "template"}
     WEG_KLASSEN = {"src", "bar", "today-head", "kt-kopf", "blick", "plates", "facts", "transl", "months", "index", "schritte",
                    "text-link", "q-wahl", "q-liste"}
+    WEG_KLASSEN |= {"vg-wahl", "vg-teil"}  # Zwei Kantone vergleichen: nur Titel und Einleitung
     KOPF_KLASSEN = {"kt-name", "big", "zone-name", "callout-k"}
     TRENN_KLASSEN = {"card-v", "kt-wert", "kt-kurz", "chip"}  # nach diesen Elementen steht im Text ein Mittelpunkt
 
@@ -2732,6 +2734,7 @@ def seite_start(Q):
 <section class="sec" id="vergleich">
 <div class="sec-head"><h2>{S["start_vg_h2"]}</h2><p>{S["start_vg_p"]}</p></div>
 {themenkacheln()}
+{vergleich_kachel()}
 </section>"""
     return seite(start, S["start_titel"], S["start_beschr"], inhalt, None, stand, [], Q, alt=startseiten())
 
@@ -2800,6 +2803,7 @@ def seite_kanton(k, Q):
 <section class="sec" id="themen">
 <div class="sec-head"><h2>{S["kt_themen_h2"]}</h2><p>{S["kt_themen_p"]}</p></div>
 {themenleiste()}
+{vergleich_verweis(k, bei_umzug=False)}
 </section>"""
     return seite(pfad, S["kt_titel"].format(**f), S["kt_beschr"].format(**f),
                  inhalt, [(S["start"], start), (k["name"], pfad)], k["geprueft"], benutzt, Q,
@@ -3158,6 +3162,170 @@ def seite_quellen(Q):
                  skripte='<script src="/assets/quellen.js" defer></script>\n')
 
 
+# ------------------------------------------------ Zwei Kantone vergleichen (/vergleich/, gebaut am 16. Dezember 2026)
+# Eine Seite je Sprache, sobald es in dieser Sprache mindestens VG_MIN Kantone gibt (vorher gibt es nichts zu
+# vergleichen, und die Kantonsseiten verlinken sie nicht). Nur Angaben aus 'karten', 'vergleich' und 'wald'.
+# Einen Unterschied vermerkt die Seite nur bei den Zeilen in VG_SICHER, wo der Generator ihn sicher kennt:
+# Leine im Wald (saison, ganzjaehrig, von, bis) und der ton von Haftpflicht, Kurs und Rassen. Sie schreibt nie «gleich».
+VG_MIN = 2
+VG_SICHER = {None, 0, 1, 4}  # None: Leine im Wald, sonst Position der Karte
+VG_SKRIPT = '<script src="/assets/vergleich.js" defer></script>\n'
+
+TEXTE["de"]["vergleich"] = {
+    "pfad": "Vergleich",
+    "h1": "Zwei Kantone vergleichen",
+    "titel": "Zwei Kantone vergleichen: Hunderegeln nebeneinander | Gassi-Kompass",
+    "beschr": "Umzug mit Hund in einen anderen Kanton: Wähle zwei Kantone und sieh Leinenpflicht im Wald, Haftpflicht, Kurs, Anmeldung, Hundesteuer und Rassen nebeneinander, mit Link zu den amtlichen Quellen.",
+    "lede": "Du ziehst mit deinem Hund in einen anderen Kanton? Wähle zwei Kantone, und die Seite zeigt ihre Regeln nebeneinander. Einzelheiten und Quellen stehen auf der Seite jedes Kantons.",
+    "label_a": "Kanton", "label_b": "Vergleichen mit", "waehle": "Kanton wählen",
+    "thema": "Thema", "unterschied": "unterschiedlich geregelt", "details": "Einzelheiten und Quellen",
+    "doppelt": "Wähle zwei verschiedene Kantone.",
+    "s_keine": "Bei keinem Thema ist ein Unterschied vermerkt. Die Einzelheiten können trotzdem abweichen.",
+    "s_eins": "Bei 1 von {m} Themen ist ein Unterschied vermerkt.",
+    "s_viele": "Bei {n} von {m} Themen ist ein Unterschied vermerkt.",
+    "hinweis": "Ein Unterschied ist nur vermerkt, wo er sich aus den Angaben sicher ergibt: bei Haftpflicht, Kurs, Rassen und der Leinenzeit im Wald. Auch ohne Vermerk können die Einzelheiten abweichen. Gemeinden können zusätzliche Regeln haben.",
+    "suche": "Regeln deiner Gemeinde suchen",
+    "themen_h2": "Alle Kantone je Thema im Vergleich",
+    "link": "Mit einem anderen Kanton vergleichen",
+    "kachel": "Zwei Kantone wählen und ihre Regeln nebeneinander sehen, zum Beispiel vor einem Umzug.",
+}
+TEXTE["fr"]["vergleich"] = {
+    "pfad": "Comparer",
+    "h1": "Comparer deux cantons",
+    "titel": "Comparer deux cantons : règles pour chiens côte à côte | Gassi-Kompass",
+    "beschr": "Déménager avec un chien dans un autre canton : choisissez deux cantons et voyez côte à côte la laisse en forêt, la responsabilité civile, le cours, l'annonce, l'impôt sur les chiens et les races, avec un lien vers les sources officielles.",
+    "lede": "Vous déménagez avec votre chien dans un autre canton ? Choisissez deux cantons, et la page montre leurs règles côte à côte. Les détails et les sources figurent sur la page de chaque canton.",
+    "label_a": "Canton", "label_b": "Comparer avec", "waehle": "Choisir un canton",
+    "thema": "Thème", "unterschied": "réglé différemment", "details": "Détails et sources",
+    "doppelt": "Choisissez deux cantons différents.",
+    "s_keine": "Aucune différence n'est signalée. Les détails peuvent tout de même varier.",
+    "s_eins": "Une différence est signalée pour 1 thème sur {m}.",
+    "s_viele": "Une différence est signalée pour {n} thèmes sur {m}.",
+    "hinweis": "Une différence n'est signalée que là où elle ressort avec certitude des données : responsabilité civile, cours, races et période de laisse en forêt. Même sans mention, les détails peuvent varier. Les communes peuvent avoir des règles supplémentaires.",
+    "suche": "Chercher les règles de votre commune",
+    "themen_h2": "Tous les cantons par thème",
+    "link": "Comparer avec un autre canton",
+    "kachel": "Choisir deux cantons et voir leurs règles côte à côte, par exemple avant un déménagement.",
+}
+TEXTE["it"]["vergleich"] = {
+    "pfad": "Confronto",
+    "h1": "Confrontare due Cantoni",
+    "titel": "Confrontare due Cantoni: le regole per i cani affiancate | Gassi-Kompass",
+    "beschr": "Trasloco con il cane in un altro Cantone: scegli due Cantoni e vedi affiancati guinzaglio nel bosco, responsabilità civile, corso, notifica, imposta sui cani e razze, con il link alle fonti ufficiali.",
+    "lede": "Ti trasferisci con il tuo cane in un altro Cantone? Scegli due Cantoni e la pagina mostra le loro regole affiancate. Dettagli e fonti sono sulla pagina di ogni Cantone.",
+    "label_a": "Cantone", "label_b": "Confronta con", "waehle": "Scegli un Cantone",
+    "thema": "Tema", "unterschied": "regolato diversamente", "details": "Dettagli e fonti",
+    "doppelt": "Scegli due Cantoni diversi.",
+    "s_keine": "Per nessun tema è segnalata una differenza. I dettagli possono comunque divergere.",
+    "s_eins": "Per 1 tema su {m} è segnalata una differenza.",
+    "s_viele": "Per {n} temi su {m} è segnalata una differenza.",
+    "hinweis": "Una differenza è segnalata solo dove risulta con certezza dai dati: responsabilità civile, corso, razze e periodo di guinzaglio nel bosco. Anche senza segnalazione i dettagli possono divergere. I Comuni possono avere regole supplementari.",
+    "suche": "Cerca le regole del tuo Comune",
+    "themen_h2": "Tutti i Cantoni per tema",
+    "link": "Confronta con un altro Cantone",
+    "kachel": "Scegli due Cantoni e vedi le loro regole affiancate, per esempio prima di un trasloco.",
+}
+TEXTE["en"]["vergleich"] = {
+    "pfad": "Compare",
+    "h1": "Compare two cantons",
+    "titel": "Compare two cantons: dog rules side by side | Gassi-Kompass",
+    "beschr": "Moving to another canton with your dog: choose two cantons and see the leash in the forest, liability insurance, course, registration, dog tax and breeds side by side, with a link to the official sources.",
+    "lede": "Moving to another canton with your dog? Choose two cantons and the page shows their rules side by side. Details and sources are on the page of each canton.",
+    "label_a": "Canton", "label_b": "Compare with", "waehle": "Choose a canton",
+    "thema": "Topic", "unterschied": "rules differ", "details": "Details and sources",
+    "doppelt": "Choose two different cantons.",
+    "s_keine": "No difference is marked for any topic. The details may still differ.",
+    "s_eins": "A difference is marked for 1 of {m} topics.",
+    "s_viele": "A difference is marked for {n} of {m} topics.",
+    "hinweis": "A difference is only marked where it follows with certainty from the data: liability insurance, course, breeds and the leash period in the forest. Even without a mark, the details may differ. Municipalities may have additional rules.",
+    "suche": "Find the rules of your municipality",
+    "themen_h2": "All cantons by topic",
+    "link": "Compare with another canton",
+    "kachel": "Choose two cantons and see their rules side by side, for example before a move.",
+}
+
+
+def vergleich_da(lang=None):
+    """Gibt es die Seite /vergleich/ in dieser Sprache (Vorgabe: Sprache der Seite)?"""
+    return len(W[lang or LANG]["k"]) >= VG_MIN
+
+
+def vergleich_pfad(kid=""):
+    return f"{PRAEFIX[LANG]}/vergleich/" + (f"#{kid}" if kid else "")
+
+
+def vergleich_verweis(k, bei_umzug):
+    """Kantonsseite: Link auf den Vergleich mit diesem Kanton vorgewählt. Steht beim Kasten zum Umzug
+    (bei_umzug=True) oder, hat der Kanton keinen, unter der Liste der Themen (bei_umzug=False)."""
+    if not vergleich_da() or bool(k.get("umzug")) != bei_umzug:
+        return ""
+    return (f'<p><a class="text-link" href="{vergleich_pfad(k["id"])}" data-vergleich-link>'
+            f'{e(S["vergleich"]["link"])}</a></p>')
+
+
+def vergleich_kachel():
+    """Startseite: die Seite bei den Themen, als eigene Zeile unter den Thementafeln."""
+    if not vergleich_da():
+        return ""
+    v = S["vergleich"]
+    return (f'<div class="topics vg-start"><a class="topic" href="{vergleich_pfad()}">'
+            f'<span class="topic-name">{e(v["h1"])}</span><span class="topic-text">{e(v["kachel"])}</span></a></div>')
+
+
+def vergleich_zeilen(k):
+    """Die sieben Zeilen eines Kantons: [Marke, Ton, Kurztext, Ziel auf der Kantonsseite, Vergleichswert].
+    Vergleichswert nur bei VG_SICHER, sonst None (kein Vermerk möglich)."""
+    w = k["wald"]
+    c = wald_karte(w)
+    wert = "|".join([str(bool(w.get("saison"))), str(bool(w.get("ganzjaehrig"))),
+                     w.get("von", "") if w.get("saison") else "", w.get("bis", "") if w.get("saison") else ""])
+    zeilen = [[c["marke"], c["ton"], k["vergleich"]["wald"], k_pfad(LANG, k["id"]) + "#wald", wert]]
+    for i, c in enumerate(k["karten"]):
+        key = VERGLEICH_POS[i]
+        zeilen.append([c.get("marke", ""), c["ton"], k["vergleich"][key] if key else c["wert"],
+                       f'{k_pfad(LANG, k["id"])}#{KARTEN_ANKER[i]}', c["ton"] if i in VG_SICHER else None])
+    return zeilen
+
+
+def seite_vergleich(Q):
+    """Zwei Kantone dieser Sprache nebeneinander. Die Daten stehen als JSON in der Seite, assets/vergleich.js baut
+    daraus das Ergebnis. Ohne Skript: Titel, Einleitung und die Liste der Themenseiten."""
+    v = S["vergleich"]
+    start = PRAEFIX[LANG] + "/"
+    pfad = vergleich_pfad()
+    kantone = sorted(W[LANG]["k"], key=lambda k: ohne_akzent(KANTONSNAMEN[LANG][k["id"]]))
+    daten = {"t": [S["neu_wald"]] + KARTEN_TITEL[LANG],
+             "k": {k["id"]: {"n": KANTONSNAMEN[LANG][k["id"]], "f": k["name"], "z": vergleich_zeilen(k)} for k in kantone}}
+    roh = json.dumps(daten, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    optionen = f'<option value="">{e(v["waehle"])}</option>' + "".join(
+        f'<option value="{k["id"]}">{e(KANTONSNAMEN[LANG][k["id"]])}</option>' for k in kantone)
+    texte = {key: v[key] for key in ("thema", "unterschied", "details", "doppelt", "s_keine", "s_eins", "s_viele")}
+    inhalt = f"""<section class="hero"><!--KRUMEN-->
+<h1>{e(v["h1"])}</h1>
+<p class="lede">{e(v["lede"])}</p>
+{hinweis_seite()}
+<div class="vg-wahl" data-vergleich data-texte="{e(json.dumps(texte, ensure_ascii=False))}" hidden>
+<div class="vg-feld"><label for="vg-a">{v["label_a"]}</label><select id="vg-a">{optionen}</select></div>
+<div class="vg-feld"><label for="vg-b">{v["label_b"]}</label><select id="vg-b">{optionen}</select></div>
+<p class="search-status vg-status" id="vg-status" role="status"></p>
+</div>
+<script type="application/json" id="vg-daten">{roh}</script>
+</section>
+<section class="sec vg-ergebnis vg-teil" data-vg-ergebnis aria-labelledby="vg-paar" hidden>
+<h2 class="vg-paar" id="vg-paar"></h2>
+<div class="vg-liste" data-vg-liste></div>
+<p class="vg-hinweis">{e(v["hinweis"])}</p>
+<p><a class="text-link" href="{start}">{v["suche"]}</a></p>
+</section>
+<section class="sec vg-teil">
+<div class="sec-head"><h2>{v["themen_h2"]}</h2></div>
+{themenleiste()}
+</section>"""
+    return seite(pfad, v["titel"], v["beschr"], inhalt, [(S["start"], start), (v["pfad"], pfad)],
+                 min(k["geprueft"] for k in kantone), [], Q,
+                 alt={l: PRAEFIX[l] + "/vergleich/" for l in SPRACHEN if vergleich_da(l)}, skripte=VG_SKRIPT)
+
+
 def kanton_titel(kid):
     """Name des Kantons als Zwischenüberschrift: «Kanton Zürich», «Canton de Vaud», aus den Formen der Seiten."""
     return kantonsformen(LANG, kid)["name"]
@@ -3217,6 +3385,11 @@ def baue(Q, orte):
         for t in THEMEN:
             schreibe(f'{start}thema/{t["id"]}/index.html', mit_suche(f'{start}thema/{t["id"]}/', "thema", seite_thema(t, Q)))
             urls.append((f'{start}thema/{t["id"]}/', aeltester))
+        if vergleich_da(lang):  # Zwei Kantone vergleichen: erst ab zwei Kantonen in dieser Sprache
+            schreibe(f"{start}vergleich/index.html", mit_suche(f"{start}vergleich/", "ueber", seite_vergleich(Q)))
+            urls.append((f"{start}vergleich/", aeltester))
+            if lang == "de":
+                schreibe(f"vergleich/{MARKE}", "")
         if lang == "de":
             schreibe("404.html", seite_404(Q))
             for ordner in ("ueber", "schweiz", "thema", "quellen"):
