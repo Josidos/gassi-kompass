@@ -1,7 +1,7 @@
 {
   "id": "zh",
   "uebersetzt_aus": "de",
-  "original": "55b0a33e2682",
+  "original": "5485f04b96c4",
   "kurz": "ZH",
   "wald": {
     "saison": true,
@@ -21,7 +21,7 @@
       "in the forest and up to 50 metres from the forest edge, 1 April to 31 July"
     ],
     "quellen": [
-      "zh_stadt",
+      "zh_broschuere",
       "zh_vet"
     ]
   },
@@ -52,7 +52,7 @@
       "marke": "Compulsory",
       "ton": "must",
       "wert": "Theory and practice",
-      "text": "Theory course with exam (about 2 hours) for everyone who has never had a dog or has not had one for over 10 years: at the earliest 1 year before, at the latest 2 months after the start. Practical course for every dog: at least 6 lessons, start at the earliest at 6 months of age, completion at the latest 12 months after taking on the dog. This also applies if you move to the canton. The training must take place with a dog trainer who has a permit from the Veterinäramt (cantonal veterinary office). The office keeps two lists of them, alphabetical and by postcode (as of 30 October 2026).",
+      "text": "Theory course with exam (about 2 hours) for everyone who has not kept a dog for at least 6 months in the last 10 years: at the earliest 1 year before, at the latest 2 months after the start. Practical course for every dog: at least 6 lessons, start at the earliest when the dog is 6 months old, completion at the latest 12 months after taking on the dog. This also applies if you move to the canton. If the dog is older than 10 years when you move, the practical course does not apply. The training must take place with a dog trainer who has a permit from the Veterinäramt (cantonal veterinary office). The office keeps two lists of them, alphabetical and by postcode (as of 30 October 2026).",
       "quellen": [
         "zh_vet"
       ]
@@ -88,6 +88,7 @@
       },
       "quellen": [
         "zh_vet",
+        "zh_broschuere",
         "zh_hundeg"
       ]
     },
@@ -143,7 +144,7 @@
     "text": "The course requirement also applies if you move to the canton. Dogs on the Rassetypenliste II must not move to the canton.",
     "quellen": [
       "zh_vet",
-      "srf"
+      "zh_rassen"
     ]
   },
   "vermisst": {
@@ -166,8 +167,8 @@
     "text": "If you run an animal care service in the canton of Zurich, for example day care for pets or dog sitting, you need a permit from the cantonal Veterinäramt from six animals per day. If you want to offer the compulsory dog courses, you also need a permit from the Veterinäramt.",
     "punkte": [
       "Animal care with at most five animals per day is exempt. Under care, the Veterinäramt also lists dog walking services.",
-      "You submit the application, fully completed and signed, to the cantonal Veterinäramt. For a first permit, the office expects four to ten weeks.",
-      "Dog training: the permit requires that you have passed the theoretical and the practical exam (§ 16d para. 1 let. b Hundeverordnung, Dog Ordinance).",
+      "You submit the application, fully completed and with all documents, to the cantonal Veterinäramt, online with an AGOV login or by post with the signature of an authorised signatory. For a first permit, the office expects four to ten weeks.",
+      "Dog training: the permit requires that you have passed the theoretical and the practical exam. Based on § 16d para. 1 let. b Hundeverordnung (Dog Ordinance), the Veterinäramt also requires that in the three years before the application you have led or taken part in at least 150 hours of practical dog training, at a dog school or training centre with commercial activity.",
       "The compulsory training for dog owners must take place with a dog trainer who has a permit. The Veterinäramt publishes the list of dog trainers with a permit."
     ],
     "quellen": [

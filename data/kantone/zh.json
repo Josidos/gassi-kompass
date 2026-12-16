@@ -4,7 +4,7 @@
   "kurz": "ZH",
   "im": "im Kanton Zürich",
   "des": "des Kantons Zürich",
-  "geprueft": "2026-11-16",
+  "geprueft": "2026-12-16",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -23,7 +23,7 @@
       "im Wald und bis 50 m ab Waldrand, 1. April bis 31. Juli"
     ],
     "quellen": [
-      "zh_stadt",
+      "zh_broschuere",
       "zh_vet"
     ]
   },
@@ -54,7 +54,7 @@
       "marke": "Pflicht",
       "ton": "must",
       "wert": "Theorie und Praxis",
-      "text": "Theoriekurs mit Prüfung (rund 2 Stunden) für alle, die noch nie oder seit über 10 Jahren keinen Hund hatten: frühestens 1 Jahr vor, spätestens 2 Monate nach Beginn. Praxiskurs für jeden Hund: mindestens 6 Lektionen, Start frühestens mit 6 Monaten, Abschluss spätestens 12 Monate nach Übernahme. Gilt auch bei Zuzug in den Kanton. Die Ausbildung muss bei einer Hundeausbildnerin oder einem Hundeausbildner mit Bewilligung des Veterinäramts stattfinden. Das Amt führt dazu zwei Listen, alphabetisch und nach Postleitzahl (Stand: 30. Oktober 2026).",
+      "text": "Theoriekurs mit Prüfung (rund 2 Stunden) für alle, die in den letzten 10 Jahren nicht mindestens 6 Monate einen Hund gehalten haben: frühestens 1 Jahr vor, spätestens 2 Monate nach Beginn. Praxiskurs für jeden Hund: mindestens 6 Lektionen, Start frühestens, wenn der Hund 6 Monate alt ist, Abschluss spätestens 12 Monate nach Übernahme. Gilt auch bei Zuzug in den Kanton. Ist der Hund beim Zuzug älter als 10 Jahre, entfällt der Praxiskurs. Die Ausbildung muss bei einer Hundeausbildnerin oder einem Hundeausbildner mit Bewilligung des Veterinäramts stattfinden. Das Amt führt dazu zwei Listen, alphabetisch und nach Postleitzahl (Stand: 30. Oktober 2026).",
       "quellen": [
         "zh_vet"
       ]
@@ -90,6 +90,7 @@
       },
       "quellen": [
         "zh_vet",
+        "zh_broschuere",
         "zh_hundeg"
       ]
     },
@@ -145,7 +146,7 @@
     "text": "Die Kurspflicht gilt auch bei Zuzug. Hunde der Rassetypenliste II dürfen nicht zuziehen.",
     "quellen": [
       "zh_vet",
-      "srf"
+      "zh_rassen"
     ]
   },
   "vermisst": {
@@ -168,8 +169,8 @@
     "text": "Wer im Kanton Zürich einen Tierbetreuungsdienst betreibt, zum Beispiel Tagesbetreuung von Heimtieren oder Hundesitting, braucht ab sechs Tieren pro Tag eine Bewilligung des kantonalen Veterinäramts. Auch wer die obligatorischen Hundekurse anbieten will, braucht eine Bewilligung des Veterinäramts.",
     "punkte": [
       "Ausgenommen sind Tierbetreuungen mit höchstens fünf Tieren pro Tag. Das Veterinäramt nennt bei der Betreuung auch Spazierdienste.",
-      "Das Gesuch reichst du vollständig ausgefüllt und unterschrieben beim kantonalen Veterinäramt ein. Für eine Erstbewilligung rechnet das Amt mit vier bis zehn Wochen.",
-      "Hundeausbildung: Die Bewilligung setzt voraus, dass du die theoretische und die praktische Prüfung bestanden hast (§ 16d Abs. 1 lit. b Hundeverordnung).",
+      "Das Gesuch reichst du vollständig ausgefüllt und mit allen Unterlagen beim kantonalen Veterinäramt ein, online mit AGOV-Login oder per Post mit Unterschrift einer zeichnungsberechtigten Person. Für eine Erstbewilligung rechnet das Amt mit vier bis zehn Wochen.",
+      "Hundeausbildung: Die Bewilligung setzt voraus, dass du die theoretische und die praktische Prüfung bestanden hast. Gestützt auf § 16d Abs. 1 lit. b Hundeverordnung verlangt das Veterinäramt zudem, dass du in den letzten drei Jahren vor dem Gesuch mindestens 150 Stunden praktische Hundeausbildung geleitet oder dabei mitgewirkt hast, in einer Hundeschule oder Ausbildungsstätte mit gewerblicher Tätigkeit.",
       "Die obligatorische Ausbildung für Hundehaltende muss bei einer Hundeausbildnerin oder einem Hundeausbildner mit Bewilligung stattfinden. Das Veterinäramt veröffentlicht die Liste der Hundeausbildnerinnen und Hundeausbildner mit Bewilligung."
     ],
     "quellen": [

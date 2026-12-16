@@ -2,7 +2,7 @@
   "id": "zh",
   "kurz": "ZH",
   "uebersetzt_aus": "de",
-  "original": "55b0a33e2682",
+  "original": "5485f04b96c4",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -21,7 +21,7 @@
       "nel bosco e fino a 50 m dal margine del bosco, dal 1° aprile al 31 luglio"
     ],
     "quellen": [
-      "zh_stadt",
+      "zh_broschuere",
       "zh_vet"
     ]
   },
@@ -52,7 +52,7 @@
       "marke": "Obbligo",
       "ton": "must",
       "wert": "teoria e pratica",
-      "text": "Corso teorico con esame (circa 2 ore) per chi non ha mai avuto un cane o non ne ha più avuto da oltre 10 anni: al più presto 1 anno prima, al più tardi 2 mesi dopo l'inizio della detenzione. Corso pratico per ogni cane: almeno 6 lezioni, inizio al più presto a 6 mesi di età, conclusione al più tardi 12 mesi dopo la presa a carico del cane. Vale anche per chi si trasferisce nel Cantone. La formazione deve svolgersi presso un'istruttrice o un istruttore cinofilo con autorizzazione del Veterinäramt (ufficio veterinario). L'ufficio tiene a questo scopo due elenchi, uno in ordine alfabetico e uno per numero postale di avviamento (stato: 30 ottobre 2026).",
+      "text": "Corso teorico con esame (circa 2 ore) per chi negli ultimi 10 anni non ha detenuto un cane per almeno 6 mesi: al più presto 1 anno prima, al più tardi 2 mesi dopo l'inizio della detenzione. Corso pratico per ogni cane: almeno 6 lezioni, inizio al più presto quando il cane ha 6 mesi, conclusione al più tardi 12 mesi dopo la presa a carico del cane. Vale anche per chi si trasferisce nel Cantone. Se al trasferimento il cane ha più di 10 anni, il corso pratico non è richiesto. La formazione deve svolgersi presso un'istruttrice o un istruttore cinofilo con autorizzazione del Veterinäramt (ufficio veterinario). L'ufficio tiene a questo scopo due elenchi, uno in ordine alfabetico e uno per numero postale di avviamento (stato: 30 ottobre 2026).",
       "quellen": [
         "zh_vet"
       ]
@@ -88,6 +88,7 @@
       },
       "quellen": [
         "zh_vet",
+        "zh_broschuere",
         "zh_hundeg"
       ]
     },
@@ -143,7 +144,7 @@
     "text": "L'obbligo dei corsi vale anche per chi si trasferisce nel Cantone. I cani della Rassetypenliste II non possono trasferirsi nel Cantone.",
     "quellen": [
       "zh_vet",
-      "srf"
+      "zh_rassen"
     ]
   },
   "vermisst": {
@@ -166,8 +167,8 @@
     "text": "Chi gestisce nel Cantone di Zurigo un servizio di custodia di animali, per esempio la custodia diurna di animali domestici o il dog sitting, a partire da sei animali al giorno ha bisogno di un'autorizzazione del Veterinäramt (ufficio veterinario) cantonale. Serve un'autorizzazione del Veterinäramt anche per offrire i corsi obbligatori per cani.",
     "punkte": [
       "Sono esclusi i servizi di custodia con al massimo cinque animali al giorno. Per la custodia il Veterinäramt cita anche i servizi di passeggiata.",
-      "La domanda, compilata per intero e firmata, la presenti al Veterinäramt cantonale. Per una prima autorizzazione l'ufficio calcola da quattro a dieci settimane.",
-      "Addestramento di cani: l'autorizzazione presuppone che tu abbia superato l'esame teorico e l'esame pratico (§ 16d cpv. 1 lett. b della Hundeverordnung, ordinanza sui cani).",
+      "La domanda, compilata per intero e con tutti i documenti, la presenti al Veterinäramt cantonale, online con il login AGOV o per posta con la firma di una persona autorizzata a firmare. Per una prima autorizzazione l'ufficio calcola da quattro a dieci settimane.",
+      "Addestramento di cani: l'autorizzazione presuppone che tu abbia superato l'esame teorico e l'esame pratico. In base al § 16d cpv. 1 lett. b della Hundeverordnung (ordinanza sui cani), il Veterinäramt richiede inoltre che negli ultimi tre anni prima della domanda tu abbia diretto o collaborato ad almeno 150 ore di addestramento pratico di cani, in una scuola cinofila o in un centro di formazione con attività commerciale.",
       "La formazione obbligatoria per chi detiene un cane deve svolgersi presso un'addestratrice o un addestratore di cani con autorizzazione. Il Veterinäramt pubblica l'elenco delle addestratrici e degli addestratori di cani con autorizzazione."
     ],
     "quellen": [
