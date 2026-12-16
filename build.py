@@ -82,9 +82,17 @@ THEMEN = [
     # feld: Die Seite vergleicht nicht, sie führt je Kanton das wahlweise Feld dieses Namens auf (seite_thema_feld).
     {"id": "vermisst", "feld": "vermisst"},
     {"id": "gewerbe", "feld": "gewerbe"},
+    # bund: Das Thema hat nur Karten des Bundes (Block 'themen.<bund>' in schweiz.json), keine Kantone (seite_thema_bund).
+    # ruht: Das Thema darf ohne Daten sein und die Karte des Bundes ist wahlweise. Ohne Daten in einer Sprache gibt es dort
+    # nichts davon (thema_da). Ein Thema mit 'bund' ruht immer, solange schweiz.json den Block nicht hat.
+    {"id": "reisen", "bund": "reisen"},
+    {"id": "wild", "feld": "wild", "ruht": True},
+    {"id": "aufgabe", "feld": "aufgabe", "ruht": True},
 ]
 # Wahlweise Felder der Kantone mit eigener Themenseite und eigenem Abschnitt auf der Kantonsseite.
 FELDER = [t["feld"] for t in THEMEN if t.get("feld")]
+# Themen nur des Bundes: Schlüssel unter 'themen' in schweiz.json
+BUND_THEMEN = [t["bund"] for t in THEMEN if t.get("bund")]
 # Feste Anker der sechs Karten auf der Kantonsseite, nach Position (nicht nach Titel), in jeder Sprache gleich.
 # Der Kasten zur Leine im Wald heisst dort "wald". Nur auf der Kantonsseite, sonst stünden sie mehrfach.
 KARTEN_ANKER = ["haftpflicht", "kurs", "anmeldung", "hundesteuer", "rassen", "unterwegs"]
@@ -196,7 +204,7 @@ TEXTE = {
         "stempel": "Angaben geprüft am {d}",
         "quelle": "Quelle:", "quellen": "Quellen:",
         "sprung": {"label": "Auf dieser Seite", "wald": "Wald", "leine": "Leine und Zutritt", "pflichten": "Pflichten",
-                   "neuer-hund": "Neu einen Hund", "vermisst": "Vermisst", "gewerbe": "Beruf", "gemeinden": "Gemeinden", "themen": "Themen",
+                   "neuer-hund": "Neu einen Hund", "vermisst": "Vermisst", "gewerbe": "Beruf", "wild": "Wild und Weide", "aufgabe": "Besondere Aufgabe", "gemeinden": "Gemeinden", "themen": "Themen",
                    "kantone": "Kantone", "quellen": "Quellen"},
         "fuss_recht": "<strong>Keine Rechtsberatung.</strong> Massgebend sind Gesetz, Verordnung und die Schilder vor Ort. Gassi-Kompass ist ein privates Projekt und kein Angebot eines Kantons oder einer Gemeinde.",
         "fuss_fehler": "Stimmt etwas nicht oder fehlt etwas? Schreib an {mail}.",
@@ -251,6 +259,8 @@ TEXTE = {
         "gewerbe_h2": "Hunde betreuen und ausbilden als Beruf {im}",
         "gewerbe_bund": "Ab wie vielen Tieren oder Plätzen ein Betreuungsdienst, ein Tierheim oder eine Zucht eine Bewilligung braucht, legt die Tierschutzverordnung des Bundes für die ganze Schweiz fest.",
         "gewerbe_bund_link": "Regeln des Bundes",
+        "wild_h2": "Wild und Weidetiere {im}",
+        "aufgabe_h2": "Hunde mit besonderer Aufgabe {im}",
         "neu_h2": "Neu einen Hund {im}: die Schritte",
         "neu_p": "Du hast einen Hund übernommen oder holst bald einen zu dir? Hier stehen die Angaben dieser Seite in der Reihenfolge, in der sie für dich wichtig werden. Einzelheiten und Quellen findest du beim jeweiligen Punkt.",
         "neu_wald": "Leine im Wald",
@@ -398,6 +408,42 @@ TEXTE = {
                 "kt_p": "Wähle einen Kanton für Einzelheiten und Quellen.",
                 "beschr": "Hundepension, Hundetagesstätte, Hundesitter und Hundeschule in der Schweiz: wann es eine Bewilligung braucht und wo du sie beantragst. Mit amtlicher Quelle zu jeder Angabe."
             },
+            "reisen": {
+                "name": "Reisen und Einreise mit Hund",
+                "kurz": "Was der Bund für die Einreise in die Schweiz und für Reisen ins Ausland verlangt.",
+                "unter": "ganze Schweiz",
+                "h1": "Reisen und Einreise mit Hund: was der Bund verlangt",
+                "titel": "Mit Hund reisen: Einreise in die Schweiz und Reisen ins Ausland | Gassi-Kompass",
+                "lede": "Mit dem Hund über die Grenze: was der Bund für die Einreise in die Schweiz und für Reisen ins Ausland verlangt.",
+                "bund_h2": "Regeln des Bundes",
+                "ort_p": "Kantone und Gemeinden regeln die Einreise nicht. Bist du mit deinem Hund in der Schweiz unterwegs, gelten die Regeln des Kantons und der Gemeinde, in der du gerade bist.",
+                "ort_link": "Regeln eines Orts suchen",
+                "beschr": "Mit dem Hund über die Grenze: was der Bund für die Einreise in die Schweiz und für Reisen ins Ausland verlangt. Mit amtlichen Quellen."
+            },
+            "wild": {
+                "name": "Hund, Wild und Weidetiere",
+                "kurz": "Was gilt, wenn dein Hund Wild begegnet oder ihr an Weiden mit Vieh vorbeikommt.",
+                "unter": "nach Kanton",
+                "h1": "Hund, Wild und Weidetiere: Regeln nach Kanton",
+                "titel": "Hund und Wild, Weiden und Herdenschutzhunde: Regeln nach Kanton | Gassi-Kompass",
+                "lede": "Was gilt, wenn dein Hund Wild begegnet oder ihr an Weiden mit Vieh und Herdenschutzhunden vorbeikommt: Schutzgebiete, Wildruhezonen und die Regeln der Kantone.",
+                "bund_h2": "In der ganzen Schweiz",
+                "kt_h2": "Nach Kanton",
+                "kt_p": "Wähle einen Kanton für Einzelheiten und Quellen.",
+                "beschr": "Was gilt, wenn dein Hund Wild begegnet oder ihr an Weiden mit Vieh und Herdenschutzhunden vorbeikommt: Schutzgebiete, Wildruhezonen und die Regeln der Kantone. Mit amtlichen Quellen."
+            },
+            "aufgabe": {
+                "name": "Hunde mit besonderer Aufgabe",
+                "kurz": "Assistenz-, Dienst-, Rettungs-, Jagd- und Herdenschutzhunde und Hundesport: Ausnahmen und Vorgaben.",
+                "unter": "nach Kanton",
+                "h1": "Hunde mit besonderer Aufgabe: Ausnahmen und Vorgaben nach Kanton",
+                "titel": "Assistenzhund, Diensthund, Jagdhund: Regeln nach Kanton | Gassi-Kompass",
+                "lede": "Assistenzhunde, Dienst- und Rettungshunde, Jagdhunde, Herdenschutzhunde und Hundesport: welche Ausnahmen und Vorgaben die Kantone und der Bund kennen.",
+                "bund_h2": "In der ganzen Schweiz",
+                "kt_h2": "Nach Kanton",
+                "kt_p": "Wähle einen Kanton für Einzelheiten und Quellen.",
+                "beschr": "Assistenzhunde, Dienst- und Rettungshunde, Jagdhunde, Herdenschutzhunde und Hundesport: welche Ausnahmen und Vorgaben die Kantone und der Bund kennen. Mit amtlichen Quellen."
+            },
             "vermisst": {
                 "name": "Hund vermisst oder gefunden",
                 "kurz": "Wo du einen entlaufenen oder einen gefundenen Hund meldest.",
@@ -459,7 +505,7 @@ TEXTE = {
         "stempel": "Vérifié le {d}",
         "quelle": "Source :", "quellen": "Sources :",
         "sprung": {"label": "Sur cette page", "wald": "Forêt", "leine": "Laisse et accès", "pflichten": "Obligations",
-                   "neuer-hund": "Nouveau chien", "vermisst": "Chien perdu", "gewerbe": "Métier", "gemeinden": "Communes", "themen": "Thèmes",
+                   "neuer-hund": "Nouveau chien", "vermisst": "Chien perdu", "gewerbe": "Métier", "wild": "Faune et pâturages", "aufgabe": "Chiens de travail", "gemeinden": "Communes", "themen": "Thèmes",
                    "kantone": "Cantons", "quellen": "Sources"},
         "fuss_recht": "<strong>Pas un conseil juridique.</strong> Font foi la loi, l'ordonnance et la signalisation sur place. Gassi-Kompass est un projet privé et non une offre d'un canton ou d'une commune.",
         "fuss_fehler": "Une erreur ou un oubli ? Écrivez à {mail}.",
@@ -514,6 +560,8 @@ TEXTE = {
         "gewerbe_h2": "Garder et éduquer des chiens à titre professionnel {im}",
         "gewerbe_bund": "C'est l'ordonnance fédérale sur la protection des animaux qui fixe, pour toute la Suisse, à partir de combien d'animaux ou de places un service de garde, un refuge ou un élevage a besoin d'une autorisation.",
         "gewerbe_bund_link": "Règles de la Confédération",
+        "wild_h2": "Faune sauvage et pâturages {im}",
+        "aufgabe_h2": "Chiens d'assistance, de service et de travail {im}",
         "neu_h2": "Nouveau chien {im} : les étapes",
         "neu_p": "Vous avez pris en charge un chien ou vous en accueillez bientôt un ? Voici les informations de cette page dans l'ordre où elles deviennent importantes pour vous. Les détails et les sources se trouvent sous chaque point.",
         "neu_wald": "Laisse en forêt",
@@ -661,6 +709,42 @@ TEXTE = {
                 "kt_p": "Choisissez un canton pour les détails et les sources.",
                 "beschr": "Pension pour chiens, garderie, garde de chiens et éducation canine en Suisse : quand il faut une autorisation et où la demander. Avec la source officielle de chaque indication."
             },
+            "reisen": {
+                "name": "Voyager et entrer en Suisse avec un chien",
+                "kurz": "Ce que la Confédération exige pour entrer en Suisse et pour voyager à l'étranger.",
+                "unter": "toute la Suisse",
+                "h1": "Voyager et entrer en Suisse avec un chien : ce qu'exige la Confédération",
+                "titel": "Voyager avec un chien : entrée en Suisse et voyages à l'étranger | Gassi-Kompass",
+                "lede": "Passer la frontière avec votre chien : ce que la Confédération exige pour entrer en Suisse et pour voyager à l'étranger.",
+                "bund_h2": "Règles de la Confédération",
+                "ort_p": "Les cantons et les communes ne règlent pas l'entrée en Suisse. Pendant votre séjour avec votre chien, ce sont les règles du canton et de la commune où vous vous trouvez qui s'appliquent.",
+                "ort_link": "Chercher les règles d'un lieu",
+                "beschr": "Passer la frontière avec votre chien : ce que la Confédération exige pour entrer en Suisse et pour voyager à l'étranger. Avec des sources officielles."
+            },
+            "wild": {
+                "name": "Chiens, faune sauvage et pâturages",
+                "kurz": "Ce qui s'applique si votre chien croise du gibier ou si vous longez des pâturages avec du bétail.",
+                "unter": "par canton",
+                "h1": "Chiens, faune sauvage et pâturages : règles par canton",
+                "titel": "Chien, faune sauvage, pâturages et chiens de protection : règles par canton | Gassi-Kompass",
+                "lede": "Ce qui s'applique si votre chien croise du gibier ou si vous longez des pâturages avec du bétail et des chiens de protection des troupeaux : zones protégées, zones de tranquillité pour la faune et règles des cantons.",
+                "bund_h2": "Dans toute la Suisse",
+                "kt_h2": "Par canton",
+                "kt_p": "Choisissez un canton pour les détails et les sources.",
+                "beschr": "Ce qui s'applique si votre chien croise du gibier ou si vous longez des pâturages avec du bétail et des chiens de protection des troupeaux : zones protégées, zones de tranquillité pour la faune et règles des cantons. Avec des sources officielles."
+            },
+            "aufgabe": {
+                "name": "Chiens d'assistance, de service et de travail",
+                "kurz": "Chiens d'assistance, de service, de sauvetage, de chasse et de protection, sport canin : exceptions et exigences.",
+                "unter": "par canton",
+                "h1": "Chiens d'assistance, de service et de travail : exceptions et exigences par canton",
+                "titel": "Chien d'assistance, chien de service, chien de chasse : règles par canton | Gassi-Kompass",
+                "lede": "Chiens d'assistance, chiens de service et de sauvetage, chiens de chasse, chiens de protection des troupeaux et sport canin : les exceptions et exigences que connaissent les cantons et la Confédération.",
+                "bund_h2": "Dans toute la Suisse",
+                "kt_h2": "Par canton",
+                "kt_p": "Choisissez un canton pour les détails et les sources.",
+                "beschr": "Chiens d'assistance, chiens de service et de sauvetage, chiens de chasse, chiens de protection des troupeaux et sport canin : les exceptions et exigences que connaissent les cantons et la Confédération. Avec des sources officielles."
+            },
             "vermisst": {
                 "name": "Chien perdu ou trouvé",
                 "kurz": "Où annoncer un chien qui s'est échappé ou un chien trouvé.",
@@ -722,7 +806,7 @@ TEXTE = {
         "stempel": "Verificato il {d}",
         "quelle": "Fonte:", "quellen": "Fonti:",
         "sprung": {"label": "In questa pagina", "wald": "Bosco", "leine": "Guinzaglio e accesso", "pflichten": "Obblighi",
-                   "neuer-hund": "Nuovo cane", "vermisst": "Cane smarrito", "gewerbe": "Professione", "gemeinden": "Comuni", "themen": "Temi",
+                   "neuer-hund": "Nuovo cane", "vermisst": "Cane smarrito", "gewerbe": "Professione", "wild": "Selvaggina e pascoli", "aufgabe": "Cani da lavoro", "gemeinden": "Comuni", "themen": "Temi",
                    "kantone": "Cantoni", "quellen": "Fonti"},
         "fuss_recht": "<strong>Nessuna consulenza legale.</strong> Fanno stato la legge, l'ordinanza e la segnaletica sul posto. Gassi-Kompass è un progetto privato e non un'offerta di un Cantone o di un Comune.",
         "fuss_fehler": "Qualcosa non è corretto o manca? Scrivi a {mail}.",
@@ -777,6 +861,8 @@ TEXTE = {
         "gewerbe_h2": "Custodire ed educare cani per professione {im}",
         "gewerbe_bund": "È l'ordinanza federale sulla protezione degli animali a stabilire, per tutta la Svizzera, da quanti animali o posti un servizio di accudimento, un rifugio o un allevamento ha bisogno di un'autorizzazione.",
         "gewerbe_bund_link": "Regole della Confederazione",
+        "wild_h2": "Selvaggina e animali al pascolo {im}",
+        "aufgabe_h2": "Cani d'assistenza, di servizio e da lavoro {im}",
         "neu_h2": "Un nuovo cane {im}: i passi",
         "neu_p": "Hai preso a carico un cane o ne accogli presto uno? Qui trovi le indicazioni di questa pagina nell'ordine in cui diventano importanti per te. Dettagli e fonti si trovano al punto corrispondente.",
         "neu_wald": "Guinzaglio nel bosco",
@@ -923,6 +1009,42 @@ TEXTE = {
                 "kt_h2": "Per Cantone",
                 "kt_p": "Scegli un Cantone per i dettagli e le fonti.",
                 "beschr": "Pensione per cani, asilo, dog sitter ed educazione cinofila in Svizzera: quando serve un'autorizzazione e dove chiederla. Con la fonte ufficiale per ogni indicazione."
+            },
+            "reisen": {
+                "name": "Viaggiare ed entrare in Svizzera con il cane",
+                "kurz": "Cosa chiede la Confederazione per entrare in Svizzera e per viaggiare all'estero.",
+                "unter": "tutta la Svizzera",
+                "h1": "Viaggiare ed entrare in Svizzera con il cane: cosa chiede la Confederazione",
+                "titel": "Viaggiare con il cane: entrata in Svizzera e viaggi all'estero | Gassi-Kompass",
+                "lede": "Attraversare il confine con il cane: cosa chiede la Confederazione per entrare in Svizzera e per viaggiare all'estero.",
+                "bund_h2": "Regole della Confederazione",
+                "ort_p": "Cantoni e Comuni non regolano l'entrata in Svizzera. Durante il soggiorno con il tuo cane valgono le regole del Cantone e del Comune in cui ti trovi.",
+                "ort_link": "Cerca le regole di un luogo",
+                "beschr": "Attraversare il confine con il cane: cosa chiede la Confederazione per entrare in Svizzera e per viaggiare all'estero. Con fonti ufficiali."
+            },
+            "wild": {
+                "name": "Cani, selvaggina e pascoli",
+                "kurz": "Cosa vale se il tuo cane incontra selvaggina o se passate vicino a pascoli con bestiame.",
+                "unter": "per Cantone",
+                "h1": "Cani, selvaggina e pascoli: regole per Cantone",
+                "titel": "Cane, selvaggina, pascoli e cani da protezione: regole per Cantone | Gassi-Kompass",
+                "lede": "Cosa vale se il tuo cane incontra selvaggina o se passate vicino a pascoli con bestiame e cani da protezione delle greggi: zone protette, zone di tranquillità per la fauna e regole dei Cantoni.",
+                "bund_h2": "In tutta la Svizzera",
+                "kt_h2": "Per Cantone",
+                "kt_p": "Scegli un Cantone per i dettagli e le fonti.",
+                "beschr": "Cosa vale se il tuo cane incontra selvaggina o se passate vicino a pascoli con bestiame e cani da protezione delle greggi: zone protette, zone di tranquillità per la fauna e regole dei Cantoni. Con fonti ufficiali."
+            },
+            "aufgabe": {
+                "name": "Cani d'assistenza, di servizio e da lavoro",
+                "kurz": "Cani d'assistenza, di servizio, di salvataggio, da caccia e da protezione, sport cinofilo: eccezioni e requisiti.",
+                "unter": "per Cantone",
+                "h1": "Cani d'assistenza, di servizio e da lavoro: eccezioni e requisiti per Cantone",
+                "titel": "Cane d'assistenza, cane di servizio, cane da caccia: regole per Cantone | Gassi-Kompass",
+                "lede": "Cani d'assistenza, cani di servizio e di salvataggio, cani da caccia, cani da protezione delle greggi e sport cinofilo: quali eccezioni e requisiti prevedono i Cantoni e la Confederazione.",
+                "bund_h2": "In tutta la Svizzera",
+                "kt_h2": "Per Cantone",
+                "kt_p": "Scegli un Cantone per i dettagli e le fonti.",
+                "beschr": "Cani d'assistenza, cani di servizio e di salvataggio, cani da caccia, cani da protezione delle greggi e sport cinofilo: quali eccezioni e requisiti prevedono i Cantoni e la Confederazione. Con fonti ufficiali."
             },
             "vermisst": {
                 "name": "Cane smarrito o trovato",
@@ -1182,7 +1304,7 @@ TEXTE["en"] = {
     "stempel": "Checked on {d}",
     "quelle": "Source:", "quellen": "Sources:",
     "sprung": {"label": "On this page", "wald": "Forest", "leine": "Leash and access", "pflichten": "Obligations",
-               "neuer-hund": "New dog", "vermisst": "Lost dog", "gewerbe": "Professional", "gemeinden": "Municipalities",
+               "neuer-hund": "New dog", "vermisst": "Lost dog", "gewerbe": "Professional", "wild": "Wildlife and grazing", "aufgabe": "Working dogs", "gemeinden": "Municipalities",
                "themen": "Topics", "kantone": "Cantons", "quellen": "Sources"},
     "fuss_recht": "<strong>Not legal advice.</strong> The law, the ordinance and the signs on site are binding. Gassi-Kompass is a private project and not a service of a canton or a municipality.",
     "fuss_fehler": "Is something wrong or missing? Write to {mail}.",
@@ -1237,6 +1359,8 @@ TEXTE["en"] = {
     "gewerbe_h2": "Caring for and training dogs professionally {im}",
     "gewerbe_bund": "From how many animals or places a care service, an animal shelter or a breeder needs a permit is set for all of Switzerland by the federal Animal Welfare Ordinance.",
     "gewerbe_bund_link": "Federal rules",
+    "wild_h2": "Wildlife and grazing animals {im}",
+    "aufgabe_h2": "Assistance, service and working dogs {im}",
     "neu_h2": "A new dog {im}: the steps",
     "neu_p": "Have you taken on a dog or are you about to? Here is the information on this page in the order in which it becomes important for you. Details and sources are under each point.",
     "neu_wald": "Leash in the forest",
@@ -1382,6 +1506,42 @@ TEXTE["en"] = {
             "kt_h2": "By canton",
             "kt_p": "Choose a canton for details and sources.",
             "beschr": "Dog boarding, dog day care, dog sitters and dog schools in Switzerland: when a permit is needed and where you apply for it. With the official source for every piece of information."
+        },
+        "reisen": {
+            "name": "Travelling and entering Switzerland with a dog",
+            "kurz": "What the Confederation requires for entering Switzerland and for travelling abroad.",
+            "unter": "all of Switzerland",
+            "h1": "Travelling and entering Switzerland with a dog: federal requirements",
+            "titel": "Travelling with a dog: entering Switzerland and travelling abroad | Gassi-Kompass",
+            "lede": "Crossing the border with your dog: what the Confederation requires for entering Switzerland and for travelling abroad.",
+            "bund_h2": "Federal rules",
+            "ort_p": "Cantons and municipalities do not regulate entry into Switzerland. During your stay with your dog, the rules of the canton and the municipality where you are apply.",
+            "ort_link": "Find the rules for a place",
+            "beschr": "Crossing the border with your dog: what the Confederation requires for entering Switzerland and for travelling abroad. With official sources."
+        },
+        "wild": {
+            "name": "Dogs, wildlife and grazing animals",
+            "kurz": "What applies if your dog meets wildlife or you pass pastures with livestock.",
+            "unter": "by canton",
+            "h1": "Dogs, wildlife and grazing animals: rules by canton",
+            "titel": "Dogs and wildlife, pastures and livestock guardian dogs: rules by canton | Gassi-Kompass",
+            "lede": "What applies if your dog meets wildlife or you pass pastures with livestock and livestock guardian dogs: protected areas, wildlife rest areas and the rules of the cantons.",
+            "bund_h2": "Throughout Switzerland",
+            "kt_h2": "By canton",
+            "kt_p": "Choose a canton for details and sources.",
+            "beschr": "What applies if your dog meets wildlife or you pass pastures with livestock and livestock guardian dogs: protected areas, wildlife rest areas and the rules of the cantons. With official sources."
+        },
+        "aufgabe": {
+            "name": "Assistance, service and working dogs",
+            "kurz": "Assistance, service, rescue, hunting and livestock guardian dogs and dog sports: exceptions and requirements.",
+            "unter": "by canton",
+            "h1": "Assistance, service and working dogs: exceptions and requirements by canton",
+            "titel": "Assistance dog, service dog, hunting dog: rules by canton | Gassi-Kompass",
+            "lede": "Assistance dogs, service and rescue dogs, hunting dogs, livestock guardian dogs and dog sports: which exceptions and requirements the cantons and the Confederation have.",
+            "bund_h2": "Throughout Switzerland",
+            "kt_h2": "By canton",
+            "kt_p": "Choose a canton for details and sources.",
+            "beschr": "Assistance dogs, service and rescue dogs, hunting dogs, livestock guardian dogs and dog sports: which exceptions and requirements the cantons and the Confederation have. With official sources."
         },
         "vermisst": {
             "name": "Dog lost or found",
@@ -1921,8 +2081,31 @@ def pruefe(quellen, welt, bund, orte):
             for c in b["karten"]:
                 karte(c, wo, True)
             for t in THEMEN:
-                if t.get("feld") and sum(1 for c in b["karten"] if c.get("id") == t["id"]) != 1:
+                n = sum(1 for c in b["karten"] if c.get("id") == t["id"])
+                if t.get("feld") and not t.get("ruht") and n != 1:
                     fehler.append(f"{wo}: genau eine Karte braucht \"id\": \"{t['id']}\" (Themenseite /thema/{t['id']}/)")
+                elif t.get("ruht") and n > 1:
+                    fehler.append(f"{wo}: höchstens eine Karte darf \"id\": \"{t['id']}\" tragen (Themenseite /thema/{t['id']}/)")
+        if "themen" in b:  # Themen nur des Bundes (Reisen): {"<bund>": {"text": wahlweise, "karten": mindestens zwei}}
+            if not isinstance(b["themen"], dict) or not b["themen"]:
+                fehler.append(f"{wo}, themen: ein Objekt mit den Schlüsseln {', '.join(BUND_THEMEN)}")
+            else:
+                for name, block in b["themen"].items():
+                    ort = f"{wo}, themen.{name}"
+                    if name not in BUND_THEMEN:
+                        fehler.append(f"{ort}: unbekanntes Thema (möglich: {', '.join(BUND_THEMEN)})")
+                        continue
+                    if not isinstance(block, dict) or set(block) - {"text", "karten"}:
+                        fehler.append(f"{ort}: nur die Schlüssel 'text' (wahlweise) und 'karten'")
+                        continue
+                    if "text" in block and not (isinstance(block["text"], str) and block["text"].strip()):
+                        fehler.append(f"{ort}: 'text' ist leer. Ganz weglassen oder ein bis drei Sätze")
+                    karten = block.get("karten")
+                    if not isinstance(karten, list) or len(karten) < 2 or not all(isinstance(c, dict) for c in karten):
+                        fehler.append(f"{ort}: 'karten' braucht mindestens zwei Karten")
+                        continue
+                    for c in karten:
+                        karte(c, ort, False)
     if len(verzeichnis) < 2000 or {x[2] for x in verzeichnis.values()} != alle:
         fehler.append("data/orte.json: Verzeichnis ist unvollständig (weniger als 2000 Gemeinden oder nicht 26 Kantone)")
     namen = {x[1] for x in verzeichnis.values()}
@@ -1981,6 +2164,30 @@ def bund_ziel():
 
 def thema_pfad(tid):
     return f"{PRAEFIX[LANG]}/thema/{tid}/"
+
+
+def thema_da(t, lang=None):
+    """Hat das Thema in dieser Sprache Daten? Ein Thema mit 'bund', wenn schweiz.json den Block 'themen.<bund>' hat.
+    Ein Thema mit 'ruht', wenn schweiz.json eine Karte mit seiner id hat oder ein Kanton das Feld. Alle anderen immer.
+    Ohne Daten gibt es in der Sprache keine Seite, keinen Link, keinen Abschnitt und keinen Eintrag in Sitemap und Suche."""
+    lang = lang or LANG
+    b = W[lang].get("b") or {}
+    if t.get("bund"):
+        return bool((b.get("themen") or {}).get(t["bund"]))
+    if t.get("ruht"):
+        return (any(c.get("id") == t["id"] for c in b.get("karten", []))
+                or any(k.get(t["feld"]) for k in W[lang]["k"]))
+    return True
+
+
+def themen_da():
+    """Die Themen mit Daten in der Sprache der Seite, in der Reihenfolge von THEMEN."""
+    return [t for t in THEMEN if thema_da(t)]
+
+
+def thema_alt(t):
+    """Sprachfassungen einer Themenseite für hreflang und Sprachwahl: Sprachen mit Kantonen, in denen das Thema Daten hat."""
+    return {l: f'{PRAEFIX[l]}/thema/{t["id"]}/' for l in SPRACHEN if W[l]["k"] and thema_da(t, l)}
 
 
 def in_sprache(lang):
@@ -2407,6 +2614,40 @@ SYNONYME = {
            ["free", "=off", "=run"],
            ["moving", "move", "relocation", "=arrival"]],
 }
+# Gruppen der Themen, die ruhen dürfen (THEMEN mit 'bund' oder 'ruht'): Sie gelten in einer Sprache erst, wenn das Thema
+# dort Daten hat (thema_da). Gezählt am 16. Dezember 2026 auf den deutschen Seiten: «wild» (55 Seiten), «jagd» (56),
+# «weide» (22) und «ausland» (19) stehen zu oft und lösen die Gruppe nur aus («=»), ebenso Wörter, die als Wortanfang
+# Fremdes träfen («=zoll» träfe «Zollikon», «=grenze» «Grenzen»).
+SYNONYME_THEMEN = {
+    "reisen": {
+        "de": [["einreise", "einreisen", "ausreise", "reisen", "heimtierpass", "tollwut", "tollwutimpfung", "=reise",
+                "=grenze", "=zoll", "=ferien", "=urlaub", "=ausland"]],
+        "fr": [["voyage", "voyager", "passeport", "douane", "rage", "=frontiere", "=etranger", "=vacances", "=entree"]],
+        "it": [["viaggio", "viaggi", "viaggiare", "passaporto", "dogana", "rabbia", "=frontiera", "=estero", "=vacanze",
+                "=entrata"]],
+        "en": [["travel", "travelling", "passport", "rabies", "customs", "=entry", "=border", "=abroad", "=holiday",
+                "=holidays"]]},
+    "wild": {
+        "de": [["wildtier", "wildtiere", "wildruhezone", "wildschutzgebiet", "wildschutz", "weidetiere", "weidevieh", "vieh",
+                "nutztiere", "herdenschutzhund", "herdenschutz", "mutterkuh", "wildern", "hetzen", "=wild", "=weide",
+                "=kuh", "=kuhe", "=schafe"]],
+        "fr": [["faune", "gibier", "sauvage", "paturage", "betail", "troupeau", "=vaches", "=moutons", "=reserve",
+                "=district"]],
+        "it": [["selvaggina", "selvatici", "selvatica", "fauna", "pascolo", "pascoli", "bestiame", "gregge", "mandria",
+                "=mucche", "=pecore", "=bandita", "=riserva"]],
+        "en": [["wildlife", "wild", "grazing", "livestock", "cattle", "herd", "herding", "sheep", "cows", "=game",
+                "=guardian", "=pasture"]]},
+    "aufgabe": {
+        "de": [["assistenzhund", "blindenhund", "blindenfuhrhund", "fuhrhund", "diensthund", "polizeihund", "rettungshund",
+                "lawinenhund", "suchhund", "therapiehund", "jagdhund", "begleithund", "hundesport", "agility",
+                "arbeitshund", "=behindert"]],
+        "fr": [["assistance", "aveugle", "sauvetage", "avalanche", "therapie", "agility", "=guide", "=handicap",
+                "=policier", "=service"]],
+        "it": [["assistenza", "ciechi", "salvataggio", "valanga", "valanghe", "terapia", "agility", "=guida", "=polizia",
+                "=servizio"]],
+        "en": [["assistance", "rescue", "avalanche", "therapy", "agility", "=guide", "=blind", "=police", "=service",
+                "=working", "=disabled", "=sport"]]},
+}
 # Wörter, die in einer Frage nichts eingrenzen: das Wort für Hund (jede Seite handelt von Hunden) und
 # Funktionswörter. Die Suche auf den Seiten lässt sie weg, solange ein anderes Wort übrig bleibt: Aus «Wo darf
 # mein Hund frei laufen» wird «frei laufen», aus «cani smarriti» wird «smarriti». Normiert wie such_norm().
@@ -2532,7 +2773,7 @@ def such_verzeichnis(lang, eintraege):
         for h, _, t in bloecke:
             woerter.update(such_norm(h + " " + t).split())
     gruppen = []
-    for gruppe in SYNONYME[lang]:
+    for gruppe in SYNONYME[lang] + [g for t in themen_da() for g in SYNONYME_THEMEN.get(t["id"], {}).get(lang, [])]:
         if any(x.startswith(w) for w in gruppe if not w.startswith("=") for x in woerter):
             gruppen.append(gruppe)
         else:
@@ -2701,7 +2942,7 @@ def themenleiste(ohne=None):
     return ('<div class="plates small liste">'
             + "".join(tafel(thema_pfad(t["id"]), S["themen"][t["id"]]["name"],
                                     S["themen"][t["id"]].get("unter", S["thema"]["alle"]))
-                      for t in THEMEN if t["id"] != ohne)
+                      for t in themen_da() if t["id"] != ohne)
             + '</div>')
 
 
@@ -2720,7 +2961,7 @@ def andere_kantone(text):
 def themenkacheln():
     """Startseite: eine Tafel pro Themenseite, mit einem Satz, was man dort findet."""
     teile = []
-    for t in THEMEN:
+    for t in themen_da():
         tt = S["themen"][t["id"]]
         teile.append(f'<a class="topic" href="{thema_pfad(t["id"])}"><span class="topic-name">{e(tt["name"])}</span>'
                      f'<span class="topic-text">{e(tt["kurz"])}</span></a>')
@@ -2898,6 +3139,9 @@ def seite_schweiz(Q):
     ids = [c.get("id") or f"karte-{i + 1}" for i, c in enumerate(bund["karten"])]
     karten = "".join(karte(c, Q, benutzt, anker=ids[i]) for i, c in enumerate(bund["karten"]))
     uebersicht = blick([(f"#{ids[i]}", c["titel"], "", c["wert"]) for i, c in enumerate(bund["karten"])], b["h2"])
+    # Themen nur des Bundes (Reisen): eine Zeile nach den Karten, sobald es die Seite in dieser Sprache gibt
+    nur_bund = "".join(f'\n<p><a class="text-link" href="{thema_pfad(t["id"])}" data-thema-link="{t["id"]}">'
+                       f'{e(S["themen"][t["id"]]["name"])}</a></p>' for t in themen_da() if t.get("bund"))
     da = erfasste()
     offen = json.dumps({kid: KANTONSNAMEN[LANG][kid] for kid, _ in KANTONE_ALLE if kid not in da}, ensure_ascii=False)
     inhalt = f"""<section class="hero"><!--KRUMEN-->
@@ -2910,7 +3154,7 @@ def seite_schweiz(Q):
 <section class="sec" id="pflichten">
 <div class="sec-head"><h2>{b["h2"]}</h2></div>
 {uebersicht}
-<div class="cards">{karten}</div>
+<div class="cards">{karten}</div>{nur_bund}
 </section>
 <section class="sec" id="kantone">
 <div class="sec-head"><h2>{b["kt_h2"]}</h2><p>{b["kt_p"]}</p></div>
@@ -3102,6 +3346,8 @@ def zonenliste(zonen, je, f, Q, benutzt, quelle):
 def seite_thema(t, Q):
     """Vergleich aller Kantone, die es in der Sprache der Seite gibt, zu einem Thema. Alle Angaben
     stammen aus den Kantonsdateien dieser Sprache. Die übrigen Kantone stehen in einer Zeile darunter."""
+    if t.get("bund"):
+        return seite_thema_bund(t, Q)
     if t.get("feld"):
         return seite_thema_feld(t, Q)
     benutzt = []
@@ -3165,7 +3411,7 @@ def seite_thema(t, Q):
 </section>"""
     return seite(pfad, T["titel"].format(name=tt["name"]), tt["beschr"], inhalt,
                  [(S["start"], start), (tt["name"], pfad)], min(k["geprueft"] for k in kantone), benutzt, Q,
-                 alt={l: f'{PRAEFIX[l]}/thema/{t["id"]}/' for l in SPRACHEN if W[l]["k"]}, skripte=AUFKLAPPEN)
+                 alt=thema_alt(t), skripte=AUFKLAPPEN)
 
 
 def seite_thema_feld(t, Q):
@@ -3178,8 +3424,9 @@ def seite_thema_feld(t, Q):
     kantone = [k for k in W[LANG]["k"] if k.get(t["feld"])]
     bl, bpfad = bund_ziel()
     oben = ""
-    if bund:
-        c = next(c for c in bund["karten"] if c.get("id") == t["id"])
+    # Bei Themen mit 'ruht' ist die Karte des Bundes wahlweise, bei den anderen prüft pruefe(), dass es sie gibt.
+    c = next((c for c in bund["karten"] if c.get("id") == t["id"]), None) if bund else None
+    if c:
         oben = (f'<section class="sec"><div class="sec-head"><h2>{tt["bund_h2"]}</h2></div>'
                 f'<div class="cards">{karte(c, Q, benutzt, link=bpfad)}</div></section>')
     zeilen = []
@@ -3209,11 +3456,42 @@ def seite_thema_feld(t, Q):
 {themenleiste(t["id"])}
 <p><a class="text-link" href="{start}">{S["bund"]["suche"]}</a></p>
 </section>"""
-    stand = min([k["geprueft"] for k in kantone] + ([bund["geprueft"]] if bund else [])
+    stand = min([k["geprueft"] for k in kantone] + ([bund["geprueft"]] if c else [])
                 or [min(k["geprueft"] for k in W[LANG]["k"])])
     return seite(pfad, tt["titel"], tt["beschr"], inhalt, [(S["start"], start), (tt["name"], pfad)],
-                 stand, benutzt, Q, alt={l: f'{PRAEFIX[l]}/thema/{t["id"]}/' for l in SPRACHEN if W[l]["k"]},
+                 stand, benutzt, Q, alt=thema_alt(t),
                  skripte=AUFKLAPPEN)
+
+
+def seite_thema_bund(t, Q):
+    """Themenseite nur des Bundes ('reisen'): die Karten aus dem Block 'themen.<bund>' der schweiz.json dieser Sprache,
+    in zwei Spalten wie auf /schweiz/, davor wahlweise der Text des Blocks. Keine Kantone, keine Zahl. Darunter der Satz,
+    dass Kantone und Gemeinden die Einreise nicht regeln, mit Link zur Startseite. Nur bauen, wenn thema_da(t)."""
+    benutzt = []
+    tt = S["themen"][t["id"]]
+    start = PRAEFIX[LANG] + "/"
+    bund = W[LANG]["b"]
+    block = bund["themen"][t["bund"]]
+    text = f'<p>{e(block["text"])}</p>' if block.get("text") else ""
+    karten = "".join(karte(c, Q, benutzt) for c in block["karten"])
+    pfad = thema_pfad(t["id"])
+    inhalt = f"""<section class="hero thema"><!--KRUMEN-->
+<h1>{e(tt["h1"])}</h1>
+<p class="lede">{e(tt["lede"])}</p>
+{hinweis_seite()}
+</section>
+<section class="sec" data-thema-bund>
+<div class="sec-head"><h2>{tt["bund_h2"]}</h2>{text}</div>
+<div class="cards">{karten}</div>
+<p>{e(tt["ort_p"])}</p>
+<p><a class="text-link" href="{start}">{tt["ort_link"]}</a></p>
+</section>
+<section class="sec">
+<div class="sec-head"><h2>{S["thema"]["weitere_h2"]}</h2></div>
+{themenleiste(t["id"])}
+</section>"""
+    return seite(pfad, tt["titel"], tt["beschr"], inhalt, [(S["start"], start), (tt["name"], pfad)],
+                 bund["geprueft"], benutzt, Q, alt=thema_alt(t))
 
 
 def seite_ueber(Q):
@@ -3574,7 +3852,7 @@ def baue(Q, orte):
         if bund:
             urls.append((f"{start}schweiz/", bund["geprueft"]))
             schreibe(f"{start}schweiz/index.html", mit_suche(f"{start}schweiz/", "bund", seite_schweiz(Q)))
-        for t in THEMEN:
+        for t in themen_da():  # ein ruhendes Thema hat in dieser Sprache keine Seite
             schreibe(f'{start}thema/{t["id"]}/index.html', mit_suche(f'{start}thema/{t["id"]}/', "thema", seite_thema(t, Q)))
             urls.append((f'{start}thema/{t["id"]}/', aeltester))
         if vergleich_da(lang):  # Zwei Kantone vergleichen: erst ab zwei Kantonen in dieser Sprache
