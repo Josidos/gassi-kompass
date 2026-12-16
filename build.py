@@ -1525,11 +1525,11 @@ TEXTE["en"] = {
             "unter": "by canton",
             "h1": "Dogs, wildlife and grazing animals: rules by canton",
             "titel": "Dogs and wildlife, pastures and livestock guardian dogs: rules by canton | Gassi-Kompass",
-            "lede": "What applies if your dog meets wildlife or you pass pastures with livestock and livestock guardian dogs: protected areas, wildlife rest areas and the rules of the cantons.",
+            "lede": "What applies if your dog meets wildlife or you pass pastures with livestock and livestock guardian dogs: protected areas, wildlife quiet zones and the rules of the cantons.",
             "bund_h2": "Throughout Switzerland",
             "kt_h2": "By canton",
             "kt_p": "Choose a canton for details and sources.",
-            "beschr": "What applies if your dog meets wildlife or you pass pastures with livestock and livestock guardian dogs: protected areas, wildlife rest areas and the rules of the cantons. With official sources."
+            "beschr": "What applies if your dog meets wildlife or you pass pastures with livestock and livestock guardian dogs: protected areas, wildlife quiet zones and the rules of the cantons. With official sources."
         },
         "aufgabe": {
             "name": "Assistance, service and working dogs",
