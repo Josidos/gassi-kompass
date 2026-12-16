@@ -32,7 +32,7 @@
     "einleitung": "The cantonal Jagdverordnung (Hunting Ordinance) and Veterinärverordnung (Veterinary Ordinance) name no places where dogs are banned. The ordinance and the signs of your municipality are binding. One example: Andermatt does not allow dogs at these places (ordinance as of 2008).",
     "punkte": [
       "schools, churches and cemeteries",
-      "hospitals, offices and food shops",
+      "hospitals, government offices and food shops",
       "ski runs, ski practice areas and cross-country ski trails"
     ],
     "quellen": [
@@ -58,7 +58,7 @@
       "titel": "Course",
       "marke": "Individual case",
       "ton": "note",
-      "wert": "only on order",
+      "wert": "only if ordered",
       "text": "The Veterinärverordnung names no general course requirement. If you do not fulfil your duties as an owner, a bite is reported or your dog stands out in its behaviour, the cantonal veterinarian can order attendance at a training course.",
       "quellen": [
         "ur_vetv"
@@ -69,7 +69,7 @@
       "marke": "Compulsory",
       "ton": "must",
       "wert": "Municipality and AMICUS",
-      "text": "Dogs kept in the canton of Uri must be registered in the AMICUS database. Municipalities and the Kantonspolizei (cantonal police) check identification and registration and report unregistered dogs to the cantonal veterinarian. You show the dog registration certificate on request. For this you report the dog to your municipality. The period is stated in its ordinance. Examples: In Silenen you report dogs older than three months within 30 days, likewise passing on and death. Altdorf requires registration or deregistration with the Einwohnerkontrolle (residents' registration office) at the latest 30 days after a change of owner or the death of the dog.",
+      "text": "Dogs kept in the canton of Uri must be registered in the AMICUS database. Municipalities and the Kantonspolizei (cantonal police) check identification and registration and report unregistered dogs to the cantonal veterinarian. You show the dog registration certificate on request. In addition, you report the dog to your municipality. The period is stated in its ordinance. Examples: In Silenen you report dogs older than three months within 30 days, likewise if you pass the dog on or it dies. Altdorf requires registration or deregistration with the Einwohnerkontrolle (residents' registration office) at the latest 30 days after a change of owner or the death of the dog.",
       "quellen": [
         "ur_vetv",
         "ur_vetr",
@@ -95,7 +95,7 @@
       "marke": "Individual case",
       "ton": "note",
       "wert": "no list named",
-      "text": "The cantonal Veterinärverordnung and Veterinärreglement (veterinary regulations) name no dog breeds. The cantonal veterinarian is the reporting office for incidents with dangerous dogs and orders measures in individual cases: instructions on training and supervision, a leash and muzzle requirement, a behaviour test, a training course and, in serious cases, a ban on keeping dogs or seizure. Measures that another canton has ordered with legal effect in an individual case also apply in the canton of Uri.",
+      "text": "The cantonal Veterinärverordnung and Veterinärreglement (veterinary regulations) name no dog breeds. The cantonal veterinarian is the reporting office for incidents with dangerous dogs and orders measures in individual cases: instructions on training and supervision, a leash and muzzle requirement, a temperament test, a training course and, in serious cases, a ban on keeping dogs or seizure. Measures that another canton has ordered with legal effect in an individual case also apply in the canton of Uri.",
       "quellen": [
         "ur_vetv",
         "ur_vetr"
@@ -106,7 +106,7 @@
       "marke": "Rule",
       "ton": "note",
       "wert": "Dog under control at all times",
-      "text": "You must have your dog under control at all times. Dogs that demonstrably pursue game and whose owner has already been warned once may be made harmless by the game wardens. Bite injuries that need medical or veterinary treatment are reported by doctors, veterinarians, dog trainers, the police and municipalities to the Veterinärdienst der Urkantone (veterinary service of the original cantons). Whether and where you must pick up dog mess is stated in the ordinance of your municipality. Silenen and Andermatt require it on public land and on other people's land.",
+      "text": "You must have your dog under control at all times. Dogs that demonstrably pursue game and whose owner has already been warned once may be neutralised by the game wardens. Bite injuries that need medical or veterinary treatment are reported by doctors, veterinarians, dog trainers, the police and municipalities to the Veterinärdienst der Urkantone (veterinary service of the founding cantons). Whether and where you must pick up dog mess is stated in the ordinance of your municipality. Silenen and Andermatt require it on public land and on other people's land.",
       "quellen": [
         "ur_vdu_tierschutz",
         "ur_kjsv",
@@ -118,7 +118,7 @@
   "vergleich": {
     "wald": "1.4. to 31.7., up to 50 metres from the forest edge",
     "haft": "not named in cantonal law",
-    "kurs": "only on order",
+    "kurs": "only if ordered",
     "rassen": "no list named",
     "steuer": "depending on the municipality",
     "anm": "Municipality and AMICUS"

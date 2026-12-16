@@ -5,7 +5,7 @@
   "kurz": "NW",
   "wald": {
     "saison": false,
-    "text": "The cantonal Hundegesetz (Dog Act), Jagdverordnung (Hunting Ordinance) and Waldgesetz (Forest Act) contain no requirement to keep dogs on a leash (lead) in the forest on fixed dates. However, you may not let your dog run free unsupervised anywhere. In the canton's 14 wildlife quiet zones, a leash requirement applies in winter and spring, depending on the zone until 30 April, 15 May or 15 June. During this time you may enter the zones only on the paths marked in red on the plans of the ordinance. Information boards are posted on site. The fixed penalty for breaching the leash requirement there is CHF 150. Dogs that roam unsupervised in game refuges and pick up game tracks, follow, chase or kill game are regarded as poaching and may be killed by the game wardens. If possible, you will be warned the first time.",
+    "text": "The cantonal Hundegesetz (Dog Act), Jagdverordnung (Hunting Ordinance) and Waldgesetz (Forest Act) contain no requirement to keep dogs on a leash (lead) in the forest on fixed dates. However, you may not let your dog run free unsupervised anywhere. In the canton's 14 wildlife quiet zones (Wildruhegebiete), a leash requirement applies in winter and spring, depending on the zone until 30 April, 15 May or 15 June. During this time you may enter the zones only on the paths marked in red on the plans of the ordinance. Information boards are posted on site. The fixed penalty for breaching the leash requirement there is CHF 150. Dogs that roam unsupervised in game refuges and pick up game tracks, or follow, chase or kill game, count as dogs chasing or hunting game and may be killed by the game wardens. If possible, you will be warned the first time.",
     "quellen": [
       "nw_hug",
       "nw_jsv",
@@ -19,7 +19,7 @@
       "in the wildlife quiet zones Lauelenegg-Nätschen, Arven-Scheligsee and Scheidegg from 15 December to 15 June",
       "in the wildlife quiet zones Brennwald, Buochserhorn, Musenalp, Steinalperwald, Wingarten, Stanserhorn Südflanke, Schinberg, Brisen, Arvigrat-Dürrenboden and Schwendli from 15 December to 30 April",
       "in the wildlife quiet zone Trübsee/Alpelen from 1 November to 15 May",
-      "in the federal hunting ban area (Jagdbanngebiet) Huetstock, under the federal rules for hunting ban areas (page of the Bundesamt für Umwelt (Federal Office for the Environment) as of 2024)",
+      "in the federal no-hunting area (Jagdbanngebiet) Huetstock, under the federal rules for federal no-hunting areas (page of the Bundesamt für Umwelt, Federal Office for the Environment, as of 2024)",
       "wherever the Regierungsrat (cantonal government) has ordered a leash or muzzle requirement",
       "if the cantonal veterinarian orders it for your dog in an individual case"
     ],
@@ -35,7 +35,7 @@
     "punkte": [
       "cemeteries",
       "playgrounds",
-      "beach baths"
+      "lidos"
     ],
     "quellen": [
       "nw_hug",
@@ -59,7 +59,7 @@
       "titel": "Course",
       "marke": "Individual case",
       "ton": "note",
-      "wert": "only on order",
+      "wert": "only if ordered",
       "text": "The Hundegesetz and Hundeverordnung name no general course requirement. The cantonal veterinarian can order attendance at a training course: after a reported bite injury, in the case of a serious suspicion of a threat, in the case of conspicuous behaviour or if someone does not fulfil their duties as an owner. The canton supports courses on dog keeping and dog training with money from the dog tax.",
       "quellen": [
         "nw_hug",
@@ -103,7 +103,7 @@
       "marke": "Individual case",
       "ton": "note",
       "wert": "no list named",
-      "text": "The Hundegesetz, the Hundeverordnung and the canton's page on dangerous dogs name no dog breeds. Bite injuries and threats by dogs are reported to the cantonal veterinarian, at the Veterinärdienst der Urkantone (veterinary service of the original cantons). The cantonal veterinarian can order measures, for example a leash or muzzle requirement, a behaviour test or, in serious cases, a ban on keeping dogs. Legally binding orders of another canton also apply in Nidwalden. Breeding that aims at aggressiveness is forbidden.",
+      "text": "The Hundegesetz, the Hundeverordnung and the canton's page on dangerous dogs name no dog breeds. Bite injuries and threats by dogs are reported to the cantonal veterinarian, at the Veterinärdienst der Urkantone (veterinary service of the founding cantons). The cantonal veterinarian can order measures, for example a leash or muzzle requirement, a temperament test or, in serious cases, a ban on keeping dogs. Legally binding orders of another canton also apply in Nidwalden. Breeding that aims at aggressiveness is forbidden.",
       "quellen": [
         "nw_hug",
         "nw_huv",
@@ -115,7 +115,7 @@
       "marke": "Rule",
       "ton": "must",
       "wert": "Pick up dog mess, supervise your dog",
-      "text": "You pick up your dog's mess on public land and on other people's private land and dispose of it. Letting your dog run free unsupervised is forbidden. You make sure that it does not enter private gardens and meadows in advanced growth without consent. Fixed penalties: dog mess not removed CHF 100, dog not properly confined or supervised CHF 100, dog deliberately provoked CHF 300.",
+      "text": "You pick up your dog's mess on public land and on other people's private land and dispose of it. Letting your dog run free unsupervised is forbidden. You make sure that it does not enter private gardens and meadows with grass at an advanced stage of growth without consent. Fixed penalties: dog mess not removed CHF 100, dog not properly confined or supervised CHF 100, dog deliberately provoked CHF 300.",
       "quellen": [
         "nw_hug",
         "nw_kobv"
@@ -125,7 +125,7 @@
   "vergleich": {
     "wald": "no fixed leash period, leash in 14 wildlife quiet zones in winter and spring",
     "haft": "not named in the Hundegesetz",
-    "kurs": "only on order",
+    "kurs": "only if ordered",
     "rassen": "no list named",
     "steuer": "CHF 120 per year, cantonal",
     "anm": "Amt für Justiz (Office of Justice), within 3 months of birth"

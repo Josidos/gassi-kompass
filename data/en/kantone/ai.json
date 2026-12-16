@@ -5,7 +5,7 @@
   "kurz": "AI",
   "wald": {
     "saison": false,
-    "text": "The cantonal Hundegesetz (Dog Act), Verordnung zum Hundegesetz (ordinance to the Dog Act) and Verordnung zum Jagdgesetz (ordinance to the Hunting Act) contain no requirement to keep dogs on a leash (lead) in the forest on fixed dates. On the alpine pastures, however, your dog should be kept on a leash for the whole alpine season. Dogs that pursue game without authorisation may be killed by the game warden or the people he appoints.",
+    "text": "The cantonal Hundegesetz (Dog Act), Verordnung zum Hundegesetz (ordinance to the Dog Act) and Verordnung zum Jagdgesetz (ordinance to the Hunting Act) contain no requirement to keep dogs on a leash (lead) in the forest on fixed dates. On the alpine pastures, however, your dog must be kept on a leash for the whole alpine season. Dogs that pursue game without authorisation may be killed by the game warden or persons appointed by the warden.",
     "quellen": [
       "ai_hug",
       "ai_huv",
@@ -29,8 +29,8 @@
   },
   "verbot": {
     "punkte": [
-      "rooms in which food is processed, prepared, stored or handed out. Guide dogs for the blind and the guest rooms of catering businesses are excepted if the responsible person allows dogs.",
-      "private gardens and meadows in advanced growth, if the entitled person has not consented",
+      "rooms in which food is processed, prepared, stored or handed out. Guide dogs for the blind and the guest areas of catering businesses are excepted if the responsible person allows dogs.",
+      "private gardens and meadows with grass at an advanced stage of growth, if the entitled person has not consented",
       "dog-free zones that your district has ordered"
     ],
     "quellen": [
@@ -53,7 +53,7 @@
       "marke": "Not compulsory",
       "ton": "none",
       "wert": "only in individual cases",
-      "text": "According to the canton, there has been no compulsory training for all dog owners since 1 January 2017. The Veterinäramt (cantonal veterinary office) can order attendance at dog courses in individual cases. The Hundegesetz names the dog owner course or training course as a measure that the district can order if you do not fulfil your duties or your dog is conspicuous.",
+      "text": "According to the canton, there has been no compulsory training for all dog owners since 1 January 2017. The Veterinäramt (cantonal veterinary office) can order attendance at dog courses in individual cases. The Hundegesetz names the dog owner course or training course as a measure that the district can order if you do not fulfil your duties or your dog's behaviour is conspicuous.",
       "quellen": [
         "ai_kurs",
         "ai_hug"
@@ -86,7 +86,7 @@
       "marke": "No list",
       "ton": "none",
       "wert": "no breed list",
-      "text": "The Hundegesetz and the Verordnung zum Hundegesetz name no banned breeds or breeds that require a permit. Measures are taken in individual cases: the district can order, among other things, a leash or muzzle requirement, a behaviour test or a course, and in serious cases a ban on keeping dogs or the destruction of the dog. You bear the costs. Incidents in which a dog seriously injures people or animals or is excessively aggressive must be reported to the district.",
+      "text": "The Hundegesetz and the Verordnung zum Hundegesetz name no banned breeds or breeds that require a permit. Measures are taken in individual cases: the district can order, among other things, a leash or muzzle requirement, a temperament test or a course, and in serious cases a ban on keeping dogs or the destruction of the dog. You bear the costs. Incidents in which a dog seriously injures people or animals or is excessively aggressive must be reported to the district.",
       "quellen": [
         "ai_hug",
         "ai_huv"
@@ -119,7 +119,7 @@
     ]
   },
   "durchsicht": {
-    "wer": "by the Veterinäramt beider Appenzell (cantonal veterinary office of both Appenzells)",
+    "wer": "by the Veterinäramt beider Appenzell (veterinary office of both Appenzell cantons)",
     "datum": "2026-11-26"
   },
   "vermisst": {
