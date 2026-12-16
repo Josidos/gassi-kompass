@@ -1,7 +1,7 @@
 {
   "id": "bl",
   "uebersetzt_aus": "de",
-  "original": "70bea6f50271",
+  "original": "7102b084609b",
   "kurz": "BL",
   "wald": {
     "saison": true,
@@ -176,6 +176,20 @@
       "bl_vet_tierschutz",
       "bl_hug",
       "bl_vet_hunde"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Basel-Landschaft, dogs must be on a leash all year round in wildlife quiet zones (Wildruhegebiete), and from 1 April to 31 July in the forest and near the forest. The hunting supervisors can shoot dogs that are chasing or hunting game, or stray dogs, in the forest after a warning has had no effect.",
+    "punkte": [
+      "Wildlife quiet zones: It is forbidden to leave the forest roads and signposted hiking trails and to lead dogs without a leash, including on the forest roads and signposted hiking trails that border them. The canton designates the wildlife quiet zones.",
+      "Breeding and nesting season: From 1 April to 31 July, all dogs must be kept on a leash in the forest and near the forest. Dogs that cannot be kept under control and leave the paths must also be on a leash outside this period. The municipalities check the leash requirement.",
+      "Dogs that are chasing or hunting game, or stray dogs, in the forest: The hunting supervisors can shoot them if a warning to the owner had no effect or if it cannot be established who owns the dog.",
+      "The owner must compensate the hunting party responsible for damage that a dog causes to game. The dog can be kept temporarily at the owner's expense until it is clear who owns it or what has happened.",
+      "Wildlife corridors: Wild animals must not be disturbed when they move through freely, in particular not by dogs running free."
+    ],
+    "quellen": [
+      "bl_wjg",
+      "bl_wjv"
     ]
   }
 }

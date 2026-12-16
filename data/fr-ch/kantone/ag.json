@@ -2,7 +2,7 @@
   "id": "ag",
   "kurz": "AG",
   "uebersetzt_aus": "de",
-  "original": "84990fa2ab5a",
+  "original": "7b89e4b76070",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -183,6 +183,18 @@
       "ag_tschv",
       "ag_huv",
       "ag_listenhunde"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton d'Argovie, les chiens doivent être tenus en laisse du 1er avril au 31 juillet en forêt et jusqu'à 50 m de la lisière. Les chiens errants qui braconnent ou mettent directement en danger des animaux sauvages peuvent être abattus à certaines conditions.",
+    "punkte": [
+      "Chiens errants : les membres de la société de chasse ainsi que les gardes-chasse peuvent les abattre s'ils sont surpris en train de braconner ou s'ils représentent un danger direct pour les animaux sauvages et ne peuvent pas être capturés. La condition est que la détentrice ou le détenteur ait reçu un avertissement écrit ou ne soit pas connu.",
+      "Les chiens surpris en train de tuer du gibier peuvent être abattus sur-le-champ.",
+      "En dehors de la période du 1er avril au 31 juillet, les chiens peuvent être conduits sans laisse sur les routes forestières, sous surveillance directe.",
+      "L'obligation de laisse en forêt ne s'applique pas aux chiens de chasse et de police lors d'une intervention et de la formation."
+    ],
+    "quellen": [
+      "ag_jagdv"
     ]
   }
 }

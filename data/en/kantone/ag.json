@@ -1,7 +1,7 @@
 {
   "id": "ag",
   "uebersetzt_aus": "de",
-  "original": "84990fa2ab5a",
+  "original": "7b89e4b76070",
   "kurz": "AG",
   "wald": {
     "saison": true,
@@ -183,6 +183,18 @@
       "ag_tschv",
       "ag_huv",
       "ag_listenhunde"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Aargau, dogs must be on a leash from 1 April to 31 July in the forest and up to 50 metres from the forest edge. Stray dogs that chase or hunt game or directly endanger wild animals may be shot under certain conditions.",
+    "punkte": [
+      "Stray dogs: Members of the hunting party and hunting supervisors can shoot them if they are found chasing or hunting game or pose an immediate danger to wild animals and cannot be caught. The condition is that the owner has been warned in writing or is not known.",
+      "Dogs found killing game may be shot on the spot.",
+      "Outside the period from 1 April to 31 July, dogs can be led without a leash on forest roads under direct supervision.",
+      "The leash requirement in the forest does not apply to hunting and police dogs on duty and in training."
+    ],
+    "quellen": [
+      "ag_jagdv"
     ]
   }
 }

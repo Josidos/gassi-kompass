@@ -2,7 +2,7 @@
   "id": "bl",
   "kurz": "BL",
   "uebersetzt_aus": "de",
-  "original": "70bea6f50271",
+  "original": "7102b084609b",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -176,6 +176,20 @@
       "bl_vet_tierschutz",
       "bl_hug",
       "bl_vet_hunde"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Basilea Campagna i cani devono stare al guinzaglio tutto l'anno nelle zone di tranquillità per la selvaggina, e dal 1° aprile al 31 luglio nel bosco e nelle sue vicinanze. La sorveglianza della caccia può abbattere i cani che cacciano la selvaggina o i cani randagi nel bosco dopo un ammonimento rimasto senza esito.",
+    "punkte": [
+      "Zone di tranquillità per la selvaggina: è vietato lasciare le strade forestali e i sentieri escursionistici segnalati e condurre cani senza guinzaglio, anche sulle strade forestali che le delimitano e sui sentieri escursionistici segnalati. Il Cantone designa le zone di tranquillità per la selvaggina.",
+      "Periodo di cova e di parto: dal 1° aprile al 31 luglio tutti i cani vanno tenuti al guinzaglio nel bosco e nelle sue vicinanze. I cani che non possono essere tenuti sotto controllo e lasciano i sentieri devono stare al guinzaglio anche al di fuori di questo periodo. I Comuni controllano l'obbligo di guinzaglio.",
+      "Cani che cacciano la selvaggina o cani randagi nel bosco: la sorveglianza della caccia può abbatterli se un ammonimento alla detentrice o al detentore è rimasto senza esito o se non si può chiarire a chi appartiene il cane.",
+      "La detentrice o il detentore risarcisce la società di caccia competente per i danni che un cane causa alla selvaggina. Il cane può essere custodito temporaneamente a spese della detentrice o del detentore, finché non è chiaro a chi appartiene o che cosa è successo.",
+      "Corridoi faunistici: gli animali selvatici non devono essere disturbati nel loro libero spostamento, in particolare non da cani lasciati liberi."
+    ],
+    "quellen": [
+      "bl_wjg",
+      "bl_wjv"
     ]
   }
 }

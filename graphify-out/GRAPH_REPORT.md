@@ -1,11 +1,11 @@
 # Graph Report - gassi-kompass  (2026-12-16)
 
 ## Corpus Check
-- Large corpus: 1237 files · ~801,822 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
+- Large corpus: 1237 files · ~807,289 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
 
 ## Summary
-- 2487 nodes · 5936 edges · 286 communities (212 shown, 74 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 262 edges (avg confidence: 0.94)
+- 2487 nodes · 5937 edges · 286 communities (212 shown, 74 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 263 edges (avg confidence: 0.94)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
@@ -20,25 +20,26 @@
 - Kanton Luzern (LU) / Luzern (Gemeinde, LU)
 - Kanton Zug (ZG) / Baar (Gemeinde, ZG)
 - Kanton Genf (GE) / Geprüft am 2026-11-28
-- main() / pruefe_uebersetzung()
-- build.py / seite_start()
+- build.py / seite()
+- seite_kanton() / wald()
 - abholen.yml / steps
 - seite_thema() / seite_thema_feld()
+- pruefe_uebersetzung() / hinweis_uebersetzung()
 - wandel.py / abruf()
 - Originalfassung auf Französisch / Geprüft am 2026-11-29
 - suche.js / seitenSuche()
 - Originalfassung auf Deutsch / Geprüft am 2026-11-17
 - seitenbilder.js / tippflaechen.js
 - Kanton Basel-Stadt (BS) / Riehen (Gemeinde, BS)
-- wald() / Aufbau
 - Kanton Wallis (VS) / Kantonsdateien (data/kantone/ und die Sprachor...
 - Kanton Bern (BE) / Server www.belex.sites.be.ch
+- Components / seite_schweiz()
 - graph.py / schicht_daten()
-- baue() / seite_gemeinde()
 - Kanton Schaffhausen (SH) / Neuhausen am Rheinfall (Gemeinde, SH)
 - steps / indexnow.yml
 - re / indexnow.py
-- seite_kanton() / qlinks()
+- kantonsraster() / Darstellung (überarbeitet am 18. November 2026)
+- baue() / seite_karte()
 - Kanton Uri (UR) / Geprüft am 2026-11-18
 - seiten.js / themaDa()
 - links.py / quellen.yml
@@ -47,16 +48,14 @@
 - Gassi-Kompass: Arbeitshandbuch / Freigaben
 - Der Wochenlauf / Regel: nur amtliche Quellen, jede Angabe im Lauf s...
 - Kanton Obwalden (OW) / Sachseln (Gemeinde, OW)
-- Components / sprungleiste()
 - hundezonen.py / sys
 - Ausbauliste / 9. Neue Themenfelder
-- Kanton Waadt (VD) / Server www.vd.ch
 - seite_vergleich() / Zwei Kantone vergleichen (gebaut am 16. Dezembe...
-- seite() / seite_quellen()
-- Handbuch: Generator und Seitenarten / ortsindex()
+- Kanton Waadt (VD) / Server www.vd.ch
 - orte.yml / steps
 - karte.js / baue()
 - hundezonen.yml / steps
+- Handbuch: Generator und Seitenarten / ortsindex()
 - Product / PRODUCT.md
 - Biel (Gemeinde, BE) / Server biel-bienne.tlex.ch
 - Ecublens (Gemeinde, VD) / Prilly (Gemeinde, VD)
@@ -73,7 +72,7 @@
 - torwaechter.py / glob
 - Kanton Neuenburg (NE) / Server www.ne.ch
 - SuchLeser / such_eintrag()
-- Protokoll / CHANGELOG.md
+- Protokoll / 2026-12-16, Sitzung am Nachmittag: Feld «Wild und Weide...
 - Grand-Saconnex (Gemeinde, GE) / Server www.grand-saconnex.ch
 - Gland (Gemeinde, VD) / Server www.gland.ch
 - archiv.py / protokoll()
@@ -89,6 +88,7 @@
 - links / steps
 - merken.js / zeigeListe()
 - Handbuch: Kette und Parallel-Läufe / Parallel-Läufe
+- pruefe() / heute()
 - orte.py / main()
 - Interlaken (Gemeinde, BE) / Interlaken: Gebührenverordnung [be_inte...
 - Ittigen (Gemeinde, BE) / Server www.ittigen.ch
@@ -307,6 +307,8 @@
 10. `Kanton Zürich (ZH)` - 40 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `Französische und italienische Daten` --references--> `wald()`  [INFERRED]
+  handbuch/uebersetzungen.md → build.py
 - `Datenfelder Kanton` --references--> `marke()`  [INFERRED]
   CLAUDE.md → tools/abholen.py
 - `Karte der Hundezonen: nichts von fremden Servern vor dem Klick auf «Karte laden», Standort nur nach eigenem Klick` --enforced_by--> `lade()`  [INFERRED]
@@ -315,8 +317,6 @@
   handbuch/generator.md → assets/suche.js
 - `Gemerkte Orte und Standort (gebaut am 16. Dezember 2026)` --references--> `mitDaten()`  [INFERRED]
   handbuch/generator.md → assets/suche.js
-- `Ein Kanton, eine Zeile (gebaut am 28. November 2026)` --references--> `kantonsformen()`  [INFERRED]
-  handbuch/generator.md → build.py
 
 ## Import Cycles
 - None detected.
@@ -367,13 +367,13 @@ Nodes (44): La Chaux-de-Fonds (Gemeinde, NE), Baar (Gemeinde, ZG), Risch (Gemein
 Cohesion: 0.11
 Nodes (38): Freilaufzonen einer Gemeinde (freilaufzonen), Bulle (Gemeinde, FR), Bernex (Gemeinde, GE), Carouge (Gemeinde, GE), Genf (Gemeinde, GE), Lancy (Gemeinde, GE), Meyrin (Gemeinde, GE), Onex (Gemeinde, GE) (+30 more)
 
-### Community 11 - "main() / pruefe_uebersetzung()"
+### Community 11 - "build.py / seite()"
 Cohesion: 0.10
-Nodes (25): dateien_von(), datenordner(), fehlende(), hinweis_uebersetzung(), kantonsformen(), lade(), lies(), main() (+17 more)
+Nodes (20): bund_ziel(), datenordner(), de_datum(), in_sprache(), kanton_titel(), lade(), lies(), quellen_von() (+12 more)
 
-### Community 12 - "build.py / seite_start()"
+### Community 12 - "seite_kanton() / wald()"
 Cohesion: 0.11
-Nodes (17): andere_kantone(), bund_ziel(), erfasste(), gemeinde_tafeln(), gemeinden_von(), gemeindeverzeichnis(), k_sprachen(), k_ziel() (+9 more)
+Nodes (24): daten_wald(), it(), hinweis_durchsicht(), k_pfad(), karte(), kurz_zeilen(), lokal(), pflichten() (+16 more)
 
 ### Community 13 - "abholen.yml / steps"
 Cohesion: 0.07
@@ -381,35 +381,35 @@ Nodes (33): needs, permissions, runs-on, steps, timeout-minutes, concurrency, ca
 
 ### Community 14 - "seite_thema() / seite_thema_feld()"
 Cohesion: 0.12
-Nodes (19): abschnitt_feld(), feld_liste(), hinweis_seite(), in_sprache(), kt_zeile(), seite_thema(), seite_thema_bund(), seite_thema_feld() (+11 more)
+Nodes (19): abschnitt_feld(), feld_liste(), hinweis_seite(), kt_zeile(), seite_thema(), seite_thema_bund(), seite_thema_feld(), such_verzeichnis() (+11 more)
 
-### Community 15 - "wandel.py / abruf()"
+### Community 15 - "pruefe_uebersetzung() / hinweis_uebersetzung()"
+Cohesion: 0.10
+Nodes (21): dateien_von(), fehlende(), hinweis_uebersetzung(), kantonsformen(), pruefe_uebersetzung(), felder(), gleich_wie(), vergleiche() (+13 more)
+
+### Community 16 - "wandel.py / abruf()"
 Cohesion: 0.11
 Nodes (16): abruf(), abruf_erlass(), abrufen(), erlass_zeilen(), faellig(), hole(), Leser, lies_html() (+8 more)
 
-### Community 16 - "Originalfassung auf Französisch / Geprüft am 2026-11-29"
+### Community 17 - "Originalfassung auf Französisch / Geprüft am 2026-11-29"
 Cohesion: 0.11
 Nodes (32): Estavayer (Gemeinde, FR), Freiburg (Gemeinde, FR), Gibloux (Gemeinde, FR), Murten (Gemeinde, FR), Tafers (Gemeinde, FR), Villars-sur-Glâne (Gemeinde, FR), Chêne-Bougeries (Gemeinde, GE), Ilanz/Glion (Gemeinde, GR) (+24 more)
 
-### Community 17 - "suche.js / seitenSuche()"
+### Community 18 - "suche.js / seitenSuche()"
 Cohesion: 0.17
 Nodes (29): ausschnitt(), bereite(), fertig(), formen(), km(), kmText(), lade(), ladeKoord() (+21 more)
 
-### Community 18 - "Originalfassung auf Deutsch / Geprüft am 2026-11-17"
+### Community 19 - "Originalfassung auf Deutsch / Geprüft am 2026-11-17"
 Cohesion: 0.11
 Nodes (31): Baden (Gemeinde, AG), Möhlin (Gemeinde, AG), Rheinfelden (Gemeinde, AG), Wettingen (Gemeinde, AG), Chur (Gemeinde, GR), Davos (Gemeinde, GR), Ebikon (Gemeinde, LU), Rorschach (Gemeinde, SG) (+23 more)
 
-### Community 19 - "seitenbilder.js / tippflaechen.js"
+### Community 20 - "seitenbilder.js / tippflaechen.js"
 Cohesion: 0.08
 Nodes (22): { chromium }, fs, http, MUSTER, path, ROOT, TYP, { chromium, devices } (+14 more)
 
-### Community 20 - "Kanton Basel-Stadt (BS) / Riehen (Gemeinde, BS)"
+### Community 21 - "Kanton Basel-Stadt (BS) / Riehen (Gemeinde, BS)"
 Cohesion: 0.12
 Nodes (27): Basel (Gemeinde, BS), Riehen (Gemeinde, BS), Zuchwil (Gemeinde, SO), Kanton Basel-Stadt (BS), Hund anmelden BS [bs_anmelden], Veterinäramt BS: Findeltiere [bs_findeltiere], Veterinäramt BS: Gewerbsmässige Tierbetreuungsdienste [bs_gewerbe], Hundegesetz BS [bs_hug] (+19 more)
-
-### Community 21 - "wald() / Aufbau"
-Cohesion: 0.11
-Nodes (19): daten_wald(), it(), heute(), hinweis_durchsicht(), pruefe(), datum(), karte(), qs() (+11 more)
 
 ### Community 22 - "Kanton Wallis (VS) / Kantonsdateien (data/kantone/ und die Sprachor..."
 Cohesion: 0.19
@@ -419,13 +419,13 @@ Nodes (26): Kantonsdateien (data/kantone/ und die Sprachordner), Feld gewerbe: H
 Cohesion: 0.10
 Nodes (26): Kanton Bern (BE), Veterinärwesen BE [be_avet], Affaires vétérinaires BE [be_avet_fr], Affaires vétérinaires BE: acheter et détenir un chien [be_chien_fr], AVET BE: Dogsitting [be_dogsitting], OAVET BE: garde de chiens [be_dogsitting_fr], Hundegesetz BE [be_hug], Veterinärwesen BE: Hund kaufen und halten [be_hund_halten] (+18 more)
 
-### Community 24 - "graph.py / schicht_daten()"
+### Community 24 - "Components / seite_schweiz()"
+Cohesion: 0.09
+Nodes (21): blick(), blick_gemeinde(), seite_schweiz(), sprungleiste(), Auf einen Blick, Components, Druck, Fokus (+13 more)
+
+### Community 25 - "graph.py / schicht_daten()"
 Cohesion: 0.12
 Nodes (11): kennung(), main(), namen_der_gruppen(), quellen_in(), geh(), Schicht, schicht_code(), schicht_daten() (+3 more)
-
-### Community 25 - "baue() / seite_gemeinde()"
-Cohesion: 0.13
-Nodes (17): baue(), g_pfad(), g_sprachen(), k_pfad(), karte_pfad(), karten_geo(), lade_geo(), lokal() (+9 more)
 
 ### Community 26 - "Kanton Schaffhausen (SH) / Neuhausen am Rheinfall (Gemeinde, SH)"
 Cohesion: 0.12
@@ -439,45 +439,45 @@ Nodes (22): ANLASS, VORHER, jobs, melden, runs-on, steps, timeout-minutes, name 
 Cohesion: 0.16
 Nodes (11): geaendert(), main(), schluessel(), sitemap(), eng(), felder(), locker(), norm() (+3 more)
 
-### Community 29 - "seite_kanton() / qlinks()"
+### Community 29 - "kantonsraster() / Darstellung (überarbeitet am 18. November 2026)"
 Cohesion: 0.14
-Nodes (13): blick(), blick_gemeinde(), karte(), kurz_zeilen(), pflichten(), pflichten_kurz(), qlinks(), regeln() (+5 more)
+Nodes (12): andere_kantone(), erfasste(), gemeinde_tafeln(), gemeinden_von(), gemeindeverzeichnis(), k_sprachen(), k_ziel(), kantonsraster() (+4 more)
 
-### Community 30 - "Kanton Uri (UR) / Geprüft am 2026-11-18"
+### Community 30 - "baue() / seite_karte()"
+Cohesion: 0.13
+Nodes (14): baue(), g_pfad(), g_sprachen(), karte_pfad(), karten_geo(), lade_geo(), main(), sammle() (+6 more)
+
+### Community 31 - "Kanton Uri (UR) / Geprüft am 2026-11-18"
 Cohesion: 0.13
 Nodes (21): Altdorf (Gemeinde, UR), Andermatt (Gemeinde, UR), Erstfeld (Gemeinde, UR), Flüelen (Gemeinde, UR), Schattdorf (Gemeinde, UR), Silenen (Gemeinde, UR), Brig-Glis (Gemeinde, VS), Sitten (Gemeinde, VS) (+13 more)
 
-### Community 31 - "seiten.js / themaDa()"
+### Community 32 - "seiten.js / themaDa()"
 Cohesion: 0.11
 Nodes (14): bundVon(), { chromium }, { execFileSync }, FELDER, fs, http, lies(), ordner() (+6 more)
 
-### Community 32 - "links.py / quellen.yml"
+### Community 33 - "links.py / quellen.yml"
 Cohesion: 0.14
 Nodes (13): Link-Prüfung, name, on, schedule, workflow_dispatch, permissions, contents, cron (+5 more)
 
-### Community 33 - "Design System: Gassi-Kompass / Colors"
+### Community 34 - "Design System: Gassi-Kompass / Colors"
 Cohesion: 0.10
 Nodes (19): Colors, Design System: Gassi-Kompass, Do:, Do's and Don'ts, Don't:, Elevation & Depth, Hierarchy, Layout (+11 more)
 
-### Community 34 - "wandel.yml / steps"
+### Community 35 - "wandel.yml / steps"
 Cohesion: 0.10
 Nodes (19): concurrency, cancel-in-progress, group, jobs, wandel, name, on, schedule (+11 more)
 
-### Community 35 - "Gassi-Kompass: Arbeitshandbuch / Freigaben"
+### Community 36 - "Gassi-Kompass: Arbeitshandbuch / Freigaben"
 Cohesion: 0.11
 Nodes (15): 10. Ausbau vor der Verbreitung, 5. Umbauten am Generator, 8. Später, nur nach Freigabe von Joss, Abbruchkriterium, Arbeitsteilung zwischen Modellen (seit 27. November 2026), Freigaben, Gassi-Kompass: Arbeitshandbuch, Qualitätsregeln ohne Ausnahme (+7 more)
 
-### Community 36 - "Der Wochenlauf / Regel: nur amtliche Quellen, jede Angabe im Lauf s..."
+### Community 37 - "Der Wochenlauf / Regel: nur amtliche Quellen, jede Angabe im Lauf s..."
 Cohesion: 0.13
 Nodes (11): Reihenfolge, Abholdienst, Der Wochenlauf, Hinweise zur Recherche, Wissensgraph, Änderungswächter, Handbuch: Sitzungen mit Joss, Läufe von Hand starten (Erfahrung vom 28. November 2026) (+3 more)
 
-### Community 37 - "Kanton Obwalden (OW) / Sachseln (Gemeinde, OW)"
+### Community 38 - "Kanton Obwalden (OW) / Sachseln (Gemeinde, OW)"
 Cohesion: 0.15
 Nodes (19): Alpnach (Gemeinde, OW), Engelberg (Gemeinde, OW), Giswil (Gemeinde, OW), Kerns (Gemeinde, OW), Sachseln (Gemeinde, OW), Sarnen (Gemeinde, OW), Kanton Obwalden (OW), Sachseln: Benützung Anlagen [ow_sachseln_benuetzung] (+11 more)
-
-### Community 38 - "Components / sprungleiste()"
-Cohesion: 0.11
-Nodes (17): sprungleiste(), Components, Druck, Fokus, Gemerkte Orte, Kantonsregister und Tafeln, Karte der Hundezonen, Marken (+9 more)
 
 ### Community 39 - "hundezonen.py / sys"
 Cohesion: 0.19
@@ -487,161 +487,161 @@ Nodes (9): abstand(), breite(), hole(), main(), punkt(), ring(), runde(), verarb
 Cohesion: 0.12
 Nodes (16): 11. «Komplett» nach Joss (11.12.2026), 1. Deutschsprachige Kantone, 2. Französisch und Italienisch, 3. Gemeinden, 4. Lücken in bestehenden Seiten, 6. Ideen für später, 9.1 Hund vermisst oder gefunden, 9.2 und 9.3 (+8 more)
 
-### Community 41 - "Kanton Waadt (VD) / Server www.vd.ch"
+### Community 41 - "seite_vergleich() / Zwei Kantone vergleichen (gebaut am 16. Dezembe..."
+Cohesion: 0.18
+Nodes (10): abschnitt_neuer_hund(), seite_vergleich(), vergleich_da(), vergleich_kachel(), vergleich_pfad(), vergleich_verweis(), vergleich_zeilen(), wald_karte() (+2 more)
+
+### Community 42 - "Kanton Waadt (VD) / Server www.vd.ch"
 Cohesion: 0.19
 Nodes (17): Kanton Waadt (VD), DGAV VD: autorisation [vd_cpd], DGAV VD: éducateurs canins agréés [vd_educateurs], DGAV VD: formulaire refuge, pension, élevage [vd_form_pension], État de Vaud: impôt sur les chiens [vd_impot], DGE VD: chiens en laisse [vd_laisse], LPolC VD [vd_lpolc], État de Vaud: animaux perdus/trouvés [vd_perdus] (+9 more)
 
-### Community 42 - "seite_vergleich() / Zwei Kantone vergleichen (gebaut am 16. Dezembe..."
-Cohesion: 0.19
-Nodes (9): abschnitt_neuer_hund(), seite_vergleich(), vergleich_da(), vergleich_kachel(), vergleich_pfad(), vergleich_zeilen(), wald_karte(), Neu einen Hund und Sprunglink (gebaut am 28. November 2026) (+1 more)
-
-### Community 43 - "seite() / seite_quellen()"
-Cohesion: 0.17
-Nodes (9): de_datum(), kanton_titel(), quellen_von(), seite(), seite_quellen(), seite_ueber(), startseiten(), such_norm() (+1 more)
-
-### Community 44 - "Handbuch: Generator und Seitenarten / ortsindex()"
-Cohesion: 0.15
-Nodes (11): meine_orte(), ortsindex(), hauptgemeinde(), kern(), titel_merken(), Ortssuche, Druckansicht (gebaut am 28. November 2026), Gemerkte Orte und Standort (gebaut am 16. Dezember 2026) (+3 more)
-
-### Community 45 - "orte.yml / steps"
+### Community 43 - "orte.yml / steps"
 Cohesion: 0.13
 Nodes (14): runs-on, steps, timeout-minutes, jobs, holen, name, on, workflow_dispatch (+6 more)
 
-### Community 46 - "karte.js / baue()"
+### Community 44 - "karte.js / baue()"
 Cohesion: 0.34
 Nodes (13): baue(), farbe(), hole(), lade(), melde(), ortAn(), ortAus(), ring() (+5 more)
 
-### Community 47 - "hundezonen.yml / steps"
+### Community 45 - "hundezonen.yml / steps"
 Cohesion: 0.14
 Nodes (13): runs-on, steps, timeout-minutes, jobs, holen, name, on, workflow_dispatch (+5 more)
 
-### Community 48 - "Product / PRODUCT.md"
+### Community 46 - "Handbuch: Generator und Seitenarten / ortsindex()"
+Cohesion: 0.18
+Nodes (10): meine_orte(), ortsindex(), hauptgemeinde(), kern(), Ortssuche, Druckansicht (gebaut am 28. November 2026), Gemerkte Orte und Standort (gebaut am 16. Dezember 2026), Handbuch: Generator und Seitenarten (+2 more)
+
+### Community 47 - "Product / PRODUCT.md"
 Cohesion: 0.15
 Nodes (12): Strategie, Accessibility & Inclusion, Brand Commitments, Capabilities and Constraints, Evidence on Hand, Operating Context, Platform, Positioning (+4 more)
 
-### Community 49 - "Biel (Gemeinde, BE) / Server biel-bienne.tlex.ch"
+### Community 48 - "Biel (Gemeinde, BE) / Server biel-bienne.tlex.ch"
 Cohesion: 0.19
 Nodes (13): Biel (Gemeinde, BE), Stadt Biel: Fragen und Antworten zur Hundetaxe [be_biel_hundetaxe], Ortspolizeireglement Biel [be_biel_opolr], Biel: Vollzugsverordnung zum Ortspolizeireglement [be_biel_opolv], Biel: Reglement über die fakultativen Gemeindesteuern [be_biel_steuer_regl], Biel: Verordnung über die fakultativen Gemeindesteuern [be_biel_steuer_vo], Bienne: ordonnance sur les impôts communaux facultatifs [be_bienne_impots_ord], Bienne: règlement sur les impôts communaux facultatifs [be_bienne_impots_regl] (+5 more)
 
-### Community 50 - "Ecublens (Gemeinde, VD) / Prilly (Gemeinde, VD)"
+### Community 49 - "Ecublens (Gemeinde, VD) / Prilly (Gemeinde, VD)"
 Cohesion: 0.24
 Nodes (13): Ecublens (Gemeinde, VD), Prilly (Gemeinde, VD), Ecublens: arrêté d'imposition 2023 à 2027 [vd_ecublens_arrete], Commune d'Ecublens: chiens [vd_ecublens_chiens], Ecublens: rapport de gestion 2022 [vd_ecublens_gestion], Commune d'Ecublens: Service des habitants [vd_ecublens_habitants], Ouest lausannois: règlement de police [vd_ecublens_intercommunal], Ecublens: règlement de police [vd_ecublens_police] (+5 more)
 
-### Community 51 - "La Tour-de-Peilz (Gemeinde, VD) / Montreux (Gemeinde, VD)"
+### Community 50 - "La Tour-de-Peilz (Gemeinde, VD) / Montreux (Gemeinde, VD)"
 Cohesion: 0.23
 Nodes (13): La Tour-de-Peilz (Gemeinde, VD), Montreux (Gemeinde, VD), Sécurité Riviera: unités police-secours [vd_asr_communes], Sécurité Riviera: règlement général de police (RGPi) [vd_asr_rgpi], La Tour-de-Peilz: chiens [vd_latourdepeilz_chiens], La Tour-de-Peilz: arrêté d'imposition 2025 à 2026 [vd_latourdepeilz_impot], La Tour-de-Peilz: Office de la population [vd_latourdepeilz_population], Montreux: arrêté d'imposition 2026 à 2027 [vd_montreux_arrete] (+5 more)
 
-### Community 52 - "json / nachschub.py"
+### Community 51 - "json / nachschub.py"
 Cohesion: 0.29
 Nodes (8): gemeinden_der_liste(), kuerzel(), lies(), main(), schreib(), schub(), zeige(), zeige_liste()
 
-### Community 53 - "Server www.vs.ch / DVSV VS: Professionelle Übernahme von Tieren [vs..."
+### Community 52 - "Server www.vs.ch / DVSV VS: Professionelle Übernahme von Tieren [vs..."
 Cohesion: 0.15
 Nodes (13): SCAV VS: prise en charge professionnelle [vs_prise_en_charge], DVSV VS: Professionelle Übernahme von Tieren [vs_professionell], SCAV VS: acquisition [vs_scav_acquisition], SCAV VS: animaux perdus ou retrouvés [vs_scav_animaux_perdus], SCAV VS: affaires canines [vs_scav_canines], SCAV VS: morsures [vs_scav_morsures], SCAV VS: sécurité publique [vs_scav_securite], Veterinäramt VS: Bisse [vs_vet_bisse] (+5 more)
 
-### Community 54 - "Kanton Zürich (ZH) / Server www.zh.ch"
+### Community 53 - "Kanton Zürich (ZH) / Server www.zh.ch"
 Cohesion: 0.30
 Nodes (12): Kanton Zürich (ZH), Veterinäramt ZH: Hundeausbildende [zh_ausbildner], Veterinäramt ZH: Tierbetreuungsdienst [zh_betreuung], Broschüre Hundehaltung ZH [zh_broschuere], Meldestelle für Findeltiere ZH [zh_findel], Kanton ZH: Gefundenes Tier melden [zh_fund], Veterinäramt ZH: Handel und Gewerbe [zh_gewerbe], Hundegesetz ZH [zh_hundeg] (+4 more)
 
-### Community 55 - "Savièse (Gemeinde, VS) / Server www.saviese.ch"
+### Community 54 - "Savièse (Gemeinde, VS) / Server www.saviese.ch"
 Cohesion: 0.27
 Nodes (11): Savièse (Gemeinde, VS), Règlement impôt chiens VS [vs_reglement_impot], Savièse: changement d'adresse, disparition [vs_saviese_changement], Règlement domaine public Savièse [vs_saviese_domaine_public], Savièse: inscription d'un chien [vs_saviese_inscription], Règlement parc canin Savièse [vs_saviese_parc_canin], Règlement de police Savièse [vs_saviese_police], Savièse: Police municipale [vs_saviese_police_municipale] (+3 more)
 
-### Community 56 - "Bern (Gemeinde, BE) / Stadtplan Bern [be_plan]"
+### Community 55 - "Bern (Gemeinde, BE) / Stadtplan Bern [be_plan]"
 Cohesion: 0.20
 Nodes (10): Bern (Gemeinde, BE), Stadtplan Bern [be_plan], Stadt Bern: Hunde [be_stadt_hunde], Stadt Bern: Hundetaxe [be_taxe], Gemeinderat Bern 2019 [be_zoo], Server map.bern.ch, Server ris.bern.ch, Server stadtrat.bern.ch (+2 more)
 
-### Community 57 - "St. Moritz (Gemeinde, GR) / Derendingen (Gemeinde, SO)"
+### Community 56 - "St. Moritz (Gemeinde, GR) / Derendingen (Gemeinde, SO)"
 Cohesion: 0.27
 Nodes (10): St. Moritz (Gemeinde, GR), Derendingen (Gemeinde, SO), St. Moritz: Ordnungsbussen [gr_stmoritz_bussen], St. Moritz: Polizeigesetz [gr_stmoritz_polizeigesetz], St. Moritz: Steuergesetz [gr_stmoritz_steuergesetz], Derendingen: Gebührentarif, Anhang 1 [so_derendingen_gebuehrentarif], Derendingen: Hundesteuer [so_derendingen_hundesteuer], Derendingen: Polizeiverordnung [so_derendingen_polizeiverordnung] (+2 more)
 
-### Community 58 - "Zizers (Gemeinde, GR) / Cressier (Gemeinde, NE)"
+### Community 57 - "Zizers (Gemeinde, GR) / Cressier (Gemeinde, NE)"
 Cohesion: 0.27
 Nodes (10): Zizers (Gemeinde, GR), Cressier (Gemeinde, NE), Zizers: Ordnungsbussenverordnung [gr_zizers_bussen], Zizers: Polizeigesetz [gr_zizers_polg], Cressier: annonce et taxe des chiens [ne_cressier_chiens], Cressier: règlement de police, chiens [ne_cressier_police], Cressier: arrêté taxe des chiens [ne_cressier_taxe], Server www.cressier-ne.ch (+2 more)
 
-### Community 59 - "Pully (Gemeinde, VD) / Server www.pully.ch"
+### Community 58 - "Pully (Gemeinde, VD) / Server www.pully.ch"
 Cohesion: 0.31
 Nodes (10): Pully (Gemeinde, VD), Ville de Pully: animaux [vd_pully_animaux], Ville de Pully: déchets 2026 [vd_pully_dechets], Ville de Pully: impôts [vd_pully_impots], Ville de Pully: Office de la population [vd_pully_opo], Sécurité Est Lausannois: règlement général de police [vd_pully_police], Sécurité Est Lausannois: statuts [vd_pully_statuts], Ville de Pully: taux d'imposition 2021 [vd_pully_taux] (+2 more)
 
-### Community 60 - "Collombey-Muraz (Gemeinde, VS) / Monthey: règlement de police [vs_m..."
+### Community 59 - "Collombey-Muraz (Gemeinde, VS) / Monthey: règlement de police [vs_m..."
 Cohesion: 0.27
 Nodes (10): Collombey-Muraz (Gemeinde, VS), Collombey-Muraz: bulletin d'août 2025 [vs_collombeymuraz_bulletin], Collombey-Muraz: chiens [vs_collombeymuraz_chiens], Collombey-Muraz: règlement des cimetières [vs_collombeymuraz_cimetieres], Collombey-Muraz: impôts pour les chiens [vs_collombeymuraz_impot], Ville de Monthey: chiens, informations aux propriétaires [vs_monthey_chiens], Monthey: règlement de police [vs_monthey_police], Ordonnance formation VS [vs_ordonnance_formation] (+2 more)
 
-### Community 61 - "torwaechter.py / glob"
+### Community 60 - "torwaechter.py / glob"
 Cohesion: 0.24
 Nodes (4): lade(), originale(), originalfassungen(), sammle()
 
-### Community 62 - "Kanton Neuenburg (NE) / Server www.ne.ch"
+### Community 61 - "Kanton Neuenburg (NE) / Server www.ne.ch"
 Cohesion: 0.31
 Nodes (10): Kanton Neuenburg (NE), SCAV Neuchâtel: animaux de compagnie [ne_animaux], SCAV NE: cours [ne_cours], Canton NE: chiens en laisse [ne_laisse], LChiens NE [ne_lchiens], LFS NE [ne_lfs], RELChiens NE [ne_relchiens], SCAV NE: chiens [ne_scav] (+2 more)
 
-### Community 63 - "SuchLeser / such_eintrag()"
+### Community 62 - "SuchLeser / such_eintrag()"
 Cohesion: 0.28
 Nodes (3): mit_suche(), such_eintrag(), SuchLeser
 
-### Community 64 - "Protokoll / CHANGELOG.md"
+### Community 63 - "Protokoll / 2026-12-16, Sitzung am Nachmittag: Feld «Wild und Weide..."
 Cohesion: 0.22
-Nodes (8): 2026-12-12, Lauf: Montreux ersetzt, Buchillon ergänzt, 2026-12-13, Lauf: Cortaillod, Cornaux, Cressier, Zizers neu, Savièse bereinigt, 2026-12-14, Lauf: Möhlin, Péry-La Heutte, Reconvilier, Rorschach neu, 2026-12-16, Lauf: Nachprüfen Kanton Zürich, Genf, Lausanne, Kanton Neuenburg, 2026-12-16, Sitzung am Nachmittag: Gemerkte Orte und «Standort verwenden», 2026-12-16, Sitzung am Nachmittag: Themen «Reisen und Einreise» und «Wild und Weidetiere», 2026-12-16, Sitzung in der Nacht: Englisch für alle Seiten, Protokoll
+Nodes (8): 2026-12-13, Lauf: Cortaillod, Cornaux, Cressier, Zizers neu, Savièse bereinigt, 2026-12-14, Lauf: Möhlin, Péry-La Heutte, Reconvilier, Rorschach neu, 2026-12-16, Lauf: Nachprüfen Kanton Zürich, Genf, Lausanne, Kanton Neuenburg, 2026-12-16, Sitzung am Nachmittag: Feld «Wild und Weidetiere» für sechs Kantone, 2026-12-16, Sitzung am Nachmittag: Gemerkte Orte und «Standort verwenden», 2026-12-16, Sitzung am Nachmittag: Themen «Reisen und Einreise» und «Wild und Weidetiere», 2026-12-16, Sitzung in der Nacht: Englisch für alle Seiten, Protokoll
 
-### Community 65 - "Grand-Saconnex (Gemeinde, GE) / Server www.grand-saconnex.ch"
+### Community 64 - "Grand-Saconnex (Gemeinde, GE) / Server www.grand-saconnex.ch"
 Cohesion: 0.39
 Nodes (9): Grand-Saconnex (Gemeinde, GE), Grand-Saconnex: service Accueil, culture et sports [ge_grandsaconnex_accueil], Grand-Saconnex: parcelle Chapeau-du-Curé [ge_grandsaconnex_chapeau], Grand-Saconnex: parcelle parc des Délices [ge_grandsaconnex_delices], Grand-Saconnex: règlement des parcs et promenades [ge_grandsaconnex_parcs], Grand-Saconnex: parc du Pommier [ge_grandsaconnex_pommier], Grand-Saconnex: espace nature des Préjins [ge_grandsaconnex_prejins], Grand-Saconnex: parc Sarasin [ge_grandsaconnex_sarasin] (+1 more)
 
-### Community 66 - "Gland (Gemeinde, VD) / Server www.gland.ch"
+### Community 65 - "Gland (Gemeinde, VD) / Server www.gland.ch"
 Cohesion: 0.39
 Nodes (9): Gland (Gemeinde, VD), Gland: animaux domestiques [vd_gland_animaux], Gland: chiens en laisse dans les forêts [vd_gland_forets], Gland: arrêté d'imposition 2026 [vd_gland_impot], Gland: arrêté d'imposition 2027 [vd_gland_impot2027], Gland: ouverture du parc à chiens [vd_gland_parc], Gland: règlement communal de police [vd_gland_police], Gland: recensement des chiens 2026 [vd_gland_recensement] (+1 more)
 
-### Community 67 - "archiv.py / protokoll()"
+### Community 66 - "archiv.py / protokoll()"
 Cohesion: 0.36
 Nodes (5): erledigte(), kette_laeuft(), liste(), main(), protokoll()
 
-### Community 68 - "Postfach und Antworten der Ämter (seit 26. November 2026) / Was nur..."
+### Community 67 - "Postfach und Antworten der Ämter (seit 26. November 2026) / Was nur..."
 Cohesion: 0.29
 Nodes (5): 7. Braucht Zugriff, den der Lauf nicht hat, Was nur Joss tun kann, Handbuch: Postfach, Ämter und Hundeschulen, Partner-Einträge von Hundeschulen (seit 27. November 2026), Postfach und Antworten der Ämter (seit 26. November 2026)
 
-### Community 69 - "Ausbauliste: Später / spaeter.md"
+### Community 68 - "Ausbauliste: Später / spaeter.md"
 Cohesion: 0.25
 Nodes (7): Ausbauliste: Später, Braucht Zugriff, den der Lauf nicht hat, Ideen für später, Rückmeldung aus Sicht eines Hundehalters (von Joss weitergegeben am 28.11.2026, 04:07 Uhr), Später, nur nach Freigabe von Joss, Themenlandkarte: alles rund um den Hund, wofür es amtliche Regeln gibt, Vorgemerkt: Hunde mit besonderer Aufgabe, Hundesport und Hundeberufe
 
-### Community 70 - "Ostermundigen (Gemeinde, BE) / Server www.ostermundigen.ch"
+### Community 69 - "Ostermundigen (Gemeinde, BE) / Server www.ostermundigen.ch"
 Cohesion: 0.43
 Nodes (8): Ostermundigen (Gemeinde, BE), Gebührenverordnung Ostermundigen [be_ostermundigen_gebuehren], Gemeinde Ostermundigen: Hundehaltung [be_ostermundigen_hundehaltung], Merkblatt für Hundehaltende Ostermundigen [be_ostermundigen_merkblatt], Ortspolizeireglement Ostermundigen [be_ostermundigen_opr], Parkreglement Ostermundigen [be_ostermundigen_park], Benutzungsordnung Schulanlagen Ostermundigen [be_ostermundigen_schulanlagen], Server www.ostermundigen.ch
 
-### Community 71 - "Courtételle (Gemeinde, JU) / Server www.courtetelle.ch"
+### Community 70 - "Courtételle (Gemeinde, JU) / Server www.courtetelle.ch"
 Cohesion: 0.43
 Nodes (8): Courtételle (Gemeinde, JU), Courtételle: page «Chiens» [ju_courtetelle_chiens], Courtételle: contact et horaires [ju_courtetelle_contact], Courtételle: facturation des taxes [ju_courtetelle_factures], Courtételle: règlement de police locale [ju_courtetelle_police], Courtételle: règlement sur les chiens [ju_courtetelle_reglement_chiens], Courtételle: quotité et taxes [ju_courtetelle_taxes], Server www.courtetelle.ch
 
-### Community 72 - "Boudry (Gemeinde, NE) / Server www.boudry.ch"
+### Community 71 - "Boudry (Gemeinde, NE) / Server www.boudry.ch"
 Cohesion: 0.43
 Nodes (8): Boudry (Gemeinde, NE), Boudry: page «Annonce et taxe des chiens» [ne_boudry_chiens], Boudry: arrêté sur les taxes et émoluments [ne_boudry_emoluments], Boudry: règlement de la piscine de Vauvilliers [ne_boudry_piscine], Boudry: règlement général de police [ne_boudry_police], Boudry: arrêté sur la taxe des chiens [ne_boudry_taxechiens], Boudry: page «Vignes» [ne_boudry_vignes], Server www.boudry.ch
 
-### Community 73 - "Val-de-Travers (Gemeinde, NE) / Server www.val-de-travers.ch"
+### Community 72 - "Val-de-Travers (Gemeinde, NE) / Server www.val-de-travers.ch"
 Cohesion: 0.43
 Nodes (8): Val-de-Travers (Gemeinde, NE), Val-de-Travers: arrêté concernant la taxe des chiens [ne_valdetravers_arrete], Val-de-Travers: page «Informations destinées aux propriétaires de chien» [ne_valdetravers_chiens], Val-de-Travers: rapport de gestion 2025 de l'administration [ne_valdetravers_gestion], Val-de-Travers: règlement de police [ne_valdetravers_police], Val-de-Travers: page «Propriétaire de chien» [ne_valdetravers_portail], Val-de-Travers: actualité «Adaptation de la taxe des chiens» [ne_valdetravers_taxe], Server www.val-de-travers.ch
 
-### Community 74 - "Meilen (Gemeinde, ZH) / Server www.meilen.ch"
+### Community 73 - "Meilen (Gemeinde, ZH) / Server www.meilen.ch"
 Cohesion: 0.43
 Nodes (8): Meilen (Gemeinde, ZH), Meilen: Reglement Badhüsli [zh_meilen_badhuesli], Meilen: Ordnung Dorfbachplatz [zh_meilen_dorfbachplatz], Meilen: Gebührentarif [zh_meilen_gebuehren], Meilen: Hunde Anmeldung, Steuer, Ausbildung [zh_meilen_hunde], Meilen: Hundewesen [zh_meilen_hundewesen], Meilen: Betriebs- und Badeordnung Strandbäder [zh_meilen_strandbaeder], Server www.meilen.ch
 
-### Community 75 - "Stäfa (Gemeinde, ZH) / Server www.staefa.ch"
+### Community 74 - "Stäfa (Gemeinde, ZH) / Server www.staefa.ch"
 Cohesion: 0.43
 Nodes (8): Stäfa (Gemeinde, ZH), Stäfa: Hundekontrolle [zh_staefa_hundekontrolle], Stäfa: Natur- und Landschaftsschutzverordnung [zh_staefa_naturschutz], Stäfa: Bussenliste [zh_staefa_ordnungsbussen], Stäfa: Polizei [zh_staefa_polizei], Stäfa: Polizeiverordnung [zh_staefa_polizeiverordnung], Stäfa: Hunde bei den Seeanlagen [zh_staefa_seeanlagen], Server www.staefa.ch
 
-### Community 76 - "Wallisellen (Gemeinde, ZH) / Server www.wallisellen.ch"
+### Community 75 - "Wallisellen (Gemeinde, ZH) / Server www.wallisellen.ch"
 Cohesion: 0.43
 Nodes (8): Wallisellen (Gemeinde, ZH), Ordnungsbussenliste Wallisellen [zh_wallisellen_bussen], Friedhofverordnung Wallisellen [zh_wallisellen_friedhof], Gebührentarifreglement Wallisellen [zh_wallisellen_gebuehren], Schutzverordnung Hinterem Grindel Wallisellen [zh_wallisellen_grindel], Stadt Wallisellen: Hundewesen [zh_wallisellen_hundewesen], Polizeiverordnung Wallisellen [zh_wallisellen_polv], Server www.wallisellen.ch
 
-### Community 77 - "links / steps"
+### Community 76 - "links / steps"
 Cohesion: 0.25
 Nodes (8): jobs, links, runs-on, steps, timeout-minutes, name, run, uses
 
-### Community 78 - "merken.js / zeigeListe()"
+### Community 77 - "merken.js / zeigeListe()"
 Cohesion: 0.43
 Nodes (4): lies(), schreibe(), T(), zeigeListe()
 
-### Community 79 - "Handbuch: Kette und Parallel-Läufe / Parallel-Läufe"
+### Community 78 - "Handbuch: Kette und Parallel-Läufe / Parallel-Läufe"
 Cohesion: 0.29
 Nodes (6): Kette, Für den Parallel-Lauf, Für jeden anderen Lauf, Handbuch: Kette und Parallel-Läufe, Kette, Parallel-Läufe
+
+### Community 79 - "pruefe() / heute()"
+Cohesion: 0.38
+Nodes (5): heute(), pruefe(), datum(), karte(), qs()
 
 ### Community 80 - "orte.py / main()"
 Cohesion: 0.43
@@ -1173,13 +1173,13 @@ Nodes (3): Ville de Sion: impôt [vs_sion_impot], Règlement de police Sion [vs_
 
 ## Knowledge Gaps
 - **95 isolated node(s):** `Server www.baden.ch`, `Server www.moehlin.ch`, `Server www.rheinfelden.ch`, `Server rheinfelden.tlex.ch`, `Server www.spreitenbach.ch` (+90 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 457 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 456 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **74 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Quellenverzeichnis (data/quellen.json und data/quellen/*.json)` connect `Quellenverzeichnis (data/quellen.json und data/quellen/*.json) / Se...` to `Geprüft am 2026-11-27 / Köniz (Gemeinde, BE)`, `Kanton Basel-Landschaft (BL) / Aesch (Gemeinde, BL)`, `Kanton Glarus (GL) / Landquart (Gemeinde, GR)`, `Kanton Aargau (AG) / Aarau (Gemeinde, AG)`, `Regeln des Bundes (Schweiz) / Kanton Nidwalden (NW)`, `Kanton Luzern (LU) / Luzern (Gemeinde, LU)`, `Kanton Zug (ZG) / Baar (Gemeinde, ZG)`, `Kanton Genf (GE) / Geprüft am 2026-11-28`, `main() / pruefe_uebersetzung()`, `Originalfassung auf Französisch / Geprüft am 2026-11-29`, `Originalfassung auf Deutsch / Geprüft am 2026-11-17`, `Kanton Basel-Stadt (BS) / Riehen (Gemeinde, BS)`, `wald() / Aufbau`, `Kanton Wallis (VS) / Kantonsdateien (data/kantone/ und die Sprachor...`, `Kanton Bern (BE) / Server www.belex.sites.be.ch`, `Kanton Schaffhausen (SH) / Neuhausen am Rheinfall (Gemeinde, SH)`, `Kanton Uri (UR) / Geprüft am 2026-11-18`, `links.py / quellen.yml`, `Der Wochenlauf / Regel: nur amtliche Quellen, jede Angabe im Lauf s...`, `Kanton Obwalden (OW) / Sachseln (Gemeinde, OW)`, `Kanton Waadt (VD) / Server www.vd.ch`, `Biel (Gemeinde, BE) / Server biel-bienne.tlex.ch`, `Ecublens (Gemeinde, VD) / Prilly (Gemeinde, VD)`, `La Tour-de-Peilz (Gemeinde, VD) / Montreux (Gemeinde, VD)`, `Server www.vs.ch / DVSV VS: Professionelle Übernahme von Tieren [vs...`, `Kanton Zürich (ZH) / Server www.zh.ch`, `Savièse (Gemeinde, VS) / Server www.saviese.ch`, `Bern (Gemeinde, BE) / Stadtplan Bern [be_plan]`, `St. Moritz (Gemeinde, GR) / Derendingen (Gemeinde, SO)`, `Zizers (Gemeinde, GR) / Cressier (Gemeinde, NE)`, `Pully (Gemeinde, VD) / Server www.pully.ch`, `Collombey-Muraz (Gemeinde, VS) / Monthey: règlement de police [vs_m...`, `Kanton Neuenburg (NE) / Server www.ne.ch`, `Grand-Saconnex (Gemeinde, GE) / Server www.grand-saconnex.ch`, `Gland (Gemeinde, VD) / Server www.gland.ch`, `Ostermundigen (Gemeinde, BE) / Server www.ostermundigen.ch`, `Courtételle (Gemeinde, JU) / Server www.courtetelle.ch`, `Boudry (Gemeinde, NE) / Server www.boudry.ch`, `Val-de-Travers (Gemeinde, NE) / Server www.val-de-travers.ch`, `Meilen (Gemeinde, ZH) / Server www.meilen.ch`, `Stäfa (Gemeinde, ZH) / Server www.staefa.ch`, `Wallisellen (Gemeinde, ZH) / Server www.wallisellen.ch`, `Interlaken (Gemeinde, BE) / Interlaken: Gebührenverordnung [be_inte...`, `Ittigen (Gemeinde, BE) / Server www.ittigen.ch`, `Langenthal (Gemeinde, BE) / Server www.langenthal.ch`, `Saint-Imier (Gemeinde, BE) / Server www.saint-imier.ch`, `La Grande Béroche (Gemeinde, NE) / Server www.lagrandeberoche.ch`, `Caslano (Gemeinde, TI) / Server www.caslano.ch`, `Morges (Gemeinde, VD) / Server www.morges.ch`, `Nendaz (Gemeinde, VS) / Nendaz: avis aux propriétaires de chiens 20...`, `Regensdorf (Gemeinde, ZH) / Server www.regensdorf.ch`, `Richterswil (Gemeinde, ZH) / Server www.richterswil.ch`, `Münsingen (Gemeinde, BE) / Server www.muensingen.ch`, `Reconvilier (Gemeinde, BE) / Server www.reconvilier.ch`, `Spiez (Gemeinde, BE) / Server www.spiez.ch`, `Worb (Gemeinde, BE) / Server www.worb.ch`, `Châtel-Saint-Denis (Gemeinde, FR) / Server www.chatel-st-denis.ch`, `Marly (Gemeinde, FR) / Server www.marly.ch`, `Cornaux (Gemeinde, NE) / Server www.cornaux.ch`, `Grenchen (Gemeinde, SO) / Server www.grenchen.ch`, `Arth (Gemeinde, SZ) / Server www.arth.ch`, `Losone (Gemeinde, TI) / Server www.losone.ch`, `Bürglen (Gemeinde, UR) / Server www.buerglen.ch`, `Buchillon (Gemeinde, VD) / Server buchillon.ch`, `Chavannes-des-Bois (Gemeinde, VD) / Server chavannes-des-bois.ch`, `Lausanne (Gemeinde, VD) / Geprüft am 2026-12-16`, `Server www.jura.ch / Canton du Jura: communiqué du 30 avril 2026 [j...`, `Server www.sg.ch / AVSV SG: Zucht, Handel und Betreuung [sg_gewerbe]`, `Server www.gesetzessammlung.sg.ch / Hundegesetz SG [sg_hug]`, `Server so.ch / Veterinärdienst SO: Gewerbsmässiger Umgang mit Tiere...`, `Server www4.ti.ch / UVC TI: anagrafe [ti_uvc_anagrafe]`, `Grindelwald (Gemeinde, BE) / Grindelwald: Hundehaltung [be_grindelw...`, `La Neuveville (Gemeinde, BE) / La Neuveville: règlement sur les émo...`, `Lyss (Gemeinde, BE) / Gemeinde Lyss: Hundehaltung, anmelden / abmel...`, `Péry-La Heutte (Gemeinde, BE) / Péry-La Heutte: mise à ban des cham...`, `Plateau de Diesse (Gemeinde, BE) / Plateau de Diesse: règlement des...`, `Thusis (Gemeinde, GR) / Hundesteuer Thusis [gr_thusis_hundesteuer]`, `Cortaillod (Gemeinde, NE) / Cortaillod: chiens [ne_cortaillod_chiens]`, `Locle (Gemeinde, NE) / Le Locle: arrêté sur l'amende pour la taxe d...`, `Milvignes (Gemeinde, NE) / Milvignes: page «Arrivées, départs, iden...`, `Val-de-Ruz (Gemeinde, NE) / Val-de-Ruz: animaux et nature [ne_valde...`, `Amriswil (Gemeinde, TG) / Amriswil: Hundekontrollstelle [tg_amriswi...`, `Yverdon-les-Bains (Gemeinde, VD) / Yverdon-les-Bains: enregistremen...`, `Crans-Montana (Gemeinde, VS) / Commune de Crans-Montana: chiens en ...`, `Val de Bagnes (Gemeinde, VS) / Val de Bagnes: inscription d'un chie...`, `Visp (Gemeinde, VS) / Regionalpolizei Visp: Pflichtenheft Hundehalt...`, `Dietikon (Gemeinde, ZH) / Stadt Dietikon: Formular Anmeldung Hund [...`, `Hinwil (Gemeinde, ZH) / Hinwil: Gebührentarif [zh_hinwil_gebuehrent...`, `Wetzikon (Gemeinde, ZH) / Stadt Wetzikon: Hundewesen [zh_wetzikon_h...`, `Winterthur (Gemeinde, ZH) / Stadt Winterthur: Hund an- oder abmelde...`, `Server ar.lexwork.naz.ch / Hundegesetz AR [ar_hug]`, `Server www.bernex.ch / Bernex: dépliant «En balade avec mon chien» ...`, `Server silgeneve.ch / LChiens GE [ge_lchiens]`, `Server www.plan-les-ouates.ch / Plan-les-Ouates: magazine communal ...`, `Server www.thonex.ch / Thônex: balades et zones vertes [ge_thonex_b...`, `Server ow.lexwork.naz.ch / AB Veterinärgesetz OW [ow_abvetg]`, `Server veterinaeramt.tg.ch / Veterinäramt TG: Formulare potentiell ...`, `Tavannes (Gemeinde, BE) / Tavannes: propriétaire de chiens [be_tava...`, `Bex (Gemeinde, VD) / Bex: annonce des chiens [vd_bex_chiens]`, `Nyon (Gemeinde, VD) / Ville de Nyon: chiens, annonce, recensement e...`, `Bülach (Gemeinde, ZH) / Stadt Bülach: Steuern, Hundegebühr [zh_buel...`, `Dübendorf (Gemeinde, ZH) / Stadt Dübendorf: Hunde [zh_duebendorf_hu...`, `Illnau-Effretikon (Gemeinde, ZH) / Gebührenreglement Illnau-Effreti...`, `Uster (Gemeinde, ZH) / Stadt Uster: Hundewesen [zh_uster_hundewesen]`, `Volketswil (Gemeinde, ZH) / Gemeinde Volketswil: Hundeabgabe [zh_vo...`, `Estavayer: page «Chiens» [fr_estavayer_chiens] / Estavayer: livret ...`, `Commune de Gibloux: impôts sur les chiens [fr_gibloux_impot] / Comm...`, `Gemeinde Davos: Hunde [gr_davos_hunde] / Davos: Gemeindegesetz Hund...`, `Alle: page «Propriétaires de chiens» [ju_alle_chiens] / Alle: règle...`, `Courgenay: chiens [ju_courgenay_chiens] / Courgenay: règlement sur ...`, `Courroux: page «Chiens» [ju_courroux_chiens] / Courroux: facturatio...`, `Ordonnance sur la chasse JU [ju_ochasse] / Ordonnance protection de...`, `Engelberg: Hundewesen [ow_engelberg_hundewesen] / Hundereglement En...`, `Kerns: Merkblatt AMICUS [ow_kerns_amicus] / Hundereglement Kerns [o...`, `Gemeinde Thal: Hund an- und abmelden [sg_thal_hund_anmelden] / Thal...`, `Stadt Olten: Übersicht AMICUS [so_olten_amicus] / Polizeireglement ...`, `Kanton SZ: Medienmitteilung zur Teilrevision [sz_mm_kommission] / R...`, `Regolamento cimitero Gordola [ti_gordola_cimitero] / Ordinanza cust...`, `Ordinanza custodia dei cani Paradiso [ti_paradiso_cani] / Regolamen...`, `Bremgarten: Hundehaltung [ag_bremgarten_hundehaltung] / Bremgarten:...`, `Binningen: Gebührenordnung [bl_binningen_gebuehren] / Binningen: Re...`, `Broc: impôts et taxes [fr_broc_impots] / Broc: règlement sur les ch...`, `Düdingen: Reglement über die Hundehaltung und die Hundesteuer [fr_d...`, `RDCh [fr_rdch] / LDCh [fr_ldch]`, `Villars-sur-Glâne: détention de chiens [fr_villars_chiens] / Villar...`, `Ville de Fribourg: cimetière [fr_ville_cimetiere] / Ville de Fribou...`, `Ville de Fribourg: règlement de police [fr_ville_rgp] / Stadt Freib...`, `Ville de Carouge: parc des Halles [ge_carouge_halles] / Ville de Ca...`, `Chêne-Bougeries: médaille pour chien [ge_chenebougeries_medaille] /...`, `Ville d'Onex: obtenir une médaille de chien [ge_onex_medaille] / Vi...`, `Ville de Versoix: propriétaires de chiens [ge_versoix_chiens] / Vil...`, `Ville de Genève: lieux permis ou interdits [ge_ville_lieux] / Ville...`, `Gemeinde Ilanz/Glion: Hundewesen [gr_ilanz_hundewesen] / Gemeinde I...`, `Courrendlin: annonce de chien [ju_courrendlin_annonce] / Courrendli...`, `Develier: avis aux propriétaires de chiens [ju_develier_avis_chiens...`, `Le Noirmont: règlement sur les chiens [ju_lenoirmont_chiens] / Le N...`, `Porrentruy: budget 2026 [ju_porrentruy_budget] / Porrentruy: règlem...`, `Saignelégier: règlement sur les chiens [ju_saignelegier_reglement] ...`, `Val Terbi: règlement sur les chiens [ju_valterbi_chiens] / Val Terb...`, `Gemeinde Ebikon: Hundesteuer [lu_ebikon_hundesteuer] / Gemeinde Ebi...`, `Le Landeron: page «Annonce et taxe des chiens» [ne_landeron_chiens]...`, `Alpnacher Blettli 4/2025 [ow_alpnach_blettli] / Gemeinde Alpnach: H...`, `Giswil: Reglement über das Halten von Hunden und die Hundesteuer [o...`, `Polizeireglement Rapperswil-Jona [sg_rj_pr] / Reglement Schulanlage...`, `Gemeinde Dornach: Haustiere / Hunde [so_dornach_hunde] / Polizeiver...`, `Hochwald: Meldeblatt für Hunde [so_hochwald_meldeblatt] / Hochwald:...`, `Bezirk Einsiedeln: Broschüre Hundesteuer [sz_einsiedeln_broschuere]...`, `Freienbach: Hundesteuer [sz_freienbach_hundesteuer] / Freienbach: M...`, `Broschüre Hundehaltung Arbon [tg_arbon_broschuere] / Stadt Arbon: H...`, `Broschüre Hundehaltung Kreuzlingen [tg_kreuzlingen_broschuere] / St...`, `Arbedo-Castione: Cancelleria comunale [ti_arbedocastione_cancelleri...`, `Municipio Bellinzona: nuova ordinanza cani [ti_bellinzona_mitteilun...`, `Biasca: Controllo abitanti [ti_biasca_abitanti] / Ordinanza cani Bi...`, `Ordinanza cani Chiasso [ti_chiasso_ordinanza] / Chiasso: detenzione...`, `Ordinanza cani Collina d'Oro [ti_collinadoro_ordinanza] / Ordinanza...`, `LCani TI [ti_lcani_rl] / RCani TI [ti_rcani]`, `Locarno: proprietari cani [ti_locarno_cani] / Ordinanza cani Locarn...`, `Massagno: Servizi finanziari [ti_massagno_finanze] / Ordinanza cani...`, `Minusio: banca dati AMICUS [ti_minusio_amicus] / Minusio: ordinanza...`, `Ordinanza custodia dei cani Muralto [ti_muralto_cani] / Regolamento...`, `Gemeinde Erstfeld: Anmeldung Hund [ur_erstfeld_anmeldung] / Erstfel...`, `Schattdorf: Hundehalteverordnung [ur_schattdorf_hhv] / Gemeinde Sch...`, `Belmont-sur-Yverdon: règlement de police [vd_belmontsuryverdon_poli...`, `Renens: arrêté d'imposition 2025 à 2027 [vd_renens_arrete] / Renens...`, `Gemeinde Naters: Online-Schalter A-Z, Hundehaltung [vs_naters_hunde...`, `Ville de Sion: impôt [vs_sion_impot] / Règlement de police Sion [vs...`, `Polizeireglement Baden [ag_baden_polizeireglement] / Server www.bad...`, `Gemeinde Möhlin: Hund an- oder abmelden [ag_moehlin_hundetaxe] / Se...`, `Stadt Rheinfelden: Hund an- und abmelden [ag_rheinfelden_hund] / Se...`, `Spreitenbach: Aufgaben der Einwohnerdienste [ag_spreitenbach_einwoh...`, `Polizeireglement Wettingen-Limmattal (Spreitenbach) [ag_spreitenbac...`, `Polizeireglement Wettingen-Limmattal [ag_wettingen_polizeireglement...`, `Kanton AI: Hundehalterausbildung [ai_kurs] / Server www.ai.ch`, `Ordnungsbussen AI [ai_vob] / Server ai.clex.ch`, `Schutzverordnung Wildruhezone AR [ar_wrz] / Server www.ar.ch`, `Sauge: chiens [be_sauge_chiens] / Server sauge-jb.ch`, `Sauge: règlement de police communale [be_sauge_police] / Server www...`, `Tramelan: règlement concernant les émoluments [be_tramelan_emolumen...`, `Tramelan: règlement de police administrative [be_tramelan_police] /...`, `Arlesheim: Reglement über die Hundehaltung [bl_arlesheim_hunderegle...`, `Birsfelden: Reglement Hundehaltung [bl_birsfelden_hundereglement] /...`, `Sissach: Hundehaltung [bl_sissach_hundehaltung] / Server www.sissac...`, `Sissach: Reglement Hundehaltung [bl_sissach_hundereglement] / Serve...`, `swisstopo: Ortschaftenverzeichnis [ch_swisstopo_orte] / Server open...`, `Ville de Bulle: règlement sur les chiens [fr_bulle_chiens] / Server...`, `Commune de Gibloux: cour d'école [fr_gibloux_ecole] / Server cs.com...`, `LSVW FR: gefundene/verlorene Tiere [fr_lsvw_fundtiere] / Server fr.ch`, `Tafers: Reglement über die Hundehaltung und die Hundesteuer [fr_taf...`, `Ville de Lancy: propriétaires de chiens [ge_lancy_chiens] / Server ...`, `Ville de Meyrin: médailles pour chiens [ge_meyrin_medailles] / Serv...`, `Meyrin: règlement des espaces publics [ge_meyrin_rep] / Server meyr...`, `Ville de Vernier: propriétaires de chiens [ge_vernier_chiens] / Ser...`, `Gemeinde Glarus Nord: Hundewesen [gl_nord_hunde] / Server www.glaru...`, `Polizeigesetz Arosa [gr_arosa_polizeigesetz] / Server www.gemeindea...`, `Veterinärgesetz GR [gr_vetg] / Server gr.lexwork.naz.ch`, `Delémont: budget 2026 [ju_delemont_budget] / Server www.delemont.ch`, `Delémont: règlement sur les chiens [ju_delemont_chiens] / Server de...`, `Haute-Sorne: page «Chiens» [ju_hautesorne_chiens] / Server www.haut...`, `Amt für Wald und Landschaft OW [ow_leine_2022] / Server ow.ch`, `Stadt Rapperswil-Jona: Hundetaxe [sg_rj_hundetaxe] / Server www.rap...`, `Stadt Rorschach: Hundelösung [sg_rorschach_hund] / Server www.rorsc...`, `Stadtrat Rorschach: Aufhebung Hundereglement [sg_rorschach_stadtrat...`, `Stadt St. Gallen [sg_stadt] / Server www.stadt.sg.ch`, `St. Margrethen: Hundereglement [sg_stmargrethen_hundereglement] / S...`, `Hundegesetz SO [so_hundeg] / Server bgs.so.ch`, `Broschüre Hunde Bezirk Küssnacht [sz_kuessnacht_broschuere] / Serve...`, `Gemeinde Schwyz: Hundekontrolle [sz_schwyz_hundekontrolle] / Server...`, `Merkblatt Leinenpflicht Frauenfeld [tg_frauenfeld_leine] / Server f...`, `Ordinanza cani Ascona [ti_ascona_ordinanza] / Server www.ascona.ch`, `Ordinanza tenuta e tassazione dei cani Blenio [ti_blenio_cani] / Se...`, `Regolamento piscina Centro POLI Blenio [ti_blenio_piscina] / Server...`, `Ordinanza cani Capriasca [ti_capriasca_ordinanza] / Server www.capr...`, `Ordinanza cani Gambarogno [ti_gambarogno_ordinanza] / Server www.ga...`, `Massagno: cani [ti_massagno_cani] / Server massagno.ch`, `OMCani Mendrisio [ti_mendrisio_omcani] / Server mendrisio.ch`, `Regolamento comunale Minusio [ti_minusio_regolamento] / Server www....`, `Polizia Ceresio Sud: Formulari Paradiso, cani [ti_paradiso_polizia]...`, `Ordinanza cani Riva San Vitale [ti_rivasanvitale_ordinanza] / Serve...`, `Altdorf: Hundehalteverordnung [ur_altdorf_hhv] / Server www.altdorf.ch`, `Regierungsrat UR: Revision Jagdverordnung [ur_kjsv_bericht] / Serve...`, `Sécurité dans l'Ouest lausannois: règlement de police [vd_renens_po...`, `Ville de Vevey: inscription des chiens [vd_vevey_chiens] / Server v...`, `Vevey: arrêté d'imposition 2026 [vd_vevey_impot] / Server www.vevey.ch`, `Regionalpolizei Leuk-Leukerbad: Hundekontrolle [vs_leuk_hundekontro...`, `Martigny: Règlement communal de police [vs_martigny_police] / Serve...`, `Ville de Sierre: impôt sur les chiens [vs_sierre_impot] / Server ww...`, `Hundesteuer-Reglement VS [vs_steuerregl] / Server lex.vs.ch`, `Zermatt: Hundehaltung [vs_zermatt_hundehaltung] / Server gemeinde.z...`, `Zermatt: Plan Leinenpflicht Dorf [vs_zermatt_leinenplan] / Server c...`, `Hundereglement Cham [zg_cham_hundereglement] / Server cham.tlex.ch`, `Oberägeri: Hundereglement [zg_oberaegeri_hundereglement] / Server o...`, `Walchwil: Hundereglement [zg_walchwil_hundereglement] / Server walc...`, `Stadt Adliswil: Hundewesen [zh_adliswil_hundewesen] / Server www.ad...`, `Gemeinde Thalwil: Hunde [zh_thalwil_hunde] / Server www.thalwil.ch`, `Stadt Wädenswil: Hundewesen [zh_waedenswil_hundewesen] / Server www...`?**
+- **Why does `Quellenverzeichnis (data/quellen.json und data/quellen/*.json)` connect `Quellenverzeichnis (data/quellen.json und data/quellen/*.json) / Se...` to `Geprüft am 2026-11-27 / Köniz (Gemeinde, BE)`, `Kanton Basel-Landschaft (BL) / Aesch (Gemeinde, BL)`, `Kanton Glarus (GL) / Landquart (Gemeinde, GR)`, `Kanton Aargau (AG) / Aarau (Gemeinde, AG)`, `Regeln des Bundes (Schweiz) / Kanton Nidwalden (NW)`, `Kanton Luzern (LU) / Luzern (Gemeinde, LU)`, `Kanton Zug (ZG) / Baar (Gemeinde, ZG)`, `Kanton Genf (GE) / Geprüft am 2026-11-28`, `build.py / seite()`, `seite_kanton() / wald()`, `Originalfassung auf Französisch / Geprüft am 2026-11-29`, `Originalfassung auf Deutsch / Geprüft am 2026-11-17`, `Kanton Basel-Stadt (BS) / Riehen (Gemeinde, BS)`, `Kanton Wallis (VS) / Kantonsdateien (data/kantone/ und die Sprachor...`, `Kanton Bern (BE) / Server www.belex.sites.be.ch`, `Kanton Schaffhausen (SH) / Neuhausen am Rheinfall (Gemeinde, SH)`, `Kanton Uri (UR) / Geprüft am 2026-11-18`, `links.py / quellen.yml`, `Der Wochenlauf / Regel: nur amtliche Quellen, jede Angabe im Lauf s...`, `Kanton Obwalden (OW) / Sachseln (Gemeinde, OW)`, `Kanton Waadt (VD) / Server www.vd.ch`, `Biel (Gemeinde, BE) / Server biel-bienne.tlex.ch`, `Ecublens (Gemeinde, VD) / Prilly (Gemeinde, VD)`, `La Tour-de-Peilz (Gemeinde, VD) / Montreux (Gemeinde, VD)`, `Server www.vs.ch / DVSV VS: Professionelle Übernahme von Tieren [vs...`, `Kanton Zürich (ZH) / Server www.zh.ch`, `Savièse (Gemeinde, VS) / Server www.saviese.ch`, `Bern (Gemeinde, BE) / Stadtplan Bern [be_plan]`, `St. Moritz (Gemeinde, GR) / Derendingen (Gemeinde, SO)`, `Zizers (Gemeinde, GR) / Cressier (Gemeinde, NE)`, `Pully (Gemeinde, VD) / Server www.pully.ch`, `Collombey-Muraz (Gemeinde, VS) / Monthey: règlement de police [vs_m...`, `Kanton Neuenburg (NE) / Server www.ne.ch`, `Grand-Saconnex (Gemeinde, GE) / Server www.grand-saconnex.ch`, `Gland (Gemeinde, VD) / Server www.gland.ch`, `Ostermundigen (Gemeinde, BE) / Server www.ostermundigen.ch`, `Courtételle (Gemeinde, JU) / Server www.courtetelle.ch`, `Boudry (Gemeinde, NE) / Server www.boudry.ch`, `Val-de-Travers (Gemeinde, NE) / Server www.val-de-travers.ch`, `Meilen (Gemeinde, ZH) / Server www.meilen.ch`, `Stäfa (Gemeinde, ZH) / Server www.staefa.ch`, `Wallisellen (Gemeinde, ZH) / Server www.wallisellen.ch`, `Interlaken (Gemeinde, BE) / Interlaken: Gebührenverordnung [be_inte...`, `Ittigen (Gemeinde, BE) / Server www.ittigen.ch`, `Langenthal (Gemeinde, BE) / Server www.langenthal.ch`, `Saint-Imier (Gemeinde, BE) / Server www.saint-imier.ch`, `La Grande Béroche (Gemeinde, NE) / Server www.lagrandeberoche.ch`, `Caslano (Gemeinde, TI) / Server www.caslano.ch`, `Morges (Gemeinde, VD) / Server www.morges.ch`, `Nendaz (Gemeinde, VS) / Nendaz: avis aux propriétaires de chiens 20...`, `Regensdorf (Gemeinde, ZH) / Server www.regensdorf.ch`, `Richterswil (Gemeinde, ZH) / Server www.richterswil.ch`, `Münsingen (Gemeinde, BE) / Server www.muensingen.ch`, `Reconvilier (Gemeinde, BE) / Server www.reconvilier.ch`, `Spiez (Gemeinde, BE) / Server www.spiez.ch`, `Worb (Gemeinde, BE) / Server www.worb.ch`, `Châtel-Saint-Denis (Gemeinde, FR) / Server www.chatel-st-denis.ch`, `Marly (Gemeinde, FR) / Server www.marly.ch`, `Cornaux (Gemeinde, NE) / Server www.cornaux.ch`, `Grenchen (Gemeinde, SO) / Server www.grenchen.ch`, `Arth (Gemeinde, SZ) / Server www.arth.ch`, `Losone (Gemeinde, TI) / Server www.losone.ch`, `Bürglen (Gemeinde, UR) / Server www.buerglen.ch`, `Buchillon (Gemeinde, VD) / Server buchillon.ch`, `Chavannes-des-Bois (Gemeinde, VD) / Server chavannes-des-bois.ch`, `Lausanne (Gemeinde, VD) / Geprüft am 2026-12-16`, `Server www.jura.ch / Canton du Jura: communiqué du 30 avril 2026 [j...`, `Server www.sg.ch / AVSV SG: Zucht, Handel und Betreuung [sg_gewerbe]`, `Server www.gesetzessammlung.sg.ch / Hundegesetz SG [sg_hug]`, `Server so.ch / Veterinärdienst SO: Gewerbsmässiger Umgang mit Tiere...`, `Server www4.ti.ch / UVC TI: anagrafe [ti_uvc_anagrafe]`, `Grindelwald (Gemeinde, BE) / Grindelwald: Hundehaltung [be_grindelw...`, `La Neuveville (Gemeinde, BE) / La Neuveville: règlement sur les émo...`, `Lyss (Gemeinde, BE) / Gemeinde Lyss: Hundehaltung, anmelden / abmel...`, `Péry-La Heutte (Gemeinde, BE) / Péry-La Heutte: mise à ban des cham...`, `Plateau de Diesse (Gemeinde, BE) / Plateau de Diesse: règlement des...`, `Thusis (Gemeinde, GR) / Hundesteuer Thusis [gr_thusis_hundesteuer]`, `Cortaillod (Gemeinde, NE) / Cortaillod: chiens [ne_cortaillod_chiens]`, `Locle (Gemeinde, NE) / Le Locle: arrêté sur l'amende pour la taxe d...`, `Milvignes (Gemeinde, NE) / Milvignes: page «Arrivées, départs, iden...`, `Val-de-Ruz (Gemeinde, NE) / Val-de-Ruz: animaux et nature [ne_valde...`, `Amriswil (Gemeinde, TG) / Amriswil: Hundekontrollstelle [tg_amriswi...`, `Yverdon-les-Bains (Gemeinde, VD) / Yverdon-les-Bains: enregistremen...`, `Crans-Montana (Gemeinde, VS) / Commune de Crans-Montana: chiens en ...`, `Val de Bagnes (Gemeinde, VS) / Val de Bagnes: inscription d'un chie...`, `Visp (Gemeinde, VS) / Regionalpolizei Visp: Pflichtenheft Hundehalt...`, `Dietikon (Gemeinde, ZH) / Stadt Dietikon: Formular Anmeldung Hund [...`, `Hinwil (Gemeinde, ZH) / Hinwil: Gebührentarif [zh_hinwil_gebuehrent...`, `Wetzikon (Gemeinde, ZH) / Stadt Wetzikon: Hundewesen [zh_wetzikon_h...`, `Winterthur (Gemeinde, ZH) / Stadt Winterthur: Hund an- oder abmelde...`, `Server ar.lexwork.naz.ch / Hundegesetz AR [ar_hug]`, `Server www.bernex.ch / Bernex: dépliant «En balade avec mon chien» ...`, `Server silgeneve.ch / LChiens GE [ge_lchiens]`, `Server www.plan-les-ouates.ch / Plan-les-Ouates: magazine communal ...`, `Server www.thonex.ch / Thônex: balades et zones vertes [ge_thonex_b...`, `Server ow.lexwork.naz.ch / AB Veterinärgesetz OW [ow_abvetg]`, `Server veterinaeramt.tg.ch / Veterinäramt TG: Formulare potentiell ...`, `Tavannes (Gemeinde, BE) / Tavannes: propriétaire de chiens [be_tava...`, `Bex (Gemeinde, VD) / Bex: annonce des chiens [vd_bex_chiens]`, `Nyon (Gemeinde, VD) / Ville de Nyon: chiens, annonce, recensement e...`, `Bülach (Gemeinde, ZH) / Stadt Bülach: Steuern, Hundegebühr [zh_buel...`, `Dübendorf (Gemeinde, ZH) / Stadt Dübendorf: Hunde [zh_duebendorf_hu...`, `Illnau-Effretikon (Gemeinde, ZH) / Gebührenreglement Illnau-Effreti...`, `Uster (Gemeinde, ZH) / Stadt Uster: Hundewesen [zh_uster_hundewesen]`, `Volketswil (Gemeinde, ZH) / Gemeinde Volketswil: Hundeabgabe [zh_vo...`, `Estavayer: page «Chiens» [fr_estavayer_chiens] / Estavayer: livret ...`, `Commune de Gibloux: impôts sur les chiens [fr_gibloux_impot] / Comm...`, `Gemeinde Davos: Hunde [gr_davos_hunde] / Davos: Gemeindegesetz Hund...`, `Alle: page «Propriétaires de chiens» [ju_alle_chiens] / Alle: règle...`, `Courgenay: chiens [ju_courgenay_chiens] / Courgenay: règlement sur ...`, `Courroux: page «Chiens» [ju_courroux_chiens] / Courroux: facturatio...`, `Ordonnance sur la chasse JU [ju_ochasse] / Ordonnance protection de...`, `Engelberg: Hundewesen [ow_engelberg_hundewesen] / Hundereglement En...`, `Kerns: Merkblatt AMICUS [ow_kerns_amicus] / Hundereglement Kerns [o...`, `Gemeinde Thal: Hund an- und abmelden [sg_thal_hund_anmelden] / Thal...`, `Stadt Olten: Übersicht AMICUS [so_olten_amicus] / Polizeireglement ...`, `Kanton SZ: Medienmitteilung zur Teilrevision [sz_mm_kommission] / R...`, `Regolamento cimitero Gordola [ti_gordola_cimitero] / Ordinanza cust...`, `Ordinanza custodia dei cani Paradiso [ti_paradiso_cani] / Regolamen...`, `Bremgarten: Hundehaltung [ag_bremgarten_hundehaltung] / Bremgarten:...`, `Binningen: Gebührenordnung [bl_binningen_gebuehren] / Binningen: Re...`, `Broc: impôts et taxes [fr_broc_impots] / Broc: règlement sur les ch...`, `Düdingen: Reglement über die Hundehaltung und die Hundesteuer [fr_d...`, `RDCh [fr_rdch] / LDCh [fr_ldch]`, `Villars-sur-Glâne: détention de chiens [fr_villars_chiens] / Villar...`, `Ville de Fribourg: cimetière [fr_ville_cimetiere] / Ville de Fribou...`, `Ville de Fribourg: règlement de police [fr_ville_rgp] / Stadt Freib...`, `Ville de Carouge: parc des Halles [ge_carouge_halles] / Ville de Ca...`, `Chêne-Bougeries: médaille pour chien [ge_chenebougeries_medaille] /...`, `Ville d'Onex: obtenir une médaille de chien [ge_onex_medaille] / Vi...`, `Ville de Versoix: propriétaires de chiens [ge_versoix_chiens] / Vil...`, `Ville de Genève: lieux permis ou interdits [ge_ville_lieux] / Ville...`, `Gemeinde Ilanz/Glion: Hundewesen [gr_ilanz_hundewesen] / Gemeinde I...`, `Courrendlin: annonce de chien [ju_courrendlin_annonce] / Courrendli...`, `Develier: avis aux propriétaires de chiens [ju_develier_avis_chiens...`, `Le Noirmont: règlement sur les chiens [ju_lenoirmont_chiens] / Le N...`, `Porrentruy: budget 2026 [ju_porrentruy_budget] / Porrentruy: règlem...`, `Saignelégier: règlement sur les chiens [ju_saignelegier_reglement] ...`, `Val Terbi: règlement sur les chiens [ju_valterbi_chiens] / Val Terb...`, `Gemeinde Ebikon: Hundesteuer [lu_ebikon_hundesteuer] / Gemeinde Ebi...`, `Le Landeron: page «Annonce et taxe des chiens» [ne_landeron_chiens]...`, `Alpnacher Blettli 4/2025 [ow_alpnach_blettli] / Gemeinde Alpnach: H...`, `Giswil: Reglement über das Halten von Hunden und die Hundesteuer [o...`, `Polizeireglement Rapperswil-Jona [sg_rj_pr] / Reglement Schulanlage...`, `Gemeinde Dornach: Haustiere / Hunde [so_dornach_hunde] / Polizeiver...`, `Hochwald: Meldeblatt für Hunde [so_hochwald_meldeblatt] / Hochwald:...`, `Bezirk Einsiedeln: Broschüre Hundesteuer [sz_einsiedeln_broschuere]...`, `Freienbach: Hundesteuer [sz_freienbach_hundesteuer] / Freienbach: M...`, `Broschüre Hundehaltung Arbon [tg_arbon_broschuere] / Stadt Arbon: H...`, `Broschüre Hundehaltung Kreuzlingen [tg_kreuzlingen_broschuere] / St...`, `Arbedo-Castione: Cancelleria comunale [ti_arbedocastione_cancelleri...`, `Municipio Bellinzona: nuova ordinanza cani [ti_bellinzona_mitteilun...`, `Biasca: Controllo abitanti [ti_biasca_abitanti] / Ordinanza cani Bi...`, `Ordinanza cani Chiasso [ti_chiasso_ordinanza] / Chiasso: detenzione...`, `Ordinanza cani Collina d'Oro [ti_collinadoro_ordinanza] / Ordinanza...`, `LCani TI [ti_lcani_rl] / RCani TI [ti_rcani]`, `Locarno: proprietari cani [ti_locarno_cani] / Ordinanza cani Locarn...`, `Massagno: Servizi finanziari [ti_massagno_finanze] / Ordinanza cani...`, `Minusio: banca dati AMICUS [ti_minusio_amicus] / Minusio: ordinanza...`, `Ordinanza custodia dei cani Muralto [ti_muralto_cani] / Regolamento...`, `Gemeinde Erstfeld: Anmeldung Hund [ur_erstfeld_anmeldung] / Erstfel...`, `Schattdorf: Hundehalteverordnung [ur_schattdorf_hhv] / Gemeinde Sch...`, `Belmont-sur-Yverdon: règlement de police [vd_belmontsuryverdon_poli...`, `Renens: arrêté d'imposition 2025 à 2027 [vd_renens_arrete] / Renens...`, `Gemeinde Naters: Online-Schalter A-Z, Hundehaltung [vs_naters_hunde...`, `Ville de Sion: impôt [vs_sion_impot] / Règlement de police Sion [vs...`, `Polizeireglement Baden [ag_baden_polizeireglement] / Server www.bad...`, `Gemeinde Möhlin: Hund an- oder abmelden [ag_moehlin_hundetaxe] / Se...`, `Stadt Rheinfelden: Hund an- und abmelden [ag_rheinfelden_hund] / Se...`, `Spreitenbach: Aufgaben der Einwohnerdienste [ag_spreitenbach_einwoh...`, `Polizeireglement Wettingen-Limmattal (Spreitenbach) [ag_spreitenbac...`, `Polizeireglement Wettingen-Limmattal [ag_wettingen_polizeireglement...`, `Kanton AI: Hundehalterausbildung [ai_kurs] / Server www.ai.ch`, `Ordnungsbussen AI [ai_vob] / Server ai.clex.ch`, `Schutzverordnung Wildruhezone AR [ar_wrz] / Server www.ar.ch`, `Sauge: chiens [be_sauge_chiens] / Server sauge-jb.ch`, `Sauge: règlement de police communale [be_sauge_police] / Server www...`, `Tramelan: règlement concernant les émoluments [be_tramelan_emolumen...`, `Tramelan: règlement de police administrative [be_tramelan_police] /...`, `Arlesheim: Reglement über die Hundehaltung [bl_arlesheim_hunderegle...`, `Birsfelden: Reglement Hundehaltung [bl_birsfelden_hundereglement] /...`, `Sissach: Hundehaltung [bl_sissach_hundehaltung] / Server www.sissac...`, `Sissach: Reglement Hundehaltung [bl_sissach_hundereglement] / Serve...`, `swisstopo: Ortschaftenverzeichnis [ch_swisstopo_orte] / Server open...`, `Ville de Bulle: règlement sur les chiens [fr_bulle_chiens] / Server...`, `Commune de Gibloux: cour d'école [fr_gibloux_ecole] / Server cs.com...`, `LSVW FR: gefundene/verlorene Tiere [fr_lsvw_fundtiere] / Server fr.ch`, `Tafers: Reglement über die Hundehaltung und die Hundesteuer [fr_taf...`, `Ville de Lancy: propriétaires de chiens [ge_lancy_chiens] / Server ...`, `Ville de Meyrin: médailles pour chiens [ge_meyrin_medailles] / Serv...`, `Meyrin: règlement des espaces publics [ge_meyrin_rep] / Server meyr...`, `Ville de Vernier: propriétaires de chiens [ge_vernier_chiens] / Ser...`, `Gemeinde Glarus Nord: Hundewesen [gl_nord_hunde] / Server www.glaru...`, `Polizeigesetz Arosa [gr_arosa_polizeigesetz] / Server www.gemeindea...`, `Veterinärgesetz GR [gr_vetg] / Server gr.lexwork.naz.ch`, `Delémont: budget 2026 [ju_delemont_budget] / Server www.delemont.ch`, `Delémont: règlement sur les chiens [ju_delemont_chiens] / Server de...`, `Haute-Sorne: page «Chiens» [ju_hautesorne_chiens] / Server www.haut...`, `Amt für Wald und Landschaft OW [ow_leine_2022] / Server ow.ch`, `Stadt Rapperswil-Jona: Hundetaxe [sg_rj_hundetaxe] / Server www.rap...`, `Stadt Rorschach: Hundelösung [sg_rorschach_hund] / Server www.rorsc...`, `Stadtrat Rorschach: Aufhebung Hundereglement [sg_rorschach_stadtrat...`, `Stadt St. Gallen [sg_stadt] / Server www.stadt.sg.ch`, `St. Margrethen: Hundereglement [sg_stmargrethen_hundereglement] / S...`, `Hundegesetz SO [so_hundeg] / Server bgs.so.ch`, `Broschüre Hunde Bezirk Küssnacht [sz_kuessnacht_broschuere] / Serve...`, `Gemeinde Schwyz: Hundekontrolle [sz_schwyz_hundekontrolle] / Server...`, `Merkblatt Leinenpflicht Frauenfeld [tg_frauenfeld_leine] / Server f...`, `Ordinanza cani Ascona [ti_ascona_ordinanza] / Server www.ascona.ch`, `Ordinanza tenuta e tassazione dei cani Blenio [ti_blenio_cani] / Se...`, `Regolamento piscina Centro POLI Blenio [ti_blenio_piscina] / Server...`, `Ordinanza cani Capriasca [ti_capriasca_ordinanza] / Server www.capr...`, `Ordinanza cani Gambarogno [ti_gambarogno_ordinanza] / Server www.ga...`, `Massagno: cani [ti_massagno_cani] / Server massagno.ch`, `OMCani Mendrisio [ti_mendrisio_omcani] / Server mendrisio.ch`, `Regolamento comunale Minusio [ti_minusio_regolamento] / Server www....`, `Polizia Ceresio Sud: Formulari Paradiso, cani [ti_paradiso_polizia]...`, `Ordinanza cani Riva San Vitale [ti_rivasanvitale_ordinanza] / Serve...`, `Altdorf: Hundehalteverordnung [ur_altdorf_hhv] / Server www.altdorf.ch`, `Regierungsrat UR: Revision Jagdverordnung [ur_kjsv_bericht] / Serve...`, `Sécurité dans l'Ouest lausannois: règlement de police [vd_renens_po...`, `Ville de Vevey: inscription des chiens [vd_vevey_chiens] / Server v...`, `Vevey: arrêté d'imposition 2026 [vd_vevey_impot] / Server www.vevey.ch`, `Regionalpolizei Leuk-Leukerbad: Hundekontrolle [vs_leuk_hundekontro...`, `Martigny: Règlement communal de police [vs_martigny_police] / Serve...`, `Ville de Sierre: impôt sur les chiens [vs_sierre_impot] / Server ww...`, `Hundesteuer-Reglement VS [vs_steuerregl] / Server lex.vs.ch`, `Zermatt: Hundehaltung [vs_zermatt_hundehaltung] / Server gemeinde.z...`, `Zermatt: Plan Leinenpflicht Dorf [vs_zermatt_leinenplan] / Server c...`, `Hundereglement Cham [zg_cham_hundereglement] / Server cham.tlex.ch`, `Oberägeri: Hundereglement [zg_oberaegeri_hundereglement] / Server o...`, `Walchwil: Hundereglement [zg_walchwil_hundereglement] / Server walc...`, `Stadt Adliswil: Hundewesen [zh_adliswil_hundewesen] / Server www.ad...`, `Gemeinde Thalwil: Hunde [zh_thalwil_hunde] / Server www.thalwil.ch`, `Stadt Wädenswil: Hundewesen [zh_waedenswil_hundewesen] / Server www...`?**
   _High betweenness centrality (0.700) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `Quellenverzeichnis (data/quellen.json und data/quellen/*.json)` (e.g. with `lade()` and `Aufbau`) actually correct?**
   _`Quellenverzeichnis (data/quellen.json und data/quellen/*.json)` has 4 INFERRED edges - model-reasoned connections that need verification._
@@ -1187,7 +1187,7 @@ _Questions this graph is uniquely positioned to answer:_
   _95 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `abholen.py / hole_eintrag()` be split into smaller, more focused modules?**
   _Cohesion score 0.051251956181533644 - nodes in this community are weakly interconnected._
-- **Why does `Aufbau` connect `wald() / Aufbau` to `Quellenverzeichnis (data/quellen.json und data/quellen/*.json) / Se...`, `Gassi-Kompass: Arbeitshandbuch / Freigaben`, `seite_vergleich() / Zwei Kantone vergleichen (gebaut am 16. Dezembe...`, `build.py / seite_start()`, `seite_thema() / seite_thema_feld()`, `seitenbilder.js / tippflaechen.js`, `baue() / seite_gemeinde()`, `steps / indexnow.yml`, `re / indexnow.py`, `seiten.js / themaDa()`?**
+- **Why does `Aufbau` connect `seite_kanton() / wald()` to `seiten.js / themaDa()`, `Quellenverzeichnis (data/quellen.json und data/quellen/*.json) / Se...`, `Gassi-Kompass: Arbeitshandbuch / Freigaben`, `seite_vergleich() / Zwei Kantone vergleichen (gebaut am 16. Dezembe...`, `build.py / seite()`, `seite_thema() / seite_thema_feld()`, `seitenbilder.js / tippflaechen.js`, `steps / indexnow.yml`, `re / indexnow.py`, `baue() / seite_karte()`?**
   _High betweenness centrality (0.162) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `Gemeindedateien (data/gemeinden/ und die Sprachordner)` (e.g. with `lade()` and `Datenfelder Gemeinde`) actually correct?**
   _`Gemeindedateien (data/gemeinden/ und die Sprachordner)` has 4 INFERRED edges - model-reasoned connections that need verification._

@@ -845,3 +845,14 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### BACKLOG.md, 5. Umbauten am Generator
 
 - [x] (erledigt 16.12.2026, `CHANGELOG.md` vom 16.12.2026 am Nachmittag) **Themen 3 bis 5: Gerüst im Generator**: ruhende Themen `reisen` (nur Bund), `wild` und `aufgabe`, beschrieben in `handbuch/generator.md`, «Ruhende Themen und Themen nur des Bundes». Was je Kanton zu belegen ist, steht in Abschnitt 9.5 bis 9.7.
+
+## Archiviert am 2026-12-16
+
+### BACKLOG.md, 9.6 Thema 4: Hund, Wild und Weidetiere
+
+- [x] St. Gallen (erledigt 16.12.2026 in der Sitzung, aus den Erlassen vom Änderungswächter)
+- [x] Glarus (erledigt 16.12.2026 in der Sitzung, aus den Erlassen vom Änderungswächter)
+- [x] Nidwalden (erledigt 16.12.2026 in der Sitzung, aus den Erlassen vom Änderungswächter)
+- [x] Luzern (erledigt 16.12.2026 in der Sitzung, aus den Erlassen vom Änderungswächter)
+- [x] Aargau (erledigt 16.12.2026 in der Sitzung, aus den Erlassen vom Änderungswächter)
+- [x] Basel-Landschaft (erledigt 16.12.2026 in der Sitzung, aus den Erlassen vom Änderungswächter)
