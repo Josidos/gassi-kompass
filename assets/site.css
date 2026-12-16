@@ -482,6 +482,34 @@ thead th a{text-underline-offset:2px}
 .list-card.legende li::before{content:none}
 .list-card.legende .muster{position:absolute;left:0;top:calc(7px + .28em)}
 .plates.liste button.dest{width:100%}
+/* Liste aller Flächen unter der Karte: Gruppen nach Art wie die Zeilen der Themenseiten, Einträge als Linienliste,
+   Wahl der Art mit den Quadraten des Quellenverzeichnisses. Marke mit Farbfeld der Karte, Text in Tinte. */
+.zl-k{display:inline-flex;align-items:center;gap:8px;padding:0 12px;font-weight:700;font-stretch:88%}
+.zl-k .muster{width:14px;height:14px}
+.zl-gruppen{border-top:2px solid var(--ink)}
+.zl-gruppe{border-bottom:1px solid var(--rule-soft)}
+.zl-gruppe>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 0;font-family:var(--sans);font-weight:760;font-stretch:88%;font-size:1.08rem;font-variant-numeric:tabular-nums}
+.zl-gruppe>summary::-webkit-details-marker{display:none}
+.zl-gruppe>summary::after{content:"";margin-left:auto;flex:none;width:7px;height:7px;border-right:2px solid var(--ink-2);border-bottom:2px solid var(--ink-2);transform:translateY(-2px) rotate(45deg)}
+.zl-gruppe[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.zl-gruppe>summary:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:2px}
+@media (hover:hover) and (pointer:fine){.zl-gruppe>summary:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}}
+.zl-liste{list-style:none;margin:0 0 14px;padding:0}
+.zl-liste li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;row-gap:2px;align-items:baseline;padding:9px 0;border-top:1px solid var(--rule-soft)}
+.zl-liste b{font-family:var(--sans);font-weight:700;font-stretch:88%;font-size:1rem;overflow-wrap:anywhere}
+.zl-liste .zl-ohne{font-weight:500;color:var(--ink-2)}
+.zl-m{display:inline-flex;align-items:center;gap:7px;max-width:22rem;font-family:var(--sans);font-size:.84rem;color:var(--ink-2);text-align:right;justify-self:end}
+.zl-m .muster{width:12px;height:12px}
+.zl-liste i{grid-column:1/-1;font-style:normal;font-size:.92rem;color:var(--ink-2);max-width:70ch}
+.zl-zeige{grid-column:1/-1;justify-self:start;appearance:none;margin:2px 0 0;padding:4px 0;border:0;background:none;color:var(--note);font:inherit;font-family:var(--sans);font-size:.88rem;font-weight:650;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.zl-zeige:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:2px}
+@media (hover:hover) and (pointer:fine){.zl-zeige:hover{text-decoration-thickness:2px}}
+@media (max-width:640px){
+  .zl-liste li{grid-template-columns:minmax(0,1fr)}
+  .zl-m{justify-self:start;text-align:left;font-size:.875rem}
+}
+@media (pointer:coarse){.zl-zeige{padding-block:12px;margin-block:-4px -6px}}
+@media print{.zl-zeige{display:none!important}}
 /* Das Kartenprogramm bringt eigene Bedienelemente mit: Sie bekommen die Formen der Seite, ohne Schatten. */
 .karte .karte-feld .leaflet-container{font-family:var(--sans);font-size:.85rem;background:#E9EDE8;outline-offset:-3px}
 .karte .karte-feld .leaflet-container:focus-visible{outline:3px solid var(--focus)}

@@ -21,6 +21,8 @@
 // Karte der Hundezonen (Adressen auf /karte/): Vor dem Klick auf «Karte laden» ruft die Seite nichts Fremdes ab.
 // Nach dem Klick stehen alle Flächen aus zonen.json auf der Karte, fremd sind nur die Kartenbilder von swisstopo
 // (im Test durch ein leeres Bild ersetzt), und ein Name aus der Liste der Freilaufzonen zeigt die Zone an.
+// Die Liste aller Flächen führt jede Fläche der Geodatei, ihre Gruppen sind beim Laden zu, Wahl und Suche finden das
+// Richtige, ohne etwas abzurufen, und nach dem Laden der Karte zeigt «Auf der Karte zeigen» die Fläche an.
 // Der Test bricht auch ab, wenn eine Adresse aus dem letzten Commit in der Sitemap fehlt.
 // Soll eine Seite wirklich verschwinden: node tests/seiten.js --entfernen-erlaubt
 const http = require('http'), fs = require('fs'), path = require('path');
@@ -261,6 +263,37 @@ function datei(url) {
     const zonen = datei(quelle) ? JSON.parse(fs.readFileSync(datei(quelle), 'utf8')).zonen : [];
     const soll = zonen.length || -1;
     if (soll < 1) fehler.push(`${s}: Die Flächen fehlen (${quelle})`);
+    // Liste aller Flächen unter der Karte: ohne Karte benutzbar, nach Art gruppiert und zu, mit Suchfeld und Wahl der Art
+    if (soll > 0) {
+      const sichtbar = () => p.$$eval('[data-zl-liste] li[data-i]', xs => xs.filter(x => x.getClientRects().length).map(x => Number(x.getAttribute('data-i'))));
+      const zl = await p.evaluate(() => {
+        const gr = [...document.querySelectorAll('[data-zl-gruppe]')];
+        return { eintraege: document.querySelectorAll('[data-zl-liste] li[data-i]').length, offen: gr.filter(d => d.open).length,
+                 summe: gr.reduce((a, d) => a + Number((d.querySelector('summary').textContent.match(/\d+/) || [0])[0]), 0),
+                 zeilen: gr.reduce((a, d) => a + d.querySelectorAll('li[data-i]').length, 0), status: document.getElementById('zl-status').textContent.trim(),
+                 wahl: !document.querySelector('[data-zonenliste]').hidden, zeige: document.querySelectorAll('.zl-zeige').length };
+      });
+      if (zl.eintraege !== soll) fehler.push(`${s}: Die Liste der Flächen hat ${zl.eintraege} Einträge, die Geodatei ${soll}`);
+      if (zl.summe !== soll || zl.zeilen !== soll) fehler.push(`${s}: Die Zahlen der Gruppen ergeben ${zl.summe} (Einträge ${zl.zeilen}), soll ${soll}`);
+      if (zl.offen) fehler.push(`${s}: ${zl.offen} Gruppen der Liste sind beim Laden offen`);
+      if (!zl.wahl || !zl.status) fehler.push(`${s}: Suchfeld oder Statuszeile der Liste fehlen`);
+      if (zl.zeige) fehler.push(`${s}: Die Liste zeigt «Auf der Karte zeigen» vor dem Laden der Karte`);
+      const freiSoll = zonen.map((z, i) => z.z === 7 ? i : -1).filter(i => i >= 0);
+      await p.click('[data-zl-art="frei"]');
+      const nurFrei = await sichtbar();
+      if (nurFrei.join() !== freiSoll.join() || (await p.getAttribute('[data-zl-art="frei"]', 'aria-pressed')) !== 'true') fehler.push(`${s}: Die Wahl «Freilauf» zeigt ${nurFrei.length} Flächen, soll ${freiSoll.length}`);
+      await p.click('[data-zl-art="frei"]');
+      const zurueck = await p.evaluate(() => ({ offen: [...document.querySelectorAll('[data-zl-gruppe]')].filter(d => d.open || d.hidden).length, gedrueckt: document.querySelector('[data-zl-art="frei"]').getAttribute('aria-pressed') }));
+      if (zurueck.offen || zurueck.gedrueckt !== 'false') fehler.push(`${s}: Der zweite Druck auf «Freilauf» führt nicht zurück`);
+      const ziel = zonen.findIndex(z => z.z === 1 && z.n);
+      await p.fill('#zonensuche', zonen[ziel].n);
+      if (!(await sichtbar()).includes(ziel)) fehler.push(`${s}: Die Suche nach «${zonen[ziel].n}» findet ihren Eintrag nicht`);
+      await p.fill('#zonensuche', 'qqqq');
+      if ((await sichtbar()).length || !(await p.textContent('#zl-status')).trim()) fehler.push(`${s}: Die Suche nach «qqqq» findet Flächen oder sagt nichts`);
+      await p.fill('#zonensuche', '');
+      if (fremd.length) fehler.push(`${s}: ruft nach Suche und Wahl in der Liste fremde Adressen ab: ${fremd[0]}`);
+      if (await p.$('.karte-blatt')) fehler.push(`${s}: Die Liste hat die Karte geladen`);
+    }
     if (await p.isHidden('[data-karte-laden]')) fehler.push(`${s}: Der Knopf «Karte laden» ist nicht sichtbar`);
     else {
       await p.click('[data-karte-laden]');
@@ -299,7 +332,19 @@ function datei(url) {
         const nach = await p.evaluate(() => ({ zoom: document.querySelector('[data-karte]')._karte.getZoom(), info: document.querySelector('[data-karte-info]').hidden ? '' : document.querySelector('[data-karte-info]').textContent }));
         if (nach.zoom < 15 || !nach.info.includes(frei.n)) fehler.push(`${s}: Ein Tipp auf den Punkt der Freilaufzone «${frei.n}» holt sie nicht heran (Zoom ${nach.zoom})`);
       }
-      const knoepfe = await p.$$('[data-karte-zeige]');
+      // Nach dem Laden hat jeder Eintrag der Liste «Auf der Karte zeigen»: Der Knopf zeigt die Fläche an
+      const zlZeige = await p.$$eval('.zl-zeige', xs => xs.length);
+      if (zlZeige !== soll) fehler.push(`${s}: ${zlZeige} Knöpfe «Auf der Karte zeigen» in der Liste, soll ${soll}`);
+      const zlZiel = zonen.findIndex(z => z.z !== 7 && z.n);
+      if (zlZeige && zlZiel >= 0) {
+        await p.fill('#zonensuche', zonen[zlZiel].n);
+        await p.click(`[data-zl-liste] li[data-i="${zlZiel}"] .zl-zeige`);
+        await p.waitForFunction(n => { const x = document.querySelector('[data-karte-info]'); return !x.hidden && x.textContent.includes(n); }, zonen[zlZiel].n, { timeout: 5000 }).catch(() => {});
+        const zlInfo = await p.$eval('[data-karte-info]', x => x.hidden ? '' : x.textContent);
+        if (!zlInfo.includes(zonen[zlZiel].n)) fehler.push(`${s}: «Auf der Karte zeigen» bei «${zonen[zlZiel].n}» zeigt die Fläche nicht an`);
+        await p.fill('#zonensuche', '');
+      }
+      const knoepfe = await p.$$('.plates [data-karte-zeige]');
       if (!knoepfe.length) fehler.push(`${s}: Die Liste der Freilaufzonen fehlt`);
       else {
         const zweite = knoepfe[Math.min(1, knoepfe.length - 1)];
