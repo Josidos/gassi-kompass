@@ -284,6 +284,9 @@ Seit dem 28. November 2026. Dasselbe Feld findet auch Stichworte. Auf der Starts
 ### Gemerkte Orte
 Seit dem 16. Dezember 2026. Der Knopf «Ort merken» ist ein Lesezeichen, das rechts vom Einband in den Abstand über dem Titel der Kantons- und Gemeindeseite hängt: Tafel aus Blatt mit 1px Rahmen ohne obere Kante, Ecken nur unten (3px), 40px hoch (bis 480px 36px), Archivo 0.92rem, davor ein kleines Lesezeichen als Zeichen (10 × 14px, SVG-Maske in der Schriftfarbe), leer oder gefüllt. Gemerkt: Moosgrün wie jede gewählte Tafel, «Gemerkt» und das Zeichen gefüllt; so wirkt es wie ein Band des Einbands. Es nimmt keinen Platz im Fluss der Seite. Auf der Startseite steht unter der Suche «Meine Orte», nur wenn ein Ort gemerkt ist: Überschrift wie «Auf den Seiten gefunden», darunter eine Linienliste (2px Tinte oben, 1px rule-soft zwischen den Zeilen, kein Kasten), je Zeile Name in Archivo fett, darunter Kanton und Art in Meta, rechts «Entfernen» als Textknopf in ink-2 mit Unterstrich. Zeilen 52px, «Entfernen» 44px hoch. Klassen `.titel-zeile`, `.merken`, `.meine`, `.meine-liste`, `.meine-ort`, `.meine-weg`.
 
+### Standort verwenden
+Seit dem 16. Dezember 2026, nur auf den Startseiten. Unter dem Suchfeld eine Tafel (Blatt, 1px Rahmen, 44px) mit einem Fadenkreuz als Zeichen (15px, SVG-Maske in der Schriftfarbe) und «Standort verwenden», daneben in Meta ink-2 «Dein Standort bleibt in deinem Browser.». Während der Abfrage ist die Tafel blass (60 %). Das Ergebnis «In deiner Nähe» steht unter der Statuszeile: Überschrift wie «Meine Orte», ein Satz in Lesetext ink-2, darunter die Orte als Tafeln wie die Treffer der Suche (unter 640px in voller Breite untereinander), die Entfernung am Ende der Unterzeile. Klassen `.standort`, `.standort-knopf`, `.standort-satz`, `.naehe`, `.naehe-p`. Beim Drucken fallen Knopf und Ergebnis weg.
+
 ### Sprachwahl
 Kleine Knöpfe auf dem Einband mit 1px Rahmen binding-3, Hover binding-2.
 

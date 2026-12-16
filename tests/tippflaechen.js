@@ -4,7 +4,8 @@
 //   damit auch die Einträge der Quellen gemessen werden.
 //   Die Karte der Hundezonen zeigt ihre Liste der Flächen zugeklappt: «|gruppe:leine» öffnet die Gruppe
 //   Leinenpflicht, «|suche:park» tippt ein Suchwort, damit die Einträge gemessen werden.
-//   «/|merken» misst die Startseite mit zwei gemerkten Orten (Abschnitt «Meine Orte»).
+//   «/|merken» misst die Startseite mit zwei gemerkten Orten (Abschnitt «Meine Orte»), «/|standort» nach «Standort
+//   verwenden» mit einem Standort in Lyss (Abschnitt «In deiner Nähe»).
 //   node tests/tippflaechen.js /zh/ /ueber/    prüft nur diese Seiten
 // Gemessen wird durch die Mitte jedes Ziels (Link, Knopf, Feld, summary): wie viele Pixel nach oben und unten
 // ein Tipp noch dieses Ziel trifft. Das ist die wirkliche Tippfläche, auch wenn sie unsichtbar über das Ziel
@@ -16,7 +17,7 @@ const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium, devices } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
 const TYP = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
-const MUSTER = ['/', '/|merken', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/vermisst/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/'];
+const MUSTER = ['/', '/|merken', '/|standort', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/vermisst/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/'];
 const FEHLER_UNTER = 28, HINWEIS_UNTER = 40;
 
 function datei(url) {
@@ -49,6 +50,11 @@ function datei(url) {
       await page.evaluate(() => localStorage.setItem('gk-orte', '["be/lyss","zh"]'));
       await page.reload({ waitUntil: 'networkidle' });
       if (await page.$eval('[data-meine]', x => x.hidden)) fehler.push(`${s}: «Meine Orte» erscheint nicht.`);
+    } else if (kanton === 'standort') {
+      await ctx.grantPermissions(['geolocation']);
+      await ctx.setGeolocation({ latitude: 47.074, longitude: 7.306 });
+      await page.tap('#standort');
+      await page.waitForSelector('#naehe:not([hidden])', { timeout: 15000 }).catch(() => fehler.push(`${s}: «In deiner Nähe» erscheint nicht.`));
     } else if (kanton && kanton.startsWith('gruppe:')) {
       const summary = await page.$(`[data-zl-gruppe="${kanton.slice(7)}"] > summary`);
       if (!summary) fehler.push(`${s}: Die Gruppe ${kanton.slice(7)} der Liste fehlt.`);

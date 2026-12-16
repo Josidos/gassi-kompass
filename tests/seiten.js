@@ -536,6 +536,37 @@ function datei(url) {
     await mctx.close();
   }
 
+  // 4d. Standort verwenden: Lyss (47.074, 7.306) nennt zuerst /be/lyss/, fünf Orte aus fünf Gemeinden mit Entfernung;
+  // Paris ergibt den Satz zum Ausland, eine verweigerte Freigabe ihren Satz. Die Koordinaten lädt erst der Knopf,
+  // nichts Fremdes. Fremd wäre auch jeder Abruf ausserhalb von /assets/.
+  for (const [ort, lage, erwartet] of [['Lyss', { latitude: 47.074, longitude: 7.306 }, null], ['Paris', { latitude: 48.8566, longitude: 2.3522 }, 'st-weit'], ['verweigert', null, 'st-nein']]) {
+    const sctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, ...(lage ? { geolocation: lage, permissions: ['geolocation'] } : {}) });
+    const p = await sctx.newPage();
+    const abrufe = [];
+    p.on('request', r => abrufe.push(r.url()));
+    p.on('pageerror', err => fehler.push(`Standort (${ort}): Skriptfehler: ` + err.message));
+    await p.goto(basis + '/');
+    if (await p.isHidden('#standort')) { fehler.push('/: Der Knopf «Standort verwenden» ist nicht sichtbar'); await sctx.close(); continue; }
+    if (abrufe.some(u => u.includes('orte-koord'))) fehler.push('/: Die Koordinaten laden vor dem Druck auf «Standort verwenden»');
+    await p.click('#standort');
+    await p.waitForFunction(() => { const s = document.getElementById('such-status').textContent; return s && s !== document.querySelector('[data-suche]').getAttribute('data-st-lade'); }, null, { timeout: 15000 }).catch(() => {});
+    const r = await p.evaluate(() => ({ status: document.getElementById('such-status').textContent, naehe: !document.getElementById('naehe').hidden, orte: [...document.querySelectorAll('#naehe-orte a')].map(a => ({ href: a.getAttribute('href'), text: a.textContent })) }));
+    const soll = erwartet && await p.getAttribute('[data-suche]', 'data-' + erwartet);
+    if (erwartet) {
+      if (r.status !== soll) fehler.push(`Standort (${ort}): Statuszeile «${r.status}» statt «${soll}»`);
+      if (r.naehe) fehler.push(`Standort (${ort}): «In deiner Nähe» erscheint trotzdem`);
+    } else {
+      if (!r.naehe || r.orte.length !== 5) fehler.push(`Standort (${ort}): «In deiner Nähe» zeigt ${r.orte.length} statt 5 Orte`);
+      else if (r.orte[0].href !== '/be/lyss/') fehler.push(`Standort (${ort}): Der erste Ort führt auf ${r.orte[0].href} statt /be/lyss/`);
+      if (!r.orte.every(o => /\d km$/.test(o.text.replace(/\u00a0/g, ' ')))) fehler.push(`Standort (${ort}): Nicht jeder Ort nennt die Entfernung`);
+      if (!abrufe.some(u => u.includes('/assets/orte-koord.json'))) fehler.push(`Standort (${ort}): Die Koordinaten wurden nicht geladen`);
+      for (const o of r.orte) if (!datei(o.href)) fehler.push(`Standort (${ort}): Ziel ${o.href} gibt es nicht`);
+    }
+    const fremdS = abrufe.filter(u => !u.startsWith(basis + '/') || !(u === basis + '/' || u.startsWith(basis + '/assets/')));
+    if (fremdS.length) fehler.push(`Standort (${ort}): ruft fremde Adressen ab: ${fremdS[0]}`);
+    await sctx.close();
+  }
+
   // 5. Sprachen: Die deutsche Startseite führt bei einer Gemeinde ohne deutsche Seite auf die Fassung in der
   // anderen Sprache und nennt die Sprache. Jede Startseite einer anderen Sprache führt auf ihre eigenen Seiten,
   // bei einem Kanton ohne Fassung in ihrer Sprache auf die deutsche Seite.
