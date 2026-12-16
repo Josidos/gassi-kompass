@@ -7,7 +7,7 @@ Gehört zu `BACKLOG.md`. Abschnitte 6 bis 8 und die vorgemerkten Themen aus Absc
 Aus dem Vergleich mit anderen Seiten. Erst angehen, wenn alle Kantone erfasst sind, jeweils als Sonderlauf.
 
 - Rassen-Check: Rasse wählen und sehen, in welchen Kantonen sie verboten oder bewilligungspflichtig ist. Braucht die Rasselisten als eigene Datenfelder.
-- Kantone direkt vergleichen: zwei Kantone wählen und nur die Unterschiede sehen (für den Umzug).
+- [x] Kantone direkt vergleichen: zwei Kantone wählen und nur die Unterschiede sehen (für den Umzug). Erledigt am 2026-12-16: Seite `/vergleich/` (Vorgabe `backlog/vorgabe-vergleich.md`, siehe «Zwei Kantone vergleichen» in `handbuch/generator.md`). Sie zeigt alle sieben Zeilen nebeneinander und vermerkt Unterschiede nur, wo der Generator sie sicher kennt.
 - Checkliste «Neu mit Hund» pro Kanton zum Abhaken und Drucken, erzeugt aus den Karten.
 - «Standort verwenden» in der Ortssuche. Die Koordinaten stehen im Ortschaftenverzeichnis.
 - Fragen als Überschriften («Braucht es im Kanton Zürich einen Hundekurs?»), sobald die Suchdaten zeigen, wie gefragt wird. Stand 26.11.2026: Gesucht wird in Stichworten (Thema und Ort), nicht in ganzen Fragen. Vorerst nicht nötig.

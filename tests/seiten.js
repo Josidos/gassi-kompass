@@ -125,7 +125,7 @@ function datei(url) {
       }
       const sprache = SPRACHEN.find(x => s.startsWith(x[1] + '/thema/'));
       if (s === (SPRACHEN.find(x => x[1] && s.startsWith(x[1] + '/')) || SPRACHEN[0])[1] + '/') {
-        const st = await page.evaluate(() => ({ kantone: document.querySelectorAll('.raster a').length, themen: document.querySelectorAll('.topics a').length, gemeinden: document.querySelectorAll('.index a').length, tabellen: document.querySelectorAll('table').length }));
+        const st = await page.evaluate(() => ({ kantone: document.querySelectorAll('.raster a').length, themen: document.querySelectorAll('.topics:not(.vg-start) a').length, gemeinden: document.querySelectorAll('.index a').length, tabellen: document.querySelectorAll('table').length }));
         if (st.kantone !== 26 || st.themen !== THEMEN || !st.gemeinden || st.tabellen) fehler.push(`${wo}: Startseite mit ${st.kantone} Kantonstafeln, ${st.themen} Thementafeln, ${st.gemeinden} Links im Gemeindeverzeichnis, ${st.tabellen} Tabellen (soll: 26, ${THEMEN}, mindestens 1, 0)`);
       }
       const kt = s.match(/^(\/fr-ch|\/it-ch|\/en)?\/([a-z]{2})\/$/);
@@ -139,6 +139,11 @@ function datei(url) {
             const sprung = await page.evaluate(f => !!document.querySelector(`nav.sprung a[href="#${f}"]`), feld);
             if (ist !== soll || abschnitt !== !!soll || sprung !== !!soll) fehler.push(`${wo}: ${ist} Abschnitte «${feld}» (Sprungleiste: ${sprung}), die Datei verlangt ${soll}`);
           }
+          // Zwei Kantone vergleichen: genau ein Link auf /vergleich/#<kt> in derselben Sprache, wenn es die Seite gibt
+          const vgSoll = seiten.includes(`${kt[1] || ''}/vergleich/`) ? 1 : 0;
+          const vgIst = await page.evaluate(h => document.querySelectorAll(`a[href="${h}"]`).length, `${kt[1] || ''}/vergleich/#${kt[2]}`);
+          const vgAlle = await page.evaluate(() => document.querySelectorAll('a[href*="/vergleich/"]').length);
+          if (vgIst !== vgSoll || vgAlle !== vgSoll) fehler.push(`${wo}: ${vgIst} Links auf den Vergleich mit diesem Kanton (alle: ${vgAlle}), soll ${vgSoll}`);
           const sollD = lies(...dir, 'kantone', kt[2] + '.json').durchsicht ? 1 : 0;
           const istD = await page.evaluate(() => document.querySelectorAll('[data-durchsicht]').length);
           if (istD !== sollD) fehler.push(`${wo}: ${istD} Hinweise «durchsicht», die Datei verlangt ${sollD}`);
@@ -467,6 +472,65 @@ function datei(url) {
     if (wort && !(await seitenSuche(p, wort)).length) fehler.push(`${pre}/: Suche «${wort}» findet keine Seite`);
     if (nurDe && !(await suchHier(nurDe)).some(x => x.href === `/${nurDe}/`)) fehler.push(`${pre}/: Kürzel «${nurDe}» führt nicht auf die deutsche Seite /${nurDe}/`);
     if (await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth) > 0) fehler.push(`${pre}/: Die Trefferliste läuft seitlich über`);
+    await p.close();
+  }
+
+  // 5b. Zwei Kantone vergleichen (/vergleich/): Es gibt die Seite in jeder Sprache mit Startseite und mindestens zwei
+  // Kantonen. Ohne Wahl kein Ergebnis. Ein Paar zeigt sieben Zeilen mit je zwei Kurztexten, die Wort für Wort in den
+  // Daten stehen, und zwei Links auf Anker der Kantonsseiten. Der Vermerk steht genau dort, wo sich ton (Haftpflicht,
+  // Kurs, Rassen) oder die Leinenzeit im Wald unterscheiden, aus den Daten nachgerechnet für zwei Paare. Zweimal
+  // derselbe Kanton zeigt einen Hinweis. Die Wahl schreibt die Adresse nach. Nichts Fremdes, kein Überlaufen bei 390 px.
+  for (const [l, pre, dir] of SPRACHEN) {
+    const vpfad = `${pre}/vergleich/`;
+    const kts = ordner(...dir, 'kantone').filter(f => f.endsWith('.json')).map(f => f.slice(0, -5));
+    if (!seiten.includes(vpfad)) {
+      if (kts.length >= 2 && seiten.includes(pre + '/')) fehler.push(`${vpfad}: Die Seite fehlt`);
+      continue;
+    }
+    if (kts.length < 2) { fehler.push(`${vpfad}: Seite mit weniger als zwei Kantonen`); continue; }
+    const p = await ctx.newPage();
+    const fremdV = [];
+    p.on('request', r => { if (!r.url().startsWith(basis) && !r.url().startsWith('data:')) fremdV.push(r.url()); });
+    p.on('pageerror', err => fehler.push(`${vpfad}: Skriptfehler: ` + err.message));
+    await p.goto(basis + vpfad);
+    if (await p.isHidden('#vg-a') || await p.isHidden('#vg-b')) fehler.push(`${vpfad}: Die Auswahlfelder sind nicht sichtbar`);
+    if (!(await p.isHidden('[data-vg-ergebnis]')) || await p.$$eval('[data-vg-zeile]', xs => xs.length)) fehler.push(`${vpfad}: Ohne Wahl steht ein Ergebnis da`);
+    const daten = kt => lies(...dir, 'kantone', kt + '.json');
+    const wald = w => [!!w.saison, !!w.ganzjaehrig, w.saison ? w.von : '', w.saison ? w.bis : ''].join('|');
+    const paare = [['zh', 'be'], ['ge', 'ti']].filter(([a, b]) => kts.includes(a) && kts.includes(b));
+    if (paare.length < 2) paare.push([kts[0], kts[kts.length - 1]]);
+    for (const [a, b] of paare) {
+      const wo = `${vpfad}#${a}-${b}`;
+      await p.goto(basis + vpfad + '#' + a + '-' + b);
+      await p.waitForTimeout(50);
+      const z = await p.$$eval('[data-vg-zeile]', xs => xs.map(x => ({ diff: x.hasAttribute('data-unterschied'), kurz: [...x.querySelectorAll('.vg-kurz')].map(y => y.textContent), links: [...x.querySelectorAll('a.vg-link')].map(y => y.getAttribute('href')) })));
+      if (z.length !== 7) { fehler.push(`${wo}: ${z.length} Zeilen statt 7`); continue; }
+      const [da, db] = [daten(a), daten(b)];
+      const kurz = d => [d.vergleich.wald, d.vergleich.haft, d.vergleich.kurs, d.vergleich.anm, d.vergleich.steuer, d.vergleich.rassen, d.karten[5].wert];
+      const anders = [wald(da.wald) !== wald(db.wald), da.karten[0].ton !== db.karten[0].ton, da.karten[1].ton !== db.karten[1].ton, false, false, da.karten[4].ton !== db.karten[4].ton, false];
+      z.forEach((r, i) => {
+        if (r.kurz.length !== 2 || r.kurz[0] !== kurz(da)[i] || r.kurz[1] !== kurz(db)[i]) fehler.push(`${wo}: Zeile ${i + 1} zeigt «${r.kurz.join('» / «')}», die Daten sagen «${kurz(da)[i]}» / «${kurz(db)[i]}»`);
+        if (r.diff !== anders[i]) fehler.push(`${wo}: Zeile ${i + 1} ${r.diff ? 'trägt den Vermerk, obwohl die Daten keinen Unterschied kennen' : 'trägt keinen Vermerk, obwohl sich die Daten unterscheiden'}`);
+        if (r.links.length !== 2) fehler.push(`${wo}: Zeile ${i + 1} hat ${r.links.length} Links statt 2`);
+        r.links.forEach((h, j) => {
+          const [ziel, anker] = h.split('#'), f = datei(ziel);
+          if (ziel !== `${pre}/${[a, b][j]}/` || !f || !anker || !fs.readFileSync(f, 'utf8').includes(`id="${anker}"`)) fehler.push(`${wo}: Zeile ${i + 1} verlinkt ${h}, das gibt es nicht`);
+        });
+      });
+      // html hat overflow-x:clip, scrollWidth sieht darum nichts: jedes Element im Inhalt muss im Fenster enden
+      if (await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth > 0 || [...document.querySelectorAll('main *')].some(x => x.getBoundingClientRect().right > window.innerWidth + 1))) fehler.push(`${wo}: läuft bei 390 px seitlich über`);
+    }
+    // Zweimal derselbe Kanton: Hinweis statt Vergleich
+    await p.goto(basis + vpfad + '#' + kts[0] + '-' + kts[0]);
+    await p.waitForTimeout(50);
+    if (!(await p.isHidden('[data-vg-ergebnis]')) || !(await p.textContent('#vg-status')).trim()) fehler.push(`${vpfad}#${kts[0]}-${kts[0]}: zeigt keinen Hinweis oder doch einen Vergleich`);
+    // Die Wahl schreibt die Adresse nach, #<kt> wählt nur den ersten Kanton
+    await p.goto(basis + vpfad + '#' + kts[0]);
+    await p.waitForTimeout(50);
+    if ((await p.inputValue('#vg-a')) !== kts[0] || (await p.inputValue('#vg-b')) !== '') fehler.push(`${vpfad}#${kts[0]}: wählt nicht nur den ersten Kanton vor`);
+    await p.selectOption('#vg-b', kts[1]);
+    if ((await p.evaluate(() => location.hash)) !== `#${kts[0]}-${kts[1]}` || !(await p.$$eval('[data-vg-zeile]', xs => xs.length))) fehler.push(`${vpfad}: Die Wahl schreibt die Adresse nicht nach oder zeigt kein Ergebnis`);
+    if (fremdV.length) fehler.push(`${vpfad}: ruft fremde Adressen ab: ${fremdV[0]}`);
     await p.close();
   }
 

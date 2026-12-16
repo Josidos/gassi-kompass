@@ -63,6 +63,7 @@ Der automatische Lauf braucht in der Regel nur diese Datei, `BACKLOG.md` und bei
 | `backlog/vorgabe-<name>.md` | Vorgabe für einen Sonderlauf, den `BACKLOG.md` in Abschnitt 5 nennt. Der Sonderlauf liest sie zuerst ganz und löscht sie, wenn der Umbau veröffentlicht ist. Andere Läufe lesen sie nicht. |
 | `backlog/archiv.md`, `changelog/JJJJ-MM.md` | Archiv: abgehakte Punkte und ältere Einträge des Protokolls. Nie ganz lesen, mit grep suchen. Entsteht mit `tools/archiv.py`. |
 | `tools/staffel/` | Werkzeuge für eine Staffel von Parallel-Läufen in einer Sitzung (seit 11. Dezember 2026): Auftragsvorlage `auftrag.md`, `abnahme.py` (sucht jedes Zitat eines Unteragenten im abgeholten Text), `torwaechter.py` (kein Bau mit einer Originalfassung, die die Sitzung nicht abgenommen hat), `einsammeln.py`, `zeige.py`. Der automatische Lauf braucht sie nicht. Siehe «Parallel-Läufe» in `handbuch/kette-parallel.md`. |
+| `assets/vergleich.js`, `/vergleich/` | Zwei Kantone vergleichen (seit 16. Dezember 2026): Seite je Sprache ab zwei Kantonen in dieser Sprache, gebaut von `seite_vergleich()` nur aus `karten`, `vergleich` und `wald`. Das Skript kennt keine Sprache und ruft nichts ab, `/vergleich/#zh-be` wählt beide Kantone vor. Siehe «Zwei Kantone vergleichen» in `handbuch/generator.md`. |
 | `tools/archiv.py` | Verschiebt ältere Einträge aus `CHANGELOG.md` nach `changelog/` (es bleiben die neuesten 8) und abgehakte Punkte der Ausbauliste nach `backlog/archiv.md`. Löscht nichts, braucht kein Modell. |
 | `handbuch/` | Nachschlageteile dieses Handbuchs, siehe «Weitere Teile des Handbuchs» |
 | `CHANGELOG.md` | Protokoll: die neuesten Einträge, der neuste zuoberst. Ältere liegen unter `changelog/`. |
@@ -77,7 +78,7 @@ Der automatische Lauf braucht in der Regel nur diese Datei, `BACKLOG.md` und bei
 | `tools/graph.py`, `tools/graph_wissen.txt`, `.graphifyignore` | Bauen den Wissensgraphen: `python3 tools/graph.py`. `graph_wissen.txt` verbindet Abschnitte dieses Handbuchs mit Code und Daten und wird von Hand gepflegt. `.graphifyignore` nennt, was Graphify nicht liest (erzeugte Seiten, fremde Programme, Bilder). |
 | `graphify-out/graph.json`, `graphify-out/GRAPH_REPORT.md` | Der Wissensgraph und sein Bericht. Entstehen mit `tools/graph.py`, nie von Hand ändern. `graphify-out/cache/` ist nicht im Repository. |
 
-Erzeugte Dateien nie von Hand ändern: `index.html`, `404.html`, `sitemap.xml`, `robots.txt`, `assets/orte.json`, `assets/suche-de.json`, `assets/suche-fr.json`, `assets/suche-it.json`, `assets/suche-en.json` (Verzeichnis der Suche auf den Seiten), `ueber/`, `schweiz/`, `thema/`, `quellen/`, die Kantonsordner wie `zh/` und die Sprachordner `fr-ch/`, `it-ch/` und `en/`. Stattdessen Daten oder `build.py` anpassen und neu bauen.
+Erzeugte Dateien nie von Hand ändern: `index.html`, `404.html`, `sitemap.xml`, `robots.txt`, `assets/orte.json`, `assets/suche-de.json`, `assets/suche-fr.json`, `assets/suche-it.json`, `assets/suche-en.json` (Verzeichnis der Suche auf den Seiten), `ueber/`, `schweiz/`, `thema/`, `quellen/`, `vergleich/`, die Kantonsordner wie `zh/` und die Sprachordner `fr-ch/`, `it-ch/` und `en/`. Stattdessen Daten oder `build.py` anpassen und neu bauen.
 
 ### Datenfelder Kanton
 
