@@ -1,0 +1,62 @@
+{
+  "id": "arosa",
+  "kanton": "gr",
+  "bfs": 3921,
+  "uebersetzt_aus": "de",
+  "original": "5ed8bcbd21de",
+  "name": "Municipality of Arosa",
+  "ort": "Arosa",
+  "in_ort": "in the municipality of Arosa",
+  "hinweis_heute": "In the municipality of Arosa, your dog must be kept on a leash (lead) in the forest, at forest edges, in wildlife quiet zones and in grazed areas, without the Polizeigesetz naming a season.",
+  "einleitung": "The municipality of Arosa regulates dogs in its Polizeigesetz (police act) of 3 March 2024, in force since 1 December 2024. The Gemeindevorstand (municipal executive) can order a leash requirement for further areas and marks them on site.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "in the forest, at forest edges, in wildlife quiet zones, on pastures",
+      "text": "You must not let your dog run without supervision. You keep it on a leash on school and kindergarten grounds, on playgrounds and sports facilities, in catering establishments, in public parks, in the forest, at forest edges, in wildlife quiet zones and in grazed areas (Art. 44 para. 1 and 2). For further areas the Gemeindevorstand can order a leash requirement. These areas are marked (Art. 44 para. 3).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "administration, schools, swimming pools, churches, cemeteries",
+      "text": "You must not take a dog into administration and school buildings, swimming facilities, churches, cemeteries, concert halls, theatres and cinemas. Guide and assistance dogs are excepted. The Gemeindevorstand can permit exceptions (Art. 44 para. 4).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days at the Gemeindepolizei (municipal police)",
+      "text": "If you live in Arosa or stay here continuously for more than 3 months, you report to the Gemeindepolizei within 14 days: a new dog, a change of owner, your moving away and the death of the dog. The reporting obligation begins as soon as the dog is four months old (Art. 42).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "at most CHF 300 per dog and year",
+      "text": "You pay an annual tax for each dog. The Gemeindevorstand sets the amount for the following year by the end of December each year. It is at most CHF 300 per dog. If you do not keep the dog for the whole year, you pay proportionally, but for at least four months. Dogs trained and recognised for special functions are exempt (Art. 43).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up in the whole municipal area",
+      "text": "In the whole municipal area you must pick up your dog's mess and dispose of it. Livestock guardian and herding dogs on duty are excepted (Art. 44 para. 6).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50 to CHF 5000",
+      "text": "Anyone who breaches the Polizeigesetz or the regulations and orders based on it is punished with a fine of CHF 50 to CHF 5000. In minor cases it may be left at a warning (Art. 57).",
+      "quellen": [
+        "gr_arosa_polizeigesetz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "aesch",
+  "kanton": "bl",
+  "bfs": 2761,
+  "uebersetzt_aus": "de",
+  "original": "a920e0fbb5f8",
+  "name": "Aesch (BL)",
+  "ort": "Aesch",
+  "in_ort": "in Aesch",
+  "hinweis_heute": "In Aesch, your dog must be kept on a leash (lead) along the Birs bank from April to July as well, and all year from 22 to 6 h.",
+  "einleitung": "Aesch regulates dog keeping in the Reglement über das Halten von Hunden (regulations on keeping dogs) and in the Verordnung des Gemeinderats (ordinance of the municipal council) on it. The fines are in the Ordnungsbussenliste (fixed penalty list) of the Reglement über die öffentliche Ruhe und Ordnung (regulations on public peace and order).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "busy roads, at night, Birs bank from April to July",
+      "text": "Your dog must be kept on a leash on busy roads, on heavily used pavements and squares, at public events with large crowds and generally from 22 to 6 h. From April to July the leash requirement applies in the forest, at forest edges and along the Birs bank. For the rest of the year it applies there to dogs that cannot be kept under control and that leave the paths. A leash is also required if the cantonal veterinarian orders it. You must not let your dog run free unsupervised.",
+      "quellen": [
+        "bl_aesch_hundeverordnung",
+        "bl_aesch_hundereglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "schools, administration, playgrounds, cemetery, sports grounds",
+      "text": "Dogs are not allowed in public buildings and facilities such as schools, administration buildings, children's playgrounds, the cemetery and sports grounds. The Gemeinderat permits exceptions. You remove your dog's mess on public and on other people's private land, except in dog toilets.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days at the Einwohnerdienste (residents' services)",
+      "text": "After moving in or acquiring your dog, you register it with the municipal administration within 14 days, in person or by telephone. If you are keeping a dog for the first time, you contact the Einwohnerdienste, if possible before acquiring the dog: they give you your AMICUS ID, after which the vet registers the dog. You deregister if you move away or if the dog dies or is rehomed outside the municipality, and you also report moves and changes of owner within Aesch.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "invoice in January, half from 1 July",
+      "text": "The dog tax is invoiced per dog every year in January. From 1 July you pay only half for the current year. If the owner changes or the dog moves away or dies, nothing is refunded. The Gemeinderat sets the amount in the Gebührenordnung (fee schedule); the regulations leave it a range of CHF 100 to 150 per dog and year. A one-off registration fee of CHF 15 to 50 is added.",
+      "quellen": [
+        "bl_aesch_hundereglement",
+        "bl_aesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50 to 200",
+      "text": "The fixed penalty list states CHF 100 if you do not comply with the leash requirement, let your dog run free unsupervised, break an access ban or do not remove the dog mess. A breach of the registration rules costs CHF 50, a breach of an ordered measure such as a leash requirement CHF 200. Other breaches can be punished with penalties of up to CHF 1000, provided that cantonal law does not take precedence.",
+      "quellen": [
+        "bl_aesch_ruhe_ordnung",
+        "bl_aesch_hundereglement"
+      ]
+    }
+  ]
+}

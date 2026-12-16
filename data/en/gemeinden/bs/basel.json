@@ -1,0 +1,46 @@
+{
+  "id": "basel",
+  "kanton": "bs",
+  "bfs": 2701,
+  "uebersetzt_aus": "de",
+  "original": "2d746a70478b",
+  "name": "City of Basel",
+  "ort": "Basel",
+  "in_ort": "in the city of Basel",
+  "einleitung": "The city of Basel has no administration of its own for dogs. The Kantonales Veterinäramt (cantonal veterinary office) is responsible. The canton's list names the facilities in the city with a dog ban or leash requirement. The signs on site are what counts.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 160 per year",
+      "text": "The dog tax in the city of Basel is CHF 160 per year. Each further dog in the same household costs CHF 320. The tax year runs from 1 April to 31 March.",
+      "quellen": [
+        "bs_anmelden",
+        "bs_steuer"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "many parks and grounds",
+      "text": "A dog ban applies, among other places, in the Kannenfeldpark, the Schützenmattpark, the Horburgpark, the St. Johanns-Park, the Christoph Merian-Park, the Rosenfeldpark, on the Claramatte, on the Pfalz, on the lawn of the Kasernenmatte and on the green areas of the Petersplatz. The lower Rhine banks are also closed to dogs, except in the signposted dog bathing zone at the St. Alban-Rheinweg. The whole list is in the source.",
+      "quellen": [
+        "bs_zonen"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "promenades and grounds",
+      "text": "Your dog must be kept on a short leash (lead) on the pedestrian promenades at the Oberer and Unterer Rheinweg, at the Elsässerrheinweg, in the Elisabethen-Anlage, in the Schwarzpark, in the Falkensteinerpark, in the Nachtigallenwäldeli, in the Tierpark Lange Erlen and on the paths of the Erlenmattpark, among other places. The whole list is in the source.",
+      "quellen": [
+        "bs_zonen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Kantonales Veterinäramt",
+      "text": "You register your dog with the Kantonales Veterinäramt within 10 days, online or at the counter at Schlachthofstrasse 55.",
+      "quellen": [
+        "bs_anmelden"
+      ]
+    }
+  ]
+}

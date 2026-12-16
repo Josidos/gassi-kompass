@@ -1,0 +1,57 @@
+{
+  "id": "allschwil",
+  "kanton": "bl",
+  "bfs": 2762,
+  "uebersetzt_aus": "de",
+  "original": "dffe455a0414",
+  "name": "Allschwil",
+  "ort": "Allschwil",
+  "in_ort": "in Allschwil",
+  "hinweis_heute": "In Allschwil, your dog must be kept on a leash (lead) in the forest and at forest edges all year. Outside the period from 1 April to 31 July it may run free on the red-marked off-leash paths.",
+  "einleitung": "Allschwil regulates dog keeping in the Polizeireglement (police regulations). It is stricter than cantonal law: in the forest the leash requirement applies all year, except on the off-leash paths.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150 per dog and year",
+      "text": "The dog tax in Allschwil is CHF 150 per dog and year. On first registration a one-off registration fee of CHF 75 is added. Exempt are, among others, service dogs, guide dogs for the blind, assistance and companion dogs, and social and therapy dogs used free of charge in social institutions. Status of the rates: 1 January 2024.",
+      "quellen": [
+        "bl_allschwil_gebuehren",
+        "bl_allschwil_hunde",
+        "bl_allschwil_prv"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "forest, roads, playgrounds",
+      "text": "Your dog must be kept on a leash on busy roads and cycle paths, on public playgrounds, sports and leisure facilities, on school grounds, in public buildings, in nature reserves, at public events and in crowds. In the forest and at forest edges the leash requirement applies all year. Outside the period from 1 April to 31 July your dog may run free there on the off-leash paths. They are marked with red stripes on the trees along the path.",
+      "quellen": [
+        "bl_allschwil_pr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "signposted places, farmland",
+      "text": "Where an access ban is signposted, you must not take your dog with you. It also must not enter private land or agriculturally used plots without permission. Letting it run on meadowland from November to February is excepted. Potentially dangerous dogs are also not allowed on public playgrounds, sports and leisure facilities, school grounds and in public buildings.",
+      "quellen": [
+        "bl_allschwil_pr"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerdienste (residents' services), within 14 days",
+      "text": "You register your dog with the municipality's Einwohnerdienste within 14 days. Dogs older than 4 months are registered. You need the dog passport or vaccination certificate and proof of liability insurance with cover of at least CHF 3 million. Your dog and you must also be registered in the AMICUS dog database.",
+      "quellen": [
+        "bl_allschwil_hunde",
+        "bl_allschwil_prv"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50, in one case CHF 100",
+      "text": "The fixed penalty is CHF 50 if you disregard the leash requirement or a signposted access ban, leave dog mess lying or do not dispose of the dog waste bag correctly. It costs CHF 100 if a potentially dangerous dog enters a place closed to it. In ordinary proceedings, fines of up to CHF 5'000 are possible.",
+      "quellen": [
+        "bl_allschwil_pr"
+      ]
+    }
+  ]
+}

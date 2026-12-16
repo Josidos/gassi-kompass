@@ -1,0 +1,48 @@
+{
+  "id": "muenchenstein",
+  "kanton": "bl",
+  "bfs": 2769,
+  "uebersetzt_aus": "de",
+  "original": "229ccbd3d3e7",
+  "name": "Münchenstein",
+  "ort": "Münchenstein",
+  "in_ort": "in Münchenstein",
+  "einleitung": "Münchenstein regulates dog keeping in the Reglement über die Hundehaltung (regulations on dog keeping), which has applied since 1 January 2006 (status 1 January 2022). The fee is set by the Gebührenordnung (fee schedule) of the Gemeinderat (municipal council); the fixed penalties are in the annex to the regulations.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150 per dog and year",
+      "text": "The fee is CHF 150 per dog and year. It is charged per calendar year. If you register your dog after 30 June, you pay half. If the owner changes or the dog moves away or dies, nothing is refunded. The reminder fee is CHF 30.",
+      "quellen": [
+        "bl_muenchenstein_gebuehren",
+        "bl_muenchenstein_hundereglement",
+        "bl_muenchenstein_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "roads, cycle paths, sports facilities, school grounds",
+      "text": "Your dog must be kept on a leash (lead) on busy roads and on cycle paths, on sports facilities, school grounds and in nature reserves, during the breeding and nesting season from 1 April to 31 July in the forest and in areas close to the forest, and when the authorities order it. A dog that you cannot keep under control, you always keep on a leash. You must never let it run free unsupervised. You pick up the mess on public and on other people's private land; the bags belong in a public waste container.",
+      "quellen": [
+        "bl_muenchenstein_hundereglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days at the municipal administration",
+      "text": "You register your dog with the municipal administration within 14 days of moving in or acquiring it. You must submit the dog passport or vaccination certificate, confirmation of liability insurance with a sum insured of at least CHF 3 million and proof of the chip number. You must deregister the dog if you move away, rehome it or it dies. You report a dog that has run away or strayed to you to the municipality within two days.",
+      "quellen": [
+        "bl_muenchenstein_hundehaltung",
+        "bl_muenchenstein_hundereglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 to 300, otherwise up to CHF 5000",
+      "text": "The fixed penalty is CHF 100 if you disregard the leash requirement or an access ban or register your dog late, CHF 150 if you let it run unsupervised, CHF 200 if you do not pick up the mess immediately or dispose of the waste bags wrongly, and CHF 300 if you do not register it at all. Other breaches can be punished with fines of CHF 200 to CHF 5000. Fixed penalties are issued by the Gemeindepolizei Münchenstein (municipal police), the Polizei Basel-Landschaft (cantonal police) and the Fluraufsicht (field patrol).",
+      "quellen": [
+        "bl_muenchenstein_hundereglement"
+      ]
+    }
+  ]
+}

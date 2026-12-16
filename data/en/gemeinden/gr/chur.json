@@ -1,0 +1,55 @@
+{
+  "id": "chur",
+  "kanton": "gr",
+  "bfs": 3901,
+  "uebersetzt_aus": "de",
+  "original": "9d90403a7908",
+  "name": "City of Chur",
+  "ort": "Chur",
+  "in_ort": "in the city of Chur",
+  "einleitung": "In Chur the rules of the canton of Graubünden apply. The city also requires a leash (lead) at certain places and bans dogs entirely at others.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 155 per dog and year",
+      "text": "The dog tax of the city of Chur is currently CHF 155 per dog and year. The Stadtrat (city council) sets the amount every year, the maximum rate is CHF 300. Young dogs must be reported and are subject to the tax from the 4th month of life; the tax is then charged proportionally. Exempt are operational dogs with a test certificate, for example avalanche, police, therapy, guide, search, medical service and disaster dogs, as well as dogs of persons who receive supplementary benefits or social assistance. The tax is reduced by half for herding and blood-tracking dogs, for dogs with a brevet of the Schweizerische Kynologische Gesellschaft (Swiss Kynological Society) and for sports dogs with a recognised test. You present the proof every year after receiving the invoice.",
+      "quellen": [
+        "gr_chur_hunde"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "at seven kinds of places",
+      "text": "You keep your dog on a leash in city administration buildings, on school and kindergarten grounds, on children's playgrounds, on sports facilities, in catering establishments, in public parks and in wildlife quiet zones. Dogs must not be let run unsupervised.",
+      "quellen": [
+        "gr_chur_hunde"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "swimming pools, churches, cemeteries, halls",
+      "text": "You must not take your dog into swimming facilities, churches, cemeteries, concert halls, theatres and cinemas. Guide and assistance dogs are excepted. According to the leaflet of the Stadtpolizei (city police), entering meadowland is also prohibited from 15 March to 15 November, and entering other people's farmland and arable land all year.",
+      "quellen": [
+        "gr_chur_hunde",
+        "gr_chur_regeln"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "counter of the Stadtpolizei",
+      "text": "Registrations and changes are accepted at the counter of the Stadtpolizei Chur at Kornplatz 10. Bring the pet passport or vaccination certificate. If you take over a dog, you report within 14 days. Your dog must be registered in the AMICUS database, and the data must be current.",
+      "quellen": [
+        "gr_chur_hunde"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 for dog mess left lying",
+      "text": "You remove your dog's mess immediately on public land and on other people's private land. Anyone who leaves it lying pays a fine of CHF 100 according to the leaflet of the Stadtpolizei. Dog waste bags are available free of charge at the counter of the Stadtpolizei. Anyone who breaches the Flurordnung (field regulations) is reported.",
+      "quellen": [
+        "gr_chur_hunde",
+        "gr_chur_regeln"
+      ]
+    }
+  ]
+}

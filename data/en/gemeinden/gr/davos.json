@@ -1,0 +1,58 @@
+{
+  "id": "davos",
+  "kanton": "gr",
+  "bfs": 3851,
+  "uebersetzt_aus": "de",
+  "original": "c0e02836837a",
+  "name": "Municipality of Davos",
+  "ort": "Davos",
+  "in_ort": "in the municipality of Davos",
+  "hinweis_heute": "The municipality of Davos requires a leash (lead) in forest areas, without naming a season.",
+  "einleitung": "Davos has its own Gesetz über das Halten von Hunden (act on keeping dogs) (status 1 June 2023) and an ordinance on it of 25 February 2020. They also apply to guests who stay in Davos only temporarily with their dog.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120, further dog CHF 240",
+      "text": "The dog tax in Davos is CHF 120 per year for the first dog and CHF 240 for each further one. Dogs from four months of age whose owners are resident in Davos are subject to the tax. The act allows at most CHF 300 for the first dog. In the first year you pay proportionally from registration; after that the invoice comes every year in the first quarter. Dogs with recognised special training are exempt, for example actively deployed medical service, disaster, avalanche, companion and therapy dogs. On justified application, half the tax is granted, among others for herding dogs and for the first dog of persons with a full AHV or IV pension.",
+      "quellen": [
+        "gr_davos_hunde",
+        "gr_davos_hundegesetz",
+        "gr_davos_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "forest, parks, playgrounds, wildlife sanctuaries",
+      "text": "You keep your dog on a leash in public parks, on children's playgrounds, in wildlife sanctuaries and in forest areas. The ordinance names no season. In restaurants the dog must always be on a leash. You always walk sick dogs and bitches in heat on a leash. No dog may run free without supervision. Working dogs performing their task are excepted from the leash requirement. Status of the ordinance: 25 February 2020.",
+      "quellen": [
+        "gr_davos_hundeverordnung",
+        "gr_davos_hundegesetz"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "schools, official premises, ski runs, cross-country trails",
+      "text": "You must not take a dog into schools and official premises. On marked ski runs, ski practice areas and cross-country trails, dogs are prohibited without special permit. In addition there are the officially signposted bans. Excepted are companion dogs for people with disabilities, in schools and official premises also therapy dogs, and on runs and trails recognised avalanche dogs in training. Status of the ordinance: 25 February 2020.",
+      "quellen": [
+        "gr_davos_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days at the Ordnungsamt (public order office)",
+      "text": "If you move to Davos or take over a dog there, you register it with the Ordnungsamt within 14 days. The reporting obligation applies to dogs from four months of age. When registering, you show the vaccination certificate. If you keep a dog for the first time, the municipality sets up your account in the AMICUS dog database.",
+      "quellen": [
+        "gr_davos_hunde",
+        "gr_davos_hundegesetz"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 20 000",
+      "text": "In the case of breaches, the Ordnungsamt can issue reminders and warnings, impose conditions and, in serious cases, remove the dog or ban keeping it. You bear the costs. In addition or instead, a fine of up to CHF 20 000 is possible. You must remove your dog's mess immediately. Status of the act: 1 June 2023.",
+      "quellen": [
+        "gr_davos_hundegesetz"
+      ]
+    }
+  ]
+}

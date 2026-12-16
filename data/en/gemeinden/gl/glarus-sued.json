@@ -1,0 +1,46 @@
+{
+  "id": "glarus-sued",
+  "kanton": "gl",
+  "bfs": 1631,
+  "uebersetzt_aus": "de",
+  "original": "5df55a19832a",
+  "name": "Municipality of Glarus Süd",
+  "ort": "Glarus Süd",
+  "in_ort": "in the municipality of Glarus Süd",
+  "einleitung": "In the municipality of Glarus Süd the rules of the canton of Glarus apply. The municipality collects part of the dog tax and bans dogs from the cemeteries. The contact point for all dog questions is the Einwohneramt (residents' office).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 220 per dog and year",
+      "text": "The annual dog tax has been CHF 220 per dog since 2025. Of this, CHF 165 goes to the municipality of Glarus Süd and CHF 55 to the canton. The exceptions are in the municipality's Reglement Hundetaxen (dog tax regulations).",
+      "quellen": [
+        "gl_sued_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohneramt, via the service portal",
+      "text": "The contact point for dogs is the Einwohneramt of the municipality of Glarus Süd. If you have taken over a dog, you register it via the service portal using the form «Hundehaltung anmelden» (register dog keeping). On request the municipality gives you the owner ID for registration. If you acquire a dog or take it over for longer than three months, you report changes of address and of owner to AMICUS within 10 days.",
+      "quellen": [
+        "gl_sued_hunde"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries",
+      "text": "You must not take a dog into the municipality's cemeteries. This is stated in Article 5 of the Friedhofverordnung (cemetery ordinance). Status of the ordinance: 2018.",
+      "quellen": [
+        "gl_sued_friedhof"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up in the whole municipal area",
+      "text": "In the whole municipal area you pick up your dog's mess and dispose of it properly, for example in the Robidog bins. This applies especially on roads, paths, squares, public green spaces, meadows and fields. Anyone who leaves the mess lying can be fined under the Abfallverordnung (waste ordinance). Status of the ordinance: 2017.",
+      "quellen": [
+        "gl_sued_hunde",
+        "gl_sued_abfall"
+      ]
+    }
+  ]
+}
