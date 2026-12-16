@@ -1,0 +1,56 @@
+{
+  "id": "regensdorf",
+  "kanton": "zh",
+  "bfs": 96,
+  "uebersetzt_aus": "de",
+  "original": "0413ef0b52e0",
+  "name": "Regensdorf",
+  "ort": "Regensdorf",
+  "in_ort": "in Regensdorf",
+  "einleitung": "The municipality accepts registration online. The dog tax and the fees are in the municipality's Gebührenreglement (fee regulations).",
+  "karten": [
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerdienste, online, within 10 days",
+      "text": "You register your dog within 10 days of taking it over with the Einwohnerdienste (residents' registration office) Regensdorf. You can do this via the municipality's online form or by e-mail, a visit to the counter is not necessary. You also report the transfer or death of a dog within 10 days.",
+      "quellen": [
+        "zh_regensdorf_hundewesen",
+        "zh_regensdorf_anmeldung"
+      ]
+    },
+    {
+      "titel": "Reporting fee",
+      "wert": "CHF 20, late CHF 40",
+      "text": "Registering a dog costs CHF 20. Anyone who registers late pays CHF 40. If, after a reminder letter, the municipality has to file a criminal complaint because of a missing change or late report in AMICUS, it charges CHF 80.",
+      "quellen": [
+        "zh_regensdorf_anmeldung",
+        "zh_regensdorf_gebuehren"
+      ]
+    },
+    {
+      "titel": "Documents",
+      "wert": "ID, pet passport, course certificates",
+      "text": "For registration you need your passport, your identity card or your foreigner's permit, the dog's pet passport and the proof of dog courses already attended.",
+      "quellen": [
+        "zh_regensdorf_anmeldung"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year, plus the cantonal contribution",
+      "text": "The dog tax is CHF 100 per dog and year. On top of this comes the contribution to the canton. The municipality does not grant reductions under § 24 of the Hundegesetz (Dog Act). The invoice arrives by post every year in February or March.",
+      "quellen": [
+        "zh_regensdorf_gebuehren",
+        "zh_regensdorf_schalter"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "reprimand or fine",
+      "text": "The municipality's Polizeiverordnung (police ordinance) requires animals to be kept and supervised so that nobody is bothered and neither people, animals nor property are endangered or come to harm. Anyone who breaks this, intentionally or through negligence, is punished with a reprimand or a fine. The ordinance names no specific places with a leash requirement or dog ban. It has applied since 1 January 2024.",
+      "quellen": [
+        "zh_regensdorf_polvo"
+      ]
+    }
+  ]
+}

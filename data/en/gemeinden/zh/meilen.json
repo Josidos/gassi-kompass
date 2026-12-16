@@ -1,0 +1,57 @@
+{
+  "id": "meilen",
+  "kanton": "zh",
+  "bfs": 156,
+  "uebersetzt_aus": "de",
+  "original": "522328bd136a",
+  "name": "Meilen",
+  "ort": "Meilen",
+  "in_ort": "in Meilen",
+  "einleitung": "In Meilen, the Sicherheitsabteilung (security department) of the municipality is responsible for dog matters. It administers the dog tax and keeps the dog register.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 160 per year",
+      "text": "The dog tax is CHF 160 per year, also for a second dog. The cantonal contribution of CHF 30 is included. The municipality invoices it every year in the first quarter with a payment slip. If you register a dog as new, it sends you the invoice after receiving the registration form, if you are liable to tax in Meilen in the current year.",
+      "quellen": [
+        "zh_meilen_gebuehren",
+        "zh_meilen_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Sicherheitsabteilung, CHF 20",
+      "text": "You register your dog with the Sicherheitsabteilung, Hundewesen (dog matters), Dorfstrasse 100, counter in the Gemeindehaus (municipal hall). You fill in the form «Hundemeldung» (dog report) online or by hand at the counter. If you report the dog within the statutory reporting period, the first registration costs CHF 20. A late registration costs CHF 40. The municipality charges the registration fee in every case. You report a change of name or address directly to the Einwohnerdienste (residents' registration office). For a guide dog and with the certificate of a trained service or military dog, the Sicherheitsabteilung asks you to come in person.",
+      "quellen": [
+        "zh_meilen_hunde",
+        "zh_meilen_hundewesen",
+        "zh_meilen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Dorfbachplatz and Badhüsli",
+      "text": "On the Dorfbachplatz, the recreation area at the Dorfbach, you keep your dog on a leash (lead). You must pick up and dispose of its mess. Status of the Ordnung Dorfbachplatz (rules for the Dorfbachplatz): 2017. The Badhüsli at Seestrasse 74 in Feldmeilen is a bathing house on the lake that the municipality rents out by the day. Dogs are allowed there, but only on a leash in the grounds. You pick up the mess and dispose of it properly.",
+      "quellen": [
+        "zh_meilen_dorfbachplatz",
+        "zh_meilen_badhuesli"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Badi Dorf and Badi Feldmeilen",
+      "text": "In the lido baths Badi Dorf and Badi Feldmeilen, it is forbidden to bring animals with you. This is stated in the Betriebs- und Badeordnung (operating and bathing rules) of the lido baths, in force since 1 October 2025.",
+      "quellen": [
+        "zh_meilen_strandbaeder"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "bags free of charge at the Werkhof",
+      "text": "You get Robidog bags free of charge at the Werkhof Meilen (municipal works depot), Alte Landstrasse 146.",
+      "quellen": [
+        "zh_meilen_hunde"
+      ]
+    }
+  ]
+}

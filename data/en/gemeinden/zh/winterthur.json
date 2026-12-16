@@ -1,0 +1,38 @@
+{
+  "id": "winterthur",
+  "kanton": "zh",
+  "bfs": 230,
+  "uebersetzt_aus": "de",
+  "original": "6561cc956ced",
+  "name": "Winterthur",
+  "ort": "Winterthur",
+  "in_ort": "in Winterthur",
+  "einleitung": "The city charges the dog tax and runs the dog registration office. For leash (lead) and forest, the canton's rules apply.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 190 per dog and year",
+      "text": "Once you have registered a dog, you pay a dog tax of CHF 190 every year. The city sends you an invoice for it.",
+      "quellen": [
+        "zh_winterthur_anmeldung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerkontrolle, within 10 days",
+      "text": "You register your dog within 10 days with the Einwohnerkontrolle (residents' registration office), Pionierstrasse 7. The period runs from the takeover of the dog or as soon as it is 3 months old. You can also do this online. The first-time reporting fee is CHF 20 per dog.",
+      "quellen": [
+        "zh_winterthur_hundewesen",
+        "zh_winterthur_anmeldung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Wildpark Bruderhaus: short leash",
+      "text": "In the Wildpark Bruderhaus, you keep your dog on a short leash.",
+      "quellen": [
+        "zh_winterthur_bruderhaus"
+      ]
+    }
+  ]
+}

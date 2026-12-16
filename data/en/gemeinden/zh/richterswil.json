@@ -1,0 +1,47 @@
+{
+  "id": "richterswil",
+  "kanton": "zh",
+  "bfs": 138,
+  "uebersetzt_aus": "de",
+  "original": "11d1f25f7937",
+  "name": "Richterswil",
+  "ort": "Richterswil",
+  "in_ort": "in Richterswil",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 130 per year",
+      "text": "The dog tax is CHF 130 per dog and year (Gebührenreglement (fee regulations), Art. 49). After registration, the municipality invoices you the tax every year.",
+      "quellen": [
+        "zh_richterswil_gebuehren",
+        "zh_richterswil_hundeanmeldung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerwesen, Seestrasse 19",
+      "text": "You register your dog with the Einwohnerwesen (residents' registration office) of the municipality: Seestrasse 19, 8805 Richterswil, telephone 044 787 12 20, einwohner@richterswil.ch. For registration and deregistration, the municipality offers an online form.",
+      "quellen": [
+        "zh_richterswil_hundeanmeldung",
+        "zh_richterswil_einwohnerwesen"
+      ]
+    },
+    {
+      "titel": "Fees",
+      "wert": "registration CHF 20, late CHF 40",
+      "text": "The Gebührenreglement (Art. 49) states CHF 20 for regular registration and CHF 40 for late registration. CHF 30 is provided for the report to AMICUS. If you do not meet the training obligation, the municipality's order (Verfügung) costs CHF 100.",
+      "quellen": [
+        "zh_richterswil_gebuehren"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Insel Schönenwirt, Horn from April to October",
+      "text": "On the Insel Schönenwirt, you may neither take dogs with you nor let them run. On the grounds of the Erholungsanlage Horn (recreation area), a general dog ban applies from 1 April to 31 October (Polizeiverordnung (police ordinance), Art. 8).",
+      "quellen": [
+        "zh_richterswil_schoenenwirt",
+        "zh_richterswil_polizeiverordnung"
+      ]
+    }
+  ]
+}

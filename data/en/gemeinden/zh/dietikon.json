@@ -1,0 +1,48 @@
+{
+  "id": "dietikon",
+  "kanton": "zh",
+  "bfs": 243,
+  "uebersetzt_aus": "de",
+  "original": "efff43a6a1fc",
+  "name": "Dietikon",
+  "ort": "Dietikon",
+  "in_ort": "in Dietikon",
+  "einleitung": "The city charges the dog tax and fees for reports.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 160 per dog and year",
+      "text": "The dog tax is CHF 160 per dog and year and is charged in advance for the calendar year. If a dog becomes liable to tax between 1 July and 31 December, half is due.",
+      "quellen": [
+        "zh_dietikon_hundewesen",
+        "zh_dietikon_tarif"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Hundewesen of the city, within 10 days",
+      "text": "From the third month of life, you register your dog within 10 days: Sicherheits- und Gesundheitsabteilung (security and health department), Hundewesen (dog matters), Bremgartnerstrasse 22. Each dog needs its own form.",
+      "quellen": [
+        "zh_dietikon_anmeldung",
+        "zh_dietikon_hundewesen"
+      ]
+    },
+    {
+      "titel": "Reporting fee",
+      "wert": "CHF 20, late CHF 40",
+      "text": "A regular report costs CHF 20 per dog, a late one CHF 40.",
+      "quellen": [
+        "zh_dietikon_hundewesen",
+        "zh_dietikon_tarif"
+      ]
+    },
+    {
+      "titel": "Stray dog",
+      "wert": "return service CHF 50",
+      "text": "For arranging the return of a stray dog, the city charges CHF 50.",
+      "quellen": [
+        "zh_dietikon_tarif"
+      ]
+    }
+  ]
+}

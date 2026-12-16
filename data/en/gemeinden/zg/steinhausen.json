@@ -1,0 +1,47 @@
+{
+  "id": "steinhausen",
+  "kanton": "zg",
+  "bfs": 1708,
+  "uebersetzt_aus": "de",
+  "original": "e4db3d905fe9",
+  "name": "Municipality of Steinhausen",
+  "ort": "Steinhausen",
+  "in_ort": "in the municipality of Steinhausen",
+  "einleitung": "The local rules are in the Reglement über das Halten von Hunden und die Erhebung der Hundesteuer (regulations on keeping dogs and collecting the dog tax). It has been in force since 1 January 1976.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 70 per dog and calendar year",
+      "text": "For every dog older than 3 months, the municipality of Steinhausen charges CHF 70 per calendar year. The tax is to be paid in advance by the end of March at the latest. The invoice is based on the AMICUS dog database. Status of the municipality's information sheet: April 2025.",
+      "quellen": [
+        "zg_steinhausen_steuer",
+        "zg_steinhausen_merkblatt"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, playgrounds of schools, play and sports fields",
+      "text": "In cemeteries, on the playgrounds of school facilities and on play and sports fields, you may neither take dogs with you nor let them run. Status of the regulations: 1976.",
+      "quellen": [
+        "zg_steinhausen_steuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "parks, busy roads, premises",
+      "text": "In parks, on busy roads and in premises open to the public such as restaurants and shops, dogs belong on a leash (lead). Dogs in heat, dogs that bite and sick dogs must always be kept on a leash. Status of the regulations: 1976.",
+      "quellen": [
+        "zg_steinhausen_steuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipality",
+      "text": "If you have a new dog, you have yourself registered as a dog keeper in the AMICUS database with the municipality. You also report changes of address and personal details to the municipality.",
+      "quellen": [
+        "zg_steinhausen_hundesteuer",
+        "zg_steinhausen_merkblatt"
+      ]
+    }
+  ]
+}

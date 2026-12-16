@@ -1,0 +1,37 @@
+{
+  "id": "buelach",
+  "kanton": "zh",
+  "bfs": 53,
+  "uebersetzt_aus": "de",
+  "original": "fd547628e116",
+  "name": "Bülach",
+  "ort": "Bülach",
+  "in_ort": "in Bülach",
+  "einleitung": "In Bülach, the Stadtpolizei (city police) is responsible for registration and the annual fee.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 170 per year",
+      "text": "The annual fee for keeping a dog is CHF 170. The Stadtpolizei invoices it every year. You pay it by 31 March. After that the fee is higher, unless the dog is new.",
+      "quellen": [
+        "zh_buelach_gebuehr"
+      ]
+    },
+    {
+      "titel": "Reduction",
+      "wert": "50 per cent with the Hundehalter-Brevet",
+      "text": "Anyone who completes the national Hundehalter-Brevet (dog owner certificate) receives a one-off reduction of 50 per cent in the year of completion. The city attaches conditions to this, among them residence in Bülach. If the dog dies before 30 June, you receive part of the fee back.",
+      "quellen": [
+        "zh_buelach_gebuehr"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Stadtpolizei, within 10 days",
+      "text": "If your dog is older than 3 months, you register it within 10 days, at the counter of the Stadtpolizei or with the online form. According to the city, late reports cost a fee.",
+      "quellen": [
+        "zh_buelach_meldungen"
+      ]
+    }
+  ]
+}
