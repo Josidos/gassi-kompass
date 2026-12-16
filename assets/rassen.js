@@ -28,7 +28,7 @@
       el: li, id: li.getAttribute('data-rs-kt'),
       e: [].map.call(li.querySelectorAll('[data-rs-e]'), function (x) {
         var n = norm(x.textContent);
-        return { el: x, w: n.split(' '), z: zusammen(n) };
+        return { el: x, w: n.split(' '), z: zusammen(n), satz: x.hasAttribute('data-rs-satz') };
       })
     };
   });
@@ -43,9 +43,19 @@
     return alle;
   }
   // wie rs_passt() in build.py: jedes Wort ist Anfang eines Worts im Eintrag, oder die Eingabe ohne Leerzeichen
-  // steht im Eintrag ohne Leerzeichen («pitbull» findet «Pit Bull Terrier»)
+  // steht im Eintrag ohne Leerzeichen («pitbull» findet «Pit Bull Terrier»). In einem Satz des Texts stehen die
+  // Wörter direkt hintereinander.
+  function anfang(x, w) { return x.indexOf(w) === 0; }
   function passt(v, e) {
-    var ok = v.split(' ').every(function (w) { return e.w.some(function (x) { return x.indexOf(w) === 0; }); });
+    var w = v.split(' '), ok;
+    if (e.satz) {
+      ok = false;
+      for (var i = 0; !ok && i + w.length <= e.w.length; i++) {
+        ok = w.every(function (x, j) { return anfang(e.w[i + j], x); });
+      }
+    } else {
+      ok = w.every(function (x) { return e.w.some(function (y) { return anfang(y, x); }); });
+    }
     return ok || e.z.indexOf(zusammen(v)) !== -1;
   }
   function zeige() {

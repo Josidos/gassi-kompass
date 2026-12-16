@@ -264,7 +264,7 @@ h2{margin:0;font-size:clamp(1.5rem,1.2rem + 1.1vw,1.9rem);line-height:1.1;font-w
   .rs-kopf{grid-template-columns:minmax(0,1fr) auto;row-gap:4px;column-gap:10px}
   .rs-wert{grid-column:1/-1}
 }
-@media (pointer:coarse){.rs-name{display:inline-block;padding-block:10px;margin-block:-10px}}
+@media (pointer:coarse){.rs-name{display:inline-block;padding-block:13px;margin-block:-13px}}
 @media print{.rs{display:none!important}}
 .alle-karten{margin-top:14px}
 .alle-karten>.cards{margin-top:14px}

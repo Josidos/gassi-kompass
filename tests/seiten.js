@@ -698,6 +698,69 @@ function datei(url) {
     await p.close();
   }
 
+  // 5c. Rasse nachschlagen (/thema/rassen/): Die Suche zeigt nur, was in den Karten «Rassen» steht. «rottweiler» zeigt
+  // genau die Kantone, deren Karte mit ton must das Wort in text oder mehr.punkte hat (aus den Daten der Sprache
+  // gerechnet), jeden mit Link auf #rassen seiner Kantonsseite, jeden Eintrag wörtlich aus den Daten, keinen Kanton mit
+  // ton none oder note. «pitbull» findet auch «Pit Bull …». «xyzxyz» zeigt den Satz ohne Treffer, alle Kantone mit
+  // Liste und alle ohne, je mit dem wert der Karte. Ohne Skript ein Satz mit Link. Nichts Fremdes, keine Meldung.
+  const rsNorm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '');
+  for (const [l, pre, dir] of SPRACHEN) {
+    const rpfad = `${pre}/thema/rassen/`;
+    if (!seiten.includes(rpfad)) continue;
+    const alle = ordner(...dir, 'kantone').filter(f => f.endsWith('.json')).map(f => lies(...dir, 'kantone', f));
+    const karte = d => d.karten[4];
+    const mitListe = alle.filter(d => karte(d).ton === 'must'), ohneListe = alle.filter(d => karte(d).ton !== 'must');
+    const eintraege = d => [...((karte(d).mehr || {}).punkte || []), karte(d).text];
+    const p = await ctx.newPage();
+    const fremdR = [], meldR = [];
+    p.on('request', r => { if (!r.url().startsWith(basis) && !r.url().startsWith('data:')) fremdR.push(r.url()); });
+    p.on('pageerror', err => meldR.push(err.message));
+    p.on('console', m => { if (m.type() === 'error') meldR.push(m.text()); });
+    await p.goto(basis + rpfad);
+    if (await p.isHidden('#rassensuche')) fehler.push(`${rpfad}: Das Feld «Rasse nachschlagen» ist nicht sichtbar`);
+    if (!(await p.isHidden('[data-rs-ergebnis]'))) fehler.push(`${rpfad}: Ohne Eingabe steht ein Ergebnis da`);
+    const html = fs.readFileSync(datei(rpfad), 'utf8');
+    if (!/<noscript><p[^>]*>[^<]+<a class="text-link" href="#kantone">/.test(html) || !html.includes('id="kantone"')) fehler.push(`${rpfad}: Ohne Skript fehlt der Satz mit Link auf die Kantone`);
+    const lies5c = () => p.evaluate(() => ({
+      status: document.getElementById('rs-status').textContent,
+      treffer: [...document.querySelectorAll('[data-rs-kt]:not([hidden])')].map(k => ({ kt: k.getAttribute('data-rs-kt'), href: k.querySelector('a.rs-name').getAttribute('href'), e: [...k.querySelectorAll('[data-rs-e]:not([hidden])')].map(x => x.textContent) })),
+      ohne: document.querySelector('[data-rs-ohne-block]').hidden ? [] : [...document.querySelectorAll('[data-rs-ohne]:not([hidden])')].map(x => x.getAttribute('data-rs-ohne')),
+      frei: [...document.querySelectorAll('[data-rs-ergebnis] .blick-z:not([data-rs-ohne])')].map(x => x.querySelector('.blick-t').textContent)
+    }));
+    const pruefe5c = async (q, soll) => {
+      await p.fill('#rassensuche', q);
+      const r = await lies5c(), wo = `${rpfad} «${q}»`;
+      const ist = r.treffer.map(t => t.kt).sort().join(' '), erwartet = soll.map(d => d.id).sort().join(' ');
+      if (ist !== erwartet) fehler.push(`${wo}: zeigt ${ist || 'nichts'}, die Daten sagen ${erwartet || 'nichts'}`);
+      for (const t of r.treffer) {
+        const d = alle.find(x => x.id === t.kt), [ziel, anker] = t.href.split('#'), f = datei(ziel);
+        if (!d || karte(d).ton !== 'must') fehler.push(`${wo}: ${t.kt} steht unter den Treffern, hat aber keine Liste`);
+        if (ziel !== `${pre}/${t.kt}/` || anker !== 'rassen' || !f || !fs.readFileSync(f, 'utf8').includes('id="rassen"')) fehler.push(`${wo}: ${t.kt} verlinkt ${t.href}`);
+        if (!t.e.length) fehler.push(`${wo}: ${t.kt} ohne Eintrag`);
+        for (const x of t.e) if (!d || !eintraege(d).some(y => y === x || y.includes(x))) fehler.push(`${wo}: ${t.kt} zeigt «${x.slice(0, 60)}», das steht so nicht in den Daten`);
+      }
+      const ohneSoll = mitListe.filter(d => !soll.includes(d)).map(d => d.id).sort().join(' ');
+      if (r.ohne.slice().sort().join(' ') !== ohneSoll) fehler.push(`${wo}: «kein Eintrag» nennt ${r.ohne.join(' ') || 'nichts'} statt ${ohneSoll || 'nichts'}`);
+      if (r.frei.slice().sort().join('|') !== ohneListe.map(d => karte(d).wert).sort().join('|')) fehler.push(`${wo}: Die Kantone ohne Liste zeigen nicht den wert ihrer Karte`);
+      if (!r.status.trim() || (soll.length && !r.status.includes(String(soll.length))) || (!soll.length && !r.status.includes(q))) fehler.push(`${wo}: Statuszeile «${r.status}»`);
+      // nur der Abschnitt selbst: Den Inhalt geschlossener Zeilen der Kantone darunter misst der Browser in voller Breite
+      if (await p.evaluate(() => [...document.querySelectorAll('#nachschlagen *')].some(x => x.getBoundingClientRect().right > window.innerWidth + 1))) fehler.push(`${wo}: läuft bei 390 px seitlich über`);
+      return r;
+    };
+    await pruefe5c('rottweiler', mitListe.filter(d => eintraege(d).some(x => x.toLowerCase().includes('rottweiler'))));
+    for (const t of (await lies5c()).treffer) for (const x of t.e) if (!x.toLowerCase().includes('rottweiler')) fehler.push(`${rpfad} «rottweiler»: ${t.kt} zeigt «${x.slice(0, 60)}» ohne das Wort`);
+    if (l === 'de' || l === 'en') {
+      const r = await pruefe5c('pitbull', mitListe.filter(d => eintraege(d).some(x => rsNorm(x).includes('pitbull'))));
+      if (!r.treffer.some(t => t.e.some(x => x.includes('Pit Bull')))) fehler.push(`${rpfad} «pitbull»: findet keinen Eintrag «Pit Bull …»`);
+    }
+    await pruefe5c('xyzxyz', []);
+    await p.fill('#rassensuche', '');
+    if (!(await p.isHidden('[data-rs-ergebnis]')) || (await p.textContent('#rs-status')).trim()) fehler.push(`${rpfad}: Nach dem Leeren bleibt ein Ergebnis stehen`);
+    if (fremdR.length) fehler.push(`${rpfad}: Die Suche ruft fremde Adressen ab: ${fremdR[0]}`);
+    if (meldR.length) fehler.push(`${rpfad}: Meldung beim Nachschlagen: ${meldR[0]}`);
+    await p.close();
+  }
+
   // 6. Quellenverzeichnis: je Sprache genau die Quellen, die Seiten dieser Sprache zitieren (jeder Link mit
   // target="_blank" auf einer Seite ausser dem Verzeichnis selbst). Die Links unter «zitiert auf» prüft die
   // Linkprüfung oben wie jeden internen Link. Wahl «ZH», Suche «Hundegesetz», nichts Fremdes.

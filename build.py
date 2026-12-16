@@ -3496,9 +3496,11 @@ def rs_namen():
     return [[rs_norm(n) for n in g] for g in RASSEN_NAMEN]
 
 
-def rs_passt(eingabe, eintrag):
+def rs_passt(eingabe, eintrag, satz=False):
     """Wie passt() in assets/rassen.js: Jedes Wort der Eingabe ist Anfang eines Worts im Eintrag, oder die Eingabe
-    ohne Leerzeichen steht im Eintrag ohne Leerzeichen. Gleichbedeutende Namen aus RASSEN_NAMEN zählen mit."""
+    ohne Leerzeichen steht im Eintrag ohne Leerzeichen. In einem Satz des Texts müssen die Wörter direkt
+    hintereinander stehen: Sonst fände «Cane Corso» im Tessin den Satz «… del cane. … un corso riconosciuto».
+    Gleichbedeutende Namen aus RASSEN_NAMEN zählen mit."""
     q = rs_norm(eingabe)
     if len(q.replace(" ", "")) < 3:
         return False
@@ -3507,15 +3509,21 @@ def rs_passt(eingabe, eintrag):
         if q.replace(" ", "") in (v.replace(" ", "") for v in g):
             varianten += [v for v in g if v not in varianten]
     e_norm = rs_norm(eintrag)
-    woerter = e_norm.split()
-    return any(all(any(x.startswith(w) for x in woerter) for w in v.split())
-               or v.replace(" ", "") in e_norm.replace(" ", "") for v in varianten)
+    ew = e_norm.split()
+
+    def woerter(v):
+        w = v.split()
+        if satz:
+            return any(all(ew[i + j].startswith(x) for j, x in enumerate(w)) for i in range(len(ew) - len(w) + 1))
+        return all(any(y.startswith(x) for y in ew) for x in w)
+    return any(woerter(v) or v.replace(" ", "") in e_norm.replace(" ", "") for v in varianten)
 
 
 def rs_eintraege(k):
-    """Was die Suche in einem Kanton durchsucht: zuerst die Punkte der Liste, dann die Sätze des Texts."""
+    """Was die Suche in einem Kanton durchsucht, je (Text, ist ein Satz): zuerst die Punkte der Liste, dann die Sätze
+    des Texts."""
     c = k["karten"][4]
-    return (c["mehr"]["punkte"] if c.get("mehr") else []) + rs_saetze(c["text"])
+    return ([(p, False) for p in c["mehr"]["punkte"]] if c.get("mehr") else []) + [(s, True) for s in rs_saetze(c["text"])]
 
 
 def rassensuche_pruefe(welt):
@@ -3531,7 +3539,7 @@ def rassensuche_pruefe(welt):
     for lang in SPRACHEN:
         liste = [k for k in welt[lang]["k"] if k["karten"][4]["ton"] == "must"]
         for b in RS_BEISPIELE[lang]:
-            if liste and not any(rs_passt(b, x) for k in liste for x in rs_eintraege(k)):
+            if liste and not any(rs_passt(b, x, s) for k in liste for x, s in rs_eintraege(k)):
                 fehler.append(f"build.py, RS_BEISPIELE: «{b}» steht auf keiner Liste der Sprache {lang}")
     return fehler
 
@@ -3549,10 +3557,12 @@ def rassensuche(kantone):
         return (f'<a class="{name}" href="{k_pfad(LANG, k["id"])}#rassen">{e(KANTONSNAMEN[LANG][k["id"]])}</a>'
                 f'<span class="chip {e(c["ton"])}">{e(c["marke"])}</span><span class="{wert}">{e(c["wert"])}</span>')
 
+    def eintraege(k):
+        return "".join(f'<li data-rs-e{" data-rs-satz" if s else ""} hidden>{e(x)}</li>' for x, s in rs_eintraege(k))
+
     treffer = "".join(
         f'<li class="rs-kt" data-rs-kt="{k["id"]}" hidden><h3 class="rs-kopf">{kopf(k, "rs-name", "rs-wert")}</h3>'
-        f'<ul class="rs-e">{"".join(f"<li data-rs-e hidden>{e(x)}</li>" for x in rs_eintraege(k))}</ul></li>'
-        for k in liste)
+        f'<ul class="rs-e">{eintraege(k)}</ul></li>' for k in liste)
     ohne = "".join(f'<li class="blick-z" data-rs-ohne="{k["id"]}">{kopf(k)}</li>' for k in liste)
     frei_z = "".join(f'<li class="blick-z">{kopf(k)}</li>' for k in frei)
     frei_block = (f'<div class="rs-block"><p class="rs-p" id="rs-frei-p">{e(R["frei_p"])}</p>'
