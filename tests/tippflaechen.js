@@ -2,6 +2,8 @@
 //   node tests/tippflaechen.js                 prüft je eine Seite jeder Seitenart in den drei Sprachen (gemessen werden die ersten 30000 Pixel)
 //   Das Quellenverzeichnis zeigt beim Laden nur eine Zeile je Kanton. «/quellen/|be» wählt vor dem Messen den Kanton BE,
 //   damit auch die Einträge der Quellen gemessen werden.
+//   Die Karte der Hundezonen zeigt ihre Liste der Flächen zugeklappt: «|gruppe:leine» öffnet die Gruppe
+//   Leinenpflicht, «|suche:park» tippt ein Suchwort, damit die Einträge gemessen werden.
 //   node tests/tippflaechen.js /zh/ /ueber/    prüft nur diese Seiten
 // Gemessen wird durch die Mitte jedes Ziels (Link, Knopf, Feld, summary): wie viele Pixel nach oben und unten
 // ein Tipp noch dieses Ziel trifft. Das ist die wirkliche Tippfläche, auch wenn sie unsichtbar über das Ziel
@@ -13,7 +15,7 @@ const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium, devices } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
 const TYP = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
-const MUSTER = ['/', '/zh/', '/zh/zuerich/', '/lu/luzern/', '/thema/hundesteuer/', '/thema/vermisst/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/'];
+const MUSTER = ['/', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/vermisst/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/'];
 const FEHLER_UNTER = 28, HINWEIS_UNTER = 40;
 
 function datei(url) {
@@ -42,7 +44,14 @@ function datei(url) {
     const page = await ctx.newPage();
     const [pfad, kanton] = s.split('|');
     await page.goto(basis + pfad, { waitUntil: 'networkidle' });
-    if (kanton) {
+    if (kanton && kanton.startsWith('gruppe:')) {
+      const summary = await page.$(`[data-zl-gruppe="${kanton.slice(7)}"] > summary`);
+      if (!summary) fehler.push(`${s}: Die Gruppe ${kanton.slice(7)} der Liste fehlt.`);
+      else { await summary.tap(); await page.waitForTimeout(80); }
+    } else if (kanton && kanton.startsWith('suche:')) {
+      await page.fill('#zonensuche', kanton.slice(6));
+      await page.waitForTimeout(80);
+    } else if (kanton) {
       const knopf = await page.$(`[data-quellen] button[data-kt="${kanton}"]`);
       if (!knopf) fehler.push(`${s}: Das Quadrat des Kantons ${kanton.toUpperCase()} fehlt.`);
       else { await knopf.tap(); await page.waitForTimeout(80); }

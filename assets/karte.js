@@ -14,7 +14,6 @@
   var info = wurzel.querySelector('[data-karte-info]');
   var ortKnopf = wurzel.querySelector('[data-karte-ort]');
   var wahl = wurzel.querySelectorAll('[data-karte-art]');
-  var zeiger = document.querySelectorAll('[data-karte-zeige]');
   var ART = { 7: 'frei', 3: 'leine', 8: 'leine', 9: 'leine', 12: 'leine', 1: 'verbot' };
   // Graue swissTLM-Karte von swisstopo, abgeschwächt, damit die Flächen hervortreten
   var KACHELN = 'https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.swisstlm3d-karte-grau/default/current/3857/{z}/{x}/{y}.png';
@@ -152,6 +151,7 @@
     wurzel.setAttribute('data-flaechen', String(formen.length));
     ortKnopf.parentNode.hidden = false;
     melde(T.bereit);
+    document.dispatchEvent(new CustomEvent('karte-bereit'));  // Die Liste aller Flächen bekommt ihre Knöpfe
   }
 
   function lade() {
@@ -207,17 +207,19 @@
   knopf.hidden = false;
   knopf.addEventListener('click', function () { lade().catch(function () {}); });
   ortKnopf.addEventListener('click', function () { if (wache === null) ortAn(); else { ortAus(); melde(T.bereit); } });
-  Array.prototype.forEach.call(zeiger, function (z) {
-    z.addEventListener('click', function () {
-      lade().then(function () {
-        var form = formen[Number(z.getAttribute('data-karte-zeige'))];
-        var art = ART[form.zone.z];
-        Array.prototype.forEach.call(wahl, function (kasten) {
-          if (kasten.getAttribute('data-karte-art') === art && !kasten.checked) { kasten.checked = true; gruppen[art].addTo(karte); }
-        });
-        feld.scrollIntoView({ block: 'center' });
-        zeigeZone(form);
-      }).catch(function () {});
-    });
+  // Namen der Freilaufzonen laden die Karte nach einem Klick. Die Knöpfe der Liste aller Flächen (assets/zonenliste.js)
+  // gibt es erst mit geladener Karte, darum hier ein Zuhörer für alle: ein Klick dort lädt nie selbst.
+  document.addEventListener('click', function (ereignis) {
+    var z = ereignis.target.closest && ereignis.target.closest('[data-karte-zeige]');
+    if (!z || (!karte && z.classList.contains('zl-zeige'))) return;  // Liste: nur mit geladener Karte
+    lade().then(function () {
+      var form = formen[Number(z.getAttribute('data-karte-zeige'))];
+      var art = ART[form.zone.z];
+      Array.prototype.forEach.call(wahl, function (kasten) {
+        if (kasten.getAttribute('data-karte-art') === art && !kasten.checked) { kasten.checked = true; gruppen[art].addTo(karte); }
+      });
+      feld.scrollIntoView({ block: 'center' });
+      zeigeZone(form);
+    }).catch(function () {});
   });
 })();

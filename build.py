@@ -971,6 +971,20 @@ TEXTE["de"]["karte"] = {
                 "Den genauen Verlauf: Die Umrisse sind auf rund 1 Meter vereinfacht. Vor Ort gelten die Tafeln an den Zugängen."],
     "zurueck": "Alle Hunderegeln {in_ort}",
     "link": "Karte der Hundezonen {in_ort}",
+    "liste": {
+        "h2": "Alle Hundezonen {in_ort} als Liste",
+        "p": "Die Liste zeigt nur die {n} Flächen aus dem Datensatz der Stadt und braucht die Karte nicht. Die Leinenpflicht im Wald und die übrigen Regeln {des} gelten zusätzlich. Vor Ort gelten die Tafeln.",
+        "deutsch": "",
+        "nachweis": "Hundezonen: Datensatz der Stadt, Stand {stand}.",
+        "label": "Fläche suchen", "beispiel": "Name der Fläche", "wahl": "Art der Fläche", "alle": "Alle",
+        "arten": {"frei": "Freilauf", "leine": "Leinenpflicht", "verbot": "Hundeverbot"},
+        "marke": {"7": "Freilauf", "3": "Leinenpflicht", "8": "Leinenpflicht 10 bis 22 Uhr",
+                  "9": "Leinenpflicht 1. April bis 30. September",
+                  "12": "Leinenpflicht 1. April bis 30. September, 10 bis 22 Uhr", "1": "Hundeverbot"},
+        "ohne_name": "ohne Namen",
+        "s_alle": "{m} Flächen", "s_teil": "{n} von {m} Flächen", "s_eins": "1 von {m} Flächen",
+        "s_keine": "Keine Fläche gefunden.", "zeigen": "Auf der Karte zeigen",
+    },
     "js": {
         "blatt": "Karte der Hundezonen",
         "laedt": "Die Karte wird geladen.",
@@ -1017,6 +1031,20 @@ TEXTE["fr"]["karte"] = {
                 "Le tracé exact : les contours sont simplifiés à environ 1 mètre. Sur place, les panneaux aux accès font foi."],
     "zurueck": "Toutes les règles pour les chiens {in_ort}",
     "link": "Carte des zones pour chiens {in_ort}",
+    "liste": {
+        "h2": "Toutes les zones pour chiens {in_ort} en liste",
+        "p": "La liste montre seulement les {n} surfaces du jeu de données de la Ville et n'a pas besoin de la carte. La laisse obligatoire en forêt et les autres règles {des} s'appliquent en plus. Sur place, les panneaux font foi.",
+        "deutsch": "Les noms et les remarques proviennent du jeu de données de la Ville et sont en allemand.",
+        "nachweis": "Zones pour chiens : jeu de données de la Ville, état au {stand}.",
+        "label": "Chercher une surface", "beispiel": "Nom de la surface", "wahl": "Type de surface", "alle": "Toutes",
+        "arten": {"frei": "Espace de liberté", "leine": "Laisse obligatoire", "verbot": "Chiens interdits"},
+        "marke": {"7": "Espace de liberté", "3": "Laisse obligatoire", "8": "Laisse obligatoire de 10 h à 22 h",
+                  "9": "Laisse obligatoire du 1er avril au 30 septembre",
+                  "12": "Laisse obligatoire du 1er avril au 30 septembre, de 10 h à 22 h", "1": "Chiens interdits"},
+        "ohne_name": "sans nom",
+        "s_alle": "{m} surfaces", "s_teil": "{n} surfaces sur {m}", "s_eins": "1 surface sur {m}",
+        "s_keine": "Aucune surface trouvée.", "zeigen": "Afficher sur la carte",
+    },
     "js": {
         "blatt": "Carte des zones pour chiens",
         "laedt": "La carte se charge.",
@@ -1063,6 +1091,20 @@ TEXTE["it"]["karte"] = {
                 "Il tracciato esatto: i contorni sono semplificati a circa 1 metro. Sul posto fanno stato i cartelli agli accessi."],
     "zurueck": "Tutte le regole per i cani {in_ort}",
     "link": "Mappa delle zone per cani {in_ort}",
+    "liste": {
+        "h2": "Tutte le zone per cani {in_ort} in elenco",
+        "p": "L'elenco mostra solo le {n} superfici del set di dati della Città e non ha bisogno della mappa. L'obbligo di guinzaglio nel bosco e le altre regole {des} valgono in aggiunta. Sul posto fanno stato i cartelli.",
+        "deutsch": "I nomi e le osservazioni provengono dal set di dati della Città e sono in tedesco.",
+        "nachweis": "Zone per cani: set di dati della Città, stato al {stand}.",
+        "label": "Cerca una superficie", "beispiel": "Nome della superficie", "wahl": "Tipo di superficie", "alle": "Tutte",
+        "arten": {"frei": "Area di svago", "leine": "Obbligo di guinzaglio", "verbot": "Divieto per i cani"},
+        "marke": {"7": "Area di svago", "3": "Obbligo di guinzaglio", "8": "Obbligo di guinzaglio dalle 10 alle 22",
+                  "9": "Obbligo di guinzaglio dal 1° aprile al 30 settembre",
+                  "12": "Obbligo di guinzaglio dal 1° aprile al 30 settembre, dalle 10 alle 22", "1": "Divieto per i cani"},
+        "ohne_name": "senza nome",
+        "s_alle": "{m} superfici", "s_teil": "{n} di {m} superfici", "s_eins": "1 di {m} superfici",
+        "s_keine": "Nessuna superficie trovata.", "zeigen": "Mostra sulla mappa",
+    },
     "js": {
         "blatt": "Mappa delle zone per cani",
         "laedt": "La mappa si sta caricando.",
@@ -1366,6 +1408,20 @@ TEXTE["en"]["karte"] = {
                 "The exact boundaries: the outlines are simplified to about 1 metre. On site, the signs at the entrances apply."],
     "zurueck": "All dog rules {in_ort}",
     "link": "Map of dog zones {in_ort}",
+    "liste": {
+        "h2": "All dog zones {in_ort} as a list",
+        "p": "The list shows only the {n} areas from the city's dataset and does not need the map. The leash requirement in the forest and the other rules {des} apply in addition. On site, the signs apply.",
+        "deutsch": "Names and notes come from the city's dataset and are in German.",
+        "nachweis": "Dog zones: the city's dataset, as of {stand}.",
+        "label": "Search for an area", "beispiel": "Name of the area", "wahl": "Type of area", "alle": "All",
+        "arten": {"frei": "Off-leash", "leine": "Leash requirement", "verbot": "Dog ban"},
+        "marke": {"7": "Off-leash area", "3": "Leash requirement", "8": "Leash requirement 10 am to 10 pm",
+                  "9": "Leash requirement 1 April to 30 September",
+                  "12": "Leash requirement 1 April to 30 September, 10 am to 10 pm", "1": "Dog ban"},
+        "ohne_name": "no name",
+        "s_alle": "{m} areas", "s_teil": "{n} of {m} areas", "s_eins": "1 of {m} areas",
+        "s_keine": "No area found.", "zeigen": "Show on the map",
+    },
     "js": {
         "blatt": "Map of dog zones",
         "laedt": "Loading the map.",
@@ -2883,6 +2939,7 @@ def seite_karte(g, k, geo, Q):
 <p class="src">{e(K["nachweis"].format(**f))}</p>
 {qlinks([geo["quelle"]], Q, benutzt)}
 </section>
+{zonenliste(zonen, je, f, Q, benutzt, geo["quelle"])}
 <section class="sec">
 <div class="sec-head"><h2>{e(K["h2_frei"].format(**f))}</h2><p>{e(K["frei_p"])}</p></div>
 <div class="plates liste">{frei}</div>
@@ -2904,7 +2961,48 @@ def seite_karte(g, k, geo, Q):
     return seite(pfad, K["titel"].format(**f), K["beschr"].format(**f), inhalt,
                  [(S["start"], start), (k["name"], k_pfad(LANG, k["id"])), (g["name"], seite_g), (K["pfad"], pfad)],
                  geo["abgerufen"], benutzt, Q, alt={l: p + "karte/" for l, p in g_sprachen(g["bfs"]).items()},
-                 skripte='<script src="/assets/karte.js" defer></script>\n')
+                 skripte='<script src="/assets/karte.js" defer></script>\n<script src="/assets/zonenliste.js" defer></script>\n')
+
+
+def zonenliste(zonen, je, f, Q, benutzt, quelle):
+    """Alle Flächen der Geodatei als Liste unter der Karte (seit 16. Dezember 2026). Ohne Skript nach Art gruppiert
+    (Freilauf, Leinenpflicht, Hundeverbot) in zugeklappten details, mit Skript (assets/zonenliste.js) Suchfeld, Wahl
+    der Art und Statuszeile. Braucht weder das Kartenprogramm noch zonen.json. Namen und Bemerkungen sind amtlicher
+    Wortlaut der Stadt auf Deutsch und bleiben unübersetzt. Knapp ausgezeichnet: Die Seite bleibt unter 200 kB."""
+    K, L = S["karte"], S["karte"]["liste"]
+    deutsch = "" if LANG == "de" else f' lang="{HTMLLANG["de"]}"'
+    marke_lang = "" if LANG == "de" else f' lang="{HTMLLANG[LANG]}"'
+    gruppen = []
+    for art in ("frei", "leine", "verbot"):
+        zeilen = []
+        for i, z in enumerate(zonen):
+            if ZONEN_ART[z["z"]] != art:
+                continue
+            muster = art + (" zeit" if z["z"] in (8, 9, 12) else "")
+            name = e(z.get("n") or "")
+            name = f'<b>{name}</b>' if name else f'<b class="zl-ohne"{marke_lang}>{e(L["ohne_name"])}</b>'
+            bem = f'<i>{e(z["b"])}</i>' if z.get("b") else ""
+            zeilen.append(f'<li data-i="{i}"{deutsch}>{name}<span class="zl-m"{marke_lang}><span class="muster {muster}">'
+                          f'</span>{e(L["marke"][str(z["z"])])}</span>{bem}</li>')
+        gruppen.append(f'<details class="zl-gruppe" data-zl-gruppe="{art}"><summary><span class="muster {art}" aria-hidden="true">'
+                       f'</span>{e(K["anzahl"][art].format(n=je[art]))}</summary><ul class="zl-liste">{"".join(zeilen)}</ul></details>')
+    knoepfe = "".join(f'<button type="button" class="q-k zl-k" data-zl-art="{art}" aria-pressed="false">'
+                      f'<span class="muster {art}" aria-hidden="true"></span>{e(L["arten"][art])}</button>'
+                      for art in ("frei", "leine", "verbot"))
+    texte = {k: L[k] for k in ("s_alle", "s_teil", "s_eins", "s_keine", "zeigen")}
+    deutsch_p = f'<p>{e(L["deutsch"])}</p>' if L.get("deutsch") else ""
+    return f"""<section class="sec zl" id="flaechen">
+<div class="sec-head"><h2>{e(L["h2"].format(**f))}</h2><p>{e(L["p"].format(**f))}</p>{deutsch_p}</div>
+<p class="src">{e(L["nachweis"].format(**f))}</p>
+{qlinks([quelle], Q, benutzt)}
+<div class="q-wahl search zl-wahl" data-zonenliste data-texte="{e(json.dumps(texte, ensure_ascii=False))}" hidden>
+<label for="zonensuche">{e(L["label"])}</label>
+<input id="zonensuche" type="search" autocomplete="off" enterkeyhint="search" placeholder="{e(L["beispiel"])}" aria-describedby="zl-status">
+<div class="q-gruppe-wahl" role="group" aria-label="{e(L["wahl"])}"><button type="button" class="q-k q-alle" data-zl-art="" aria-pressed="true">{e(L["alle"])}</button>{knoepfe}</div>
+<p class="search-status" id="zl-status" role="status"></p>
+</div>
+<div class="zl-gruppen" data-zl-liste>{"".join(gruppen)}</div>
+</section>"""
 
 
 def seite_thema(t, Q):
