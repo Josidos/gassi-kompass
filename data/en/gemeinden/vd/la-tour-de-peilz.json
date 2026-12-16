@@ -21,7 +21,7 @@
     {
       "titel": "Registration",
       "wert": "Office de la population (population office), Grand-Rue 50",
-      "text": "You register your dog at the Office de la population, Grand-Rue 50, with the completed and signed registration form and a copy of the dog's passport or vaccination record. If you transfer or give it away, you give the details of the new keeper. When it dies, you present a death certificate issued by a veterinarian.",
+      "text": "You register your dog at the Office de la population, Grand-Rue 50, with the completed and signed registration form and a copy of the dog's passport or vaccination record. If you transfer or give it away, you give the details of the new owner. When it dies, you present a death certificate issued by a veterinarian.",
       "quellen": [
         "vd_latourdepeilz_chiens",
         "vd_latourdepeilz_population"
@@ -39,7 +39,7 @@
     {
       "titel": "No dogs allowed",
       "wert": "cemeteries and columbariums",
-      "text": "The ASR's règlement général de police punishes taking a dog into a cemetery or columbarium with a fixed penalty of CHF 70. In a harbour, only a keeper who accompanies their dog on a boat may let it go onto the jetties. Otherwise the fixed penalty is also CHF 70.",
+      "text": "The ASR's règlement général de police punishes taking a dog into a cemetery or columbarium with a fixed penalty of CHF 70. In a harbour, only a owner who accompanies their dog on a boat may let it go onto the jetties. Otherwise the fixed penalty is also CHF 70.",
       "quellen": [
         "vd_asr_rgpi"
       ]
@@ -47,7 +47,7 @@
     {
       "titel": "Dog mess",
       "wert": "pick up immediately",
-      "text": "According to the ASR's règlement général de police, you must take all useful measures to keep your dog from soiling or damaging the areas reserved for pedestrians, the doorsteps and façades of buildings, and the basins, tubs, planters and other decorative objects placed on public roads and on squares open to the public. This also applies to green spaces and floral decorations, public or private, laid out at the edge of a square or public road without a fence. If you pick up its dog mess immediately in these places or in places protected by a rule of the Municipalité, you are not liable to punishment.",
+      "text": "According to the ASR's règlement général de police, you must take all useful measures to keep your dog from soiling or damaging the areas reserved for pedestrians, the doorsteps and façades of buildings, and the basins, tubs, planters and other decorative objects placed on public roads and on squares open to the public. This also applies to green spaces and floral decorations, public or private, laid out at the edge of a square or public road without a fence. If you pick up its mess immediately in these places or in places protected by a rule of the Municipalité, you are not liable to punishment.",
       "quellen": [
         "vd_asr_rgpi"
       ]
@@ -55,7 +55,7 @@
     {
       "titel": "Fines",
       "wert": "CHF 70 to CHF 150",
-      "text": "Leaving animal excrement on public land or next to it, directly or not, costs a fixed penalty of CHF 150. The fixed penalty is CHF 70 if you take a dog into a cemetery or columbarium, if you let a dog go onto the jetties of a harbour without being its keeper accompanying it on a boat, or if you do not keep it on a short leash on the breakwaters and quays of a harbour.",
+      "text": "Leaving animal excrement on public land or next to it, directly or not, costs a fixed penalty of CHF 150. The fixed penalty is CHF 70 if you take a dog into a cemetery or columbarium, if you let a dog go onto the jetties of a harbour without being its owner accompanying it on a boat, or if you do not keep it on a short leash on the breakwaters and quays of a harbour.",
       "quellen": [
         "vd_asr_rgpi"
       ]
@@ -63,7 +63,7 @@
     {
       "titel": "Potentially dangerous dogs",
       "wert": "from age 18, only one dog without a permit",
-      "text": "According to the ASR's règlement général de police, a person under 18 full years of age may not walk a dangerous or potentially dangerous dog on public land. To walk more than one dangerous or potentially dangerous dog, a special permit from the ASR is required.",
+      "text": "According to the ASR's règlement général de police, a person under the age of 18 may not walk a dangerous or potentially dangerous dog on public land. To walk more than one dangerous or potentially dangerous dog, a special permit from the ASR is required.",
       "quellen": [
         "vd_asr_rgpi"
       ]
