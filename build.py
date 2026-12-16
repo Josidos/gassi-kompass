@@ -92,6 +92,7 @@ KARTEN_ANKER = ["haftpflicht", "kurs", "anmeldung", "hundesteuer", "rassen", "un
 # Schlüssel in 'vergleich' je Kartenposition. «Unterwegs» hat keinen, dort steht der 'wert' der Karte.
 VERGLEICH_POS = ["haft", "kurs", "anm", "steuer", "rassen", None]
 AUFKLAPPEN = '<script src="/assets/aufklappen.js" defer></script>\n'  # Themenseiten: Zeile aus der Adresse aufklappen
+MERKEN = '<script src="/assets/merken.js" defer></script>\n'  # Startseite, Kantons- und Gemeindeseiten: gemerkte Orte
 FUSS_OFFEN = 6  # Hat eine Seite mehr Quellen, steht die Liste im Fuss zum Aufklappen (am Bildschirm öffnet sie das Skript)
 WALD_KURZ = 300  # Gemeindeseite: längere Texte zur Leine im Wald (ohne feste Leinenzeit) stehen zum Aufklappen
 NEU_SCHRITTE = [(4, "rassen"), (2, "anm"), (0, "haft"), (1, "kurs"), (3, "steuer"), (None, "wald")]
@@ -275,6 +276,8 @@ TEXTE = {
             "s_kantone": "Steht bei {n} Kantonen",
             "s_ohne": "Zu den übrigen Wörtern steht nichts auf den Seiten.",
         },
+        "merken": {"aus": "Ort merken", "an": "Gemerkt", "h": "Meine Orte", "entfernen": "Entfernen",
+                   "entfernen_label": "{name} entfernen"},
         "suche_label": "Ort, Postleitzahl oder Stichwort",
         "suche_beispiel": "z. B. Wettingen, 5430 oder Maulkorb",
         "suche_noscript": "Die Suche braucht JavaScript. Ohne JavaScript wählst du unten deinen Kanton.",
@@ -421,6 +424,7 @@ TEXTE = {
                 ("In welcher Sprache", "Jede Seite ist aus den amtlichen Quellen in einer Amtssprache des Ortes zusammengestellt. In den anderen Sprachen ist sie eine Übersetzung. Das steht oben auf der Seite, mit einem Link zur Originalfassung. Die Namen der Quellen bleiben in der Originalsprache. Auch die Übersetzungen entstehen automatisiert mit KI-Unterstützung, dabei wird jede Zahl mit der Originalfassung verglichen."),
                 ("Wie die Ortssuche funktioniert", "Die Suche kennt alle Gemeinden, Ortschaften und Postleitzahlen der Schweiz und ordnet sie dem Kanton zu. Sie zeigt dir die genaueste Seite, die es für deinen Ort schon gibt: die Gemeinde, sonst den Kanton, sonst die Regeln des Bundes. Grundlage ist das {swisstopo}Amtliche Ortschaftenverzeichnis</a>. Quelle: Bundesamt für Landestopografie swisstopo."),
                 ("Wie geprüft wird", "Die Angaben werden automatisiert mit KI-Unterstützung zusammengestellt und regelmässig mit den Quellen abgeglichen. Auf jeder Seite steht, wann sie zuletzt geprüft wurde. Eine Gemeinde bekommt erst dann eine eigene Seite, wenn mindestens drei lokale Angaben amtlich belegt sind."),
+                ("Gemerkte Orte", "Gemerkte Orte speichert nur dein Browser auf deinem Gerät. Die Seite sendet sie nirgends hin."),
                 ("Fehler melden", "Stimmt eine Angabe nicht mehr oder fehlt etwas? Schreib an {mail}. Nenn bitte den Ort und, wenn du sie hast, die amtliche Quelle."),
                 ("Was die Seite nicht ist", "Gassi-Kompass ist keine Rechtsberatung und kein Angebot eines Kantons oder einer Gemeinde. Massgebend sind Gesetz, Verordnung und die Schilder vor Ort. Regeln können sich ändern, und Fehler sind möglich. Im Zweifel gilt die verlinkte Quelle."),
             ],
@@ -527,6 +531,8 @@ TEXTE = {
             "s_kantone": "Mentionné pour {n} cantons",
             "s_ohne": "Rien dans les pages pour les autres mots.",
         },
+        "merken": {"aus": "Mémoriser ce lieu", "an": "Mémorisé", "h": "Mes lieux", "entfernen": "Retirer",
+                   "entfernen_label": "Retirer {name}"},
         "suche_label": "Localité, code postal ou mot-clé",
         "suche_beispiel": "p. ex. Montreux, 1820 ou muselière",
         "suche_noscript": "La recherche a besoin de JavaScript. Sans JavaScript, choisissez votre canton ci-dessous.",
@@ -673,6 +679,7 @@ TEXTE = {
                 ("Dans quelle langue", "Chaque page est rédigée à partir des sources officielles dans une langue officielle du lieu. Dans les autres langues, la page est une traduction. C'est indiqué en haut de la page, avec un lien vers la version originale. Les noms des sources restent dans la langue d'origine. Les traductions sont elles aussi réalisées de manière automatisée avec l'aide de l'IA, et chaque chiffre est comparé à la version originale."),
                 ("Comment fonctionne la recherche", "La recherche connaît toutes les communes, localités et codes postaux de Suisse et les rattache au canton. Elle vous montre la page la plus précise qui existe déjà pour votre lieu : la commune, sinon le canton, sinon les règles fédérales. Elle s'appuie sur le {swisstopo}Répertoire officiel des localités</a>. Source : Office fédéral de topographie swisstopo."),
                 ("Comment les indications sont vérifiées", "Les indications sont réunies de manière automatisée avec l'aide de l'IA et comparées régulièrement aux sources. Chaque page indique la date de la dernière vérification. Une commune n'obtient sa propre page que si au moins trois indications locales sont attestées par une source officielle."),
+                ("Lieux mémorisés", "Les lieux mémorisés sont enregistrés uniquement par votre navigateur, sur votre appareil. Le site ne les envoie nulle part."),
                 ("Signaler une erreur", "Une indication n'est plus exacte ou il manque quelque chose ? Écrivez à {mail}. Indiquez le lieu et, si vous l'avez, la source officielle."),
                 ("Ce que le site n'est pas", "Gassi-Kompass n'est ni un conseil juridique ni une offre d'un canton ou d'une commune. Font foi la loi, l'ordonnance et la signalisation sur place. Les règles peuvent changer et des erreurs sont possibles. En cas de doute, la source indiquée fait foi."),
             ],
@@ -779,6 +786,8 @@ TEXTE = {
             "s_kantone": "Citato per {n} Cantoni",
             "s_ohne": "Nulla nelle pagine per le altre parole.",
         },
+        "merken": {"aus": "Salva questo luogo", "an": "Salvato", "h": "I miei luoghi", "entfernen": "Rimuovi",
+                   "entfernen_label": "Rimuovi {name}"},
         "suche_label": "Luogo, numero postale o parola chiave",
         "suche_beispiel": "p. es. Mendrisio, 6850 o museruola",
         "suche_noscript": "La ricerca ha bisogno di JavaScript. Senza JavaScript scegli il tuo Cantone qui sotto.",
@@ -925,6 +934,7 @@ TEXTE = {
                 ("In quale lingua", "Ogni pagina è redatta a partire dalle fonti ufficiali in una lingua ufficiale del luogo. Nelle altre lingue la pagina è una traduzione. È indicato in cima alla pagina, con un link alla versione originale. I nomi delle fonti restano nella lingua d'origine. Anche le traduzioni sono realizzate in modo automatizzato con il supporto dell'IA, e ogni cifra viene confrontata con la versione originale."),
                 ("Come funziona la ricerca", "La ricerca conosce tutti i Comuni, le località e i numeri postali di avviamento della Svizzera e li attribuisce al Cantone. Ti mostra la pagina più precisa che esiste già per il tuo luogo: il Comune, altrimenti il Cantone, altrimenti le regole federali. Si basa sull'{swisstopo}Elenco ufficiale delle località</a>. Fonte: Ufficio federale di topografia swisstopo."),
                 ("Come si verifica", "Le indicazioni sono raccolte in modo automatizzato con il supporto dell'IA e confrontate regolarmente con le fonti. Su ogni pagina trovi la data dell'ultima verifica. Un Comune riceve una pagina propria solo se almeno tre indicazioni locali sono attestate da una fonte ufficiale."),
+                ("Luoghi salvati", "I luoghi salvati li conserva solo il tuo browser, sul tuo dispositivo. Il sito non li invia da nessuna parte."),
                 ("Segnalare un errore", "Un'indicazione non è più corretta o manca qualcosa? Scrivi a {mail}. Indica il luogo e, se l'hai, la fonte ufficiale."),
                 ("Cosa non è questo sito", "Gassi-Kompass non è una consulenza legale né un'offerta di un Cantone o di un Comune. Fanno stato la legge, l'ordinanza e la segnaletica sul posto. Le regole possono cambiare e gli errori sono possibili. In caso di dubbio vale la fonte indicata."),
             ],
@@ -1183,6 +1193,8 @@ TEXTE["en"] = {
         "s_kantone": "Mentioned for {n} cantons",
         "s_ohne": "Nothing on the pages for the other words.",
     },
+    "merken": {"aus": "Save this place", "an": "Saved", "h": "My places", "entfernen": "Remove",
+               "entfernen_label": "Remove {name}"},
     "suche_label": "Place, postcode or keyword",
     "suche_beispiel": "e.g. Wettingen, 5430 or muzzle",
     "suche_noscript": "The search needs JavaScript. Without JavaScript, choose your canton below.",
@@ -1329,6 +1341,7 @@ TEXTE["en"] = {
             ("In which language", "Each page is compiled from the official sources in an official language of the place: German, French or Italian. The pages in English are translations. This is stated at the top of each page, with a link to the original version. The names of the sources stay in the original language. The translations are made automatically with the help of AI, and every number is compared with the original version. If in doubt, the original version applies."),
             ("How the place search works", "The search knows all municipalities, localities and postcodes in Switzerland and assigns them to their canton. It shows you the most precise page that already exists for your place: the municipality, otherwise the canton, otherwise the federal rules. It is based on the {swisstopo}official directory of localities</a>. Source: Federal Office of Topography swisstopo."),
             ("How it is checked", "The information is compiled automatically with the help of AI and regularly compared with the sources. Every page shows when it was last checked. A municipality only gets its own page if at least three pieces of local information are backed by an official source."),
+            ("Saved places", "Saved places are stored only by your browser, on your device. The site does not send them anywhere."),
             ("Reporting errors", "Is a piece of information no longer correct, or is something missing? Write to {mail}. Please name the place and, if you have it, the official source."),
             ("What this site is not", "Gassi-Kompass is not legal advice and not a service of a canton or a municipality. The law, the ordinance and the signs on site are binding. Rules can change, and mistakes are possible. If in doubt, the linked source applies."),
         ],
@@ -2181,6 +2194,29 @@ def suche():
             f'<noscript><p>{S["suche_noscript"]}</p></noscript>')
 
 
+def titel_merken(h1, kennung):
+    """Titel der Kantons- und Gemeindeseite mit dem Knopf «Ort merken» daneben. kennung ohne Sprache: «zh»,
+    «be/lyss». Ohne Skript oder ohne Speicher im Browser bleibt der Knopf versteckt (assets/merken.js)."""
+    m = S["merken"]
+    return (f'<div class="titel-zeile"><h1>{h1}</h1>'
+            f'<button type="button" class="dest merken" data-merken="{e(kennung)}" data-aus="{e(m["aus"])}" '
+            f'data-an="{e(m["an"])}" aria-pressed="false" hidden><span class="dest-name">{e(m["aus"])}</span>'
+            '</button></div>')
+
+
+def meine_orte():
+    """Startseite: Abschnitt «Meine Orte» unter der Suche. assets/merken.js füllt ihn aus dem Speicher des
+    Browsers, Namen und Ziele aus Kantonsraster und Gemeindeverzeichnis derselben Seite."""
+    m, su = S["merken"], S["suche"]
+    attrs = {"lang": LANG, "praefixe": json.dumps(PRAEFIX, separators=(",", ":")), "kt": su["kt"],
+             "lokal": su["lokal"], "kanton": su["kanton"], "entfernen": m["entfernen"],
+             "entfernen-label": m["entfernen_label"]}
+    attrs.update({f"in-{l}": su[f"in-{l}"] for l in SPRACHEN})
+    a = "".join(f' data-{k}="{e(v)}"' for k, v in attrs.items())
+    return (f'<div class="meine" data-meine{a} hidden><h2 class="such-h" id="meine-h">{m["h"]}</h2>'
+            '<ul class="meine-liste" aria-labelledby="meine-h"></ul></div>')
+
+
 # Suche auf den Seiten: gleichbedeutende Wörter je Sprache, normiert wie such_norm() (klein, ohne Akzente).
 # Tippt jemand ein Wort der Gruppe (auch mit anderer Endung, siehe nah() in assets/suche.js, oder mindestens fünf
 # Buchstaben seines Anfangs), sucht die Suche jedes Wort der Gruppe. Die Gruppe darf Wörter enthalten, die auf keiner
@@ -2717,6 +2753,7 @@ def seite_start(Q):
     inhalt = f"""<section class="hero">
 <h1>{S["start_h1"]}</h1>
 {suche()}
+{meine_orte()}
 <p class="lede">{S["start_lede"]}</p>
 {hinweis_seite()}
 <ul class="facts">{fakten}</ul>
@@ -2733,7 +2770,8 @@ def seite_start(Q):
 <div class="sec-head"><h2>{S["start_vg_h2"]}</h2><p>{S["start_vg_p"]}</p></div>
 {themenkacheln()}
 </section>"""
-    return seite(start, S["start_titel"], S["start_beschr"], inhalt, None, stand, [], Q, alt=startseiten())
+    return seite(start, S["start_titel"], S["start_beschr"], inhalt, None, stand, [], Q, alt=startseiten(),
+                 skripte=MERKEN)
 
 
 def seite_schweiz(Q):
@@ -2780,7 +2818,7 @@ def seite_kanton(k, Q):
     ziele = ["leine", "pflichten", "neuer-hund"] + [f for f in FELDER if k.get(f)] + \
         ["gemeinden", "themen", "quellen"]
     inhalt = f"""<section class="hero"><!--KRUMEN-->
-<h1>{e(S["kt_h1"].format(**f))}</h1>
+{titel_merken(e(S["kt_h1"].format(**f)), k["id"])}
 <p class="lede">{e(S["kt_lede"].format(**f))}</p>
 {hinweis_uebersetzung(k, "k")}{hinweis_durchsicht(k)}
 <p class="callout" data-ort-hinweis data-text="{e(S["kt_hinweis"].format(**f))}" hidden></p>
@@ -2803,7 +2841,7 @@ def seite_kanton(k, Q):
 </section>"""
     return seite(pfad, S["kt_titel"].format(**f), S["kt_beschr"].format(**f),
                  inhalt, [(S["start"], start), (k["name"], pfad)], k["geprueft"], benutzt, Q,
-                 alt={l: k_pfad(l, k["id"]) for l in k_sprachen(k["id"])})
+                 alt={l: k_pfad(l, k["id"]) for l in k_sprachen(k["id"])}, skripte=MERKEN)
 
 
 def seite_gemeinde(g, k, Q):
@@ -2816,7 +2854,7 @@ def seite_gemeinde(g, k, Q):
     f = {"in_ort": g["in_ort"], "im": k["im"], "des": k["des"]}
     weiter = S["gm_weitere"].format(**f) if andere else S["gm_weiter_h2"]
     inhalt = f"""<section class="hero"><!--KRUMEN-->
-<h1>{e(S["gm_h1"].format(**f))}</h1>
+{titel_merken(e(S["gm_h1"].format(**f)), f'{k["id"]}/{g["id"]}')}
 {blick_gemeinde(g)}
 {hinweis_uebersetzung(g, "g")}
 </section>
@@ -2834,7 +2872,7 @@ def seite_gemeinde(g, k, Q):
     pfad = g_pfad(LANG, g)
     return seite(pfad, S["gm_titel"].format(**f), S["gm_beschr"].format(**f),
                  inhalt, [(S["start"], start), (k["name"], k_pfad(LANG, k["id"])), (g["name"], pfad)],
-                 stand, benutzt, Q, alt=g_sprachen(g["bfs"]))
+                 stand, benutzt, Q, alt=g_sprachen(g["bfs"]), skripte=MERKEN)
 
 
 def seite_karte(g, k, geo, Q):
