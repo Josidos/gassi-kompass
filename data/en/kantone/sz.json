@@ -1,0 +1,132 @@
+{
+  "id": "sz",
+  "uebersetzt_aus": "de",
+  "original": "4e3c4f84f9a3",
+  "kurz": "SZ",
+  "wald": {
+    "saison": false,
+    "text": "The Hundegesetz (Dog Act) of the canton of Schwyz has no leash requirement in the forest on fixed dates. Instead, a leash (lead) requirement applies all year in public facilities, on public paths and in road traffic. In addition, your dog may not run around in public anywhere unsupervised.",
+    "quellen": [
+      "sz_hug",
+      "sz_rrb_leine"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "all year in public facilities",
+      "all year on public paths",
+      "all year in road traffic",
+      "in other places for which your Gemeinderat (municipal council) has issued a locally limited order",
+      "Exempt are dogs during cattle drives and livestock guardian dogs on duty."
+    ],
+    "quellen": [
+      "sz_hug",
+      "sz_rrb_leine"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The Hundegesetz names no public places where dogs are banned. The Gemeinderat can issue locally limited bans.",
+    "punkte": [
+      "agricultural crops, without the consent of the person entitled",
+      "other people's property that is not open to the public, without the consent of the person entitled",
+      "places for which your Gemeinderat has issued a ban"
+    ],
+    "quellen": [
+      "sz_hug"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for all dogs",
+      "text": "Anyone who keeps a dog must take out animal keeper liability insurance. The law names no minimum sum.",
+      "quellen": [
+        "sz_hug"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "no course required at present",
+      "text": "In the canton of Schwyz, there is currently no obligation to attend a dog training course. The Regierungsrat (cantonal government) states this in its report of 23 June 2026. The law is being revised: on 23 June 2026, the Regierungsrat submitted a partial revision to the Kantonsrat (cantonal parliament). It provides for a compulsory dog training course within 18 months. Whether and from when this applies is not yet documented on this page.",
+      "quellen": [
+        "sz_rrb_revision",
+        "sz_mm_kommission"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "note",
+      "wert": "Microchip and AMICUS",
+      "text": "Your dog is marked with a microchip and registered in the AMICUS dog database. You pay the dog tax at the collection office of your municipality of residence. The Hundegesetz still requires an official dog tag. According to the report of the Regierungsrat of 23 June 2026, it has no longer been issued since the introduction of marking with a microchip.",
+      "quellen": [
+        "sz_rrb_revision",
+        "sz_hug"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 50 to 100",
+      "text": "The dog tax is CHF 50 per year, for a working dog CHF 20. The voters of your municipality can raise it to at most CHF 100, for working dogs to at most CHF 40. Every further dog in the same household costs CHF 100 more than the basic tax. Dogs from four months of age are liable to tax. The tax is to be paid to the municipality of residence in January, or immediately when the obligation begins. If the obligation begins during the year, you pay only for the remaining months. What you have already paid in another municipality of Schwyz in the same year is credited. Exempt are trained and operational army, police, rescue, disaster, avalanche and tracking dogs, as well as guide and assistance dogs.",
+      "quellen": [
+        "sz_hug"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "No list",
+      "ton": "none",
+      "wert": "no breed list",
+      "text": "The canton of Schwyz has no restrictions for particular dog breeds. The Regierungsrat states this in its report of 23 June 2026. The current partial revision also provides for no breed ban. The Gemeinderat can ban anyone who repeatedly breaches the Hundegesetz from keeping a dog, for a limited or unlimited time.",
+      "quellen": [
+        "sz_rrb_revision",
+        "sz_mm_kommission",
+        "sz_hug"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Dog mess, supervision, indoors at night",
+      "text": "You remove your dog's mess and dispose of it safely: in villages, on public roads, squares and paths, in parks and on paths through intensively used agricultural land. Your dog may not run around in public unsupervised and may not endanger or bother people or animals. In residential zones, it must be in a building or an enclosed area at night. Anyone who breaches the Hundegesetz or orders of the Gemeinderat is punished with a fine. The law names no amount.",
+      "quellen": [
+        "sz_hug"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "no fixed leash period, leash all year on public paths",
+    "haft": "compulsory, no minimum sum in the law",
+    "kurs": "not compulsory, course planned in the partial revision",
+    "rassen": "no breed list",
+    "steuer": "CHF 50 to 100, depending on the municipality",
+    "anm": "microchip and AMICUS, tax paid to the municipality"
+  },
+  "vermisst": {
+    "text": "In the canton of Schwyz, the Kantonspolizei (cantonal police) is the reporting office for found pets that have escaped from their owner. You report a dog you have found there.",
+    "punkte": [
+      "Kantonspolizei Schwyz: telephone 041 819 29 29"
+    ],
+    "quellen": [
+      "ur_vdu_tierschutz"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Schwyz, commercial animal care services for more than 5 animals and animal shelters with more than 5 care places need a permit from the Veterinärdienst der Urkantone (veterinary service of the original cantons). It enforces animal welfare law in Uri, Schwyz, Obwalden and Nidwalden.",
+    "punkte": [
+      "You submit the application to the Veterinärdienst in advance. The form is called «Bewilligungsgesuch für die Betreuung, Pflege, Zucht und Haltung von Heimtieren» (application for a permit for the care, keeping and breeding of pets), and additional forms belong to it (personal sheet, size of the business, animal keeping). The Veterinärdienst issues the permit in writing after it has checked the information.",
+      "A permit is granted only if you have completed the necessary training. For 6 to 19 animals, the Veterinärdienst names subject-specific training that is independent of a profession, and from 20 animals training as an animal care worker.",
+      "According to the Veterinärdienst, dog trainers are among those who must report incidents with dangerous dogs to it."
+    ],
+    "quellen": [
+      "ur_vdu_tierschutz"
+    ]
+  }
+}

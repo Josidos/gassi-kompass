@@ -1,0 +1,137 @@
+{
+  "id": "gr",
+  "uebersetzt_aus": "de",
+  "original": "d8805b88aa49",
+  "kurz": "GR",
+  "wald": {
+    "saison": false,
+    "text": "The canton's Jagdgesetz (Hunting Act), Jagdverordnung (Hunting Ordinance) and Veterinärgesetz (Veterinary Act) name no leash requirement in the forest and no fixed leash period. The municipalities can issue their own rules. Pay attention to the rules and signs of your municipality.",
+    "quellen": [
+      "gr_jagdg",
+      "gr_jagdv",
+      "gr_vetg"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "where your municipality requires it. The municipalities can issue their own rules on keeping dogs.",
+      "if the Amt für Lebensmittelsicherheit und Tiergesundheit (office for food safety and animal health) has ordered it for your dog. For dangerous animals, it can require a leash (lead) or a muzzle in built-up areas."
+    ],
+    "quellen": [
+      "gr_vetg",
+      "gr_hundewesen"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The canton's Veterinärgesetz names no places where dogs are banned.",
+    "punkte": [
+      "places where your municipality has issued a ban",
+      "game refuge areas for which your municipality has restricted access in time and place because of excessive disturbance"
+    ],
+    "quellen": [
+      "gr_vetg",
+      "gr_jagdg"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "only if ordered",
+      "text": "The canton's Veterinärgesetz does not require liability insurance for all dogs. However, the Amt für Lebensmittelsicherheit und Tiergesundheit can order it if an animal is considered dangerous. Your municipality may have its own rules.",
+      "quellen": [
+        "gr_vetg"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "only if ordered",
+      "text": "The Veterinärgesetz does not require a course for all dog owners. For a dangerous animal, the office can order you to attend courses or training. According to the Fachstelle Hundewesen (dog affairs unit), this can be dog training, for example. You bear the costs.",
+      "quellen": [
+        "gr_vetg",
+        "gr_hundewesen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "Municipality and dog database",
+      "text": "The municipalities must register dogs in a database designated by the government and keep the data current. They also monitor dog keeping. Your municipality tells you where and by when to report your dog. The Veterinärgesetz names no deadline for this. If your dog has cropped ears or a shortened tail, you report this to the Amt für Lebensmittelsicherheit und Tiergesundheit. These features are recorded in the AMICUS database.",
+      "quellen": [
+        "gr_vetg",
+        "gr_hundewesen"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "depending on the municipality",
+      "text": "The canton's Veterinärgesetz does not regulate a dog tax. It leaves further rules on keeping dogs to the municipalities. The city of Chur, for example, charges a dog tax of CHF 155 per dog and year. You can find out the amount where you live from your municipality.",
+      "quellen": [
+        "gr_vetg",
+        "gr_chur_hunde"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "No list",
+      "ton": "none",
+      "wert": "no breed list",
+      "text": "The Veterinärgesetz of the canton of Graubünden names no banned breeds and no breeds that require a permit. The Fachstelle Hundewesen is also responsible for the canton of Glarus. The permit requirement for certain breeds that appears on its page applies in the canton of Glarus. In Graubünden, the office decides in each individual case: if a dog shows signs of behavioural problems, it can have the dog observed and carry out a temperament test.",
+      "quellen": [
+        "gr_vetg",
+        "gr_hundewesen"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Checks and wildlife protection",
+      "text": "A fine is imposed on anyone who does not keep a vicious animal properly secured, sets an animal on people or other animals, or does not stop an animal under their supervision from attacking people or other animals. Anyone who breaches the Veterinärgesetz or the cantonal or municipal rules based on it risks a fine of up to CHF 20 000. Dogs that roam unsupervised in game refuge areas are considered to be poaching. Game wardens may shoot dogs if they have killed game or have repeatedly poached. Vets, doctors, animal shelters, dog trainers, the police and customs must report to the office incidents in which a dog has injured people or animals or is conspicuously aggressive. In urgent or serious incidents, you contact the Kantonspolizei (cantonal police).",
+      "quellen": [
+        "gr_vetg",
+        "gr_jagdv",
+        "gr_hundewesen"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "no cantonal leash period, municipalities regulate",
+    "haft": "not compulsory, only if ordered",
+    "kurs": "not compulsory, only if ordered",
+    "rassen": "no breed list",
+    "steuer": "depending on the municipality",
+    "anm": "municipality, dog database"
+  },
+  "vermisst": {
+    "text": "In the canton of Graubünden, the municipal authorities are responsible for stray and escaped animals. You report a dog you have found to the municipal authorities. If you do not know the owner, you report the find to a reporting office designated by the canton: the Amt für Lebensmittelsicherheit und Tiergesundheit (cantonal reporting office) or the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre).",
+    "punkte": [
+      "Dog found: you must notify the owner. If you do not know them, you report the find to a reporting office.",
+      "Amt für Lebensmittelsicherheit und Tiergesundheit: report a find on 081 257 24 15 (standard rate) during opening hours, all reports also online.",
+      "STMZ, 365 days a year and 24 hours a day: report a find on 0848 357 358 (standard rate), report a missing dog on 0900 357 358 (CHF 1.95 per minute). Online, all reports are free."
+    ],
+    "quellen": [
+      "gr_findeltiere"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Graubünden, the care, keeping and breeding of vertebrates require a permit if they are done on a commercial basis. Commercial means that you want to earn an income or a profit from it or cover costs, for yourself or for third parties.",
+    "punkte": [
+      "For the permit you need proof of the necessary expertise, infrastructure that complies with animal welfare law and a guarantee of proper care of the animals.",
+      "The form is called «Bewilligungsgesuch von gewerbsmässigen Tierhaltungen» (application for a permit for commercial animal keeping). Contact according to the page: Veterinär- und Lebensmittelamt in Chur. The permit is subject to a fee and can come with conditions and requirements.",
+      "Courses of the Kynologischer Ausbildungslehrgang (KAL, cynological training programme) that the office orders in animal welfare cases, bite incidents or dogs with behavioural problems may only be offered by selected trainers who conclude a service agreement with the office. Date of the information sheet: 2021.",
+      "Anyone who trains dogs is legally obliged to report incidents to the competent cantonal office."
+    ],
+    "quellen": [
+      "gr_bewilligung",
+      "gr_kal",
+      "gr_hundewesen"
+    ]
+  }
+}

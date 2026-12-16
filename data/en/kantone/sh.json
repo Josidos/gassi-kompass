@@ -1,0 +1,157 @@
+{
+  "id": "sh",
+  "uebersetzt_aus": "de",
+  "original": "ac755d64fbac",
+  "kurz": "SH",
+  "wald": {
+    "saison": true,
+    "von": "04-15",
+    "bis": "06-30",
+    "wo": "in the forest and in its immediate vicinity",
+    "quellen": [
+      "sh_mb_haltung",
+      "sh_hundeg"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "on public children's playgrounds",
+      "in cemeteries",
+      "in buildings open to the public",
+      "on busy roads",
+      "on public transport, at railway stations and at stops",
+      "in the forest and in its immediate vicinity during the breeding and nesting season, 15 April to 30 June",
+      "in the immediate vicinity of pastures with animals on them",
+      "in places that the Gemeinderat (municipal council) has signposted",
+      "always in public spaces if the dog is in heat or biting or has a contagious disease"
+    ],
+    "quellen": [
+      "sh_hundeg",
+      "sh_mb_haltung"
+    ]
+  },
+  "verbot": {
+    "einleitung": "Here you may neither take your dog with you nor let it run free:",
+    "punkte": [
+      "public baths",
+      "school playgrounds",
+      "places that the Gemeinderat has signposted"
+    ],
+    "quellen": [
+      "sh_hundeg"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "at least CHF 1 million",
+      "text": "Anyone who keeps a dog needs liability insurance with a sum insured of at least CHF 1 million and must be able to prove it. The municipality asks for proof at registration. According to the information sheet of the Veterinäramt (cantonal veterinary office), the cover is normally included in private liability insurance (date of the information sheet: 2019).",
+      "quellen": [
+        "sh_hundeg",
+        "sh_mb_haltung"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "no general training requirement",
+      "text": "There is no general training requirement for dog owners in the canton of Schaffhausen. The Veterinäramt strongly recommends attending at least a puppy play group and a training course with every dog. In an individual case, the authority can order attendance at a dog training course. For a dog that requires a permit, you must prove cynological expertise. Date of the Veterinäramt's page: 5 December 2018.",
+      "quellen": [
+        "sh_vet_hunde",
+        "sh_hundeg",
+        "sh_merkblatt"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "10 days",
+      "ton": "must",
+      "wert": "Municipality and AMICUS",
+      "text": "You register dogs older than three months with your municipality of residence within 10 days. In addition, there is registration in the AMICUS dog database. As a rule, you need the dog's pet passport or vaccination record, proof of liability insurance and your identity card or passport. You also report changes of name or address, a takeover and the death of the dog within 10 days. Date of the information sheet: 2019.",
+      "quellen": [
+        "sh_hundeg",
+        "sh_mb_haltung"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 100 to 200, depending on the municipality",
+      "text": "The dog tax is CHF 100 to CHF 200 per dog and calendar year. The Gemeinderat sets the amount, graduated by the number of dogs. If you only start keeping the dog after 30 June, or it only turns three months old then, you pay half for that year. Exempt are dogs under three months, service dogs of the army, customs and police, disaster and guide dogs, tracking dogs registered in a hunting district of the canton, and dogs for which tax was already paid in another municipality of the canton in the same year.",
+      "quellen": [
+        "sh_hundeg"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Permit",
+      "ton": "must",
+      "wert": "Dogs with increased potential for danger",
+      "text": "For dogs of certain breed types and their crossbreeds, you need a permit from the Veterinäramt. It must be applied for and granted before you acquire the dog, also for a trial period or short-term minding. Among other things, proof of cynological expertise, an extract from the criminal records, a certificate of residence and proof of liability insurance are required. As a rule, first-time dog owners do not receive a permit. Newer breeds derived from such breed types also require a permit, for example the American Bully or Miniature Bullterrier. In cases of doubt, the Veterinäramt decides. Without a permit, the dog is seized, and a criminal complaint follows. Holiday guests may stay in the canton with a dog that requires a permit. Date of the information sheet: 2022.",
+      "mehr": {
+        "titel": "Show the breed types of the Hundeverordnung (Dog Ordinance)",
+        "punkte": [
+          "American Staffordshire Terrier",
+          "Bullterrier",
+          "Staffordshire Bullterrier",
+          "American Pitbull",
+          "Cane Corso",
+          "Dobermann",
+          "Dogo Argentino",
+          "Fila Brasileiro",
+          "Mastiff",
+          "Mastín Español",
+          "Mastino Napoletano",
+          "Presa Canario (Dogo Canario)",
+          "Rottweiler",
+          "Tosa"
+        ]
+      },
+      "quellen": [
+        "sh_merkblatt",
+        "sh_hundeg",
+        "sh_hundev"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Dog mess, noise and at heel in the forest",
+      "text": "You pick up your dog's mess on other people's land and on public land. In the forest and in its immediate vicinity, you keep your dog at heel. You must prevent continuous barking or howling that bothers others. Breaches of the Hundegesetz (Dog Act) can be punished with a fine of up to CHF 10 000, in minor cases with a reprimand.",
+      "quellen": [
+        "sh_hundeg"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "15.4. to 30.6., in the forest and in its immediate vicinity",
+    "haft": "compulsory, at least CHF 1 million",
+    "kurs": "no general requirement, order in an individual case",
+    "rassen": "permit required for breed types",
+    "steuer": "CHF 100 to 200, depending on the municipality",
+    "anm": "within 10 days, municipality and AMICUS"
+  },
+  "umzug": {
+    "text": "If you move to the canton of Schaffhausen with a dog that requires a permit, you submit the application for a keeping permit within 10 days.",
+    "quellen": [
+      "sh_merkblatt",
+      "sh_hundeg"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Schaffhausen, the Veterinäramt receives reports of found and missing pets. You download the report form from its website and send it back completed, on paper or by email. The Schaffhauser Polizei (Schaffhausen police) catches stray dogs and reports them to the reporting office for found animals.",
+    "punkte": [
+      "Report form «Vermisste / gefundene Tiere» (missing / found animals) on the website of the Veterinäramt",
+      "Veterinäramt, Mühlentalstrasse 188, 8200 Schaffhausen, telephone +41 52 632 71 01, veterinaeramt@sh.ch"
+    ],
+    "quellen": [
+      "sh_vet_fund",
+      "sh_hundeg"
+    ]
+  }
+}
