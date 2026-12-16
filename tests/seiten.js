@@ -104,6 +104,7 @@ function datei(url) {
         alt: [...document.querySelectorAll('link[rel="alternate"][hreflang]')].map(x => [x.hreflang, new URL(x.href).pathname]),
         links: [...document.querySelectorAll('a[href^="/"], link[href^="/"], script[src^="/"]')].map(x => x.getAttribute('href') || x.getAttribute('src')),
         doppelt: (() => { const z = {}; for (const x of document.querySelectorAll('[id]')) z[x.id] = (z[x.id] || 0) + 1; return Object.keys(z).filter(i => z[i] > 1); })(),
+        merken: [...document.querySelectorAll('button[data-merken]')].map(x => ({ k: x.getAttribute('data-merken'), sichtbar: !x.hidden && x.getAttribute('aria-pressed') === 'false' })),
         sprung: (() => { const a = document.body.firstElementChild; const h = a && a.matches('a.skip[href^="#"]') ? a.getAttribute('href').slice(1) : null; return { da: !!h, ziel: !!h && !!document.getElementById(h) }; })(),
         wald: [...document.querySelectorAll('[data-wald]')].map(x => ({ saison: x.getAttribute('data-saison'), gross: x.querySelector('[data-heute-gross]').className, heute: !!x.querySelector('.now'), datum: x.querySelector('[data-heute-datum]').textContent }))
       }));
@@ -114,6 +115,10 @@ function datei(url) {
       if (!info.sprung.da) fehler.push(`${wo}: Der Sprunglink «Zum Inhalt» ist nicht das erste Element im body`);
       else if (!info.sprung.ziel) fehler.push(`${wo}: Das Ziel des Sprunglinks fehlt`);
       for (const l of new Set(info.links)) if (!datei(l)) fehler.push(`${wo}: Link ohne Ziel: ${l}`);
+      // Knopf «Ort merken»: genau einer auf jeder Kantons- und Gemeindeseite, sichtbar, Kennung ohne Sprache
+      const ortSeite = /^\/([a-z]{2}(?:\/[a-z0-9-]+)?)\/$/.exec(s.replace(/^\/(fr-ch|it-ch|en)(?=\/)/, ''));
+      const sollMerken = ortSeite ? ortSeite[1] : null;
+      if (sollMerken ? info.merken.length !== 1 || info.merken[0].k !== sollMerken || !info.merken[0].sichtbar : info.merken.length) fehler.push(`${wo}: Knopf «Ort merken» ${sollMerken ? `fehlt, ist versteckt oder trägt nicht die Kennung ${sollMerken}` : 'gehört nicht auf diese Seite'}`);
       for (const w of info.wald) {
         if (!w.heute || !w.datum) fehler.push(`${wo}: Heute-Markierung oder Datum fehlt`);
         if (w.saison === '1' && !/ (must|free)$/.test(w.gross)) fehler.push(`${wo}: Wald-Status wurde nicht gesetzt`);
@@ -494,6 +499,42 @@ function datei(url) {
   if ((await seitenSuche(start, 'qqqq')).length) fehler.push('Suche: «qqqq» findet Seiten');
   if (fremdSuche.length) fehler.push(`Suche: ruft fremde Adressen ab: ${fremdSuche[0]}`);
   if (await start.evaluate(() => document.documentElement.scrollWidth - window.innerWidth) > 0) fehler.push('/: Die Treffer auf den Seiten laufen seitlich über');
+
+  // 4c. Gemerkte Orte: «Ort merken» auf /be/lyss/, danach «Meine Orte» auf der Startseite, auch nach dem Neuladen und
+  // auf Französisch mit der französischen Adresse, nach «Entfernen» nicht mehr. Ohne gemerkten Ort kein Abschnitt.
+  // Eine Kennung ohne Seite erscheint nicht. Gespeichert wird nur unter dem Schlüssel gk-orte, nichts Fremdes.
+  {
+    const mctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
+    const p = await mctx.newPage();
+    const fremdM = [];
+    p.on('request', r => { if (!r.url().startsWith(basis) && !r.url().startsWith('data:')) fremdM.push(r.url()); });
+    p.on('pageerror', err => fehler.push('Gemerkte Orte: Skriptfehler: ' + err.message));
+    const meine = async () => p.$eval('[data-meine]', x => x.hidden ? null : [...x.querySelectorAll('a')].map(a => a.getAttribute('href')));
+    await p.goto(basis + '/');
+    if (await meine() !== null) fehler.push('/: «Meine Orte» erscheint ohne gemerkten Ort');
+    await p.goto(basis + '/be/lyss/');
+    await p.click('button[data-merken]');
+    if (await p.getAttribute('button[data-merken]', 'aria-pressed') !== 'true') fehler.push('/be/lyss/: «Ort merken» setzt aria-pressed nicht');
+    const gespeichert = await p.evaluate(() => [Object.keys(localStorage).join(','), localStorage.getItem('gk-orte')]);
+    if (gespeichert[0] !== 'gk-orte' || gespeichert[1] !== '["be/lyss"]') fehler.push(`Gemerkte Orte: gespeichert ist ${gespeichert.join(' = ')} statt gk-orte = ["be/lyss"]`);
+    await p.goto(basis + '/');
+    if (JSON.stringify(await meine()) !== '["/be/lyss/"]') fehler.push(`/: «Meine Orte» zeigt ${JSON.stringify(await meine())} statt /be/lyss/`);
+    await p.evaluate(() => localStorage.setItem('gk-orte', '["zz/nirgends","be/lyss","qq"]'));
+    await p.reload();
+    if (JSON.stringify(await meine()) !== '["/be/lyss/"]') fehler.push('/: «Meine Orte» nach dem Neuladen falsch (oder zeigt Kennungen ohne Seite)');
+    if (!/Lyss/.test(await p.getAttribute('.meine-weg', 'aria-label') || '')) fehler.push('/: Der Knopf «Entfernen» nennt den Ort nicht');
+    await p.goto(basis + '/fr-ch/');
+    if (JSON.stringify(await meine()) !== '["/fr-ch/be/lyss/"]') fehler.push('/fr-ch/: «Mes lieux» führt nicht auf /fr-ch/be/lyss/');
+    await p.goto(basis + '/');
+    await p.click('.meine-weg');
+    if (await meine() !== null) fehler.push('/: «Meine Orte» bleibt nach «Entfernen» stehen');
+    await p.reload();
+    if (await meine() !== null) fehler.push('/: «Meine Orte» erscheint nach «Entfernen» und Neuladen wieder');
+    await p.goto(basis + '/be/lyss/');
+    if (await p.getAttribute('button[data-merken]', 'aria-pressed') !== 'false') fehler.push('/be/lyss/: Der Knopf zeigt nach «Entfernen» noch «Gemerkt»');
+    if (fremdM.length) fehler.push(`Gemerkte Orte: ruft fremde Adressen ab: ${fremdM[0]}`);
+    await mctx.close();
+  }
 
   // 5. Sprachen: Die deutsche Startseite führt bei einer Gemeinde ohne deutsche Seite auf die Fassung in der
   // anderen Sprache und nennt die Sprache. Jede Startseite einer anderen Sprache führt auf ihre eigenen Seiten,
