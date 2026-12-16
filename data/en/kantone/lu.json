@@ -1,7 +1,7 @@
 {
   "id": "lu",
   "uebersetzt_aus": "de",
-  "original": "1c3c37aa3ffc",
+  "original": "ae231e345bb1",
   "kurz": "LU",
   "wald": {
     "saison": true,
@@ -200,6 +200,18 @@
     "quellen": [
       "lu_gewerbe",
       "lu_nhb"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Lucerne, dogs must be on a leash from 1 April to 31 July in the forest and within 50 metres of the forest edge. Stray dogs and dogs that are chasing or hunting game, which cannot be caught, may be shot under certain conditions.",
+    "punkte": [
+      "Stray dogs that cannot be caught: Hunting leaseholders and hunting supervisors may shoot them if a written warning to the owner had no effect or if the owner is not known.",
+      "Dogs that are chasing or hunting game and cannot be caught: They may be shot if they pose an immediate danger to game or are found killing game.",
+      "Leash in the forest: The requirement does not apply to hunting dogs, livestock guardian dogs, and police and rescue service dogs when on duty and in training.",
+      "Wildlife quiet zones (Wildruhezonen): The municipalities can set them up if protecting wild animals from leisure activities and tourism requires it. They then designate the routes and paths that may be used."
+    ],
+    "quellen": [
+      "lu_kjsv"
     ]
   },
   "durchsicht": {

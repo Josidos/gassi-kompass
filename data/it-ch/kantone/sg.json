@@ -2,7 +2,7 @@
   "id": "sg",
   "kurz": "SG",
   "uebersetzt_aus": "de",
-  "original": "10fd06e96a9b",
+  "original": "fb23d126454c",
   "wald": {
     "saison": false,
     "text": "La Hundegesetz (legge sui cani), la Jagdgesetz (legge sulla caccia), la Jagdverordnung (ordinanza sulla caccia) e le Jagdvorschriften (prescrizioni sulla caccia) del Cantone non prevedono un obbligo di guinzaglio nel bosco in date fisse. Devi però tenere il cane al guinzaglio ovunque tu non possa controllarlo efficacemente in altro modo. I Comuni possono stabilire con un regolamento o con una decisione segnalata sul posto altri luoghi con obbligo di guinzaglio. Possono anche delimitare zone di tranquillità per la selvaggina. Chi non rispetta un obbligo o un divieto che vale in una zona di tranquillità rischia una multa fino a CHF 20 000. La Wildhut (guardiacaccia) e i membri delle società di caccia possono abbattere un cane che caccia la selvaggina se la mette direttamente in pericolo o se caccia di nuovo dopo un ammonimento scritto alla detentrice o al detentore.",
@@ -174,6 +174,19 @@
     ],
     "quellen": [
       "sg_gewerbe"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di San Gallo la Wildhut (guardiacaccia) e i membri delle società di caccia possono abbattere un cane che caccia la selvaggina se la mette direttamente in pericolo o se caccia di nuovo dopo un ammonimento scritto alla detentrice o al detentore. I Comuni politici possono stabilire zone di tranquillità per la selvaggina.",
+    "punkte": [
+      "Cani che cacciano la selvaggina: l'ammonimento scritto viene dai guardiacaccia o dalla società di caccia. Un membro di una società di caccia può sparare solo nel proprio territorio di caccia, salvo che l'Amt für Natur, Jagd und Fischerei (Ufficio per la natura, la caccia e la pesca) ordini l'abbattimento, e comunica subito ai guardiacaccia l'abbattimento di un cane.",
+      "Zone di tranquillità per la selvaggina: il Comune politico può stabilirle, nella procedura per le ordinanze di protezione. Chi non rispetta un obbligo o un divieto che vale in una zona di tranquillità per la selvaggina rischia una multa fino a CHF 20 000.",
+      "Guinzaglio: il Cantone non prevede un obbligo di guinzaglio nel bosco in date fisse. Devi però tenere il cane al guinzaglio ovunque tu non possa controllarlo efficacemente in altro modo."
+    ],
+    "quellen": [
+      "sg_jagdv",
+      "sg_jagdg",
+      "sg_hug"
     ]
   }
 }

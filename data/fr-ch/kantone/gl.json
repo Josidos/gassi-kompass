@@ -2,7 +2,7 @@
   "id": "gl",
   "kurz": "GL",
   "uebersetzt_aus": "de",
-  "original": "cf9767a5f73f",
+  "original": "79423bc38833",
   "wald": {
     "saison": false,
     "ganzjaehrig": true,
@@ -160,6 +160,21 @@
     "quellen": [
       "gl_egzgb",
       "gl_hundewesen"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton de Glaris, les chiens doivent être tenus en laisse en forêt et le long des lisières toute l'année, et partout dans les 33 zones de tranquillité pour la faune pendant la période de repos. L'autorité cantonale de la chasse peut faire abattre les chiens qui braconnent.",
+    "punkte": [
+      "Zones de tranquillité pour la faune : pendant la période de repos, vous ne pouvez y entrer que par les chemins et itinéraires marqués sur les plans de l'ordonnance. Les chiens doivent être tenus en laisse. Font exception les chiens d'avalanche et de sauvetage, les chiens de protection des troupeaux, les chiens de conduite, les chiens de police et les chiens de rouge pendant leur engagement de travail.",
+      "Périodes de repos : dans les zones 1 à 9 et 33 du 21 décembre au 31 mars, dans les zones 10 à 17 du 21 décembre au 30 avril, dans les zones 18 à 27 du 21 décembre au 30 juin, dans les zones 28 et 29 du 1er avril au 30 juin, dans les zones 30 à 32 du 1er septembre au 31 octobre.",
+      "Forêt : tous les chiens doivent être tenus en laisse ou attachés en forêt et le long des lisières. Font exception les chiens de chasse pendant la période de chasse, les chiens de conduite lors du déplacement du bétail et les chiens d'utilité reconnus, dans la mesure où la formation ou l'engagement le rendent indispensable.",
+      "Chiens qui braconnent : l'autorité cantonale de la chasse peut les faire abattre par les organes de surveillance de la chasse ou par des chasseurs titulaires d'un permis.",
+      "Districts francs fédéraux Kärpf, Schilt et Rauti-Tros : la laisse est en principe obligatoire partout, y compris hors de la forêt. Font exception les chiens d'utilité dans l'agriculture (état de la réglementation d'exécution : 2015)."
+    ],
+    "quellen": [
+      "gl_jagdv",
+      "gl_wrzv",
+      "gl_jagdbann"
     ]
   }
 }

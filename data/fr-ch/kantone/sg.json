@@ -2,7 +2,7 @@
   "id": "sg",
   "kurz": "SG",
   "uebersetzt_aus": "de",
-  "original": "10fd06e96a9b",
+  "original": "fb23d126454c",
   "wald": {
     "saison": false,
     "text": "Le Hundegesetz (loi sur les chiens), le Jagdgesetz (loi sur la chasse), la Jagdverordnung (ordonnance sur la chasse) et les Jagdvorschriften (prescriptions de chasse) du canton ne prévoient pas de laisse obligatoire en forêt à dates fixes. Vous devez toutefois tenir votre chien en laisse partout où vous ne pouvez pas le maîtriser efficacement d'une autre manière. Les communes peuvent désigner, par un règlement ou par une décision signalée sur place, d'autres lieux où la laisse est obligatoire. Elles peuvent aussi délimiter des zones de tranquillité pour la faune. Qui ne respecte pas une obligation ou une interdiction applicable dans une zone de tranquillité risque une amende jusqu'à CHF 20 000. La Wildhut (garde-faune) et les membres des sociétés de chasse peuvent abattre un chien qui braconne s'il met directement le gibier en danger ou s'il braconne à nouveau après un avertissement écrit adressé à sa détentrice ou à son détenteur.",
@@ -174,6 +174,19 @@
     ],
     "quellen": [
       "sg_gewerbe"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton de Saint-Gall, la Wildhut (garde-faune) et les membres des sociétés de chasse peuvent abattre un chien qui braconne s'il met directement le gibier en danger ou s'il braconne à nouveau après un avertissement écrit adressé à sa détentrice ou à son détenteur. Les communes politiques peuvent désigner des zones de tranquillité pour la faune.",
+    "punkte": [
+      "Chiens qui braconnent : l'avertissement écrit vient des gardes-faune ou de la société de chasse. Un membre d'une société de chasse ne peut tirer que dans son propre secteur de chasse, sauf si l'Amt für Natur, Jagd und Fischerei (Office de la nature, de la chasse et de la pêche) ordonne l'abattage, et il annonce immédiatement aux gardes-faune l'abattage d'un chien.",
+      "Zones de tranquillité pour la faune : la commune politique peut les désigner, dans la procédure applicable aux ordonnances de protection. Qui ne respecte pas une obligation ou une interdiction applicable dans une zone de tranquillité pour la faune risque une amende jusqu'à CHF 20 000.",
+      "Laisse : le canton ne prévoit pas de laisse obligatoire en forêt à dates fixes. Vous devez toutefois tenir votre chien en laisse partout où vous ne pouvez pas le maîtriser efficacement d'une autre manière."
+    ],
+    "quellen": [
+      "sg_jagdv",
+      "sg_jagdg",
+      "sg_hug"
     ]
   }
 }

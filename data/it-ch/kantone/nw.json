@@ -2,7 +2,7 @@
   "id": "nw",
   "kurz": "NW",
   "uebersetzt_aus": "de",
-  "original": "7384e6285e34",
+  "original": "90deef9d8b90",
   "wald": {
     "saison": false,
     "text": "Hundegesetz (legge sui cani), Jagdverordnung (ordinanza sulla caccia) e Waldgesetz (legge sulle foreste) del Cantone non prevedono un obbligo di guinzaglio nel bosco in date fisse. Non puoi però lasciar correre libero il tuo cane senza sorveglianza da nessuna parte. Nelle 14 zone di tranquillità per la selvaggina del Cantone vige l'obbligo di guinzaglio in inverno e in primavera, a seconda della zona fino al 30 aprile, al 15 maggio o al 15 giugno. In questo periodo puoi entrare nelle zone solo lungo i sentieri segnati in rosso nei piani dell'ordinanza. Sul posto ci sono pannelli informativi. La multa disciplinare per chi viola l'obbligo di guinzaglio è lì di CHF 150. I cani che si aggirano senza sorveglianza nelle zone di rifugio della selvaggina e ne seguono le tracce, oppure inseguono, braccano o sbranano la selvaggina, sono considerati cani che cacciano di frodo e possono essere abbattuti dai guardiacaccia. Per quanto possibile, la prima volta ricevi un ammonimento.",
@@ -160,6 +160,18 @@
       "ur_vdu_tierschutz",
       "nw_hug",
       "nw_huv"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Nidvaldo i cani sono considerati cani che cacciano la selvaggina quando si aggirano senza sorveglianza nelle zone di rifugio della selvaggina e ne seguono le tracce, oppure inseguono, braccano o sbranano la selvaggina. La Wildhut (guardiacaccia) può abbatterli. Nelle 14 zone di tranquillità per la selvaggina vigono, durante il periodo di tranquillità, l'obbligo di guinzaglio e l'obbligo di restare sui sentieri.",
+    "punkte": [
+      "Cani che cacciano la selvaggina: per quanto possibile, la detentrice o il detentore viene ammonito se il fatto è osservato per la prima volta.",
+      "Zone di tranquillità per la selvaggina: durante il periodo di tranquillità puoi entrarvi solo lungo i sentieri segnati in rosso nei piani dell'ordinanza, e i cani devono stare al guinzaglio.",
+      "Periodi di tranquillità: nelle zone di tranquillità per la selvaggina n. 1 a 3 dal 15 dicembre al 15 giugno, nelle zone n. 4 a 13 dal 15 dicembre al 30 aprile, nella zona n. 14 dal 1° novembre al 15 maggio."
+    ],
+    "quellen": [
+      "nw_jsv",
+      "nw_wrg"
     ]
   }
 }

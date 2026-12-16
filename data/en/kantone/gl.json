@@ -1,7 +1,7 @@
 {
   "id": "gl",
   "uebersetzt_aus": "de",
-  "original": "cf9767a5f73f",
+  "original": "79423bc38833",
   "kurz": "GL",
   "wald": {
     "saison": false,
@@ -160,6 +160,21 @@
     "quellen": [
       "gl_egzgb",
       "gl_hundewesen"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Glarus, dogs must be on a leash in the forest and along the forest edges all year round, and everywhere in the 33 wildlife quiet zones (Wildruhezonen) during the quiet period. The cantonal hunting authority can have dogs that are chasing or hunting game shot.",
+    "punkte": [
+      "Wildlife quiet zones: During the quiet period you may enter them only on the paths and routes marked on the plans of the ordinance. Dogs must be on a leash. Exempt are avalanche and rescue dogs, livestock guardian dogs, driving dogs, police dogs and blood-tracking dogs while at work.",
+      "Quiet periods: in zones 1 to 9 and 33 from 21 December to 31 March, in zones 10 to 17 from 21 December to 30 April, in zones 18 to 27 from 21 December to 30 June, in zones 28 and 29 from 1 April to 30 June, in zones 30 to 32 from 1 September to 31 October.",
+      "Forest: All dogs must be kept on a leash or tied up in the forest and along the forest edges. Exempt are hunting dogs during the hunting season, driving dogs during livestock driving and recognised working dogs, insofar as training or use makes it indispensable.",
+      "Dogs that are chasing or hunting game: The cantonal hunting authority can have them shot by the hunting supervisors or by licensed hunters.",
+      "Federal no-hunting areas (Jagdbanngebiete) Kärpf, Schilt and Rauti-Tros: The leash requirement applies in principle everywhere, even outside the forest. Working dogs in agriculture are exempt (implementation rules as of 2015)."
+    ],
+    "quellen": [
+      "gl_jagdv",
+      "gl_wrzv",
+      "gl_jagdbann"
     ]
   }
 }

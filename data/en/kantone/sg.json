@@ -1,7 +1,7 @@
 {
   "id": "sg",
   "uebersetzt_aus": "de",
-  "original": "10fd06e96a9b",
+  "original": "fb23d126454c",
   "kurz": "SG",
   "wald": {
     "saison": false,
@@ -174,6 +174,19 @@
     ],
     "quellen": [
       "sg_gewerbe"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of St Gallen, the game wardens and members of hunting parties may shoot a dog that is chasing or hunting game if it directly endangers game or hunts game again after the owner has been warned in writing. The political municipalities can set up wildlife quiet zones (Wildruhezonen).",
+    "punkte": [
+      "Dogs that are chasing or hunting game: The written warning comes from the game wardens or from the hunting party. A member of a hunting party may shoot only in their own hunting ground, unless the Amt für Natur, Jagd und Fischerei (Office for Nature, Hunting and Fisheries) orders the shooting, and must report the shooting of a dog to the game wardens immediately.",
+      "Wildlife quiet zones: The political municipality can set them up, in the procedure for protection ordinances. Anyone who ignores a requirement or ban that applies in a wildlife quiet zone risks a fine of up to CHF 20'000.",
+      "Leash: The canton has no leash requirement in the forest on fixed dates. However, you must put your dog on a leash everywhere if you cannot control it effectively in any other way."
+    ],
+    "quellen": [
+      "sg_jagdv",
+      "sg_jagdg",
+      "sg_hug"
     ]
   }
 }

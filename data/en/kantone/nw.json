@@ -1,7 +1,7 @@
 {
   "id": "nw",
   "uebersetzt_aus": "de",
-  "original": "7384e6285e34",
+  "original": "90deef9d8b90",
   "kurz": "NW",
   "wald": {
     "saison": false,
@@ -160,6 +160,18 @@
       "ur_vdu_tierschutz",
       "nw_hug",
       "nw_huv"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Nidwalden, dogs count as dogs that are chasing or hunting game if they roam unsupervised in game refuges and pick up game tracks, or follow, chase or kill game. The game wardens may kill them. In the 14 wildlife quiet zones (Wildruhegebiete), a leash requirement and a requirement to stay on the paths apply during the quiet period.",
+    "punkte": [
+      "Dogs that are chasing or hunting game: If possible, the owner is warned when the behaviour is observed for the first time.",
+      "Wildlife quiet zones: During the quiet period you may enter them only on the paths marked in red on the plans of the ordinance, and dogs must be on a leash.",
+      "Quiet periods: in wildlife quiet zones no. 1 to 3 from 15 December to 15 June, in zones no. 4 to 13 from 15 December to 30 April, in zone no. 14 from 1 November to 15 May."
+    ],
+    "quellen": [
+      "nw_jsv",
+      "nw_wrg"
     ]
   }
 }
