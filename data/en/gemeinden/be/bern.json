@@ -1,0 +1,38 @@
+{
+  "id": "bern",
+  "kanton": "be",
+  "bfs": 351,
+  "uebersetzt_aus": "de",
+  "original": "6bd12be282f9",
+  "name": "City of Bern",
+  "ort": "Bern",
+  "in_ort": "in the city of Bern",
+  "einleitung": "In addition to the cantonal rules, the city sets its own places with a leash (lead) requirement.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "places on the city map",
+      "text": "The city map under the topic «Leinenpflicht für Hunde» (leash requirement for dogs) shows where a leash requirement applies in the city in addition.",
+      "quellen": [
+        "be_plan"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Tierpark and Kinderzoo",
+      "text": "Dogs are not allowed in the part of the Tierpark (animal park) that requires an admission ticket, or in the Kinderzoo (children's zoo).",
+      "quellen": [
+        "be_zoo"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150 per dog and year",
+      "text": "The dog tax of the city of Bern is CHF 150 per dog and year and applies to dogs from 6 months of age. Anyone who lives in the city of Bern on 1 August is liable for the tax. The invoice arrives automatically in August for all registered dog owners. Assistance dogs and companion dogs of people with a disability, as well as therapy and rescue dogs, are exempt if you can show proof.",
+      "quellen": [
+        "be_taxe",
+        "be_stadt_hunde"
+      ]
+    }
+  ]
+}

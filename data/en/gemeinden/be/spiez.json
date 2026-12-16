@@ -1,0 +1,55 @@
+{
+  "id": "spiez",
+  "kanton": "be",
+  "bfs": 768,
+  "uebersetzt_aus": "de",
+  "original": "f7f407dc74e5",
+  "name": "Spiez",
+  "ort": "Spiez",
+  "in_ort": "in Spiez",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "The municipality levies a dog tax for dogs that are older than six months. It is CHF 100 per year, also for farm dogs. Anyone who lives in Spiez on 1 August is liable for the tax. The invoice arrives at the end of July each year. You pay no tax for dogs that cantonal law exempts, and for recognised service, rescue, therapy and guide dogs for the blind. Status of the Gebührenverordnung (fee ordinance): 14 December 2018.",
+      "quellen": [
+        "be_spiez_gebuehren",
+        "be_spiez_gpr",
+        "be_spiez_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Abteilung Sicherheit",
+      "text": "You register your dog at the Abteilung Sicherheit (security department) of the municipal administration, at the counter or with the online form. You report a new address or a new owner within 10 days to the AMICUS database and also to the Abteilung Sicherheit. You must also report the death of a dog. The dog tag remains valid; it no longer bears a year.",
+      "quellen": [
+        "be_spiez_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "cemeteries and signposted places",
+      "text": "In all cemeteries you keep your dog on a leash (lead). This also applies in the places named by higher-ranking law. If a leash requirement or a ban on dogs is signposted at a place, you put your dog on a leash there or keep it away. In public space you have your dog effectively under control at all times. Status of the Gemeindepolizeireglement (municipal police regulations): partial revision of 28 April 2014.",
+      "quellen": [
+        "be_spiez_gpr",
+        "be_spiez_friedhof"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "always clear it away",
+      "text": "Anyone who walks a dog clears away its mess in every case (Gemeindepolizeireglement, Art. 35).",
+      "quellen": [
+        "be_spiez_gpr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "Breaches of the Gemeindepolizeireglement are punished with a fine of up to CHF 5000, provided that federal or cantonal criminal law does not apply. This also applies if you evade the dog tax or attempt to.",
+      "quellen": [
+        "be_spiez_gpr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "aarau",
+  "kanton": "ag",
+  "bfs": 4001,
+  "uebersetzt_aus": "de",
+  "original": "d5510b41e5c3",
+  "name": "City of Aarau",
+  "ort": "Aarau",
+  "in_ort": "in the city of Aarau",
+  "einleitung": "Aarau regulates dog keeping in the Polizeiverordnung (police ordinance), which the city shares with six neighbouring municipalities. In built-up areas, dogs must be kept on a leash (lead) on streets and squares.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "in built-up areas on streets and squares",
+      "text": "In built-up areas you keep your dog on a leash on streets and squares. You may not let it run unsupervised anywhere (Polizeiverordnung, § 22 para. 4). In the zone Naturschutz im Kulturland (nature conservation in farmland), letting dogs run free is banned, and you may not leave the laid-out paths (Bau- und Nutzungsordnung (building and zoning regulations), § 22 para. 5).",
+      "quellen": [
+        "ag_aarau_polvo",
+        "ag_aarau_bno"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Aarau swimming pool",
+      "text": "You may not bring any animals into the Aarau swimming pool (Badeverordnung (swimming pool ordinance), § 12).",
+      "quellen": [
+        "ag_aarau_badev"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days at the Stadtbüro",
+      "text": "Within 10 days of getting the dog, you register as a dog owner at the Stadtbüro Aarau (city office, Rathausgasse 1). You can also do this online or by e-mail. You need the Hundeausweis (dog ID) and the date you got the dog. If you keep a dog for the first time, the Stadtbüro registers you with the AMICUS dog database. You report the transfer, takeover, export abroad and death of the dog to the Stadtbüro and to AMICUS.",
+      "quellen": [
+        "ag_aarau_merkblatt",
+        "ag_aarau_anmeldung"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "The dog tax is CHF 120 per dog and year, as in the whole canton. The city invoices it after registration, and in the following years in May each time. According to the cantonal Hundeverordnung (dog ordinance), the reference date is 30 April.",
+      "quellen": [
+        "ag_aarau_merkblatt",
+        "ag_huv"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up, fixed penalty CHF 40",
+      "text": "You make sure that your dog does not soil public land or other people's private land. You pick up the dog mess and dispose of it. The list of fixed penalties in the Polizeiverordnung states CHF 40 for this. The cantonal fixed penalty for dog mess left lying is CHF 100.",
+      "quellen": [
+        "ag_aarau_polvo",
+        "ag_obvv"
+      ]
+    },
+    {
+      "titel": "Noise",
+      "wert": "persistent barking",
+      "text": "Dogs that bark persistently must be kept indoors. You may not keep animals in a way that anyone is excessively disturbed or that people, animals and property are endangered (Polizeiverordnung, § 22).",
+      "quellen": [
+        "ag_aarau_polvo"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 100, fines of up to CHF 2000",
+      "text": "For breaches of the rules on keeping animals, the list of fixed penalties in the Polizeiverordnung states CHF 100. The Stadtrat (city council) or Gemeinderat (municipal council) can impose fines of up to CHF 2000. In particularly minor cases, it can stop at a warning. If you do not comply with the rules despite repeated warnings or punishment, the Stadtrat can order the removal of the animal.",
+      "quellen": [
+        "ag_aarau_polvo"
+      ]
+    }
+  ]
+}

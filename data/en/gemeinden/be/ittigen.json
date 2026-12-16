@@ -1,0 +1,49 @@
+{
+  "id": "ittigen",
+  "kanton": "be",
+  "bfs": 362,
+  "uebersetzt_aus": "de",
+  "original": "1be580b6b467",
+  "name": "Ittigen",
+  "ort": "Ittigen",
+  "in_ort": "in Ittigen",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "The dog tax is CHF 100 per dog and year. You are liable for the tax if you have your residence in Ittigen on 1 August and your dog is older than six months on that day. The invoice arrives in August and must be paid within 30 days of the invoice date. If you keep a dog and have not received an invoice, you contact the Steuerverwaltung (tax office). Police, military, security, avalanche, disaster, mountain and area search dogs are exempt from the tax on application. For this you submit a certificate or a confirmation, for example from the employer. The basis is the Reglement und Verordnung über die Hundetaxe (dog tax regulations and ordinance) of 2013.",
+      "quellen": [
+        "be_ittigen_hundetaxe",
+        "be_ittigen_merkblatt",
+        "be_ittigen_reglement",
+        "be_ittigen_verordnung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Steuerverwaltung, within one month",
+      "text": "You register your dog with the municipality within one month and also deregister it again (Reglement über die Hundetaxe of 2013, Art. 3). The Steuerverwaltung in the Dienstleistungszentrum (service centre), Rain 7, is responsible. You can register in person at the counter or online. You report changes such as a change of owner, a new address or the death of the dog to AMICUS and also to the Steuerverwaltung.",
+      "quellen": [
+        "be_ittigen_reglement",
+        "be_ittigen_anmeldung",
+        "be_ittigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 200 for an unregistered dog",
+      "text": "If a check shows that you have not registered your dog, you must expect a fine of CHF 200 on top of the tax owed, according to the municipality's leaflet.",
+      "quellen": [
+        "be_ittigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "into the Robi-Dog containers",
+      "text": "According to the municipality's leaflet, dog mess does not belong in general waste or on the street. Use the Robi-Dog containers provided for this. You can get Robi-Dog containers free of charge from the Steuerverwaltung in the Dienstleistungszentrum or from the Werkhof (works depot).",
+      "quellen": [
+        "be_ittigen_merkblatt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "wohlen",
+  "kanton": "ag",
+  "bfs": 4082,
+  "uebersetzt_aus": "de",
+  "original": "9e3fc6b3565b",
+  "name": "Wohlen",
+  "ort": "Wohlen",
+  "in_ort": "in Wohlen",
+  "hinweis_heute": "The Polizeireglement (police regulations) of Wohlen requires a leash (lead) in the forest without a time limit, and also on busy streets and squares and on the paths along the Bünz.",
+  "einleitung": "Wohlen regulates dog keeping in the municipality's Polizeireglement, valid since 1 January 2016. For the leash requirement along the Bünz, the Gemeinderat (municipal council) has issued its own ruling (Verfügung). The Regionalpolizei Wohlen (regional police) runs the dog registration office.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "busy streets and squares, forest, paths along the Bünz",
+      "text": "You may not let your dog run unsupervised. On busy streets and squares and in the forest you keep it on a leash. The exceptions under hunting legislation remain reserved (Polizeireglement, § 25 para. 3). On the paths on both sides along the Bünz, a leash requirement applies. The Gemeinderäte of Wohlen and Waltenschwil ordered it on 29 April 2024, and after an appeal was dismissed it is legally binding (notice from the municipality of 18 June 2025). In special cases, the Gemeinderat can order a muzzle or a leash for a dog.",
+      "quellen": [
+        "ag_wohlen_polr",
+        "ag_wohlen_buenz_mm"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Regionalpolizei, from 3 months",
+      "text": "You register your dog with the Regionalpolizei Wohlen as soon as it is 3 months old. If a dog runs away, you report it to the Regionalpolizei immediately by telephone.",
+      "quellen": [
+        "ag_wohlen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year, due in May",
+      "text": "The dog tax is CHF 120 per year. It falls due every year in May.",
+      "quellen": [
+        "ag_wohlen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up, fixed penalty CHF 100",
+      "text": "On public land you pick up your dog's mess and dispose of it appropriately (Polizeireglement, § 26). The list of fixed penalties in the Polizeireglement states CHF 100 for this.",
+      "quellen": [
+        "ag_wohlen_polr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 100",
+      "text": "The list of fixed penalties in the Polizeireglement states CHF 100 for breaching the leash and control requirement under the cantonal Hundegesetz (Dog Act) and CHF 100 for dog mess left lying. Inadequate keeping of animals, nuisances, dog bites and unleashed dogs in the forest are reported to the Gemeinderat or to the public prosecutor's office.",
+      "quellen": [
+        "ag_wohlen_polr"
+      ]
+    }
+  ]
+}

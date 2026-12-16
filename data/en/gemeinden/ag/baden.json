@@ -1,0 +1,45 @@
+{
+  "id": "baden",
+  "kanton": "ag",
+  "bfs": 4021,
+  "uebersetzt_aus": "de",
+  "original": "8c3d28566a55",
+  "name": "City of Baden",
+  "ort": "Baden",
+  "in_ort": "in the city of Baden",
+  "einleitung": "Baden regulates dog keeping in the Polizeireglement (police regulations), which the city shares with eight neighbouring municipalities. Dogs are banned from cemeteries.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "schools, sports grounds, play areas, busy roads",
+      "text": "You must keep your dog on a leash (lead): in the area of schools and sports grounds, on busy roads, on public play areas and green spaces and in establishments serving food and drink.",
+      "quellen": [
+        "ag_baden_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemeteries",
+      "text": "You may not take your dog into cemeteries. Guide dogs for the blind and specially trained care dogs are excepted. Anyone who ignores the dog ban pays a fixed penalty of CHF 50.",
+      "quellen": [
+        "ag_baden_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up, fine CHF 100",
+      "text": "You must pick up your dog's mess and dispose of it in the bins provided for this. Anyone who does not do so pays a fixed penalty of CHF 100.",
+      "quellen": [
+        "ag_baden_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50 to CHF 100",
+      "text": "The catalogue of fixed penalties in the Polizeireglement states CHF 100 for letting a dog run unsupervised and CHF 100 for improper keeping of animals. Ignoring the dog ban costs CHF 50.",
+      "quellen": [
+        "ag_baden_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "interlaken",
+  "kanton": "be",
+  "bfs": 581,
+  "uebersetzt_aus": "de",
+  "original": "b13346c64595",
+  "name": "Interlaken",
+  "ort": "Interlaken",
+  "in_ort": "in Interlaken",
+  "einleitung": "Interlaken regulates dogs in the Gemeindepolizeireglement (municipal police regulations) (current version since 1 April 2025) and in the Hundetaxereglement (dog tax regulations) of 2013. The Gemeinderat (municipal council) sets the amount of the dog tax in the Gebührenverordnung (fee ordinance). Registration and tax are handled by the Gemeindeverwaltung (municipal administration).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "The dog tax is CHF 100 per dog and year, the same for all dogs. Anyone who lives in Interlaken with a dog on 1 August is liable for the tax, for every dog that is older than six months on that day. The municipality issues the invoice in summer each year. Anyone who evades dog tax pays it retrospectively and receives a fine (Hundetaxereglement, Art. 2 to 5, Gebührenverordnung, Art. 3b).",
+      "quellen": [
+        "be_interlaken_gebuehren",
+        "be_interlaken_hundetaxe",
+        "be_interlaken_registrierung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with a form at the Gemeindeverwaltung",
+      "text": "You register a new dog with the form «Hunderegistrierung» (dog registration) at the Gemeindeverwaltung, General-Guisan-Strasse 43, 3800 Interlaken. The form asks for the litter date, breed and sex and requires a copy of the vaccination certificate or the microchip number. With the same form, you deregister the dog if it dies, changes owner or you move away. You also tell the AMICUS database about changes.",
+      "quellen": [
+        "be_interlaken_registrierung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "where signposted",
+      "text": "On public land you may let your dog run free at your own discretion, unless the cantonal Hundegesetz (Dog Act) requires otherwise. Where a leash (lead) requirement or a ban on dogs is signposted, you put your dog on a leash or keep it away (Gemeindepolizeireglement, Art. 37).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "kindergartens and primary schools: no running free",
+      "text": "On the grounds of the kindergartens and primary schools of Interlaken, it is banned to let dogs run (Gemeindepolizeireglement, Art. 9a).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "clear it away",
+      "text": "You clear away your dog's mess, except in dog toilets. Anyone who keeps animals is considered responsible if their droppings soil public land, and must clean up immediately (Gemeindepolizeireglement, Art. 9 and 37).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "Anyone who breaches the Gemeindepolizeireglement or rulings issued on the basis of it is punished with a fine of up to CHF 5000, provided that federal or cantonal law does not apply. In minor cases, it can stop at a warning (Art. 44).",
+      "quellen": [
+        "be_interlaken_polizei"
+      ]
+    }
+  ]
+}

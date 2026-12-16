@@ -1,0 +1,47 @@
+{
+  "id": "burgdorf",
+  "kanton": "be",
+  "bfs": 404,
+  "uebersetzt_aus": "de",
+  "original": "505984a99be9",
+  "name": "Burgdorf",
+  "ort": "Burgdorf",
+  "in_ort": "in Burgdorf",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "The dog tax is CHF 100 per dog and year (Gebührenverordnung (fee ordinance), annex item 8.14.2). Anyone who lives in Burgdorf on 1 August and keeps a dog that is older than six months is liable for the tax. The city sends the invoice every year in August. The Hundereglement (dog regulations) gives the Gemeinderat (municipal council) a range of CHF 50 to CHF 250.",
+      "quellen": [
+        "be_burgdorf_gebv",
+        "be_burgdorf_hundr",
+        "be_burgdorf_anmeldung"
+      ]
+    },
+    {
+      "titel": "Exemption",
+      "wert": "recognised service, rescue and therapy dogs",
+      "text": "There is no dog tax for dogs that cantonal law exempts, and for recognised service, rescue and therapy dogs (Hundereglement, Art. 3). You must prove the special training every year, and the dog must be in service. For the 2025 tax, the city also named assistance dogs and companion dogs of people with a disability and required the proof by 31 July at the Einwohnerdienste (residents' services), tax section.",
+      "quellen": [
+        "be_burgdorf_hundr",
+        "be_burgdorf_taxe_2025"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerdirektion",
+      "text": "You register and deregister every dog at the Einwohnerdirektion (residents' directorate) of the city. You find the form at the online counter. You also report a new dog, a change of owner and death to the municipality. For a first dog, you request a person ID for AMICUS through the municipality, and the vet registers the dog.",
+      "quellen": [
+        "be_burgdorf_anmeldung"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemetery",
+      "text": "Dogs may not be taken into the cemetery. Guide dogs for the blind are excepted (Verordnung über das Bestattungswesen (burial ordinance), Art. 1 para. 6).",
+      "quellen": [
+        "be_burgdorf_bestv"
+      ]
+    }
+  ]
+}

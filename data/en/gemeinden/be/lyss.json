@@ -1,0 +1,53 @@
+{
+  "id": "lyss",
+  "kanton": "be",
+  "bfs": 306,
+  "uebersetzt_aus": "de",
+  "original": "670fe373fdff",
+  "name": "Lyss",
+  "ort": "Lyss",
+  "in_ort": "in Lyss",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "The dog tax is CHF 120 per dog. It applies to every dog that is six months old on the reference date. The municipality invoices it every year in August.",
+      "quellen": [
+        "be_lyss_hundetaxe",
+        "be_lyss_anmeldung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Abteilung Finanzen + Informatik",
+      "text": "You register or deregister your dog at the Abteilung Finanzen + Informatik (finance and IT department) of the municipality. You can do this by e-mail, by telephone or in person at the counter.",
+      "quellen": [
+        "be_lyss_anmeldung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "never let it run free unsupervised",
+      "text": "On public land you may not let your dog run free unsupervised. You have it effectively under control at all times. The cantonal Hundegesetz (Dog Act) names the places and squares with a leash (lead) requirement. The local police authority can use a general ruling (Allgemeinverfügung) to designate further places, squares and streets where you keep your dog on a leash.",
+      "quellen": [
+        "be_lyss_opr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "always clear it away",
+      "text": "You clear away your dog's mess in every case, on public as well as on private land (Ortspolizeireglement (local police regulations), Art. 41). You also make sure that your dog does not soil or damage parts of buildings, footpaths, parks and sports grounds, playgrounds, other people's gardens, agricultural crops and forests.",
+      "quellen": [
+        "be_lyss_opr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "Breaches of the Ortspolizeireglement are punished with a fine of up to CHF 5000, provided that federal or cantonal criminal law does not apply. In minor cases, it can stop at a warning or community service.",
+      "quellen": [
+        "be_lyss_opr"
+      ]
+    }
+  ]
+}

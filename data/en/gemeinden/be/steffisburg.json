@@ -1,0 +1,54 @@
+{
+  "id": "steffisburg",
+  "kanton": "be",
+  "bfs": 939,
+  "uebersetzt_aus": "de",
+  "original": "0af230f31be4",
+  "name": "Steffisburg",
+  "ort": "Steffisburg",
+  "in_ort": "in Steffisburg",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per year",
+      "text": "The dog tax is CHF 100 per year. It applies to dogs that are older than six months. Anyone who lives in Steffisburg on 1 August is liable for the tax. The municipality levies the tax in August for the current year. For dogs exempt from the tax, for example recognised service, rescue and therapy dogs, it charges a monitoring fee of CHF 20 per year.",
+      "quellen": [
+        "be_steffisburg_hundetaxe",
+        "be_steffisburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "from 6 months at the Abteilung Sicherheit",
+      "text": "You register a new dog from the age of 6 months at the Abteilung Sicherheit (security department). You report changes of name and address, a change of owner and the death of the dog to the Abteilung Sicherheit and to the AMICUS dog database.",
+      "quellen": [
+        "be_steffisburg_anmeldung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "cemeteries and signposted places",
+      "text": "In the cemeteries you keep your dog on a leash (lead). This is in the Polizeireglement (police regulations) and in the Friedhof- und Bestattungsreglement (cemetery and burial regulations) of 2015. Where a ban on dogs or a leash requirement is signposted, you keep your dog away or put it on a leash. In public space, you must have it effectively under control at all times.",
+      "quellen": [
+        "be_steffisburg_polizeireglement",
+        "be_steffisburg_friedhof"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "always clear it away",
+      "text": "Anyone who walks a dog clears away its mess in every case.",
+      "quellen": [
+        "be_steffisburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "Breaches of the Polizeireglement can be punished with a fine of up to CHF 5000. In minor cases, there can be a warning.",
+      "quellen": [
+        "be_steffisburg_polizeireglement"
+      ]
+    }
+  ]
+}

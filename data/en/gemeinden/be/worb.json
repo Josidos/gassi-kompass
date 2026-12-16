@@ -1,0 +1,37 @@
+{
+  "id": "worb",
+  "kanton": "be",
+  "bfs": 627,
+  "uebersetzt_aus": "de",
+  "original": "0d1febce2e9f",
+  "name": "Worb",
+  "ort": "Worb",
+  "in_ort": "in Worb",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 per dog",
+      "text": "For 2026, the Gemeinderat (municipal council) has set the dog tax at CHF 80 per dog. Every dog kept in Worb that is older than six months on the reference date of 1 August is liable for the tax. Military, medical, avalanche, assistance, companion and therapy dogs are exempt. The basis is the Verordnung über die Hundetaxe (dog tax ordinance) and the Gebührenverordnung (fee ordinance) of the municipality.",
+      "quellen": [
+        "be_worb_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Abteilung öffentliche Sicherheit",
+      "text": "You register a new dog at the Abteilung öffentliche Sicherheit (public safety department) of the municipality, by telephone, in person at the counter or through the online counter. If you no longer keep a dog, for example after its death or transfer, the municipality asks you to report this immediately.",
+      "quellen": [
+        "be_worb_anmeldung",
+        "be_worb_worberpost_2025"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemetery",
+      "text": "You may not take a dog into the cemetery. Guide dogs for the blind and assistance dogs are excepted. This is in the Bestattungs- und Friedhofreglement (burial and cemetery regulations), which has applied since 1 January 2025 (Art. 20). Anyone who breaches the regulations can be punished with a fine of up to CHF 1000 (Art. 49).",
+      "quellen": [
+        "be_worb_friedhof"
+      ]
+    }
+  ]
+}

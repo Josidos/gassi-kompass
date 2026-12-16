@@ -1,0 +1,54 @@
+{
+  "id": "rheinfelden",
+  "kanton": "ag",
+  "bfs": 4258,
+  "uebersetzt_aus": "de",
+  "original": "e437ecabaafc",
+  "name": "Rheinfelden",
+  "ort": "Rheinfelden",
+  "in_ort": "in Rheinfelden",
+  "hinweis_heute": "In Rheinfelden, according to the Polizeireglement (police regulations), your dog must be kept on a leash (lead) in the forest, not only from 1 April to 31 July.",
+  "einleitung": "Rheinfelden regulates dog keeping in the joint Polizeireglement of the municipalities of the Regionalpolizei Unteres Fricktal (regional police). The Stadtbüro (city office) is responsible for registration.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "streets, paths, grounds, forest",
+      "text": "Your dog must be on a leash on busy streets, on cycle paths, footpaths and squares, in the cemetery, in public playgrounds, sports grounds, school grounds and parks and in the forest. Hunting law remains reserved. You may not let your dog run unsupervised.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up",
+      "text": "Except in specially designated places, your dog may not soil public land or other people's private land. You pick up the dog mess and dispose of it appropriately.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days at the Stadtbüro",
+      "text": "You register your dog within 10 days of taking it over at the Stadtbüro in the Rathaus (town hall) at Marktgasse 16. You must bring a copy of the pet passport. You report the transfer, takeover, export and death of the dog within 10 days to the Stadtbüro and in the AMICUS dog database, and moves and new personal details to the Stadtbüro. If you get your first dog, you have yourself registered in AMICUS before or shortly after getting it, at the Stadtbüro or online through the SmartServicePortal of the canton of Aargau. For a dog with increased potential for danger, you send the city a copy of the permit to keep it (Halteberechtigung) from the cantonal veterinary office.",
+      "quellen": [
+        "ag_rheinfelden_hund"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "invoice in May",
+      "text": "The Finanzverwaltung (finance department) sends the invoice for the dog tax every year in May.",
+      "quellen": [
+        "ag_rheinfelden_hund"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 500, deposit from CHF 50",
+      "text": "Breaches of the Polizeireglement are punished by the Gemeinderat (municipal council) with fines of up to CHF 500. If you accept a breach, you can pay a fine deposit against a receipt: CHF 50 if you let your dog run unsupervised or do not keep it on a leash where this is required, in the forest during the breeding and nesting season. CHF 100 is the cost of causing a nuisance through improper keeping of animals. The fine can still be set by a penalty order (Strafbefehl).",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    }
+  ]
+}

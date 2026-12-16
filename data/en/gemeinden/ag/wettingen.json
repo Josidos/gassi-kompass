@@ -1,0 +1,45 @@
+{
+  "id": "wettingen",
+  "kanton": "ag",
+  "bfs": 4045,
+  "uebersetzt_aus": "de",
+  "original": "96623c102ff7",
+  "name": "Wettingen",
+  "ort": "Wettingen",
+  "in_ort": "in Wettingen",
+  "einleitung": "Wettingen regulates dog keeping in the Polizeireglement (police regulations) of the Regionalpolizei Wettingen-Limmattal (regional police). It names the places with a leash (lead) requirement and the fixed penalties.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "centre, Klosterareal, schools, cemetery",
+      "text": "In Wettingen you keep your dog on a leash: in the Klosterareal (monastery grounds), on the Bächliweg and in the Gottesgraben and in the centre. The centre is the area between Zentralstrasse and Schartenstrasse, bounded by the municipal boundary with Baden, the Märzengasse, the Bifangstrasse and the Halbartenstrasse. In addition, the leash requirement applies, as in all municipalities of the Regionalpolizei Wettingen-Limmattal, in school and sports grounds including kindergartens, on public play areas and green spaces, in establishments serving food and drink and on cemetery grounds.",
+      "quellen": [
+        "ag_wettingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Food shops",
+      "text": "You may not take your dog into food shops. Guide dogs for the blind are excepted. Anyone who does so anyway pays a fixed penalty of CHF 100.",
+      "quellen": [
+        "ag_wettingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it",
+      "text": "You must pick up your dog's mess and dispose of it appropriately. Anyone who does not do so pays CHF 100 according to the list of fines in the Polizeireglement.",
+      "quellen": [
+        "ag_wettingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100",
+      "text": "The list of fines in the Polizeireglement states CHF 100 each for: letting a dog run unsupervised, breaching the leash requirement, breaching the duty to report to the municipality and not paying the dog tax.",
+      "quellen": [
+        "ag_wettingen_polizeireglement"
+      ]
+    }
+  ]
+}

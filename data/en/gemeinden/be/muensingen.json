@@ -1,0 +1,38 @@
+{
+  "id": "muensingen",
+  "kanton": "be",
+  "bfs": 616,
+  "uebersetzt_aus": "de",
+  "original": "5c5cf6bdaf21",
+  "name": "Münsingen",
+  "ort": "Münsingen",
+  "in_ort": "in Münsingen",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "The dog tax is CHF 120 per dog. The Gemeinderat (municipal council) sets it in the Gebührenverordnung (fee ordinance), within a range of CHF 50 to CHF 200 per dog and year. Every dog that is older than 6 months on 1 August is liable for the fee. If you have already registered a dog, you receive the invoice in August.",
+      "quellen": [
+        "be_muensingen_hundetaxe",
+        "be_muensingen_steuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Abteilung Finanzen",
+      "text": "If you keep a dog for the first time, you first contact the Abteilung Finanzen (finance department) of the municipality. After that, registration can be done through the vet. You report the transfer, takeover, export and death of the dog to the AMICUS database within ten days. You report changes of name and address directly to the Abteilung Finanzen. For the 2026 dog tax, the municipality named 31 July 2026: changes had to be entered in AMICUS by then. The Abteilung Finanzen accepted later changes by telephone or through the online counter.",
+      "quellen": [
+        "be_muensingen_anmeldung",
+        "be_muensingen_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Dog found",
+      "wert": "Gemeindepolizei or Kantonspolizei",
+      "text": "You report a stray dog in the municipal area to the Gemeindepolizei Münsingen (municipal police) or the Kantonspolizei Bern (cantonal police), StatPol Münsingen. Until an animal can be placed, the Kynologische Verein Münsingen (canine society) takes over short-term care.",
+      "quellen": [
+        "be_muensingen_streunend"
+      ]
+    }
+  ]
+}

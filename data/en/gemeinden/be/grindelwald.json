@@ -1,0 +1,55 @@
+{
+  "id": "grindelwald",
+  "kanton": "be",
+  "bfs": 576,
+  "uebersetzt_aus": "de",
+  "original": "06a2db542ad2",
+  "name": "Grindelwald",
+  "ort": "Grindelwald",
+  "in_ort": "in Grindelwald",
+  "einleitung": "Grindelwald regulates dogs in the Polizeireglement (police regulations), which has applied since 1 January 2024. The dog tax and registration are handled by the Einwohnerkontrolle (residents' registration office) of the municipality.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "The dog tax is CHF 100 per dog and calendar year. Every dog kept in Grindelwald that is older than six months on the reference date of 1 August is liable for the tax. The invoice usually arrives automatically in August. Special rules apply to assistance dogs and companion dogs of people with a disability and to police, avalanche, medical, military and therapy dogs. The municipality does not issue dog tags.",
+      "quellen": [
+        "be_grindelwald_hundetaxe_2026",
+        "be_grindelwald_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerkontrolle",
+      "text": "You register a new dog at the Einwohnerkontrolle: Spillstattstrasse 2, 3818 Grindelwald, telephone 033 854 14 14, einwohnerkontrolle@gemeinde-grindelwald.ch. When registering, you show the Hundeausweis (dog ID) with the microchip number. If you are a dog owner for the first time, the municipality registers you in the AMICUS database, and you receive your AMICUS login by post or e-mail. You also report changes of name and address, a change of owner and the death of the dog to the Einwohnerkontrolle.",
+      "quellen": [
+        "be_grindelwald_hundetaxe_2026",
+        "be_grindelwald_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Farmland",
+      "wert": "banned in the growing, breeding and nesting season",
+      "text": "During the growing, breeding and nesting season, it is banned to walk across farmland without authorisation or to let your dog run across it (Polizeireglement, Art. 15 para. 2).",
+      "quellen": [
+        "be_grindelwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "where the municipality orders it",
+      "text": "The Bereich Sicherheit (security department) of the municipality can use a general ruling (Allgemeinverfügung) to designate places, squares and streets where dogs must be kept on a leash (lead) (Polizeireglement, Art. 28).",
+      "quellen": [
+        "be_grindelwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "Anyone who breaches the Polizeireglement or rulings of the municipality issued on the basis of it is punished with a fine of up to CHF 5000, provided that federal or cantonal law does not apply. In minor cases, it can stop at a warning (Art. 31).",
+      "quellen": [
+        "be_grindelwald_polizeireglement"
+      ]
+    }
+  ]
+}
