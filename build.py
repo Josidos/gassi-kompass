@@ -982,6 +982,7 @@ TEXTE["de"]["karte"] = {
                   "9": "Leinenpflicht 1. April bis 30. September",
                   "12": "Leinenpflicht 1. April bis 30. September, 10 bis 22 Uhr", "1": "Hundeverbot"},
         "ohne_name": "ohne Namen",
+        "teil": {"frei": "{n} von {m} Freilaufzonen", "leine": "{n} von {m} Flächen mit Leinenpflicht", "verbot": "{n} von {m} Flächen mit Hundeverbot"},
         "s_alle": "{m} Flächen", "s_teil": "{n} von {m} Flächen", "s_eins": "1 von {m} Flächen",
         "s_keine": "Keine Fläche gefunden.", "zeigen": "Auf der Karte zeigen",
     },
@@ -1042,6 +1043,7 @@ TEXTE["fr"]["karte"] = {
                   "9": "Laisse obligatoire du 1er avril au 30 septembre",
                   "12": "Laisse obligatoire du 1er avril au 30 septembre, de 10 h à 22 h", "1": "Chiens interdits"},
         "ohne_name": "sans nom",
+        "teil": {"frei": "{n} espaces de liberté sur {m}", "leine": "{n} surfaces avec laisse obligatoire sur {m}", "verbot": "{n} surfaces interdites aux chiens sur {m}"},
         "s_alle": "{m} surfaces", "s_teil": "{n} surfaces sur {m}", "s_eins": "1 surface sur {m}",
         "s_keine": "Aucune surface trouvée.", "zeigen": "Afficher sur la carte",
     },
@@ -1102,6 +1104,7 @@ TEXTE["it"]["karte"] = {
                   "9": "Obbligo di guinzaglio dal 1° aprile al 30 settembre",
                   "12": "Obbligo di guinzaglio dal 1° aprile al 30 settembre, dalle 10 alle 22", "1": "Divieto per i cani"},
         "ohne_name": "senza nome",
+        "teil": {"frei": "{n} di {m} aree di svago", "leine": "{n} di {m} superfici con obbligo di guinzaglio", "verbot": "{n} di {m} superfici vietate ai cani"},
         "s_alle": "{m} superfici", "s_teil": "{n} di {m} superfici", "s_eins": "1 di {m} superfici",
         "s_keine": "Nessuna superficie trovata.", "zeigen": "Mostra sulla mappa",
     },
@@ -1419,6 +1422,7 @@ TEXTE["en"]["karte"] = {
                   "9": "Leash requirement 1 April to 30 September",
                   "12": "Leash requirement 1 April to 30 September, 10 am to 10 pm", "1": "Dog ban"},
         "ohne_name": "no name",
+        "teil": {"frei": "{n} of {m} off-leash areas", "leine": "{n} of {m} areas with leash requirement", "verbot": "{n} of {m} areas where dogs are banned"},
         "s_alle": "{m} areas", "s_teil": "{n} of {m} areas", "s_eins": "1 of {m} areas",
         "s_keine": "No area found.", "zeigen": "Show on the map",
     },
@@ -2985,7 +2989,7 @@ def zonenliste(zonen, je, f, Q, benutzt, quelle):
             zeilen.append(f'<li data-i="{i}"{deutsch}>{name}<span class="zl-m"{marke_lang}><span class="muster {muster}">'
                           f'</span>{e(L["marke"][str(z["z"])])}</span>{bem}</li>')
         gruppen.append(f'<details class="zl-gruppe" data-zl-gruppe="{art}"><summary><span class="muster {art}" aria-hidden="true">'
-                       f'</span>{e(K["anzahl"][art].format(n=je[art]))}</summary><ul class="zl-liste">{"".join(zeilen)}</ul></details>')
+                       f'</span><span data-zl-zahl data-teil="{e(L["teil"][art].replace("{m}", str(je[art])))}">{e(K["anzahl"][art].format(n=je[art]))}</span></summary><ul class="zl-liste">{"".join(zeilen)}</ul></details>')
     knoepfe = "".join(f'<button type="button" class="q-k zl-k" data-zl-art="{art}" aria-pressed="false">'
                       f'<span class="muster {art}" aria-hidden="true"></span>{e(L["arten"][art])}</button>'
                       for art in ("frei", "leine", "verbot"))

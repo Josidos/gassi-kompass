@@ -12,6 +12,8 @@
   var status = document.getElementById('zl-status');
   var gruppen = [].slice.call(liste.querySelectorAll('[data-zl-gruppe]'));
   var eintraege = [].slice.call(liste.querySelectorAll('li[data-i]'));
+  var zahlen = gruppen.map(function (d) { return d.querySelector('[data-zl-zahl]'); });
+  var alle = zahlen.map(function (z) { return z.textContent; });
   var art = '', vorher = null;
   // wie such_norm() in build.py: klein, ohne Akzente, alles ausser Buchstaben und Ziffern als Leerzeichen
   function norm(s) {
@@ -29,10 +31,13 @@
       var g = li.parentNode.parentNode.getAttribute('data-zl-gruppe');
       var ok = (!art || g === art) && woerter.every(function (w) { return namen[i].indexOf(w) !== -1; });
       li.hidden = !ok;
-      if (ok) { n++; je[g] = true; }
+      if (ok) { n++; je[g] = (je[g] || 0) + 1; }
     });
     gruppen.forEach(function (d, i) {
-      if (offen) { d.hidden = !je[d.getAttribute('data-zl-gruppe')]; d.open = !d.hidden; }
+      var z = zahlen[i], k = je[d.getAttribute('data-zl-gruppe')] || 0;
+      // Beim Filtern nennt die Zeile der Gruppe die Treffer darin («9 von 69 …»), sonst die Gesamtzahl wie gebaut
+      z.textContent = offen ? z.getAttribute('data-teil').replace('{n}', k) : alle[i];
+      if (offen) { d.hidden = !k; d.open = !d.hidden; }
       else { d.hidden = false; if (vorher) d.open = vorher[i]; }
     });
     if (!offen) vorher = null;

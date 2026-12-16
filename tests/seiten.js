@@ -293,6 +293,11 @@ function datei(url) {
       const ziel = zonen.findIndex(z => z.z === 1 && z.n);
       await p.fill('#zonensuche', zonen[ziel].n);
       if (!(await sichtbar()).includes(ziel)) fehler.push(`${s}: Die Suche nach «${zonen[ziel].n}» findet ihren Eintrag nicht`);
+      // Mit Suchwort nennen die sichtbaren Gruppenzeilen die Treffer: zusammen die Zahl der Statuszeile
+      await p.fill('#zonensuche', 'park');
+      const zz = await p.evaluate(() => ({ gruppen: [...document.querySelectorAll('[data-zl-gruppe]')].filter(d => !d.hidden).reduce((a, d) => a + Number((d.querySelector('summary').textContent.match(/\d+/) || [0])[0]), 0),
+                                           status: Number((document.getElementById('zl-status').textContent.match(/\d+/) || [-1])[0]) }));
+      if (zz.gruppen !== zz.status) fehler.push(`${s}: Mit Suchwort ergeben die Gruppenzeilen ${zz.gruppen}, die Statuszeile nennt ${zz.status}`);
       await p.fill('#zonensuche', 'qqqq');
       if ((await sichtbar()).length || !(await p.textContent('#zl-status')).trim()) fehler.push(`${s}: Die Suche nach «qqqq» findet Flächen oder sagt nichts`);
       await p.fill('#zonensuche', '');
