@@ -1,0 +1,46 @@
+{
+  "id": "hochwald",
+  "kanton": "so",
+  "bfs": 2475,
+  "uebersetzt_aus": "de",
+  "original": "ed23dfc67d99",
+  "name": "Hochwald",
+  "ort": "Hochwald",
+  "in_ort": "in Hochwald",
+  "hinweis_heute": "In Hochwald, the leash (lead) requirement from 1 April to 31 July applies not only in the forest but also on meadows.",
+  "einleitung": "Hochwald regulates dog keeping in the Polizeireglement (police regulations), which has applied since 1 January 2025. The municipality's Meldeblatt (registration sheet) provides information on the dog tax.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog, CHF 145 for each additional dog",
+      "text": "The dog tax is CHF 120 per dog, and CHF 145 for each additional dog of the same owner. The reference date is 1 April, and the tax is collected during April. Dogs that are not yet three months old on the reference date are exempt from the tax. A reminder adds CHF 50. Status of the Meldeblatt: August 2022.",
+      "quellen": [
+        "so_hochwald_meldeblatt"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "streets, squares, cemetery, schools, forest and meadows from 1 April to 31 July",
+      "text": "Your dog must be kept on a leash or tied up on busy streets and squares, in the cemetery and on school, play and sports grounds. From 1 April to 31 July, the leash requirement applies in the forest and on meadows. You may not let your dog run unsupervised.",
+      "quellen": [
+        "so_hochwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No access",
+      "wert": "private property without consent",
+      "text": "You make sure that your dog does not soil pavements, footpaths and farmland and does not enter private property without the consent of those entitled. Breaches of the Polizeireglement are punished with a fine.",
+      "quellen": [
+        "so_hochwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Meldeblatt to the municipal administration",
+      "text": "You report a new dog, a change of owner, changes and the death of your dog to the Gemeindeverwaltung (municipal administration) using the Meldeblatt für Hunde (registration sheet for dogs), fully completed, dated and signed. This includes proof of liability insurance that covers keeping the dog and also the person who supervises the dog. For crossbreeds, you state the breed of the father and of the mother. Status of the Meldeblatt: August 2022.",
+      "quellen": [
+        "so_hochwald_meldeblatt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "amriswil",
+  "kanton": "tg",
+  "bfs": 4461,
+  "uebersetzt_aus": "de",
+  "original": "8138bf4553d4",
+  "name": "Amriswil",
+  "ort": "Amriswil",
+  "in_ort": "in Amriswil",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 for the first dog, CHF 130 for each additional dog",
+      "text": "In Amriswil, you pay CHF 80 a year for one dog, and CHF 130 for each additional dog. The invoice goes to everyone who keeps a dog older than five months. The city uses the dog tax to maintain the Robidog bins. You can get Robidog bags free of charge from the Einwohnerdienste (residents' services) (notice from the city of 26 March 2026).",
+      "quellen": [
+        "tg_amriswil_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "dog registration office, Arbonerstrasse 2",
+      "text": "You register every dog older than five months with the city's dog registration office, including additional or new dogs. The dog registration office belongs to the Einwohnerdienste at Arbonerstrasse 2 and is responsible for registering and deregistering dogs.",
+      "quellen": [
+        "tg_amriswil_hundesteuer",
+        "tg_amriswil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on the whole Tellenfeld sports facility",
+      "text": "On the outdoor pitches of the Tellenfeld sports facilities, a leash (lead) requirement applies on the whole facility. For training and competition with dogs, there is a separate dog training ground on Sportplatzstrasse (Betriebsreglement, operating regulations, Art. 28).",
+      "quellen": [
+        "tg_amriswil_tellenfeld"
+      ]
+    }
+  ]
+}

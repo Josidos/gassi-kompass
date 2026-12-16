@@ -1,0 +1,53 @@
+{
+  "id": "cham",
+  "kanton": "zg",
+  "bfs": 1702,
+  "uebersetzt_aus": "de",
+  "original": "848736342f9b",
+  "name": "Cham",
+  "ort": "Cham",
+  "in_ort": "in Cham",
+  "einleitung": "Cham regulates dog keeping and the dog tax in the Hundereglement (dog regulations) of 4 December 2017, as of 1 January 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "The dog tax in Cham is CHF 100 per year for each dog older than three months. The Gemeinderat (municipal council) can adjust it to inflation. You pay half for dogs of farmers, for dogs that you acquire after 30 June or that turn three months old after 30 June, and if you move away before 1 July. If your dog dies, you pay no tax for a replacement dog until the end of the year. If it dies before 1 July and you do not acquire a new one, you get half back.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "buildings, facilities, nature reserves",
+      "text": "Your dog must be kept on a leash (lead) in municipal buildings, on public facilities and in nature reserves. From 1 April to 31 July, you put it on a leash in the forest and at the forest edge. Outside this period, you keep it within sight there and can recall it at any time, so that it neither disturbs nor endangers people or animals.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "crops from 16 March to 31 October",
+      "text": "From 16 March to 31 October, you may not let your dog run in agricultural crops. If the owner allows it, the ban does not apply. Service dogs and hunting dogs on duty are excepted.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up immediately",
+      "text": "If your dog leaves dog mess on roads, squares, walkways, pavements, in public facilities or in agricultural crops, you pick it up immediately and throw it into the containers provided. The municipality sets them up along roads and footpaths.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    },
+    {
+      "titel": "Exemption",
+      "wert": "service, guide and therapy dogs",
+      "text": "Exempt from the dog tax are police service dogs, military dogs, trained protection, medical, avalanche, search and tracking dogs with a performance record book and a commitment to deploy in the public interest, guide dogs for the blind if the person is blind or severely visually impaired, and therapy, assistance and social dogs with recognised training and a deployment in the last twelve months.",
+      "quellen": [
+        "zg_cham_hundereglement"
+      ]
+    }
+  ]
+}

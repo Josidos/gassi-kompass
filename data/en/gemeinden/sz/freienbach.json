@@ -1,0 +1,53 @@
+{
+  "id": "freienbach",
+  "kanton": "sz",
+  "bfs": 1322,
+  "uebersetzt_aus": "de",
+  "original": "7a06e9a70973",
+  "name": "Municipality of Freienbach",
+  "ort": "Freienbach",
+  "in_ort": "in the municipality of Freienbach",
+  "einleitung": "In Freienbach, the rules of the canton of Schwyz apply: leash (lead) in public facilities, in public squares, on paths and on roads. In addition, there is an absolute leash requirement in the Frauenwinkel nature reserve and rules for the sports grounds. The municipality's Merkblatt (information sheet) is undated.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, working dog CHF 40",
+      "text": "The Steueramt (tax office) invoices the dog tax every year. It is CHF 100 for one dog and CHF 40 for a working dog. For each additional dog it is CHF 100 more than the basic tax. Working dogs are draught and herding dogs in agriculture and hunting dogs. Owners of trained army, avalanche, police, disaster-relief, tracking and guide dogs for the blind are exempt, provided that the dogs are deployed in line with their training. Puppies are liable to the tax from the fifth month.",
+      "quellen": [
+        "sz_freienbach_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Frauenwinkel, Vitaparcours and Finnenbahn Schwerziwald/Eichholz",
+      "text": "In the Frauenwinkel nature reserve, an absolute leash requirement applies. Rangers ensure peace and order there, and you follow their instructions. Anyone who does not follow the rules is reported. On the Vitaparcours (fitness trail) and on the Finnenbahn (jogging track) in the Schwerziwald/Eichholz, you must keep your dog on a leash. The canton's rule also applies: leash in public facilities, in public squares, on paths and on roads.",
+      "quellen": [
+        "sz_freienbach_merkblatt"
+      ]
+    },
+    {
+      "titel": "No access",
+      "wert": "running track and Finnenbahn of the sports grounds",
+      "text": "Dogs do not belong on a running track or a Finnenbahn in the sports grounds. In the sports grounds, you may only take your dog with you in the spectator area.",
+      "quellen": [
+        "sz_freienbach_merkblatt"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Steueramt",
+      "text": "If you keep a dog for the first time, you first register with the Steueramt Freienbach. It enters your personal details in the AMICUS dog database, and the user data arrive by post or email. After that, the vet registers the dog. You report changes of name and address directly to the Steueramt, and changes to the dog's data to the vet.",
+      "quellen": [
+        "sz_freienbach_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "around 70 Robidogs",
+      "text": "You pick up your dog's mess and dispose of it, on public as well as on private land. There are around 70 Robidogs in the municipality, and there are also dog toilet areas. The municipality's environmental protection office can tell you where they are.",
+      "quellen": [
+        "sz_freienbach_merkblatt"
+      ]
+    }
+  ]
+}

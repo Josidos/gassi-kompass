@@ -1,0 +1,37 @@
+{
+  "id": "leuk",
+  "kanton": "vs",
+  "bfs": 6110,
+  "uebersetzt_aus": "de",
+  "original": "9f8d6cd10484",
+  "name": "Leuk",
+  "ort": "Leuk",
+  "in_ort": "in Leuk",
+  "hinweis_heute": "In Leuk, a leash (lead) requirement applies in built-up areas, and also in the Pfyn-Finges nature park.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "in built-up areas and in the Pfyn-Finges nature park",
+      "text": "Within the localities, you keep your dog on a leash. Outside built-up areas, your dog must be under control. In the Pfyn-Finges nature park, a leash requirement applies. You pick up dog mess and dispose of it in the facilities provided for this.",
+      "quellen": [
+        "vs_leuk_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 175 per dog and year",
+      "text": "According to the Regionalpolizei Leuk-Leukerbad (regional police), the dog tax is currently CHF 175 per dog and year. It falls due every year at the end of March and is collected by invoice; there are no longer any dog tags.",
+      "quellen": [
+        "vs_leuk_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 200 for no leash in built-up areas",
+      "text": "If you do not keep your dog on a leash in built-up areas, you face a fixed penalty of CHF 200 or a Gemeindestrafverbal (municipal police report).",
+      "quellen": [
+        "vs_leuk_hundekontrolle"
+      ]
+    }
+  ]
+}

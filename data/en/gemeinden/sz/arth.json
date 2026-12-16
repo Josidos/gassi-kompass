@@ -1,0 +1,41 @@
+{
+  "id": "arth",
+  "kanton": "sz",
+  "bfs": 1362,
+  "uebersetzt_aus": "de",
+  "original": "0ca9605ea8bb",
+  "name": "Municipality of Arth",
+  "ort": "Arth",
+  "in_ort": "in the municipality of Arth",
+  "einleitung": "In the municipality of Arth, with Arth, Oberarth and Goldau, the rules of the canton of Schwyz apply. In addition, a leash (lead) requirement applies in the two cemeteries.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, additional dog CHF 200",
+      "text": "The dog tax in the municipality of Arth is CHF 100 per year. For each additional dog in the same household it is CHF 200. For a working dog it is CHF 40, also for each additional one. Working dogs are draught and herding dogs in agriculture and hunting dogs whose owners bought a hunting licence in the previous year. For a commercial dog breeding operation it is CHF 500. The invoice arrives every year during January. If the tax liability starts during the year, you pay pro rata for the remaining months. Trained army, avalanche, police, disaster-relief, tracking and guide dogs for the blind are exempt, provided that they can be deployed in line with their training.",
+      "quellen": [
+        "sz_arth_hundesteuer",
+        "sz_arth_hinweise"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the cemeteries of Arth and Goldau",
+      "text": "In the cemeteries at the parish churches in Arth and in Goldau, dogs must be kept on a leash. This is stated in Art. 18 of the Reglement über das Bestattungs- und Friedhofwesen (regulations on burial and cemetery matters) of 26 August 2016. The voters approved it on 21 May 2017. The canton's rule also applies: leash in public facilities, on public paths and in road traffic.",
+      "quellen": [
+        "sz_arth_friedhof",
+        "sz_arth_abstimmung",
+        "sz_hug"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Gemeindekassieramt (municipal treasury office) and AMICUS",
+      "text": "The Gemeindekassieramt in the Rathaus Arth (town hall) is responsible for the dog tax. The invoice is based on the AMICUS dog database. A change of owner, a change of address, the acquisition or the death of a dog must be entered there promptly. According to the municipality's brochure, you report a move, the death or the transfer of the dog within 10 days to AMICUS or to the municipality. The municipality's site also has maps showing the locations of the Robidog containers in Arth, Oberarth and Goldau.",
+      "quellen": [
+        "sz_arth_hundesteuer",
+        "sz_arth_hinweise"
+      ]
+    }
+  ]
+}
