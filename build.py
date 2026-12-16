@@ -3383,7 +3383,10 @@ RASSEN_NAMEN = [
      "Central Asian Shepherd Dog", "Berger d'Asie centrale"],
     ["Sarplaninac", "Jugoslawischer Hirtenhund", "Cane pastore della Ciarplanina", "Yugoslavian Shepherd Dog",
      "Berger de Yougoslavie"],
-    ["Anatolischer Hirtenhund", "Cane pastore dell'Anatolia", "Anatolian Shepherd Dog", "Berger d'Anatolie"],
+    # Kangal: Die FCI führt den Anatolischen Hirtenhund (Standard Nr. 331) seit 2018 als Kangal-Hirtenhund. Wer «Kangal»
+    # eintippt, sieht darum den Eintrag der Tessiner Liste, wörtlich wie sie ihn schreibt.
+    ["Anatolischer Hirtenhund", "Cane pastore dell'Anatolia", "Anatolian Shepherd Dog", "Berger d'Anatolie", "Kangal",
+     "Kangal Hirtenhund", "Kangal Shepherd Dog", "Chien de berger Kangal", "Cane da pastore Kangal"],
     ["Südrussischer Owtscharka", "Südrussischer Schäferhund", "Pastore della Russia meridionale",
      "South Russian Shepherd Dog", "Berger de Russie méridionale"],
     ["Tatra Schäferhund", "Pastore dei Tatra", "Tatra Shepherd Dog", "Berger des Tatras"],
@@ -3411,8 +3414,8 @@ TEXTE["de"]["rassensuche"] = {
     "s_kurz": "Gib mindestens drei Buchstaben ein.",
     "s_eins": "1 Kanton mit einem passenden Eintrag",
     "s_viele": "{n} Kantone mit einem passenden Eintrag",
-    "s_keine": "Kein Eintrag mit «{q}» auf den durchsuchten Listen.",
-    "ohne_p": "Auf der Liste dieser Kantone steht kein Eintrag mit diesem Namen:",
+    "s_keine": "Kein Eintrag mit «{q}» in den durchsuchten Listen und Texten.",
+    "ohne_p": "In der Liste und im Text dieser Kantone steht kein Eintrag mit diesem Namen:",
     "ohne_hinweis": "Mehrere Kantone erfassen auch Mischlinge, Kreuzungen und Rassetypen. "
                     "Massgebend sind die Angaben auf der Seite des Kantons und ihre Quellen.",
     "frei_p": "Diese Kantone durchsucht die Suche nicht. Ihre Angaben zu Rassen auf einen Blick:",
@@ -3428,8 +3431,8 @@ TEXTE["fr"]["rassensuche"] = {
     "s_kurz": "Saisissez au moins trois lettres.",
     "s_eins": "1 canton avec une entrée correspondante",
     "s_viele": "{n} cantons avec une entrée correspondante",
-    "s_keine": "Aucune entrée « {q} » dans les listes consultées.",
-    "ohne_p": "La liste de ces cantons ne contient aucune entrée portant ce nom :",
+    "s_keine": "Aucune entrée « {q} » dans les listes et les textes consultés.",
+    "ohne_p": "La liste et le texte de ces cantons ne contiennent aucune entrée portant ce nom :",
     "ohne_hinweis": "Plusieurs cantons visent aussi les chiens croisés, les croisements et les types de races. "
                     "Les indications de la page du canton et leurs sources font foi.",
     "frei_p": "La recherche ne consulte pas ces cantons. Leurs indications sur les races en bref :",
@@ -3445,8 +3448,8 @@ TEXTE["it"]["rassensuche"] = {
     "s_kurz": "Inserisci almeno tre lettere.",
     "s_eins": "1 Cantone con una voce corrispondente",
     "s_viele": "{n} Cantoni con una voce corrispondente",
-    "s_keine": "Nessuna voce «{q}» negli elenchi consultati.",
-    "ohne_p": "Nell'elenco di questi Cantoni non c'è nessuna voce con questo nome:",
+    "s_keine": "Nessuna voce «{q}» negli elenchi e nei testi consultati.",
+    "ohne_p": "Nell'elenco e nel testo di questi Cantoni non c'è nessuna voce con questo nome:",
     "ohne_hinweis": "Diversi Cantoni comprendono anche meticci, incroci e tipi di razza. "
                     "Fanno stato le indicazioni sulla pagina del Cantone e le loro fonti.",
     "frei_p": "La ricerca non consulta questi Cantoni. Le loro indicazioni sulle razze in breve:",
@@ -3462,8 +3465,8 @@ TEXTE["en"]["rassensuche"] = {
     "s_kurz": "Type at least three letters.",
     "s_eins": "1 canton with a matching entry",
     "s_viele": "{n} cantons with a matching entry",
-    "s_keine": "No entry “{q}” on the lists searched.",
-    "ohne_p": "The lists of these cantons have no entry with this name:",
+    "s_keine": "No entry “{q}” in the lists and texts searched.",
+    "ohne_p": "The lists and texts of these cantons have no entry with this name:",
     "ohne_hinweis": "Several cantons also cover crossbreeds and breed types. "
                     "What counts is the information on the canton's page and its sources.",
     "frei_p": "The search does not cover these cantons. What they say about breeds, at a glance:",

@@ -856,3 +856,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 - [x] Luzern (erledigt 16.12.2026 in der Sitzung, aus den Erlassen vom Änderungswächter)
 - [x] Aargau (erledigt 16.12.2026 in der Sitzung, aus den Erlassen vom Änderungswächter)
 - [x] Basel-Landschaft (erledigt 16.12.2026 in der Sitzung, aus den Erlassen vom Änderungswächter)
+
+## Archiviert am 2026-12-16
+
+### BACKLOG.md, 5. Umbauten am Generator
+
+- [x] (erledigt 16.12.2026, `CHANGELOG.md` vom 16.12.2026 am Nachmittag) **Rasse nachschlagen**: Suchfeld auf `/thema/rassen/` und ihren Fassungen, das die Listen und Texte der Karte «Rassen» der 13 Kantone mit Liste durchsucht. Keine neuen Daten, nie eine Entwarnung. Beschrieben in `handbuch/generator.md`, «Rasse nachschlagen».
