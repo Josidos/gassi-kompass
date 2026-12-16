@@ -26,7 +26,7 @@ GitHub Pages veröffentlicht den Zweig `main`. Jeder Push auf `main` ist nach et
 
 ## Gemerkte Orte und Standort (gebaut am 16. Dezember 2026)
 
-Sonderlauf nach der Vorgabe `backlog/vorgabe-merken-standort.md` (Rückmeldung von Joss vom 28. November 2026, Punkt 5, freigegeben mit «komplett» am 11. Dezember 2026). Zwei Teile in zwei Commits, der erste besteht ohne den zweiten.
+Gebaut in der Sitzung vom 16. Dezember 2026 von einem Unteragenten nach einer Vorgabe, die nach der Veröffentlichung gelöscht wurde (Rückmeldung von Joss vom 28. November 2026, Punkt 5, freigegeben mit «komplett» am 11. Dezember 2026). Zwei Teile in zwei Commits, der erste besteht ohne den zweiten.
 
 **Gemerkte Orte.**
 

@@ -833,3 +833,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/spaeter.md, Ideen für später
 
 - [x] Kantone direkt vergleichen: zwei Kantone wählen und nur die Unterschiede sehen (für den Umzug). Erledigt am 2026-12-16: Seite `/vergleich/` (Vorgabe `backlog/vorgabe-vergleich.md`, siehe «Zwei Kantone vergleichen» in `handbuch/generator.md`). Sie zeigt alle sieben Zeilen nebeneinander und vermerkt Unterschiede nur, wo der Generator sie sicher kennt.
+
+## Archiviert am 2026-12-16
+
+### BACKLOG.md, 5. Umbauten am Generator
+
+- [x] (erledigt 16.12.2026, `CHANGELOG.md` vom 16.12.2026 am Nachmittag) **Gemerkte Orte und «Standort verwenden»**: Knopf «Ort merken» auf Kantons- und Gemeindeseiten, «Meine Orte» und «Standort verwenden» auf den Startseiten, Ortschaftenverzeichnis vom 1. Dezember 2026. Beschrieben in `handbuch/generator.md`, «Gemerkte Orte und Standort».
