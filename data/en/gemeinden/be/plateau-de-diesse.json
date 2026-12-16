@@ -1,0 +1,54 @@
+{
+  "id": "plateau-de-diesse",
+  "kanton": "be",
+  "bfs": 726,
+  "uebersetzt_aus": "fr",
+  "original": "eb7b61f19853",
+  "name": "Plateau de Diesse",
+  "ort": "Plateau de Diesse",
+  "in_ort": "in Plateau de Diesse",
+  "einleitung": "The local rules are in the règlement de police communale (municipal police regulations) of 1 October 2015, accepted by the municipal assembly on 15 September 2015, in the règlement sur les émoluments (fees regulations, version of 1 January 2021) and in the règlement des cimetières (cemetery regulations, version of 1 January 2026).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 in the village, CHF 50 for farms and isolated buildings",
+      "text": "The annual dog tax is CHF 80 per dog in the village and CHF 50 per dog for farms and isolated buildings, according to the fee schedule in force since 1 January 2018. You are liable for the tax if you are resident in the municipality on 1 August and your dog is older than 6 months. The tax falls due on 1 August and is paid within thirty days at the municipal cash office. The control tag serves as a receipt. A reduction or exemption is possible for social reasons, for guide dogs for the blind and for certain service and rescue dogs. Version of the fee schedule: 2021.",
+      "quellen": [
+        "be_plateaudediesse_emoluments",
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "school yards, parks, playgrounds",
+      "text": "In landscaped public spaces, such as school yards, parks and playgrounds, your dog must be kept on a leash (lead). Outside your private property, you may not let your dog run about unsupervised. A dog left outside wears a collar with a valid control tag. Spiked collars are forbidden. If your dog relieves itself outside the proper places, you remove the droppings immediately. Version of the regulations: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries of Diesse, Lamboing and Prêles",
+      "text": "It is forbidden to bring dogs or any other animal into the municipality's cemeteries in Diesse, Lamboing and Prêles.",
+      "quellen": [
+        "be_plateaudediesse_cimetieres"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "every year in August, with the municipal police authority",
+      "text": "The dog registration office is the municipal police authority. You register your dog every year in August, according to the notice in the Feuille officielle d'avis (official gazette), and when the owner changes. Dogs older than 3 months on 1 August must be registered. Version of the regulations: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "If you break the règlement de police communale, you are liable to a fine of at most CHF 5000, provided that no federal or cantonal penal provision applies. In the case of a minor offence, a simple warning can replace the fine. For an aggressive dog, the municipal police authority can order a veterinary check, a muzzle or other measures, at your expense. Version of the regulations: 2015.",
+      "quellen": [
+        "be_plateaudediesse_police"
+      ]
+    }
+  ]
+}

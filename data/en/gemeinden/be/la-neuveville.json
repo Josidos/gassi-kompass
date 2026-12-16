@@ -1,0 +1,48 @@
+{
+  "id": "la-neuveville",
+  "kanton": "be",
+  "bfs": 723,
+  "uebersetzt_aus": "fr",
+  "original": "9fa1bc9f7dec",
+  "name": "La Neuveville",
+  "ort": "La Neuveville",
+  "in_ort": "in La Neuveville",
+  "hinweis_heute": "In La Neuveville, your dog must be kept on a leash (lead) all year in town and in the built-up area.",
+  "einleitung": "The local rules are in the règlement de police administrative (administrative police regulations, version: 2012) and in the règlement sur les émoluments (fees regulations), in force since 1 January 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog per year",
+      "text": "According to the municipality, the annual dog tax is CHF 100. It is payable in May. You are liable for the tax if you are resident in the municipality on 1 August. The Conseil municipal (municipal council) sets the amount by ordinance, between CHF 100 and CHF 200 per dog per year. The amount is the same for all dogs.",
+      "quellen": [
+        "be_laneuveville_plaques",
+        "be_laneuveville_emoluments"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in town and in the built-up area",
+      "text": "In town and in the built-up area, you keep your dog on a leash (lead) and pick up its droppings. Outside the built-up area, your dog must stay constantly within your sight and under your control. In catering establishments where dogs are tolerated, you keep it strictly on a leash. For an aggressive or dangerous dog, the municipal authority can order a muzzle or other measures. For a guard dog, a training certificate is required. Version of the regulations: 2012.",
+      "quellen": [
+        "be_laneuveville_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the police, from 3 months",
+      "text": "You register your dog with the police as soon as it is 3 months old. The municipal office responsible is the Contrôle des habitants, impôts, police administrative (residents' registry, taxes, administrative police). If your dog runs away, you report it to the police immediately. The police cannot take in stray dogs.",
+      "quellen": [
+        "be_laneuveville_plaques",
+        "be_laneuveville_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "If you break the règlement de police administrative, for example the rules on the leash, you are liable to a fine of at most CHF 5000. The penalties provided for by cantonal and federal law are reserved. In the case of a minor offence, a warning can replace the fine. Version of the regulations: 2012.",
+      "quellen": [
+        "be_laneuveville_police"
+      ]
+    }
+  ]
+}

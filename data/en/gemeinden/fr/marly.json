@@ -1,0 +1,57 @@
+{
+  "id": "marly",
+  "kanton": "fr",
+  "bfs": 2206,
+  "uebersetzt_aus": "fr",
+  "original": "67fbbcdae4dc",
+  "name": "Marly",
+  "ort": "Marly",
+  "in_ort": "in Marly",
+  "hinweis_heute": "In Marly, a leash (lead) is compulsory all year on municipal roads and pavements, inside residential areas and on two stretches of the Gérine paths.",
+  "einleitung": "The municipal regulations on keeping and taxing dogs, adopted by the Conseil général (general council) on 5 October 2016, set the municipal tax and the fines. The arrêté (decree) of the Conseil communal (municipal council) of 14 February 2017, in force since 1 January 2017, designates the places where a leash is required and those where dogs are banned.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 per dog per year",
+      "text": "Municipal tax, due from anyone resident in Marly who keeps a dog. A dog born or acquired during the year owes the full annual tax. The municipality relies on the AMICUS database to collect the tax. Assistance dogs, army dogs, police dogs, game warden dogs, herd protection dogs, avalanche dogs, dogs for searching for injured or dead animals and active rescue dogs are exempt. Evasion of the tax: a fine of CHF 20 to CHF 1000, in addition to the tax due. Version of the regulations: 2016.",
+      "quellen": [
+        "fr_marly_reglement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "roads, residential areas, schools, cemetery, Gérine paths",
+      "text": "A leash (lead) is compulsory on municipal public land (roads and pavements), in the immediate surroundings of school centres and within their grounds, in the cemetery, on children's playgrounds, in public gardens and ornamental gardens, in the spectator areas of playing and sports fields and inside residential areas, except in the fenced garden of the owner. It is also compulsory on the Gérine paths, on the south bank from the place called «Le Port» to the end of the route de Corbaroche, in the direction of Tinterin, and on the north bank from the footbridge on the chemin des Berges to the end of the sports grounds. The municipality publishes a map of the zones. Dogs exempt from the tax are not affected. Version of the decree: 2017.",
+      "quellen": [
+        "fr_marly_arrete",
+        "fr_marly_zones"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "schools, municipal buildings, church, sports fields",
+      "text": "Dogs are banned inside school buildings, inside municipal buildings, inside the church grounds and inside playing and sports fields. Dogs exempt from the tax are not affected. Version of the decree: 2017.",
+      "quellen": [
+        "fr_marly_arrete",
+        "fr_marly_zones"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "CHF 10 for a new owner",
+      "text": "If you take a dog for the first time, you have your personal data registered with the municipality before your vet enters the dog. In Marly, the municipal police manages the dog database (AMICUS). Registering a new owner costs a fee of CHF 10; changing the data of an owner already registered is free. Change of owner, export and death of the dog are entered in AMICUS by the owner or the vet. Version of the decree: 2017.",
+      "quellen": [
+        "fr_marly_arrete",
+        "fr_marly_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 20 to CHF 1000",
+      "text": "Depending on the seriousness of the case, the municipal council imposes a fine of CHF 20 to CHF 1000 if you let your dog stray, if you do not respect the places where a leash is compulsory or dogs are banned, or if your dog fouls public land or the private land of others. You pick up your dog's droppings and throw them into the municipal facilities provided for this purpose. You can object in writing to the municipal council within ten days of notification. Version of the regulations: 2016.",
+      "quellen": [
+        "fr_marly_reglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "carouge",
+  "kanton": "ge",
+  "bfs": 6608,
+  "uebersetzt_aus": "fr",
+  "original": "99baf4c03594",
+  "name": "City of Carouge",
+  "ort": "Carouge",
+  "in_ort": "in the city of Carouge",
+  "einleitung": "In Carouge, you buy your dog's tag at the town hall at any time. From 1 April, the tag of the current year is required.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "100 additional centimes, fee CHF 10",
+      "text": "In addition to the cantonal tax, the municipality levies 100 additional centimes, that is 100% of the cantonal tax. For a first dog, this comes to CHF 50 more (2025 scale of the cantonal tax administration). When you buy the tag, the town hall also charges a fee of CHF 10. Recipients of AHV and IV benefits (old-age and disability insurance) are exempt from it.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_carouge_medailles"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the parc des Halles",
+      "text": "In the parc des Halles, the city asks you to keep your dog on a leash (lead) for everyone's safety. Dog mess stations (caninettes) are available. Animals are banned from the play area.",
+      "quellen": [
+        "ge_carouge_halles"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "tag at the town hall, from 1 April",
+      "text": "You can obtain the tag at any time at the reception of the town hall, place du Marché 14. From 1 April each year, all dogs older than six months registered in the canton wear the tag of the year, fixed visibly to the collar. The previous year's tag is valid until 31 March. You present the confirmation of registration in AMICUS, the current liability insurance certificate for dog owners and the vaccination certificate with valid protection against rabies.",
+      "quellen": [
+        "ge_carouge_medailles"
+      ]
+    }
+  ]
+}

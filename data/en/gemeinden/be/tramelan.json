@@ -1,0 +1,46 @@
+{
+  "id": "tramelan",
+  "kanton": "be",
+  "bfs": 446,
+  "uebersetzt_aus": "fr",
+  "original": "90e6363fdaf9",
+  "name": "Tramelan",
+  "ort": "Tramelan",
+  "in_ort": "in Tramelan",
+  "hinweis_heute": "In Tramelan, your dog must be kept on a leash (lead) all year in the built-up area.",
+  "einleitung": "The local rules are in the règlement de police administrative (administrative police regulations) and in the règlement concernant les émoluments (fees regulations) (version of both regulations: 2021).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "between CHF 50 and CHF 150 per year",
+      "text": "You are liable for the dog tax if you are resident in the municipality on 1 August. The Conseil municipal (municipal council) sets the amount by ordinance, within a range of CHF 50 to CHF 150. The amount varies by category: isolated and operated farm, or the rest of the municipal territory. Version of the regulations: 2021.",
+      "quellen": [
+        "be_tramelan_emoluments"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the built-up area",
+      "text": "In the built-up area, you keep your dog on a leash (lead) and pick up its droppings. Outside the built-up area, your dog must stay constantly within your sight and under your control. In catering establishments where dogs are tolerated, you keep it strictly on a leash. For an aggressive or dangerous dog, the municipal authority can order a muzzle or other measures. For a guard dog, a training certificate is required. Version of the regulations: 2021.",
+      "quellen": [
+        "be_tramelan_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "compulsory",
+      "text": "If you are the owner or keeper of a dog, you must register it. An annual tax is due for each dog. Version of the regulations: 2021.",
+      "quellen": [
+        "be_tramelan_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "If you break the règlement de police administrative, for example the rules on the leash, you are liable to a fine of at most CHF 5000. The penalties provided for by cantonal and federal law are reserved. In the case of a minor offence, a warning can replace the fine. Version of the regulations: 2021.",
+      "quellen": [
+        "be_tramelan_police"
+      ]
+    }
+  ]
+}

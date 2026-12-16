@@ -1,0 +1,69 @@
+{
+  "id": "thonex",
+  "kanton": "ge",
+  "bfs": 6640,
+  "uebersetzt_aus": "fr",
+  "original": "4c60ad4dcff5",
+  "name": "Thônex",
+  "ort": "Thônex",
+  "in_ort": "in Thônex",
+  "einleitung": "In Thônex, the règlement communal relatif aux espaces verts (municipal regulations on green spaces), of 2 February 2021 and amended on 13 June 2023, requires you to keep your dog on a leash (lead) on the paths of parks, promenades and other green spaces, including the voie verte. The municipality signals off-leash areas for dogs in the bois de Belle-Idée and along the Seymaz, as well as dog parks in the parcs Marcelly and François-Auguste Châtrier.",
+  "freilaufzonen": [
+    {
+      "name": "Bois de Belle-Idée",
+      "text": "Off-leash area for dogs, except on the Vita course."
+    },
+    {
+      "name": "Seymaz and chemin Ladame",
+      "text": "Off-leash area for dogs along the Seymaz and chemin Ladame."
+    },
+    {
+      "name": "Parc Marcelly",
+      "text": "Fenced dog park. Your dog may run free there, under your supervision."
+    },
+    {
+      "name": "Parc François-Auguste Châtrier",
+      "text": "Dog park next to the fire station. The park is on avenue de Thônex."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_thonex_chiens",
+    "ge_thonex_balades"
+  ],
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "100 additional centimes from 2021 to 2025",
+      "text": "In addition to the cantonal tax, the municipality levies additional centimes: 100 centimes, that is 100% of the cantonal tax, each year from 2021 to 2025 according to the table of the cantonal tax administration. For a first dog, this came to CHF 50 more.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "paths of green spaces, including the voie verte",
+      "text": "The municipal regulations on green spaces apply to parks, promenades, public gardens, lawns and other green spaces, including the voie verte. Your dog may use their paths and walkways if it is kept on a leash. The lawns, flower beds and plantings of the green spaces are banned to it, as are school yards, playgrounds and paddling pools, and the immediate surroundings of the latter. Version of the regulations: 2023.",
+      "quellen": [
+        "ge_thonex_espaces"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "tag at the municipal police, before 31 March",
+      "text": "Tags are available all year at the counter of the municipal police, avenue Tronchet 13A, Monday to Friday from 8 to 12 h. You present the confirmation of the dog's registration in AMICUS, the liability insurance certificate for dog owners for the current year and the vaccination record with a valid rabies vaccination. If you have just acquired your dog, you can obtain the tag during the year. After that, you renew it every year before 31 March.",
+      "quellen": [
+        "ge_thonex_chiens",
+        "ge_thonex_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "from CHF 100 to CHF 40'000",
+      "text": "If you break the municipal regulations on green spaces, the municipal police can impose an administrative fine of CHF 100 to CHF 40'000 on you, set according to the seriousness of the offence. It can also ban you from entering school yards and municipal parks. This ban applies immediately, even if you appeal. You can appeal within 30 days of its notification to the Conseil administratif (executive council), in writing and with reasons. Version of the regulations: 2023.",
+      "quellen": [
+        "ge_thonex_espaces"
+      ]
+    }
+  ]
+}
