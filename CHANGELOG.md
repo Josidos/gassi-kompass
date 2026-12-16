@@ -2,6 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-16, Sitzung am Nachmittag: Kantonsvergleich und Liste der Hundezonen
+
+- Zwei der vier Umbauten aus der Nacht sind abgenommen und veröffentlicht. Gebaut hat sie je ein Unteragent auf Opus in einem eigenen Klon und Zweig nach seiner Vorgabe, die Sitzung hat die Zweige zusammengeführt (ein Konflikt in der Seitenliste von `tests/tippflaechen.js`, von Hand gelöst), neu gebaut und getestet. Beide Vorgaben sind gelöscht.
+- Neu: **Zwei Kantone vergleichen**, `/vergleich/` in vier Sprachen (`seite_vergleich()`, `assets/vergleich.js`). Zwei Kantone wählen, sieben Themen nebeneinander, nur aus `karten`, `vergleich` und `wald`. Der Vermerk «unterschiedlich geregelt» steht nur, wo der Generator den Unterschied sicher kennt (Ton bei Haftpflicht, Kurs und Rassen, Daten zum Wald), die Seite schreibt nie «gleich». `/vergleich/#zh-be` wählt beide Kantone vor. Jede Kantonsseite verlinkt die Seite mit ihrem Kanton, die Startseite führt sie unter den Themen.
+- Neu: **Liste der Hundezonen** auf `/zh/zuerich/karte/` und ihren Sprachfassungen (`zonenliste()`, `assets/zonenliste.js`): alle 728 Flächen nach Art gruppiert, mit Suchfeld und Wahl der Art, ohne Karte und ohne fremden Abruf benutzbar. Vorher waren 721 Flächen nur mit Zeiger oder Finger auf der Karte erreichbar. Mit geladener Karte zeigt jeder Eintrag «Auf der Karte zeigen». Die Seite ist jetzt 110 bis 135 kB gross (vorher rund 11 kB).
+- Abnahme: Bilder beider Umbauten bei 390 Pixeln angesehen (hell und dunkel), Skripte gelesen (kein Abruf, Text nur mit `textContent`). Nachgebessert auf Verlangen der Sitzung: Beim Filtern nennt die Zeile jeder Gruppe die Treffer («9 von 69 Flächen mit Leinenpflicht»).
+- Noch in Arbeit: das Gerüst für die Themen Reisen, Wild und Weide und Hunde mit besonderer Aufgabe sowie gemerkte Orte und «Standort verwenden». Beide Unteragenten wurden um 02:45 Uhr vom Nutzungslimit unterbrochen (15 Agenten gleichzeitig waren zu viel für das Fenster von fünf Stunden) und arbeiten seit 14:00 Uhr weiter.
+
 ## 2026-12-16, Lauf: Nachprüfen Kanton Zürich, Genf, Lausanne, Kanton Neuenburg
 
 - Takt: Mittwoch, regulärer Arbeitstag. Keine der Bedingungen für den täglichen Takt trifft zu: kein Sonderlauf «fällig» (die vier Umbauten laufen in der Sitzung), keine Übersetzung fehlt, kein Kanton offen, in Abschnitt 9.4 nur zurückgestellte Kantone, nichts «BEREIT», Vorrat ohne «offen».
@@ -86,11 +94,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Verbrauch laut den Meldungen der Unteragenten: rund 1,9 Millionen Token auf Opus für die zehn Aufträge, rund 0,4 Millionen auf Sonnet für die Übersetzungen.
 - Abholliste: 98 Einträge gestrichen (verwendet, zu dünn, zurückgestellt oder von `robots.txt` gesperrt), 6 neu für Echallens, Klosters, Reconvilier, Péry-La Heutte und Buchillon. Klickliste: neu Naters, Stein am Rhein und Leuk. Vorrat: keine Gemeinde mehr «offen», Solothurn und Wil als «duenn» vermerkt.
 - Neu im Repository: `tools/staffel/` (Auftragsvorlage, Zitatprüfung, Torwächter, Einsammeln). Handbuch: Erfahrungen und Regeln für eine Staffel in `handbuch/kette-parallel.md`, eine Zeile im Aufbau von `CLAUDE.md`.
-
-## 2026-12-11, Parallel-Lauf vorrat-10: Prilly, Visp ergänzt
-
-- Parallel-Lauf der Staffel «Vorrat» (Unteragent auf Opus, nur aus den Texten des Abholdienstes), eingesammelt von der Sitzung.
-- Prilly (VD), `data/fr-ch/gemeinden/vd/prilly.json` (Originalfassung fr): neue Karte «Annonce» aus der Seite «Inscription d'un chien» (Abholdienst, geholt 11. Dezember 2026): Anmeldung online mit dem Formular der Gemeinde, eigenes Formular für Tod oder Wegzug. Neue Quelle `vd_prilly_inscription`. Keine Frist und keine Steuer: Die Seite nennt beides nicht. Die allgemeine Adresse der Verwaltung im Kopf der Seite ist nicht als Anmeldestelle bezeichnet und darum weggelassen. `geprueft` nicht geändert, Übersetzungen nicht nachgeführt (veraltet).
-- Visp (VS), `data/gemeinden/vs/visp.json`: Karte «Anmeldung» ergänzt aus dem «Pflichtenheft Hundehalter» der Regionalpolizei Visp vom Januar 2024 (Abholdienst, geholt 11. Dezember 2026): Ersthaltende melden sich vorgängig, Adress- und Halterwechsel melden, Kursnachweis bis Ende Jahr abgeben, bei Änderung oder Ablauf der Versicherung neue Bestätigung schicken. Neue Quelle `vs_visp_pflichtenheft`. Kein Widerspruch zur Seite: CHF 195, Frist 31. März 2024 und Busse bis zum Dreifachen stimmen mit der Anzeige 2024 überein. Das Pflichtenheft ist keine neuere Ausgabe als die Anzeige und sagt nichts zu Leinenpflicht und Hundezonen. `geprueft` nicht geändert, Übersetzungen nicht nachgeführt.
-- Abnahme durch die Sitzung: 8 Zitate wörtlich im abgeholten Text gefunden (Programm), die Änderungen an Prilly und Visp gelesen, keine Änderung nötig.
 

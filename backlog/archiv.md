@@ -822,3 +822,14 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### backlog/gemeinden.md, Kandidaten aus externer Recherche (29.11.2026, ungeprüft)
 
 - [x] Rorschach (SG): Verfügung des Stadtrats (Stadtbericht vom 16. April 2025): Leine an der Seepromenade, Hundeverbot auf allen Schulanlagen. Volltext der Verfügung fehlt. Erledigt 2026-12-14: Seite aus Mitteilung des Stadtrats vom 16. April 2025 (Steuer CHF 120, Leine Seepromenade, Verbot Schulanlagen) und Seite «Hundelösung» (Anmeldung).
+
+## Archiviert am 2026-12-16
+
+### BACKLOG.md, 5. Umbauten am Generator
+
+- [x] (erledigt 16.12.2026 in der Sitzung, `handbuch/generator.md`, «Liste der Flächen») **Hundezonen als Liste mit Filter**: alle 728 Flächen der Stadt Zürich unter der Karte, ohne Karte benutzbar.
+- [x] (erledigt 16.12.2026 in der Sitzung, `handbuch/generator.md`, «Zwei Kantone vergleichen») **Zwei Kantone vergleichen**: `/vergleich/` in vier Sprachen.
+
+### backlog/spaeter.md, Ideen für später
+
+- [x] Kantone direkt vergleichen: zwei Kantone wählen und nur die Unterschiede sehen (für den Umzug). Erledigt am 2026-12-16: Seite `/vergleich/` (Vorgabe `backlog/vorgabe-vergleich.md`, siehe «Zwei Kantone vergleichen» in `handbuch/generator.md`). Sie zeigt alle sieben Zeilen nebeneinander und vermerkt Unterschiede nur, wo der Generator sie sicher kennt.
