@@ -1,0 +1,166 @@
+{
+  "id": "vd",
+  "uebersetzt_aus": "fr",
+  "original": "53bf786f6b79",
+  "kurz": "VD",
+  "wald": {
+    "saison": true,
+    "von": "04-01",
+    "bis": "07-15",
+    "wo": "in the forest, at the forest edge and on adjoining meadows in agricultural zones",
+    "quellen": [
+      "vd_rlfaune",
+      "vd_laisse"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in the forest, at the forest edge and on adjoining meadows in agricultural zones, 1 April to 15 July",
+      "at all times on pastures occupied by livestock",
+      "in cantonal wildlife reserves and cantonal bird reserves, in federal hunting reserves (districts francs fédéraux) and in waterfowl and migratory bird reserves",
+      "in wildlife quiet zones during the periods of restricted access, and in nature reserves and protected natural sites according to the rules specific to the site",
+      "on a short leash (lead) in buildings open to the public, on public transport, in school grounds and on children's playgrounds, if dogs are not banned there",
+      "on a short leash at public events",
+      "in public places where your municipality requires a leash",
+      "wherever you cannot control your dog by voice or gesture, with a muzzle if necessary"
+    ],
+    "quellen": [
+      "vd_rlfaune",
+      "vd_lpolc",
+      "vd_laisse"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The cantonal law does not itself name any places where dogs are banned. It leaves this choice to the municipalities.",
+    "punkte": [
+      "public places that your municipality bans dogs from",
+      "buildings open to the public, public transport, school grounds and children's playgrounds where dogs are not allowed"
+    ],
+    "quellen": [
+      "vd_lpolc"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for every dog",
+      "text": "Every dog owner must have liability insurance. The law sets no minimum amount. For a potentially dangerous dog, the insurance must be in the name of the keeper.",
+      "quellen": [
+        "vd_lpolc",
+        "vd_rlpolc"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Depends on the dog",
+      "ton": "note",
+      "wert": "72 hours for potentially dangerous dogs",
+      "text": "The courses that were compulsory for all dog keepers were abolished on 1 January 2017. Courses remain compulsory for potentially dangerous dogs: after the test of manageability, obedience and control (TCOM, test de conductibilité, d'obéissance et de maîtrise), you attend 72 hours of dog training courses with your dog over two years at most. The course must start within 45 days after the test. If the test result is favourable, the office may exempt you from the course or shorten it. For other dogs, courses can be ordered as a measure in an individual case.",
+      "quellen": [
+        "vd_police_chiens",
+        "vd_rlpolc",
+        "vd_lpolc"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "2 weeks",
+      "ton": "note",
+      "wert": "Municipality and database",
+      "text": "As the owner, you report to the database and to the municipal administration, within two weeks, that you have acquired a dog, passed it on, changed address or that it has died. Every dog must wear a collar or a tag showing the name and contact details of its keeper. If you keep a potentially dangerous dog, you report it to the cantonal veterinary office without delay.",
+      "quellen": [
+        "vd_lpolc",
+        "vd_rlpolc"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 100 to the canton, plus the municipality",
+      "text": "The cantonal tax is CHF 100 per dog, registration included. The municipal tax is added to it. Its amount is set by the decree of your municipality. The tax is owed by the person who owns the dog on 1 January. It is halved in particular for dogs born after 30 June and for dogs, other than hunting dogs, acquired from 1 July. Dogs under three months old at the end of the year are exempt, as are recipients of AVS/AI supplementary benefits or of the revenu d'insertion (social integration income). By decision of the Département des finances (finance department), guide dogs and assistance dogs, army and police dogs and avalanche dogs serving an authority are also exempt.",
+      "quellen": [
+        "vd_impot",
+        "vd_ricc"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Permit",
+      "ton": "must",
+      "wert": "3 breeds and their crosses",
+      "text": "Keeping a potentially dangerous dog requires a permit. This covers the American Staffordshire Terrier (Amstaff), the American Pit Bull Terrier and the Rottweiler, as well as dogs of which one parent belongs to one of these breeds. The canton gives the American Bully as an example. The permit costs CHF 800. You must be of age, provide an extract from the criminal record and, as soon as your dog is twelve months old, pass the test of manageability, obedience and control (TCOM) with it. Breeding these dogs and importing them for trade are banned. At public events, they wear a muzzle or a dental guard. To keep another dog in the same household, you also need a permit (CHF 100).",
+      "mehr": {
+        "titel": "Show the list",
+        "punkte": [
+          "American Staffordshire Terrier (Amstaff)",
+          "American Pit Bull Terrier",
+          "Rottweiler",
+          "dogs of which one parent belongs to one of these breeds"
+        ]
+      },
+      "quellen": [
+        "vd_rlpolc",
+        "vd_lpolc",
+        "vd_cpd",
+        "vd_police_chiens"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Control and short leash",
+      "text": "You must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash and, if necessary, wear a muzzle. A dog is considered stray if it is more than 200 metres from you in open terrain, more than 200 metres from your home or, in the forest, out of your sight. Anyone walking other people's dogs may have only two at a time. If your dog bites a person or an animal, you report it to the cantonal veterinary office or to the nearest police station. An offence against the loi sur la police des chiens (dog police act) is punishable by a fine of up to CHF 20 000.",
+      "quellen": [
+        "vd_lpolc",
+        "vd_rlfaune"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "1.4. to 15.7., in the forest, at the forest edge and on adjoining meadows",
+    "haft": "compulsory, no minimum amount in the law",
+    "kurs": "only for potentially dangerous dogs (72 hours)",
+    "rassen": "permit for Amstaff, American Pit Bull Terrier, Rottweiler and crosses",
+    "steuer": "CHF 100 to the canton, plus the municipality",
+    "anm": "within two weeks, municipality and database"
+  },
+  "umzug": {
+    "text": "If you arrive in the canton with a dog, you report your new address to the database and to the municipal administration within two weeks. To keep an Amstaff, an American Pit Bull Terrier, a Rottweiler or a cross of these breeds in the canton, you need a permit. You report the dog to the cantonal veterinary office without delay. The application is sent by post to the DGAV, Ch. du Marquisat 1, 1025 St-Sulpice.",
+    "quellen": [
+      "vd_lpolc",
+      "vd_cpd",
+      "vd_rlpolc"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Vaud, the canton has entrusted the keeping of the register of found animals to the Société vaudoise pour la protection des animaux (SVPA, Vaud animal protection society). If you have lost your dog, you must report it to the police or the cantonal pound without delay. A stray dog must be reported to the police.",
+    "punkte": [
+      "Dog found: you can bring it to one of the three shelters during their opening hours. Otherwise, you report it to the police or the shelters.",
+      "SVPA: telephone 021 784 8000, day and night, all week, or the \"lost/found animal\" forms on its website. The SPA de La Côte and the SPA du Haut-Léman pass their lists of found animals on to the SVPA.",
+      "Dog lost: report it without delay to the police or the cantonal pound. The shelters also offer reporting forms.",
+      "A stray dog is seized and put in the pound. The costs of identification, intervention and boarding are borne by the keeper.",
+      "Animals that are not claimed within 2 months of their admission to the pound are placed with a new keeper."
+    ],
+    "quellen": [
+      "vd_perdus",
+      "vd_lpolc",
+      "vd_rsfa"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Vaud, running shelters, boarding kennels or other animal care services requires a permit beyond five places. To give dog training courses, you also need a permit.",
+    "punkte": [
+      "Care: you apply with the canton's form for a boarding kennel or animal shelter with more than five places or a care service for more than five animals. It is sent to the cantonal service responsible for animal protection.",
+      "Training: the canton publishes the list of approved dog trainers, by profile, as well as of persons authorised by the DGAV to give bite accident prevention courses."
+    ],
+    "quellen": [
+      "vd_protection",
+      "vd_form_pension",
+      "vd_educateurs"
+    ]
+  }
+}

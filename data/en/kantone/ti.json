@@ -1,0 +1,181 @@
+{
+  "id": "ti",
+  "uebersetzt_aus": "it",
+  "original": "d3326950ab99",
+  "kurz": "TI",
+  "wald": {
+    "saison": false,
+    "text": "The dog law does not provide for a period in which a leash (lead) is compulsory in the forest. The general rule applies all year round: leash in places frequented by the public or by other animals.",
+    "quellen": [
+      "ti_lcani_rl"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "all year round in places frequented by the public or by other animals",
+      "muzzle, if the circumstances require it",
+      "in public areas, dogs of breeds subject to restrictions are led only one at a time",
+      "in the off-leash areas set up by the Municipi (municipal executives), the rules of the municipality apply"
+    ],
+    "quellen": [
+      "ti_lcani_rl"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The cantonal law does not list any places where dogs are banned. The Municipi regulate the keeping of dogs by a municipal ordinance.",
+    "punkte": [
+      "places set by the ordinance of your municipality"
+    ],
+    "quellen": [
+      "ti_lcani_rl"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "min. CHF 3 million",
+      "text": "Every dog owner must take out liability insurance for damage caused by the dog, extended to occasional keepers, for a minimum amount of three million francs. The proof must be presented at registration. If it is missing, the municipality sets a deadline of three months at most. Fixed penalty: CHF 80.",
+      "quellen": [
+        "ti_rcani",
+        "ti_lcani_rl"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "theory course of 6 hours",
+      "text": "From 1 September 2026, anyone who takes a dog for the first time or has not kept one for more than ten years must attend the basic course, whatever the breed: two theory sessions totalling 6 hours, CHF 120 per participant. The course must be completed before you take the dog. The only proof of previous keeping is registration in AMICUS. Fixed penalty: CHF 150. For breeds subject to restrictions, a course and two tests are added. The list of courses offered by the dog trainers authorised by the Ufficio del veterinario cantonale (UVC, cantonal veterinary office) is published on the website of the Associazione Ticinese Istruttori Cinofili (ATIC, Ticino dog trainers' association). Enrolment is online, on the ATIC platform.",
+      "quellen": [
+        "ti_uvc_corso",
+        "ti_rcani",
+        "ti_lcani_rl"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "Municipality and AMICUS",
+      "text": "The municipality of residence registers you as a keeper in the AMICUS database. At registration, you present the certificate of the basic course and proof of insurance. The dog is microchipped within three months of birth. A change of address goes through the municipality, a change of keeper is reported online in AMICUS. Failure to register or to report changes: fixed penalty of CHF 80.",
+      "quellen": [
+        "ti_rcani",
+        "ti_uvc_anagrafe"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 75 to 125, according to the municipality",
+      "text": "For every dog older than 3 months, you pay a yearly tax. The municipality sets it between CHF 75 and CHF 125 and collects it. Of this amount, CHF 25 go to the Fondo per il soccorso degli animali (animal relief fund) and CHF 40 to the canton. No tax for the year if the dog died before 1 April or if you took it after 30 September.",
+      "quellen": [
+        "ti_lcani_rl",
+        "ti_rcani"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Permit",
+      "ton": "must",
+      "wert": "list of breeds subject to restrictions",
+      "text": "For dogs of the listed breeds born after 1 April 2009, and for their crosses, you need a permit from the UVC before you take possession of the dog. The application goes to the Municipio with the official form and an extract from the criminal record. Cost: CHF 350. A recognised course and two tests follow: the first between the 9th and the 13th month, the second between the 2nd and the 3rd year of the dog's age. The restrictions also apply if you stay in Ticino with the dog for at least 30 days a year.",
+      "mehr": {
+        "titel": "Show the complete list",
+        "punkte": [
+          "Bull Terrier e Bull Terrier Miniature",
+          "Staffordshire Bull Terrier",
+          "American Staffordshire Terrier",
+          "American pit bull",
+          "Rottweiler",
+          "Fila Brasileiro",
+          "Dogo argentino",
+          "Alano (Deutsche Dogge)",
+          "Bulldog americano",
+          "Dogue de Bordeaux",
+          "Mastiff",
+          "Bullmastiff",
+          "Mastino napoletano",
+          "Tosa Inu",
+          "Cane Corso",
+          "Cane pastore del Caucaso",
+          "Cane pastore della Ciarplanina",
+          "Cane pastore dell'Asia centrale",
+          "Cane pastore dell'Anatolia",
+          "Mastino del Tibet",
+          "Presa canario (if acquired after 1 January 2026)",
+          "Pastore tedesco",
+          "Pastori belga (Groenendael, Laekenois, Malinois, Tervueren)",
+          "Pastore olandese",
+          "Cane lupo cecoslovacco",
+          "Pastore della Beauce",
+          "Komondor",
+          "Kuvasz",
+          "Pastore dei Tatra",
+          "Pastore della Russia meridionale",
+          "Cane lupo di Saarloos (if acquired after 1 January 2026)",
+          "Dobermann"
+        ]
+      },
+      "quellen": [
+        "ti_uvc_razze",
+        "ti_rcani"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "dog mess and escape",
+      "text": "Pick up your dog's mess and put it in the bins provided: fixed penalty of CHF 200. Failure to comply with the leash requirement: CHF 80. You must take precautions so that the dog does not escape and report an escape to the police immediately. Offences against the law can cost up to CHF 20 000.",
+      "quellen": [
+        "ti_lcani_rl",
+        "ti_rcani"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "no period, leash in places frequented by the public",
+    "haft": "compulsory, min. CHF 3 million",
+    "kurs": "theory course of 6 hours for first-time owners",
+    "rassen": "list with permit, CHF 350",
+    "steuer": "CHF 75 to 125, according to the municipality",
+    "anm": "registration with the municipality, AMICUS"
+  },
+  "umzug": {
+    "text": "If you move to Ticino with a dog of a breed subject to restrictions, you submit the permit application within 30 days and attend the course within 6 months.",
+    "quellen": [
+      "ti_rcani"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Ticino, the Consiglio di Stato (cantonal government) has instructed the UVC to receive reports of found animals. Anyone who finds a lost animal must inform its owner or, if the owner is not known, report the find (art. 720a of the Swiss Civil Code).",
+    "punkte": [
+      "If your dog escapes, you must report it to the police immediately (art. 7 para. 3 LCani).",
+      "If neither the owner nor the keeper of a dog can be found, the dog is handed over to a recognised animal protection society or another body with similar competence, for placement at the expense of the canton. If the owner or the keeper is found afterwards, the costs are borne by the owner or, failing that, by the keeper (art. 3 para. 3 LCani).",
+      "Before you report a found dog, check whether it has a microchip. You can turn to the municipal police, an animal protection society or a vet.",
+      "On the UVC website you find the active reports and the reporting form.",
+      "If the owner is not found within two months of the publication of the report, the person who found the animal becomes its owner, provided that they have met the reporting obligations (art. 722 of the Swiss Civil Code).",
+      "If you hand the animal over to a shelter and give up possession, the shelter can dispose of it freely after two months.",
+      "UVC: Via Dogana 16, 6501 Bellinzona, telephone 091 814 41 00."
+    ],
+    "quellen": [
+      "ti_uvc_smarriti",
+      "ti_lcani_rl"
+    ]
+  },
+  "gewerbe": {
+    "text": "In Ticino, you need a permit from the UVC for a boarding kennel or animal shelter with more than 5 places and for animal care services, for example walking animals or looking after them at the keeper's home. Dog trainers who give the compulsory basic course must be authorised by the canton.",
+    "punkte": [
+      "For these care activities, you must complete specialist training. The application is submitted with the UVC form for boarding kennels and animal shelters, animal care services, breeding operations and professional holdings of pets.",
+      "Dog trainers: the competent cantonal authority authorises the dog trainers qualified to give the basic course (art. 9 RCani). The permit covers the basic course. On the UVC website you find the list of courses offered by the authorised dog trainers."
+    ],
+    "quellen": [
+      "ti_uvc_professionali",
+      "ti_rcani",
+      "ti_uvc_corso"
+    ]
+  }
+}
