@@ -1,0 +1,68 @@
+{
+  "id": "cortaillod",
+  "kanton": "ne",
+  "bfs": 6408,
+  "uebersetzt_aus": "fr",
+  "original": "7318c88c7cbb",
+  "name": "Cortaillod",
+  "ort": "Cortaillod",
+  "in_ort": "in Cortaillod",
+  "hinweis_heute": "In Cortaillod, dogs must be kept on a leash (lead) on the Sentier du Lac.",
+  "einleitung": "The local rules on dogs are in chapter X of the règlement de police (police regulation) of 25 April 2017 (version of June 2020) and in a decree of the Conseil communal (municipal council) on the Sentier du Lac (lakeside path), in force since 1 September 2025.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog per year",
+      "text": "The annual tax is CHF 120 per dog. This amount includes the share of the tax due to the State as well as the registration fee. The tax is annual and indivisible. It is halved if the dog dies in the first half of the year: the municipality refunds half the tax if the death occurs up to 30 June. The tax is not due for a dog transferred from another municipality in the canton of Neuchâtel that has already paid the tax. Dogs under three months, assistance dogs, livestock guardian dogs subsidised by the Confederation and other dogs listed in the regulation are exempt. If you do not pay in time, you are formally summoned to do so within eight days.",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal administration, chemin des Draizes 2",
+      "text": "Anyone living in the municipality who acquires a dog reports it without delay to the municipal administration, chemin des Draizes 2. If you have never had a dog, you register your dog with the municipality together with its vaccination record, if it already has one. The municipality opens an account for you in the AMICUS database, and then a vet registers your dog there. If you already have a dog or an AMICUS account, you have the new dog registered by a vet and inform the municipality. A change of owner is reported to the municipality with the name and address of the new owner. A death is reported by the vet in AMICUS or to the municipality with a supporting document. Dogs that are not declared are reported to the Service de la consommation et des affaires vétérinaires (consumer protection and veterinary affairs service).",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on the Sentier du Lac, if not under control",
+      "text": "On the Sentier du Lac, the walking route along the shore of Lake Neuchâtel in the territory of Cortaillod, dogs must be kept on a leash, to protect wildlife. The section concerned is shown on the plan that is part of the decree of 28 July 2025. Elsewhere, you must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. It is forbidden to let your dog stray, range in search of game, pursue or hunt wild animals.",
+      "quellen": [
+        "ne_cortaillod_sentier",
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "beach, sports grounds and playgrounds, swimming in the harbour",
+      "text": "Dogs are not allowed on the beach or on sports grounds and playgrounds. Dogs are not allowed to swim in the harbour.",
+      "quellen": [
+        "ne_cortaillod_chiens",
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "public land, meadows, pastures, vineyards",
+      "text": "You make sure that your dog does not foul public land, meadows, pastures and vineyard and farm land. Otherwise, you take all useful measures to clean the spot. If your dog's barking disturbs the neighbours, you take the necessary measures to stop it.",
+      "quellen": [
+        "ne_cortaillod_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 10 000",
+      "text": "An infringement of the police regulation is punishable by a fine of up to CHF 10 000. The stricter provisions of cantonal and federal law are reserved. An infringement of the decree on the Sentier du Lac is punished according to cantonal legislation.",
+      "quellen": [
+        "ne_cortaillod_police",
+        "ne_cortaillod_sentier"
+      ]
+    }
+  ]
+}

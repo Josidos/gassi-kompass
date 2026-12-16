@@ -1,0 +1,49 @@
+{
+  "id": "milvignes",
+  "kanton": "ne",
+  "bfs": 6416,
+  "uebersetzt_aus": "fr",
+  "original": "117a8a05b879",
+  "name": "Milvignes",
+  "ort": "Milvignes",
+  "in_ort": "in Milvignes",
+  "hinweis_heute": "In Milvignes, dogs must be kept on a leash (lead) all year on the west shore of the lake at Auvernier, on the west side of the beach at Colombier, in the harbour area, on Planeyse, in the immediate surroundings of schools and in the vineyard areas.",
+  "einleitung": "The local rules are in the règlement général de police (general police regulation) of 10 September 2020. The dog tax is set by the implementing regulation on municipal taxes and fees, approved by the Conseil d'État (cantonal government) on 20 May 2015.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog per year",
+      "text": "The municipality charges an annual tax of CHF 120 per dog. For an evaded tax, the police regulation provides for an administrative fine of up to twice the tax. Version of the regulation on taxes: 2015.",
+      "quellen": [
+        "ne_milvignes_taxes",
+        "ne_milvignes_habitants",
+        "ne_milvignes_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "lake shores, harbour area, Planeyse, surroundings of schools, vineyards",
+      "text": "All year, you keep your dog on a leash on the west shore of the lake at Auvernier, on the west side of the beach at Colombier, in the harbour area, on Planeyse and in the immediate surroundings of schools. From 1 October to 30 April, a leash is also compulsory on the east shore of the lake at Auvernier. In the vineyard areas, a leash is compulsory when access is not banned by the grape harvest ban (ban des vendanges). Every year, the municipality places the vineyards under a ban from the ripening of the grapes (véraison). Subject to these rules and to the leash requirement in the forest from 15 April to 30 June, walks off the leash are allowed all year on the footpaths of Milvignes. However, you must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. Aggressive dogs must be kept on a leash or wear a muzzle. You make sure that your dog does not foul public land, meadows and pastures. Otherwise, you clean the spot. A dog straying on public land is taken in by the Service de la sécurité publique (public security service).",
+      "quellen": [
+        "ne_milvignes_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Colombier beach, playgrounds, east shore of the lake at Auvernier from 1 May to 30 September",
+      "text": "All year, dogs are banned on the beach at Colombier and on playgrounds. From 1 May to 30 September, dogs are banned from the east shore of the lake at Auvernier. The rest of the year, they are allowed there on a leash.",
+      "quellen": [
+        "ne_milvignes_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the residents' registration office of Colombier",
+      "text": "You register your dog at the residents' registration office (contrôle des habitants) of Colombier, rue Haute 20. You give the animal's chip number and send a copy of the vaccination record. Your dog is then entered in the dog database for Switzerland. You must report every change in the AMICUS database.",
+      "quellen": [
+        "ne_milvignes_habitants",
+        "ne_milvignes_police"
+      ]
+    }
+  ]
+}

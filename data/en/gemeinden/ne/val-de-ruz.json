@@ -1,0 +1,56 @@
+{
+  "id": "val-de-ruz",
+  "kanton": "ne",
+  "bfs": 6487,
+  "uebersetzt_aus": "fr",
+  "original": "8d81059700c0",
+  "name": "Val-de-Ruz",
+  "ort": "Val-de-Ruz",
+  "in_ort": "in Val-de-Ruz",
+  "einleitung": "The local rules are in the règlement de police (police regulation) of 26 October 2016, in force since 1 January 2017 and amended on 14 December 2020 and 31 October 2022.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog per year",
+      "text": "The municipality charges an annual tax of CHF 120 per dog. According to the implementing regulation on taxes and fees, the tax is set at the maximum amount provided for by cantonal law. The exemptions are set by the police regulation. If you do not pay the tax, you are liable to a fine of an amount equal to the evaded tax.",
+      "quellen": [
+        "ne_valderuz_animaux",
+        "ne_valderuz_taxes",
+        "ne_valderuz_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public gardens, in the forest from 15 April to 30 June",
+      "text": "In public gardens, you must keep your dog on a leash (lead). Elsewhere, you must be able to control your dog by voice or gesture. Otherwise, it must be kept on a leash. From 15 April to 30 June, dogs must be kept on a leash in the forest. Aggressive dogs must be kept on a leash and wear a muzzle. You make sure that your dog does not foul public and private land. Otherwise, you take all useful measures to clean the spot.",
+      "quellen": [
+        "ne_valderuz_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, playgrounds, food shops",
+      "text": "It is forbidden to bring dogs into cemeteries. Premises for the sale of food, playgrounds and ornamental flower beds are closed to dogs. In public gardens, pets are not allowed on children's playgrounds.",
+      "quellen": [
+        "ne_valderuz_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the residents' registration office of Cernier",
+      "text": "You register your dog at the residents' registration office (contrôle des habitants) of Cernier. You give the animal's chip number and send a copy of the vaccination record. Your dog is then entered in the AMICUS database. The police regulation also requires you to declare the dog every year before 31 January.",
+      "quellen": [
+        "ne_valderuz_animaux",
+        "ne_valderuz_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 10 000",
+      "text": "Infringements of the police regulation are punishable by a fine of up to CHF 10 000. Infringements of the rules on dog droppings are reported under the simplified reporting procedure (procédure de dénonciations simplifiées).",
+      "quellen": [
+        "ne_valderuz_police"
+      ]
+    }
+  ]
+}

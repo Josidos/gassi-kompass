@@ -1,0 +1,48 @@
+{
+  "id": "cressier",
+  "kanton": "ne",
+  "bfs": 6452,
+  "uebersetzt_aus": "fr",
+  "original": "1dd29b5f934b",
+  "name": "Cressier",
+  "ort": "Cressier",
+  "in_ort": "in Cressier",
+  "einleitung": "The local rules on dogs are in chapter 8 of the règlement de police (police regulation), adopted by the Conseil général (general council) on 30 October 2008. The amount of the tax is set by a decree of the Conseil général of 11 December 2021, in force since 1 January 2022.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog per year",
+      "text": "All dog owners pay an annual tax of CHF 100 for each dog. This tax includes the tax due to the State as well as the registration fee. If your dog dies, the municipality refunds half the annual tax if the death occurs up to 30 June. According to the police regulation, if you acquire a dog during the year, you pay the full tax before 1 July and half the tax after 30 June. Nothing is due if the previous owner has already paid the tax for the year or if the dog comes from another municipality in the canton of Neuchâtel where the tax has already been paid. Version of the police regulation: 2008.",
+      "quellen": [
+        "ne_cressier_taxe",
+        "ne_cressier_chiens",
+        "ne_cressier_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal administration, rue Vallier 4",
+      "text": "If you live in Cressier and have a dog, you report it to the municipal administration, rue Vallier 4. If you have never had a dog, you register your dog with the municipality together with its vaccination record, if it already has one. The municipality opens an account for you in the AMICUS database, and then a vet registers your dog there. If you already have a dog or an AMICUS account, you have the new dog registered by a vet and inform the municipality. A change of owner is reported to the municipality with the name and address of the new owner. A death is reported by the vet in AMICUS or to the municipality with a supporting document. The police regulation also provides for a declaration every year, from 1 to 31 January, at the municipal office.",
+      "quellen": [
+        "ne_cressier_chiens",
+        "ne_cressier_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in forest from 15 April to 30 June, if not under control, aggressive dogs",
+      "text": "From 15 April to 30 June, dogs must be kept on a leash (lead) in the forest. All year, you must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. It is forbidden to let your dog stray, pursue or hunt wild animals. Aggressive dogs must be kept on a leash and wear a muzzle. When in heat, bitches must be shut in or kept on a leash. A dog whose owner does not follow these rules can be seized and put in the pound. Version of the police regulation: 2008.",
+      "quellen": [
+        "ne_cressier_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "not on public land",
+      "text": "You make sure that your dog does not foul public land. Otherwise, you take all useful measures to clean the spot. The amount of the fine is set by a decree of the Conseil communal (municipal council). If your dog's barking disturbs the neighbours, you are asked to take the necessary measures to stop it. Version of the police regulation: 2008.",
+      "quellen": [
+        "ne_cressier_police"
+      ]
+    }
+  ]
+}

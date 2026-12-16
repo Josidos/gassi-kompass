@@ -1,0 +1,56 @@
+{
+  "id": "courroux",
+  "kanton": "ju",
+  "bfs": 6709,
+  "uebersetzt_aus": "fr",
+  "original": "3a4ebedbdd9e",
+  "name": "Courroux",
+  "ort": "Courroux",
+  "in_ort": "in Courroux",
+  "hinweis_heute": "In Courroux, dogs must be kept on a leash (lead) on public roads, in spaces open to the public and on private land accessible to the public.",
+  "einleitung": "The mixed municipality (commune mixte) of Courroux regulates the keeping of dogs and the dog tax in a municipal regulation.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "public roads and spaces open to the public",
+      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, paddling pools, cemeteries, schools",
+      "text": "Dogs are banned from children's play areas, paddling pools, cemeteries and school complexes. Dogs for persons with disabilities kept on a leash are an exception.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal administration within 10 days",
+      "text": "If you arrive in the municipality with a dog, you report it when you register at the residents' registration office (contrôle des habitants), to have it entered in the municipal register. If you acquire a dog, including an additional dog, you register it at the municipal administration within 10 days. You also inform the municipal administration when you stop keeping a dog, for example after its death, a sale or a gift. For these notifications, the municipality provides forms at its virtual counter. Address: Commune mixte de Courroux, place des Mouleurs 1, 2822 Courroux.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 in the villages, CHF 55 for farms (2026)",
+      "text": "Anyone living in the municipality who keeps one or more dogs pays the tax. In 2026, it is CHF 80 in the villages and CHF 55 for farms, according to the fee list accepted by the municipal assembly of 8 December 2025. The reduced rate applies to dogs on isolated farms outside the building zone. Only dogs older than three months on 1 May are subject to the tax. Assistance dogs and dogs used in a public service are exempt. If you replace a dog during the year, you do not pay a new tax before the next official due date, but you have the new dog identified and report it to the municipal administration. The municipality sends the dog tax bill in May.",
+      "quellen": [
+        "ju_courroux_taxes2026",
+        "ju_courroux_chiens",
+        "ju_courroux_facturation"
+      ]
+    },
+    {
+      "titel": "Noise and dog mess",
+      "wert": "public peace and quiet, pick it up",
+      "text": "By day and by night, you take the necessary precautions so that your dog does not disturb public peace and quiet with its barking or howling. You make sure that it does not foul public roads, in particular pavements and grass verges, or private property. This also applies to the person you have entrusted it to. You remove the excrement that your dog leaves on public roads.",
+      "quellen": [
+        "ju_courroux_chiens"
+      ]
+    }
+  ]
+}

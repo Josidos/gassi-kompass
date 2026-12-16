@@ -1,0 +1,103 @@
+{
+  "id": "neuchatel",
+  "kanton": "ne",
+  "bfs": 6458,
+  "uebersetzt_aus": "fr",
+  "original": "aa255ba14da7",
+  "name": "City of Neuchâtel",
+  "ort": "Neuchâtel",
+  "in_ort": "in the city of Neuchâtel",
+  "hinweis_heute": "In the city of Neuchâtel, dogs must be kept on a leash (lead) all year in all pedestrian zones, in parks and in public gardens.",
+  "einleitung": "The local rules are in the règlement de police (police regulation) of 11 May 2026, in force since its approval by the Conseil d'État (cantonal government) on 21 October 2026. This regulation declares applicable throughout the municipal territory the decree of the Conseil communal (municipal council) of 15 June 2020 on dogs' access to public spaces, which defines the off-leash and swimming areas. The city's leaflet «Mon chien en ville» (my dog in the city) is older than the regulation (version: 2022).",
+  "freilaufzonen": [
+    {
+      "name": "Port of Serrières (north)",
+      "text": "Grassed area north of the harbour of Serrières, at rue Martenet. Area according to the plan: 1655 m²."
+    },
+    {
+      "name": "Monruz",
+      "text": "Grassed area of Monruz, at Les Favarges. Area according to the plan: 3215 m²."
+    },
+    {
+      "name": "Parc du Château (jardin du Prince)",
+      "text": "Off-leash area in the jardin du Prince. Area according to the plan: 4548 m²."
+    },
+    {
+      "name": "Nid-du-Crô (east of the beach)",
+      "marken": [
+        "with swimming area"
+      ],
+      "text": "East of the Nid-du-Crô beach, swimming area for dogs included. Area according to the plan: 20 580 m²."
+    },
+    {
+      "name": "Pierre-à-Bot",
+      "marken": [
+        "the largest area"
+      ],
+      "text": "Grassed area at Pierre-à-Bot. Area according to the plan: 63 480 m²."
+    },
+    {
+      "name": "Le Chanet",
+      "text": "Grassed area at Le Chanet. Area according to the plan: 4320 m²."
+    },
+    {
+      "name": "Swimming areas for dogs",
+      "marken": [
+        "Swimming"
+      ],
+      "text": "Serrières and the baie de l'Evole. In addition, there is the swimming area east of the Nid-du-Crô beach. The plans annexed to the decree show the exact location."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ne_ville_arrete"
+  ],
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog per year",
+      "text": "According to the implementing regulation of 3 June 2026, the city charges an annual tax of CHF 120 per dog. The exemptions are those of the cantonal dog law. The tax is due without reduction also for guard dogs of isolated homes.",
+      "quellen": [
+        "ne_ville_taxes"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "pedestrian zones, parks, public gardens",
+      "text": "A leash is compulsory in all pedestrian zones, in parks and in public gardens. The decree of the Conseil communal of 15 June 2020 also mentions the avenues of the Jeunes-Rives. Exceptions are the off-leash areas for dogs that this decree defines: your dog may be let off the leash there, but you keep it under control at all times. You put it back on the leash if another person wants to avoid any contact. Elsewhere, you must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. In the forest, a leash is compulsory from 15 April to 30 June. Version of the leaflet: 2022.",
+      "quellen": [
+        "ne_ville_police",
+        "ne_ville_arrete",
+        "ne_ville_chien",
+        "ne_ville_avoir"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "sports grounds and playgrounds, school yards, beaches during the day",
+      "text": "Dogs are not allowed on sports grounds, on playgrounds, in school yards and in flower beds. The decree of the Conseil communal of 15 June 2020 adds the grassed areas, except in the off-leash areas. From April to September, access is banned from 9 to 22 h on six beaches: Favarge, Nid-du-Crô, Jeunes-Rives, quai Ostervald, quai Max-Petitpierre (Champ-Bougin) and Serrières. The swimming areas for dogs are an exception. The decree of 2020 and the city's leaflet are older than the police regulation and give a longer period for the beaches: the ban is lifted there only from 15 October to 15 March. The city can ban access or impose a leash in other public spaces if safety or hygiene require it. Follow the signs on site. Version of the leaflet: 2022.",
+      "quellen": [
+        "ne_ville_police",
+        "ne_ville_arrete",
+        "ne_ville_chien"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Office de l'accueil et des quartiers",
+      "text": "You register your dog at a reception counter of the Office de l'accueil et des quartiers (reception and neighbourhoods office) to obtain your Amicus number. Every change must be reported to this office and in the Amicus database: new address, dog dead, given away or missing. The city then sends the tax bill every year. Version of the leaflet: 2022.",
+      "quellen": [
+        "ne_ville_chien",
+        "ne_ville_avoir"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 10 000",
+      "text": "Infringements of the police regulation are punished by a fine of up to CHF 10 000, subject to stricter provisions of federal or cantonal law. The regulation forbids letting dogs stray, range in search of game, or pursue or hunt other animals. You must prevent your dog from relieving itself on public roads, in particular on footpaths, in public walkways and parks and on children's playgrounds. Otherwise, you clean the spot. A dog left to stray is seized and placed in a shelter. For this transport, the city charges CHF 120 per hour and per officer.",
+      "quellen": [
+        "ne_ville_police",
+        "ne_ville_taxes"
+      ]
+    }
+  ]
+}

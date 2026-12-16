@@ -1,0 +1,50 @@
+{
+  "id": "val-de-travers",
+  "kanton": "ne",
+  "bfs": 6512,
+  "uebersetzt_aus": "fr",
+  "original": "69e9823edd3f",
+  "name": "Val-de-Travers",
+  "ort": "Val-de-Travers",
+  "in_ort": "in Val-de-Travers",
+  "hinweis_heute": "In Val-de-Travers, dogs must be kept on a leash (lead) in the built-up zone of the municipality, in public gardens and on municipal sports grounds, in the immediate surroundings of schools and day nurseries and in cemeteries.",
+  "einleitung": "The local rules are in the règlement de police (police regulation) of 30 September 2019, last amended on 11 December 2023. The dog tax is set by a decree of the Conseil communal (municipal council) of 15 January 2020, amended on 23 June 2021.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog per year",
+      "text": "The municipality charges an annual tax of CHF 120 per dog. This amount has applied since 1 January 2022 and includes the share of CHF 30 passed on to the State. The Service des finances (finance department) bills the tax. Version of the decree: 2021.",
+      "quellen": [
+        "ne_valdetravers_arrete",
+        "ne_valdetravers_gestion",
+        "ne_valdetravers_taxe",
+        "ne_valdetravers_portail"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "built-up zone, public gardens, sports grounds, surroundings of schools and day nurseries, cemeteries",
+      "text": "You keep your dog on a leash in the built-up zone of the municipality, in public gardens and on municipal sports grounds, in the immediate surroundings of schools and day nurseries and in cemeteries. You make sure that your dog does not foul public gardens, municipal sports grounds, footpaths and children's play areas. Otherwise, you take all useful measures to clean the spot. Version of the regulation: 2024.",
+      "quellen": [
+        "ne_valdetravers_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Service des finances, in Couvet",
+      "text": "You register your dog with the municipality, at the Service des finances, rue des Collèges 2, 2108 Couvet. You hand in the registration form for dog owners together with the vaccination record. The registration serves to obtain an identification number from the AMICUS database and to bill the annual tax. You also report a change of contact details, a change of owner and the death of the animal. If you give your dog away, you give the name and exact address of the new owner. Otherwise, you officially remain the owner of the dog and owe the annual tax.",
+      "quellen": [
+        "ne_valdetravers_portail",
+        "ne_valdetravers_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 10 000",
+      "text": "An infringement of the police regulation is punishable by a fine of up to CHF 10 000. The stricter provisions of cantonal and federal law are reserved. Version of the regulation: 2024.",
+      "quellen": [
+        "ne_valdetravers_police"
+      ]
+    }
+  ]
+}
