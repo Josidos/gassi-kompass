@@ -242,6 +242,30 @@ h2{margin:0;font-size:clamp(1.5rem,1.2rem + 1.1vw,1.9rem);line-height:1.1;font-w
   .blick-z{grid-template-columns:minmax(0,1fr) auto;column-gap:14px}
   .blick-t{grid-column:1/-1}
 }
+/* Rasse nachschlagen (/thema/rassen/): Suchfeld wie die Ortssuche, Treffer als Linienliste wie die Zeilen der
+   Themenseiten (Kanton, Marke, Wert), darunter die passenden Einträge wörtlich mit Listenquadrat. Kantone ohne
+   Treffer und ohne Liste als «Auf einen Blick». Versteckte Zeilen zählen für die Linien nicht. */
+.rs-p{margin:0;color:var(--ink-2);font-size:.95rem;max-width:66ch}
+.rs-ergebnis{display:grid;gap:28px}
+.rs-block{display:grid;gap:10px}
+.rs-treffer{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.rs-kt{padding:11px 0 14px}
+.rs-kt:not([hidden])~.rs-kt{border-top:1px solid var(--rule-soft)}
+.rs-kopf{margin:0;display:grid;grid-template-columns:minmax(0,22%) 10rem minmax(0,1fr);column-gap:14px;align-items:baseline;font-size:.95rem;font-weight:400;line-height:1.45}
+.rs-kopf .chip{justify-self:start}
+.rs-name{font-weight:700;font-stretch:90%;font-size:1rem}
+.rs-wert{color:var(--ink-2)}
+.rs-e{margin:8px 0 0;padding:0;list-style:none;max-width:70ch}
+.rs-e li{position:relative;padding:5px 0 5px 22px}
+.rs-e li::before{content:"";position:absolute;left:2px;top:calc(5px + .62em);width:8px;height:8px;background:var(--ink-2)}
+.rs .blick-z{border-bottom:0}
+.rs .blick-z:not([hidden])~.blick-z{border-top:1px solid var(--rule-soft)}
+@media (max-width:640px){
+  .rs-kopf{grid-template-columns:minmax(0,1fr) auto;row-gap:4px;column-gap:10px}
+  .rs-wert{grid-column:1/-1}
+}
+@media (pointer:coarse){.rs-name{display:inline-block;padding-block:10px;margin-block:-10px}}
+@media print{.rs{display:none!important}}
 .alle-karten{margin-top:14px}
 .alle-karten>.cards{margin-top:14px}
 .alle-karten>.callout{margin-top:14px}

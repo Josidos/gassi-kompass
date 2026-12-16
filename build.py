@@ -2691,6 +2691,7 @@ class SuchLeser(html.parser.HTMLParser):
     WEG_KLASSEN = {"src", "bar", "today-head", "kt-kopf", "blick", "plates", "facts", "transl", "months", "index", "schritte",
                    "text-link", "q-wahl", "q-liste"}
     WEG_KLASSEN |= {"vg-wahl", "vg-teil"}  # Zwei Kantone vergleichen: nur Titel und Einleitung
+    WEG_KLASSEN |= {"rs"}  # Rasse nachschlagen: Bedienung und versteckte Kopien der Karten «Rassen»
     KOPF_KLASSEN = {"kt-name", "big", "zone-name", "callout-k"}
     TRENN_KLASSEN = {"card-v", "kt-wert", "kt-kurz", "chip"}  # nach diesen Elementen steht im Text ein Mittelpunkt
 
@@ -3343,6 +3344,243 @@ def zonenliste(zonen, je, f, Q, benutzt, quelle):
 </section>"""
 
 
+# ------------------------------------------------------- Rasse nachschlagen (/thema/rassen/)
+# Seit dem 16. Dezember 2026. Die Suche bringt keine neue Angabe auf die Seite: Sie zeigt nur, was in den Karten
+# «Rassen» der Kantone schon steht, wörtlich, und sagt nie «erlaubt» oder «nicht betroffen». Durchsucht werden nur
+# Kantone, deren Karte «Rassen» den Ton must hat (Liste mit Bewilligung oder Verbot), dort 'text' (Satz für Satz) und
+# 'mehr.punkte'. Siehe «Rasse nachschlagen» in handbuch/generator.md.
+RS_SKRIPT = '<script src="/assets/rassen.js" defer></script>\n'
+# Gleichbedeutende Namen: je Gruppe Schreibweisen derselben Rasse über alle Sprachen, wie sie in den Daten oder im
+# Sprachgebrauch vorkommen. Ist die ganze Eingabe eine davon, sucht die Suche auch nach den anderen. Die Tabelle
+# erweitert nur die Eingabe, sie ändert keinen Eintrag. Keine verwandten Rassen in eine Gruppe (American Bully ist
+# kein Pitbull), keine Namen, die je nach Sprache verschiedene Rassen meinen («Alano»: Deutsche Dogge im Tessin,
+# Alano Español im Merkblatt des Thurgaus).
+RASSEN_NAMEN = [
+    ["Amstaff", "Am'staff", "American Staffordshire Terrier", "American Staffordshire"],
+    ["Pitbull", "Pit Bull", "American Pit Bull Terrier", "American Pitbull Terrier", "American Pitbull", "American Pit Bull",
+     "Pit Bull Terrier", "Pitbull Terrier"],
+    ["Staffie", "Staffy", "Staffordshire Bull Terrier", "Staffordshire Bullterrier"],
+    ["Miniatur Bullterrier", "Miniature Bullterrier", "Miniature Bull Terrier", "Bull Terrier Miniature", "Miniatur Bull Terrier"],
+    ["Dogo Argentino", "Argentinische Dogge", "Dogue argentin"],
+    ["Dobermann", "Doberman"],
+    ["Mastino Napoletano", "Neapolitanischer Mastiff", "Mâtin napolitain", "Neapolitan Mastiff"],
+    ["Mastín Español", "Spanischer Mastiff", "Mâtin espagnol", "Spanish Mastiff", "Mastino spagnolo"],
+    ["Presa Canario", "Dogo Canario"],
+    ["Tosa", "Tosa Inu"],
+    ["Boerboel", "Boerbull"],
+    ["Thai Ridgeback", "Thaï Ridgeback Dog", "Thai Ridgeback Dog"],
+    ["Dogue de Bordeaux", "Bordeauxdogge", "Bordeaux Dogge"],
+    ["Deutsche Dogge", "Dogue allemand", "Great Dane"],
+    ["American Bulldog", "Bulldog americano", "Bouledogue américain"],
+    ["Tibet Dogge", "Tibetdogge", "Tibet Mastiff", "Mastino del Tibet", "Tibetan Mastiff", "Dogue du Tibet"],
+    ["Deutscher Schäferhund", "Berger allemand", "Pastore tedesco", "German Shepherd"],
+    ["Belgischer Schäferhund", "Berger belge", "Pastore belga", "Pastori belga", "Belgian Shepherd", "Belgian Shepherds",
+     "Malinois", "Groenendael", "Tervueren", "Laekenois"],
+    ["Holländischer Schäferhund", "Hollandse Herder", "Pastore olandese", "Dutch Shepherd", "Berger hollandais"],
+    ["Kaukasischer Owtscharka", "Kaukasischer Schäferhund", "Cane pastore del Caucaso", "Caucasian Shepherd Dog",
+     "Caucasian Shepherd", "Berger du Caucase"],
+    ["Zentralasiatischer Owtscharka", "Zentralasiatischer Schäferhund", "Cane pastore dell'Asia centrale",
+     "Central Asian Shepherd Dog", "Berger d'Asie centrale"],
+    ["Sarplaninac", "Jugoslawischer Hirtenhund", "Cane pastore della Ciarplanina", "Yugoslavian Shepherd Dog",
+     "Berger de Yougoslavie"],
+    ["Anatolischer Hirtenhund", "Cane pastore dell'Anatolia", "Anatolian Shepherd Dog", "Berger d'Anatolie"],
+    ["Südrussischer Owtscharka", "Südrussischer Schäferhund", "Pastore della Russia meridionale",
+     "South Russian Shepherd Dog", "Berger de Russie méridionale"],
+    ["Tatra Schäferhund", "Pastore dei Tatra", "Tatra Shepherd Dog", "Berger des Tatras"],
+    ["Tschechoslowakischer Wolfhund", "Cane lupo cecoslovacco", "Czechoslovakian Wolfdog", "Chien-loup tchécoslovaque"],
+    ["Saarloos Wolfhond", "Saarlooswolfhond", "Saarloos Wolfhund", "Cane lupo di Saarloos", "Saarloos Wolfdog",
+     "Chien-loup de Saarloos"],
+    ["Beauceron", "Pastore della Beauce", "Berger de Beauce"],
+]
+# Beispiele unter dem leeren Feld. Jedes muss in dieser Sprache auf einer Liste stehen (rassensuche_pruefe()).
+RS_BEISPIELE = {"de": ["Rottweiler", "Pitbull", "Dobermann"], "fr": ["Rottweiler", "Pitbull", "Dobermann"],
+                "it": ["Rottweiler", "Pitbull", "Dobermann"], "en": ["Rottweiler", "Pit Bull", "Dobermann"]}
+# Wörter, nach deren Punkt kein Satz endet. Dazu Zahlen («1. Januar», «CHF 10 000.»), einzelne Buchstaben («z. B.»)
+# und Wörter mit Punkt darin. Im Zweifel bleiben zwei Sätze zusammen: Gezeigt wird dann mehr, nie weniger.
+RS_ABK = {"bzw", "ca", "vgl", "art", "abs", "nr", "st", "lit", "ziff", "inkl", "evtl", "usw", "etc", "resp", "al", "cf",
+          "sog", "dr", "prof", "mme", "mm", "no", "ev", "ecc", "fig", "approx", "min", "max", "chf", "rp", "sig"}
+
+TEXTE["de"]["rassensuche"] = {
+    "h2": "Rasse nachschlagen",
+    "label": "Name der Rasse",
+    "hinweis": "Die Suche vergleicht deinen Suchbegriff mit den Listen und Texten der Kantone. Sie beurteilt keinen Hund: "
+               "Ob ein Hund als Mischling oder wegen seines Typs unter eine Regel fällt, steht auf der Seite des Kantons.",
+    "beispiel": "Zum Beispiel: {b}",
+    "ohne_js": "Die Suche braucht JavaScript. Die Angaben aller Kantone stehen darunter.",
+    "ohne_js_link": "Zu den Kantonen",
+    "s_kurz": "Gib mindestens drei Buchstaben ein.",
+    "s_eins": "1 Kanton mit einem passenden Eintrag",
+    "s_viele": "{n} Kantone mit einem passenden Eintrag",
+    "s_keine": "Kein Eintrag mit «{q}» auf den durchsuchten Listen.",
+    "ohne_p": "Auf der Liste dieser Kantone steht kein Eintrag mit diesem Namen:",
+    "ohne_hinweis": "Mehrere Kantone erfassen auch Mischlinge, Kreuzungen und Rassetypen. "
+                    "Massgebend sind die Angaben auf der Seite des Kantons und ihre Quellen.",
+    "frei_p": "Diese Kantone durchsucht die Suche nicht. Ihre Angaben zu Rassen auf einen Blick:",
+}
+TEXTE["fr"]["rassensuche"] = {
+    "h2": "Rechercher une race",
+    "label": "Nom de la race",
+    "hinweis": "La recherche compare votre saisie avec les listes et les textes des cantons. Elle n'évalue aucun chien : "
+               "la page du canton indique si un chien croisé ou d'un certain type est visé par une règle.",
+    "beispiel": "Par exemple : {b}",
+    "ohne_js": "La recherche nécessite JavaScript. Les indications de tous les cantons figurent plus bas.",
+    "ohne_js_link": "Vers les cantons",
+    "s_kurz": "Saisissez au moins trois lettres.",
+    "s_eins": "1 canton avec une entrée correspondante",
+    "s_viele": "{n} cantons avec une entrée correspondante",
+    "s_keine": "Aucune entrée « {q} » dans les listes consultées.",
+    "ohne_p": "La liste de ces cantons ne contient aucune entrée portant ce nom :",
+    "ohne_hinweis": "Plusieurs cantons visent aussi les chiens croisés, les croisements et les types de races. "
+                    "Les indications de la page du canton et leurs sources font foi.",
+    "frei_p": "La recherche ne consulte pas ces cantons. Leurs indications sur les races en bref :",
+}
+TEXTE["it"]["rassensuche"] = {
+    "h2": "Cerca una razza",
+    "label": "Nome della razza",
+    "hinweis": "La ricerca confronta il termine che inserisci con gli elenchi e i testi dei Cantoni. Non valuta nessun cane: "
+               "se un cane meticcio o di un certo tipo rientra in una regola lo indica la pagina del Cantone.",
+    "beispiel": "Per esempio: {b}",
+    "ohne_js": "La ricerca richiede JavaScript. Le indicazioni di tutti i Cantoni si trovano più in basso.",
+    "ohne_js_link": "Ai Cantoni",
+    "s_kurz": "Inserisci almeno tre lettere.",
+    "s_eins": "1 Cantone con una voce corrispondente",
+    "s_viele": "{n} Cantoni con una voce corrispondente",
+    "s_keine": "Nessuna voce «{q}» negli elenchi consultati.",
+    "ohne_p": "Nell'elenco di questi Cantoni non c'è nessuna voce con questo nome:",
+    "ohne_hinweis": "Diversi Cantoni comprendono anche meticci, incroci e tipi di razza. "
+                    "Fanno stato le indicazioni sulla pagina del Cantone e le loro fonti.",
+    "frei_p": "La ricerca non consulta questi Cantoni. Le loro indicazioni sulle razze in breve:",
+}
+TEXTE["en"]["rassensuche"] = {
+    "h2": "Look up a breed",
+    "label": "Breed name",
+    "hinweis": "The search compares what you type with the cantons' lists and texts. It does not assess any dog: "
+               "whether a dog falls under a rule as a crossbreed or because of its type is stated on the canton's page.",
+    "beispiel": "For example: {b}",
+    "ohne_js": "The search needs JavaScript. The information for every canton is further down.",
+    "ohne_js_link": "Go to the cantons",
+    "s_kurz": "Type at least three letters.",
+    "s_eins": "1 canton with a matching entry",
+    "s_viele": "{n} cantons with a matching entry",
+    "s_keine": "No entry “{q}” on the lists searched.",
+    "ohne_p": "The lists of these cantons have no entry with this name:",
+    "ohne_hinweis": "Several cantons also cover crossbreeds and breed types. "
+                    "What counts is the information on the canton's page and its sources.",
+    "frei_p": "The search does not cover these cantons. What they say about breeds, at a glance:",
+}
+
+
+def rs_norm(text):
+    """Wie such_norm() und norm() in assets/rassen.js: klein, ohne Akzente, «ß» als «ss», Satzzeichen als Leerzeichen."""
+    return such_norm(text.replace("ß", "ss"))
+
+
+def rs_saetze(text):
+    """Text einer Karte in Sätze geteilt, ohne ein Zeichen zu ändern. Getrennt wird nur nach «.», «!» oder «?» mit
+    Leerzeichen und Grossbuchstaben danach, nie nach einer Zahl, einem einzelnen Buchstaben oder einer Abkürzung."""
+    teile, start = [], 0
+    for m in re.finditer(r"[.!?](?=\s+[A-ZÄÖÜÀ-ÝŒ«“\"(])", text):
+        vor = re.search(r"(\S+)$", text[start:m.start()])
+        wort = (vor.group(1) if vor else "").lstrip("(«“\"")
+        if re.fullmatch(r"[\d'’.,]+", wort) or "." in wort or len(wort) <= 1 or wort.lower() in RS_ABK:
+            continue
+        teile.append(text[start:m.end()].strip())
+        start = m.end()
+    if text[start:].strip():
+        teile.append(text[start:].strip())
+    return teile if " ".join(teile) == " ".join(text.split()) else [text]
+
+
+def rs_namen():
+    """RASSEN_NAMEN normiert, wie sie das Skript bekommt."""
+    return [[rs_norm(n) for n in g] for g in RASSEN_NAMEN]
+
+
+def rs_passt(eingabe, eintrag):
+    """Wie passt() in assets/rassen.js: Jedes Wort der Eingabe ist Anfang eines Worts im Eintrag, oder die Eingabe
+    ohne Leerzeichen steht im Eintrag ohne Leerzeichen. Gleichbedeutende Namen aus RASSEN_NAMEN zählen mit."""
+    q = rs_norm(eingabe)
+    if len(q.replace(" ", "")) < 3:
+        return False
+    varianten = [q]
+    for g in rs_namen():
+        if q.replace(" ", "") in (v.replace(" ", "") for v in g):
+            varianten += [v for v in g if v not in varianten]
+    e_norm = rs_norm(eintrag)
+    woerter = e_norm.split()
+    return any(all(any(x.startswith(w) for x in woerter) for w in v.split())
+               or v.replace(" ", "") in e_norm.replace(" ", "") for v in varianten)
+
+
+def rs_eintraege(k):
+    """Was die Suche in einem Kanton durchsucht: zuerst die Punkte der Liste, dann die Sätze des Texts."""
+    c = k["karten"][4]
+    return (c["mehr"]["punkte"] if c.get("mehr") else []) + rs_saetze(c["text"])
+
+
+def rassensuche_pruefe(welt):
+    """Fehler in RASSEN_NAMEN und RS_BEISPIELE: keine Schreibweise in zwei Gruppen, jedes Beispiel steht in seiner
+    Sprache auf mindestens einer Liste."""
+    fehler, gesehen = [], {}
+    for g in rs_namen():
+        for v in g:
+            schluessel = v.replace(" ", "")
+            if schluessel in gesehen and gesehen[schluessel] is not g:
+                fehler.append(f"build.py, RASSEN_NAMEN: «{v}» steht in zwei Gruppen")
+            gesehen[schluessel] = g
+    for lang in SPRACHEN:
+        liste = [k for k in welt[lang]["k"] if k["karten"][4]["ton"] == "must"]
+        for b in RS_BEISPIELE[lang]:
+            if liste and not any(rs_passt(b, x) for k in liste for x in rs_eintraege(k)):
+                fehler.append(f"build.py, RS_BEISPIELE: «{b}» steht auf keiner Liste der Sprache {lang}")
+    return fehler
+
+
+def rassensuche(kantone):
+    """Abschnitt «Rasse nachschlagen» der Themenseite rassen. Alles steht als Text in der Seite, versteckt:
+    je Kanton mit Liste die Punkte und Sätze, je Kanton ohne Liste die Zeile mit Marke und Wert. assets/rassen.js
+    blendet ein, was zur Eingabe passt, und setzt nur die Statuszeile mit textContent. Ohne Skript: ein Satz mit Link."""
+    R = S["rassensuche"]
+    liste = [k for k in kantone if k["karten"][4]["ton"] == "must"]
+    frei = [k for k in kantone if k["karten"][4]["ton"] != "must"]
+
+    def kopf(k, name="blick-k", wert="blick-t"):
+        c = k["karten"][4]
+        return (f'<a class="{name}" href="{k_pfad(LANG, k["id"])}#rassen">{e(KANTONSNAMEN[LANG][k["id"]])}</a>'
+                f'<span class="chip {e(c["ton"])}">{e(c["marke"])}</span><span class="{wert}">{e(c["wert"])}</span>')
+
+    treffer = "".join(
+        f'<li class="rs-kt" data-rs-kt="{k["id"]}" hidden><h3 class="rs-kopf">{kopf(k, "rs-name", "rs-wert")}</h3>'
+        f'<ul class="rs-e">{"".join(f"<li data-rs-e hidden>{e(x)}</li>" for x in rs_eintraege(k))}</ul></li>'
+        for k in liste)
+    ohne = "".join(f'<li class="blick-z" data-rs-ohne="{k["id"]}">{kopf(k)}</li>' for k in liste)
+    frei_z = "".join(f'<li class="blick-z">{kopf(k)}</li>' for k in frei)
+    frei_block = (f'<div class="rs-block"><p class="rs-p" id="rs-frei-p">{e(R["frei_p"])}</p>'
+                  f'<ul class="blick mit-marke" role="list" aria-labelledby="rs-frei-p" data-blick>{frei_z}</ul></div>'
+                  if frei else "")
+    texte = {key: R[key] for key in ("s_kurz", "s_eins", "s_viele", "s_keine")}
+    namen = json.dumps(rs_namen(), ensure_ascii=False, separators=(",", ":"))
+    return f"""<section class="sec rs" id="nachschlagen" aria-labelledby="rs-h">
+<div class="sec-head"><h2 id="rs-h">{e(R["h2"])}</h2></div>
+<noscript><p class="rs-p">{e(R["ohne_js"])} <a class="text-link" href="#kantone">{e(R["ohne_js_link"])}</a></p></noscript>
+<div class="search rs-wahl" data-rassensuche data-texte="{e(json.dumps(texte, ensure_ascii=False))}" data-namen="{e(namen)}" hidden>
+<label for="rassensuche">{e(R["label"])}</label>
+<input id="rassensuche" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-describedby="rs-hinweis rs-status">
+<p class="rs-p" id="rs-hinweis">{e(R["hinweis"])}</p>
+<p class="rs-p" data-rs-beispiel>{e(R["beispiel"].format(b=", ".join(RS_BEISPIELE[LANG])))}</p>
+<p class="search-status" id="rs-status" role="status" aria-live="polite"></p>
+</div>
+<div class="rs-ergebnis" data-rs-ergebnis hidden>
+<ul class="rs-treffer" role="list" aria-labelledby="rs-status" data-rs-treffer>{treffer}</ul>
+<div class="rs-block" data-rs-ohne-block><p class="rs-p" id="rs-ohne-p">{e(R["ohne_p"])}</p>
+<ul class="blick mit-marke" role="list" aria-labelledby="rs-ohne-p" data-blick>{ohne}</ul>
+<p class="rs-p">{e(R["ohne_hinweis"])}</p></div>
+{frei_block}
+</div>
+</section>
+"""
+
+
 def seite_thema(t, Q):
     """Vergleich aller Kantone, die es in der Sprache der Seite gibt, zu einem Thema. Alle Angaben
     stammen aus den Kantonsdateien dieser Sprache. Die übrigen Kantone stehen in einer Zeile darunter."""
@@ -3394,14 +3632,15 @@ def seite_thema(t, Q):
     uebersetzt = (f'\n<p class="transl">{T["uebersetzt"]}</p>'
                   if T["uebersetzt"] and any("uebersetzt_aus" in k for k in kantone) else "")
     pfad = thema_pfad(t["id"])
+    rs = t["id"] == "rassen"  # Abschnitt «Rasse nachschlagen» vor dem Vergleich, siehe rassensuche()
     inhalt = f"""<section class="hero thema"><!--KRUMEN-->
 <h1>{e(T["h1"].format(name=tt["name"]))}</h1>
 <p class="lede">{e(teil)}{e(zahl)} {bund}</p>
 {hinweis_seite()}
 </section>
-<section class="sec">
+{rassensuche(kantone) if rs else ""}<section class="sec">
 <div class="sec-head"><h2>{e(T["ueberblick_h2"].format(spalte=tt["spalte"]))}</h2><p>{T["liste_p"]}</p></div>
-<div class="kt-liste" data-kt-liste><div class="kt-kopf" aria-hidden="true"><span>{S["vg_kanton"]}</span><span>{T["blick"]}</span><span>{e(tt["spalte"])}</span></div>{"".join(zeilen)}</div>
+<div class="kt-liste"{' id="kantone"' if rs else ""} data-kt-liste><div class="kt-kopf" aria-hidden="true"><span>{S["vg_kanton"]}</span><span>{T["blick"]}</span><span>{e(tt["spalte"])}</span></div>{"".join(zeilen)}</div>
 {andere_kantone(T["andere"])}{uebersetzt}
 </section>
 <section class="sec">
@@ -3411,7 +3650,7 @@ def seite_thema(t, Q):
 </section>"""
     return seite(pfad, T["titel"].format(name=tt["name"]), tt["beschr"], inhalt,
                  [(S["start"], start), (tt["name"], pfad)], min(k["geprueft"] for k in kantone), benutzt, Q,
-                 alt=thema_alt(t), skripte=AUFKLAPPEN)
+                 alt=thema_alt(t), skripte=AUFKLAPPEN + (RS_SKRIPT if rs else ""))
 
 
 def seite_thema_feld(t, Q):
@@ -3913,6 +4152,7 @@ def main():
     quellen, welt, bund, orte = lade()
     fehler = pruefe(quellen, welt, bund, orte)
     GEO.update(lade_geo(quellen, welt, fehler))
+    fehler += rassensuche_pruefe(welt)
     if fehler:
         print(f"FEHLER ({len(fehler)}). Nichts wurde geschrieben:")
         for f in fehler:
