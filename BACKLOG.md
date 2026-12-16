@@ -58,9 +58,8 @@ Vorgaben in `CLAUDE.md` unter «Umbauten am Generator».
 
 Reihenfolge seit dem 28.11.2026, 04:40 Uhr: zuerst der Umbau für bessere Benutzerfreundlichkeit in drei Teilen (Auftrag von Joss um 04:18 Uhr, Befund der Durchsicht gegen vier Regelsammlungen), dann Suche und Quellenverzeichnis, dann das Themenfeld. Steht bei einem Punkt eine Datei `backlog/vorgabe-….md`, liest der Sonderlauf sie zuerst ganz.
 
-Seit dem 16.12.2026, 02:00 Uhr baut die Sitzung Umbauten gleichzeitig, jeden in einem eigenen Arbeitsordner und Zweig (`umbau-…`), Abnahme und Veröffentlichung durch die Sitzung (Auftrag von Joss: mehr Tempo bei den Funktionen). Drei sind veröffentlicht, das Gerüst für die Themen 3 bis 5 läuft noch (um 02:45 Uhr vom Nutzungslimit unterbrochen, um 14:00 Uhr fortgesetzt). Der automatische Lauf fasst sie nicht an, solange hier «in der Sitzung» steht. Bleibt einer liegen, setzt Claude in einer Sitzung den Vermerk «fällig», dann macht ihn der Lauf als Sonderlauf nach seiner Vorgabe.
+Seit dem 16.12.2026, 02:00 Uhr baut die Sitzung Umbauten gleichzeitig, jeden in einem eigenen Arbeitsordner und Zweig (`umbau-…`), Abnahme und Veröffentlichung durch die Sitzung (Auftrag von Joss: mehr Tempo bei den Funktionen). Alle vier vom 16.12.2026 sind veröffentlicht (Kantonsvergleich, Liste der Hundezonen, gemerkte Orte mit «Standort verwenden», Gerüst für die Themen 3 bis 5). Steht bei einem Punkt «in der Sitzung», fasst der automatische Lauf ihn nicht an. Bleibt einer liegen, setzt Claude in einer Sitzung den Vermerk «fällig», dann macht ihn der Lauf als Sonderlauf nach seiner Vorgabe.
 
-- [ ] **Themen 3 bis 5: Gerüst im Generator** (in der Sitzung, nicht fällig). Vorgabe `backlog/vorgabe-themenfelder.md`: ruhende Themen `reisen` (nur Bund), `wild` und `aufgabe`. Danach schreibt Claude in Abschnitt 9, was je Kanton zu belegen ist.
 - [ ] **Bedienung, Rest** (nicht fällig, in einer Sitzung). Erledigt am 28.11.2026: Tippflächen, Hover nur mit Maus, kleine Schrift, Test `tests/tippflaechen.js`, dazu (c) und (d) unten. Der Umbau des Aufbaus steht oben als drei fällige Punkte. Offen: (a) Rückmeldung von einem echten Telefon: Tastatur über den Treffern der Startseite, Lesbarkeit im Sonnenlicht, Treffsicherheit der Quellen-Links. (b) Erledigt am 16.12.2026: «Standort verwenden» und gemerkte Orte. (c) Erledigt am 28.11.2026: Karte der Hundezonen mit «© swisstopo» im Kartenbild, Name und `role="region"` am Kartenblatt. (d) Erledigt am 28.11.2026: Druckansicht (`handbuch/generator.md`, «Druckansicht»). (e) Lesen ohne Netz braucht einen Service Worker: neuer Baustein, nur nach einem Entscheid von Joss.
 
 ## 6. Ideen für später
@@ -77,7 +76,7 @@ Steht in `backlog/spaeter.md`. Der automatische Lauf braucht es nicht.
 
 ## 9. Neue Themenfelder
 
-Entscheid von Joss vom 27.11.2026: Die Seite bleibt ein Nachschlagewerk mit amtlichen Quellen und bekommt neue Themen. Reihenfolge: 1. Hund vermisst oder gefunden. 2. Hunde als Beruf und Gewerbe: betreuen und ausbilden. 3. Reisen und Einreise mit Hund. 4. Wild und Weide. 5. Hunde mit besonderer Aufgabe und Hundesport (siehe 9.2). Ein Thema nach dem anderen: Zuerst baut ein Sonderlauf das Feld in den Generator (Abschnitt 5), dann belegt jeder Lauf bis zu 4 Kantone. Ist ein Thema in allen Kantonen belegt oder zurückgestellt, meldet der Bericht das zuoberst. Das nächste Thema braucht zuerst eine Vorgabe in Abschnitt 5. Die schreibt Claude in einer Sitzung, der Lauf erfindet keine.
+Entscheid von Joss vom 27.11.2026: Die Seite bleibt ein Nachschlagewerk mit amtlichen Quellen und bekommt neue Themen. Reihenfolge: 1. Hund vermisst oder gefunden. 2. Hunde als Beruf und Gewerbe: betreuen und ausbilden. 3. Reisen und Einreise mit Hund. 4. Wild und Weide. 5. Hunde mit besonderer Aufgabe und Hundesport (siehe 9.7). Ein Thema nach dem anderen: Zuerst baut ein Sonderlauf das Feld in den Generator (Abschnitt 5), dann belegt jeder Lauf bis zu 4 Kantone. Ist ein Thema in allen Kantonen belegt oder zurückgestellt, meldet der Bericht das zuoberst. Das nächste Thema braucht zuerst eine Vorgabe in Abschnitt 5. Die schreibt Claude in einer Sitzung, der Lauf erfindet keine.
 
 ### 9.1 Hund vermisst oder gefunden
 
@@ -104,6 +103,61 @@ Die Karte des Bundes (`schweiz.json`, `"id": "gewerbe"`) nennt schon die Regeln 
 - [ ] Schaffhausen: zurückgestellt am 2026-11-28. Hundegesetz und Hundeverordnung (Wortlaut vom Wächter, Abruf 27.11.2026) regeln nur Rassentypen mit erhöhtem Gefährdungspotenzial, nichts zu Betreuung, Ausführen oder Ausbildung. Die Seite «Haltung und Betreuung von Hunden» des Veterinäramts lädt ihren Inhalt mit Skript, WebFetch sah nur Metadaten. Nächster Ansatz: diese Seite in einer Sitzung im Browser von Joss lesen.
 - [ ] Glarus: zurückgestellt am 2026-11-28. Keine amtliche Quelle für Glarus nennt eine Bewilligung für Betreuung, Ausführen oder Ausbildung. Die Seite «Bewilligungswesen» des ALT Graubünden gilt laut Text nicht ausdrücklich für Glarus (Glarus nur bei den Tiergesundheitsberufen), das Merkblatt auf gr.ch betrifft nur Hunde mit erhöhtem Gefährdungspotenzial, EG TSchG und Verordnung (Wortlaut vom Wächter) regeln nur Kaution für Handel und Wildtiere. Die Seite «Hundewesen» auf gr.ch liess sich nicht abrufen. Nächster Ansatz: die Seiten «Hundewesen» und «Tierschutz» des ALT in einer Sitzung im Browser von Joss lesen und nur verwenden, was ausdrücklich auch für Glarus gilt.
 - [ ] Appenzell Innerrhoden: zurückgestellt am 2026-11-29. Die Seite «Tierheime, Tierpensionen, Tierbetreuung» des Veterinäramts auf ar.ch lieferte zweimal client_error, die Seiten «Bewilligungen» und «Heimtiere» ebenso. Auf ai.ch steht nur, dass das Veterinäramt beider Appenzell einen Grossteil der Aufgaben in der Tierhaltung bewältigt, und die Seite «Hundehalterausbildung» sagt nichts zu Hundeschulen. Keine Quelle sagt ausdrücklich, dass die Bewilligungsregeln von ar.ch für Innerrhoden gelten. Hundegesetz und Verordnung (ai.clex.ch) lieferte WebFetch nur als Hülle, der Wächter hat keinen Text. Nächster Ansatz: die Seite auf ar.ch in einer Sitzung im Browser von Joss lesen.
+
+### 9.5 Thema 3: Reisen und Einreise mit Hund
+
+Erledigt am 16.12.2026 in der Sitzung. Das Thema hat nur Angaben des Bundes: Block `themen.reisen` in den drei Fassungen von `schweiz.json`, je 9 Karten aus den Seiten von BLV und Zoll (BAZG) in der Sprache der Fassung, Englisch übersetzt. Für den Lauf gibt es hier nichts zu belegen. Nachgeprüft wird der Block mit der Fassung von `schweiz.json`, in der er steht. Nicht belegt und darum nicht auf der Seite: welche Länder als Länder mit Tollwutrisiko gelten und wie lange die Wartefristen sind (Länderliste des BLV, PDF, nicht gelesen), Regeln von Fluggesellschaften und Bahnen, die Vorschriften einzelner Zielländer. Im Dezember 2027 die Karte «Ausreise und Rückkehr» prüfen: Ab dem 1. Januar 2028 gilt ein neues Modell des Heimtierpasses.
+
+### 9.6 Thema 4: Hund, Wild und Weidetiere
+
+Feld `wild`, Gerüst vom 16.12.2026 (Abschnitt 5). Der Lauf belegt die Kantone, bis zu 4 pro Lauf, in der Reihenfolge der Liste unten (Berg- und Jagdkantone zuerst). Je Kanton zu belegen, jede Angabe aus einer amtlichen Quelle des Kantons, die im Lauf abgerufen wurde:
+
+- Hunde, die Wild jagen oder hetzen: was Jagdgesetz und Jagdverordnung des Kantons von Halterinnen und Haltern verlangen (Hunde nicht wildern, jagen oder unbeaufsichtigt laufen lassen), was die Wildhut tun darf und welche Busse der Erlass nennt. Nur was im Erlass steht, mit Artikel.
+- Schutzgebiete des Kantons und Wildruhezonen: wo und wann Hunde an die Leine müssen oder nicht hineindürfen, und wo der Kanton die Gebiete zeigt (Karte, Liste). Zeiten und Daten ausschreiben.
+- Brut- und Setzzeit: eine Leinenpflicht oder eine amtliche Empfehlung des Kantons, die nicht schon im Feld `wald` steht. Steht sie dort, hier in einem Satz wiederholen, mit derselben Quelle, nichts Neues daraus ableiten.
+- Weiden, Alpen und Herdenschutzhunde: nur was eine Seite des Kantons sagt (Amt für Jagd, Landwirtschaft oder Veterinärdienst): Verhaltensregeln, Leinenpflicht auf Weiden, Karte der Alpen mit Herdenschutzhunden. Eine Empfehlung bleibt eine Empfehlung («der Kanton empfiehlt»), nie «muss».
+
+Form: `text` nennt in ein bis drei Sätzen das Wichtigste, die strengste Pflicht zuerst. `punkte` nennt die Einzelheiten, je Punkt ein Sachverhalt. Die Karte des Bundes (`schweiz.json`, `"id": "wild"`) sagt schon: Leine in den eidgenössischen Jagdbanngebieten und in den Wasser- und Zugvogelreservaten, die Kantone ergänzen das Netz, Herdenschutzhunde. Im Feld des Kantons nicht wiederholen, ausser die Seite des Kantons sagt es selbst für ein Gebiet im Kanton. Nicht dazu gehören: Regeln für Jägerinnen, Jäger und Jagdhunde (Thema 5), Jagdzeiten, Empfehlungen von Verbänden und Vereinen (Wanderwege, Mutterkuh Schweiz, Agridea, BUL) ohne amtliche Seite des Kantons, Regeln einzelner Gemeinden (die gehören auf die Gemeindeseite). Das Portal wildruhezonen.ch ist ein Wegweiser, Quelle ist die Seite oder der Erlass des Kantons.
+
+Einstiege: Jagdgesetz und Jagdverordnung in der Gesetzessammlung, Seite des Amts für Jagd und Fischerei unter «Wildruhezonen», «Wildschutzgebiete», «Hunde», «Herdenschutz». Texte vom Änderungswächter gibt es schon für (`python3 tools/wandel.py --text <Schlüssel> --suche Hund`): Aargau `ag_jagdv`, Bern `be_wtschv`, Basel-Landschaft `bl_wjg` und `bl_wjv`, Glarus `gl_jagdv` und `gl_wrzv`, Luzern `lu_kjsv`, Nidwalden `nw_jsv` und `nw_wrg`, St. Gallen `sg_jagdg`, `sg_jagdv` und `sg_jagdvorschriften`. Für ein Themenfeld mit mehreren Kantonen darf der Lauf den `quellenleser` einsetzen. Findet sich nach zwei Suchversuchen keine amtliche Quelle: Feld weglassen und den Kanton hier als «zurückgestellt» mit Datum und Grund vermerken. Bei zweisprachigen Kantonen kommt das Feld in beide Originalfassungen, jede aus den Quellen ihrer Sprache. Ist ein Kanton belegt, hakt der Lauf ihn ab.
+
+- [ ] Graubünden (de, it)
+- [ ] Wallis (de, fr)
+- [ ] Bern (de, fr)
+- [ ] Tessin
+- [ ] Uri
+- [ ] Schwyz
+- [ ] St. Gallen
+- [ ] Glarus
+- [ ] Obwalden
+- [ ] Nidwalden
+- [ ] Luzern
+- [ ] Freiburg (de, fr)
+- [ ] Waadt
+- [ ] Appenzell Ausserrhoden
+- [ ] Appenzell Innerrhoden
+- [ ] Zürich
+- [ ] Aargau
+- [ ] Solothurn
+- [ ] Basel-Landschaft
+- [ ] Thurgau
+- [ ] Jura
+- [ ] Neuenburg
+- [ ] Zug
+- [ ] Schaffhausen
+- [ ] Genf
+- [ ] Basel-Stadt
+
+### 9.7 Thema 5: Hunde mit besonderer Aufgabe
+
+Feld `aufgabe`, Gerüst vom 16.12.2026 (Abschnitt 5). Das Thema ruht noch: Es beginnt, wenn in 9.6 kein Kanton mehr offen ist. Erster Schritt im ersten Lauf: In den drei Fassungen von `schweiz.json` bekommt die Karte «Schutzdienst, Jagd und Zug» («Travail de défense, chasse et trait», «Servizi di difesa, caccia e traino») den Schlüssel `"id": "aufgabe"`, die englische Fassung wird nachgeführt. Die Karte steht seit dem 16.12.2026 ohne `id` auf `/schweiz/`, erst die `id` weckt die Themenseite. Danach belegt der Lauf die Kantone, bis zu 4 pro Lauf, in der Reihenfolge von 9.6. Die Liste der Kantone legt der erste Lauf hier an. Je Kanton zu belegen, jede Angabe aus einer amtlichen Quelle des Kantons:
+
+- Ausnahmen für Assistenz- und Blindenführhunde, Dienst- und Rettungshunde, Jagdhunde, Herdenschutz-, Hüte- und Treibhunde: von Leinenpflicht, Zutrittsverboten, Maulkorb, Hundesteuer des Kantons, Kurs- oder Bewilligungspflicht. Immer mit der Bedingung, die der Erlass nennt (im Einsatz, in Ausbildung, mit Ausweis).
+- Jagdhunde: was das Jagdrecht des Kantons zu Ausbildung, Prüfung und Einsatz verlangt (zum Beispiel Nachsuche, Hunde auf der Jagd).
+- Schutzdienst: bei welcher Stelle des Kantons man den Beginn der Ausbildung meldet, wenn die Seite des Amts das sagt.
+- Hundesport und Übungsplätze: nur wenn der Kanton etwas regelt.
+
+Steht eine Ausnahme schon in einer Karte des Kantons (zum Beispiel «befreit sind Blindenführhunde» unter Hundesteuer): im Feld wiederholen, mit derselben Quelle, nichts Neues daraus ableiten. Nicht dazu gehören: Befreiungen einzelner Gemeinden (Gemeindeseite), Regeln von Verbänden, Empfehlungen, Angebote von Vereinen. Die Karte des Bundes nennt Schutzdienst, Jagdhunde und Zughunde: im Feld des Kantons nicht wiederholen. Zu Assistenz-, Rettungs- und Herdenschutzhunden sagt die Seite «Hunde» des BLV nichts (gelesen am 16.12.2026).
 
 ### 9.2 und 9.3
 

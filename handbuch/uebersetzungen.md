@@ -39,7 +39,7 @@ Entscheid von Joss vom 18. November 2026: Wer in der Schweiz wohnt, soll die Reg
   | Busse | amende | multa |
   | Wild und Weidetiere | faune sauvage et pâturages | selvaggina e animali al pascolo |
   | Wildruhezone | zone de tranquillité pour la faune | zona di tranquillità per la fauna |
-  | Herdenschutzhund | chien de protection des troupeaux | cane da protezione delle greggi |
+  | Herdenschutzhund | chien de protection des troupeaux | cane da protezione del bestiame (so das UFAM, Seite «Protezione del bestiame») |
   | Assistenz-, Dienst- und Arbeitshunde | chiens d'assistance, de service et de travail | cani d'assistenza, di servizio e da lavoro |
   | Einreise in die Schweiz | entrée en Suisse | entrata in Svizzera |
   | Pflicht, keine Pflicht (Marke) | Obligatoire, Pas d'obligation | Obbligo, Nessun obbligo |

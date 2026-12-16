@@ -307,7 +307,7 @@ TEXTE = {
         "start_gm_h2": "Gemeinden mit lokalen Regeln",
         "start_gm_p": "Für diese Gemeinden findest du zusätzlich lokale Angaben, zum Beispiel Hundetaxe, Leinenzonen oder Freilaufzonen. Für alle anderen gelten die Regeln des Kantons.",
         "start_vg_h2": "Kantone vergleichen",
-        "start_vg_p": "Jedes Thema Kanton für Kanton. Hilfreich, wenn du umziehst oder wissen willst, wie es anderswo geregelt ist.",
+        "start_vg_p": "Jedes Thema Kanton für Kanton, Reisen für die ganze Schweiz. Hilfreich, wenn du umziehst oder wissen willst, wie es anderswo geregelt ist.",
         "vg_kanton": "Kanton",
         "start_titel": "Hunderegeln Schweiz nach Kanton und Gemeinde | Gassi-Kompass",
         "start_beschr": "Gemeinde oder Postleitzahl eingeben und sehen, was für Hunde gilt: Leinenpflicht, Haftpflicht, Kurse und Hundesteuer. Mit amtlicher Quelle zu jeder Angabe.",
@@ -416,7 +416,7 @@ TEXTE = {
                 "titel": "Mit Hund reisen: Einreise in die Schweiz und Reisen ins Ausland | Gassi-Kompass",
                 "lede": "Mit dem Hund über die Grenze: was der Bund für die Einreise in die Schweiz und für Reisen ins Ausland verlangt.",
                 "bund_h2": "Regeln des Bundes",
-                "ort_p": "Kantone und Gemeinden regeln die Einreise nicht. Bist du mit deinem Hund in der Schweiz unterwegs, gelten die Regeln des Kantons und der Gemeinde, in der du gerade bist.",
+                "ort_p": "Die Einreise regelt der Bund. Bist du mit deinem Hund in der Schweiz unterwegs, gelten dazu die Regeln des Kantons und der Gemeinde, in der du gerade bist, zum Beispiel zur Leine oder zu Hunderassen, die ein Kanton verbietet.",
                 "ort_link": "Regeln eines Orts suchen",
                 "beschr": "Mit dem Hund über die Grenze: was der Bund für die Einreise in die Schweiz und für Reisen ins Ausland verlangt. Mit amtlichen Quellen."
             },
@@ -608,7 +608,7 @@ TEXTE = {
         "start_gm_h2": "Communes avec règles locales",
         "start_gm_p": "Pour ces communes, vous trouvez en plus des indications locales, par exemple l'impôt sur les chiens, les lieux où la laisse est obligatoire ou les espaces de liberté. Pour toutes les autres, les règles du canton s'appliquent.",
         "start_vg_h2": "Comparer les cantons",
-        "start_vg_p": "Chaque thème, canton par canton. Utile si vous déménagez ou si vous voulez savoir comment c'est réglé ailleurs.",
+        "start_vg_p": "Chaque thème, canton par canton, les voyages pour toute la Suisse. Utile si vous déménagez ou si vous voulez savoir comment c'est réglé ailleurs.",
         "vg_kanton": "Canton",
         "start_titel": "Règles pour les chiens en Suisse par canton et par commune | Gassi-Kompass",
         "start_beschr": "Saisissez une commune ou un code postal et voyez ce qui vaut pour les chiens : laisse obligatoire, assurance responsabilité civile, cours et impôt sur les chiens. Avec la source officielle de chaque indication.",
@@ -717,7 +717,7 @@ TEXTE = {
                 "titel": "Voyager avec un chien : entrée en Suisse et voyages à l'étranger | Gassi-Kompass",
                 "lede": "Passer la frontière avec votre chien : ce que la Confédération exige pour entrer en Suisse et pour voyager à l'étranger.",
                 "bund_h2": "Règles de la Confédération",
-                "ort_p": "Les cantons et les communes ne règlent pas l'entrée en Suisse. Pendant votre séjour avec votre chien, ce sont les règles du canton et de la commune où vous vous trouvez qui s'appliquent.",
+                "ort_p": "L'entrée en Suisse relève de la Confédération. Pendant votre séjour avec votre chien s'appliquent en plus les règles du canton et de la commune où vous vous trouvez, par exemple sur la laisse ou sur les races de chiens qu'un canton interdit.",
                 "ort_link": "Chercher les règles d'un lieu",
                 "beschr": "Passer la frontière avec votre chien : ce que la Confédération exige pour entrer en Suisse et pour voyager à l'étranger. Avec des sources officielles."
             },
@@ -909,7 +909,7 @@ TEXTE = {
         "start_gm_h2": "Comuni con regole locali",
         "start_gm_p": "Per questi Comuni trovi anche indicazioni locali, per esempio l'imposta sui cani, i luoghi con obbligo di guinzaglio o le aree di svago per cani. Per tutti gli altri valgono le regole del Cantone.",
         "start_vg_h2": "Confrontare i Cantoni",
-        "start_vg_p": "Ogni tema, Cantone per Cantone. Utile se ti trasferisci o vuoi sapere com'è regolato altrove.",
+        "start_vg_p": "Ogni tema, Cantone per Cantone, i viaggi per tutta la Svizzera. Utile se ti trasferisci o vuoi sapere com'è regolato altrove.",
         "vg_kanton": "Cantone",
         "start_titel": "Regole per i cani in Svizzera per Cantone e Comune | Gassi-Kompass",
         "start_beschr": "Inserisci un Comune o un numero postale di avviamento e vedi cosa vale per i cani: obbligo di guinzaglio, responsabilità civile, corsi e imposta sui cani. Con la fonte ufficiale per ogni indicazione.",
@@ -1018,7 +1018,7 @@ TEXTE = {
                 "titel": "Viaggiare con il cane: entrata in Svizzera e viaggi all'estero | Gassi-Kompass",
                 "lede": "Attraversare il confine con il cane: cosa chiede la Confederazione per entrare in Svizzera e per viaggiare all'estero.",
                 "bund_h2": "Regole della Confederazione",
-                "ort_p": "Cantoni e Comuni non regolano l'entrata in Svizzera. Durante il soggiorno con il tuo cane valgono le regole del Cantone e del Comune in cui ti trovi.",
+                "ort_p": "L'entrata in Svizzera è regolata dalla Confederazione. Durante il soggiorno con il tuo cane valgono inoltre le regole del Cantone e del Comune in cui ti trovi, per esempio sul guinzaglio o sulle razze di cani che un Cantone vieta.",
                 "ort_link": "Cerca le regole di un luogo",
                 "beschr": "Attraversare il confine con il cane: cosa chiede la Confederazione per entrare in Svizzera e per viaggiare all'estero. Con fonti ufficiali."
             },
@@ -1028,11 +1028,11 @@ TEXTE = {
                 "unter": "per Cantone",
                 "h1": "Cani, selvaggina e pascoli: regole per Cantone",
                 "titel": "Cane, selvaggina, pascoli e cani da protezione: regole per Cantone | Gassi-Kompass",
-                "lede": "Cosa vale se il tuo cane incontra selvaggina o se passate vicino a pascoli con bestiame e cani da protezione delle greggi: zone protette, zone di tranquillità per la fauna e regole dei Cantoni.",
+                "lede": "Cosa vale se il tuo cane incontra selvaggina o se passate vicino a pascoli con bestiame e cani da protezione del bestiame: zone protette, zone di tranquillità per la fauna e regole dei Cantoni.",
                 "bund_h2": "In tutta la Svizzera",
                 "kt_h2": "Per Cantone",
                 "kt_p": "Scegli un Cantone per i dettagli e le fonti.",
-                "beschr": "Cosa vale se il tuo cane incontra selvaggina o se passate vicino a pascoli con bestiame e cani da protezione delle greggi: zone protette, zone di tranquillità per la fauna e regole dei Cantoni. Con fonti ufficiali."
+                "beschr": "Cosa vale se il tuo cane incontra selvaggina o se passate vicino a pascoli con bestiame e cani da protezione del bestiame: zone protette, zone di tranquillità per la fauna e regole dei Cantoni. Con fonti ufficiali."
             },
             "aufgabe": {
                 "name": "Cani d'assistenza, di servizio e da lavoro",
@@ -1040,11 +1040,11 @@ TEXTE = {
                 "unter": "per Cantone",
                 "h1": "Cani d'assistenza, di servizio e da lavoro: eccezioni e requisiti per Cantone",
                 "titel": "Cane d'assistenza, cane di servizio, cane da caccia: regole per Cantone | Gassi-Kompass",
-                "lede": "Cani d'assistenza, cani di servizio e di salvataggio, cani da caccia, cani da protezione delle greggi e sport cinofilo: quali eccezioni e requisiti prevedono i Cantoni e la Confederazione.",
+                "lede": "Cani d'assistenza, cani di servizio e di salvataggio, cani da caccia, cani da protezione del bestiame e sport cinofilo: quali eccezioni e requisiti prevedono i Cantoni e la Confederazione.",
                 "bund_h2": "In tutta la Svizzera",
                 "kt_h2": "Per Cantone",
                 "kt_p": "Scegli un Cantone per i dettagli e le fonti.",
-                "beschr": "Cani d'assistenza, cani di servizio e di salvataggio, cani da caccia, cani da protezione delle greggi e sport cinofilo: quali eccezioni e requisiti prevedono i Cantoni e la Confederazione. Con fonti ufficiali."
+                "beschr": "Cani d'assistenza, cani di servizio e di salvataggio, cani da caccia, cani da protezione del bestiame e sport cinofilo: quali eccezioni e requisiti prevedono i Cantoni e la Confederazione. Con fonti ufficiali."
             },
             "vermisst": {
                 "name": "Cane smarrito o trovato",
@@ -1406,7 +1406,7 @@ TEXTE["en"] = {
     "start_gm_h2": "Municipalities with local rules",
     "start_gm_p": "For these municipalities you will also find local information, for example dog tax, leash zones or off-leash areas. Everywhere else the rules of the canton apply.",
     "start_vg_h2": "Compare cantons",
-    "start_vg_p": "Each topic canton by canton. Useful if you are moving or want to know how it is regulated elsewhere.",
+    "start_vg_p": "Each topic canton by canton, travel for all of Switzerland. Useful if you are moving or want to know how it is regulated elsewhere.",
     "vg_kanton": "Canton",
     "start_titel": "Dog rules in Switzerland by canton and municipality | Gassi-Kompass",
     "start_beschr": "Enter a municipality or postcode and see what applies to dogs: leash rules, liability insurance, courses and dog tax. With the official source for every piece of information.",
@@ -1515,7 +1515,7 @@ TEXTE["en"] = {
             "titel": "Travelling with a dog: entering Switzerland and travelling abroad | Gassi-Kompass",
             "lede": "Crossing the border with your dog: what the Confederation requires for entering Switzerland and for travelling abroad.",
             "bund_h2": "Federal rules",
-            "ort_p": "Cantons and municipalities do not regulate entry into Switzerland. During your stay with your dog, the rules of the canton and the municipality where you are apply.",
+            "ort_p": "Entry into Switzerland is regulated by the Confederation. During your stay with your dog, the rules of the canton and the municipality where you are also apply, for example on leashes or on dog breeds that a canton bans.",
             "ort_link": "Find the rules for a place",
             "beschr": "Crossing the border with your dog: what the Confederation requires for entering Switzerland and for travelling abroad. With official sources."
         },

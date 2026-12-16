@@ -87,13 +87,17 @@
       ]
     },
     {
-      "titel": "Bandite di caccia",
+      "id": "wild",
+      "titel": "Selvaggina e zone protette",
       "marke": "Obbligo",
       "ton": "must",
-      "wert": "Cani al guinzaglio",
-      "text": "Nelle bandite federali di caccia i cani devono essere condotti al guinzaglio. In Svizzera ci sono 43 bandite federali di caccia. L'Ufficio federale dell'ambiente (UFAM) le mostra su una carta e in un inventario con la descrizione di ogni bandita.",
+      "wert": "Guinzaglio nelle zone protette federali",
+      "text": "Nelle bandite federali di caccia e nelle riserve di uccelli acquatici e migratori i cani devono essere condotti al guinzaglio. In Svizzera ci sono 43 bandite federali di caccia e 35 riserve di uccelli acquatici e migratori, 10 d'importanza internazionale e 25 d'importanza nazionale. L'Ufficio federale dell'ambiente (UFAM) mostra le bandite su una carta e in un inventario con la descrizione di ogni bandita. Questa rete è integrata dai Cantoni con ulteriori aree protette e zone di tranquillità riservate alla fauna selvatica. I cani da protezione del bestiame sono attivi anche in zone attraversate da sentieri o percorsi per mountain bike. Secondo l'UFAM è possibile evitare conflitti informandosi e mantenendo un comportamento adeguato.",
       "quellen": [
-        "ch_ufam_bandite"
+        "ch_ufam_bandite",
+        "ch_ufam_riserve",
+        "ch_ufam_caccia",
+        "ch_ufam_bestiame"
       ]
     },
     {
@@ -102,6 +106,16 @@
       "ton": "note",
       "wert": "Passaporto, microchip, antirabbica",
       "text": "Per viaggiare all'estero il tuo cane ha bisogno almeno di un passaporto per animali da compagnia, di un microchip e di una vaccinazione antirabbica valida. Si aggiungono le prescrizioni del Paese di destinazione e le condizioni per il rientro in Svizzera.",
+      "quellen": [
+        "ch_blv_cani"
+      ]
+    },
+    {
+      "titel": "Servizi di difesa, caccia e traino",
+      "marke": "Regola",
+      "ton": "note",
+      "wert": "Servizi di difesa: inizio da notificare al Cantone",
+      "text": "L'addestramento per i servizi di difesa è previsto per i cani di servizio dell'esercito, del corpo delle guardie di confine e della polizia e per i cani utilizzati presso imprese di sicurezza autorizzate dal diritto cantonale. Soltanto le organizzazioni riconosciute dall'USAV possono svolgere l'addestramento dei cani sportivi per i servizi di difesa. Come detentore notifichi l'inizio dell'addestramento all'autorità cantonale competente. I Cantoni hanno l'obbligo di disciplinare l'addestramento e l'impiego di cani da caccia. Puoi utilizzare un cane per il traino soltanto se è idoneo: non sono idonei gli animali malati, quelli in gestazione avanzata o in lattazione.",
       "quellen": [
         "ch_blv_cani"
       ]
@@ -140,5 +154,106 @@
         "ch_blv_cani"
       ]
     }
-  ]
+  ],
+  "themen": {
+    "reisen": {
+      "text": "Le indicazioni di questa pagina provengono dall'Ufficio federale della sicurezza alimentare e di veterinaria (USAV) e dall'Ufficio federale della dogana e della sicurezza dei confini (UDSC), qui chiamato «la dogana».",
+      "karten": [
+        {
+          "titel": "Entrata dall'UE",
+          "marke": "Obbligo",
+          "ton": "must",
+          "wert": "Microchip, vaccinazione antirabbica, passaporto",
+          "text": "Per entrare in Svizzera dall'UE, di norma il tuo cane deve soddisfare tre condizioni: un microchip, una vaccinazione antirabbica valida e un passaporto per animali da compagnia riconosciuto. La prima vaccinazione può essere effettuata a partire da un'età di 12 settimane. È efficace e valida 21 giorni dopo e deve essere tassativamente successiva all'applicazione del microchip.",
+          "quellen": [
+            "ch_blv_viaggiare"
+          ]
+        },
+        {
+          "titel": "Cuccioli",
+          "marke": "Regola",
+          "ton": "note",
+          "wert": "Fino a 56 giorni solo con la madre",
+          "text": "I cuccioli fino a un'età di 56 giorni devono sempre essere accompagnati dalla madre o dalla nutrice. Per i cuccioli di età inferiore a 16 settimane che non hanno ancora completato il programma di vaccinazione, l'USAV richiede per l'entrata dall'UE una dichiarazione del proprietario. L'ingresso con cani di età inferiore ai 7 mesi provenienti da Paesi a rischio di rabbia non è consentito.",
+          "quellen": [
+            "ch_bazg_importazione",
+            "ch_blv_viaggiare"
+          ]
+        },
+        {
+          "titel": "Paesi a rischio di rabbia",
+          "marke": "Obbligo",
+          "ton": "must",
+          "wert": "Test anticorpale e attese più lunghe",
+          "text": "Se il tuo cane proviene da un Paese a rischio di rabbia, è richiesto anche un test anticorpale (titolazione) effettuato da un laboratorio riconosciuto e vengono imposti periodi di attesa più lunghi. In caso di ingresso diretto per via aerea è necessaria un'autorizzazione di importazione rilasciata dall'USAV. L'ingresso diretto per via aerea è ammesso dagli aeroporti di Basilea, Ginevra e Zurigo se gli animali sono accompagnati.",
+          "quellen": [
+            "ch_blv_viaggiare"
+          ]
+        },
+        {
+          "titel": "Orecchie o coda recise",
+          "marke": "Divieto",
+          "ton": "must",
+          "wert": "Importazione vietata",
+          "text": "L'importazione di cani con le orecchie o la coda recise è vietata. Secondo la dogana sono possibili eccezioni per i traslochi e per i soggiorni brevi.",
+          "quellen": [
+            "ch_blv_viaggiare",
+            "ch_bazg_importazione"
+          ]
+        },
+        {
+          "titel": "In dogana",
+          "marke": "Obbligo",
+          "ton": "must",
+          "wert": "Dichiarazione di persona all'importazione",
+          "text": "Se hai acquistato il cane all'estero o ti trasferisci in Svizzera con lui, passi da un valico di confine occupato durante gli orari di apertura e lo dichiari di persona. Non è consentita la dichiarazione mediante cassetta delle dichiarazioni o l'applicazione QuickZoll. Per vacanze e soggiorni brevi gli animali, secondo la dogana, in generale possono attraversare il confine senza formalità e senza dover pagare emolumenti. Per l'ingresso da Paesi terzi (fuori dall'UE) l'USAV indica che il controllo doganale è obbligatorio in tutti i casi: gli animali sprovvisti dei documenti necessari possono essere respinti.",
+          "quellen": [
+            "ch_bazg_importazione",
+            "ch_blv_viaggiare"
+          ]
+        },
+        {
+          "titel": "Cane acquistato all'estero",
+          "marke": "Regola",
+          "ton": "note",
+          "wert": "IVA dell'8,1 % oltre CHF 150",
+          "text": "Se hai acquistato il cane all'estero e il suo valore supera la franchigia di CHF 150, paghi l'IVA dell'8,1 % sull'intero valore. L'intero valore è formato dal prezzo d'acquisto più tutti i costi e le spese fino al confine svizzero. Per le vacanze e i soggiorni brevi l'IVA non è dovuta.",
+          "quellen": [
+            "ch_bazg_importazione"
+          ]
+        },
+        {
+          "titel": "Più di cinque animali",
+          "marke": "Regola",
+          "ton": "note",
+          "wert": "Vale come importazione commerciale",
+          "text": "In un unico veicolo privato è consentito il trasporto di un massimo di cinque animali da compagnia. Secondo la dogana, il passaggio del confine con oltre cinque animali è considerato un'importazione a scopo commerciale. Per concorsi, esposizioni, manifestazioni sportive o allenamenti l'USAV consente più di cinque animali a determinate condizioni: tra l'altro l'importazione deve essere temporanea, e si deve poter dimostrare che gli animali sono iscritti alla manifestazione o registrati presso un'organizzazione competente e che hanno almeno sei mesi.",
+          "quellen": [
+            "ch_blv_viaggiare",
+            "ch_bazg_importazione"
+          ]
+        },
+        {
+          "titel": "Uscita e rientro",
+          "marke": "Regola",
+          "ton": "note",
+          "wert": "Valgono le prescrizioni del Paese di destinazione",
+          "text": "All'uscita dalla Svizzera si applicano le prescrizioni del Paese di destinazione. Per il ritorno in Svizzera è necessario soddisfare le condizioni di rientro. A partire dal 1° gennaio 2028 dovranno essere rilasciati esclusivamente passaporti conformi al nuovo modello.",
+          "quellen": [
+            "ch_blv_viaggiare"
+          ]
+        },
+        {
+          "titel": "Dopo l'importazione",
+          "marke": "Obbligo",
+          "ton": "must",
+          "wert": "Dal veterinario entro 10 giorni",
+          "text": "Entro 10 giorni dall'importazione in Svizzera porti il cane da un veterinario, che lo registra nella banca dati sui cani AMICUS. Prima dell'importazione devi essere registrato come detentore di cani presso il tuo Comune.",
+          "quellen": [
+            "ch_bazg_importazione"
+          ]
+        }
+      ]
+    }
+  }
 }

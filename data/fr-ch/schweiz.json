@@ -87,13 +87,17 @@
       ]
     },
     {
-      "titel": "Districts francs",
+      "id": "wild",
+      "titel": "Faune sauvage et zones protégées",
       "marke": "Obligatoire",
       "ton": "must",
-      "wert": "Chiens en laisse",
-      "text": "Dans les districts francs fédéraux, les chiens doivent être tenus en laisse. La Suisse compte 43 districts francs fédéraux. L'Office fédéral de l'environnement (OFEV) les présente sur une carte et dans une liste avec la description de chaque district.",
+      "wert": "Laisse dans les zones protégées fédérales",
+      "text": "Dans les districts francs fédéraux et dans les réserves d'oiseaux d'eau et de migrateurs, les chiens doivent être tenus en laisse. La Suisse compte 43 districts francs fédéraux et 35 réserves d'oiseaux d'eau et de migrateurs, 10 d'importance internationale et 25 d'importance nationale. L'Office fédéral de l'environnement (OFEV) présente les districts francs sur une carte et dans une liste avec la description de chaque district. Les cantons complètent ce réseau par leurs propres aires protégées et zones de tranquillité pour la faune sauvage. Les chiens de protection des troupeaux protègent leurs troupeaux même dans les régions traversées par des sentiers de randonnée ou des pistes cyclables. D'après l'OFEV, des informations et un comportement approprié peuvent aider à éviter les conflits.",
       "quellen": [
-        "ch_bafu_districts"
+        "ch_bafu_districts",
+        "ch_bafu_oroem",
+        "ch_bafu_chasse",
+        "ch_bafu_troupeaux"
       ]
     },
     {
@@ -102,6 +106,16 @@
       "ton": "note",
       "wert": "Passeport, puce, vaccin antirabique",
       "text": "Pour voyager à l'étranger, votre chien a besoin au minimum d'un passeport pour animal de compagnie, d'une puce électronique et d'une vaccination antirabique valable. S'y ajoutent les prescriptions du pays de destination et les conditions du retour en Suisse.",
+      "quellen": [
+        "ch_blv_chiens"
+      ]
+    },
+    {
+      "titel": "Travail de défense, chasse et trait",
+      "marke": "Règle",
+      "ton": "note",
+      "wert": "Travail de défense: début à annoncer au canton",
+      "text": "La formation au travail de défense est destinée aux chiens d'intervention de l'armée, du Corps des gardes-frontière et de la police ainsi qu'aux chiens des entreprises de sécurité privées reconnues selon le droit cantonal. Seules les organisations agréées par l'OSAV peuvent former des chiens de sport au travail de défense. Vous annoncez le début de la formation de votre chien au service cantonal compétent. Les cantons sont tenus de régler la formation et l'utilisation des chiens de chasse dans le respect de la législation sur la protection des animaux. Seuls les chiens qui s'y prêtent peuvent être attelés: les chiens malades et les chiennes en gestation avancée ou qui allaitent ne peuvent pas l'être.",
       "quellen": [
         "ch_blv_chiens"
       ]
@@ -140,5 +154,106 @@
         "ch_blv_chiens"
       ]
     }
-  ]
+  ],
+  "themen": {
+    "reisen": {
+      "text": "Les indications de cette page proviennent de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) et de l'Office fédéral de la douane et de la sécurité des frontières (OFDF), appelé ici «la douane».",
+      "karten": [
+        {
+          "titel": "Entrée depuis l'UE",
+          "marke": "Obligatoire",
+          "ton": "must",
+          "wert": "Puce, vaccin antirabique, passeport",
+          "text": "Pour entrer en Suisse depuis l'UE, votre chien doit en règle générale être muni d'une puce électronique, être vacciné contre la rage et être accompagné d'un passeport pour animaux de compagnie reconnu. La première vaccination est possible au plus tôt à partir de l'âge de 12 semaines. Elle n'est valable que 21 jours plus tard et doit impérativement être effectuée après l'identification par puce électronique.",
+          "quellen": [
+            "ch_blv_voyager"
+          ]
+        },
+        {
+          "titel": "Chiots",
+          "marke": "Règle",
+          "ton": "note",
+          "wert": "Jusqu'à 56 jours, uniquement avec la mère",
+          "text": "Les jeunes animaux jusqu'à 56 jours doivent toujours être accompagnés de leur mère ou d'une nourrice. Pour les jeunes animaux jusqu'à l'âge de 16 semaines qui n'ont pas encore pu terminer le programme de vaccination, l'OSAV demande une déclaration spéciale du propriétaire pour l'entrée depuis l'UE. Les chiens âgés de moins de 7 mois ne peuvent pas être importés depuis un pays à risque de rage.",
+          "quellen": [
+            "ch_bazg_importation",
+            "ch_blv_voyager"
+          ]
+        },
+        {
+          "titel": "Pays à risque de rage",
+          "marke": "Obligatoire",
+          "ton": "must",
+          "wert": "Titrage et délais d'attente plus longs",
+          "text": "Si votre chien vient d'un pays à risque de rage, il faut en plus présenter un test de détermination du taux d'anticorps antirabiques (titrage) réalisé par un laboratoire reconnu et respecter des délais d'attente plus longs. En cas d'entrée directe par avion, une autorisation d'importation de l'OSAV est requise. Les animaux accompagnés peuvent alors entrer par les aéroports de Bâle, Genève ou Zurich.",
+          "quellen": [
+            "ch_blv_voyager"
+          ]
+        },
+        {
+          "titel": "Oreilles ou queue coupées",
+          "marke": "Interdit",
+          "ton": "must",
+          "wert": "Importation interdite",
+          "text": "Il est interdit d'importer des chiens aux oreilles ou à la queue coupées. D'après la douane, des exceptions peuvent être faites, selon les circonstances, pour les déménagements et les courts séjours.",
+          "quellen": [
+            "ch_blv_voyager",
+            "ch_bazg_importation"
+          ]
+        },
+        {
+          "titel": "À la douane",
+          "marke": "Obligatoire",
+          "ton": "must",
+          "wert": "Déclaration en personne à l'importation",
+          "text": "Si vous avez acquis le chien à l'étranger ou si vous déménagez en Suisse avec lui, vous passez par un poste frontière occupé pendant les heures d'ouverture et le déclarez personnellement. Il est interdit d'effectuer la déclaration au moyen de la boîte à déclarations ou de l'application QuickZoll. Pour des vacances ou un court séjour, les animaux peuvent, d'après la douane, généralement traverser la frontière sans formalités ni émolument. Pour l'entrée en provenance d'un pays tiers (hors UE), l'OSAV exige un contrôle à l'entrée dans tous les cas: les animaux pour lesquels il manque des documents peuvent être refoulés.",
+          "quellen": [
+            "ch_bazg_importation",
+            "ch_blv_voyager"
+          ]
+        },
+        {
+          "titel": "Chien acheté à l'étranger",
+          "marke": "Règle",
+          "ton": "note",
+          "wert": "TVA de 8,1 % au-delà de CHF 150",
+          "text": "Si vous avez acheté le chien à l'étranger et que sa valeur dépasse la franchise de CHF 150, vous payez la TVA suisse au taux de 8,1 % sur la valeur totale. Celle-ci comprend le prix d'achat et les frais jusqu'à la frontière, par exemple les émoluments de protection, les vaccinations, les frais vétérinaires et le transport. Pour un voyage de vacances ou un court séjour, vous ne devez pas payer la TVA.",
+          "quellen": [
+            "ch_bazg_importation"
+          ]
+        },
+        {
+          "titel": "Plus de cinq animaux",
+          "marke": "Règle",
+          "ton": "note",
+          "wert": "Considéré comme importation commerciale",
+          "text": "Il est possible de transporter au maximum 5 animaux de compagnie dans le même véhicule privé. D'après la douane, le passage de la frontière avec plus de cinq animaux est considéré comme une importation à des fins commerciales, soumise à des règles spécifiques. Il en va de même lorsqu'un tiers amène l'animal en Suisse après un achat sur Internet, un don ou une adoption. Pour des concours, des expositions, des manifestations sportives ou des entraînements, l'OSAV permet d'emmener plus de cinq animaux à certaines conditions: l'importation doit notamment être temporaire, et il faut pouvoir prouver que les animaux sont inscrits à la manifestation ou enregistrés auprès d'une organisation compétente et qu'ils sont âgés d'au moins six mois.",
+          "quellen": [
+            "ch_blv_voyager",
+            "ch_bazg_importation"
+          ]
+        },
+        {
+          "titel": "Sortie et retour",
+          "marke": "Règle",
+          "ton": "note",
+          "wert": "Les règles du pays de destination s'appliquent",
+          "text": "Pour les voyages hors de Suisse, les dispositions du pays de destination sont valables. Pour rentrer en Suisse, les conditions de retour doivent être satisfaites. À partir du 1er janvier 2028, seuls les passeports conformes au nouveau modèle pourront être délivrés.",
+          "quellen": [
+            "ch_blv_voyager"
+          ]
+        },
+        {
+          "titel": "Après l'importation",
+          "marke": "Obligatoire",
+          "ton": "must",
+          "wert": "Vétérinaire dans les 10 jours",
+          "text": "Dans les 10 jours suivant l'importation en Suisse, vous présentez le chien à un vétérinaire, qui l'enregistre dans la banque de données sur les chiens AMICUS. Vous devez être enregistré comme propriétaire de chien auprès de votre commune avant l'importation.",
+          "quellen": [
+            "ch_bazg_importation"
+          ]
+        }
+      ]
+    }
+  }
 }

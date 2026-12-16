@@ -87,13 +87,17 @@
       ]
     },
     {
-      "titel": "Jagdbanngebiete",
+      "id": "wild",
+      "titel": "Wild und Schutzgebiete",
       "marke": "Pflicht",
       "ton": "must",
-      "wert": "Hunde an der Leine",
-      "text": "In den eidgenössischen Jagdbanngebieten sind Hunde an der Leine zu führen. Die Schweiz hat 43 solche Gebiete. Wo sie liegen, zeigt das Bundesamt für Umwelt (BAFU) auf einer Karte und in einer Liste mit einer Beschreibung jedes Gebiets.",
+      "wert": "Leine in Schutzgebieten des Bundes",
+      "text": "In den eidgenössischen Jagdbanngebieten und in den Wasser- und Zugvogelreservaten sind Hunde an der Leine zu führen. Die Schweiz hat 43 Jagdbanngebiete und 35 Wasser- und Zugvogelreservate, 10 von internationaler und 25 von nationaler Bedeutung. Wo die Jagdbanngebiete liegen, zeigt das Bundesamt für Umwelt (BAFU) auf einer Karte und in einer Liste mit einer Beschreibung jedes Gebiets. Die Kantone ergänzen dieses Netz mit weiteren Schutzgebieten und Ruhezonen für Wildtiere. Herdenschutzhunde schützen ihre Herden auch in Gebieten mit Wanderwegen oder Bikerouten. Laut BAFU können Informationen und richtiges Verhalten helfen, Konflikte zu vermeiden.",
       "quellen": [
-        "ch_bafu_jagdbann"
+        "ch_bafu_jagdbann",
+        "ch_bafu_wzvv",
+        "ch_bafu_jagd",
+        "ch_bafu_herdenschutz"
       ]
     },
     {
@@ -102,6 +106,16 @@
       "ton": "note",
       "wert": "Ausweis, Chip, Tollwutimpfung",
       "text": "Für Reisen ins Ausland braucht dein Hund mindestens einen Heimtierausweis, einen Mikrochip und eine gültige Tollwutimpfung. Dazu kommen die Vorschriften des Ziellandes und die Bedingungen für die Wiedereinreise.",
+      "quellen": [
+        "ch_blv_hunde"
+      ]
+    },
+    {
+      "titel": "Schutzdienst, Jagd und Zug",
+      "marke": "Regel",
+      "ton": "note",
+      "wert": "Schutzdienst: Beginn dem Kanton melden",
+      "text": "Die Schutzdienstausbildung ist für Diensthunde der Armee, des Grenzwachtkorps und der Polizei sowie für Hunde kantonal zugelassener Sicherheitsunternehmen vorgesehen. Schutzdienstausbildungen für Sporthunde dürfen nur Organisationen durchführen, die das BLV anerkannt hat. Den Beginn der Schutzdienstausbildung deines Hundes meldest du der zuständigen Stelle deines Kantons. Die Kantone sind verpflichtet, Ausbildung und Einsatz von Jagdhunden tierschutzgerecht zu regeln. Zum Ziehen darfst du einen Hund nur einsetzen, wenn er dafür geeignet ist: Kranke, hochträchtige oder säugende Hunde dürfen nicht eingespannt werden.",
       "quellen": [
         "ch_blv_hunde"
       ]
@@ -140,5 +154,106 @@
         "ch_blv_hunde"
       ]
     }
-  ]
+  ],
+  "themen": {
+    "reisen": {
+      "text": "Die Angaben auf dieser Seite stammen vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) und vom Bundesamt für Zoll und Grenzsicherheit (BAZG), hier kurz «der Zoll».",
+      "karten": [
+        {
+          "titel": "Einreise aus der EU",
+          "marke": "Pflicht",
+          "ton": "must",
+          "wert": "Mikrochip, Tollwutimpfung, Heimtierpass",
+          "text": "Für die Einreise in die Schweiz aus der EU braucht dein Hund in der Regel dreierlei: einen Mikrochip, eine gültige Tollwutimpfung und einen anerkannten Heimtierpass. Die erste Tollwutimpfung ist frühestens im Alter von 12 Wochen möglich. Sie ist erst 21 Tage später gültig und muss nach dem Setzen des Mikrochips erfolgt sein.",
+          "quellen": [
+            "ch_blv_reisen"
+          ]
+        },
+        {
+          "titel": "Welpen",
+          "marke": "Regel",
+          "ton": "note",
+          "wert": "Bis 56 Tage nur mit dem Muttertier",
+          "text": "Welpen bis 56 Tage müssen bei der Einfuhr immer von der Mutter oder einer Amme begleitet sein. Für Jungtiere bis 16 Wochen, die das Impfprogramm noch nicht abschliessen konnten, verlangt das BLV bei der Einreise aus der EU eine besondere Erklärung der Besitzerin oder des Besitzers. Aus Ländern mit Tollwutrisiko dürfen Hunde unter 7 Monaten nicht einreisen.",
+          "quellen": [
+            "ch_bazg_einfuhr",
+            "ch_blv_reisen"
+          ]
+        },
+        {
+          "titel": "Länder mit Tollwutrisiko",
+          "marke": "Pflicht",
+          "ton": "must",
+          "wert": "Antikörpertest und längere Wartefristen",
+          "text": "Kommt dein Hund aus einem Land mit Tollwutrisiko, braucht er zusätzlich einen Tollwut-Antikörpertest eines anerkannten Labors, und es gelten längere Wartefristen. Bei direkter Einreise per Flugzeug ist zudem eine Einfuhrbewilligung des BLV nötig. Begleitete Tiere dürfen dabei über die Flughäfen Basel, Genf oder Zürich einreisen.",
+          "quellen": [
+            "ch_blv_reisen"
+          ]
+        },
+        {
+          "titel": "Kupierte Hunde",
+          "marke": "Verbot",
+          "ton": "must",
+          "wert": "Einfuhr verboten",
+          "text": "Hunde mit kupierten Ohren oder kupierter Rute dürfen nicht in die Schweiz eingeführt werden. Laut dem Zoll gelten unter Umständen Ausnahmen bei Umzügen und bei Kurzaufenthalten.",
+          "quellen": [
+            "ch_blv_reisen",
+            "ch_bazg_einfuhr"
+          ]
+        },
+        {
+          "titel": "Am Zoll",
+          "marke": "Pflicht",
+          "ton": "must",
+          "wert": "Bei der Einfuhr persönlich anmelden",
+          "text": "Hast du den Hund im Ausland beschafft oder ziehst du mit ihm in die Schweiz, reist du während der Öffnungszeiten über einen besetzten Grenzübergang ein und meldest ihn persönlich an. Über die Anmeldebox oder die App QuickZoll ist das nicht erlaubt. Für einen Kurzaufenthalt wie Ferien, einen Spaziergang oder die Durchreise können Hunde die Grenze laut dem Zoll in der Regel formlos und ohne Gebühren überqueren. Bei der Einreise aus einem Drittstaat (Land ausserhalb der EU) ist die Einreisekontrolle laut BLV in jedem Fall obligatorisch: Tiere mit fehlenden Unterlagen können zurückgewiesen werden.",
+          "quellen": [
+            "ch_bazg_einfuhr",
+            "ch_blv_reisen"
+          ]
+        },
+        {
+          "titel": "Hund im Ausland gekauft",
+          "marke": "Regel",
+          "ton": "note",
+          "wert": "8,1 % Mehrwertsteuer über CHF 150",
+          "text": "Hast du den Hund im Ausland gekauft und übersteigt sein Wert die Wertfreigrenze von CHF 150, zahlst du bei der Einfuhr 8,1 % Mehrwertsteuer auf den ganzen Wert. Zum Wert zählen der Kaufpreis und die Kosten bis zur Grenze, zum Beispiel Schutzgebühr, Impfungen, Tierarzt und Transport. Bei Ferien oder der Rückkehr nach einem Kurzaufenthalt im Ausland fällt keine Mehrwertsteuer an.",
+          "quellen": [
+            "ch_bazg_einfuhr"
+          ]
+        },
+        {
+          "titel": "Mehr als fünf Tiere",
+          "marke": "Regel",
+          "ton": "note",
+          "wert": "Gilt als gewerbliche Einfuhr",
+          "text": "In einem privaten Fahrzeug dürfen höchstens 5 Heimtiere zu den Bedingungen für Heimtiere mitreisen. Der Grenzübertritt mit mehr als fünf Tieren gilt laut dem Zoll als gewerbliche Einfuhr, für die besondere Vorschriften gelten. Dasselbe gilt, wenn nach einem Kauf im Internet, einer Schenkung oder einer Adoption eine Drittperson das Tier in die Schweiz bringt. Für Wettbewerbe, Ausstellungen, Sportveranstaltungen oder Trainings lässt das BLV mehr als fünf Tiere zu, unter Bedingungen: Unter anderem muss die Einfuhr vorübergehend sein, und die Tiere müssen nachweislich dafür angemeldet oder bei einer entsprechenden Organisation registriert und mindestens sechs Monate alt sein.",
+          "quellen": [
+            "ch_blv_reisen",
+            "ch_bazg_einfuhr"
+          ]
+        },
+        {
+          "titel": "Ausreise und Rückkehr",
+          "marke": "Regel",
+          "ton": "note",
+          "wert": "Es gelten die Regeln des Ziellands",
+          "text": "Für die Ausreise aus der Schweiz gelten die Vorschriften des Ziellands. Für die Rückkehr in die Schweiz muss dein Hund die Bedingungen für die Wiedereinreise erfüllen. Ab dem 1. Januar 2028 dürfen die bisherigen Modelle des Heimtierpasses nicht mehr ausgestellt werden.",
+          "quellen": [
+            "ch_blv_reisen"
+          ]
+        },
+        {
+          "titel": "Nach der Einfuhr",
+          "marke": "Pflicht",
+          "ton": "must",
+          "wert": "Innert 10 Tagen zum Tierarzt",
+          "text": "Nach der Einfuhr stellst du den Hund innert 10 Tagen einer Tierärztin oder einem Tierarzt vor. Sie oder er registriert ihn in der Hundedatenbank AMICUS. Bei deiner Gemeinde musst du schon vor der Einfuhr als Hundehalterin oder Hundehalter erfasst sein.",
+          "quellen": [
+            "ch_bazg_einfuhr"
+          ]
+        }
+      ]
+    }
+  }
 }

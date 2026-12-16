@@ -1,6 +1,6 @@
 {
   "uebersetzt_aus": "de",
-  "original": "68a8c4a0b7d0",
+  "original": "8be97338fe2a",
   "karten": [
     {
       "titel": "Chip and registration",
@@ -88,13 +88,17 @@
       ]
     },
     {
-      "titel": "Federal game reserves",
+      "id": "wild",
+      "titel": "Wildlife and protected areas",
       "marke": "Compulsory",
       "ton": "must",
-      "wert": "Dogs on a leash (lead)",
-      "text": "In the federal game reserves (eidgenössische Jagdbanngebiete), dogs must be kept on a leash. Switzerland has 43 such areas. The Bundesamt für Umwelt (BAFU, Federal Office for the Environment) shows where they are on a map and in a list with a description of each area.",
+      "wert": "Leash (lead) in federal protected areas",
+      "text": "In the federal game reserves (eidgenössische Jagdbanngebiete) and in the reserves for waterbirds and migratory birds, dogs must be kept on a leash. Switzerland has 43 federal game reserves and 35 reserves for waterbirds and migratory birds, 10 of international and 25 of national importance. The Bundesamt für Umwelt (BAFU, Federal Office for the Environment) shows where the federal game reserves are on a map and in a list with a description of each area. The cantons add to this network with further protected areas and wildlife rest areas. Livestock guardian dogs protect their herds also in areas with hiking trails or bike routes. According to BAFU, information and correct behaviour can help to avoid conflicts.",
       "quellen": [
-        "ch_bafu_jagdbann"
+        "ch_bafu_jagdbann",
+        "ch_bafu_wzvv",
+        "ch_bafu_jagd",
+        "ch_bafu_herdenschutz"
       ]
     },
     {
@@ -103,6 +107,16 @@
       "ton": "note",
       "wert": "Pet passport, chip, rabies vaccination",
       "text": "To travel abroad, your dog needs at least a pet passport, a microchip and a valid rabies vaccination. In addition, there are the rules of the country of destination and the conditions for re-entry.",
+      "quellen": [
+        "ch_blv_hunde"
+      ]
+    },
+    {
+      "titel": "Protection-dog training, hunting and pulling",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Protection-dog training (Schutzdienst): report the start to the canton",
+      "text": "Protection-dog training is intended for service dogs of the army, the Border Guard and the police, and for dogs of security companies licensed by the canton. Protection-dog training for sport dogs may be carried out only by organisations recognised by the BLV (Federal Food Safety and Veterinary Office). You report the start of your dog's protection-dog training to the competent office of your canton. The cantons are obliged to regulate the training and use of hunting dogs in line with animal welfare. You may use a dog for pulling only if it is suitable for it: sick, heavily pregnant or nursing dogs must not be harnessed.",
       "quellen": [
         "ch_blv_hunde"
       ]
@@ -141,5 +155,106 @@
         "ch_blv_hunde"
       ]
     }
-  ]
+  ],
+  "themen": {
+    "reisen": {
+      "text": "The information on this page comes from the Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV, Federal Food Safety and Veterinary Office) and the Bundesamt für Zoll und Grenzsicherheit (BAZG, Federal Office for Customs and Border Security), referred to here as «customs».",
+      "karten": [
+        {
+          "titel": "Entry from the EU",
+          "marke": "Compulsory",
+          "ton": "must",
+          "wert": "Microchip, rabies vaccination, pet passport",
+          "text": "To enter Switzerland from the EU, your dog as a rule needs three things: a microchip, a valid rabies vaccination and a recognised pet passport. The first rabies vaccination is possible at the earliest at the age of 12 weeks. It is valid only 21 days later and must have been given after the microchip was inserted.",
+          "quellen": [
+            "ch_blv_reisen"
+          ]
+        },
+        {
+          "titel": "Puppies",
+          "marke": "Rule",
+          "ton": "note",
+          "wert": "Up to 56 days only with the mother",
+          "text": "Puppies up to 56 days old must always be accompanied by their mother or a foster mother at import. For young animals up to 16 weeks that could not yet complete the vaccination programme, the BLV requires a special declaration from the owner when entering from the EU. Dogs under 7 months must not enter from countries with a risk of rabies.",
+          "quellen": [
+            "ch_bazg_einfuhr",
+            "ch_blv_reisen"
+          ]
+        },
+        {
+          "titel": "Countries with a risk of rabies",
+          "marke": "Compulsory",
+          "ton": "must",
+          "wert": "Antibody test and longer waiting periods",
+          "text": "If your dog comes from a country with a risk of rabies, it also needs a rabies antibody test from a recognised laboratory, and longer waiting periods apply. For direct entry by plane, an import permit from the BLV is also needed. Accompanied animals may enter via the airports of Basel, Geneva or Zurich.",
+          "quellen": [
+            "ch_blv_reisen"
+          ]
+        },
+        {
+          "titel": "Cropped and docked dogs",
+          "marke": "Ban",
+          "ton": "must",
+          "wert": "Import prohibited",
+          "text": "Dogs with cropped ears or a docked tail must not be imported into Switzerland. According to customs, exceptions can apply in certain circumstances for moves and short stays.",
+          "quellen": [
+            "ch_blv_reisen",
+            "ch_bazg_einfuhr"
+          ]
+        },
+        {
+          "titel": "At customs",
+          "marke": "Compulsory",
+          "ton": "must",
+          "wert": "Declare in person at import",
+          "text": "If you got the dog abroad or are moving to Switzerland with it, you enter during opening hours through a staffed border crossing and declare the dog in person. This is not allowed via the declaration box or the QuickZoll app. For a short stay such as a holiday, a walk or transit, dogs can, according to customs, as a rule cross the border informally and without fees. When entering from a third country (a country outside the EU), the entry check is, according to the BLV, compulsory in every case: animals with missing documents can be turned back.",
+          "quellen": [
+            "ch_bazg_einfuhr",
+            "ch_blv_reisen"
+          ]
+        },
+        {
+          "titel": "Dog bought abroad",
+          "marke": "Rule",
+          "ton": "note",
+          "wert": "8.1% VAT above CHF 150",
+          "text": "If you bought the dog abroad and its value exceeds the tax-free allowance of CHF 150, you pay 8.1% VAT on the whole value at import. The value includes the purchase price and the costs up to the border, for example the adoption fee (Schutzgebühr), vaccinations, vet costs and transport. No VAT is due for holidays or on return after a short stay abroad.",
+          "quellen": [
+            "ch_bazg_einfuhr"
+          ]
+        },
+        {
+          "titel": "More than five animals",
+          "marke": "Rule",
+          "ton": "note",
+          "wert": "Counts as commercial import",
+          "text": "In a private vehicle, at most 5 pets may travel under the conditions for pets. Crossing the border with more than five animals counts, according to customs, as a commercial import, for which special rules apply. The same applies if, after a purchase on the internet, a gift or an adoption, a third party brings the animal into Switzerland. For competitions, exhibitions, sports events or training, the BLV allows more than five animals, under conditions: among other things, the import must be temporary, and the animals must be demonstrably registered for it or registered with a relevant organisation and be at least six months old.",
+          "quellen": [
+            "ch_blv_reisen",
+            "ch_bazg_einfuhr"
+          ]
+        },
+        {
+          "titel": "Leaving and returning",
+          "marke": "Rule",
+          "ton": "note",
+          "wert": "The rules of the country of destination apply",
+          "text": "When leaving Switzerland, the rules of the country of destination apply. For the return to Switzerland, your dog must meet the conditions for re-entry. From 1 January 2028, the existing models of the pet passport must no longer be issued.",
+          "quellen": [
+            "ch_blv_reisen"
+          ]
+        },
+        {
+          "titel": "After import",
+          "marke": "Compulsory",
+          "ton": "must",
+          "wert": "To the vet within 10 days",
+          "text": "After import, you present the dog to a vet within 10 days. The vet registers it in the dog database AMICUS. You must already be registered as a dog owner with your municipality before import.",
+          "quellen": [
+            "ch_bazg_einfuhr"
+          ]
+        }
+      ]
+    }
+  }
 }
