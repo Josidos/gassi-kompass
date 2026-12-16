@@ -1,0 +1,57 @@
+{
+  "id": "kerns",
+  "kanton": "ow",
+  "bfs": 1404,
+  "uebersetzt_aus": "de",
+  "original": "d59b3e18fed8",
+  "name": "Kerns",
+  "ort": "Kerns",
+  "in_ort": "in Kerns",
+  "hinweis_heute": "The Hundereglement of Kerns prescribes a short leash (lead) in and along forests, without naming a season.",
+  "einleitung": "In Kerns, the Reglement über das Halten von Hunden und die Hundesteuer (Hundereglement) (Regulations on Keeping Dogs and the Dog Tax) of 27 November 2006 applies. Its latest amendments have applied since 1 January 2025. The Finanzverwaltung (finance administration) of the municipality is responsible for the dog tax and registration.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 110 per dog and year",
+      "text": "The dog tax is CHF 110 per dog and year. For dogs kept for agricultural purposes, you pay CHF 30 for the first dog per agricultural holding and CHF 110 for the second and each further one. Your dog is subject to tax from the age of six months. If you get it after 30 June or it only turns six months old then, you pay half. For dogs that you get after 1 November, you pay nothing in the same year. If your dog dies or you sell it, you can replace it in the same tax year without a new tax. You pay the invoice within 30 days. Exempt are dogs for which you have already paid the tax in another municipality and, under certain conditions, for example service, military, tracking and guide dogs for the blind.",
+      "quellen": [
+        "ow_kerns_hundereglement",
+        "ow_kerns_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on roads, walking paths and in the forest",
+      "text": "Your dog must be on a short leash in publicly accessible premises such as inns and shops, in public grounds, on fitness trails, on roads and walking paths, in and along forests and on hiking trails through stocked alpine pastures or cattle pastures. Excepted are dogs during cattle drives. The Reglement names no season for this. You always keep in-heat, biting and sick dogs on a leash, and biting dogs also with a muzzle. Outside your property, you may not let your dog roam unsupervised.",
+      "quellen": [
+        "ow_kerns_hundereglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemeteries, swimming baths, playgrounds and others",
+      "text": "You may not take your dog into or let it run in cemeteries, swimming baths, school sports grounds and old people's and care home grounds, on public children's playgrounds and on public play and sports fields. The responsible administrative office of the municipality permits exceptions for dog sport events.",
+      "quellen": [
+        "ow_kerns_hundereglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up and dispose of",
+      "text": "When you take your dog into publicly accessible premises and public grounds, on public roads and walking paths or through used agricultural land, you pick up its mess and dispose of it. Exempt are keepers of guide dogs for the blind and of hunting dogs while hunting.",
+      "quellen": [
+        "ow_kerns_hundereglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Finanzverwaltung",
+      "text": "You register your dog with the Finanzverwaltung of the municipality, Sarnerstrasse 5. It must also be registered in the AMICUS database. If you are a new dog owner, you first register with the Gemeindeverwaltung (municipal administration) according to the municipality's information sheet and receive a person ID, which is needed to register your dog (information sheet as of 2023). You report changes of owner, changes of address and the death of the dog to the Finanzverwaltung and in AMICUS. A period of 30 days applies for changes to your name or address and for a change of keeper.",
+      "quellen": [
+        "ow_kerns_hundesteuer",
+        "ow_kerns_amicus",
+        "ow_kerns_hundereglement"
+      ]
+    }
+  ]
+}

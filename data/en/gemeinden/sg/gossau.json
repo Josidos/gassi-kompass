@@ -1,0 +1,53 @@
+{
+  "id": "gossau",
+  "kanton": "sg",
+  "bfs": 3443,
+  "uebersetzt_aus": "de",
+  "original": "d48eb939c256",
+  "name": "Gossau",
+  "ort": "Gossau",
+  "in_ort": "in Gossau",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "The annual dog tax in Gossau is CHF 100 per dog. There is no tax for dogs that are less than three months old, for guide dogs for the blind and assistance dogs for people with disabilities, for dogs for which you have already paid the tax for the current year in another municipality, and for dogs that you get in the current year as a replacement for a dog that has died.",
+      "quellen": [
+        "sg_gossau_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "the city's dog registration office",
+      "text": "You register all dogs that are older than three months with the dog registration office (Hundekontrollstelle). You also tell it about new personal details, a new address, a change of owner and the death of the dog. If you keep a dog for the first time, you contact the dog registration office of your municipality of residence for registration and receive a person ID for the AMICUS dog database. The responsible office is the Einwohneramt (residents' registration office) (tel. 071 388 43 20).",
+      "quellen": [
+        "sg_gossau_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Andreaspark",
+      "text": "In Gossau, an additional leash (lead) requirement applies at the Andreaspark. Signs at all entrances to the park point this out.",
+      "quellen": [
+        "sg_gossau_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "around 100 Robidog boxes",
+      "text": "In Gossau and Arnegg there are around 100 Robidog boxes. The city asks all dog owners to use them. Public buildings, grounds and facilities may not be soiled (Polizeireglement (police regulations), Art. 13). Breaches are punished with a fine (Art. 29).",
+      "quellen": [
+        "sg_gossau_robidog",
+        "sg_gossau_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Noise",
+      "wert": "Pets may not significantly disturb third parties",
+      "text": "You keep pets so that they do not significantly disturb third parties (Polizeireglement, Art. 9). Night-time quiet lasts from 22.00 to 06.00 h, lunchtime quiet on working days from 12.00 to 13.00 h. Breaches of the Reglement are punished with a fine (Art. 29).",
+      "quellen": [
+        "sg_gossau_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "st-moritz",
+  "kanton": "gr",
+  "bfs": 3787,
+  "uebersetzt_aus": "de",
+  "original": "5662c3f96af2",
+  "name": "St. Moritz",
+  "ort": "St. Moritz",
+  "in_ort": "in St. Moritz",
+  "einleitung": "The municipality's dog rules are in the Polizeigesetz (Police Act) of 12 February 2017, last amended on 26 November 2025. The dog tax is governed by the municipality's Steuergesetz (Tax Act) and the amounts of the fines by the Verordnung über die Ordnungsbussen (Ordinance on Fixed Penalties), both partial revisions in force since 1 February 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150 per dog and year",
+      "text": "The dog tax is CHF 150 per dog and year. You pay it if you live in St. Moritz on 1 July and keep a dog older than six months at that time. There is no billing by month. Exempt are assistance and companion dogs of people with disabilities, avalanche, disaster and area search dogs of a recognised rescue organisation, service dogs of the army, the border guard corps and the police, and livestock guardian dogs (Steuergesetz, Art. 10a).",
+      "quellen": [
+        "gr_stmoritz_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days at the Gemeindepolizei (municipal police)",
+      "text": "If you live in St. Moritz, you register your dog with the Gemeindepolizei within 14 days as soon as it is older than three months (Polizeigesetz, Art. 14).",
+      "quellen": [
+        "gr_stmoritz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Administrative buildings, school grounds, playgrounds, sports grounds, cemeteries, parks",
+      "text": "In administrative buildings, on school and kindergarten grounds, on children's playgrounds, on sports grounds, in cemeteries and in public parks, you keep your dog on a leash (lead), provided that dogs are allowed there. You may not let it run anywhere without supervision. You remove dog mess immediately, throughout the built-up area on public and private land, on agricultural land and on and along roads and paths, including walking and hiking trails (Polizeigesetz, Art. 14).",
+      "quellen": [
+        "gr_stmoritz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "not on a leash: CHF 50",
+      "text": "The Verordnung über die Ordnungsbussen lists for dogs: dog not on a leash at places with a leash requirement CHF 50, dog left to run without supervision CHF 100, dog mess not removed immediately CHF 100.",
+      "quellen": [
+        "gr_stmoritz_bussen"
+      ]
+    }
+  ]
+}

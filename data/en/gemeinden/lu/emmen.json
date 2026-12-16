@@ -1,0 +1,37 @@
+{
+  "id": "emmen",
+  "kanton": "lu",
+  "bfs": 1024,
+  "uebersetzt_aus": "de",
+  "original": "f0735f97a421",
+  "name": "Emmen",
+  "ort": "Emmen",
+  "in_ort": "in Emmen",
+  "einleitung": "Documented locally are the dog tax, registration at the Einwohnerkontrolle (residents' registration office) and the ban on animals in the cemetery. For the leash (lead) requirement and other bans on entry, the canton's Hundeverordnung (Dog Ordinance) applies.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "The municipality of Emmen charges the dog tax every year for each dog that is older than six months. It is CHF 120, or CHF 40 for farm dogs on agricultural holdings.",
+      "quellen": [
+        "lu_emmen_steuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerkontrolle",
+      "text": "If you have never kept a dog, you first register with the Einwohnerkontrolle Emmen. It records you in the AMICUS database. You report the giving away, taking over and death of a dog to the municipality using the online form. You report a move into or within the municipality within ten days.",
+      "quellen": [
+        "lu_emmen_anmeldung"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemetery: no animals",
+      "text": "Bringing animals into the cemetery or letting them run there is forbidden. This is in Art. 15 para. 3 of the Reglement über das Friedhof- und Bestattungswesen (regulations on cemeteries and burials).",
+      "quellen": [
+        "lu_emmen_friedhof"
+      ]
+    }
+  ]
+}

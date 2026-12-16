@@ -1,0 +1,56 @@
+{
+  "id": "sarnen",
+  "kanton": "ow",
+  "bfs": 1407,
+  "uebersetzt_aus": "de",
+  "original": "bdfb9ed07f93",
+  "name": "Municipality of Sarnen",
+  "ort": "Sarnen",
+  "in_ort": "in the municipality of Sarnen",
+  "hinweis_heute": "In and along forests in Sarnen, a leash (lead) requirement applies from mid-December to the end of June (status of the ordinance: 2009).",
+  "einleitung": "The Hundeverordnung (Dog Ordinance) of the Einwohnergemeinde Sarnen (municipality of Sarnen) regulates the leash, bans on entry, dog mess and the dog tax. It dates from 2007, status 2009.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "from CHF 120 per dog and year",
+      "text": "According to the municipality, the dog tax is from CHF 120 per dog. The invoice comes in spring. If you get the dog after 30 June or it only turns six months old then, you pay half. For dogs that you get after 1 November, you pay nothing in the same year. Exempt are tracking, service, military and guide dogs for the blind. On agricultural holdings with large livestock, the first dog is exempt from tax. Taxes paid are not refunded.",
+      "quellen": [
+        "ow_sarnen_steuer",
+        "ow_sarnen_hv"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the forest from mid-December to the end of June",
+      "text": "Your dog must be on a leash in publicly accessible buildings and premises, in public parks, on roads, pavements and footpaths and hiking trails in densely populated areas and everywhere it is signposted. In and along forests, the leash requirement applies during the winter months and the breeding season, from mid-December to the end of June. You always keep in-heat, biting and sick dogs on a leash, and biting dogs also with a muzzle. Ordinance as of 2009.",
+      "quellen": [
+        "ow_sarnen_hv"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemeteries, swimming baths, playgrounds and others",
+      "text": "You may not take your dog into or let it run in cemeteries, swimming baths and hospital grounds, on public children's playgrounds, on the playgrounds of school grounds and on public play and sports fields. For dog sport events, the Gemeindekanzlei (municipal chancellery) can permit exceptions. Ordinance as of 2009.",
+      "quellen": [
+        "ow_sarnen_hv"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up and dispose of",
+      "text": "When you take your dog with you outside your property, you pick up its mess and dispose of it. Exempt are keepers of guide dogs for the blind and of hunting dogs while hunting. Ordinance as of 2009.",
+      "quellen": [
+        "ow_sarnen_hv"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 30 days at the Bevölkerungsdienste (population services)",
+      "text": "You report a new dog and changes such as change of address, change of owner or death to the municipality within 30 days: by telephone, at the counter or using the online form. You also enter changes in the AMICUS database. If you keep a dog for the first time, you first contact the Einwohnerdienste (residents' services), who record you in AMICUS. The veterinary practice then registers the dog.",
+      "quellen": [
+        "ow_sarnen_steuer",
+        "ow_sarnen_registrierung"
+      ]
+    }
+  ]
+}

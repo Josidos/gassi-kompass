@@ -1,0 +1,54 @@
+{
+  "id": "thusis",
+  "kanton": "gr",
+  "bfs": 3668,
+  "uebersetzt_aus": "de",
+  "original": "ff34b342207f",
+  "name": "Municipality of Thusis",
+  "ort": "Thusis",
+  "in_ort": "in Thusis",
+  "einleitung": "The rules for dogs are in the Polizeigesetz (Police Act) of the municipality of Thusis, which has applied since 1 January 2024. The amounts of the fixed penalties are set by the Ordnungsbussenliste (list of fixed penalties) of 17 August 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, further dog CHF 180",
+      "text": "For dogs that are older than three months and kept in Thusis, you pay a dog tax. It is CHF 100 per year for the first dog and CHF 180 for each further dog in the same household. If you do not keep the dog in Thusis for the whole year, you pay a proportionate amount, but for at least three months. Exempt are, among others, service dogs of the army, the border guard corps and the police, avalanche and disaster dogs, guide dogs for the blind and hearing dogs for the deaf, livestock guardian dogs and tracking dogs with a valid cantonal permit for tracking wounded game.",
+      "quellen": [
+        "gr_thusis_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Administration, schools, sports grounds, parks",
+      "text": "You keep your dog on a leash (lead) in administrative buildings, on school and kindergarten grounds, on sports grounds and in public parks. Your dog may never run without supervision. You remove dog mess immediately, throughout the built-up area, on agricultural land and on and along roads and paths, including walking and hiking trails.",
+      "quellen": [
+        "gr_thusis_polg"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Playgrounds and cemeteries",
+      "text": "Dogs are banned from children's playgrounds and cemeteries. Assistance dogs for people with disabilities and service dogs are excepted.",
+      "quellen": [
+        "gr_thusis_polg"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 30 days",
+      "text": "You register your dog with the municipality within 30 days. For this you need a copy of the dog passport with the chip number and the details of the dog. You can also do this with the forms at the municipality's online counter. You also tell the municipality about a death, a change of owner and a change of name.",
+      "quellen": [
+        "gr_thusis_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50 to CHF 100",
+      "text": "Dog on a children's playground or in a cemetery: CHF 100. Dog not on a leash where it is compulsory: CHF 50. Dog running free without supervision: CHF 100. Dog mess left lying: CHF 100. These fixed penalties have applied since 17 August 2026. In ordinary proceedings, the fine ranges from CHF 50 to CHF 5000.",
+      "quellen": [
+        "gr_thusis_obl",
+        "gr_thusis_polg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "hochdorf",
+  "kanton": "lu",
+  "bfs": 1031,
+  "uebersetzt_aus": "de",
+  "original": "672e0a71178f",
+  "name": "Hochdorf",
+  "ort": "Hochdorf",
+  "in_ort": "in Hochdorf",
+  "einleitung": "The municipality charges the dog tax on the basis of the Gesetz über das Halten von Hunden (Act on Keeping Dogs) of the canton of Lucerne of 23 October 1973. For the Gartenanlage Moosbünte (garden allotments), a separate usage ordinance with a leash (lead) requirement applies.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per year",
+      "text": "The dog tax is CHF 120 per calendar year. The municipality sends the invoice in the first half of the year. The Abteilung Finanzen und Steuern (finance and tax department) is responsible.",
+      "quellen": [
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Gemeindeverwaltung (municipal administration), Hauptstrasse 3",
+      "text": "If you keep a dog for the first time and do not yet have an account in the AMICUS database, you contact the Gemeindeverwaltung Hochdorf, Hauptstrasse 3, 6280 Hochdorf. You then receive the login and password for AMICUS in writing. The first registration can also be done through the municipality's online counter.",
+      "quellen": [
+        "lu_hochdorf_registrierung",
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "Dog mess bins with red bags",
+      "text": "With the income from the dog tax, the municipality finances, among other things, a network of dog mess bins throughout the municipality. At these bins you find special red bags in which you can dispose of dog mess cleanly.",
+      "quellen": [
+        "lu_hochdorf_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Gartenanlage Moosbünte",
+      "text": "If you take your dog into the Gartenanlage Moosbünte, you keep it strictly on a leash. The ordinance applies to all garden plots in the Moosbünte area. Ordinance as of 16 September 2021.",
+      "quellen": [
+        "lu_hochdorf_moosbuente"
+      ]
+    }
+  ]
+}

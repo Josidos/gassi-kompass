@@ -1,0 +1,38 @@
+{
+  "id": "ebikon",
+  "kanton": "lu",
+  "bfs": 1054,
+  "uebersetzt_aus": "de",
+  "original": "63ed253d0e39",
+  "name": "Ebikon",
+  "ort": "Ebikon",
+  "in_ort": "in Ebikon",
+  "hinweis_heute": "According to the municipality, dogs must be kept on a leash (lead) in the Waldreservat (forest reserve) im Riedholz on the Hundsrüggen.",
+  "einleitung": "Documented locally are the dog tax, registration via the municipality's forms and the leash rule in the Waldreservat im Riedholz. Otherwise the canton's Hundeverordnung (Dog Ordinance) applies.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "The dog tax is CHF 120 for pet dogs and CHF 40 for farm dogs and hunting dogs. Under certain conditions, CHF 60 applies to young dogs. The Abteilung Finanzen (finance department) is responsible.",
+      "quellen": [
+        "lu_ebikon_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Online form «Hundesteuer»",
+      "text": "You register your dog using the municipality's online form «Hundesteuer». If you keep a dog for the first time, you request a person ID for AMICUS using the form «AMICUS Personen-ID». If your dog dies, you report the date of death using the form «Hundesteuer».",
+      "quellen": [
+        "lu_ebikon_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Waldreservat im Riedholz",
+      "text": "In the Waldreservat im Riedholz on the Hundsrüggen, dogs must be kept on a leash. The rule is signposted at the edge of the path. Notice as of 23 November 2023.",
+      "quellen": [
+        "lu_ebikon_waldreservat"
+      ]
+    }
+  ]
+}

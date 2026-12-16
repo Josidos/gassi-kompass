@@ -1,0 +1,38 @@
+{
+  "id": "kriens",
+  "kanton": "lu",
+  "bfs": 1059,
+  "uebersetzt_aus": "de",
+  "original": "7e666af7e1b3",
+  "name": "Kriens",
+  "ort": "Kriens",
+  "in_ort": "in Kriens",
+  "einleitung": "For the leash (lead) requirement and bans on entry, the city of Kriens refers to the canton's ordinance on keeping dogs (Verordnung über das Halten von Hunden).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per year",
+      "text": "The dog tax is CHF 120 per calendar year. For a guard dog that you keep to protect an isolated building, it is CHF 60, and for a farm dog on an agricultural holding CHF 40. A written application is needed for these two amounts. The invoice comes in the first quarter of the year.",
+      "quellen": [
+        "lu_kriens_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerkontrolle, Stadtplatz 1",
+      "text": "You send applications and documents about the dog tax to the Einwohnerkontrolle (residents' registration office) of the city of Kriens, Stadtplatz 1, 6010 Kriens, or by email to the Einwohnerservices (einwohnerservice@kriens.ch). If your dog is exempt from the tax, you present a confirmation when you register the dog. If your address changes, you report this to the Einwohnerkontrolle using the city's online form. You change the details about the dog yourself in AMICUS.",
+      "quellen": [
+        "lu_kriens_hundesteuer",
+        "lu_kriens_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "red bags at the dog mess bins",
+      "text": "With the dog tax, the city finances, among other things, a network of dog mess bins and specially equipped waste containers throughout the municipality. There you get red dog mess bags. You may put tied red bags in any public waste bin. For a walk, you may take one or two red bags with you as a reserve.",
+      "quellen": [
+        "lu_kriens_hundehaltung"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "thal",
+  "kanton": "sg",
+  "bfs": 3237,
+  "uebersetzt_aus": "de",
+  "original": "5d83de3b20e8",
+  "name": "Thal",
+  "ort": "Thal",
+  "in_ort": "in Thal",
+  "hinweis_heute": "In Thal, according to the Hundereglement (Dog Regulations), your dog must be kept on a leash (lead) in forests and at forest edges during the breeding and nesting season from 1 May to 15 July. Regulations as of 2019.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "The dog tax in Thal is CHF 120 per dog in total. The cantonal share of CHF 10 is included in this. You pay the same for all dogs in the same household. The Frontoffice sends the invoice for the dog tax every year. You pay no tax for guide dogs for the blind and assistance dogs for people with disabilities, for dogs for which a dog tax has already been paid in the same year in another municipality or another canton, and for dogs that you get in the current year as a replacement for a dog that has died. The tax is not waived for therapy dogs.",
+      "quellen": [
+        "sg_thal_hund_anmelden"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Forest from 1 May to 15 July, lakeshore, Wartegg",
+      "text": "According to the Hundereglement, your dog must be on a leash in Thal: in the municipality's nature reserves, on public lakeshore paths and along the public lakeshore, in the Landschaftspark Wartegg and, during the breeding and nesting season from 1 May to 15 July, in forests and at forest edges. The Polizeireglement (police regulations) also requires the leash in catering establishments including outdoor areas, on busy roads, squares and paths and in public grounds that are not subject to a dog ban (Art. 14bis). Regulations as of: Hundereglement 2019, Polizeireglement 2023.",
+      "quellen": [
+        "sg_thal_hundereglement",
+        "sg_thal_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Three swimming baths",
+      "text": "You may not take your dog into the swimming baths Thal (Farbmüli), Staad (Speck) and Altenrhein (Dorfbadi). Regulations as of 2019.",
+      "quellen": [
+        "sg_thal_hundereglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Frontoffice of the municipality",
+      "text": "If you keep a dog that is more than three months old, you report it to the municipality. The responsible office is the Frontoffice (AHV branch office, old-age insurance), Kirchplatz 4, 9425 Thal, tel. 071 886 10 10. There is an online form for registration and deregistration. Also tell the municipality when you no longer have your dog.",
+      "quellen": [
+        "sg_thal_hund_anmelden"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "Bauamt can charge costs",
+      "text": "According to the Polizeireglement, you remove your dog's mess on public land and on other people's private land. If your dog damages or soils public grounds, roads or pavements, the Bauamt (building office) may charge you the costs of cleaning and repair (Art. 14bis). Breaches of the Reglement are punished with a fine (Art. 34). Regulations as of 2023.",
+      "quellen": [
+        "sg_thal_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Noise",
+      "wert": "Pets may not significantly disturb third parties",
+      "text": "You keep pets so that third parties are not significantly disturbed (Polizeireglement, Art. 9). Night-time quiet lasts from 22.00 to 06.00 h, lunchtime quiet on working days including Saturday from 12.00 to 13.00 h (Art. 3). Breaches of the Reglement are punished with a fine (Art. 34). Regulations as of 2023.",
+      "quellen": [
+        "sg_thal_polizeireglement"
+      ]
+    }
+  ]
+}
