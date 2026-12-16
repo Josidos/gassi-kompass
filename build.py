@@ -276,6 +276,14 @@ TEXTE = {
             "s_kantone": "Steht bei {n} Kantonen",
             "s_ohne": "Zu den übrigen Wörtern steht nichts auf den Seiten.",
         },
+        "standort": {"knopf": "Standort verwenden", "satz": "Dein Standort bleibt in deinem Browser.",
+            "h": "In deiner Nähe",
+            "p": "Die nächsten Orte zu deinem Standort. Der Standort ist ungefähr: Es gilt die Gemeinde, in der du stehst.",
+            "lade": "Dein Standort wird bestimmt.", "ok": "Standort gefunden.",
+            "weit": "Dein Standort liegt ausserhalb der Schweiz oder ist zu ungenau. Tippe deinen Ort ein.",
+            "nein": "Der Standort ist nicht freigegeben. Tippe deinen Ort ein.",
+            "fehler": "Der Standort liess sich nicht bestimmen. Tippe deinen Ort ein.", "km": "rund {km}\u00a0km",
+            "komma": ","},
         "merken": {"aus": "Ort merken", "an": "Gemerkt", "h": "Meine Orte", "entfernen": "Entfernen",
                    "entfernen_label": "{name} entfernen"},
         "suche_label": "Ort, Postleitzahl oder Stichwort",
@@ -424,7 +432,7 @@ TEXTE = {
                 ("In welcher Sprache", "Jede Seite ist aus den amtlichen Quellen in einer Amtssprache des Ortes zusammengestellt. In den anderen Sprachen ist sie eine Übersetzung. Das steht oben auf der Seite, mit einem Link zur Originalfassung. Die Namen der Quellen bleiben in der Originalsprache. Auch die Übersetzungen entstehen automatisiert mit KI-Unterstützung, dabei wird jede Zahl mit der Originalfassung verglichen."),
                 ("Wie die Ortssuche funktioniert", "Die Suche kennt alle Gemeinden, Ortschaften und Postleitzahlen der Schweiz und ordnet sie dem Kanton zu. Sie zeigt dir die genaueste Seite, die es für deinen Ort schon gibt: die Gemeinde, sonst den Kanton, sonst die Regeln des Bundes. Grundlage ist das {swisstopo}Amtliche Ortschaftenverzeichnis</a>. Quelle: Bundesamt für Landestopografie swisstopo."),
                 ("Wie geprüft wird", "Die Angaben werden automatisiert mit KI-Unterstützung zusammengestellt und regelmässig mit den Quellen abgeglichen. Auf jeder Seite steht, wann sie zuletzt geprüft wurde. Eine Gemeinde bekommt erst dann eine eigene Seite, wenn mindestens drei lokale Angaben amtlich belegt sind."),
-                ("Gemerkte Orte", "Gemerkte Orte speichert nur dein Browser auf deinem Gerät. Die Seite sendet sie nirgends hin."),
+                ("Gemerkte Orte und Standort", "Gemerkte Orte speichert nur dein Browser auf deinem Gerät, und der Standort wird nur im Browser mit dem Ortsverzeichnis verglichen. Beides sendet die Seite nirgends hin."),
                 ("Fehler melden", "Stimmt eine Angabe nicht mehr oder fehlt etwas? Schreib an {mail}. Nenn bitte den Ort und, wenn du sie hast, die amtliche Quelle."),
                 ("Was die Seite nicht ist", "Gassi-Kompass ist keine Rechtsberatung und kein Angebot eines Kantons oder einer Gemeinde. Massgebend sind Gesetz, Verordnung und die Schilder vor Ort. Regeln können sich ändern, und Fehler sind möglich. Im Zweifel gilt die verlinkte Quelle."),
             ],
@@ -531,6 +539,14 @@ TEXTE = {
             "s_kantone": "Mentionné pour {n} cantons",
             "s_ohne": "Rien dans les pages pour les autres mots.",
         },
+        "standort": {"knopf": "Utiliser ma position", "satz": "Votre position reste dans votre navigateur.",
+            "h": "Près de vous",
+            "p": "Les localités les plus proches de votre position. La position est approximative : ce sont les règles de la commune où vous vous trouvez qui s'appliquent.",
+            "lade": "Votre position est en cours de détermination.", "ok": "Position trouvée.",
+            "weit": "Votre position se trouve hors de Suisse ou est trop imprécise. Saisissez votre localité.",
+            "nein": "La position n'est pas autorisée. Saisissez votre localité.",
+            "fehler": "La position n'a pas pu être déterminée. Saisissez votre localité.",
+            "km": "à environ {km}\u00a0km", "komma": ","},
         "merken": {"aus": "Mémoriser ce lieu", "an": "Mémorisé", "h": "Mes lieux", "entfernen": "Retirer",
                    "entfernen_label": "Retirer {name}"},
         "suche_label": "Localité, code postal ou mot-clé",
@@ -679,7 +695,7 @@ TEXTE = {
                 ("Dans quelle langue", "Chaque page est rédigée à partir des sources officielles dans une langue officielle du lieu. Dans les autres langues, la page est une traduction. C'est indiqué en haut de la page, avec un lien vers la version originale. Les noms des sources restent dans la langue d'origine. Les traductions sont elles aussi réalisées de manière automatisée avec l'aide de l'IA, et chaque chiffre est comparé à la version originale."),
                 ("Comment fonctionne la recherche", "La recherche connaît toutes les communes, localités et codes postaux de Suisse et les rattache au canton. Elle vous montre la page la plus précise qui existe déjà pour votre lieu : la commune, sinon le canton, sinon les règles fédérales. Elle s'appuie sur le {swisstopo}Répertoire officiel des localités</a>. Source : Office fédéral de topographie swisstopo."),
                 ("Comment les indications sont vérifiées", "Les indications sont réunies de manière automatisée avec l'aide de l'IA et comparées régulièrement aux sources. Chaque page indique la date de la dernière vérification. Une commune n'obtient sa propre page que si au moins trois indications locales sont attestées par une source officielle."),
-                ("Lieux mémorisés", "Les lieux mémorisés sont enregistrés uniquement par votre navigateur, sur votre appareil. Le site ne les envoie nulle part."),
+                ("Lieux mémorisés et position", "Les lieux mémorisés sont enregistrés uniquement par votre navigateur, sur votre appareil, et votre position est comparée au répertoire des localités uniquement dans le navigateur. Le site n'envoie ni l'un ni l'autre nulle part."),
                 ("Signaler une erreur", "Une indication n'est plus exacte ou il manque quelque chose ? Écrivez à {mail}. Indiquez le lieu et, si vous l'avez, la source officielle."),
                 ("Ce que le site n'est pas", "Gassi-Kompass n'est ni un conseil juridique ni une offre d'un canton ou d'une commune. Font foi la loi, l'ordonnance et la signalisation sur place. Les règles peuvent changer et des erreurs sont possibles. En cas de doute, la source indiquée fait foi."),
             ],
@@ -786,6 +802,14 @@ TEXTE = {
             "s_kantone": "Citato per {n} Cantoni",
             "s_ohne": "Nulla nelle pagine per le altre parole.",
         },
+        "standort": {"knopf": "Usa la mia posizione", "satz": "La tua posizione resta nel tuo browser.",
+            "h": "Vicino a te",
+            "p": "I luoghi più vicini alla tua posizione. La posizione è approssimativa: valgono le regole del Comune in cui ti trovi.",
+            "lade": "Sto determinando la tua posizione.", "ok": "Posizione trovata.",
+            "weit": "La tua posizione è fuori dalla Svizzera o troppo imprecisa. Digita il tuo luogo.",
+            "nein": "La posizione non è autorizzata. Digita il tuo luogo.",
+            "fehler": "Non è stato possibile determinare la posizione. Digita il tuo luogo.",
+            "km": "a circa {km}\u00a0km", "komma": ","},
         "merken": {"aus": "Salva questo luogo", "an": "Salvato", "h": "I miei luoghi", "entfernen": "Rimuovi",
                    "entfernen_label": "Rimuovi {name}"},
         "suche_label": "Luogo, numero postale o parola chiave",
@@ -934,7 +958,7 @@ TEXTE = {
                 ("In quale lingua", "Ogni pagina è redatta a partire dalle fonti ufficiali in una lingua ufficiale del luogo. Nelle altre lingue la pagina è una traduzione. È indicato in cima alla pagina, con un link alla versione originale. I nomi delle fonti restano nella lingua d'origine. Anche le traduzioni sono realizzate in modo automatizzato con il supporto dell'IA, e ogni cifra viene confrontata con la versione originale."),
                 ("Come funziona la ricerca", "La ricerca conosce tutti i Comuni, le località e i numeri postali di avviamento della Svizzera e li attribuisce al Cantone. Ti mostra la pagina più precisa che esiste già per il tuo luogo: il Comune, altrimenti il Cantone, altrimenti le regole federali. Si basa sull'{swisstopo}Elenco ufficiale delle località</a>. Fonte: Ufficio federale di topografia swisstopo."),
                 ("Come si verifica", "Le indicazioni sono raccolte in modo automatizzato con il supporto dell'IA e confrontate regolarmente con le fonti. Su ogni pagina trovi la data dell'ultima verifica. Un Comune riceve una pagina propria solo se almeno tre indicazioni locali sono attestate da una fonte ufficiale."),
-                ("Luoghi salvati", "I luoghi salvati li conserva solo il tuo browser, sul tuo dispositivo. Il sito non li invia da nessuna parte."),
+                ("Luoghi salvati e posizione", "I luoghi salvati li conserva solo il tuo browser, sul tuo dispositivo, e la posizione viene confrontata con l'elenco delle località solo nel browser. Il sito non invia né gli uni né l'altra da nessuna parte."),
                 ("Segnalare un errore", "Un'indicazione non è più corretta o manca qualcosa? Scrivi a {mail}. Indica il luogo e, se l'hai, la fonte ufficiale."),
                 ("Cosa non è questo sito", "Gassi-Kompass non è una consulenza legale né un'offerta di un Cantone o di un Comune. Fanno stato la legge, l'ordinanza e la segnaletica sul posto. Le regole possono cambiare e gli errori sono possibili. In caso di dubbio vale la fonte indicata."),
             ],
@@ -1193,6 +1217,13 @@ TEXTE["en"] = {
         "s_kantone": "Mentioned for {n} cantons",
         "s_ohne": "Nothing on the pages for the other words.",
     },
+    "standort": {"knopf": "Use my location", "satz": "Your location stays in your browser.", "h": "Near you",
+        "p": "The places closest to your location. The location is approximate: the rules of the municipality you are standing in apply.",
+        "lade": "Finding your location.", "ok": "Location found.",
+        "weit": "Your location is outside Switzerland or too imprecise. Type in your place.",
+        "nein": "Location access is not allowed. Type in your place.",
+        "fehler": "Your location could not be determined. Type in your place.", "km": "about {km}\u00a0km",
+        "komma": "."},
     "merken": {"aus": "Save this place", "an": "Saved", "h": "My places", "entfernen": "Remove",
                "entfernen_label": "Remove {name}"},
     "suche_label": "Place, postcode or keyword",
@@ -1341,7 +1372,7 @@ TEXTE["en"] = {
             ("In which language", "Each page is compiled from the official sources in an official language of the place: German, French or Italian. The pages in English are translations. This is stated at the top of each page, with a link to the original version. The names of the sources stay in the original language. The translations are made automatically with the help of AI, and every number is compared with the original version. If in doubt, the original version applies."),
             ("How the place search works", "The search knows all municipalities, localities and postcodes in Switzerland and assigns them to their canton. It shows you the most precise page that already exists for your place: the municipality, otherwise the canton, otherwise the federal rules. It is based on the {swisstopo}official directory of localities</a>. Source: Federal Office of Topography swisstopo."),
             ("How it is checked", "The information is compiled automatically with the help of AI and regularly compared with the sources. Every page shows when it was last checked. A municipality only gets its own page if at least three pieces of local information are backed by an official source."),
-            ("Saved places", "Saved places are stored only by your browser, on your device. The site does not send them anywhere."),
+            ("Saved places and location", "Saved places are stored only by your browser, on your device, and your location is compared with the directory of localities only in the browser. The site does not send either of them anywhere."),
             ("Reporting errors", "Is a piece of information no longer correct, or is something missing? Write to {mail}. Please name the place and, if you have it, the official source."),
             ("What this site is not", "Gassi-Kompass is not legal advice and not a service of a canton or a municipality. The law, the ordinance and the signs on site are binding. Rules can change, and mistakes are possible. If in doubt, the linked source applies."),
         ],
@@ -2179,15 +2210,26 @@ def gemeinde_tafeln(kid, ohne=None):
                    for lang, g in gemeinden_von(kid) if g["bfs"] != ohne)
 
 
-def suche():
+def suche(standort=False):
     """Suchfeld für Gemeinde, Ort, Postleitzahl oder Kanton. Ohne Skript bleibt es unsichtbar.
-    Alle Texte stehen in TEXTE, assets/suche.js kennt keine Sprache."""
+    Alle Texte stehen in TEXTE, assets/suche.js kennt keine Sprache. standort: Knopf «Standort verwenden» und
+    Abschnitt «In deiner Nähe» (nur Startseiten). Der Knopf bleibt versteckt, wenn der Browser keinen Standort kennt."""
     attrs = "".join(f' data-{k}="{e(v)}"' for k, v in S["suche"].items())
+    st, knopf, naehe = S["standort"], "", ""
+    if standort:
+        attrs += "".join(f' data-st-{k}="{e(st[k])}"' for k in ("lade", "ok", "weit", "nein", "fehler", "km", "komma"))
+        knopf = ('<p class="standort" data-standort hidden><button type="button" class="dest standort-knopf" id="standort">'
+                 f'<span class="dest-name">{e(st["knopf"])}</span></button>'
+                 f'<span class="standort-satz">{e(st["satz"])}</span></p>')
+        naehe = (f'<div class="naehe" id="naehe" hidden><h2 class="such-h" id="naehe-h">{e(st["h"])}</h2>'
+                 f'<p class="naehe-p">{e(st["p"])}</p><div class="plates" id="naehe-orte"></div></div>')
     return (f'<div class="search" data-suche data-lang="{LANG}" data-schweiz="{bund_ziel()[1]}"{attrs} hidden>'
             f'<label for="ortssuche">{S["suche_label"]}</label>'
             '<input id="ortssuche" type="search" autocomplete="off" enterkeyhint="search" '
             f'placeholder="{S["suche_beispiel"]}" aria-describedby="such-status">'
+            f'{knopf}'
             '<p class="search-status" id="such-status" role="status"></p>'
+            f'{naehe}'
             '<div class="plates" id="treffer"></div>'
             f'<div class="such-seiten" id="seitentreffer" hidden><p class="such-h" id="seiten-h">{S["suche"]["seiten_h"]}</p>'
             '<div class="topics" role="list" aria-labelledby="seiten-h"></div></div></div>'
@@ -2460,7 +2502,10 @@ def ortsindex(orte):
     """Kompakte Liste für die Suche im Browser (assets/orte.json), eine für alle Sprachen.
     k: [Kürzel, {Sprache: Adresse der Kantonsseite}, {Sprache: Name}],
     g: [Gemeindename, Kanton-Nr., {Sprache: Adresse der Gemeinde-Seite} oder 0],
-    o: [Ortsname oder 0 (gleich wie Gemeinde), PLZ, Gemeinde-Nr.], a: andere Schreibweisen."""
+    o: [Ortsname oder 0 (gleich wie Gemeinde), PLZ, Gemeinde-Nr.], a: andere Schreibweisen,
+    v: Prüfsumme von o. Liefert dazu die Koordinaten für «Standort verwenden» (assets/orte-koord.json, geladen erst
+    nach dem Druck auf den Knopf): v wie oben, c: je Eintrag von o Breite und Länge mal 10'000 als ganze Zahlen,
+    hintereinander. Die Prüfsumme sagt dem Skript, ob beide Dateien zum selben Bau gehören."""
     codes = [kid for kid, _ in KANTONE_ALLE]
     reihen = sorted(orte["gemeinden"], key=lambda x: x[0])
     nr = {x[0]: i for i, x in enumerate(reihen)}
@@ -2492,15 +2537,22 @@ def ortsindex(orte):
             return laut_zusatz[0]
         return kandidaten[0][0] if len(kandidaten) == 1 else bfs
 
-    paare = {}
-    for name, plz, bfs in orte["orte"]:
+    paare, lage = {}, {}
+    for name, plz, bfs, *koord in orte["orte"]:
         paare.setdefault((plz, name), set()).add(hauptgemeinde(name, bfs))
-    o = []
+        lage[(plz, name, bfs)] = koord
+    o, c = [], []
     for (plz, name), menge in sorted(paare.items()):
         eigene = [b for b in menge if kern(reihen[nr[b]][1]) == kern(name)]
         for b in sorted(eigene or menge):
             o.append([0 if kern(reihen[nr[b]][1]) == kern(name) else name, int(plz), nr[b]])
-    return json.dumps({"k": k, "g": g, "o": o, "a": ANDERE_NAMEN}, ensure_ascii=False, separators=(",", ":"))
+            # Koordinaten des Orts in dieser Gemeinde, sonst die des Teils mit den meisten Adressen
+            # (tools/orte.py behält je Eintrag den grössten Adressenanteil, die erste Zeile ist dann die erste Gemeinde)
+            ll = lage.get((plz, name, reihen[nr[b]][0])) or next(v for (p2, n2, _), v in lage.items() if (p2, n2) == (plz, name))
+            c.extend(round(x * 10000) for x in ll)
+    v = hashlib.sha1(json.dumps(o, ensure_ascii=False).encode("utf-8")).hexdigest()[:10]
+    return (json.dumps({"k": k, "g": g, "o": o, "a": ANDERE_NAMEN, "v": v}, ensure_ascii=False, separators=(",", ":")),
+            json.dumps({"v": v, "c": c}, separators=(",", ":")))
 
 
 def feld_liste(k, feld, Q, benutzt):
@@ -2752,7 +2804,7 @@ def seite_start(Q):
     stand = min([k["geprueft"] for k in kantone] + ([W[LANG]["b"]["geprueft"]] if W[LANG].get("b") else []))
     inhalt = f"""<section class="hero">
 <h1>{S["start_h1"]}</h1>
-{suche()}
+{suche(standort=True)}
 {meine_orte()}
 <p class="lede">{S["start_lede"]}</p>
 {hinweis_seite()}
@@ -3283,7 +3335,9 @@ def baue(Q, orte):
         kt, _, gid = name.partition("-")
         schreibe(f"{kt}/{gid}/karte/zonen.json",
                  json.dumps({"stand": geo["stand"], "zonen": geo["zonen"]}, ensure_ascii=False, separators=(",", ":")))
-    schreibe("assets/orte.json", ortsindex(orte))
+    index, koord = ortsindex(orte)
+    schreibe("assets/orte.json", index)
+    schreibe("assets/orte-koord.json", koord)
     eintraege = "".join(
         f"  <url><loc>{SITE}{pfad}</loc>" + (f"<lastmod>{stand}</lastmod>" if stand else "") + "</url>\n"
         for pfad, stand in urls)

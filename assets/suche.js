@@ -5,7 +5,9 @@
    Ein Treffer führt auf die Seite in der Sprache der Startseite (data-lang), wenn es sie gibt,
    sonst auf die Fassung in einer anderen Sprache. Dann nennt der Treffer die Sprache.
    Stichworte: /assets/suche-<Sprache>.json, ebenfalls von build.py erzeugt, geladen beim ersten Tastendruck.
-   Nichts wird an einen Server gesendet oder gespeichert: Gesucht wird im Browser. */
+   Standort (nur Startseiten): Der Knopf «Standort verwenden» fragt den Browser nach dem Standort, lädt erst dann
+   /assets/orte-koord.json und zeigt die fünf nächsten Orte aus fünf Gemeinden wie Treffer der Suche.
+   Nichts wird an einen Server gesendet oder gespeichert: Gesucht und gerechnet wird im Browser. */
 (function () {
   function norm(s) {
     return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
@@ -76,10 +78,11 @@
         e.push({ n: name, s: s, kz: k[0], k: i, g: -1, plz: "" });
       }
     });
-    d.o.forEach(function (o) {
-      var g = d.g[o[2]], name = o[0] || g[0];
-      e.push({ n: name, s: norm(name), plz: String(o[1]), g: o[2], k: g[1] });
+    var orte = d.o.map(function (o) {
+      var g = d.g[o[2]], name = o[0] || g[0], x = { n: name, s: norm(name), plz: String(o[1]), g: o[2], k: g[1] };
+      e.push(x);
       if (!o[0]) hatOrt[o[2]] = 1;
+      return x;
     });
     d.g.forEach(function (g, i) {
       nachName[g[0]] = i;
@@ -90,7 +93,7 @@
       var i = nachName[d.a[getippt]];
       if (i !== undefined) andere.push({ s: getippt, x: { n: d.g[i][0], s: getippt, plz: "", g: i, k: d.g[i][1] } });
     });
-    return { d: d, e: e, andere: andere };
+    return { d: d, e: e, andere: andere, orte: orte };
   }
 
   function ziel(x) {
@@ -142,27 +145,33 @@
         a.x.n.localeCompare(b.x.n) || a.x.plz.localeCompare(b.x.plz);
     });
     treffer.slice(0, MAX).forEach(function (t) {
-      var x = t.x, a = document.createElement("a"), name = document.createElement("span"), unter = document.createElement("span");
-      if (ortKt.indexOf(x.k) < 0) ortKt.push(x.k);
+      if (ortKt.indexOf(t.x.k) < 0) ortKt.push(t.x.k);
       if (t.z.art === "lokal" && t.z.l === LANG) ortSeiten.push(t.z.href);
-      a.className = "dest " + (t.z.art === "bund" ? "wait" : "ok");
-      a.href = t.z.href;
-      name.className = "dest-name";
-      name.textContent = (zahl ? x.plz + " " : "") + x.n;
-      unter.className = "dest-sub";
-      var teile = [];
-      if (!zahl && x.plz && !t.mehr) teile.push(x.plz);
-      var kn = daten.d.k[x.k][2];
-      if (t.z.art === "lokal" && daten.d.g[x.g][0] !== x.n) teile.push(T("gemeinde").replace("{name}", daten.d.g[x.g][0]));
-      if (x.g >= 0) teile.push(T("kt").replace("{name}", kn[LANG] || kn.de));
-      teile.push(T(t.z.art));
-      if (t.z.l && t.z.l !== LANG) teile.push(T("in-" + t.z.l));
-      unter.textContent = teile.join(" · ");
-      a.appendChild(name);
-      a.appendChild(unter);
-      liste.appendChild(a);
+      liste.appendChild(tafel(t.x, t.z, zahl, t.mehr));
     });
     return treffer.length;
+  }
+  /* Ein Treffer für einen Ort als Tafel. zahl: gesucht wurde eine Postleitzahl. mehr: der Ort hat mehrere
+     Postleitzahlen. zusatz: weitere Angabe am Ende der Zeile (Entfernung bei «Standort verwenden»). */
+  function tafel(x, z, zahl, mehr, zusatz) {
+    var a = document.createElement("a"), name = document.createElement("span"), unter = document.createElement("span");
+    a.className = "dest " + (z.art === "bund" ? "wait" : "ok");
+    a.href = z.href;
+    name.className = "dest-name";
+    name.textContent = (zahl ? x.plz + " " : "") + x.n;
+    unter.className = "dest-sub";
+    var teile = [];
+    if (!zahl && x.plz && !mehr) teile.push(x.plz);
+    var kn = daten.d.k[x.k][2];
+    if (z.art === "lokal" && daten.d.g[x.g][0] !== x.n) teile.push(T("gemeinde").replace("{name}", daten.d.g[x.g][0]));
+    if (x.g >= 0) teile.push(T("kt").replace("{name}", kn[LANG] || kn.de));
+    teile.push(T(z.art));
+    if (z.l && z.l !== LANG) teile.push(T("in-" + z.l));
+    if (zusatz) teile.push(zusatz);
+    unter.textContent = teile.join(" · ");
+    a.appendChild(name);
+    a.appendChild(unter);
+    return a;
   }
 
   /* Suche auf den Seiten. snorm() ändert die Länge nicht: Jedes Zeichen wird klein und ohne Akzent,
@@ -379,6 +388,7 @@
 
   function suche() {
     var q = norm(feld.value);
+    if (!q && standortAn) return;  /* Das Ergebnis von «Standort verwenden» bleibt stehen, bis jemand tippt. */
     liste.textContent = "";
     if (sliste) { sliste.textContent = ""; sbox.hidden = true; }
     if (!q) { status.textContent = ""; return; }
@@ -440,6 +450,89 @@
     }).catch(function () {
       ortFehler = true;
       suche();
+    }).then(function () {
+      var w = warten;
+      warten = [];
+      w.forEach(function (f) { f(); });
+    });
+  }
+  /* f läuft, sobald das Ortsverzeichnis geladen ist oder sich nicht laden liess (dann ist daten null). */
+  var warten = [];
+  function mitDaten(f) {
+    if (daten || ortFehler) { f(); return; }
+    warten.push(f);
+    lade();
+  }
+
+  /* «Standort verwenden»: nur wenn der Browser einen Standort kennt. Die Koordinaten der Orte lädt erst der Knopf. */
+  var stZeile = box.querySelector("[data-standort]"), stKnopf = document.getElementById("standort");
+  var naehe = document.getElementById("naehe"), naeheOrte = document.getElementById("naehe-orte");
+  var standortAn = false, koord = null;
+  function stSatz(name) { status.textContent = T("st-" + name); }
+  /* Entfernung in km, Näherung: 1 Grad Breite 111,2 km, 1 Grad Länge 111,2 km mal Kosinus der Breite. */
+  function km(lat, lon, i) {
+    var b = koord[2 * i] / 1e4, l = koord[2 * i + 1] / 1e4;
+    var dy = (b - lat) * 111.2, dx = (l - lon) * 111.2 * Math.cos(lat * Math.PI / 180);
+    return Math.sqrt(dx * dx + dy * dy);
+  }
+  function kmText(d) {
+    var t = d >= 10 ? String(Math.round(d)) : (Math.round(d * 10) / 10).toFixed(1).replace(".", T("st-komma") || ".");
+    return T("st-km").replace("{km}", t);
+  }
+  function naechste(lat, lon) {
+    var n = daten.orte.length, liste5 = [], gemeinden = {};
+    var ab = [];
+    for (var i = 0; i < n; i++) ab.push([km(lat, lon, i), i]);
+    ab.sort(function (a, b) { return a[0] - b[0]; });
+    for (var j = 0; j < ab.length && liste5.length < 5; j++) {
+      var x = daten.orte[ab[j][1]];
+      if (gemeinden[x.g]) continue;
+      gemeinden[x.g] = 1;
+      liste5.push({ x: x, d: ab[j][0] });
+    }
+    return liste5;
+  }
+  function zeigeNaehe(lat, lon) {
+    var funde = naechste(lat, lon);
+    naeheOrte.textContent = "";
+    if (!funde.length || funde[0].d > 15) { naehe.hidden = true; stSatz("weit"); return; }
+    funde.forEach(function (f) { naeheOrte.appendChild(tafel(f.x, ziel(f.x), false, false, kmText(f.d))); });
+    naehe.hidden = false;
+    stSatz("ok");
+  }
+  function ladeKoord(f) {
+    if (koord) { f(); return; }
+    fetch("/assets/orte-koord.json").then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (k) {
+      if (!daten || k.v !== daten.d.v || k.c.length !== 2 * daten.orte.length) throw new Error("Stand");
+      koord = k.c;
+      f();
+    }).catch(function () { fertig(); stSatz("fehler"); });
+  }
+  function fertig() { stKnopf.disabled = false; stKnopf.removeAttribute("aria-busy"); }
+  if (stZeile && stKnopf && naehe && navigator.geolocation) {
+    stZeile.hidden = false;
+    stKnopf.addEventListener("click", function () {
+      standortAn = true;
+      feld.value = "";
+      liste.textContent = "";
+      if (sliste) { sliste.textContent = ""; sbox.hidden = true; }
+      naehe.hidden = true;
+      stKnopf.disabled = true;
+      stKnopf.setAttribute("aria-busy", "true");
+      stSatz("lade");
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        var lat = pos.coords.latitude, lon = pos.coords.longitude;
+        mitDaten(function () {
+          if (!daten) { fertig(); stSatz("fehler"); return; }
+          ladeKoord(function () { fertig(); if (standortAn) zeigeNaehe(lat, lon); });
+        });
+      }, function (err) {
+        fertig();
+        if (standortAn) stSatz(err && err.code === 1 ? "nein" : "fehler");
+      }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
     });
   }
 
@@ -450,7 +543,10 @@
       setTimeout(function () { box.scrollIntoView({ block: "start" }); }, 250);
     }
   });
-  feld.addEventListener("input", suche);
+  feld.addEventListener("input", function () {
+    if (standortAn) { standortAn = false; if (naehe) naehe.hidden = true; }
+    suche();
+  });
   feld.addEventListener("keydown", function (ev) {
     if (ev.key !== "Enter") return;
     /* Bei «Thema Ort» zuerst der Treffer zum Thema, sonst zuerst der Ort. */
