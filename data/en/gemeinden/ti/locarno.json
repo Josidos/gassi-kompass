@@ -1,0 +1,64 @@
+{
+  "id": "locarno",
+  "kanton": "ti",
+  "bfs": 5113,
+  "uebersetzt_aus": "it",
+  "original": "c00f6451fe21",
+  "name": "Locarno",
+  "ort": "Locarno",
+  "in_ort": "in Locarno",
+  "hinweis_heute": "In Locarno, your dog, of any breed, must be kept on a leash (lead) at all times, except in the signposted off-leash areas for dogs.",
+  "einleitung": "In Locarno, the local dog rules are set out in the Ordinanza municipale sulla custodia dei cani (municipal ordinance on keeping dogs) of 13 May 2014. The latest amendments, adopted by the Municipio (municipal executive) on 31 March 2026, are in force since 13 May 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "If you live in Locarno, you pay an annual tax for each dog older than three months. To determine the municipality of residence, the data recorded in the dog register count. The tax is CHF 100, or CHF 75 if you receive an AVS (old-age and survivors' insurance) pension. For a dog of a restricted breed you pay CHF 125, or CHF 100 if you receive an AVS pension.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "always, except in the off-leash areas",
+      "text": "Your dog, of any breed, must be kept on a leash always and at all times. It is forbidden to let it roam unattended on public streets and squares, in parks and playgrounds, in public gardens and in the floodplain areas. It may be off the leash in the marked-out and signposted off-leash areas for dogs. Dogs that show aggressive behaviour, in particular those that have injured or threatened to injure a person or other animals, are considered dangerous: they must always be kept on a leash and muzzled, on public ground and on private ground open to public traffic. Any behaviour of your dog that could make it dangerous must be reported to the Municipio. The following may be exempt while working: livestock protection and herding dogs, rescue dogs, police dogs, border guard and army dogs, dogs for people with disabilities and hunting dogs.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Off-leash areas",
+      "wert": "right bank of the Maggia",
+      "text": "On the right flood-prone bank of the Maggia, the one towards Ascona and Losone, there is a zone where dogs may be left completely free. The zone is signposted and equipped and runs from the old road bridge to the new one. In the off-leash areas too, you must supervise your dog at all times, so that it cannot harm or bother people or other animals. If necessary, you call it back or put it back on the leash.",
+      "quellen": [
+        "ti_locarno_cani",
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "according to the signs on site",
+      "text": "The Municipio may ban dogs from certain facilities and communal areas, for example playgrounds and parks. The ban is signposted. Dogs with diseases that can be transmitted to people or other animals may not be walked on public areas or areas open to public traffic.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "to the Polizia comunale, by e-mail",
+      "text": "New dog owners, changes of ownership and changes of address are notified to the Polizia comunale (municipal police) by e-mail or with the forms of the city's Sportello virtuale (virtual counter). AMICUS contact of the Polizia comunale: Via alla Morettina 9, 6600 Locarno, telephone 091 756 33 11, amicus@locarno.ch. If you move to Locarno from another canton or another country, you notify the municipality of your dog immediately. The application for a permit for a dog of a restricted breed must be submitted to the Comando della Polizia comunale (municipal police command).",
+      "quellen": [
+        "ti_locarno_cani",
+        "ti_locarno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "at least CHF 200 for entering banned areas",
+      "text": "Infringements of the municipal ordinance are punished with a fine of up to CHF 20 000. For cases without a fixed penalty under the cantonal Regolamento sui cani (Dog Regulation), the Municipio applies minimum fines: entering banned areas CHF 200 (CHF 300 for a repeat offence), disturbing the peace CHF 100 (CHF 200 for a repeat offence). For a first infringement, the Municipio may also limit itself to a warning. Your dog must not disturb the peace at night.",
+      "quellen": [
+        "ti_locarno_ordinanza"
+      ]
+    }
+  ]
+}

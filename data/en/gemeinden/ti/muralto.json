@@ -1,0 +1,53 @@
+{
+  "id": "muralto",
+  "kanton": "ti",
+  "bfs": 5120,
+  "uebersetzt_aus": "it",
+  "original": "ce51e99ed195",
+  "name": "Muralto",
+  "ort": "Muralto",
+  "in_ort": "in Muralto",
+  "einleitung": "In Muralto, the local dog rules are set out in the Ordinanza municipale sulla custodia dei cani (municipal ordinance on keeping dogs), in force since 1 January 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 75 per dog and year",
+      "text": "If you live in Muralto and have a dog older than three months, you pay an annual tax of CHF 75 for each dog. The amount includes the cantonal share. The tax must be paid within 30 days of notification. There are no pro rata taxes. You submit any objections to the Municipio (municipal executive) within 30 days of notification of the invoice.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in places frequented by people",
+      "text": "It is forbidden to let dogs roam unattended on public streets, squares, school grounds, sports grounds, parks and public gardens. In particular in places frequented by the public or by other animals, your dog must be kept on a leash (lead) at all times. The Municipio may ban dogs, even on a leash, from certain zones, streets, parks or public gardens by means of signs.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery of Muralto",
+      "text": "In the cemetery of Muralto, it is strictly forbidden to bring in animals.",
+      "quellen": [
+        "ti_muralto_cimitero"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "to the municipality",
+      "text": "If you arrive in Muralto from another canton or another country with your dog, you notify the municipality immediately. If the dog runs away, you report it immediately to the cantonal and municipal police.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "from CHF 200 to CHF 20 000",
+      "text": "Infringements of the dog ordinance are punished with a fine of up to CHF 20 000. For the infringements listed in the ordinance, the minimum fine is CHF 200: these include a dog without a leash, a dog running away, dog mess not picked up and entering banned areas.",
+      "quellen": [
+        "ti_muralto_cani"
+      ]
+    }
+  ]
+}

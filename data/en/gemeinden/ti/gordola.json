@@ -1,0 +1,46 @@
+{
+  "id": "gordola",
+  "kanton": "ti",
+  "bfs": 5108,
+  "uebersetzt_aus": "it",
+  "original": "2b19faec223e",
+  "name": "Gordola",
+  "ort": "Gordola",
+  "in_ort": "in Gordola",
+  "hinweis_heute": "In Gordola, your dog must be kept on a leash (lead) at all times on public streets, mountain paths, squares, school grounds, sports grounds and in public parks and gardens.",
+  "einleitung": "In Gordola, the local dog rules are set out in the Ordinanza municipale concernente la custodia dei cani (municipal ordinance on keeping dogs) of 10 December 2012 and in the Ordinanza municipale concernente l'ammontare della tassa sui cani (municipal ordinance on the amount of the dog tax), in force since 1 January 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "The municipality levies an annual tax of CHF 100 for each dog registered in the dog register whose owner lives in Gordola. The dog's owner pays it, within 30 days of notification. You can lodge a written objection to the invoice with the Municipio (municipal executive) within 30 days of notification. The amount applies from 1 January 2026.",
+      "quellen": [
+        "ti_gordola_tassa"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on streets, mountain paths, squares, schools and parks",
+      "text": "Dogs of any breed and temperament must be kept on a leash at all times on public streets, mountain paths, squares, school grounds, sports grounds and in public parks and gardens, in particular in places frequented by the public or by other animals. The Municipio may ban dogs from certain zones, streets, gardens and public parks. These places are signposted. Version of the ordinance: 2012.",
+      "quellen": [
+        "ti_gordola_custodia"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "Animals are not allowed in the municipal cemetery. Version of the regulation: 2012.",
+      "quellen": [
+        "ti_gordola_cimitero"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 20 000",
+      "text": "Infringements of the ordinance on keeping dogs are punished with a fine of up to CHF 20 000, for example if the dog is not on a leash, if it runs away or if it enters banned areas. If you do not pick up dog mess, the fine is at least CHF 250. Version of the ordinance: 2012.",
+      "quellen": [
+        "ti_gordola_custodia"
+      ]
+    }
+  ]
+}
