@@ -6,10 +6,10 @@ Gehört zu `BACKLOG.md`. Abschnitte 6 bis 8 und die vorgemerkten Themen aus Absc
 
 Aus dem Vergleich mit anderen Seiten. Erst angehen, wenn alle Kantone erfasst sind, jeweils als Sonderlauf.
 
-- Rassen-Check: Rasse wählen und sehen, in welchen Kantonen sie verboten oder bewilligungspflichtig ist. Braucht die Rasselisten als eigene Datenfelder.
+- Rassen-Check: Rasse wählen und sehen, in welchen Kantonen sie verboten oder bewilligungspflichtig ist. Seit dem 16.12.2026 in Arbeit als «Rasse nachschlagen» auf `/thema/rassen/` (`BACKLOG.md`, Abschnitt 5): eine Suche über die Listen und Texte der Karte «Rassen», ohne neue Datenfelder. Eine Tabelle Rasse mal Kanton mit festem Status bräuchte die Rasselisten als eigene Datenfelder und bleibt eine Idee.
 - Checkliste «Neu mit Hund» pro Kanton zum Abhaken und Drucken, erzeugt aus den Karten.
 - Fragen als Überschriften («Braucht es im Kanton Zürich einen Hundekurs?»), sobald die Suchdaten zeigen, wie gefragt wird. Stand 26.11.2026: Gesucht wird in Stichworten (Thema und Ort), nicht in ganzen Fragen. Vorerst nicht nötig.
-- Themenseite «Reisen und Einreise mit Hund» (Heimtierpass, Mikrochip, Tollwutimpfung) in drei Sprachen, aus den Seiten des BLV. Anlass: Laut Suchdaten vom 26.11.2026 landen französische Suchanfragen zu Pass und Impfungen auf der Seite des Bundes, die das nur in einer Karte behandelt.
+- Erledigt am 16.12.2026: Themenseite «Reisen und Einreise mit Hund» (`/thema/reisen/`, vier Sprachen, aus den Seiten von BLV und Zoll).
 
 - [ ] Wissensgraph: `tools/graph_wissen.txt` ergänzen, wenn neue Bausteine oder Regeln dazukommen. Kanten vom Typ «references», die Graphify aus Wörtern im Handbuch errät (zum Beispiel `quellen` als Funktion in `tools/links.py`), sind zum Teil falsch. Prüfen, ob sie sich ausschliessen lassen.
 
