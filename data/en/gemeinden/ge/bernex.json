@@ -19,7 +19,7 @@
     },
     {
       "name": "Parc des Molliers",
-      "text": "Off-leash area for dogs set up in the north-west of the park, chemin des Molliers 1. In the rest of the park, dogs are kept on a leash."
+      "text": "Off-leash area for dogs set up in the north-west of the park, chemin des Molliers 1. In the rest of the park, dogs are kept on a leash (lead)."
     }
   ],
   "freilaufzonen_quellen": [
@@ -30,7 +30,7 @@
     {
       "titel": "Dog tax",
       "wert": "100 additional centimes",
-      "text": "In addition to the cantonal tax, the municipality levies additional centimes: 100 centimes, that is 100% of the cantonal tax, each year from 2021 to 2025 according to the table of the cantonal tax administration. For a first dog, this came to CHF 50 more.",
+      "text": "In addition to the cantonal tax, the municipality levies additional centimes (centimes additionnels): 100 centimes, that is 100% of the cantonal tax, each year from 2021 to 2025 according to the table of the cantonal tax administration. For a first dog, this came to CHF 50 more.",
       "quellen": [
         "ge_impot_centimes",
         "ge_impot_calcul"
@@ -38,8 +38,8 @@
     },
     {
       "titel": "Registration",
-      "wert": "tag at the town hall, rue de Bernex 311",
-      "text": "You obtain the tag in your municipality of residence. In Bernex, this is done at the town hall, rue de Bernex 311. You present the confirmation of the dog's registration in AMICUS (ANIS card or sticker in the vaccination record), the liability insurance certificate for the current year and the vaccination record with a rabies vaccination valid for the current year. If your dog is not yet registered in AMICUS, you first go to the town hall to obtain your identification number, then to a vet of your choice in the canton, who enters the dog's data in AMICUS.",
+      "wert": "dog tag at the town hall, rue de Bernex 311",
+      "text": "You obtain the dog tag (médaille) in your municipality of residence. In Bernex, this is done at the town hall, rue de Bernex 311. You present the confirmation of the dog's registration in AMICUS (ANIS card or sticker in the vaccination record), the liability insurance certificate for the current year and the vaccination record with a rabies vaccination valid for the current year. If your dog is not yet registered in AMICUS, you first go to the town hall to obtain your identification number, then to a vet of your choice in the canton, who enters the dog's data in AMICUS.",
       "quellen": [
         "ge_bernex_medailles",
         "ge_bernex_journal"
@@ -48,7 +48,7 @@
     {
       "titel": "Leash",
       "wert": "municipal public space, permitted parks",
-      "text": "According to the municipality's leaflet, your dog is kept on a leash (lead) in the municipal public space and on roads, as well as in the permitted parks. In the parc des Molliers, dogs must be kept on a leash, except in the off-leash area in the north-west of the park. For your questions, it refers you to the municipal police: 022 850 92 04, policemunicipale@bernex.ch.",
+      "text": "According to the municipality's leaflet, your dog is kept on a leash in the municipal public space and on roads, as well as in the permitted parks. In the parc des Molliers, dogs must be kept on a leash, except in the off-leash area in the north-west of the park. For your questions, it refers you to the municipal police: 022 850 92 04, policemunicipale@bernex.ch.",
       "quellen": [
         "ge_bernex_depliant",
         "ge_bernex_molliers"
@@ -57,7 +57,7 @@
     {
       "titel": "No dogs allowed",
       "wert": "cemetery, municipal public parks",
-      "text": "According to the municipality's leaflet, dogs are banned, even on a leash, in the cemetery and in the municipal public parks, in areas that are closed off (mis à ban), for example vineyards, and everywhere a sign forbids access. The leaflet allows dogs on a leash in the permitted parks.",
+      "text": "According to the municipality's leaflet, dogs are banned, even on a leash, in the cemetery and in the municipal public parks, in areas that are placed off limits (mis à ban), for example vineyards, and everywhere a sign forbids access. The leaflet allows dogs on a leash in the permitted parks.",
       "quellen": [
         "ge_bernex_depliant"
       ]

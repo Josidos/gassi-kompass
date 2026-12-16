@@ -7,7 +7,7 @@
   "name": "City of Vernier",
   "ort": "Vernier",
   "in_ort": "in the city of Vernier",
-  "einleitung": "In Vernier, your dog is kept on a leash (lead) at all times, except in the off-leash areas provided for this purpose. The city signals them in six districts.",
+  "einleitung": "In Vernier, your dog is kept on a leash (lead) at all times, except in the off-leash areas provided for this purpose. The city indicates them in six districts.",
   "freilaufzonen": [
     {
       "name": "Avanchets",
@@ -41,7 +41,7 @@
     {
       "titel": "Dog tax",
       "wert": "50 additional centimes",
-      "text": "In addition to the cantonal tax, the municipality levies 50 additional centimes, that is 50% of the cantonal tax. For a first dog, this comes to CHF 25 more. 2025 scale of the cantonal tax administration.",
+      "text": "In addition to the cantonal tax, the municipality levies 50 additional centimes (centimes additionnels), that is 50% of the cantonal tax. For a first dog, this comes to CHF 25 more. 2025 scale of the cantonal tax administration.",
       "quellen": [
         "ge_impot_centimes"
       ]
@@ -64,8 +64,8 @@
     },
     {
       "titel": "Registration",
-      "wert": "tag at the services counter",
-      "text": "The official control tag of the current year (médaille) is issued by the city's Guichet prestations (services counter). You present the liability insurance certificate, the vaccination record with an up-to-date rabies vaccine, the certificate of identification by microchip or tattoo and, for a potentially dangerous dog, the permit to acquire and keep it. Do not wait for the tax bill to collect the tag.",
+      "wert": "dog tag at the services counter",
+      "text": "The official dog tag of the current year (marque de contrôle, médaille) is issued by the city's Guichet prestations (services counter). You present the liability insurance certificate, the vaccination record with an up-to-date rabies vaccine, the certificate of identification by microchip or tattoo and, for a potentially dangerous dog, the permit to acquire and keep it. Do not wait for the tax bill to collect the dog tag.",
       "quellen": [
         "ge_vernier_chiens"
       ]

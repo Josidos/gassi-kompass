@@ -7,12 +7,12 @@
   "name": "City of Lancy",
   "ort": "Lancy",
   "in_ort": "in the city of Lancy",
-  "einleitung": "In Lancy, you collect your dog's tag from the municipality every year between 1 January and 31 March. In town, your dog is kept on a leash (lead) on every occasion.",
+  "einleitung": "In Lancy, you collect your dog tag (médaille) from the municipality every year between 1 January and 31 March. In town, your dog is kept on a leash (lead) on every occasion.",
   "karten": [
     {
       "titel": "Dog tax",
-      "wert": "50 additional centimes, tag CHF 10",
-      "text": "In addition to the cantonal tax, the municipality levies 50 additional centimes, that is 50% of the cantonal tax. For a first dog, this comes to CHF 25 more (2025 scale of the cantonal tax administration). The city also charges a fee of CHF 10 for each tag. With an AHV or IV pension (old-age and disability insurance), you are exempt for 50%, that is CHF 5 per tag. For a guide dog, the tag costs CHF 0.",
+      "wert": "50 additional centimes, dog tag CHF 10",
+      "text": "In addition to the cantonal tax, the municipality levies 50 additional centimes (centimes additionnels), that is 50% of the cantonal tax. For a first dog, this comes to CHF 25 more (2025 scale of the cantonal tax administration). The city also charges a fee of CHF 10 for each dog tag. With an AHV or IV pension (old-age and disability insurance), you are exempt for 50%, that is CHF 5 per dog tag. For a guide dog, the dog tag costs CHF 0.",
       "quellen": [
         "ge_impot_centimes",
         "ge_lancy_chiens"
@@ -36,8 +36,8 @@
     },
     {
       "titel": "Registration",
-      "wert": "tag from 1 January to 31 March",
-      "text": "You obtain the tag every year between 1 January and 31 March from the municipal authorities: at the counter of the Maison de la sécurité, chemin des Olliquettes 2a, in Petit-Lancy, or at the administrative building of the town hall, route du Grand-Lancy 39A, in Grand-Lancy. You present an identity document, the liability insurance certificate, the vaccination certificate with the rabies vaccine (valid for 2 years, 3 years for certain vaccines listed by the city), the ANIS registration sheet or card and, if necessary, the course certificates or proof of exemption. The control tag is issued even if a document is missing.",
+      "wert": "dog tag from 1 January to 31 March",
+      "text": "You obtain the dog tag every year between 1 January and 31 March from the municipal authorities: at the counter of the Maison de la sécurité, chemin des Olliquettes 2a, in Petit-Lancy, or at the administrative building of the town hall, route du Grand-Lancy 39A, in Grand-Lancy. You present an identity document, the liability insurance certificate, the vaccination certificate with the rabies vaccine (valid for 2 years, 3 years for certain vaccines listed by the city), the ANIS registration sheet or card and, if necessary, the course certificates or proof of exemption. The dog tag is issued even if a document is missing.",
       "quellen": [
         "ge_lancy_chiens"
       ]
