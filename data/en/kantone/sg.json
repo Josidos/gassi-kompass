@@ -1,0 +1,179 @@
+{
+  "id": "sg",
+  "uebersetzt_aus": "de",
+  "original": "10fd06e96a9b",
+  "kurz": "SG",
+  "wald": {
+    "saison": false,
+    "text": "The Hundegesetz (Dog Act), Jagdgesetz (Hunting Act), Jagdverordnung (Hunting Ordinance) and Jagdvorschriften (hunting regulations) of the canton contain no leash (lead) requirement in the forest on fixed dates. However, you must put your dog on a leash everywhere if you cannot control it effectively in any other way. Municipalities can designate further places with a leash requirement by regulation or by a signposted order. They can also set up wildlife quiet zones. Anyone who ignores a requirement or ban that applies in a wildlife quiet zone risks a fine of up to CHF 20'000. The game wardens and members of the hunting parties may shoot a dog that is poaching if it directly endangers game or poaches again after the owner has been warned in writing.",
+    "quellen": [
+      "sg_hug",
+      "sg_jagdg",
+      "sg_jagdv",
+      "sg_jagdvorschriften"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "on school grounds",
+      "on public playgrounds and sports grounds",
+      "in buildings open to the public",
+      "on public transport, at railway stations and at stops",
+      "in further places that your municipality has designated by regulation or signs",
+      "everywhere you cannot control your dog effectively in any other way"
+    ],
+    "quellen": [
+      "sg_hug"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The Hundegesetz of the canton does not name any places where dogs are banned. It leaves that to the municipalities.",
+    "punkte": [
+      "places that your municipality has designated by regulation or signposted order"
+    ],
+    "quellen": [
+      "sg_hug"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for all dogs",
+      "text": "Anyone who keeps a dog needs liability insurance. It must also cover the person who actually supervises the dog. The Hundegesetz does not name a minimum sum.",
+      "quellen": [
+        "sg_hug"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "only in individual cases",
+      "text": "The Hundegesetz has no compulsory course for all dogs. The Amt für Verbraucherschutz und Veterinärwesen (consumer protection and veterinary office) can order attendance at training courses or behavioural therapy for the dog in an individual case, for example if a dog has seriously injured a person or an animal.",
+      "quellen": [
+        "sg_hug",
+        "sg_huv"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "note",
+      "wert": "Municipality and AMICUS",
+      "text": "Contact your municipality of residence and tell it that you now keep a dog. The municipality registers you in the AMICUS dog database, after which you receive your login details. The vet implants the microchip and registers the dog in AMICUS. If you take over a dog, you must take it over in AMICUS within 10 days. You report changes of address to your municipality within 10 days.",
+      "quellen": [
+        "sg_registrierung",
+        "sg_vet",
+        "sg_hug"
+      ],
+      "mehr": {
+        "titel": "Show further cases",
+        "punkte": [
+          "Puppies: microchip at the latest three months after birth, in any case before the dog is sold or given away",
+          "Sale or handing over: the dog must be transferred in AMICUS to the new owner within 10 days.",
+          "Dog from abroad: even a dog that already has a microchip must be registered by a vet in Switzerland.",
+          "Changes to the dog's data: with your vet"
+        ]
+      }
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 60 to 200",
+      "text": "For every dog that is older than three months, you pay your municipality of residence a tax of CHF 60 to CHF 200 per calendar year. The Gemeinderat (municipal council) sets the amount. The tax falls due at the start of the calendar year. If the tax liability begins during the year, the full annual tax falls due at the end of that calendar month. For animal shelters and breeding businesses with a permit from the canton, the tax can be set as a flat rate of CHF 500 to CHF 1000 per calendar year, regardless of the number of dogs.",
+      "quellen": [
+        "sg_hug"
+      ],
+      "mehr": {
+        "titel": "Show exempt dogs",
+        "punkte": [
+          "guide dogs for the blind and dogs for people with disabilities",
+          "dogs for which dog tax has already been paid in the same year in another political municipality or another canton",
+          "dogs acquired in the current year to replace a dog that has died"
+        ]
+      }
+    },
+    {
+      "titel": "Breeds",
+      "marke": "No list",
+      "ton": "none",
+      "wert": "no breed list",
+      "text": "The Hundegesetz contains no list of banned breeds or breeds that require a permit. The Amt für Verbraucherschutz und Veterinärwesen orders restrictions in individual cases, for example if a dog has seriously injured a person or an animal, is excessively aggressive or the owner does not offer sufficient assurance of safe keeping. The measures apply throughout the canton. There is no general muzzle requirement.",
+      "quellen": [
+        "sg_hug",
+        "sg_huv",
+        "sg_vet"
+      ],
+      "mehr": {
+        "titel": "Show possible measures",
+        "punkte": [
+          "behaviour assessment of the dog by experts",
+          "training courses or behavioural therapy",
+          "leash on public ground",
+          "muzzle",
+          "naming the people who may walk the dog",
+          "ban on keeping more than one dog",
+          "temporary or permanent ban on keeping dogs of a certain size or any dogs at all",
+          "seizure and placement of the dog",
+          "putting the dog down"
+        ]
+      }
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Dog mess and control",
+      "text": "Anyone who walks a dog removes its dog mess. You make sure that your dog is effectively under control at all times, does not endanger people or animals, does not bother anyone and does not move around unsupervised in public spaces. Anyone who breaches the leash requirement, the ban on access, the duty to remove dog mess or the insurance requirement risks a fine of up to CHF 10'000. The same fine applies to anyone who deliberately takes no suitable measures against disturbing barking or howling of their own dog. Anyone who deliberately endangers or injures a person or injures another animal with a dog is punished with a fine of CHF 1000 to CHF 20'000. You can report dogs that have bitten a person or another dog, or that otherwise seem excessively aggressive to you, to the Amt für Verbraucherschutz und Veterinärwesen.",
+      "quellen": [
+        "sg_hug",
+        "sg_vet"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "no fixed leash period in dog and hunting law, leash without effective control",
+    "haft": "compulsory, no minimum sum in the law",
+    "kurs": "not compulsory, only in individual cases",
+    "rassen": "no breed list",
+    "steuer": "CHF 60 to 200, depending on the municipality",
+    "anm": "municipality of residence and AMICUS"
+  },
+  "umzug": {
+    "text": "If you move to the canton with a dog, you report the new address to your new municipality of residence within 10 days. It records changes of address in the AMICUS dog database. If another canton has ordered restrictions for your dog, you must report them to the Amt für Verbraucherschutz und Veterinärwesen within 10 days. For a dog for which you have already paid dog tax in another canton in the same year, you do not pay a second tax in that year.",
+    "quellen": [
+      "sg_hug",
+      "sg_huv",
+      "sg_registrierung"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of St Gallen, the political municipality takes stray or ownerless dogs into custody and returns them to the owner. The cantonal reporting office for found animals is the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre). You can also report your missing dog there.",
+    "punkte": [
+      "Dog missing: report it on the STMZ website (stmz.ch). The Kantonspolizei (cantonal police) has access to these reports and can so bring a found animal home more quickly.",
+      "Dog found: under the Hundegesetz, the political municipality is responsible. It takes the dog into custody and returns it to the owner.",
+      "You must report a found animal to the cantonal reporting office. You enter the report of the find on the STMZ website. For the find of a dog, the canton refers to the Hundegesetz.",
+      "If the municipality cannot identify the owner, it places the dog in a suitable place. If the dog cannot be placed permanently after two months, the municipality decides how to proceed. As a last measure, it can have the dog put down.",
+      "The owner bears all costs. If no one can be identified, the municipality bears them."
+    ],
+    "quellen": [
+      "sg_hug",
+      "sg_vet",
+      "sg_tierschutz",
+      "sg_kapo_hilfe"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of St Gallen, anyone who commercially cares for, breeds or trades animals needs a permit. An activity is commercial as soon as you receive money or some other consideration for it.",
+    "punkte": [
+      "For animal shelters, the permit requirement applies with more than five places.",
+      "The Amt für Verbraucherschutz und Veterinärwesen (AVSV) is responsible. You fill in the permit application for care, nursing, breeding and keeping in full and submit it to the office."
+    ],
+    "quellen": [
+      "sg_gewerbe"
+    ]
+  }
+}

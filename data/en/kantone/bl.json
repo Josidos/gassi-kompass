@@ -1,0 +1,181 @@
+{
+  "id": "bl",
+  "uebersetzt_aus": "de",
+  "original": "70bea6f50271",
+  "kurz": "BL",
+  "wald": {
+    "saison": true,
+    "von": "04-01",
+    "bis": "07-31",
+    "wo": "in the forest, at forest edges and on adjoining meadows",
+    "quellen": [
+      "bl_wjg",
+      "bl_leinenpflicht",
+      "bl_wald"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "everywhere, if you cannot keep your dog under control",
+      "in the forest also outside the period from 1 April to 31 July, if your dog cannot be kept under control and leaves the paths",
+      "all year round in wildlife quiet zones, including on the forest roads and signposted hiking trails that border them",
+      "in further places or at further times that your municipality determines, for example in the dark or at busy spots"
+    ],
+    "quellen": [
+      "bl_hug",
+      "bl_wjg",
+      "bl_wjv"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The Hundegesetz (Dog Act) of the canton does not name any places where dogs are banned. It leaves it to the municipalities to regulate access to public buildings and grounds.",
+    "punkte": [
+      "places that your municipality has designated in its regulation or by signs"
+    ],
+    "quellen": [
+      "bl_hug"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "at least CHF 3 million",
+      "text": "Anyone who keeps a dog must take out liability insurance for it. It must cover personal injury, damage to animals and damage to property of at least CHF 3 million per accident. The person who actually supervises the dog must also be insured.",
+      "quellen": [
+        "bl_hug"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "only for dogs that require a permit",
+      "text": "The Hundegesetz has no compulsory course for all dogs. For the permit for a potentially dangerous dog, you must attend puppy play and dog training courses. Courses run by experienced cynologists and ending with a certificate are recognised. According to the Veterinärdienst (cantonal veterinary office), anyone who keeps a dog for the first time attaches a copy of the proof of competence (theory course) to the application.",
+      "quellen": [
+        "bl_hug",
+        "bl_pgh",
+        "bl_vet_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Municipality and AMICUS",
+      "text": "You report your dog to your municipality within 14 days. The same applies if you pass it on or if it dies. Every dog must be marked with a microchip and registered in the AMICUS dog database. The vet carries out the registration. If you buy or sell a dog, or give it away or take it over for more than three months, you have this recorded in AMICUS within ten days. You report changes to your personal data to the municipality. The municipality keeps a register of dogs older than four months. It can additionally require its own tag. If a dog is trained as a protection dog, it must be reported to the Veterinärdienst.",
+      "quellen": [
+        "bl_hug",
+        "bl_vet_registrierung",
+        "bl_vet_hunde"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "depending on the municipality",
+      "text": "Municipalities can charge a fee for the dogs in their area. The Hundegesetz names no maximum amount. Municipalities can provide further grounds for exemption or reduction.",
+      "quellen": [
+        "bl_hug"
+      ],
+      "mehr": {
+        "titel": "Show exempt dogs",
+        "punkte": [
+          "service dogs of the army, the police and the border guard corps",
+          "guide dogs for the blind",
+          "the first dog on an agriculturally used secondary farm",
+          "trained rescue and disaster dogs",
+          "dogs that are bred or kept for animal experiments",
+          "tested tracking dogs, if they are used for tracking wounded game"
+        ]
+      }
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Permit",
+      "ton": "must",
+      "wert": "8 breeds",
+      "text": "For potentially dangerous dogs, you need a permit from the canton, and before you get the dog. This also applies to crossbreeds of these breeds, to dogs that look like them, and to dogs that have attracted attention through their behaviour. Among other things, the following are required: an extract from the criminal record, cynological expertise, attendance of courses and liability insurance. According to the Veterinärdienst, you must be at least 18 years old and submit written confirmation from your landlord. No other dog older than 16 weeks may live in the same household. Exceptions are possible. The application costs CHF 250, payable in advance. After the complete application is received, allow at least 4 weeks for processing. If you get such a dog without a permit, the Veterinärdienst can seize it at your expense.",
+      "mehr": {
+        "titel": "Show the whole list",
+        "punkte": [
+          "American Pit Bull Terrier",
+          "American Staffordshire Terrier",
+          "Bullterrier",
+          "Dobermann",
+          "Dogo Argentino",
+          "Fila Brasileiro",
+          "Rottweiler",
+          "Staffordshire Bull Terrier"
+        ]
+      },
+      "quellen": [
+        "bl_pgh",
+        "bl_hug",
+        "bl_vet_hunde"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Dog mess and game",
+      "text": "You pick up your dog's mess on public ground and on agriculturally used land. You report a dog that has run away or strayed to you to the municipality within 2 days. In wildlife corridors, dogs that run free must not disturb wild animals. If a dog poaches or strays in the forest, the hunting supervision can shoot it after an unsuccessful warning, or if it cannot be established who it belongs to. You are liable for damage to the game population. If a dog has seriously injured a person or an animal or is excessively aggressive, you can report this to the canton's reporting office at the Veterinärdienst. Breaches of the Hundegesetz are punished with a fine.",
+      "quellen": [
+        "bl_hug",
+        "bl_wjv",
+        "bl_vet_hunde"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "1.4. to 31.7., in the forest and near the forest",
+    "haft": "compulsory, at least CHF 3 million",
+    "kurs": "only for dogs that require a permit",
+    "rassen": "permit required for 8 breeds",
+    "steuer": "depending on the municipality",
+    "anm": "municipality within 14 days, plus AMICUS"
+  },
+  "umzug": {
+    "text": "After moving, you report your dog to your new municipality within 14 days. If you move with a potentially dangerous dog, you must apply for a permit to keep it within 4 weeks. If your previous canton also requires a permit, the canton can rely on that permit. The Veterinärdienst asks everyone who moves in with a listed dog to contact it.",
+    "quellen": [
+      "bl_hug",
+      "bl_pgh",
+      "bl_vet_hunde"
+    ]
+  },
+  "vermisst": {
+    "text": "According to the canton, anyone in the canton of Basel-Landschaft who finds an animal or is missing one contacts the Tierfundbüro des Tierschutzes beider Basel (found animals office of the animal welfare association of both Basels). You must also report a dog that has run away or strayed to you to the municipality within 2 days.",
+    "punkte": [
+      "Tierfundbüro des Tierschutzes beider Basel: Tramstrasse 66, 4142 Münchenstein, telephone 061 378 78 10.",
+      "Report to the municipality within 2 days: owners whose dog has run away and people to whom a dog has strayed are obliged to do so.",
+      "The municipality in whose area the dog is staying makes sure that it is caught and properly housed. As far as possible, it returns it to the owner.",
+      "If that is not possible, the dog is placed elsewhere. If that is not possible either, it can be put down in agreement with the Kantonstierärztin or Kantonstierarzt (cantonal veterinarian).",
+      "Under cantonal law, the reporting office for lost animals is designated by the Volkswirtschafts- und Gesundheitsdirektion (Department of Economic Affairs and Health)."
+    ],
+    "quellen": [
+      "bl_fundwesen",
+      "bl_hug",
+      "bl_fuv"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Basel-Landschaft, anyone who commercially looks after more than five animals belonging to others for 24 hours, at the same time or one after another, needs a permit from the Veterinärdienst. The person's own animals are counted too. The canton also counts dog walking services and care at the owners' homes among animal care services.",
+    "punkte": [
+      "According to the canton, care counts as commercial if one or more of these conditions are met: regular care of other people's animals, an active offer (for example with flyers, a website or lettering on a car), the intention to make a profit or to cover costs.",
+      "Animal shelters house the animals overnight, animal care services look after them only during the day.",
+      "For the permit, the infrastructure must be suitable for the purpose, the care must be documented, and the responsible person needs the necessary training. The training requirements rise with the number of animals cared for.",
+      "You send the application with the necessary annexes (for example proof of training, plan sketches of the enclosures, documentation of the care) to the Veterinärdienst before opening, using the form «Bewilligungsgesuch Gewerbsmässige Tierhaltung» (permit application for commercial animal keeping).",
+      "Even anyone who does not need a permit must fully comply with the requirements of the animal welfare legislation: in handling, care, housing and transport.",
+      "Anyone who entrusts their dog to another person must make sure that the person can control it. The owner's liability insurance must also cover the person who actually supervises the dog.",
+      "Dog trainers and heads of animal shelters must report to the Veterinärdienst if a dog seriously injures people or animals or shows excessive aggressive behaviour."
+    ],
+    "quellen": [
+      "bl_vet_tierschutz",
+      "bl_hug",
+      "bl_vet_hunde"
+    ]
+  }
+}

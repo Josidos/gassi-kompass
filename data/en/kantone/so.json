@@ -1,0 +1,158 @@
+{
+  "id": "so",
+  "uebersetzt_aus": "de",
+  "original": "5f86e3848b4c",
+  "kurz": "SO",
+  "wald": {
+    "saison": true,
+    "von": "04-01",
+    "bis": "07-31",
+    "wo": "in the forest",
+    "quellen": [
+      "so_hundev",
+      "so_vet_leine"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "from 1 April to 31 July in the forest, for all dogs. On its page «Mein Hund und ich» (My dog and I), the Amt für Landwirtschaft (Office for Agriculture) also names the forest edges.",
+      "everywhere the responsible authorities have designated it in public spaces",
+      "at all times if you cannot control your dog constantly, especially if it could hunt or poach",
+      "always outside your private sphere if your dog belongs to a breed that requires a permit. It must then be led on a leash (lead) as a single dog.",
+      "if the Oberamt (district authority) or the Veterinärdienst (cantonal veterinary office) has ordered it for your dog"
+    ],
+    "quellen": [
+      "so_hundev",
+      "so_hundeg",
+      "so_vet_leine",
+      "so_hund_und_ich"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The Hundegesetz (Dog Act) and Hundeverordnung (Dog Ordinance) of the canton do not name any places where dogs are banned.",
+    "punkte": [
+      "places where your municipality has issued and signposted a ban"
+    ],
+    "quellen": [
+      "so_hundeg",
+      "so_hundev"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for all dogs",
+      "text": "Anyone who keeps a dog needs liability insurance that includes the risks of keeping a dog. It must also cover the person who actually supervises the dog. The law names no minimum sum. You present the proof when you register the dog with the municipality.",
+      "quellen": [
+        "so_hundeg"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "only for breeds that require a permit",
+      "text": "The canton does not require a course for all dog owners. Anyone who keeps a dog of a breed that requires a permit must complete training with the dog. It counts as completed if a qualification recognised by the Schweizerische Kynologische Gesellschaft (SKG, Swiss Cynological Society) confirms that owner and dog are fit for everyday life. In an individual case, the authority can order a dog owner course or a training course.",
+      "quellen": [
+        "so_hundeg",
+        "so_hundev"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Municipality, microchip and AMICUS",
+      "text": "If you keep a dog that is older than three months, you register it with your Einwohnergemeinde (municipality of residence) and state the microchip number. At the same time, you show proof of liability insurance. Every dog must be marked and registered under federal rules, and you bear the costs. The Hundegesetz names no deadline for the registration.",
+      "quellen": [
+        "so_hundeg"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 85 to 235",
+      "text": "The dog tax has two parts. The canton charges CHF 35 per dog, your municipality CHF 50 to at most CHF 200 per dog. Together that is CHF 85 to CHF 235 per year. The municipality bills both parts. The reference date for the tax is 1 April. Exempt are, among others, dogs under three months, assistance dogs, service dogs of the army, the police and the border guard corps, and dogs for which tax has already been paid in the same year in another municipality or another canton.",
+      "quellen": [
+        "so_hundeg"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Permit",
+      "ton": "must",
+      "wert": "9 breeds and their crossbreeds",
+      "text": "For dogs of nine breeds and their crossbreeds, you need a permit from the Veterinärdienst. This applies if you keep, breed or trade such a dog, or look after it regularly on more than 90 days per year. You obtain the permit before acquiring the dog, and for puppies you have bred yourself at the latest 15 weeks after birth. Among other things, the following are required: legal age, proven expertise, a spotless reputation and a pedigree certificate or a passed temperament test. The permit costs a fee. A change of owner requires a new permit. Dogs kept without a permit can be seized at your expense. In case of doubt, the Kantonstierärztin or Kantonstierarzt (cantonal veterinarian) decides whether a dog belongs to them. Outside your private sphere, you always lead these dogs on a leash and as a single dog.",
+      "mehr": {
+        "titel": "Show the whole list",
+        "punkte": [
+          "Bullterrier",
+          "Staffordshire Bull Terrier",
+          "American Staffordshire Terrier",
+          "American Pit Bull Terrier",
+          "Rottweiler",
+          "Dobermann",
+          "Dogo Argentino",
+          "Fila Brasileiro",
+          "American Bully"
+        ]
+      },
+      "quellen": [
+        "so_hundev",
+        "so_hundeg",
+        "so_vet_bewilligung"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Dog mess and control",
+      "text": "You must keep your dog under control at all times. According to the Amt für Landwirtschaft, in public areas you pick up your dog's mess and dispose of it properly. The office also names rules of conduct: in the forest, the dog stays on the paths, you avoid entering agricultural land where possible, and if you meet a dog on a leash, you put yours on a leash or have it walk at heel. Anyone who breaches the Hundegesetz or its implementing provisions is punished with a fine. The law does not name an amount.",
+      "quellen": [
+        "so_hundeg",
+        "so_hund_und_ich"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "1.4. to 31.7., in the forest",
+    "haft": "compulsory, no minimum sum in the law",
+    "kurs": "only for breeds that require a permit",
+    "rassen": "permit required for 9 breeds",
+    "steuer": "CHF 85 to 235, depending on the municipality",
+    "anm": "Einwohnergemeinde, microchip and AMICUS"
+  },
+  "umzug": {
+    "text": "If you move to the canton of Solothurn with a dog of a breed that requires a permit, you send the documents to the Veterinärdienst on your own initiative before the move. Permits from other cantons are recognised if the dog has not previously caused problems.",
+    "quellen": [
+      "so_vet_bewilligung",
+      "so_hundeg"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Solothurn, the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre) is the canton's reporting office. Anyone who finds a lost animal must notify the owner or, if the owner is unknown, report the find to the reporting office.",
+    "punkte": [
+      "Dog found: report the find to the STMZ by phone on 0848 357 358 or online at stmz.ch.",
+      "Dog missing: contact the STMZ directly and enter a missing report there.",
+      "In an emergency: police, telephone 117.",
+      "Information: Amt für Landwirtschaft, Veterinärdienst, telephone 032 627 25 02."
+    ],
+    "quellen": [
+      "so_vet_fundtiere"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Solothurn, commercial handling of animals requires a permit from the Veterinärdienst. According to the Veterinärdienst, this includes animal shelters or animal care services for more than five animals.",
+    "punkte": [
+      "You submit the application for the planned activity to the Veterinärdienst for review before you start. The form is called «Bewilligungsgesuch für die Betreuung, Pflege, Zucht und Haltung von Heimtieren» (permit application for the care, nursing, breeding and keeping of pets), and a personal data sheet comes with it.",
+      "In addition to the requirements for the infrastructure, a training requirement applies before the activity begins. Completing the training is the basis for the permit."
+    ],
+    "quellen": [
+      "so_gewerbe"
+    ]
+  }
+}
