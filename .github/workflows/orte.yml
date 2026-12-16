@@ -1,0 +1,34 @@
+# Holt das Amtliche Ortschaftenverzeichnis von swisstopo (Orte, Postleitzahlen, Gemeinden, Koordinaten)
+# für die Ortssuche und «Standort verwenden». Der Arbeitsplatz des Laufs erreicht data.geo.admin.ch nicht,
+# diese Action schon. Start von Hand, nur in einer Sitzung:
+#   gh api -X POST repos/Josidos/gassi-kompass/actions/workflows/orte.yml/dispatches -f ref=main
+# Sie legt die Dateien auf den Zweig `ortsdaten`. Der Zweig `main` und die Website bleiben unberührt:
+# Einbauen ist ein eigener Schritt mit tools/orte.py, Bau und Test.
+name: Ortschaftenverzeichnis holen
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verzeichnis holen
+        run: python3 tools/orte_holen.py ausgabe
+      - name: Auf den Zweig ortsdaten legen
+        if: always()
+        run: |
+          mkdir -p ortsdaten
+          cp ausgabe/* ortsdaten/ 2>/dev/null || echo "nichts geholt" > ortsdaten/uebersicht.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan ortsdaten-neu
+          git rm -rqf --cached .
+          git add -f ortsdaten/
+          git commit -qm "Amtliches Ortschaftenverzeichnis, geholt am $(date -u +%F)"
+          git push -f origin HEAD:ortsdaten
