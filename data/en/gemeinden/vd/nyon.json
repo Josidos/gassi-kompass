@@ -1,0 +1,48 @@
+{
+  "id": "nyon",
+  "kanton": "vd",
+  "bfs": 5724,
+  "uebersetzt_aus": "fr",
+  "original": "f42388eb3cb6",
+  "name": "City of Nyon",
+  "ort": "Nyon",
+  "in_ort": "in Nyon",
+  "einleitung": "Nyon levies its own dog tax, in addition to the cantonal tax. The city's règlement de police (police regulations) requires dogs to be kept on a leash (lead) in promenades and parks and bans them from certain places.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 175 per dog and year",
+      "text": "The amount includes the municipal tax of CHF 75 and the cantonal tax of CHF 100. The municipal tax is reduced to CHF 55 for dogs belonging to farms. The tax is owed by the person who owns the dog on 1 January. Invoices are sent by post.",
+      "quellen": [
+        "vd_nyon_chiens",
+        "vd_impot"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 15 days, at the Service de l'administration générale (general administration service)",
+      "text": "A dog acquired or arrived during the year is registered within 15 days at the Service de l'administration générale (SAG), place du Château 3, with the signed form. You can also go directly to the counter. Where applicable, attach a copy of the competence certificates. A dog that has died, disappeared, been sold or been given away is also reported. A dog that is already registered does not need to be registered again every year. Registration in the AMICUS database is also compulsory.",
+      "quellen": [
+        "vd_nyon_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "promenades, parks and public establishments",
+      "text": "On public roads or in a place accessible to the public, your dog must be kept on a leash, except if it is trained well enough not to bother others. Even well-trained dogs must be kept on a leash in promenades, parks and public establishments. The police service can ban dogs from the sites of public events.",
+      "quellen": [
+        "vd_nyon_police",
+        "vd_nyon_chiens"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, fairs and markets, food shops",
+      "text": "The police regulations ban taking dogs into cemeteries, onto the sites of fairs and markets and into food shops. You pick up your dog's droppings. Many bag dispensers are located throughout the municipality.",
+      "quellen": [
+        "vd_nyon_police",
+        "vd_nyon_chiens"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "monthey",
+  "kanton": "vs",
+  "bfs": 6153,
+  "uebersetzt_aus": "fr",
+  "original": "0cb7fbad54b6",
+  "name": "City of Monthey",
+  "ort": "Monthey",
+  "in_ort": "in Monthey",
+  "einleitung": "Monthey sets its dog tax. The règlement de police (police regulations), shared by Monthey, Collombey-Muraz, Massongex and Vérossaz, requires a leash (lead) within a built-up area and allows dogs to be banned from certain public places.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 125 per dog and year",
+      "text": "The tax is set at CHF 125 per dog, costs included, without pro rata, by invoice. You pay it for every dog from the age of 6 months. The tax is levied in full every year. If you have not paid it by 31 March, a fine may be added to the tax. If you receive AVS or AI (old-age and disability insurance) supplementary benefits, the first dog is not subject to the tax.",
+      "quellen": [
+        "vs_monthey_chiens",
+        "vs_monthey_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 15 days, at the Police municipale (municipal police)",
+      "text": "Every dog that arrives in the municipality is registered with the Police municipale within 15 days, place de l'Hôtel-de-Ville 2. Every change (departure, transfer, death) is also reported. The liability insurance certificate is handed in every year by 31 March, by email to chien@monthey.ch or at the counter.",
+      "quellen": [
+        "vs_monthey_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "within a built-up area and in public places",
+      "text": "Your dog must be kept on a leash in public places, within a built-up area and near farm animals. Outside, it must stay under control and respond to being called. The closing times of the city's public parks also apply to dog keepers. You pick up your dog's dog mess on public roads. The authority can ban dogs from certain public places.",
+      "quellen": [
+        "vs_monthey_chiens",
+        "vs_monthey_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 10 to CHF 5'000",
+      "text": "A breach of the police regulations is punished with a fine of at least CHF 10 and at most CHF 5'000. In case of a breach, the dog can also be taken to the pound, in addition to the fine and the costs. Any stray dog is taken to the pound. The municipal authority can ban the keeping of a dog for a period of 3 years.",
+      "quellen": [
+        "vs_monthey_police",
+        "vs_monthey_chiens"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "collombey-muraz",
+  "kanton": "vs",
+  "bfs": 6152,
+  "uebersetzt_aus": "fr",
+  "original": "25c81977e79e",
+  "name": "Collombey-Muraz",
+  "ort": "Collombey-Muraz",
+  "in_ort": "in Collombey-Muraz",
+  "einleitung": "The règlement de police (police regulations) shared by Monthey, Collombey-Muraz, Massongex and Vérossaz, approved (homologué) by the Conseil d'Etat (cantonal government) on 22 March 2022, takes over the canton's rules on the leash (lead). It also allows the authority to ban dogs from certain public places.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 130 per year",
+      "text": "The municipality levies an annual tax of CHF 130, an amount set by decision of the Conseil communal (municipal council) of 12 October 2015. You pay it before 31 March of each year. The tax is not split according to how long the dog is kept, and nothing is refunded if you move or if the animal dies. If you have not paid it by 31 March, a fine may be added to the tax.",
+      "quellen": [
+        "vs_collombeymuraz_impot",
+        "vs_collombeymuraz_chiens",
+        "vs_monthey_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the service des contributions (tax office)",
+      "text": "If you have a new dog, you fill in the dog keeper form and bring it to the service des contributions. There you receive an ID, so that your veterinarian can register your dog in AMICUS. As soon as the dog is registered, you pay the tax to the municipality. To pay the tax, you present the liability insurance certificate for dog keepers, valid until 31 January of the following year, and the AMICUS certificate with the microchip number. The municipal administration is at rue des Dents-du-Midi 44, 1868 Collombey.",
+      "quellen": [
+        "vs_collombeymuraz_chiens",
+        "vs_collombeymuraz_impot"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "also at the lac des Chauderets",
+      "text": "According to the municipality's information bulletin of August 2025, dogs must be kept on a leash at the lac des Chauderets, near the Bochet shelter. The southern part of the lake is closed to pedestrians.",
+      "quellen": [
+        "vs_collombeymuraz_bulletin"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries",
+      "text": "The règlement des cimetières (cemetery regulations) bans animals from within cemeteries, except those accompanying a person with a disability.",
+      "quellen": [
+        "vs_collombeymuraz_cimetieres"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up on public roads",
+      "text": "The police regulations require you to pick up your dog's dog mess on public roads. The municipality provides the necessary equipment to pick it up and dispose of it.",
+      "quellen": [
+        "vs_monthey_police",
+        "vs_collombeymuraz_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 10 to CHF 5'000",
+      "text": "A breach of the police regulations committed by an adult is punished with a fine of at least CHF 10 and at most CHF 5'000. The provisions of federal and cantonal legislation remain reserved. Any stray dog is taken to the pound. In case of a breach of the regulations, your dog can also be taken to the pound, in addition to the fine and the costs.",
+      "quellen": [
+        "vs_monthey_police"
+      ]
+    }
+  ]
+}

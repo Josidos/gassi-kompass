@@ -1,0 +1,58 @@
+{
+  "id": "morges",
+  "kanton": "vd",
+  "bfs": 5642,
+  "uebersetzt_aus": "fr",
+  "original": "b125e4adbee3",
+  "name": "Morges",
+  "ort": "Morges",
+  "in_ort": "in Morges",
+  "hinweis_heute": "In Morges, dogs must be kept on a leash (lead) at all times in the Parc de l'Indépendance, and crops and vineyards are off limits to dogs from 1 April to 31 October, even on a leash.",
+  "einleitung": "Morges levies its own dog tax, in addition to the cantonal tax. The règlement de police (police regulations) of the municipality, adopted by the Conseil communal (municipal council) on 6 April 1983, regulates the leash and bans dogs from crops and vineyards from 1 April to 31 October.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 per dog and year, plus CHF 100 to the canton",
+      "text": "The municipality levies a tax of CHF 80 per dog and year. It is added to the cantonal tax of CHF 100. You receive two separate invoices. The amount is the same whatever the size of the dog.",
+      "quellen": [
+        "vd_morges_chiens",
+        "vd_morges_reponse"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "by telephone, at the counter or online, free of charge",
+      "text": "In Morges, you register your dog by telephone, at the counter or with the online form. Registration costs nothing. The dog must be in the name of an adult. You contact the Direction Finances, économie, manifestations et systèmes numériques (finance, economy, events and digital systems department), place de l'Hôtel-de-Ville 1, case postale 272, 1110 Morges 1. The city does not issue a dog tag. If your dog dies, you deregister it with the Service des finances (finance service) with proof of death.",
+      "quellen": [
+        "vd_morges_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public places, Parc de l'Indépendance at all times",
+      "text": "On public roads and in places accessible to the public, your dog must be kept on a leash, except if it is trained well enough not to bother others, to stay near you and to respond when called. In the Parc de l'Indépendance, a leash is required at all times. At certain events, in particular at the Parc des Sports, a leash can be required. Version of the regulations: 1983.",
+      "quellen": [
+        "vd_morges_police",
+        "vd_morges_reponse"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "crops and vineyards from 1 April to 31 October",
+      "text": "From 1 April to 31 October, your dog is not allowed into crops in general and vineyards in particular, even on a leash. The Municipalité (municipal executive) can also ban dogs from places where public events take place, if their presence may disturb the order of the event. Version of the regulations: 1983.",
+      "quellen": [
+        "vd_morges_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 150 for dog mess not picked up",
+      "text": "If you do not pick up your dog's dog mess on public land or next to it, the fixed penalty is CHF 150. According to the police regulations, you are not liable to punishment if you pick up your dog's mess immediately. Version of the regulations: 1983. Version of the list of fines: 2018.",
+      "quellen": [
+        "vd_morges_amendes",
+        "vd_morges_reglements",
+        "vd_morges_police"
+      ]
+    }
+  ]
+}

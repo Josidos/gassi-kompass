@@ -1,0 +1,38 @@
+{
+  "id": "martigny",
+  "kanton": "vs",
+  "bfs": 6136,
+  "uebersetzt_aus": "fr",
+  "original": "edf06099d32b",
+  "name": "City of Martigny",
+  "ort": "Martigny",
+  "in_ort": "in Martigny",
+  "hinweis_heute": "In Martigny, dogs are kept on a leash (lead) within the built-up area, unless the municipal authority decides otherwise.",
+  "einleitung": "The règlement communal de police (municipal police regulations) of Martigny sets the leash within the built-up area and the duty to pick up dog mess.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "within the built-up area",
+      "text": "Unless the municipal authority decides otherwise, dogs must be kept on a leash within the built-up area. Outside built-up areas, they must stay under the control of their owner. Dogs that the authority has classed as dangerous or potentially dangerous are kept on a leash and muzzled outside the private sphere. The authority can ban dogs from certain public places. Status of the regulations: 2005.",
+      "quellen": [
+        "vs_martigny_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up everywhere",
+      "text": "You must pick up your dog's excrement on public and private property and carry the necessary equipment with you. Status of the regulations: 2005.",
+      "quellen": [
+        "vs_martigny_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "Breaches of the municipal police regulations are punished with a fine of at most CHF 5000. A stray dog is taken to the pound. An animal can also be taken to the pound if its keeper does not comply with the rules, in addition to the fine and the costs. Status of the regulations: 2005.",
+      "quellen": [
+        "vs_martigny_police"
+      ]
+    }
+  ]
+}
