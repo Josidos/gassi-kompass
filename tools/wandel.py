@@ -556,7 +556,7 @@ def main():
         else:
             faellig(stand_vom_zweig())
         return
-    if len(args) != 1:
+    if len(args) != 1 or args[0].startswith("-"):  # auch «--help»: nie eine unbekannte Option als Dateiname nehmen und abrufen
         print(__doc__)
         return
     try:
