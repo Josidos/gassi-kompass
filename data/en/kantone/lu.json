@@ -19,7 +19,7 @@
       "in parks",
       "on public transport",
       "on busy roads",
-      "all year round in all nature reserves, in the federal Jagdbanngebiet (hunting ban area) Tannhorn and in the Wauwilermoos water and migratory bird reserve",
+      "all year round in all nature reserves, in the Tannhorn federal no-hunting area (eidgenössisches Jagdbanngebiet) and in the Wauwilermoos water and migratory bird reserve",
       "in the forest and up to 50 metres from the forest edge, 1 April to 31 July. Hunting dogs, livestock guardian dogs and service dogs of the police and rescue services on duty and in training are excepted.",
       "dogs in heat and dogs that bite, and dogs with contagious diseases: always outdoors and in rooms accessible to third parties"
     ],
@@ -140,7 +140,7 @@
       "marke": "Rule",
       "ton": "note",
       "wert": "never unsupervised",
-      "text": "In forests and at forest edges, on lake shores, along bankside trees and hedges and outdoors at night, you may not leave your dog unsupervised. You enter cultivated agricultural crops, for example grain, vegetables and meadows in advanced growth, with your dog only with the consent of the authorised person. Your dog must not disturb anyone with unreasonable barking or howling and must not soil roads, pavements, parks, other people's gardens and agricultural crops. Hunting tenants and game supervisors may shoot stray dogs that cannot be caught if the owner has been warned in writing without success or is not known. Poaching dogs that cannot be caught may be shot if they directly endanger game or are found killing game.",
+      "text": "In forests and at forest edges, on lake shores, along bankside trees and hedges and outdoors at night, you may not leave your dog unsupervised. You enter cultivated agricultural crops, for example grain, vegetables and meadows in advanced growth, with your dog only with the consent of the authorised person. Your dog must not disturb anyone with unreasonable barking or howling and must not soil roads, pavements, parks, other people's gardens and agricultural crops. Hunting tenants and game supervisors may shoot stray dogs that cannot be caught if the owner has been warned in writing without success or is not known. Dogs chasing or hunting game that cannot be caught may be shot if they directly endanger game or are found killing game.",
       "quellen": [
         "lu_huv",
         "lu_kjsv",
@@ -176,13 +176,13 @@
     ]
   },
   "vermisst": {
-    "text": "In the canton of Lucerne, you can report found and missing animals directly to the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre). This is what the Luzerner Polizei (Lucerne police) writes, which is the office responsible under cantonal law for reports of found animals. According to the police, informing them is no longer necessary.",
+    "text": "In the canton of Lucerne, you can report found and missing animals directly to the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre). This is what the Luzerner Polizei (Lucerne police) writes. Under cantonal law, it is the office responsible for reports of found animals. According to the police, informing them is no longer necessary.",
     "punkte": [
       "Dog found: you can report found animals to the STMZ on 0848 357 358 (local rate) or enter them on its website (stmz.ch).",
       "Dog missing: for missing animals, the number is 0900 357 358 (CHF 1.95 per minute). You can also enter the report on the STMZ website.",
       "The STMZ accepts reports around the clock and publishes the found and missing animals on its website.",
-      "The police take unsupervised dogs and dogs that are not marked or not registered into custody and return them to the owner. You pay the police costs and the expenses, for example for telephone, kilometres and feeding the dog.",
-      "If the owner cannot be identified, the dog is kept available at a suitable place for 6 days. After that, it can be disposed of. In this case, the municipality bears the costs."
+      "The police take unsupervised dogs and dogs that are not identified or not registered into custody and return them to the owner. You pay the police costs and the expenses, for example for telephone, kilometres and feeding the dog.",
+      "If the owner cannot be identified, the dog is kept available at a suitable place for 6 days. After that, a decision can be made about what happens to it. In this case, the municipality bears the costs."
     ],
     "quellen": [
       "lu_polizei_tiere",
@@ -203,7 +203,7 @@
     ]
   },
   "durchsicht": {
-    "wer": "by the Veterinärdienst of the canton of Lucerne",
+    "wer": "by the Veterinärdienst (veterinary service) of the canton of Lucerne",
     "datum": "2026-11-26"
   }
 }

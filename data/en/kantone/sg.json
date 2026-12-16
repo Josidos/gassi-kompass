@@ -5,7 +5,7 @@
   "kurz": "SG",
   "wald": {
     "saison": false,
-    "text": "The Hundegesetz (Dog Act), Jagdgesetz (Hunting Act), Jagdverordnung (Hunting Ordinance) and Jagdvorschriften (hunting regulations) of the canton contain no leash (lead) requirement in the forest on fixed dates. However, you must put your dog on a leash everywhere if you cannot control it effectively in any other way. Municipalities can designate further places with a leash requirement by regulation or by a signposted order. They can also set up wildlife quiet zones. Anyone who ignores a requirement or ban that applies in a wildlife quiet zone risks a fine of up to CHF 20'000. The game wardens and members of the hunting parties may shoot a dog that is poaching if it directly endangers game or poaches again after the owner has been warned in writing.",
+    "text": "The Hundegesetz (Dog Act), Jagdgesetz (Hunting Act), Jagdverordnung (Hunting Ordinance) and Jagdvorschriften (hunting regulations) of the canton contain no leash (lead) requirement in the forest on fixed dates. However, you must put your dog on a leash everywhere if you cannot control it effectively in any other way. Municipalities can designate further places with a leash requirement by regulation or by a signposted order. They can also set up wildlife quiet zones (Wildruhezonen). Anyone who ignores a requirement or ban that applies in a wildlife quiet zone risks a fine of up to CHF 20'000. The game wardens and members of the hunting parties may shoot a dog that is chasing or hunting game if it directly endangers game or hunts game again after the owner has been warned in writing.",
     "quellen": [
       "sg_hug",
       "sg_jagdg",
@@ -135,7 +135,7 @@
     }
   ],
   "vergleich": {
-    "wald": "no fixed leash period in dog and hunting law, leash without effective control",
+    "wald": "no fixed leash period in dog and hunting law, leash if not under effective control",
     "haft": "compulsory, no minimum sum in the law",
     "kurs": "not compulsory, only in individual cases",
     "rassen": "no breed list",
@@ -151,9 +151,9 @@
     ]
   },
   "vermisst": {
-    "text": "In the canton of St Gallen, the political municipality takes stray or ownerless dogs into custody and returns them to the owner. The cantonal reporting office for found animals is the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre). You can also report your missing dog there.",
+    "text": "In the canton of St Gallen, the political municipality takes runaway or ownerless dogs into custody and returns them to the owner. The cantonal reporting office for found animals is the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre). You can also report your missing dog there.",
     "punkte": [
-      "Dog missing: report it on the STMZ website (stmz.ch). The Kantonspolizei (cantonal police) has access to these reports and can so bring a found animal home more quickly.",
+      "Dog missing: report it on the STMZ website (stmz.ch). The Kantonspolizei (cantonal police) has access to these reports and can thus bring a found animal home more quickly.",
       "Dog found: under the Hundegesetz, the political municipality is responsible. It takes the dog into custody and returns it to the owner.",
       "You must report a found animal to the cantonal reporting office. You enter the report of the find on the STMZ website. For the find of a dog, the canton refers to the Hundegesetz.",
       "If the municipality cannot identify the owner, it places the dog in a suitable place. If the dog cannot be placed permanently after two months, the municipality decides how to proceed. As a last measure, it can have the dog put down.",
@@ -167,7 +167,7 @@
     ]
   },
   "gewerbe": {
-    "text": "In the canton of St Gallen, anyone who commercially cares for, breeds or trades animals needs a permit. An activity is commercial as soon as you receive money or some other consideration for it.",
+    "text": "In the canton of St Gallen, anyone who commercially cares for, breeds or trades in animals needs a permit. An activity is commercial as soon as you receive money or some other consideration for it.",
     "punkte": [
       "For animal shelters, the permit requirement applies with more than five places.",
       "The Amt für Verbraucherschutz und Veterinärwesen (AVSV) is responsible. You fill in the permit application for care, nursing, breeding and keeping in full and submit it to the office."
