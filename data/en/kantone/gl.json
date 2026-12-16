@@ -1,0 +1,165 @@
+{
+  "id": "gl",
+  "uebersetzt_aus": "de",
+  "original": "cf9767a5f73f",
+  "kurz": "GL",
+  "wald": {
+    "saison": false,
+    "ganzjaehrig": true,
+    "text": "In the canton of Glarus, the leash requirement in the forest applies all year round. All dogs must be kept on a leash (lead) or tied up in the forest and along the forest edges. Exempt are hunting dogs during the hunting season, driving dogs during livestock driving and recognised working dogs, insofar as training or use makes it indispensable. The fixed penalty is CHF 100. In the canton's 33 wildlife quiet zones, the leash requirement applies everywhere during the quiet period, even outside the forest.",
+    "quellen": [
+      "gl_jagdv",
+      "gl_obv",
+      "gl_wrzv"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in the forest and along the forest edges, all year round",
+      "in the 33 wildlife quiet zones during the quiet period: depending on the zone from 21 December to 31 March, to 30 April or to 30 June, in two zones from 1 April to 30 June, in three zones from 1 September to 31 October. Information boards are posted on site.",
+      "in buildings open to the public",
+      "on busy roads, in particular cantonal and main roads",
+      "on public transport, at stops and at railway stations",
+      "on school playgrounds and on play and sports grounds",
+      "at places that the municipality signposts accordingly",
+      "in the protected area Hüttenböschen-Seeflechsen on the Walensee, since 7 September 2017",
+      "in the federal hunting ban areas (Jagdbanngebiete). In the areas Kärpf, Schilt and Rauti-Tros, the leash requirement applies in principle everywhere, even outside the forest. Working dogs in agriculture are exempt (implementation rules as of 2015).",
+      "always, and together with a muzzle, in publicly accessible space if you do not live in the canton and walk a dog with increased hazard potential. You are exempt for the first six breeds on the list and their crossbreeds with a permit from the cantonal veterinary service, and for the others with a recognised test or the owner permit of another canton. You carry the proof with you."
+    ],
+    "quellen": [
+      "gl_egtsch",
+      "gl_jagdv",
+      "gl_wrzv",
+      "gl_huettenboeschen",
+      "gl_jagdbann",
+      "gl_vetv"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The cantonal Tierschutz- und Tierseuchengesetz (Animal Protection and Animal Diseases Act), the Veterinärverordnung (Veterinary Ordinance) and the Jagdverordnung (Hunting Ordinance) name no places with a dog ban. Not allowed is:",
+    "punkte": [
+      "keeping a dog with increased hazard potential without a permit",
+      "letting the dog run free in the forest or along the forest edges",
+      "leaving the marked paths and routes in a wildlife quiet zone during the quiet period"
+    ],
+    "quellen": [
+      "gl_egtsch",
+      "gl_vetv",
+      "gl_jagdv",
+      "gl_wrzv"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Policy to the Einwohneramt (residents' registration office) within 1 month",
+      "text": "Anyone who keeps a dog needs valid liability insurance for it with an adequate sum insured. The law and the ordinance name no amount. At the latest one month after acquiring the dog, you send a copy of the insurance policy to the Einwohneramt of your municipality of residence without being asked. The municipality checks the insurance requirement and reports defaulters to the cantonal veterinarian. For a permit for a dog with increased hazard potential, a valid private liability insurance that includes the dog is needed.",
+      "quellen": [
+        "gl_egtsch",
+        "gl_vetv"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for first-time owners, within one year",
+      "text": "Anyone who acquires a dog for the first time must prove within one year of acquiring it that they can keep dogs and handle them. Recognised are a federal certificate of competence or the passed cantonal training course (KAL 1). According to the Fachstelle Hundewesen (dog affairs office), this is a six-hour course with theory and practice with selected trainers; the office keeps a list (explanation as of 2021). You send the copy of the proof to the Einwohneramt of your municipality of residence, at the latest one month after you received it. For recognition as a non-first-time owner there is an application form. For a dog with increased hazard potential you need the proof with every dog, plus a recognised test on obedience and controllability.",
+      "quellen": [
+        "gl_egtsch",
+        "gl_vetv",
+        "gl_kal",
+        "gl_hundewesen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "1 month",
+      "ton": "must",
+      "wert": "Einwohneramt of the municipality of residence",
+      "text": "The Einwohneramt of your municipality of residence is responsible. You send it, at the latest one month after acquiring the dog, the copy of the insurance policy, and as a first-time owner later also the copy of your proof. The Einwohneramt collects the dog tax. The master data of the dogs are kept by a reporting and registration office that the Departement (department) designates.",
+      "quellen": [
+        "gl_vetv"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 55 canton, plus municipal surcharge",
+      "text": "The cantonal dog tax is CHF 55 per dog and year, from the dog's sixth month of life. The municipalities can levy a surcharge, at most three times the cantonal tax. If the dog dies or leaves the canton permanently, you can transfer the tax and surcharge of the current year to a new dog. If the dog is gone in the first half of the year and is not replaced, you can claim back half; the Einwohneramt decides. Exempt are, among others, guide dogs for the blind, therapy dogs in use, service dogs of the police, game wardens and army, disaster and avalanche dogs and livestock guardian dogs. The cantonal veterinarian decides on the exemption.",
+      "quellen": [
+        "gl_egtsch",
+        "gl_vetv"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Permit",
+      "ton": "must",
+      "wert": "10 breeds and their crossbreeds",
+      "text": "You need a permit from the cantonal veterinarian for dogs with increased hazard potential. In principle, you submit the application before taking on the dog, at the latest 14 days afterwards. Required are, among other things, proof of knowledge and skills within one year of acquisition, a recognised test on obedience and controllability that the dog must have passed by the end of its second year of life at the latest, and a private liability insurance that includes the dog. For the first six breeds on the list and their crossbreeds you must be at least 18 years old and also submit extracts from the criminal record and the debt enforcement register as well as a certificate of legal capacity. Applications go to the Fachstelle Hundewesen in Chur, which is responsible for Graubünden and Glarus. In the Merkblatt (information sheet), the office is called «Amt für Lebensmittelsicherheit und Tiergesundheit Graubünden», on its website «Veterinär- und Lebensmittelamt». Anyone who keeps such a dog without a permit risks a fine of up to CHF 10 000. To enforce the permit requirement, the dog can be taken to an animal shelter for the time being, expropriated or killed.",
+      "mehr": {
+        "titel": "Show breeds that require a permit",
+        "punkte": [
+          "American Staffordshire Terrier",
+          "American Pit Bull Terrier",
+          "Bull Terrier",
+          "Staffordshire Bull Terrier",
+          "Rottweiler",
+          "Dobermann",
+          "Dogo Argentino",
+          "Cane Corso",
+          "Deutscher Schäferhund",
+          "Belgischer Schäferhund"
+        ]
+      },
+      "quellen": [
+        "gl_egtsch",
+        "gl_vetv",
+        "gl_merkblatt",
+        "gl_hundewesen"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Fines, hunting ban areas, dogs that chase game",
+      "text": "A breach of the leash requirement in the forest, in a wildlife quiet zone or in a protected area with a leash requirement costs a fixed penalty of CHF 100. The municipality can punish breaches of the leash and muzzle requirement under the Tierschutz- und Tierseuchengesetz with a fixed penalty; the law provides for fines of up to CHF 10 000. In the federal hunting ban areas, the leash requirement also applies outside the forest. In the forest and in the edge areas with a reduced leash requirement, fines are imposed under cantonal law; outside the forest, a report under federal law follows. Anyone who keeps a dog that hunts is always reported (implementation rules as of 2015). The cantonal hunting authority can have dogs that chase game shot.",
+      "quellen": [
+        "gl_obv",
+        "gl_egtsch",
+        "gl_jagdbann",
+        "gl_jagdv"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "all year round, in the forest and along the forest edges",
+    "haft": "compulsory, policy to the Einwohneramt",
+    "kurs": "compulsory for first-time owners, proof within one year",
+    "rassen": "permit requirement for 10 breeds",
+    "steuer": "CHF 55 canton plus municipal surcharge",
+    "anm": "Einwohneramt, policy within 1 month"
+  },
+  "umzug": {
+    "text": "If you move to the canton of Glarus with a dog with increased hazard potential, you submit the application for a permit within one month of taking up residence. If you already have an owner permit from another canton, the test on obedience and controllability does not apply.",
+    "quellen": [
+      "gl_vetv",
+      "gl_merkblatt"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Glarus, the Kantonspolizei (cantonal police) accepts lost-property reports, including for animals. You report a dog you have found to it, and that is where the report goes if someone finds your missing dog.",
+    "punkte": [
+      "Kantonspolizei Glarus: telephone +41 55 645 66 66"
+    ],
+    "quellen": [
+      "gl_egzgb",
+      "gl_hundewesen"
+    ]
+  }
+}
