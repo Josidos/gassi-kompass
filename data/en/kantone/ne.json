@@ -27,10 +27,10 @@
     ]
   },
   "verbot": {
-    "einleitung": "The cantonal dog law does not name any places where dogs are banned. Local rules are a matter for the municipalities.",
+    "einleitung": "The cantonal loi sur les chiens (dog act) does not name any places where dogs are banned. Local rules are a matter for the municipalities.",
     "punkte": [
       "it is forbidden to let a dog stray",
-      "it is forbidden to let a dog range in search of game, pursue or hunt wild animals"
+      "it is forbidden to let a dog search for, pursue or hunt wild animals"
     ],
     "quellen": [
       "ne_lchiens",
@@ -97,7 +97,7 @@
       "marke": "Rule",
       "ton": "note",
       "wert": "Control by voice or gesture",
-      "text": "You must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. Your dog must not foul public land, meadows and pastures. If it does, you clean the place. An offence against the dog law is punishable by a fine, an offence against the wildlife law by a fine of up to CHF 40 000.",
+      "text": "You must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. Your dog must not foul public land, meadows and pastures. If it does, you clean the place. An offence against the dog law is punishable by a fine, an offence against the loi sur la faune sauvage (wildlife act) by a fine of up to CHF 40 000.",
       "quellen": [
         "ne_lchiens",
         "ne_lfs"
