@@ -2,6 +2,18 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-16, Sitzung in der Nacht: Englisch für alle Seiten
+
+- Auftrag von Joss vom 16. Dezember 2026, 01:51 Uhr: weitermachen, mehr Tempo bei den Funktionen, als Schwarm.
+- Neu: 258 englische Dateien, damit jede Seite auch unter `/en/`: 25 Kantone (Zürich gab es schon), 233 Gemeinden. `python3 build.py --check`: 0 fehlen, 0 veraltet.
+- Vorgehen: 13 Unteragenten `uebersetzer` (Sonnet) übersetzten gleichzeitig je einen Stapel in einem eigenen Klon (4 Stapel Kantone, 9 Stapel Gemeinden, nach Sprache der Originalfassung). Je Stapel las ein zweiter Agent gegen, der die Übersetzung nicht gesehen hatte: Opus für die Kantone, Sonnet für die Gemeinden. Danach glich ein Agent (Opus) die Wortwahl über alle Dateien an (128 Zeilen Protokoll, darunter «must not» statt «may not» für Verbote in 68 Dateien und englische Rassennamen).
+- Befund der Gegenleser: rund 380 Berichtigungen, davon 62 am Sinn. Beispiele: Aargau «einzeln geführt» stand als «von einer Person geführt», Luzern und Basel-Stadt «über den Hund verfügen» als «dispose of», Basel-Stadt «Hunde, die eine behinderte Person führen» mit vertauschten Rollen, Waadt eine weggelassene Einschränkung («notamment»), Genf «secteurs mis à ban» als «eingezäunt», beide Appenzell «gehört an die Leine» als Empfehlung statt als Pflicht, Glarus «Verzeigung» als blosse Meldung.
+- Eigener Fehler der Sitzung: Die Regel für die Übersetzer «selon la commune ist immer according to» war zu eng. Wo ein Betrag je nach Gemeinde verschieden ist, heisst es «depending on». Gefunden vom Gegenleser des Stapels 4, berichtigt in Genf, Jura und Tessin (5 Stellen), danach alle Stellen mit «according to» und «depending on» in den französischen und italienischen Stapeln am Original geprüft.
+- Abnahme durch die Sitzung: alle Berichtigungen am Sinn der Kantonsstapel 1 und 2 gelesen, dazu ganz oder in den Feldern Wald, Leine und Zutritt: Bern, Genf, Tessin, Lyss, Lugano. Keine Änderung nötig. Nicht jede Datei gelesen: Das ist eine Abweichung von «Abnahme» im Handbuch, entschieden wegen des Umfangs und ersetzt durch den Gegenleser je Datei.
+- Handbuch: Glossar, Regeln und Erfahrungen unter «Englisch» in `handbuch/uebersetzungen.md`. Der Lauf führt englische Dateien ab jetzt nach wie die anderen (`CLAUDE.md`, «Sprachfassungen», und `BACKLOG.md`, «Reihenfolge»).
+- Offen aus dem Gegenlesen, in `backlog/luecken.md`: Sachseln («Viehbetrieb» oder «Viehtrieb»), Brig-Glis (unklarer Satz zur Leine), Steffisburg («Kontrollgebühr»), St. Margrethen («Campingablage»).
+- In Arbeit in derselben Sitzung, noch nicht online: vier Umbauten in eigenen Zweigen (`BACKLOG.md`, Abschnitt 5) und die Texte des Bundes für die Themen Reisen, Wild und Weide und Hunde mit besonderer Aufgabe.
+
 ## 2026-12-14, Lauf: Möhlin, Péry-La Heutte, Reconvilier, Rorschach neu
 
 - Takt: Montag, Arbeitstag wegen Abholdienst mit Stand «BEREIT» (Bedingung e). Reihenfolge Punkt 5 (Gemeinden aus dem Abholdienst): kein Sonderlauf fällig, nur englische Übersetzungen fehlen, kein Kanton und kein Themenfeld offen.
@@ -79,13 +91,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Geändert: Gland (VD), `data/fr-ch/gemeinden/vd/gland.json`, Karte «Impôt sur les chiens». Alt: CHF 100 nur für 2026. Neu: CHF 100 für 2026 und für 2027 (Arrêté d'imposition 2027, beschlossen vom Conseil communal am 1. Oktober 2026, Scan am Seitenbild geprüft, abgeholt am 11. Dezember 2026). Neue Quelle `vd_gland_impot2027`. `geprueft` nicht angefasst. Die Übersetzungen sind dadurch veraltet.
 - Geändert: La Tour-de-Peilz (VD), `data/fr-ch/gemeinden/vd/la-tour-de-peilz.json`, neue Karte «Impôt sur les chiens» an erster Stelle: CHF 100 pro Hund für 2025 und 2026 mit Befreiungen (Arrêté d'imposition 2025 à 2026, beschlossen vom Conseil communal am 30. Oktober 2024, Scan am Seitenbild geprüft, abgeholt am 11. Dezember 2026). Neue Quelle `vd_latourdepeilz_impot`. Für 2027 liegt kein Beschluss vor, die Karte nennt darum nur 2025 und 2026. `geprueft` nicht angefasst. Die Übersetzungen sind dadurch veraltet.
 - Abnahme durch die Sitzung: 47 Zitate wörtlich im abgeholten Text gefunden (Programm), die zwei neuen Seiten und die Änderungen an Gland und La Tour-de-Peilz gelesen, keine Änderung nötig. Am Seitenbild nachgesehen: Beschlussdatum 30. Oktober 2024 des Arrêté von La Tour-de-Peilz. Chavannes-des-Bois: Die Bussen von CHF 150 und CHF 70 stehen in der Textschicht des Anhangs von 2023, die PDF des Reglements liegt nicht auf dem Zweig.
-
-## 2026-12-11, Sitzung in der Nacht: Seite Leuk berichtigt
-
-- Geändert: Leuk (VS), `https://gassi-kompass.ch/vs/leuk/`, in allen drei Sprachen. Die Seite «Hundekontrolle» der Regionalpolizei Leuk-Leukerbad ist eine Vorlage aus dem Aargau mit einzelnen Walliser Angaben: Sie nennt das «Hundegesetz (HuG)» und die «Verordnung (HuV)» vom 1. Mai 2012 und «§ 22 HuV», die es im Wallis nicht gibt. Der Hinweis stand in `backlog/gemeinden.md`, der Parallel-Lauf vorrat-2 und die erste Abnahme der Sitzung haben ihn übersehen. Die Seite war mit diesen Sätzen von 04:08 bis zum nächsten Bau online.
-- Alt, Karte Hundetaxe: CHF 175, dazu halbe Taxe für Hunde, die nach dem 31. Oktober taxpflichtig werden, Rückerstattung der Hälfte bei Aufgabe der Haltung bis 30. Juni, Umzug im Kanton, Befreiungen nach «§ 22 der kantonalen Hundeverordnung», Taxe ab dem sechsten Lebensmonat. Neu: nur noch der Betrag («laut der Regionalpolizei derzeit CHF 175»), fällig Ende März, Rechnung statt Hundemarke.
-- Alt: Karte Anmeldung (innert 10 Tagen persönlich bei der Gemeinde, Mutationen innert 10 Tagen). Neu: Karte gestrichen, die Fristen stammen aus der Aargauer Vorlage. Für die Anmeldung gilt die Seite des Kantons.
-- Unverändert: Leine innerorts und im Naturpark Pfyn-Finges, Ordnungsbusse CHF 200 oder Gemeindestrafverbal. Diese Angaben stehen im eigenen, Walliser Teil der Seite.
-- Offen: Das Polizeireglement der Gemeinde Leuk (2020) steht auf der Klickliste. Mit ihm lassen sich Taxe und Anmeldung aus dem Erlass belegen.
-- Lehre: Ein Parallel-Lauf liest vor jeder Gemeinde ihre Zeile in `backlog/gemeinden.md`, auch bei neuen Seiten.
 

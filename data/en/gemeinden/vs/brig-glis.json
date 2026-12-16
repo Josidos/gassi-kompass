@@ -1,0 +1,54 @@
+{
+  "id": "brig-glis",
+  "kanton": "vs",
+  "bfs": 6002,
+  "uebersetzt_aus": "de",
+  "original": "d647a79205ef",
+  "name": "City of Brig-Glis",
+  "ort": "Brig-Glis",
+  "in_ort": "in Brig-Glis",
+  "einleitung": "The city of Brig-Glis collects the dog tax, takes registrations at the Stadtbüro (city office) and shows in a Merkblatt (information sheet) where the leash (lead) requirement applies.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 125 per year",
+      "text": "The dog tax is invoiced at the start of the year and must be paid for the whole year.",
+      "quellen": [
+        "vs_brig_hunde"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in Brig, Glis, Gamsen and Brigerbad",
+      "text": "Under the Polizeireglement (police regulations), anyone who does not keep their dog on a leash outside the areas defined by the municipality is fined. The Merkblatt «Freilauf-Zonen / Leinenpflicht» (off-leash areas / leash requirement) marks out the area with a leash requirement: Brig-Glis and Gamsen as well as the densely populated area of Brigerbad. A leash requirement also applies in the biotope in Brigerbad. The exact boundaries are in the Merkblatt. It is undated.",
+      "quellen": [
+        "vs_brig_leine",
+        "vs_brig_polizei"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "biotope in the Glisergrund, Brigerbad campsite",
+      "text": "In the biotope in the Glisergrund and on the campsite in Brigerbad, an absolute dog ban applies according to the Merkblatt. The Merkblatt is undated.",
+      "quellen": [
+        "vs_brig_leine"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Stadtbüro, Alte Simplonstrasse 28",
+      "text": "You register your dog at the Stadtbüro, with valid proof of liability insurance and the course confirmation. If you are moving in, you also bring the confirmation of payment of the dog tax from your previous municipality of residence. You deposit the proof of liability insurance by 31 March. If you move in or buy a dog during the year, you have 15 days for this.",
+      "quellen": [
+        "vs_brig_hunde"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "Breaches of the Polizeireglement are punished with fines of up to CHF 5000. This also applies to the leash requirement. Status of the regulations: 2014.",
+      "quellen": [
+        "vs_brig_polizei"
+      ]
+    }
+  ]
+}

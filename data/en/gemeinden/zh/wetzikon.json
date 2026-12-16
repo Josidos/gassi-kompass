@@ -1,0 +1,47 @@
+{
+  "id": "wetzikon",
+  "kanton": "zh",
+  "bfs": 121,
+  "uebersetzt_aus": "de",
+  "original": "e938e2418e9a",
+  "name": "Wetzikon",
+  "ort": "Wetzikon",
+  "in_ort": "in Wetzikon",
+  "einleitung": "The city charges the dog tax via the Einwohnerdienste (residents' registration office). The Polizeiverordnung (police ordinance) regulates dog mess.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 180 per dog",
+      "text": "The dog tax is CHF 180 per dog and year. The contribution to the canton of CHF 30 is included. If you take over the dog after 30 June or it turns three months old only then, you pay CHF 90.",
+      "quellen": [
+        "zh_wetzikon_hundewesen",
+        "zh_wetzikon_tarif"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerdienste, within 10 days",
+      "text": "If your dog is older than three months, you register it within 10 days with the Einwohnerdienste. If you do not register it and the city has to make the report to the Amicus database itself, this costs CHF 30.",
+      "quellen": [
+        "zh_wetzikon_hundewesen",
+        "zh_wetzikon_tarif"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "Pick up and dispose of",
+      "text": "You must pick up dog mess and dispose of it in the designated collection points. This is stated in Art. 22 of the Polizeiverordnung, in force since 1 August 2026.",
+      "quellen": [
+        "zh_wetzikon_pvo"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "No rule of the city's own",
+      "text": "The city's Polizeiverordnung contains no leash (lead) requirement of its own and no dog bans for particular places. The canton's rules apply.",
+      "quellen": [
+        "zh_wetzikon_pvo"
+      ]
+    }
+  ]
+}

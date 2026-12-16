@@ -1,0 +1,199 @@
+{
+  "id": "tg",
+  "uebersetzt_aus": "de",
+  "original": "e9f7b015076f",
+  "kurz": "TG",
+  "wald": {
+    "saison": true,
+    "von": "04-01",
+    "bis": "07-31",
+    "wo": "in the forest and at the forest edge",
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in parks, school grounds, and playground and sports facilities",
+      "on busy roads",
+      "from 1 April to 31 July in the forest and at the forest edge. The fixed penalty is CHF 100. Hunting dogs, livestock guardian dogs and service dogs of the police and rescue services on duty and in training are excepted.",
+      "in further places that your municipality has marked with signs"
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev"
+    ]
+  },
+  "verbot": {
+    "einleitung": "You must not take your dog to these places. The fixed penalty is CHF 100.",
+    "punkte": [
+      "churches",
+      "cemeteries",
+      "hospital grounds",
+      "public swimming facilities",
+      "further places that your municipality has marked with signs"
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "at least CHF 3 million",
+      "text": "Anyone who keeps a dog needs liability insurance with a sum insured of at least CHF 3 million.",
+      "quellen": [
+        "tg_hundeg"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "within one year, at least 10 lessons",
+      "text": "Within one year of getting your dog, you must attend a recognised course in practical dog training. The course comprises at least 10 lessons on leash (lead) walking, obedience and behaviour in the environment. A puppy course is added if the dog's age allows it. You prove attendance if the municipality or the Veterinäramt (cantonal veterinary office) asks for it.",
+      "quellen": [
+        "tg_hundeg",
+        "tg_hundev"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Microchip and AMICUS",
+      "text": "Your dog must be identified and registered under federal rules. The registration office is the AMICUS dog database. For the registration, at most CHF 25 plus value added tax may be charged. The vet bills you this fee together with the cost of identification. The Hundegesetz (Dog Act) names no deadline of its own and refers to federal law. Your municipality collects the dog tax. It tells you what you must report to it. The Politische Gemeinden (political municipalities) are responsible for enforcing the dog legislation, unless otherwise specified. The Veterinäramt issues the permits for potentially dangerous dogs.",
+      "quellen": [
+        "tg_hundeg",
+        "tg_hundev"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 80 to 120, further dogs CHF 130 to 195",
+      "text": "The dog tax is CHF 80 per year for one dog and CHF 130 for each further dog in the same household. Your municipality can raise it by at most 50 percent, that is to at most CHF 120 and CHF 195. You pay it at your place of residence, by 30 April or within one month of registering the dog. If you get the dog during the year, or it turns 5 months old during the year, the tax is calculated by quarter. A quarter that has begun counts as a full one. Taxes paid are not refunded. The municipality decides on an exemption, and you provide the proof. A dog that has once been exempt remains so until its death.",
+      "mehr": {
+        "titel": "No tax: show all cases",
+        "punkte": [
+          "dogs under 5 months",
+          "working dogs: service, guide, assistance, rescue, livestock guardian, herding and hunting dogs",
+          "dogs that stay in the canton for less than 3 months",
+          "dogs that replace a dog that has already been taxed",
+          "after a change of residence, if you have already paid the tax for the current year in another municipality of the canton or in another canton",
+          "after a change of owner, if the dog has already been taxed for the current year in another municipality"
+        ]
+      },
+      "quellen": [
+        "tg_hundeg",
+        "tg_hundev"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Permit",
+      "ton": "must",
+      "wert": "14 breeds and types",
+      "text": "For potentially dangerous dogs, you need a permit from the Veterinäramt, and before you get or walk the dog. It applies to keeping, looking after and walking, and according to the Veterinäramt also to dog sitters, family members and other carers. Crossbreeds and dogs whose appearance suggests one of these breeds are also covered. A dog is exempt if a genetic test by a recognised laboratory shows that it descends less than 50 percent from such a breed. Among other things, the following are required: legal age, a permanent place of residence, an extract from the criminal record, knowledge of dog keeping, proof of the dog's origin and liability insurance. Your dog must also take a temperament test. According to the Veterinäramt, this is possible only from the age of 20 months, and before that a temporary permit is issued until the age of 24 months. For processing, the Veterinäramt allows at least 4 weeks, and it asks for an advance payment of costs beforehand. According to its information sheet, the permit costs CHF 500, and the Hundegesetz allows at most CHF 2'000. You carry the permit card with you when you walk the dog. If you do not submit the application on time or it is rejected, the Veterinäramt seizes the dog. If you do not live in Thurgau and your dog is not kept in the canton, you do not need a permit for a stay. In public spaces, however, you may walk it only on a fixed leash of at most 2.5 metres and with a suitable muzzle. This has been in the Verordnung über das Veterinärwesen (Veterinary Services Ordinance) since 1 May 2025. The information sheet of the Veterinäramt (undated) still requires a permit from people from outside the canton as well. If in doubt, ask the Veterinäramt.",
+      "mehr": {
+        "titel": "Show the whole list",
+        "punkte": [
+          "American Staffordshire Terrier",
+          "Bull Terrier",
+          "Cane Corso",
+          "Dobermann",
+          "Dogo Argentino",
+          "Fila Brasileiro",
+          "Mastiff (according to the information sheet of the Veterinäramt also Bullmastiff)",
+          "Spanish Mastiff",
+          "Neapolitan Mastiff",
+          "Presa Canario (Dogo Canario, according to the information sheet of the Veterinäramt also Alano)",
+          "Rottweiler",
+          "Staffordshire Bull Terrier",
+          "Tosa",
+          "dogs of the Pit Bull type"
+        ]
+      },
+      "quellen": [
+        "tg_hundeg",
+        "tg_hundev",
+        "tg_vetv",
+        "tg_vet_pgh",
+        "tg_vet_rassen"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Dog mess and supervision",
+      "text": "You remove your dog's mess properly. Pavements, footpaths, parks, school grounds, playground and sports facilities, gardens, fodder meadows and vegetable fields must not be soiled. Your dog must not be unsupervised in the forest, at the forest edge and outdoors at night. It must not disturb the surroundings with excessive barking or howling. For the most common breaches, there are fixed penalties of CHF 50 to CHF 200. In the ordinary procedure, fines of CHF 50 to CHF 5'000 are possible.",
+      "mehr": {
+        "titel": "Show fixed penalties",
+        "punkte": [
+          "Dog unsupervised in the forest, at the forest edge or outdoors at night: CHF 200",
+          "Dog mess not properly removed from pavements, footpaths, parks, school grounds, playground or sports facilities, gardens, fodder meadows or vegetable fields: CHF 150",
+          "Leash requirement in the forest and at the forest edge from 1 April to 31 July ignored: CHF 100",
+          "Dog taken into churches, cemeteries, hospital grounds or swimming facilities: CHF 100",
+          "Requirement to leash or ban on entry set by the municipality ignored: CHF 100",
+          "Dog not on a leash in parks, school grounds, playground or sports facilities or on busy roads: CHF 50",
+          "Permit card for a potentially dangerous dog not carried or not shown: CHF 50"
+        ]
+      },
+      "quellen": [
+        "tg_hundeg",
+        "tg_hundev"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "1.4. to 31.7., in the forest and at the forest edge",
+    "haft": "compulsory, at least CHF 3 million",
+    "kurs": "compulsory, within one year, at least 10 lessons",
+    "rassen": "permit required for 14 breeds and types",
+    "steuer": "CHF 80 to 120, further dogs CHF 130 to 195, depending on the municipality",
+    "anm": "microchip and AMICUS"
+  },
+  "umzug": {
+    "text": "If you move to the canton of Thurgau with a potentially dangerous dog, you must submit an application for a permit to the Veterinäramt within 10 days of the move. Until the decision, you may walk the dog in public spaces only on a fixed leash of at most 2.5 metres and with a suitable muzzle. A permit to keep a dog from your previous canton can be taken into account. If you have already paid the dog tax for the current year at your previous place of residence in Switzerland, you do not owe it again in Thurgau for that year. Otherwise it is calculated by quarter.",
+    "quellen": [
+      "tg_hundev",
+      "tg_vetv",
+      "tg_hundeg"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Thurgau, you report a missing or found animal to the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre). According to the Veterinäramt, it is the office responsible in the canton for found animals under Art. 720a of the Zivilgesetzbuch (Swiss Civil Code). As an owner, you must also publicly announce without delay that your dog has run away.",
+    "punkte": [
+      "Animal missing: the Veterinäramt refers to the website of the Schweizerische Tiermeldezentrale. You enter the report there.",
+      "The municipality takes dogs that have run away into custody and returns them to the owner. If that is not possible immediately, it houses the dog temporarily.",
+      "The owner bears the costs of feeding, housing and inquiries.",
+      "If the owner cannot be identified within a reasonable period, the dog is rehomed on the order of the municipality."
+    ],
+    "quellen": [
+      "tg_vet_findeltiere",
+      "tg_hundev",
+      "tg_hundeg"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Thurgau, anyone who wants to keep, look after or walk a potentially dangerous dog needs a cantonal permit. Businesses and institutions such as animal shelters, animal welfare organisations or dog walking services need a collective permit from the Veterinäramt for this.",
+    "punkte": [
+      "You submit the application in writing and signed to the Veterinäramt before the dog is acquired or walked. For this, the Veterinäramt has the forms «Bewilligungsgesuch Kollektivbewilligung für Tierheime, Tierschutzorganisationen und Hundebetreuungsdienste» (application for a collective permit for animal shelters, animal welfare organisations and dog care services) and, for an individual person, the «Betreuerbewilligung» (carer permit).",
+      "As a dog trainer, you do not need a collective permit, according to the Veterinäramt.",
+      "Anyone who runs a compulsory dog training course and finds excessive aggression in a dog must report this to the responsible authority.",
+      "Anyone who has a cantonal permit for commercial breeding of or trade in dogs pays a flat-rate dog tax. The average number of animals and the tax rate for one dog are decisive."
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev",
+      "tg_vet_pgh",
+      "tg_formulare_pgh"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "gerlafingen",
+  "kanton": "so",
+  "bfs": 2519,
+  "uebersetzt_aus": "de",
+  "original": "8913e9436da8",
+  "name": "Gerlafingen",
+  "ort": "Gerlafingen",
+  "in_ort": "in Gerlafingen",
+  "hinweis_heute": "In Gerlafingen, your dog must be kept on a leash (lead) in the forest all year.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 140 per dog and year",
+      "text": "The dog tax in Gerlafingen is CHF 140 per dog and year. You pay it for every dog that is older than 3 months on 1 April of the year. The municipality has not issued a dog tag (Hundemarke) since 2017.",
+      "quellen": [
+        "so_gerlafingen_hunde"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "busy roads, squares and forest",
+      "text": "Dogs must not run unsupervised in Gerlafingen. On busy roads, on squares and in the forest, you keep your dog on a leash. The Polizeireglement (police regulations) adds «or on public land» in brackets. You collect your dog's mess and dispose of it, on public land as well as on the private land of others (§ 26.2 of the Polizeireglement, in force since 1 January 2008).",
+      "quellen": [
+        "so_gerlafingen_polizei"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerdienste Gerlafingen",
+      "text": "If you keep a dog that is older than 3 months, you report it to the Einwohnergemeinde (municipality), and likewise the passing on or death of the dog. For the municipality's register, you give: surname, first name and home address, proof of registration in AMICUS, the exact breed (for crossbreeds the breeds of the parent animals), for breeds that require a permit the permit number of the canton, and whether you want to breed. The Einwohnerdienste (residents' registration office) are responsible.",
+      "quellen": [
+        "so_gerlafingen_hunde"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "Fine imposed by the Friedensrichter",
+      "text": "Breaches of the Polizeireglement are fined within the competence of the Friedensrichter (justice of the peace). In particularly minor cases, a warning can be given instead of a fine. The fixed penalty procedure still applies (§§ 31, 32 and 38 of the Polizeireglement).",
+      "quellen": [
+        "so_gerlafingen_polizei"
+      ]
+    }
+  ]
+}

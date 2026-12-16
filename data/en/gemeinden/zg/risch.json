@@ -1,0 +1,47 @@
+{
+  "id": "risch",
+  "kanton": "zg",
+  "bfs": 1707,
+  "uebersetzt_aus": "de",
+  "original": "e4725ccba432",
+  "name": "Municipality of Risch",
+  "ort": "Risch",
+  "in_ort": "in the municipality of Risch",
+  "einleitung": "The municipality of Risch, with Rotkreuz, Buonas and Holzhäusern, names the places with a leash (lead) requirement and a dog ban individually in its Verordnung Hundewesen (ordinance on dog matters).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 70 per dog and calendar year",
+      "text": "For every dog older than 3 months, the municipality of Risch charges CHF 70 per calendar year. The reference date is 31 March. For guard dogs on farms it is CHF 35. If you have already paid the tax for the year in your previous municipality and can prove it, you do not pay again. Police service dogs, military dogs, trained rescue dogs, guide dogs and assistance dogs are exempt.",
+      "quellen": [
+        "zg_risch_hundereglement",
+        "zg_risch_hundewesen"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Dorfmattplatz, cemeteries, school grounds, Erlenpark and other places",
+      "text": "A leash requirement applies on the Dorfmattplatz at the town hall, in the Rotkreuz and Risch cemeteries, on the school grounds of Waldegg, Binzmühle, Risch and Holzhäusern, at the Binzmühle farm and in the Erlenpark. In the Sportpark it applies on the paths and roads including the green areas next to them. On the Seepromenade Buonas it applies from 15 May to 15 September, in the Seebad Zweiern from 16 September to 14 May. The exact boundaries are shown on the plans in the annex to the ordinance. From 1 March to 31 October, dogs also must not run free in agricultural crops, unless the farmers agree.",
+      "quellen": [
+        "zg_risch_verordnung",
+        "zg_risch_hundereglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Rotkreuz swimming pool, Ökihof, Sportpark playing fields, Seebad Zweiern in summer",
+      "text": "A dog ban applies in the Rotkreuz swimming pool, on the Ökihof site and on the playing fields in the Sportpark. In the Seebad Zweiern it applies from 15 May to 15 September.",
+      "quellen": [
+        "zg_risch_verordnung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the Einwohnerdienste",
+      "text": "Anyone who keeps a dog for the first time registers beforehand with the Einwohnerdienste (residents' registration office) of the municipality. The municipality offers an online form for this.",
+      "quellen": [
+        "zg_risch_hundewesen"
+      ]
+    }
+  ]
+}

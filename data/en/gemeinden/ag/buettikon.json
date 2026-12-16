@@ -1,0 +1,46 @@
+{
+  "id": "buettikon",
+  "kanton": "ag",
+  "bfs": 4064,
+  "uebersetzt_aus": "de",
+  "original": "95c9191eff27",
+  "name": "Büttikon",
+  "ort": "Büttikon",
+  "in_ort": "in Büttikon",
+  "hinweis_heute": "In Büttikon your dog must be kept on a leash (lead) in the forest all year, not only from 1 April to 31 July.",
+  "einleitung": "Büttikon regulates dog keeping in the joint Polizeireglement (police regulations) with Dintikon, Dottikon, Hägglingen, Uezwil, Villmergen, Waltenschwil and Wohlen. It is stricter than cantonal law: in the forest, the leash requirement applies without a time limit. Status of the regulations: 1 January 2016.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "busy streets, squares, forest",
+      "text": "On busy streets and squares and in the forest you keep your dog on a leash. You must not let it run unsupervised. The Hundegesetz (Dog Act) of the canton still applies. In special cases, the Gemeinderat (municipal council) can order a muzzle or leash requirement for a dog (Polizeireglement, § 25). Status of the regulations: 1 January 2016.",
+      "quellen": [
+        "ag_buettikon_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up",
+      "text": "On public land you pick up your dog's mess and dispose of it properly (Polizeireglement, § 26). The provisions of the Hundegesetz also apply to dog mess.",
+      "quellen": [
+        "ag_buettikon_polr"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal administration",
+      "text": "You register a new dog at the Gemeindeverwaltung (municipal administration) so that you are registered as the owner. All dogs from three months of age must be registered. If a registered dog has died or has changed owner, you tell the Gemeindeverwaltung. The municipality sends the invoice for the dog tax of CHF 120 per dog in May (notice of 9 April 2024).",
+      "quellen": [
+        "ag_buettikon_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 100",
+      "text": "According to the fines annex to the Polizeireglement, dog mess left lying costs CHF 100, and so does a breach of the leash and control requirement under the Hundegesetz. For an unleashed dog in the forest, nuisances and dog bites, the annex does not state a fixed amount but a criminal report (Anzeige). The Gemeinderat punishes breaches of the regulations with fines of up to CHF 2000, and in minor cases it can stop at a warning. Status of the regulations: 1 January 2016.",
+      "quellen": [
+        "ag_buettikon_polr"
+      ]
+    }
+  ]
+}

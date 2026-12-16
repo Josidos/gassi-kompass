@@ -1,0 +1,65 @@
+{
+  "id": "liestal",
+  "kanton": "bl",
+  "bfs": 2829,
+  "uebersetzt_aus": "de",
+  "original": "7b596176d4d0",
+  "name": "City of Liestal",
+  "ort": "Liestal",
+  "in_ort": "in the city of Liestal",
+  "einleitung": "Liestal regulates dog keeping in the Polizeireglement (police regulations) of the city of 17 March 2021, in force since 1 October 2021. The fees are in the Gebührenverordnung (fee ordinance) on it.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per year",
+      "text": "Anyone who lives in Liestal and keeps a dog pays an annual dog-keeping fee of CHF 100 (Gebührenverordnung, in force since 1 January 2022). As a rule, the city invoices it at the beginning of the year. If you register your dog after 30 June, you pay half the fee for that year. If you move away, you do not get the fee you have paid back. A one-off registration fee of CHF 50 is added. The city charges no fee for social and therapy dogs or assistance and companion dogs if you present proof of training.",
+      "quellen": [
+        "bl_liestal_gebuehren",
+        "bl_liestal_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days at the city",
+      "text": "You register your dog with the city of Liestal within 14 days. You send the form by post or e-mail to the Bereich Sicherheit (security department), Rathausstrasse 36. You need a copy of the dog pass and proof of liability insurance; for potentially dangerous dogs, also the cantonal permit to keep the dog. You also report the death of the dog, a change of owner and moving away within 14 days. For late registration the city charges a processing fee of CHF 50.",
+      "quellen": [
+        "bl_liestal_hundekontrolle",
+        "bl_liestal_anmeldung",
+        "bl_liestal_polizeireglement",
+        "bl_liestal_gebuehren"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "facilities, busy roads, stations, stops",
+      "text": "You must put your dog on a leash (lead) in public buildings and facilities, on busy roads, on public transport, at stations and at stops. In the forest and at forest edges the leash requirement applies from 1 April to 31 July, in wildlife quiet zones (Wildruhegebiete) all year. In addition there are places with conflicts of use, if the Stadtrat (city council) has signposted the leash requirement there.",
+      "quellen": [
+        "bl_liestal_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "where signposted",
+      "text": "The Stadtrat can designate squares and places where dogs are not allowed. Where an access ban is signposted, you must not take your dog with you. With a potentially dangerous dog you must not enter public playgrounds, sports and leisure facilities, school and kindergarten grounds or public buildings.",
+      "quellen": [
+        "bl_liestal_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove and dispose of in a Robidog bin",
+      "text": "If your dog relieves itself on public or other people's private land, you must remove the mess. You dispose of it in the Robidog bin, in another public waste container or with household waste.",
+      "quellen": [
+        "bl_liestal_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "Anyone who disregards the leash requirement or an access ban for dogs, does not remove dog mess or does not pay the dog fee can be punished under the Polizeireglement with a fine of up to CHF 5000.",
+      "quellen": [
+        "bl_liestal_polizeireglement"
+      ]
+    }
+  ]
+}

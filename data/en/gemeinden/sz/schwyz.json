@@ -1,0 +1,37 @@
+{
+  "id": "schwyz",
+  "kanton": "sz",
+  "bfs": 1372,
+  "uebersetzt_aus": "de",
+  "original": "a7ea1de7f0b9",
+  "name": "Municipality of Schwyz",
+  "ort": "Schwyz",
+  "in_ort": "in the municipality of Schwyz",
+  "einleitung": "In the municipality of Schwyz, the rules of the canton of Schwyz apply. The municipality's page «Hundekontrolle» (dog registration office) does not name any places of its own with a leash (lead) requirement or a dog ban. Look out for the signs on site.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, additional dog CHF 200",
+      "text": "The dog tax in the municipality of Schwyz is CHF 100 per year. For each additional dog in the same household it is CHF 200. For working dogs it is CHF 40. Working dogs are draught and herding dogs in agriculture and hunting dogs whose owners bought a hunting licence in the previous year. The invoice comes every year during January from the Gemeindekasse (municipal treasury).",
+      "quellen": [
+        "sz_schwyz_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "first with the municipality, then AMICUS",
+      "text": "If you keep a dog for the first time, you first register with the municipality. It enters you in the AMICUS dog database. Only after that can a dog be registered in your name. The Finanzen (finance) department of the municipality of Schwyz, Herrengasse 17, is responsible. The vet inserts the microchip, at the latest three months after birth and in any case before the dog is passed on. For a dog from abroad, you have the identification checked by a vet within ten days of import.",
+      "quellen": [
+        "sz_schwyz_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Reporting changes",
+      "wert": "within 10 days",
+      "text": "You report changes of name or address to the municipality within ten days. You cannot enter them in AMICUS yourself. You enter a change of owner (sale, purchase, handing over or taking over for longer than three months) in AMICUS yourself within ten days. You can record the death of the dog in AMICUS; the municipality or the vet's practice can also enter the date.",
+      "quellen": [
+        "sz_schwyz_hundekontrolle"
+      ]
+    }
+  ]
+}

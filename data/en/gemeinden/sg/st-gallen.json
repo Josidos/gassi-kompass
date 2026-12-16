@@ -1,0 +1,44 @@
+{
+  "id": "st-gallen",
+  "kanton": "sg",
+  "bfs": 3203,
+  "uebersetzt_aus": "de",
+  "original": "90be54d7c386",
+  "name": "City of St Gallen",
+  "ort": "St Gallen",
+  "in_ort": "in the city of St Gallen",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 130 per dog and year",
+      "text": "The dog tax in the city of St Gallen is CHF 130 per dog in the calendar year.",
+      "quellen": [
+        "sg_stadt"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "School playgrounds, children's playgrounds, public transport",
+      "text": "Under the city's Polizeireglement (police regulations), your dog must be on a leash (lead) on school playgrounds, on children's playgrounds and on public transport.",
+      "quellen": [
+        "sg_stadt"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemeteries and swimming baths",
+      "text": "A dog ban applies in cemeteries and swimming baths. Excepted are dogs guiding a visually impaired person.",
+      "quellen": [
+        "sg_stadt"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Stadtpolizei",
+      "text": "You register your dog with the Stadtpolizei St Gallen (city police), Vadianstrasse 57. There is an online form of the city for registration, deregistration and changes.",
+      "quellen": [
+        "sg_stadt"
+      ]
+    }
+  ]
+}

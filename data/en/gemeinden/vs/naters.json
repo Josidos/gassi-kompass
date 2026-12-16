@@ -1,0 +1,45 @@
+{
+  "id": "naters",
+  "kanton": "vs",
+  "bfs": 6007,
+  "uebersetzt_aus": "de",
+  "original": "6392b47f2f5e",
+  "name": "Municipality of Naters",
+  "ort": "Naters",
+  "in_ort": "in Naters",
+  "einleitung": "The municipality of Naters collects the dog tax and requires the proof of liability insurance and of the course at the Gemeindekanzlei (municipal clerk's office). Dogs are banned on its playgrounds.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 125 per year",
+      "text": "The tax applies to dogs older than six months that live in Naters or stay there for longer than three months. The Gemeinderat (municipal council) has set it at CHF 125. It is charged for the whole year and not divided according to the period the dog is kept.",
+      "quellen": [
+        "vs_naters_hunde"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "municipal playgrounds",
+      "text": "On the municipality's playgrounds, it is prohibited to lead or let run dogs and other pets. The municipality names the playgrounds Sandstrasse, Bine, Rotten-Dammweg and Bammatta in Naters, the playgrounds at the school buildings in Mund and Birgisch, the leisure park Hexenkessel in Blatten and the forest adventure playground Tschuggen. Anyone who does not comply faces a criminal report under the Polizeireglement (police regulations).",
+      "quellen": [
+        "vs_naters_spielplaetze"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Gemeindekanzlei Naters",
+      "text": "You deposit the proof of liability insurance at the Gemeindekanzlei every year. If you keep a dog for the first time, you also hand in the course confirmation there. You report changes of address, changes of owner and the death of the dog without delay in the AMICUS database. You report a dog from abroad to customs, have a vet enter it in AMICUS and then report it to the municipality.",
+      "quellen": [
+        "vs_naters_hunde"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to three times the tax",
+      "text": "Anyone who does not pay the dog tax can also be fined up to three times the tax.",
+      "quellen": [
+        "vs_naters_hunde"
+      ]
+    }
+  ]
+}

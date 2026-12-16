@@ -1,0 +1,86 @@
+{
+  "id": "domat-ems",
+  "kanton": "gr",
+  "bfs": 3722,
+  "uebersetzt_aus": "de",
+  "original": "d3cc3ba1c7d4",
+  "name": "Domat/Ems",
+  "ort": "Domat/Ems",
+  "in_ort": "in Domat/Ems",
+  "hinweis_heute": "In Domat/Ems, dogs must be kept on a leash (lead) in the built-up area. From 15 March to 15 November your dog must not run free across meadows and pastures.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 90, each further dog CHF 210",
+      "text": "A tax is payable for every dog older than three months that you keep in the municipal area. It is CHF 90 per year for the first dog and CHF 210 for each further dog in the same household. The Gemeindevorstand (municipal executive) can adjust these rates to inflation. If you do not keep the dog in the municipality for the whole year, you owe the tax proportionally. Half the tax applies to herding dogs and to dogs in remote settlements inhabited all year.",
+      "quellen": [
+        "gr_domat_ems_steuergesetz",
+        "gr_domat_ems_melden"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days at the municipal administration",
+      "text": "You report the acquisition or death of a dog, a change of owner and your moving away to the municipal administration within 14 days. The reporting obligation begins as soon as the dog is four months old (Polizeigesetz (police act), Art. 26). In its notice of 1 May 2026 the municipality states the same deadline and speaks of changes of owner and moves. The Steuergesetz (tax act) names 30 days for the report to the municipality (Art. 12). Anyone who reports within 14 days meets both deadlines. You can register your dog at the municipality's online counter with the form «Hunde melden» (report dogs) or at the counter of the Einwohnerkontrolle (residents' registration office) (tel. 081 632 82 13).",
+      "quellen": [
+        "gr_domat_ems_polizeigesetz",
+        "gr_domat_ems_meldepflicht",
+        "gr_domat_ems_steuergesetz",
+        "gr_domat_ems_melden"
+      ]
+    },
+    {
+      "titel": "Exemption",
+      "wert": "police, rescue, assistance and livestock guardian dogs",
+      "text": "Police dogs, rescue dogs, guide dogs for the blind, hearing dogs for the deaf and other assistance dogs, and livestock guardian dogs are exempt from the dog tax.",
+      "quellen": [
+        "gr_domat_ems_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the built-up area",
+      "text": "Within the built-up area the leash requirement applies. You must not let your dog run anywhere without supervision (Polizeigesetz, Art. 29). The municipality can catch unsupervised dogs that roam around. If you do not collect your dog within two months against payment of the expenses, the municipality can decide what happens to the dog.",
+      "quellen": [
+        "gr_domat_ems_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Meadows and pastures",
+      "wert": "15 March to 15 November: do not let dogs run free",
+      "text": "From 15 March to 15 November the vegetation period applies. During this time animals must not run free across meadows and pastures, so your dog must not either. Entering meadows and pastures is then prohibited for unauthorised persons. The areas Plong Vaschnaus and Plong Leula are excepted, provided that they are not grazed by animals. For the rest of the year, pedestrians and animals may cross meadows and pastures only if no damage is caused. You must not enter fields all year. The municipality's Geschäftsleitung (management) can set and announce other dates (Landwirtschaftsgesetz (agriculture act), Art. 10). Breaches are punished with a fine of up to CHF 5000; in minor cases it may be left at a warning (Art. 21). The municipality recalls these rules in its notice of 18 March 2026.",
+      "quellen": [
+        "gr_domat_ems_landwirtschaft",
+        "gr_domat_ems_flur"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "public buildings, sports grounds and children's playgrounds, cemetery",
+      "text": "Dogs are not allowed in public buildings, sports grounds and children's playgrounds. Dogs for people with disabilities and service dogs are excepted. The building management and the operators of sports facilities can permit exceptions (Polizeigesetz, Art. 28). In the cemetery, taking dogs with you is prohibited (Friedhofverordnung (cemetery ordinance), Art. 1).",
+      "quellen": [
+        "gr_domat_ems_polizeigesetz",
+        "gr_domat_ems_friedhof"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "always remove, fixed penalty CHF 100",
+      "text": "You make sure that your dog does not soil pavements, roads, other public facilities, private land and agricultural land. You remove any mess (Polizeigesetz, Art. 28). For dog mess left lying, the municipality's Ordnungsbussenliste (fixed penalty list) names CHF 100. The Landwirtschaftsgesetz also states that soiling by dog mess is punishable under the Polizeigesetz (Art. 8).",
+      "quellen": [
+        "gr_domat_ems_polizeigesetz",
+        "gr_domat_ems_ordnungsbussen",
+        "gr_domat_ems_landwirtschaft"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalties CHF 50 and CHF 100, otherwise up to CHF 5000",
+      "text": "The Ordnungsbussenliste of the Gemeinderat (municipal council) names three amounts for dogs: CHF 100 for dog mess left lying, CHF 50 for disregarding the duty to supervise dogs running free and CHF 50 for disregarding the leash requirement in the settlement area. On the spot, the police authorities may impose a fixed penalty only if they have observed the breach themselves, the facts are clear and you acknowledge it. You can pay immediately or within 30 days. In general: breaches of the Polizeigesetz are punished with a fine of up to CHF 5000. In minor cases it may be left at a warning. Fines of up to CHF 300 are imposed by the police authorities, higher ones by the Gemeindevorstand (Polizeigesetz, Art. 36 to 39).",
+      "quellen": [
+        "gr_domat_ems_ordnungsbussen",
+        "gr_domat_ems_polizeigesetz"
+      ]
+    }
+  ]
+}

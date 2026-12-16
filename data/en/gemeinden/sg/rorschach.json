@@ -1,0 +1,46 @@
+{
+  "id": "rorschach",
+  "kanton": "sg",
+  "bfs": 3215,
+  "uebersetzt_aus": "de",
+  "original": "f1219961289d",
+  "name": "Rorschach",
+  "ort": "Rorschach",
+  "in_ort": "in Rorschach",
+  "einleitung": "Rorschach has repealed its Hundereglement (Dog Regulations) of 1994; the cantonal Hundegesetz (Dog Act) applies. The Stadtrat (city council) regulates the leash (lead) requirement and the dog ban by a Verfügung (order) (notice of 16 April 2025).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog",
+      "text": "Since 1 January 2026, the dog tax has been CHF 120 per dog, including the cantonal share of CHF 10. There is no longer a higher tax for each further dog in the same household. The tax is charged once a year, and there is no longer a dog tag (Hundemarke).",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde",
+        "sg_rorschach_hund"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Seepromenade",
+      "text": "Your dog must be on a leash on the Seepromenade. The Stadtrat maintains this leash requirement by a Verfügung.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "municipal school grounds",
+      "text": "Dogs are not allowed on any municipal school grounds. The ban is signposted and is based on the Verfügung of the Stadtrat.",
+      "quellen": [
+        "sg_rorschach_stadtrat_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Front-Office",
+      "text": "You register your dog with the pet passport at the Front-Office (Einwohneramt, residents' registration office) at Hauptstrasse 29. The Front-Office registers you as an owner in the AMICUS dog database. After that, you have the dog's data recorded in AMICUS by the vet.",
+      "quellen": [
+        "sg_rorschach_hund"
+      ]
+    }
+  ]
+}

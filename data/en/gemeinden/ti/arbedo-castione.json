@@ -1,0 +1,47 @@
+{
+  "id": "arbedo-castione",
+  "kanton": "ti",
+  "bfs": 5001,
+  "uebersetzt_aus": "it",
+  "original": "6d86c6ae0740",
+  "name": "Arbedo-Castione",
+  "ort": "Arbedo-Castione",
+  "in_ort": "in Arbedo-Castione",
+  "einleitung": "In Arbedo-Castione, the local dog rules are set out in the Ordinanza municipale concernente la detenzione di animali (municipal ordinance on keeping animals), in force since 17 March 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "The annual dog tax is CHF 100. Of this amount, CHF 40 goes to the canton and CHF 25 to the Fondo soccorso animali (animal rescue fund). The financial services of the municipality issue the tax as a rule by the end of February. In the year after you pass the final test of a voluntary course, the tax is refunded to you in full, once only. So you submit the official certificate to the Cancelleria comunale (municipal chancellery) in good time.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza",
+        "ti_arbedocastione_cancelleria"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on streets, squares, school grounds, sports grounds and parks",
+      "text": "It is forbidden to let dogs roam unattended on public streets, on squares, on school grounds, on open or fenced sports grounds, and in public parks and gardens. So dogs of any breed and temperament must be kept on a leash (lead) at all times. In outlying areas or open countryside (aree di sfogo, off-leash areas) you must supervise your dog at all times.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "according to the signs on site",
+      "text": "The Municipio (municipal executive) may ban dogs from certain zones at any time, even if they are kept on a leash. The ban is shown by signs.",
+      "quellen": [
+        "ti_arbedocastione_ordinanza"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Cancelleria comunale",
+      "text": "You register as a dog owner at the Cancelleria comunale, Via Centro Civico 7, 6517 Arbedo, telephone 091 820 11 40, comune@arbedocastione.ch. If your dog dies or you give it away, you report the change to the Cancelleria comunale. The municipal ordinance provides for a fine if the notifications in AMICUS (address, ownership, death) are not made within 10 days of the event.",
+      "quellen": [
+        "ti_arbedocastione_cancelleria",
+        "ti_arbedocastione_ordinanza"
+      ]
+    }
+  ]
+}

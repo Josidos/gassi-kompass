@@ -1,0 +1,63 @@
+{
+  "id": "binningen",
+  "kanton": "bl",
+  "bfs": 2765,
+  "uebersetzt_aus": "de",
+  "original": "a9c4e91f1ceb",
+  "name": "Binningen",
+  "ort": "Binningen",
+  "in_ort": "in Binningen",
+  "hinweis_heute": "In Binningen, dogs must be kept on a leash (lead) all year on busy roads, on heavily used paths and near grazing animals. Status of the regulations: 1997.",
+  "einleitung": "Binningen regulates dog keeping in the Reglement über die Hundehaltung (regulations on dog keeping) of 26 May 1997, in force since 23 July 1997. It names the places with a leash requirement, the rules for registration and fee, and the fines. The Gemeinderat (municipal council) sets the amount of the fee in the Gebührenordnung (fee schedule, version of 4 February 2025).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "busy roads, heavily used paths, near grazing animals",
+      "text": "You keep your dog on a leash on busy roads, on heavily used paths and near grazing animals. If you cannot keep it under control, the leash requirement applies everywhere. During the main breeding and nesting season from April to July, all dogs must be on a leash in the forest and at forest edges. The Gemeinderat can decide further restrictions and determines the areas where dogs must be kept on a leash (regulations, § 4).",
+      "quellen": [
+        "bl_binningen_hundereglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "farmland, private grounds and gardens",
+      "text": "Entering farmland, private grounds and gardens without authorisation is prohibited. The Gemeinderat also designates squares and places where dogs are not allowed. The regulations do not list these places (§ 5).",
+      "quellen": [
+        "bl_binningen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove and dispose of properly",
+      "text": "You remove your dog's mess on public and on other people's private land and dispose of it properly. Dog toilets are excepted (regulations, § 6).",
+      "quellen": [
+        "bl_binningen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days at the municipal administration",
+      "text": "You register your dog with the municipal administration within 14 days. This also applies to a dog for which you have already paid fees or taxes in another canton or municipality. If you no longer keep a dog, you inform the municipal administration (regulations, § 7 and 10).",
+      "quellen": [
+        "bl_binningen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 140 per dog and year",
+      "text": "The annual fee is CHF 140 for the first and each further dog. On farms the first farm dog is free of charge, each further one costs CHF 140. CHF 70 per dog applies to trained protection, tracking, search and rescue (Sanitätshunde) and disaster dogs (AKZ). You pay no fee for guide dogs for the blind, therapy dogs and breeding dogs; for commercial breeding a flat rate of CHF 400 applies. On top of this, each dog needs its tag for CHF 20 (Gebührenordnung, § 27). The fee applies to one calendar year. If the owner changes or the dog moves away or dies, nothing is refunded. If you have already paid elsewhere for a dog newly kept in Binningen, the municipality charges the fee only after the paid period has ended. There is also no fee for service dogs of the army, the police and the Border Guard Corps. In cases of hardship the Gemeinderat can waive the fee in whole or in part (regulations, § 10).",
+      "quellen": [
+        "bl_binningen_gebuehren",
+        "bl_binningen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 1000",
+      "text": "If you breach the regulations or cantonal provisions on dog keeping, a fine of up to CHF 1000 can be imposed, provided that cantonal law does not take precedence. Negligent breaches are also punishable. If you do not meet your obligations, the Gemeinderat can order measures. If the situation does not improve enough, it can ban you from keeping a dog (regulations, § 11 and 12).",
+      "quellen": [
+        "bl_binningen_hundereglement"
+      ]
+    }
+  ]
+}

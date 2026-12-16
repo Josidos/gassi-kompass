@@ -1,0 +1,69 @@
+{
+  "id": "le-grand-saconnex",
+  "kanton": "ge",
+  "bfs": 6623,
+  "uebersetzt_aus": "fr",
+  "original": "9ef74fe3b9b9",
+  "name": "Le Grand-Saconnex",
+  "ort": "Le Grand-Saconnex",
+  "in_ort": "in Le Grand-Saconnex",
+  "einleitung": "In Le Grand-Saconnex, the règlement du Conseil administratif concernant les parcs, promenades, jardins publics, terrains de sport, préaux et abords des écoles (regulations of the executive council on parks, promenades, public gardens, sports grounds, school yards and school surroundings) sets the rules for dogs in these places. Adopted on 6 June 2013, it was amended on 18 June 2015 and on 24 August 2017.",
+  "freilaufzonen": [
+    {
+      "name": "Chapeau-du-Curé",
+      "text": "Plot of 7100 m², access by chemin Chapeau-du-Curé, next to the école La Tour. Your dog may romp there freely."
+    },
+    {
+      "name": "Parc des Délices",
+      "text": "Plot of 340 m², access by the Ancienne-Route or by route de Colovrex. Your dog may romp there freely."
+    },
+    {
+      "name": "Parc Sarasin",
+      "text": "The parc Sarasin, accessible by chemin Edouard-Sarasin next to Palexpo, also has a dog park."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_grandsaconnex_chapeau",
+    "ge_grandsaconnex_delices",
+    "ge_grandsaconnex_sarasin"
+  ],
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "in the parks, except dog parks",
+      "text": "In the municipality's parks, promenades and public gardens, your dog is kept on a leash (lead). It may be let off the leash in the dog parks. There too, you pick up its droppings, on pain of a fine. Anyone who breaks the regulations is liable to police penalties. Version of the regulations: 2017.",
+      "quellen": [
+        "ge_grandsaconnex_parcs",
+        "ge_grandsaconnex_chapeau",
+        "ge_grandsaconnex_delices"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Burgondes, Préjins, Marais, Hutins orchard",
+      "text": "The regulations ban dogs from the parc des Burgondes, the nature zone of the Préjins, the nature zone of the Marais (enclosed area) and the verger des Hutins. The parc du Pommier is also banned to them, except on the paths, where they are allowed on a leash. Even on a leash, your dog has no access to the sports grounds of the Centre sportif du Blanché. In the municipality's parks and promenades, it must not go into the fountains, basins and ponds either. Version of the regulations: 2017.",
+      "quellen": [
+        "ge_grandsaconnex_parcs",
+        "ge_grandsaconnex_pommier",
+        "ge_grandsaconnex_prejins"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "100 additional centimes",
+      "text": "In addition to the cantonal tax, the municipality levies additional centimes (centimes additionnels): 100 centimes, that is 100% of the cantonal tax, each year from 2021 to 2025 according to the table of the cantonal tax administration. For a first dog, this came to CHF 50 more.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "dog tag at the reception, route de Colovrex 18",
+      "text": "For your dog tag (médaille), you go to the reception of the municipality's Accueil, culture et sports department, route de Colovrex 18.",
+      "quellen": [
+        "ge_grandsaconnex_accueil"
+      ]
+    }
+  ]
+}

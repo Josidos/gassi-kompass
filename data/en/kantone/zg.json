@@ -1,0 +1,120 @@
+{
+  "id": "zg",
+  "uebersetzt_aus": "de",
+  "original": "567c9e51b60b",
+  "kurz": "ZG",
+  "wald": {
+    "saison": true,
+    "von": "04-01",
+    "bis": "07-31",
+    "wo": "in the forest and at the forest edge",
+    "quellen": [
+      "zg_wald",
+      "zg_wald_mm"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in the forest and at the forest edge, 1 April to 31 July",
+      "in nature reserves (in some of them, dogs are not allowed at all)",
+      "everywhere the municipality or a sign requires it",
+      "recommended by the canton, but not a cantonal requirement: in public buildings, at railway stations and bus stops, in restaurants and shops, in residential zones, near playgrounds and sports grounds, on busy roads, at dusk and at night"
+    ],
+    "quellen": [
+      "zg_vet",
+      "zg_wald_mm"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The canton names places where you should not take your dog. The rules and signs of your municipality are binding.",
+    "punkte": [
+      "schools and school playgrounds",
+      "playgrounds and sports grounds",
+      "cemeteries",
+      "public swimming pools"
+    ],
+    "quellen": [
+      "zg_vet"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "municipal regulation",
+      "text": "According to the canton, the federal Tierschutzverordnung (Animal Welfare Ordinance) and the laws and regulations of the municipalities of Zug govern the keeping of dogs. The canton's page names no insurance requirement. Whether your municipality requires liability insurance is stated in its Hundereglement (dog regulation).",
+      "quellen": [
+        "zg_vet"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "municipal regulation",
+      "text": "According to the canton, the federal Tierschutzverordnung (Animal Welfare Ordinance) and the laws and regulations of the municipalities of Zug govern the keeping of dogs. The canton's page names no compulsory course. Whether your municipality requires a course is stated in its Hundereglement.",
+      "quellen": [
+        "zg_vet"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "note",
+      "wert": "Municipality and AMICUS",
+      "text": "Have yourself entered as an owner with your municipality of residence. It records your personal data in the AMICUS dog database. The vet registers the dog. You report giving the dog away, taking on a dog or the death of the dog yourself to AMICUS. Imported dogs must be registered within 10 days of entering the country.",
+      "quellen": [
+        "zg_registrierung"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "depending on the municipality",
+      "text": "The dog tax is set out in the regulation of your municipality. The data of the dog database may be used to collect the dog tax. One example: Steinhausen charges CHF 70 per dog and calendar year for dogs over three months (Reglement über das Halten von Hunden, regulation on keeping dogs, § 11. As of: information sheet of the municipality from April 2025).",
+      "quellen": [
+        "zg_vv_tsg",
+        "zg_steinhausen_steuer"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "municipal regulation",
+      "text": "According to the canton, the federal Tierschutzverordnung (Animal Welfare Ordinance) and the laws and regulations of the municipalities of Zug govern the keeping of dogs. The canton's pages name no breed list. If a dog seriously injures people or animals or shows excessive aggressive behaviour, vets, doctors, animal shelters, animal care services, dog trainers and customs must report this to the Veterinärdienst (cantonal veterinary office).",
+      "quellen": [
+        "zg_vet",
+        "zg_vorfaelle"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Within sight and recall",
+      "text": "Keep your dog under control at all times so that it endangers neither people nor animals. In the forest and at the forest edge, it stays within sight and can be recalled at any time, even outside the leash (lead) period. Local leash requirements and dog bans take precedence.",
+      "quellen": [
+        "zg_vet",
+        "zg_wald"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "1.4. to 31.7., in the forest and at the forest edge",
+    "haft": "municipal regulation",
+    "kurs": "municipal regulation",
+    "rassen": "no list named by the canton, municipal regulation",
+    "steuer": "depending on the municipality",
+    "anm": "municipality of residence and AMICUS"
+  },
+  "vermisst": {
+    "text": "In the canton of Zug, the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre) runs the cantonal reporting office for found animals on behalf of the Gesundheitsdirektion (health department). You report a dog you have found there. For a missing or stray dog too, the authorities' portal ch.ch refers to the STMZ.",
+    "quellen": [
+      "zg_leistungsvereinbarungen",
+      "ch_chch_fund"
+    ]
+  }
+}

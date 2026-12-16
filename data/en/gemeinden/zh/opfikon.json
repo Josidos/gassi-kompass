@@ -1,0 +1,37 @@
+{
+  "id": "opfikon",
+  "kanton": "zh",
+  "bfs": 66,
+  "uebersetzt_aus": "de",
+  "original": "a7a76e2e9105",
+  "name": "Opfikon",
+  "ort": "Opfikon",
+  "in_ort": "in Opfikon",
+  "einleitung": "In Opfikon, you register your dog with the Stadtverwaltung (city administration), Allgemeine Dienste (general services). The fees are in the Gebührentarif (fee schedule) of the Bevölkerungsdienste (population services).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 180 per year",
+      "text": "The tax is CHF 180 per dog and year, including the cantonal contribution. The invoice arrives at the end of February and is payable by the end of March. For dogs that turn three months old after 30 June or are acquired only then, you pay half the tax. If you lose the dog before 30 June, you receive half the tax back.",
+      "quellen": [
+        "zh_opfikon_hundeabgabe"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Stadtverwaltung, within 10 days",
+      "text": "You register or deregister your dog within 10 days with the Stadtverwaltung, Allgemeine Dienste, also with the online service. For registration you need the vaccination record or the dog passport. The regular registration costs a registration fee of CHF 20.",
+      "quellen": [
+        "zh_opfikon_hundeabgabe"
+      ]
+    },
+    {
+      "titel": "Fees",
+      "wert": "CHF 40 for late reporting",
+      "text": "A late registration or deregistration costs CHF 40. If the city has to change your data in the Amicus database, it charges the effort, at most CHF 150. The first order (Verfügung) costs a processing fee of CHF 50, the second CHF 100.",
+      "quellen": [
+        "zh_opfikon_hundeabgabe"
+      ]
+    }
+  ]
+}

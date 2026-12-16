@@ -1,0 +1,46 @@
+{
+  "id": "uster",
+  "kanton": "zh",
+  "bfs": 198,
+  "uebersetzt_aus": "de",
+  "original": "3eb2db9ea35e",
+  "name": "Uster",
+  "ort": "Uster",
+  "in_ort": "in Uster",
+  "einleitung": "The city charges the dog tax and shows on a plan where the leash (lead) requirement in the forest applies in Uster.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 200 per dog",
+      "text": "The dog tax is CHF 200 per dog. The cantonal contribution of CHF 30 is included.",
+      "quellen": [
+        "zh_uster_hundewesen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerdienste, within 10 days, CHF 10",
+      "text": "If your dog is older than 3 months, you register it within 10 days with the Einwohnerdienste (residents' registration office), online or at the counter. Registration costs CHF 10.",
+      "quellen": [
+        "zh_uster_hundewesen"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "duty to pick up in the whole city",
+      "text": "In the whole area of the city of Uster, you must pick up your dog's mess.",
+      "quellen": [
+        "zh_uster_hundewesen"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "plan of forest and forest edge",
+      "text": "The city shows on an overview plan which areas in Uster count as forest and forest edge. There the canton's leash requirement applies from 1 April to 31 July. Status of the plan: 1 April 2023. According to the city, there is no explicit leash requirement at the Greifensee, but large parts of the shore are protected.",
+      "quellen": [
+        "zh_uster_waldplan",
+        "zh_uster_hundewesen"
+      ]
+    }
+  ]
+}

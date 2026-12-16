@@ -1,0 +1,79 @@
+{
+  "id": "biel-bienne",
+  "kanton": "be",
+  "bfs": 371,
+  "uebersetzt_aus": "de",
+  "original": "bbe1125cdb24",
+  "name": "City of Biel/Bienne",
+  "ort": "Biel/Bienne",
+  "in_ort": "in the city of Biel/Bienne",
+  "hinweis_heute": "In the city of Biel/Bienne, a leash (lead) requirement applies in principle in public space: in the forest, your dog may only run free if you have passed a practical dog test and it has not been reported to the cantonal veterinary office for problematic behaviour.",
+  "einleitung": "Biel/Bienne has a general leash requirement in public space. It is in the Ortspolizeireglement (local police regulations). The exceptions are regulated by an ordinance of the Gemeinderat (municipal council) with three zones.",
+  "freilaufzonen": [
+    {
+      "name": "Forest (sector A)",
+      "marken": [
+        "whole forest area"
+      ],
+      "text": "The general leash requirement does not apply in the whole forest area within the municipal boundaries."
+    },
+    {
+      "name": "Strandboden (sector B)",
+      "text": "A marked area of plot 2967 on the Strandboden. The plan in the annex to the ordinance shows the boundaries."
+    },
+    {
+      "name": "Bözingenfeld (sector C)",
+      "text": "Several plots in the Bözingenfeld. The plan in the annex to the ordinance shows which."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "be_biel_opolv"
+  ],
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "in all public space",
+      "text": "In public space you keep your dog on a leash in principle. Three zones are excepted: the forest area within the city, an area on the Strandboden and plots in the Bözingenfeld. There too your dog must be on a leash if it has been reported to the cantonal veterinary office for problematic behaviour or if the person walking it has not passed a practical dog test. The French version of the ordinance calls this the «attestation de compétences pratiques», the practical certificate of competence. On sports grounds and school and children's playgrounds, you must not let animals run free. Status of the ordinance: 1 April 2018.",
+      "quellen": [
+        "be_biel_opolr",
+        "be_biel_opolv"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150 per dog and year",
+      "text": "The dog tax is CHF 150 per dog and year. You owe it if you live in Biel/Bienne on 1 August and keep a dog that is older than six months. The invoice arrives in August. Anyone entitled to supplementary benefits to AHV or IV (old-age and disability insurance) pays half. There is no tax for dogs with special training for particular tasks, such as assistance dogs and companion dogs of people with a disability, for dogs that are temporarily in an animal shelter for rehoming, and if tax has already been paid in the same year in another municipality or another canton.",
+      "quellen": [
+        "be_biel_steuer_vo",
+        "be_biel_steuer_regl",
+        "be_biel_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within four weeks at the city",
+      "text": "You register your dog with the city within four weeks, stating breed and age. You can do this online or at the counter of the Abteilung Bevölkerung (population department) at Neuengasse 28. You need your dog's microchip number for this. If you give your dog away, sell it or it dies, you report this immediately by e-mail to the Abteilung Bevölkerung, in the case of death with a confirmation from the vet. If the owner of a dog dies, you contact the Abteilung Bevölkerung within 10 days.",
+      "quellen": [
+        "be_biel_steuer_regl",
+        "be_biel_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil or damage anything",
+      "text": "Anyone who walks a dog makes sure that it does not soil or damage public infrastructure and private property.",
+      "quellen": [
+        "be_biel_opolr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5000",
+      "text": "Anyone who does not report a dog or evades the dog tax is punished with a fine of up to CHF 5000. In minor cases, the city can waive a penalty. Breaches of the leash requirement and of the other duties under the Ortspolizeireglement are also punished with a fine, even if they are committed negligently. The regulations do not state an amount for this: they refer to the maximum under cantonal law.",
+      "quellen": [
+        "be_biel_steuer_regl",
+        "be_biel_opolr"
+      ]
+    }
+  ]
+}

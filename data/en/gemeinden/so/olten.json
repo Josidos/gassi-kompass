@@ -1,0 +1,40 @@
+{
+  "id": "olten",
+  "kanton": "so",
+  "bfs": 2581,
+  "uebersetzt_aus": "de",
+  "original": "fe4a38c3fd6a",
+  "name": "City of Olten",
+  "ort": "Olten",
+  "in_ort": "in the city of Olten",
+  "hinweis_heute": "In Olten, your dog must be kept on a leash (lead) in the built-up area all year.",
+  "einleitung": "In Olten, the rules of the canton of Solothurn apply. The city also requires a leash throughout the built-up area.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 165 per dog and year",
+      "text": "The dog tax of the city of Olten is CHF 130 per dog and year. On top of this come CHF 35 for the canton of Solothurn, CHF 165 in total. The city invoices both in April. Payment is due within 30 days of the invoice. Each reminder costs CHF 50. If the tax remains unpaid despite a reminder, the city files a criminal report under the Hundegesetz (Dog Act).",
+      "quellen": [
+        "so_olten_steuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "throughout the built-up area",
+      "text": "In the built-up area of the city of Olten, dogs must be kept on a leash. This is stated in Article 19 of the Reglement über die gemeindepolizeilichen Aufgaben (regulations on municipal police tasks) of 29 September 2016. Offences are punished with a fine; the regulations do not state an amount. The canton's rules also apply: leash requirement in the forest from 1 April to 31 July.",
+      "quellen": [
+        "so_olten_polizei",
+        "so_hundev"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerkontrolle (residents' registration office) and AMICUS",
+      "text": "If you move to Olten, you register with the Einwohnerkontrolle and state that you keep a dog. You provide proof of liability insurance at the same time. Dog and owner must be registered in the AMICUS dog database. If you give away or take on a dog, you report it in AMICUS and to the Einwohnerkontrolle. You report export abroad and the death of the dog in AMICUS. The Steuerverwaltung/Stadtkasse (tax administration/city treasury) answers questions about the dog tax.",
+      "quellen": [
+        "so_olten_amicus",
+        "so_olten_steuer"
+      ]
+    }
+  ]
+}

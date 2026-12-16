@@ -1,0 +1,40 @@
+{
+  "id": "kreuzlingen",
+  "kanton": "tg",
+  "bfs": 4671,
+  "uebersetzt_aus": "de",
+  "original": "2bc62631d066",
+  "name": "City of Kreuzlingen",
+  "ort": "Kreuzlingen",
+  "in_ort": "in the city of Kreuzlingen",
+  "einleitung": "In Kreuzlingen, the rules of the canton of Thurgau apply. The city's documents do not name any places of their own with a leash (lead) requirement or a dog ban. Look out for the signs on site.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, each additional dog CHF 160",
+      "text": "The dog tax in Kreuzlingen is CHF 100 per year for one dog and CHF 160 for each additional dog in the same household. It must be paid by the end of April or within 30 days of receiving the invoice. There is no refund. Status of the brochure: June 2025.",
+      "quellen": [
+        "tg_kreuzlingen_broschuere"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohneramt (residents' registration office), Hauptstrasse 62",
+      "text": "You register your dog with the Einwohneramt, Hundewesen (dog matters), Hauptstrasse 62. The city's brochure states 10 days after acquiring the dog for this, and the website in one place 30 days. With 10 days you are on the safe side. You must also update the report in the AMICUS dog database.",
+      "quellen": [
+        "tg_kreuzlingen_broschuere",
+        "tg_kreuzlingen_hunde"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "dog mess bags free at the counter",
+      "text": "You can get dog mess bags free of charge at the counter of the Einwohneramt. Anyone who does not dispose of the dog mess correctly pays a fixed penalty of CHF 150 under the cantonal Hundeverordnung (Dog Ordinance).",
+      "quellen": [
+        "tg_kreuzlingen_hunde",
+        "tg_kreuzlingen_broschuere",
+        "tg_hundev"
+      ]
+    }
+  ]
+}

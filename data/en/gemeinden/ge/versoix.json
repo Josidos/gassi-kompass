@@ -1,0 +1,48 @@
+{
+  "id": "versoix",
+  "kanton": "ge",
+  "bfs": 6644,
+  "uebersetzt_aus": "fr",
+  "original": "de92f2a57494",
+  "name": "Versoix",
+  "ort": "Versoix",
+  "in_ort": "in Versoix",
+  "einleitung": "In Versoix, several places are closed to dogs even when kept on a leash (lead), notably the parks and beaches of La Bécassine and Port-Choiseul. The municipality lists four off-leash areas.",
+  "karten": [
+    {
+      "titel": "No dogs allowed",
+      "wert": "beaches of La Bécassine and Port-Choiseul, Joli-Port, parc du Raisin",
+      "text": "Even when kept on a leash, your dog is not allowed in the park of the Fleurimage crèche, the Anciens Bains, the parc du Raisin, Joli-Port, the park and beach of La Bécassine or the park and beach of Port-Choiseul.",
+      "quellen": [
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Off-leash areas",
+      "wert": "Bécassière, Braille, Bois de la Fernasse, Papeterie",
+      "text": "The municipality lists four off-leash areas for dogs: Bécassière, Braille, Bois de la Fernasse and Papeterie. It also publishes a map of the free areas and of the places closed to dogs.",
+      "quellen": [
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "dog tag from the town hall reception desk",
+      "text": "Your dog wears the numbered annual dog tag (médaille) on its collar. You collect it at the town hall reception desk, route de Suisse 18, from 1 January. It is valid until 31 March of the following year. You show an identity document, proof that the dog is registered in AMICUS, the liability insurance certificate for dog owners valid for the current year and the vaccination record with a valid rabies vaccination. If you have just acquired a dog, you also go to the town hall reception desk to register your data in AMICUS. There you receive a personal identity number, which you pass on to your vet.",
+      "quellen": [
+        "ge_versoix_medailles",
+        "ge_versoix_chiens"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "100 additional centimes",
+      "text": "The municipality's additional centimes (centimes additionnels) are added to the cantonal tax. According to the table of the cantonal tax administration, they were 100 centimes, that is 100% of the cantonal tax, every year from 2021 to 2025. For a first dog, that meant CHF 50 more. The tax is collected directly by the canton: the cantonal tax administration sends you the tax bill. This bill does not exempt you from collecting the dog tag.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_versoix_medailles"
+      ]
+    }
+  ]
+}

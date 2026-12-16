@@ -1,0 +1,57 @@
+{
+  "id": "buerglen",
+  "kanton": "ur",
+  "bfs": 1205,
+  "uebersetzt_aus": "de",
+  "original": "91e513f8bc55",
+  "name": "Bürglen",
+  "ort": "Bürglen",
+  "in_ort": "in Bürglen",
+  "hinweis_heute": "In Bürglen, your dog must be kept on a leash (lead) in certain areas of the Schächenwald. The Hundehalteverordnung names no season for this.",
+  "einleitung": "In Bürglen, the Verordnung über die Hundetaxen und das Halten der Hunde (Hundehalteverordnung, ordinance on dog taxes and keeping dogs) of 15 December 1994 applies, in force since 1 January 1995, last amended at the municipal assembly of 24 April 2025. It regulates registration, dog tax, leash and supervision, dog mess and fines.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 per year, in the mountain area CHF 30",
+      "text": "The dog tax is CHF 50 per year for dogs that are not kept in the mountain area, and CHF 30 for dogs in the mountain area. The mountain area includes all properties above the line Bannwald, Schrannen, Riedertalbach, Schächenbach, EWA-Brücke, unterster Spiss. The Gemeindekasse (municipal treasury) collects the tax. It falls due on 31 May each year. If you acquire the dog after 31 May, it falls due as soon as you report the dog to the Gemeindekanzlei (municipal clerk's office). If you acquire the dog after 30 June or it turns six months old only after that, you pay half. For a dog that you acquire after 1 November, you pay no tax in the same year. Service dogs of the police and other public services with a certificate from the superior office are exempt, as are trained guide dogs, military dogs and rescue dogs such as avalanche dogs, search and rescue dogs (Sanitätshunde) and disaster search dogs, if you prove the training and regular deployments or examinations. In cases of hardship, the Gemeinderat (municipal council) can waive the tax in full or in part on a reasoned application. For commercial dog breeding or dog keeping, the tax can be reduced or set as a flat rate.",
+      "quellen": [
+        "ur_buerglen_hhv"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the Gemeindekanzlei",
+      "text": "If you keep one or more dogs older than six months, you report this to the Gemeindekanzlei. You also report dogs coming in and going out. Every year in spring, the municipality points to this duty to report with a notice. Address of the Gemeindekanzlei: Schulhausplatz 6, 6463 Bürglen, telephone 041 874 10 40.",
+      "quellen": [
+        "ur_buerglen_hhv",
+        "ur_buerglen_kanzlei"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in certain areas of the Schächenwald",
+      "text": "In certain areas of the Schächenwald, you keep your dog on a leash. The plan in the annex to the Hundehalteverordnung shows which areas these are. The municipal assembly decided on this leash requirement on 24 April 2025. You always keep dogs in heat, biting dogs and sick dogs on a leash. In forests, at forest edges and outdoors at night, you do not leave your dog unsupervised.",
+      "quellen": [
+        "ur_buerglen_hhv",
+        "ur_buerglen_hhv_plan",
+        "ur_buerglen_gv_2025"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove it immediately",
+      "text": "If your dog does its business in an unsuitable place, you remove the dog mess immediately. This applies especially in places used heavily by pedestrians and in agricultural crops during the growing season. If there is a dog toilet within a reasonable distance, you use it. You supervise your dog so that it does not soil facilities such as roads, pavements, footpaths and hiking trails, gardens, the cemetery, parks and children's playgrounds.",
+      "quellen": [
+        "ur_buerglen_hhv"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 1000",
+      "text": "The Gemeinderat punishes with a fine of up to CHF 1000 anyone who breaches the duty to register, anyone who violates the regulations on protecting public order and on protection against nuisance, for example the leash requirement in the Schächenwald, and anyone who repeatedly fails to remove dog mess. In particularly minor cases, a warning instead of a fine is possible the first time.",
+      "quellen": [
+        "ur_buerglen_hhv"
+      ]
+    }
+  ]
+}

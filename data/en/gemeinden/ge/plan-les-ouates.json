@@ -1,0 +1,40 @@
+{
+  "id": "plan-les-ouates",
+  "kanton": "ge",
+  "bfs": 6633,
+  "uebersetzt_aus": "fr",
+  "original": "0623aea40a03",
+  "name": "Plan-les-Ouates",
+  "ort": "Plan-les-Ouates",
+  "in_ort": "in Plan-les-Ouates",
+  "einleitung": "In Plan-les-Ouates, you collect your dog tag (médaille) every year between 1 January and 31 March, from the municipal police. At the Nant-Malet, your dog must be kept on a leash (lead).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "50 additional centimes in 2024 and 2025",
+      "text": "In addition to the cantonal tax, the municipality levied 50 additional centimes (centimes additionnels) in 2024 and in 2025, that is 50% of the cantonal tax, according to the table of the cantonal tax administration. For a first dog, this came to CHF 25 more. From 2021 to 2023, the municipality levied 100 centimes, that is CHF 50 more for a first dog.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "at the Nant-Malet",
+      "text": "At the Nant-Malet, south of the Pré-du-Camp district, your dog must be kept on a leash. The municipality reminds you of this so that this biotope lasts. It is also forbidden to trample the protected zones. Version of the municipality's page: 2023.",
+      "quellen": [
+        "ge_planlesouates_nantmalet"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "dog tag from 1 January to 31 March, municipal police",
+      "text": "You collect your dog tag every year between 1 January and 31 March, at the reception of the municipal police, chemin des Vuattes 1. From 1 April, all dogs older than 6 months registered in Plan-les-Ouates must wear the dog tag of the current year. You present the dog's passport or vaccination record, with an up-to-date rabies vaccine, and the valid liability insurance certificate for dog owners. It is not necessary to bring the dog. If you are not available during opening hours, a third person can do it in your place, or you can make an appointment on 022 884 64 50. Version of the municipality's page on dog tags: 2024.",
+      "quellen": [
+        "ge_planlesouates_medailles",
+        "ge_planlesouates_medaille2025",
+        "ge_planlesouates_magazine67"
+      ]
+    }
+  ]
+}

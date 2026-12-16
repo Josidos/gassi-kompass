@@ -1,0 +1,64 @@
+{
+  "id": "andermatt",
+  "kanton": "ur",
+  "bfs": 1202,
+  "uebersetzt_aus": "de",
+  "original": "1592e5aefa7a",
+  "name": "Municipality of Andermatt",
+  "ort": "Andermatt",
+  "in_ort": "in Andermatt",
+  "hinweis_heute": "In Andermatt, a general leash (lead) requirement applies in the village, in the forest and at forest edges (status of the ordinance: 2007).",
+  "einleitung": "In Andermatt, the Verordnung über das Halten von Hunden (ordinance on keeping dogs) of 25 October 2007 applies, in force since 1 January 2008. It regulates registration, dog tax, leash, banned places, dog mess and fines.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 110 per year for the first dog",
+      "text": "The annual tax is CHF 110, and CHF 160 for each additional dog. If you do not keep the dog for the whole year, you pay the tax pro rata. Young dogs are liable to the tax from six months. The Gemeinderat (municipal council) can exempt from the tax guide dogs and dogs in the service of a public institution or a recognised rescue organisation with a passed aptitude test. The invoice comes by post. Status of the ordinance: 2007.",
+      "quellen": [
+        "ur_andermatt_hv",
+        "ur_andermatt_steuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "immediately with the municipal administration",
+      "text": "You report your dog immediately to the Gemeindeverwaltung (municipal administration) and have it registered. Young dogs must be reported from six months. You also report changes. The Einwohnerkontrolle (residents' registration office) is responsible. Status of the ordinance: 2007.",
+      "quellen": [
+        "ur_andermatt_hv",
+        "ur_andermatt_steuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the village, in the forest and at forest edges",
+      "text": "A general leash requirement applies in the village, in the forest and at forest edges. Your dog must also be kept on a leash on busy roads, on heavily used footpaths and squares, at festive events, at public events and in public buildings. You must not let it run free in meadows if this damages the grass. You always keep dogs in heat, biting dogs and sick dogs on a leash, and biting dogs also with a muzzle. Status of the ordinance: 2007.",
+      "quellen": [
+        "ur_andermatt_hv"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "schools, churches, ski runs, cross-country trails and more",
+      "text": "You must not take your dog into schools and school grounds, churches, cemeteries, hospitals, official premises and shops, food shops, onto ski runs, ski practice areas and cross-country trails or into similar facilities. Status of the ordinance: 2007.",
+      "quellen": [
+        "ur_andermatt_hv"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove it and put it in the waste bin",
+      "text": "You remove your dog's mess on public land and on other people's private land. You do not leave the bag lying on roads, squares, on private or agricultural land or in the forest, but throw it into a Robidog or another public waste bin. Status of the ordinance: 2007.",
+      "quellen": [
+        "ur_andermatt_hv"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 500",
+      "text": "Breaches of the Hundeverordnung (Dog Ordinance) are punished with fines of up to CHF 500. Cantonal and federal law remain unaffected. Status of the ordinance: 2007.",
+      "quellen": [
+        "ur_andermatt_hv"
+      ]
+    }
+  ]
+}

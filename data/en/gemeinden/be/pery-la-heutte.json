@@ -1,0 +1,47 @@
+{
+  "id": "pery-la-heutte",
+  "kanton": "be",
+  "bfs": 450,
+  "uebersetzt_aus": "fr",
+  "original": "6331b996ee60",
+  "name": "Péry-La Heutte",
+  "ort": "Péry-La Heutte",
+  "in_ort": "in Péry-La Heutte",
+  "einleitung": "The local rules are on the municipality's page on dogs, in the ordinance on fees and in the notice placing the fields off limits (mise à ban des champs).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 per dog",
+      "text": "The dog tax is CHF 50 per dog, according to the ordinance of the municipal council of 16 November 2015, in force since 1 January 2016. It is due for dogs older than 3 months whose owner is resident in the municipality on 1 August. No tax is due for assistance dogs and companion dogs of people with disabilities, for dogs temporarily placed in a shelter and for dogs already taxed in the same year in another municipality. Version of the ordinance: 2015.",
+      "quellen": [
+        "be_perylaheutte_ordonnance",
+        "be_perylaheutte_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipality",
+      "text": "You report the acquisition of a new dog to the municipality. If you are a new owner, you are registered by the municipality in the AMICUS database. You receive your access data by e-mail or by post.",
+      "quellen": [
+        "be_perylaheutte_chiens"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "fields from 1 April",
+      "text": "The fields, both cultivated land and pastures, are placed off limits (mise à ban) from 1 April each year. Access is forbidden on foot, on horseback, by bicycle and with other vehicles, and dogs and other pets are excluded. The municipality's page on dogs gives a closure period from 1 April to 31 October. In the event of an offence, the municipality announces fines.",
+      "quellen": [
+        "be_perylaheutte_champs",
+        "be_perylaheutte_chiens"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "about 50 bins",
+      "text": "About 50 bins, most of them with dog mess bags, are installed in the municipality. Fines can be imposed for non-compliance.",
+      "quellen": [
+        "be_perylaheutte_chiens"
+      ]
+    }
+  ]
+}

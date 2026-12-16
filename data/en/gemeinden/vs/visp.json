@@ -1,0 +1,39 @@
+{
+  "id": "visp",
+  "kanton": "vs",
+  "bfs": 6297,
+  "uebersetzt_aus": "de",
+  "original": "628b7338689d",
+  "name": "Municipality of Visp",
+  "ort": "Visp",
+  "in_ort": "in Visp",
+  "einleitung": "The municipality of Visp collects the dog tax and sends all dog owners the invoice with a Pflichtenheft (list of duties) at the start of the year. The Regionalpolizei Visp (regional police) takes registrations and deregistrations.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 195 per year",
+      "text": "The municipality sends all dog owners an invoice and a Pflichtenheft at the start of the year. The Pflichtenheft is binding for all dog owners. The tax is charged for a whole year at the place of residence and not divided according to the period the dog is kept. According to the notice for 2024, the invoice must be paid by 31 March, and anyone who proves a partial exemption pays CHF 175. The amount of CHF 195 is stated in the tax bases 2025.",
+      "quellen": [
+        "vs_visp_steuern",
+        "vs_visp_vaz_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Regionalpolizei Visp, St. Martiniplatz 1",
+      "text": "Anyone who takes on a dog during the year or moves to Visp with a dog must report to the Regionalpolizei Visp. Anyone who keeps a dog for the first time reports there beforehand. After that, the invoice with the Pflichtenheft arrives. If you move in, the invoice does not apply if you prove that you have already paid the dog tax in your former municipality of residence. You report moving away or the death of the dog to the Regionalpolizei promptly. You also report a new home address and a change of owner to it. The municipality must have your current documents: identity document and proof of insurance. According to the Pflichtenheft of the Regionalpolizei, this includes the course certificate if you keep a dog for the first time. You hand it in to the Regionalpolizei by the end of the year. If your insurance changes or expires, you send the Regionalpolizei a current confirmation. Status of the notice and the Pflichtenheft: 2024.",
+      "quellen": [
+        "vs_visp_vaz_hunde",
+        "vs_visp_pflichtenheft"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to three times the tax",
+      "text": "Anyone who does not pay the dog tax properly and does not deposit the documents with the municipality can be charged a back tax and a fine of up to three times the amount of the tax. Status of the notice: 2024.",
+      "quellen": [
+        "vs_visp_vaz_hunde"
+      ]
+    }
+  ]
+}

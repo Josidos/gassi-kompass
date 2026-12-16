@@ -1,0 +1,38 @@
+{
+  "id": "sursee",
+  "kanton": "lu",
+  "bfs": 1103,
+  "uebersetzt_aus": "de",
+  "original": "9e28257cffc8",
+  "name": "City of Sursee",
+  "ort": "Sursee",
+  "in_ort": "in the city of Sursee",
+  "einleitung": "For the leash (lead) requirement and bans on entry, the city of Sursee refers to the canton's Hundeverordnung (Dog Ordinance). Documented locally are the dog tax, registration and the request concerning school and sports meadows.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "The dog tax is CHF 120 per dog and calendar year. The Abteilung Öffentliche Sicherheit (public safety department) sends the invoice in the middle of the year.",
+      "quellen": [
+        "lu_sursee_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the city administration",
+      "text": "If you keep a dog for the first time, you report to the administration of your municipality of residence, in Sursee that is the Stadtverwaltung (city administration). It records you in the AMICUS database. The Sachbereich Sicherheit und Ordnung (security and order unit) with the dog registration office is responsible.",
+      "quellen": [
+        "lu_sursee_hundekontrolle",
+        "lu_sursee_sicherheit"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "School and sports meadows are not dog meadows",
+      "text": "The city asks that school and sports meadows not be used as dog meadows. It names the Schulhaus Neufeld, the lawn area between Neu and Alt St. Georg and the football pitches Allmend. Under the cantonal Hundeverordnung, school playgrounds and play and sports fields are banned for dogs.",
+      "quellen": [
+        "lu_sursee_hundekontrolle"
+      ]
+    }
+  ]
+}

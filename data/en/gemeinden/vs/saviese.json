@@ -1,0 +1,65 @@
+{
+  "id": "saviese",
+  "kanton": "vs",
+  "bfs": 6265,
+  "uebersetzt_aus": "fr",
+  "original": "4ec6855cef6e",
+  "name": "Savièse",
+  "ort": "Savièse",
+  "in_ort": "in Savièse",
+  "einleitung": "The règlement de police (police regulations) of Savièse, approved (homologué) by the Conseil d'Etat (cantonal government) on 16 April 2025, takes over the canton's rules on the leash (lead). The règlement relatif au domaine public (regulations on public land), approved on 18 September 2024, bans dogs from certain public places.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 130 per year",
+      "text": "The dog tax is CHF 130. It is annual and cannot be split according to how long the dog is kept. You collect the dog tag (marque) from the police municipale (municipal police) by 30 March of each year at the latest. If you take on a dog during the year, you pay the full tax within 15 days, or as soon as the dog has reached the age of 6 months.",
+      "quellen": [
+        "vs_saviese_taxe"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the police municipale, dog tag CHF 10",
+      "text": "If you have just acquired a dog, you must register it with the police municipale of Savièse. You bring the owner's liability insurance certificate and the certificate of microchip implantation. You collect the dog tag from the police municipale, against payment of CHF 10 in cash. A change of address or owner and the death of the dog are reported to AMICUS and to the police municipale. For a death, you provide proof. If your dog goes missing, inform the police municipale immediately (tel. 027 396 10 60, case postale 32, 1965 Savièse).",
+      "quellen": [
+        "vs_saviese_inscription",
+        "vs_saviese_changement",
+        "vs_saviese_police_municipale"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "as in the canton, unless the municipality decides otherwise",
+      "text": "The police regulations take over the places where the canton requires a leash, unless the municipal authority decides otherwise.",
+      "quellen": [
+        "vs_saviese_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "schoolyards and school grounds, sports grounds, flower beds",
+      "text": "In the municipality's public spaces, the règlement relatif au domaine public bans dogs and farm animals from flower beds and plantings in green spaces, from schoolyards and school grounds and from sports grounds for all. According to the police regulations, the authority can also ban dogs from other public places, when their presence is likely to harm order, safety, hygiene or health. Version of the regulations on public land: 2024.",
+      "quellen": [
+        "vs_saviese_domaine_public",
+        "vs_saviese_police"
+      ]
+    },
+    {
+      "titel": "Off-leash areas",
+      "wert": "dog park, from 8h00 to 21h00",
+      "text": "The municipality provides a dog park for its residents. Dogs can run around there in complete freedom, in an enclosure that must stay closed at all times. Your dog must be registered with the municipality, wear the municipal dog tag, have a microchip and be vaccinated. It is accompanied by a person aged at least 16 and stays under their constant control. Each accompanying person may take at most two dogs. Aggressive or dangerous dogs, dogs showing symptoms of illness and females in heat are not admitted. You pick up dog mess and repair any damage, for example holes in the lawn. Version of the regulations: 2019.",
+      "quellen": [
+        "vs_saviese_parc_canin"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 10 to CHF 10'000, public land: CHF 500 to CHF 100'000",
+      "text": "A breach of the police regulations committed by an adult, if it does not fall under federal or cantonal criminal law, is punished with a fine of at least CHF 10 and at most CHF 10'000. For a minor, the fine may not exceed CHF 1'000. Those who breach the regulations on public land, which set the places where dogs are banned, are liable to a fine of CHF 500 to CHF 100'000. Any stray dog is taken to the pound. If you do not comply with the police regulations, your dog can also be taken to the pound when grounds of public safety or animal protection justify it, in addition to the fine and the costs. Version of the regulations on public land: 2024.",
+      "quellen": [
+        "vs_saviese_police",
+        "vs_saviese_domaine_public"
+      ]
+    }
+  ]
+}

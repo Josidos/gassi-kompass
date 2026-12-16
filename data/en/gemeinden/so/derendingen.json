@@ -1,0 +1,46 @@
+{
+  "id": "derendingen",
+  "kanton": "so",
+  "bfs": 2517,
+  "uebersetzt_aus": "de",
+  "original": "5ae3dd308e00",
+  "name": "Derendingen",
+  "ort": "Derendingen",
+  "in_ort": "in Derendingen",
+  "einleitung": "Derendingen charges a municipal dog keeping fee and collects it in April with an invoice. Registration is handled by the Einwohnerdienste (residents' registration office). The municipality's leash (lead) requirement is in the Polizeiverordnung (police ordinance), which the Regierungsrat (cantonal government) approved in 1982. Polizeiverordnung as of 1982.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "The municipality's dog keeping fee is CHF 120 per dog. A fee of the canton is added. All dogs that are at least 3 months old on the reference date of 1 April are subject to the fee. The municipality sends the invoice in April of the current year, and a visit to the administration is not necessary. At the end of March, it gives notice with advertisements in the Anzeiger (local newspaper). If you do not pay despite 2 reminders, the municipality files a criminal report with the Friedensrichter (justice of the peace).",
+      "quellen": [
+        "so_derendingen_gebuehrentarif",
+        "so_derendingen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days at the Einwohnerdienste",
+      "text": "You register a newly acquired dog with the Einwohnerdienste within 14 days. Bring the pet passport or vaccination record, together with details about you and the dog: name, breed, sex, date of birth, features and microchip number. You also report the passing on or death of the dog. If you do not yet have a person ID for AMICUS but are registered with the municipality as a dog owner, you get it from the municipality.",
+      "quellen": [
+        "so_derendingen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "busy roads and squares",
+      "text": "On busy roads and squares, you keep your dog on a leash. You must not let it run unsupervised. You make sure that it does not soil roads, pavements, footpaths, grounds and agricultural land and does not disturb the neighbourhood with persistent barking (Polizeiverordnung, § 13).",
+      "quellen": [
+        "so_derendingen_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "Fine imposed by the Friedensrichter",
+      "text": "Breaches of the Polizeiverordnung, intentional or negligent, are punished with a fine within the sentencing competence of the Friedensrichter. In minor cases and for young people under 18, a warning can take the place of a criminal report (Polizeiverordnung, § 27).",
+      "quellen": [
+        "so_derendingen_polizeiverordnung"
+      ]
+    }
+  ]
+}

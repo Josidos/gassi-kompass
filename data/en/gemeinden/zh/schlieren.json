@@ -1,0 +1,46 @@
+{
+  "id": "schlieren",
+  "kanton": "zh",
+  "bfs": 247,
+  "uebersetzt_aus": "de",
+  "original": "29353a051109",
+  "name": "Schlieren",
+  "ort": "Schlieren",
+  "in_ort": "in Schlieren",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 170 per dog and year",
+      "text": "The city invoices the dog tax every year. It is CHF 170 per dog and year (Gebührentarif (fee schedule) of 17 June 2026, § 36). Reductions and exemptions follow cantonal law. The city's Gebührenverordnung (fee ordinance) sets a range of CHF 70 to CHF 200.",
+      "quellen": [
+        "zh_schlieren_tarif",
+        "zh_schlieren_hunde",
+        "zh_schlieren_gebv"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "first with the Einwohnerdienste",
+      "text": "Anyone who keeps a dog for the first time reports beforehand to the Einwohnerdienste (residents' registration office). They record your personal details in the AMICUS dog database. After that, the vet registers the dog. You report changes of name and address directly to the Einwohnerdienste.",
+      "quellen": [
+        "zh_schlieren_hunde"
+      ]
+    },
+    {
+      "titel": "Fees",
+      "wert": "CHF 20 per report, late CHF 40",
+      "text": "For processing the reports that cantonal dog law requires, the city charges fees: CHF 20 for a regular report, CHF 40 for a late report and CHF 50 for a request. If the city has to make the report to the registration office in your place, this costs CHF 150. An order (Verfügung) against owners who are in default also costs CHF 150. Writing fees are added (Gebührentarif, § 36).",
+      "quellen": [
+        "zh_schlieren_tarif"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "Bringing dogs into the cemetery is forbidden (Verordnung über das Friedhof- und Bestattungswesen (ordinance on cemeteries and burials) of 2016, § 29).",
+      "quellen": [
+        "zh_schlieren_friedhof"
+      ]
+    }
+  ]
+}

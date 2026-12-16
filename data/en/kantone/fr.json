@@ -1,0 +1,146 @@
+{
+  "id": "fr",
+  "uebersetzt_aus": "de",
+  "original": "fb68e2931163",
+  "kurz": "FR",
+  "wald": {
+    "saison": true,
+    "von": "04-01",
+    "bis": "07-15",
+    "wo": "in the forest",
+    "quellen": [
+      "fr_wald",
+      "fr_rdch"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in the forest, 1 April to 15 July",
+      "in biotopes such as floodplains and bogs. Do not let your dog romp in the water there.",
+      "in zones with a leash (lead) requirement that your municipality has set. A municipality must not impose the leash requirement for its entire territory.",
+      "with a dog of the pit bull type during a temporary stay, and also with a muzzle"
+    ],
+    "quellen": [
+      "fr_wald",
+      "fr_hhg"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The cantonal law itself names no places where dogs are banned. It leaves this to the municipalities.",
+    "punkte": [
+      "dog ban zones that your municipality has set in a regulation"
+    ],
+    "quellen": [
+      "fr_hhg"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "at least CHF 1 million",
+      "text": "You need liability insurance for personal injury and damage to property. The Staatsrat (cantonal government) sets the minimum cover: CHF 1 million per event.",
+      "quellen": [
+        "fr_hhg",
+        "fr_rdch"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Theory and practical test",
+      "text": "Since 1 January 2024. If you have never kept a dog, or have not kept one for more than 10 years, you attend a theory course of at least 5 hours before you start keeping a dog. With a new dog, you take a practical test within 18 months of acquiring it to assess how well the dog can be handled. The test applies only to dogs born after the rule came into force on 1 January 2024. The office keeps the list of recognised dog trainers on a page of its own. According to the office, it is updated regularly.",
+      "quellen": [
+        "fr_hhg",
+        "fr_neu",
+        "fr_ausbildner"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "10 days",
+      "ton": "note",
+      "wert": "Municipality and AMICUS",
+      "text": "As a new owner, you report to your municipality and receive an AMICUS ID. A newly acquired dog must be registered in the AMICUS database within 10 days.",
+      "quellen": [
+        "fr_neu"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 100 to the canton, plus an amount depending on the municipality",
+      "text": "The cantonal dog tax is CHF 100 per dog. In addition, there is CHF 5 for administrative costs and the contribution to the collective liability insurance. The Oberämter (district prefectures) collect it. Your municipality can also charge a dog tax of its own, at most CHF 200 per animal and year. It can also waive it.",
+      "quellen": [
+        "fr_steuer",
+        "fr_hhg"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Ban",
+      "ton": "must",
+      "wert": "Dogs of the pit bull type",
+      "text": "Dogs of the pit bull type and their crossbreeds are banned: keeping, breeding, giving away, trading and bringing them into the canton. The law allows a temporary stay of at most 90 days, on a leash and with a muzzle. Since 1 January 2024, there have been no breeds that require a permit.",
+      "quellen": [
+        "fr_hhg",
+        "fr_verboten"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Dog mess and recall",
+      "text": "Remove your dog's mess. In the forest, you call your dog back as soon as other people are nearby, and it must not disturb wildlife.",
+      "quellen": [
+        "fr_hhg",
+        "fr_wald"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "1.4. to 15.7., in the forest",
+    "haft": "compulsory, at least CHF 1 million",
+    "kurs": "theory for first-time owners, practical test with new dogs born after 1.1.2024",
+    "rassen": "pit bull type and crossbreeds banned",
+    "steuer": "CHF 100 to the canton, plus an amount depending on the municipality",
+    "anm": "within 10 days, municipality and AMICUS"
+  },
+  "umzug": {
+    "text": "The law bans bringing a dog of the pit bull type, or a crossbreed with one, into the canton. It allows a temporary stay of at most 90 days, on a leash and with a muzzle. If you move to the canton with such a dog, contact the Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW, office for food safety and veterinary affairs) beforehand. According to information from the office dated 26 November 2026, keeping the dog can be permitted in certain circumstances if you prove to the office that the dog is part of the household goods you are moving with. The law does not mention this possibility: only the office can tell you what applies in your case.",
+    "quellen": [
+      "fr_hhg",
+      "fr_verboten"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Fribourg, you report a found or lost animal to the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre). The Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW) refers to it. Anyone who finds an animal must report the find (Art. 720a Zivilgesetzbuch, Civil Code).",
+    "punkte": [
+      "Dog found: online with the form «Fundmeldung erfassen» on stmz.ch or by phone on 0848 357 358 (local rate).",
+      "Dog lost: first look in the list of found animals on stmz.ch, or call 026 305 80 60 to find out whether it has already been found.",
+      "If it has not been found: enter a missing report online on stmz.ch or call 0900 357 358 (CHF 1.95 per minute, round the clock, 7 days a week).",
+      "The reference animal shelter is the shelter of the Freiburger Tierschutzverein (Fribourg animal welfare society) in Font near Estavayer-le-Lac, telephone 026 663 33 75."
+    ],
+    "quellen": [
+      "fr_lsvw_fundtiere"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Fribourg, dog trainers who want to give the theory course or carry out the test to assess how well newly kept dogs can be handled must be approved by the Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW). Anyone who neither gives theory courses nor administers the practical test does not need approval.",
+    "punkte": [
+      "The application for approval includes a copy of your identity document, the training certificates as a dog trainer and a short summary of your cynological experience. After the decision, an invoice of up to CHF 450 follows.",
+      "The LSVW page has the list of approved dog trainers. It is updated regularly.",
+      "For the care, keeping and breeding of pets, the LSVW page has the «Bewilligungsgesuch für die Betreuung, Pflege, Zucht und Haltung von Heimtieren und Nutzhunden» (application for a permit for the care, keeping and breeding of pets and working dogs)."
+    ],
+    "quellen": [
+      "fr_ausbildner",
+      "fr_faq_hhg",
+      "fr_gesuch_ausbildner",
+      "fr_gewerbe"
+    ]
+  }
+}

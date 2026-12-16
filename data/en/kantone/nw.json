@@ -1,0 +1,165 @@
+{
+  "id": "nw",
+  "uebersetzt_aus": "de",
+  "original": "7384e6285e34",
+  "kurz": "NW",
+  "wald": {
+    "saison": false,
+    "text": "The cantonal Hundegesetz (Dog Act), Jagdverordnung (Hunting Ordinance) and Waldgesetz (Forest Act) contain no requirement to keep dogs on a leash (lead) in the forest on fixed dates. However, you must not let your dog run free unsupervised anywhere. In the canton's 14 wildlife quiet zones (Wildruhegebiete), a leash requirement applies in winter and spring, depending on the zone until 30 April, 15 May or 15 June. During this time you may enter the zones only on the paths marked in red on the plans of the ordinance. Information boards are posted on site. The fixed penalty for breaching the leash requirement there is CHF 150. Dogs that roam unsupervised in game refuges and pick up game tracks, or follow, chase or kill game, count as dogs chasing or hunting game and may be killed by the game wardens. If possible, you will be warned the first time.",
+    "quellen": [
+      "nw_hug",
+      "nw_jsv",
+      "nw_kwag",
+      "nw_wrg"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "on sports grounds and school grounds, fixed penalty CHF 100",
+      "in the wildlife quiet zones Lauelenegg-Nätschen, Arven-Scheligsee and Scheidegg from 15 December to 15 June",
+      "in the wildlife quiet zones Brennwald, Buochserhorn, Musenalp, Steinalperwald, Wingarten, Stanserhorn Südflanke, Schinberg, Brisen, Arvigrat-Dürrenboden and Schwendli from 15 December to 30 April",
+      "in the wildlife quiet zone Trübsee/Alpelen from 1 November to 15 May",
+      "in the federal no-hunting area (Jagdbanngebiet) Huetstock, under the federal rules for federal no-hunting areas (page of the Bundesamt für Umwelt, Federal Office for the Environment, as of 2024)",
+      "wherever the Regierungsrat (cantonal government) has ordered a leash or muzzle requirement",
+      "if the cantonal veterinarian orders it for your dog in an individual case"
+    ],
+    "quellen": [
+      "nw_hug",
+      "nw_wrg",
+      "nw_kobv",
+      "ch_bafu_jagdbann"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The Hundegesetz forbids taking dogs to these places or letting them run there. The fixed penalty is CHF 100. The Regierungsrat can order further dog-free zones.",
+    "punkte": [
+      "cemeteries",
+      "playgrounds",
+      "lidos"
+    ],
+    "quellen": [
+      "nw_hug",
+      "nw_kobv"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Dog Act",
+      "ton": "note",
+      "wert": "not named in the Hundegesetz",
+      "text": "The cantonal Hundegesetz and Hundeverordnung contain no provision on liability insurance. The page of the dog registration office also names no insurance requirement.",
+      "quellen": [
+        "nw_hug",
+        "nw_huv",
+        "nw_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Individual case",
+      "ton": "note",
+      "wert": "only if ordered",
+      "text": "The Hundegesetz and Hundeverordnung name no general course requirement. The cantonal veterinarian can order attendance at a training course: after a reported bite injury, in the case of a serious suspicion of a threat, in the case of conspicuous behaviour or if someone does not fulfil their duties as an owner. The canton supports courses on dog keeping and dog training with money from the dog tax.",
+      "quellen": [
+        "nw_hug",
+        "nw_huv",
+        "nw_gefaehrlich"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Amt für Justiz (Office of Justice), within 3 months of birth",
+      "text": "You register your dog with the cantonal Amt für Justiz at the latest three months after birth. You do this with the online form «An- und Abmeldeformular Hund» (registration and deregistration form for dogs). You need your personal details, the details of the dog, the microchip number and the date you took the dog on. The office enters you in the AMICUS dog database. A veterinarian inserts the microchip. You report changes of name or address to the office within 10 days. Fixed penalty for an unfulfilled duty to report or missing identification: CHF 100 each.",
+      "quellen": [
+        "nw_hundekontrolle",
+        "nw_huv",
+        "nw_kobv"
+      ],
+      "mehr": {
+        "titel": "Deregistration and change of owner",
+        "punkte": [
+          "You must also deregister your dog. In AMICUS, deregistration is linked to reporting the death or a change of owner.",
+          "Death of the dog: In the database, only a veterinarian in Switzerland or the AMICUS helpdesk can deregister it. If the Amt für Justiz is to carry out the deregistration, you submit a written confirmation from the veterinary practice or the crematorium.",
+          "Change of owner: You enter it in AMICUS yourself. The dog is deregistered from you only once the new owner has taken it over in AMICUS."
+        ]
+      }
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "Canton",
+      "ton": "note",
+      "wert": "CHF 120 per year",
+      "text": "The dog tax is CHF 120 per dog and calendar year across the whole canton. The Amt für Justiz assesses and collects it. If you do not keep the dog for the whole calendar year, it is charged pro rata by months. If you have already paid the tax for the current calendar year in another canton, Nidwalden charges none for that year. The payment period is 30 days. If you move away or your dog dies, the tax can be refunded pro rata on request.",
+      "quellen": [
+        "nw_hug",
+        "nw_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Individual case",
+      "ton": "note",
+      "wert": "no list named",
+      "text": "The Hundegesetz, the Hundeverordnung and the canton's page on dangerous dogs name no dog breeds. Bite injuries and threats by dogs are reported to the cantonal veterinarian, at the Veterinärdienst der Urkantone (veterinary service of the founding cantons). The cantonal veterinarian can order measures, for example a leash or muzzle requirement, a temperament test or, in serious cases, a ban on keeping dogs. Legally binding orders of another canton also apply in Nidwalden. Breeding that aims at aggressiveness is forbidden.",
+      "quellen": [
+        "nw_hug",
+        "nw_huv",
+        "nw_gefaehrlich"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "must",
+      "wert": "Pick up dog mess, supervise your dog",
+      "text": "You pick up your dog's mess on public land and on other people's private land and dispose of it. Letting your dog run free unsupervised is forbidden. You make sure that it does not enter private gardens and meadows with grass at an advanced stage of growth without consent. Fixed penalties: dog mess not removed CHF 100, dog not properly confined or supervised CHF 100, dog deliberately provoked CHF 300.",
+      "quellen": [
+        "nw_hug",
+        "nw_kobv"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "no fixed leash period, leash in 14 wildlife quiet zones in winter and spring",
+    "haft": "not named in the Hundegesetz",
+    "kurs": "only if ordered",
+    "rassen": "no list named",
+    "steuer": "CHF 120 per year, cantonal",
+    "anm": "Amt für Justiz (Office of Justice), within 3 months of birth"
+  },
+  "umzug": {
+    "text": "Legally binding orders of another canton, for example a leash or muzzle requirement, also apply in the canton of Nidwalden. If you have already paid the dog tax for the current calendar year in another canton, Nidwalden charges none for that year.",
+    "quellen": [
+      "nw_hug"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Nidwalden, the Kantonspolizei (cantonal police) is the reporting office for found animals. You report a dog you have found there, and that is where the report goes if someone finds your missing dog. The Amt für Justiz arranges the housing and care of stray dogs, at the owner's expense.",
+    "punkte": [
+      "Kantonspolizei Nidwalden, reporting office for found animals: telephone 041 618 44 66",
+      "Amt für Justiz, dog registration office: telephone +41 41 618 44 81"
+    ],
+    "quellen": [
+      "nw_hundekontrolle",
+      "nw_hug",
+      "nw_huv"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Nidwalden, commercial animal care services for more than 5 animals and animal shelters with more than 5 care places need a permit from the Veterinärdienst der Urkantone. It enforces animal protection law in Uri, Schwyz, Obwalden and Nidwalden.",
+    "punkte": [
+      "You submit the application to the Veterinärdienst in advance. The form is called «Bewilligungsgesuch für die Betreuung, Pflege, Zucht und Haltung von Heimtieren» (permit application for the care, nursing, breeding and keeping of pets). It comes with supplementary forms (personal details sheet, size of the business, animal keeping).",
+      "A permit is granted only if you have completed the necessary training. For this, the Veterinärdienst names subject-specific training independent of any occupation for 6 to 19 animals and, from 20 animals, training as an animal caretaker.",
+      "According to the Veterinärdienst, dog trainers are among those who must report incidents with dangerous dogs to it.",
+      "Breeding: The cantonal Hundegesetz requires a permit for the commercial breeding of dogs (Art. 10). The cantonal veterinarian grants it if the provisions on animal protection and animal diseases are observed, proper care and the socialisation of the puppies with people and the environment are ensured, and the puppies are prepared for their future home (§ 2 and § 3 Vollzugsverordnung, implementing ordinance)."
+    ],
+    "quellen": [
+      "ur_vdu_tierschutz",
+      "nw_hug",
+      "nw_huv"
+    ]
+  }
+}

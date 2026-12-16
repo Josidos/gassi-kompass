@@ -1,0 +1,135 @@
+{
+  "id": "ai",
+  "uebersetzt_aus": "de",
+  "original": "f30fe9d0df28",
+  "kurz": "AI",
+  "wald": {
+    "saison": false,
+    "text": "The cantonal Hundegesetz (Dog Act), Verordnung zum Hundegesetz (ordinance to the Dog Act) and Verordnung zum Jagdgesetz (ordinance to the Hunting Act) contain no requirement to keep dogs on a leash (lead) in the forest on fixed dates. On the alpine pastures, however, your dog must be kept on a leash for the whole alpine season. Dogs that pursue game without authorisation may be killed by the game warden or persons appointed by the warden.",
+    "quellen": [
+      "ai_hug",
+      "ai_huv",
+      "ai_jav",
+      "ai_alpv"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "during the alpine season on the alpine pastures to which the Alpgesetz (Alpine Pasture Act) applies. The dogs of the operators are exempt. The ordinance names no dates for the alpine season.",
+      "on school playgrounds and on play and sports grounds. You must not let your dog run free there.",
+      "in leash zones that your district has ordered",
+      "if your dog is vicious or bites. It must then be kept in a secure enclosure, kept on a leash or fitted with a muzzle.",
+      "if the district has ordered a leash requirement for your dog"
+    ],
+    "quellen": [
+      "ai_alpv",
+      "ai_hug",
+      "ai_huv"
+    ]
+  },
+  "verbot": {
+    "punkte": [
+      "rooms in which food is processed, prepared, stored or handed out. Guide dogs for the blind and the guest areas of catering businesses are excepted if the responsible person allows dogs.",
+      "private gardens and meadows with grass at an advanced stage of growth, if the entitled person has not consented",
+      "dog-free zones that your district has ordered"
+    ],
+    "quellen": [
+      "ai_hug"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for all dogs",
+      "text": "Anyone who keeps a dog must take out liability insurance for it. The Hundegesetz names no minimum sum. Liability for damage caused by a dog is governed by the Obligationenrecht (Code of Obligations).",
+      "quellen": [
+        "ai_hug"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "only in individual cases",
+      "text": "According to the canton, there has been no compulsory training for all dog owners since 1 January 2017. The Veterinäramt (cantonal veterinary office) can order attendance at dog courses in individual cases. The Hundegesetz names the dog owner course or training course as a measure that the district can order if you do not fulfil your duties or your dog's behaviour is conspicuous.",
+      "quellen": [
+        "ai_kurs",
+        "ai_hug"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "District and dog database",
+      "text": "If you keep a dog older than three months, you report it to your district. You also report to the district a change of owner, the death of the dog, a change of your name or address and the start of protection dog training. Every dog must be identified and registered, and you bear the costs. The district checks the entries in the dog database by spot checks.",
+      "quellen": [
+        "ai_huv",
+        "ai_hug"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 80, farm dog CHF 50",
+      "text": "The dog tax is the same across the whole canton. It is CHF 80 per year, CHF 50 for an agricultural farm dog. For the second and every further dog in the same household, it is CHF 160 per year. Dog breeders and animal shelters with a permit pay a flat CHF 600 per year. The tax year is the calendar year. Your district collects the tax. Exempt are, among others, dogs under three months, service dogs of the army, the police and the border guard corps, assistance dogs for disabled people and guide dogs for the blind with benefits from the Invalidenversicherung (disability insurance), replacement dogs for dogs that died in the tax year, dogs for which the tax has already been paid in another district in the current year, and Appenzeller Sennenhunde with a recognised pedigree certificate of the Schweizerische Kynologische Gesellschaft (Swiss Kennel Club).",
+      "quellen": [
+        "ai_huv",
+        "ai_hug"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "No list",
+      "ton": "none",
+      "wert": "no breed list",
+      "text": "The Hundegesetz and the Verordnung zum Hundegesetz name no banned breeds or breeds that require a permit. Measures are taken in individual cases: the district can order, among other things, a leash or muzzle requirement, a temperament test or a course, and in serious cases a ban on keeping dogs or the destruction of the dog. You bear the costs. Incidents in which a dog seriously injures people or animals or is excessively aggressive must be reported to the district.",
+      "quellen": [
+        "ai_hug",
+        "ai_huv"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Pick up dog mess, fine CHF 100",
+      "text": "You must properly remove your dog's mess on public land and on other people's private land. Anyone who does not pays a fixed penalty of CHF 100. A breach of the leash requirement or the entry ban costs CHF 50. You keep your dog so that it neither endangers nor bothers people and animals and does not damage other people's property. It is forbidden to set dogs on people or animals.",
+      "quellen": [
+        "ai_hug",
+        "ai_vob"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "no fixed leash period in dog and hunting law, leash on the alpine pastures during the alpine season",
+    "haft": "compulsory, no minimum sum in the law",
+    "kurs": "not compulsory, only in individual cases",
+    "rassen": "no breed list",
+    "steuer": "CHF 80, farm dog CHF 50, further dog CHF 160",
+    "anm": "District and dog database"
+  },
+  "umzug": {
+    "text": "Legally binding orders from bodies outside the canton, for example a leash or muzzle requirement, also apply in the canton of Appenzell Innerrhoden. If you move here with such a dog, you report the order to the district.",
+    "quellen": [
+      "ai_hug"
+    ]
+  },
+  "durchsicht": {
+    "wer": "by the Veterinäramt beider Appenzell (veterinary office of both Appenzell cantons)",
+    "datum": "2026-11-26"
+  },
+  "vermisst": {
+    "text": "If your dog is missing in the canton of Appenzell Innerrhoden, or a dog has strayed to you, you report it, according to the Veterinäramt beider Appenzell, to the cantonal reporting office for found animals. The reporting office is the Kantonspolizei (cantonal police).",
+    "punkte": [
+      "Kantonspolizei Appenzell Innerrhoden, Unteres Ziel 20, 9050 Appenzell, telephone 071 788 97 00.",
+      "You can also view reports of missing and found animals on the website of the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre)."
+    ],
+    "quellen": [
+      "ar_vet_findeltiere"
+    ]
+  }
+}

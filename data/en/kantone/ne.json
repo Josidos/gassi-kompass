@@ -1,0 +1,140 @@
+{
+  "id": "ne",
+  "uebersetzt_aus": "fr",
+  "original": "3475ed958a75",
+  "kurz": "NE",
+  "wald": {
+    "saison": true,
+    "von": "04-15",
+    "bis": "06-30",
+    "wo": "in the forest",
+    "quellen": [
+      "ne_lfs",
+      "ne_laisse"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in the forest, 15 April to 30 June",
+      "all year round in the marked nature protection zones, according to the signs on site and the rules specific to the site",
+      "at all times and everywhere, if you cannot control your dog by voice or gesture",
+      "if the cantonal veterinary office has ordered it for your dog after an incident"
+    ],
+    "quellen": [
+      "ne_lfs",
+      "ne_laisse",
+      "ne_lchiens"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The cantonal loi sur les chiens (Dog Act) does not name any places where dogs are banned. Local rules are a matter for the municipalities.",
+    "punkte": [
+      "it is forbidden to let a dog stray",
+      "it is forbidden to let a dog search for, pursue or hunt wild animals"
+    ],
+    "quellen": [
+      "ne_lchiens",
+      "ne_lfs"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Not in the law",
+      "ton": "none",
+      "wert": "no obligation in the dog law",
+      "text": "The cantonal dog law contains no provision on liability insurance.",
+      "quellen": [
+        "ne_lchiens"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for the first dog",
+      "text": "New dog owners must attend a compulsory course. According to the SCAV, it applies to anyone aged 18 or over who lives in the canton, has acquired a dog since 1 January 2021 and cannot prove that they have kept a dog before. The course consists of 2 hours of theory and 8 practical periods of 45 minutes with the dog. It must start at the latest 6 months after acquiring the dog and be completed within the following 6 months. The course is given by dog trainers approved by the Service de la consommation et des affaires vétérinaires (SCAV, consumer protection and veterinary affairs service), which publishes the list of them.",
+      "quellen": [
+        "ne_lchiens",
+        "ne_scav",
+        "ne_cours"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "note",
+      "wert": "Municipality and AMICUS",
+      "text": "As a new owner, you report your arrival to your municipality of residence and the change of owner in AMICUS. You then report changes of address and the death of the dog there. The costs of identification and registration are at your expense.",
+      "quellen": [
+        "ne_scav",
+        "ne_lchiens"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "at most CHF 120 per dog",
+      "text": "The tax is collected by your municipality. It cannot exceed CHF 120 per year and per dog, including the share of CHF 30 due to the canton. Exempt are, among others: dogs under three months old, assistance dogs or alert dogs, recognised disaster dogs and dogs used in animal-assisted therapy. No tax is due if the dog is acquired in the second half of the year. Unpaid tax: administrative fine of up to twice the tax evaded.",
+      "quellen": [
+        "ne_lchiens",
+        "ne_relchiens"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "No list",
+      "ton": "none",
+      "wert": "measures case by case",
+      "text": "The cantonal dog law contains no list of breeds. After an incident, the office may order measures for a specific dog: leash (lead), muzzle, behavioural assessment, seizure and, in serious cases, a ban on keeping dogs.",
+      "quellen": [
+        "ne_lchiens"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Control by voice or gesture",
+      "text": "You must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. Your dog must not foul public land, meadows and pastures. If it does, you clean the place. An offence against the dog law is punishable by a fine, an offence against the loi sur la faune sauvage (wildlife act) by a fine of up to CHF 40 000.",
+      "quellen": [
+        "ne_lchiens",
+        "ne_lfs"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "15.4. to 30.6., in the forest",
+    "haft": "no obligation in the dog law",
+    "kurs": "compulsory for the first dog (2 hours of theory, 8 practical periods)",
+    "rassen": "no list, measures case by case",
+    "steuer": "at most CHF 120, collected by the municipality",
+    "anm": "municipality of residence and AMICUS"
+  },
+  "vermisst": {
+    "text": "In the canton of Neuchâtel, the Service de la consommation et des affaires vétérinaires (SCAV) refers you to the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre) for lost or found dogs. You report a found dog there and register a missing-animal notice there, online or by telephone.",
+    "punkte": [
+      "Dog found: you fill in the report on the STMZ website or you call 041 632 48 90.",
+      "Dog lost: you regularly check the STMZ page of found animals and you register your missing-animal notice on the page of missing animals. Or you call 041 632 48 90.",
+      "A dog registered in the AMICUS database makes it possible to find its owner if it goes missing.",
+      "It is forbidden to let a dog stray. Any stray dog is seized and placed in a shelter. The costs of capture, transport and boarding are borne by the owner (art. 12 LChiens)."
+    ],
+    "quellen": [
+      "ne_animaux",
+      "ne_lchiens"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Neuchâtel, only dog trainers who hold a permit granted by the SCAV may give the compulsory course to new dog owners.",
+    "punkte": [
+      "Required training: holding a federal diploma as a dog trainer (DIC diploma, MEC certificate or equivalent training). The detailed requirements are set out in the specifications for trainers.",
+      "To obtain the permit, you fill in the permit application in full, enclose a complete file that meets the course programme and send everything to the SCAV.",
+      "The fee is set according to the time spent examining the file. It ranges from CHF 500 to at most CHF 1500 for the first permit, which lasts one year. After that, the permit is renewed free of charge every 5 years, provided that the content and quality of the courses meet the requirements.",
+      "The SCAV publishes a list of approved trainers."
+    ],
+    "quellen": [
+      "ne_animaux"
+    ]
+  }
+}

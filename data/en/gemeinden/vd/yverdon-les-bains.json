@@ -1,0 +1,56 @@
+{
+  "id": "yverdon-les-bains",
+  "kanton": "vd",
+  "bfs": 5938,
+  "uebersetzt_aus": "fr",
+  "original": "07ab6e101135",
+  "name": "Yverdon-les-Bains",
+  "ort": "Yverdon-les-Bains",
+  "in_ort": "in Yverdon-les-Bains",
+  "einleitung": "Yverdon-les-Bains levies its own dog tax, in addition to the cantonal tax. The rules on the leash (lead) and on places where dogs are banned are in the règlement général de police (general police regulations) of the municipality.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 170 per dog in 2026",
+      "text": "The amount includes the municipal tax of CHF 70, according to the préavis (proposal of the municipal executive to the municipal council) on the arrêté d'imposition (tax decree) 2026 that the Conseil communal (municipal council) accepted on 30 October 2025, and the cantonal tax of CHF 100, registration included. The tax is owed by the person who owns the dog on 1 January.",
+      "quellen": [
+        "vd_yverdon_impot",
+        "vd_impot",
+        "vd_yverdon_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 15 days, at the Contrôle des habitants (residents' registration office)",
+      "text": "A dog acquired or received during the year, or that stays in the municipality for more than three months, is registered within 15 days at the Contrôle des habitants, at the reception counter of the Hôtel de Ville (town hall), place Pestalozzi 2. You attach the registration form and a copy of the animal's passport. Registration in the AMICUS database is also compulsory. A dog that has died, or been sold or given away during the year, is reported with the death or transfer form.",
+      "quellen": [
+        "vd_yverdon_chiens",
+        "vd_yverdon_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "schoolyards, breakwaters and quays of the harbour",
+      "text": "In schoolyards and school grounds, animals must be kept on a leash. On the breakwaters and quays of the harbour, dogs are kept on a short leash. Elsewhere on public roads, your dog must be on a leash, except if it is trained well enough not to bother other users, and you must be able to control it at all times by voice or gesture. The Municipalité (municipal executive) can designate other places where dogs are banned, kept on a leash or left free.",
+      "quellen": [
+        "vd_yverdon_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, markets, beaches, public baths",
+      "text": "The règlement général de police bans animals from cemeteries, food shops, markets, beaches and public bathing establishments.",
+      "quellen": [
+        "vd_yverdon_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 to CHF 200",
+      "text": "Not picking up your dog's mess in public or green spaces costs a fixed penalty of CHF 200. Taking a dog into a cemetery or columbarium costs CHF 100. Not keeping a dog on a short leash on the breakwaters and quays of the harbour also costs CHF 100.",
+      "quellen": [
+        "vd_yverdon_police"
+      ]
+    }
+  ]
+}

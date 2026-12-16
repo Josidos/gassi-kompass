@@ -1,0 +1,56 @@
+{
+  "id": "onex",
+  "kanton": "ge",
+  "bfs": 6631,
+  "uebersetzt_aus": "fr",
+  "original": "3f8686d52fc9",
+  "name": "City of Onex",
+  "ort": "Onex",
+  "in_ort": "in the city of Onex",
+  "einleitung": "In Onex, your dog is kept on a leash (lead) on public roads and in parks. It may be let off the leash in the fenced areas of Morillon-Parc and of the place du 150e. The Vita course and the place du 150e are banned to it, even on a leash.",
+  "freilaufzonen": [
+    {
+      "name": "Morillon-Parc",
+      "text": "Fenced area of Morillon-Parc, on rue des Bossons."
+    },
+    {
+      "name": "Place du 150e",
+      "text": "Fenced area next to the place du 150e, between the allée boisée and rue des Evaux. The square itself is banned to dogs."
+    },
+    {
+      "name": "Les Evaux",
+      "text": "The Centre intercommunal de sports, loisirs et nature des Evaux has an area where dogs may be let off the leash."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_onex_promener"
+  ],
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "100 additional centimes, dog tag free of charge",
+      "text": "In addition to the cantonal tax, the municipality levies additional centimes (centimes additionnels): 100 centimes, that is 100% of the cantonal tax, each year from 2021 to 2025 according to the table of the cantonal tax administration. For a first dog, this came to CHF 50 more. The dog tag is free of charge in Onex. If you lose it, a fee of CHF 20 is charged for the new dog tag. For your questions on the tax, you go to the cantonal tax administration.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_onex_medaille"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Vita course, place du 150e",
+      "text": "Even on a leash, your dog has no access to the Vita course or to the place du 150e. All school yards are also banned to it.",
+      "quellen": [
+        "ge_onex_promener"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "dog tag from 1 January to 31 March",
+      "text": "You collect the dog tag (médaille) every year between 1 January and 31 March at the town hall, chemin Charles-Borgeaud 27, or at the Service de la sécurité (security service), Maison de la Sécurité, rue des Bossons 11. You present an identity document, the confirmation of the dog's registration in AMICUS, the liability insurance certificate valid for the whole calendar year (from 1 January to 31 December) and an up-to-date rabies vaccination. From 1 April, the municipal police can demand the dog tag of the current year during a check.",
+      "quellen": [
+        "ge_onex_medaille"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "fribourg",
+  "kanton": "fr",
+  "bfs": 2196,
+  "uebersetzt_aus": "fr",
+  "original": "e768043700cb",
+  "name": "City of Fribourg",
+  "ort": "Fribourg",
+  "in_ort": "in the city of Fribourg",
+  "hinweis_heute": "In the city of Fribourg, a leash (lead) is compulsory all year in many public places, notably in the town centre, in public gardens and on playgrounds.",
+  "einleitung": "The city's règlement général de police (general police regulations), in force since 1 January 2025, set the places where a leash is required. The city levies its own dog tax, in addition to the cantonal tax.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per animal per year",
+      "text": "Municipal tax, in addition to the cantonal tax. Exempt: guide dogs for the blind, police dogs, army dogs and avalanche dogs, and one dog per recipient of supplementary benefits to AHV/IV (old-age and disability insurance). Evasion of the tax: a fine of CHF 30 to CHF 100. Version of the regulations: 1993.",
+      "quellen": [
+        "fr_ville_impot"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in public places and at public events",
+      "text": "In particular in the town centre, in pedestrian zones and busy streets, on playgrounds and in their surroundings, in public gardens and ornamental gardens, on sports grounds, in school buildings and grounds, in municipal buildings and in cemeteries. Elsewhere, you keep your dog on a leash when passers-by approach. The regulations of the municipal cemetery also require a leash for pets.",
+      "quellen": [
+        "fr_ville_rgp",
+        "fr_ville_rgp_d",
+        "fr_ville_cimetiere"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 20 to CHF 1000",
+      "text": "Offences against the règlement général de police are punished by a fine of CHF 20 to CHF 1000. Dog mess must be removed at once by the person in charge of the animal. It is forbidden to let your animal stray in the municipal territory.",
+      "quellen": [
+        "fr_ville_rgp",
+        "fr_ville_rgp_d"
+      ]
+    }
+  ]
+}

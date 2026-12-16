@@ -1,0 +1,47 @@
+{
+  "id": "alpnach",
+  "kanton": "ow",
+  "bfs": 1401,
+  "uebersetzt_aus": "de",
+  "original": "0c9288151862",
+  "name": "Municipality of Alpnach",
+  "ort": "Alpnach",
+  "in_ort": "in Alpnach",
+  "einleitung": "In Alpnach, the Reglement über das Halten von Hunden und die Hundesteuer (Regulations on Keeping Dogs and the Dog Tax) of 16 April 1984 applies. The Finanzverwaltung (finance administration) of the municipality is responsible for the dog tax and registration.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 for the first dog",
+      "text": "The dog tax is CHF 50 for the first dog and CHF 70 for each further one. On an agricultural holding, the first dog is free, and for the second you pay CHF 50. If you get the dog after 30 June or it only turns six months old then, you pay half. After 1 November, you pay nothing in the same year. For dogs with a service certificate in active duty, you pay nothing.",
+      "quellen": [
+        "ow_alpnach_steuer",
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in-heat, biting and sick dogs always",
+      "text": "You always keep in-heat, biting and sick dogs on a leash (lead), and biting dogs also with a muzzle. In the Schlierengrat wildlife quiet zone (Wildruhezone), a leash requirement applies from 1 December to 15 July, and in the nature conservation zones all year.",
+      "quellen": [
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "among others cemeteries, swimming baths, playgrounds",
+      "text": "Among other places, you must not take your dog into or let it run in cemeteries, swimming baths and children's playgrounds. There are exceptions for dog sport events.",
+      "quellen": [
+        "ow_alpnach_blettli"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days at the municipality",
+      "text": "You register a new dog with the municipality within 10 days of acquiring it or moving to the municipality. The Finanzverwaltung is responsible. Your dog needs a microchip and is registered in the AMICUS database and with the municipal administration. You report changes such as change of owner, change of address or the death of the dog to AMICUS and the municipality.",
+      "quellen": [
+        "ow_alpnach_blettli",
+        "ow_alpnach_steuer"
+      ]
+    }
+  ]
+}

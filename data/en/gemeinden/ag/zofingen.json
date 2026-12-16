@@ -1,0 +1,54 @@
+{
+  "id": "zofingen",
+  "kanton": "ag",
+  "bfs": 4289,
+  "uebersetzt_aus": "de",
+  "original": "10792831f7f9",
+  "name": "Zofingen",
+  "ort": "Zofingen",
+  "in_ort": "in Zofingen",
+  "einleitung": "Zofingen regulates dog keeping in the joint Polizeireglement (police regulations) of the contracting municipalities of the Regionalpolizei Zofingen (regional police) (status: 1 January 2020). The Einwohnerdienste (residents' registration office) are responsible for registration.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "streets, paths, squares, grounds",
+      "text": "Your dog must be on a leash (lead) on busy streets, on cycle paths, footpaths and squares, in the cemetery and in public playgrounds, sports grounds, school grounds and parks. You must not let your dog run unsupervised. In the forest, hunting law applies under the Polizeireglement (§ 18 para. 4).",
+      "quellen": [
+        "ag_zofingen_polr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "municipal cemeteries",
+      "text": "You must not take dogs into the municipal cemeteries (Friedhofreglement (cemetery regulations), § 14 para. 3). The joint Polizeireglement lists the cemetery among the places where your dog must be on a leash. Status of the Friedhofreglement: 2018.",
+      "quellen": [
+        "ag_zofingen_friedhof",
+        "ag_zofingen_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up",
+      "text": "Except in specially designated places, your dog must not soil public land or other people's private land. You pick up the dog mess and dispose of it appropriately (§ 18 para. 3).",
+      "quellen": [
+        "ag_zofingen_polr"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days at the Einwohnerdienste",
+      "text": "If you newly keep a dog, you have yourself registered as a dog owner with the Einwohnerdienste Zofingen within 10 days of getting your first dog. For registering the dog, you turn to your vet as before. You report a change of name, change of owner, change of place of residence, change of address and the death of the dog to the Einwohnerdienste and on amicus.ch within 10 days. You find the forms «Hund – Anmeldung» (dog – registration) and «Hund – Meldung Weitergabe oder Todesfall» (dog – report of transfer or death) in the city's online counter. You reach the Einwohnerdienste at the Stadtbüro (city office) in the Stadthaus (town hall), Kirchplatz 26.",
+      "quellen": [
+        "ag_zofingen_hund"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 100",
+      "text": "If you do not keep your dog on a leash on busy streets, in the cemetery or on playgrounds, sports grounds and school grounds, the catalogue of fixed penalties states CHF 100. A breach of the rules on keeping animals also costs CHF 100 (§ 18 paras 1 and 2). The amounts apply to a first breach. If you agree, the Regionalpolizei can impose a fine from the catalogue on the spot. The Gemeinderat or Stadtrat (municipal or city council) punishes breaches of the Polizeireglement with a fine, and in minor cases it can stop at a written warning. Status of the catalogue of fines: 1 January 2020.",
+      "quellen": [
+        "ag_zofingen_polr"
+      ]
+    }
+  ]
+}

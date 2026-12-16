@@ -1,0 +1,39 @@
+{
+  "id": "einsiedeln",
+  "kanton": "sz",
+  "bfs": 1301,
+  "uebersetzt_aus": "de",
+  "original": "faeb935c6582",
+  "name": "District of Einsiedeln",
+  "ort": "Einsiedeln",
+  "in_ort": "in the district of Einsiedeln",
+  "einleitung": "In the district of Einsiedeln, the rules of the canton of Schwyz apply. In its brochure, the district does not name any places of its own with a leash (lead) requirement or a dog ban. Look out for the signs on site. The brochure is undated; it states the tax rates from 1 January 2012.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, additional dog CHF 200",
+      "text": "The dog tax in the district of Einsiedeln is CHF 100 per year. For each additional dog in the same household it is CHF 200, for a working dog CHF 40. This is stated in the district's registration form. A dog is liable to the tax from four months. According to the district's brochure, the invoice arrives every year in February. If the liability begins during the year, you pay pro rata. Status of the brochure: tax rates from 1 January 2012.",
+      "quellen": [
+        "sz_einsiedeln_formular",
+        "sz_einsiedeln_broschuere"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Bezirkskasse (district treasury) or online form",
+      "text": "You register a new dog with the Bezirkskasse Einsiedeln, Paracelsuspark 3. You can also do this with the district's online form. It asks for the chip number, the breed, the reason for registration (moving in or new ownership) and the liability insurance with its policy number. According to the brochure, changes of name or address must be updated in AMICUS within ten days.",
+      "quellen": [
+        "sz_einsiedeln_formular",
+        "sz_einsiedeln_broschuere"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "free bags at the waste bins",
+      "text": "According to the district's brochure, free bags for dog mess are available at the waste bins. You must pick up and dispose of the dog mess in the villages, on public roads and paths, in parks and on paths through farmland. The brochure is undated (tax rates from 1 January 2012).",
+      "quellen": [
+        "sz_einsiedeln_broschuere"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "lenzburg",
+  "kanton": "ag",
+  "bfs": 4201,
+  "uebersetzt_aus": "de",
+  "original": "412890f656d5",
+  "name": "Lenzburg",
+  "ort": "Lenzburg",
+  "in_ort": "in Lenzburg",
+  "einleitung": "Lenzburg regulates dog keeping in the Polizeireglement (police regulations), which has applied since 1 April 2026 in all 25 municipalities in the area covered by the Regionalpolizei Lenzburg (regional police). The Einwohnerdienste (residents' registration office) of the city are responsible for registering your dog.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "streets, squares, playgrounds, grounds",
+      "text": "On busy streets and squares, on public playgrounds, in parks, in sports and school grounds and in similar places you keep your dog on a leash (lead). You must not let it run unsupervised (Polizeireglement, § 17 para. 3).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Allotments",
+      "wert": "on a leash, pick up dog mess",
+      "text": "On the grounds of the city's Pflanzgärten (allotment gardens) you keep your dog on a leash, and you must not let it run unsupervised there. You make sure that it does not soil the allotment gardens, and you pick up the dog mess and dispose of it (Pflanzgartenreglement (allotment garden regulations), § 16). Status of the regulations: 24 May 2017.",
+      "quellen": [
+        "ag_lenzburg_pflanzgarten"
+      ]
+    },
+    {
+      "titel": "Cemetery",
+      "wert": "no dogs in the Rosengarten cemetery",
+      "text": "You must not take a dog into the Rosengarten cemetery (Bestattungs- und Friedhofreglement (burial and cemetery regulations), § 11 para. 2). Status of the regulations: 2004.",
+      "quellen": [
+        "ag_lenzburg_friedhof"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "keep public and other people's land clean",
+      "text": "You make sure that your dog does not soil public land or other people's private land, except in specially designated places (Polizeireglement, § 17 para. 4).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days at the Einwohnerdienste",
+      "text": "From the third month of life, you register your dog within 10 days with the Einwohnerdienste and in the AMICUS dog database. The department Stadtkanzlei & Einwohnerdienste, Rathausgasse 16, 5600 Lenzburg, is responsible. You send a copy of the pet passport, dog passport or vaccination certificate with the current microchip number by e-mail or post, or bring it in. If it is your first dog, you first have yourself registered with the Einwohnerdienste, also online through the canton's Smart Service Portal. After that you receive a personal AMICUS ID, with which the veterinary practice links your dog to you. You must also report a change of name, owner or place of residence, a new address and the death of the dog. For a dog with increased potential for danger, you give the Einwohnerdienste a copy of the permit to keep it (Halteberechtigung).",
+      "quellen": [
+        "ag_lenzburg_hundesteuer",
+        "ag_lenzburg_ersthund"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "The dog tax is CHF 120 per dog and year, as in the whole canton. You receive an invoice if you are registered as the owner in the AMICUS dog database on the reference date. If you buy your dog after the reference date, you pay no tax until the next reference date. It is not refunded, not even if your dog dies shortly after the reference date.",
+      "quellen": [
+        "ag_lenzburg_hundesteuer",
+        "ag_huv"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 100",
+      "text": "If you let your dog run unsupervised or ignore the leash requirement in the places named in the Polizeireglement, the police can impose a fixed penalty of CHF 100 on the spot (Annex I, G35). Other breaches of the Polizeireglement are punished by the Gemeinderat (municipal council) if no other penal provisions apply. In minor cases, it can stop at a written warning (§ 23).",
+      "quellen": [
+        "ag_lenzburg_polizeireglement"
+      ]
+    }
+  ]
+}

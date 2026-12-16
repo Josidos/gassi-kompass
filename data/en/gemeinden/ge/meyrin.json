@@ -1,0 +1,45 @@
+{
+  "id": "meyrin",
+  "kanton": "ge",
+  "bfs": 6630,
+  "uebersetzt_aus": "fr",
+  "original": "7d2e1900b965",
+  "name": "City of Meyrin",
+  "ort": "Meyrin",
+  "in_ort": "in the city of Meyrin",
+  "einleitung": "In the parks, promenades and public gardens of Meyrin, your dog may use the paths and walkways provided that it is kept on a leash (lead). It may be let off the leash only in the fenced off-leash areas.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "in the parks, except fenced off-leash areas",
+      "text": "The city's regulations on public spaces apply in particular to parks, promenades, public gardens, picnic areas, public transport stops and the lac des Vernes site. Your dog may use the paths and walkways there if it is kept on a leash. Under your control, it may be let off the leash in the fenced off-leash areas. You pick up its droppings. Version of the regulations: 2017.",
+      "quellen": [
+        "ge_meyrin_rep"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, parc Riantbosson, promenade de la Planta",
+      "text": "Even on a leash, dogs are banned on playgrounds, in school yards, on sports grounds, in the Jardin botanique alpin and the equipped picnic areas, and in paddling pools, water play areas, fountains, basins and ponds. They are also banned in specifically signed places, such as the parc Riantbosson and the promenade de la Planta.",
+      "quellen": [
+        "ge_meyrin_rep"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "dog tag at the Guichet Multiservice",
+      "text": "You collect the dog tag (médaille) all year at the Guichet Multiservice, rue des Boudines 2. You present the confirmation of registration in AMICUS, the liability insurance certificate for dog owners for the current year and the vaccination record with a valid rabies vaccination. Your dog wears a plate on its collar with the owner's name, address and telephone number. A lost dog tag costs CHF 20 to replace.",
+      "quellen": [
+        "ge_meyrin_medailles"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "from CHF 200 to CHF 60'000",
+      "text": "If you break the regulations on public spaces, you are liable to an administrative fine of CHF 200 to CHF 60'000.",
+      "quellen": [
+        "ge_meyrin_rep"
+      ]
+    }
+  ]
+}

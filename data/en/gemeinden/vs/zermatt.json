@@ -1,0 +1,59 @@
+{
+  "id": "zermatt",
+  "kanton": "vs",
+  "bfs": 6300,
+  "uebersetzt_aus": "de",
+  "original": "91be474fcf30",
+  "name": "Zermatt",
+  "ort": "Zermatt",
+  "in_ort": "in Zermatt",
+  "einleitung": "In the village of Zermatt, a leash (lead) requirement applies to dogs. The municipality's plan «Leinenpflicht Zermatt Dorf» (leash requirement Zermatt village) shows where exactly, as well as ban zones and an off-leash area. Dog tax and registration are handled by the Einwohnerdienste (residents' registration office).",
+  "freilaufzonen": [
+    {
+      "name": "Between the Vispa and Schluhmattstrasse",
+      "marken": [
+        "in the village"
+      ],
+      "text": "The municipality's plan shows an off-leash area between the Vispa and Schluhmattstrasse."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "vs_zermatt_leinenplan"
+  ],
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 175 per year",
+      "text": "The dog tax is CHF 175 per year. The municipality invoices it every year. If you move to Zermatt with a dog, you bring to the registration the receipt for the dog tax that you have already paid for the current year.",
+      "quellen": [
+        "vs_zermatt_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the village centre and on public paths",
+      "text": "A leash requirement applies in the village centre and on public paths. The zone with a leash requirement is shown by the plan «Leinenpflicht Zermatt Dorf»: on the plan, it extends from Spiss to Tuftra.",
+      "quellen": [
+        "vs_zermatt_hundehaltung",
+        "vs_zermatt_leinenplan"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, school grounds, parks, cemetery",
+      "text": "The municipality's plan shows these ban zones: the children's playgrounds Obere Matten, school grounds, parks and the cemetery, the children's playground and the park «Winkelmatten» and the Chrome sports ground. Dog mess belongs in the household waste, not in the compost. You do not leave the bags lying in nature or in the forest.",
+      "quellen": [
+        "vs_zermatt_leinenplan",
+        "vs_zermatt_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerdienste",
+      "text": "Anyone who lives in Zermatt and keeps a dog registers it at the Einwohnerdienste, Kirchplatz 3, 3920 Zermatt. You must bring the dog passport and valid Swiss proof of liability insurance, and when changing municipality or canton also the receipt for the dog tax of the current year.",
+      "quellen": [
+        "vs_zermatt_hundehaltung"
+      ]
+    }
+  ]
+}

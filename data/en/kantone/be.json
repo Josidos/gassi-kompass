@@ -1,0 +1,149 @@
+{
+  "id": "be",
+  "uebersetzt_aus": "de",
+  "original": "0ef73facffea",
+  "kurz": "BE",
+  "wald": {
+    "saison": false,
+    "text": "In the canton of Bern there is no general leash (lead) requirement in the forest. In September 2023, the Grosser Rat (Grand Council) rejected a leash requirement during the breeding and nesting season by 70 votes to 63. Your dog may run free in the forest, in fields and away from houses only if you can keep it under effective control at all times. Letting it run unsupervised is banned, and the fixed penalty is CHF 100. A leash is required on pastures with livestock, in nature reserves, in cantonal wildlife protection areas with a leash requirement and in places that your municipality designates. Game wardens may shoot dogs that are found hunting or that repeatedly roam away from houses without a person accompanying them despite a warning or a report.",
+    "quellen": [
+      "be_wald",
+      "be_wtschv",
+      "be_kobv",
+      "be_avet"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "at all times and everywhere, if you cannot keep your dog under effective control in any other way",
+      "on school grounds",
+      "on public playgrounds and sports grounds",
+      "on public transport, at railway stations and at stops",
+      "when entering pastures where livestock are kept",
+      "in nature reserves",
+      "in cantonal wildlife protection areas for which the Verordnung über den Wildtierschutz (Wildlife Protection Ordinance) provides for a leash requirement",
+      "in places that your municipality designates",
+      "if it is ordered for your dog in an individual case"
+    ],
+    "quellen": [
+      "be_hug",
+      "be_avet",
+      "be_wtschv"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The canton itself does not list any places. Municipalities can designate places where dogs are not allowed.",
+    "punkte": [
+      "places that your municipality designates"
+    ],
+    "quellen": [
+      "be_hug"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "at least CHF 3 million",
+      "text": "Anyone who keeps a dog needs liability insurance that covers the risks of keeping a dog. The minimum sum insured is three million francs. On request, you show the policy to the authorities of the canton and the municipality. The municipality can check whether you are insured.",
+      "quellen": [
+        "be_hug",
+        "be_thv"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "no obligation",
+      "text": "The Hundegesetz (Dog Act) does not require a course. The canton recommends that dog owners attend a course. In an individual case, the Amt für Veterinärwesen (cantonal veterinary office) can order attendance at training courses, for example if a dog has injured people or animals.",
+      "quellen": [
+        "be_hug",
+        "be_thv",
+        "be_hund_halten"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "note",
+      "wert": "through the municipality",
+      "text": "Register with your municipality of residence as a dog owner. The municipality registers you in the AMICUS database, after which you receive your login. You have your dog identified and registered by the vet, even if it comes from abroad. You again report changes to your personal data or address to your municipality of residence.",
+      "quellen": [
+        "be_avet",
+        "be_ktsv"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "depending on the municipality",
+      "text": "Municipalities can charge a dog tax. They decide for themselves whether to do so and how much. If your municipality of residence charges a tax, you are liable to pay it as soon as your dog is older than six months. There is no tax for assistance and guide dogs of people with a disability, for dogs that are temporarily in an animal shelter for rehoming, and if the tax has already been paid in the same year in another municipality or in another canton. Assistance and guide dogs are guide dogs for the blind and for the deaf and the assistance dogs trained by the organisation «Le Copain». Municipalities can exempt other dogs in full or in part. Anyone who evades the tax risks a fine of up to CHF 5000.",
+      "quellen": [
+        "be_hug",
+        "be_thv"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "No list",
+      "ton": "none",
+      "wert": "no restrictions",
+      "text": "The Bernese Hundegesetz has no breed list and no breed-specific rules. There are restrictions only in individual cases: if a dog has injured people or animals or shows excessive aggressive behaviour, the Amt für Veterinärwesen orders measures, ranging from a behaviour assessment through a leash and muzzle requirement to a ban on keeping dogs. The owner bears the costs.",
+      "quellen": [
+        "be_avet",
+        "be_hug",
+        "be_thv"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "at most 3 dogs",
+      "text": "At most 3 dogs older than 4 months per person. Only people who are trained for it or have a permit from the Amt für Veterinärwesen may walk more. In public spaces, you never leave your dog unsupervised and you keep it under effective control at all times. Dogs that bite wear a muzzle. You pick up the dog mess. Fixed penalties of CHF 100 each apply for ignoring the leash requirement, for a dog that is unsupervised or not under effective control, for more than 3 dogs without authorisation and for dog mess left behind.",
+      "quellen": [
+        "be_hug",
+        "be_thv",
+        "be_kobv"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "no general requirement, effective control at all times in the forest",
+    "haft": "compulsory, at least CHF 3 million",
+    "kurs": "no obligation",
+    "rassen": "no restrictions",
+    "steuer": "depending on the municipality",
+    "anm": "through the municipality"
+  },
+  "vermisst": {
+    "text": "In the canton of Bern, you report a found or missing animal to the cantonal reporting office for found animals. The Kantonspolizei (cantonal police) refers to the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre), stmz.ch, for this. Animal shelters, animal welfare organisations and vets that the Amt für Veterinärwesen has authorised to do so can look up the owner of a found dog using its microchip number.",
+    "quellen": [
+      "be_kapo_fund",
+      "be_ktsv"
+    ]
+  },
+  "gewerbe": {
+    "text": "Anyone in the canton of Bern who takes in or walks more than 5 dogs per day from third parties needs a permit for commercial pet keeping. Anyone who walks more than three dogs at the same time may do so only with a recognised qualification or a permit from the Amt für Veterinärwesen.",
+    "punkte": [
+      "Care: you fill in the application for commercial pet keeping, attach proof of your training and send the documents to the Amt für Veterinärwesen. As training, the office names for example animal caretaker or the fachspezifische berufsunabhängige Ausbildung (FBA, subject-specific training independent of a profession).",
+      "Walking: no more than three dogs older than four months may be walked at the same time per person.",
+      "You may walk more than three dogs if you are qualified as a trainer for dog owners under Art. 203 TSchV (Animal Welfare Ordinance), hold a university degree in veterinary medicine, zoology, biology or ethology with further training as a dog behaviour specialist, can show a recognised hunting exam with dogs including an obedience test, or have a permit from the Amt für Veterinärwesen.",
+      "The permit is granted to anyone who has demonstrably kept dogs for at least three years, does not have to meet and has not had to meet any measures because of dogs with behavioural problems, and provides proof: a training as dog sitter or dog walker from the Schweizerische Kynologische Gesellschaft (Swiss Cynological Society) or a comparable one, a confirmation from a trainer that the dogs can be walked under control as a pack, or three dog sport competitions in one year with a ranking in which the dogs took part together.",
+      "Training and permits for walking dogs in a pack are entered in the central dog database. You send the application for authorisation and the additional documents to the Amt für Veterinärwesen."
+    ],
+    "quellen": [
+      "be_dogsitting",
+      "be_rudel",
+      "be_hug",
+      "be_thv"
+    ]
+  },
+  "durchsicht": {
+    "wer": "by the Amt für Veterinärwesen (veterinary office) of the canton of Bern",
+    "datum": "2026-11-26"
+  }
+}

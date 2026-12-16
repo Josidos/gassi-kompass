@@ -1,0 +1,45 @@
+{
+  "id": "sierre",
+  "kanton": "vs",
+  "bfs": 6248,
+  "uebersetzt_aus": "fr",
+  "original": "2068f036e501",
+  "name": "City of Sierre",
+  "ort": "Sierre",
+  "in_ort": "in Sierre",
+  "einleitung": "The Ville de Sierre sets the dog tax at CHF 150. You present your certificates to the municipal authority. To report a bite, you go through the Police municipale (municipal police).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "in built-up areas and in places with signs",
+      "text": "Your dog must be kept on a leash (lead) in built-up areas and in the other places signposted as subject to this requirement. Everywhere else, it must stay under control.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150 per dog",
+      "text": "The tax is CHF 150 for every dog older than 6 months whose owner or keeper is domiciled in Valais or stays there for more than three months a year. It is paid by invoice. If you acquire a dog, ask for a receipt: if the previous owner has not paid the tax, you must do so within the fifteen days following taking possession of the animal. Without payment within the deadline, you risk a back-tax notice and a fine of up to three times the amount of the tax.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "certificates to present to the municipality",
+      "text": "You present to the municipal authority a liability insurance certificate and a veterinarian's certificate confirming that your dog has a microchip from the age of 3 months. New owners also provide a certificate of attendance at practical and theoretical courses. Changes of address or owner and the death of the dog are reported to the AMICUS database.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    },
+    {
+      "titel": "Bites",
+      "wert": "form at the Police municipale",
+      "text": "The city points out that it is important to report all cases of bites to the cantonal veterinary office, in order to prevent accidents. To fill in the form provided, you contact the Police municipale.",
+      "quellen": [
+        "vs_sierre_impot"
+      ]
+    }
+  ]
+}

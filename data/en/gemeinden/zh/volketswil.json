@@ -1,0 +1,45 @@
+{
+  "id": "volketswil",
+  "kanton": "zh",
+  "bfs": 199,
+  "uebersetzt_aus": "de",
+  "original": "83857f708113",
+  "name": "Volketswil",
+  "ort": "Volketswil",
+  "in_ort": "in Volketswil",
+  "einleitung": "The municipality's Polizeiverordnung (police ordinance) has no leash (lead) requirement of its own and no dog bans. The canton's rules apply.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 180 per dog and year",
+      "text": "The dog tax is CHF 180 per dog and year. The contribution to the canton of CHF 30 is included.",
+      "quellen": [
+        "zh_volketswil_hundeabgabe"
+      ]
+    },
+    {
+      "titel": "Half tax",
+      "wert": "if it starts after 30 June",
+      "text": "If dog keeping begins after 30 June or the dog turns three months old only after that, half the tax is due.",
+      "quellen": [
+        "zh_volketswil_hundeabgabe"
+      ]
+    },
+    {
+      "titel": "Animal keeping",
+      "wert": "Do not bother or endanger anyone",
+      "text": "According to the Polizeiverordnung, animals must be kept and supervised so that they neither bother nor endanger people or other animals (Art. 5). If a dangerous animal escapes, you report it to the police immediately.",
+      "quellen": [
+        "zh_volketswil_polv"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fine, amount set by the Gemeinderat",
+      "text": "Anyone who breaks the Polizeiverordnung is punished with a fine (Art. 25). The Gemeinderat (municipal council) sets the amounts of the fixed penalties, and the ordinance itself names none.",
+      "quellen": [
+        "zh_volketswil_polv"
+      ]
+    }
+  ]
+}

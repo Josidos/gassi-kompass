@@ -1,0 +1,65 @@
+{
+  "id": "cornaux",
+  "kanton": "ne",
+  "bfs": 6451,
+  "uebersetzt_aus": "fr",
+  "original": "da8fedeae3d8",
+  "name": "Cornaux",
+  "ort": "Cornaux",
+  "in_ort": "in Cornaux",
+  "einleitung": "The local rules on dogs are in chapter 8 of the règlement de police (police regulation), adopted by the Conseil général (general council) on 27 September 2010 (version of 15 March 2021). The amount of the tax is set by the implementing decree on taxes and fees (arrêté d'exécution sur les taxes et émoluments), in force since 1 July 2024.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog per year",
+      "text": "The dog tax is CHF 120. This amount includes the share of the tax due to the canton as well as the registration fee and the dog tag (marque au collier). If you acquire a dog during the year, you pay the full tax if the acquisition takes place before 1 July and half the tax if it takes place after 30 June. Nothing is due if the previous owner has already paid the tax for the year or if the dog comes from another municipality in the canton of Neuchâtel where the tax has already been paid. If your dog dies in the first half of the year, the tax is halved. No refund is made for a dog given away after 31 January or that has died after 30 June.",
+      "quellen": [
+        "ne_cornaux_ateal",
+        "ne_cornaux_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "every year from 1 to 31 January, at the municipal office",
+      "text": "If you live in Cornaux and keep one or more dogs, you declare them every year, from 1 to 31 January, at the municipal office, and pay the tax. If you do not pay the tax in time, you are formally summoned to do so within eight days.",
+      "quellen": [
+        "ne_cornaux_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in forest from 15 April to 30 June, if not under control, aggressive dogs",
+      "text": "From 15 April to 30 June, dogs must be kept on a leash (lead) in the forest. All year, you must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. It is forbidden to let your dog stray, pursue or hunt wild animals. Aggressive dogs must be kept on a leash and wear a muzzle. When in heat, bitches must be shut in or kept on a leash.",
+      "quellen": [
+        "ne_cornaux_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "It is forbidden to bring animals into the cemetery grounds or to let them enter. The police regulation and the cemetery regulation of 15 March 2021 both say so.",
+      "quellen": [
+        "ne_cornaux_police",
+        "ne_cornaux_cimetiere"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "not on public land",
+      "text": "You make sure that your dog does not foul public land. Otherwise, you take all useful measures to clean the spot. The amount of the fine is set by a decree of the Conseil communal (municipal council). If your dog's barking disturbs the neighbours, you are asked to take the necessary measures to stop it.",
+      "quellen": [
+        "ne_cornaux_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 10 000",
+      "text": "An infringement of the police regulation is punishable by a fine of up to CHF 10 000. The stricter provisions of cantonal and federal law still apply. If your dog is put in the pound, the release fee is CHF 20, plus keep and transport costs.",
+      "quellen": [
+        "ne_cornaux_police",
+        "ne_cornaux_ateal",
+        "ne_cornaux_rteal"
+      ]
+    }
+  ]
+}

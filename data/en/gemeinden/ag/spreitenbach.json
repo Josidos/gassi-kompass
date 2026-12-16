@@ -1,0 +1,53 @@
+{
+  "id": "spreitenbach",
+  "kanton": "ag",
+  "bfs": 4040,
+  "uebersetzt_aus": "de",
+  "original": "9c9beca8aeda",
+  "name": "Spreitenbach",
+  "ort": "Spreitenbach",
+  "in_ort": "in Spreitenbach",
+  "einleitung": "Spreitenbach regulates dog keeping in the Polizeireglement (police regulations) of the Regionalpolizei Wettingen-Limmattal (regional police). It names the places with a leash (lead) requirement and the fixed penalties. The Einwohnerdienste (residents' registration office) are responsible for registration.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "schools, sports grounds, play areas, restaurants, cemetery",
+      "text": "Your dog must be on a leash in school and sports grounds including kindergartens, on public play areas and green spaces, in establishments serving food and drink and on cemetery grounds. This applies in all municipalities of the Regionalpolizei Wettingen-Limmattal. You must not let your dog run unsupervised. You pick up the dog mess and dispose of it appropriately.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Food shops",
+      "text": "You must not take your dog into food shops. Guide dogs for the blind are excepted. Anyone who does so anyway pays a fixed penalty of CHF 100.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days at the Einwohnerdienste",
+      "text": "You register your dog within 10 days with the Einwohnerdienste and in the AMICUS dog database, and likewise a change of owner, moving away or the death of the dog. You must bring the Hundeausweis (dog ID), the chip number and, if you have one, your person ID from AMICUS. If you do not have one, the Einwohnerdienste create it.",
+      "quellen": [
+        "ag_spreitenbach_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog, invoice in May",
+      "text": "The dog tax is CHF 120 per year for every dog over three months old, and is levied in May. If you get your dog between 1 May and 31 October, you pay CHF 120, and between 1 November and 30 April CHF 60. Working dogs are exempt from the tax.",
+      "quellen": [
+        "ag_spreitenbach_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100",
+      "text": "The list of fines in the Polizeireglement states CHF 100 each for: breaching the leash and control requirement, not picking up dog mess, letting a dog run unsupervised, breaching the duty to report to the municipality and not paying the dog tax. Endangering others through improper keeping of animals costs CHF 200.",
+      "quellen": [
+        "ag_spreitenbach_polizeireglement"
+      ]
+    }
+  ]
+}

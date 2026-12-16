@@ -1,0 +1,37 @@
+{
+  "id": "illnau-effretikon",
+  "kanton": "zh",
+  "bfs": 296,
+  "uebersetzt_aus": "de",
+  "original": "ea1afc47602d",
+  "name": "Illnau-Effretikon",
+  "ort": "Illnau-Effretikon",
+  "in_ort": "in Illnau-Effretikon",
+  "einleitung": "The dog tax has applied since 1 January 2026 (decision of the Stadtrat (city council) of 6 November 2025). The other fees come from the city's Gebührenreglement (fee regulations) as of 1 January 2019.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 170 per dog and year",
+      "text": "The dog tax has been CHF 170 per dog and calendar year since 1 January 2026, and the contribution to the canton is included. If the tax becomes due only after 30 June, it is CHF 85. If you provide proof of a voluntary course, the tax is reduced by CHF 50, at most one course per calendar year.",
+      "quellen": [
+        "zh_illnaueffretikon_beschluss"
+      ]
+    },
+    {
+      "titel": "Reporting fee",
+      "wert": "free, late CHF 20 (as of 2019)",
+      "text": "A regular report is free. For a late report or a request, the city charges CHF 20. Status of the Gebührenreglement: 1 January 2019.",
+      "quellen": [
+        "zh_ilef_gebrgl"
+      ]
+    },
+    {
+      "titel": "Dog that has run away",
+      "wert": "return service CHF 20 (as of 2019)",
+      "text": "For arranging the return of a dog that has run away, the lost property office charges CHF 20. Status of the Gebührenreglement: 1 January 2019.",
+      "quellen": [
+        "zh_ilef_gebrgl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bremgarten",
+  "kanton": "ag",
+  "bfs": 4063,
+  "uebersetzt_aus": "de",
+  "original": "e5c00c00e789",
+  "name": "Bremgarten",
+  "ort": "Bremgarten",
+  "in_ort": "in Bremgarten",
+  "hinweis_heute": "In Bremgarten you keep your dog on a leash (lead) in the forest and at the forest edge all year, and also on busy streets and squares.",
+  "einleitung": "The town's dog rules are in the Polizeireglement (police regulations), in force since 1 May 2008 (status of the regulations: 2014), with an annex listing the fixed penalties.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "busy streets and squares, forest and forest edge",
+      "text": "On busy streets and squares, in the forest and at the forest edge you keep your dog on a leash, all year. The exceptions under hunting legislation remain unaffected. You must not let your dog run unsupervised. In special cases, the Stadtrat (city council) can order a muzzle or a leash for a dog. You pick up your dog's mess and dispose of it (Polizeireglement, § 29).",
+      "quellen": [
+        "ag_bremgarten_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days at the Regionalpolizei",
+      "text": "You register your dog within 10 days of moving in or taking it over with the Regionalpolizei (regional police), at the counter with a copy of the pet passport and proof of registration with AMICUS, or online. You also report changes such as name, owner, address or death of the dog within 10 days. The dog tax falls due at the beginning of May every year.",
+      "quellen": [
+        "ag_bremgarten_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "leash requirement ignored: CHF 50",
+      "text": "For dogs, the annex to the Polizeireglement states: dog allowed to run unsupervised CHF 100, leash requirement on busy streets, squares, in the forest and at the forest edge ignored CHF 50, for a repeat offence CHF 100, dog mess on public land not properly disposed of CHF 50.",
+      "quellen": [
+        "ag_bremgarten_polizeireglement"
+      ]
+    }
+  ]
+}

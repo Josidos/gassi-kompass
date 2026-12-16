@@ -1,0 +1,134 @@
+{
+  "id": "ju",
+  "uebersetzt_aus": "fr",
+  "original": "baa2bacf6185",
+  "kurz": "JU",
+  "wald": {
+    "saison": false,
+    "text": "Cantonal law sets no period in which a leash (lead) is compulsory in the forest. In the forest, you must be able to control your dog at all times. Otherwise, it must be kept on a leash. Status of the text consulted: 2012. The canton restated this on 30 April 2026: you must be able to control your dog at all times and, if necessary, keep it on a leash. Dogs disturb wildlife particularly during the breeding season.",
+    "quellen": [
+      "ju_ochasse",
+      "ju_milieux_2026"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in the forest, if you cannot control your dog at all times (status of the text consulted: 2012)",
+      "if the cantonal veterinarian has ordered it for your dog, including outside built-up areas",
+      "according to the regulation of your municipality: stray dogs on public roads fall within municipal responsibility"
+    ],
+    "quellen": [
+      "ju_ochasse",
+      "ju_opa",
+      "ju_scav_chiens"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The cantonal texts consulted do not name any places where dogs are banned. Local rules are a matter for the municipalities.",
+    "punkte": [
+      "it is forbidden to let a dog stray, that is, out of its owner's control (status of the text consulted: 2012)",
+      "it is forbidden to let a dog search for or pursue wild animals (status of the text consulted: 2012)"
+    ],
+    "quellen": [
+      "ju_ochasse",
+      "ju_scav_chiens"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Not mentioned",
+      "ton": "none",
+      "wert": "no obligation in the texts consulted",
+      "text": "Neither the cantonal ordonnance sur la protection des animaux (animal protection ordinance) nor the \"Chiens\" page of the Service de la consommation et des affaires vétérinaires (SCAV, consumer protection and veterinary affairs service) mentions compulsory liability insurance.",
+      "quellen": [
+        "ju_opa",
+        "ju_scav_chiens"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "none",
+      "wert": "course recommended, not compulsory",
+      "text": "The SCAV recommends that people who keep a dog for the first time attend an optional course during the first year after acquiring it. After a bite or exceptionally aggressive behaviour, the cantonal veterinarian can order specific courses.",
+      "quellen": [
+        "ju_scav_chiens",
+        "ju_opa"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "municipality within 30 days, AMICUS",
+      "text": "You declare your dog to your municipality of residence within 30 days of acquiring it. If you have never yet been registered as an owner, you report to the Contrôle des habitants (residents' registration office) of your municipality, which enters your data in AMICUS. Your vet then identifies the dog and registers it in AMICUS. The microchip is implanted at the latest three months after birth. You report any change of owner or address to AMICUS within 10 days.",
+      "quellen": [
+        "ju_scav_chiens",
+        "ju_scav_amicus"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "municipal tax, amount depending on the municipality",
+      "text": "The dog tax is a municipal tax. It is governed by the cantonal loi concernant la taxe des chiens (dog tax act, RSJU 645.1) and its ordinance. The amount depends on your municipality. Example: in Delémont, the basic tax is CHF 130 according to the 2026 budget. The limits set by the law are not given here. Ask your municipality.",
+      "quellen": [
+        "ju_rsju_taxe",
+        "ju_delemont_budget"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "No list",
+      "ton": "none",
+      "wert": "measures case by case",
+      "text": "The cantonal ordinance on animal protection contains no list of breeds. For a specific dog, the cantonal veterinarian can order measures: leash, muzzle, sterilisation, behavioural examination and therapy, dog training courses or an aptitude test, seizure, a ban on keeping dogs. The costs are borne by the owner. Bites to people or animals and dogs of exceptional aggressiveness are reported to the SCAV, in particular by vets, the medical profession, the police and the municipalities.",
+      "quellen": [
+        "ju_opa",
+        "ju_scav_chiens"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "dog under control at all times",
+      "text": "You must be able to control your dog at all times and, if necessary, keep it on a leash. It is forbidden to let it stray or pursue wild animals (status of the text consulted: 2012). Unreasonable barking, stray dogs on public roads or on private property and neighbourhood problems are a matter for your municipality.",
+      "quellen": [
+        "ju_milieux_2026",
+        "ju_ochasse",
+        "ju_scav_chiens"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "no period, dog under control at all times in the forest, otherwise leash",
+    "haft": "no obligation in the texts consulted",
+    "kurs": "optional, recommended for the first dog",
+    "rassen": "no list, measures case by case",
+    "steuer": "municipal tax, amount depending on the municipality",
+    "anm": "municipality within 30 days and AMICUS"
+  },
+  "vermisst": {
+    "text": "In the canton of Jura, the Service de la consommation et des affaires vétérinaires (SCAV) tells you where to turn if you have lost your dog or have found a stray animal.",
+    "punkte": [
+      "Dog lost: you can publish a notice free of charge via the website tierdatenbank.ch.",
+      "Dog found: you can turn to the Association jurassienne de protection des animaux (AJPA, Jura animal protection association)."
+    ],
+    "quellen": [
+      "ju_scav_faq"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Jura, certain activities involving animals require a permit. If you run an animal shelter or boarding kennel with up to 5 places, you report it to the Service de la consommation et des affaires vétérinaires (SCAV). Beyond 5 places, you apply to the SCAV for a permit.",
+    "punkte": [
+      "Up to 5 places: SCAV notification form.",
+      "More than 5 places: permit application form, with the supplementary forms on animal keeping, staff data and the size of the establishment."
+    ],
+    "quellen": [
+      "ju_scav_activites"
+    ]
+  }
+}

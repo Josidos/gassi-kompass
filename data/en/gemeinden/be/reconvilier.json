@@ -1,0 +1,39 @@
+{
+  "id": "reconvilier",
+  "kanton": "be",
+  "bfs": 703,
+  "uebersetzt_aus": "fr",
+  "original": "5e807323afb5",
+  "name": "Reconvilier",
+  "ort": "Reconvilier",
+  "in_ort": "in Reconvilier",
+  "hinweis_heute": "In Reconvilier, the administrative police regulations provide that dogs are kept on a leash (lead), except in the places that the municipal council designates.",
+  "einleitung": "The local rules are in the règlement de la police administrative (administrative police regulations), adopted by the municipal assembly on 27 June 2022, and in the règlement and the ordonnance sur les émoluments (fees regulations and ordinance) of 2024.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 per dog",
+      "text": "The dog tax is CHF 80 per dog per year. It is due from dog owners resident in the municipality on 1 August. The municipal council sets the amount within a range of CHF 30 to CHF 200, the same for all dogs.",
+      "quellen": [
+        "be_reconvilier_ordonnance",
+        "be_reconvilier_emoluments"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on a leash",
+      "text": "Dogs are kept on a leash. By a decision of general scope, the municipal council can designate the places, squares and streets where dogs need not be kept on a leash. Your dog's droppings must not soil public spaces. Your dog must not disturb public peace and quiet by continuous barking. For a dangerous or aggressive dog, the municipality can order other measures.",
+      "quellen": [
+        "be_reconvilier_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal office",
+      "text": "You report the arrival of a new dog at the municipal office. You then receive a dog tag (médaille) from the municipality.",
+      "quellen": [
+        "be_reconvilier_animaux"
+      ]
+    }
+  ]
+}

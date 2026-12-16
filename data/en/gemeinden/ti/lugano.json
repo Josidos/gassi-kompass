@@ -1,0 +1,83 @@
+{
+  "id": "lugano",
+  "kanton": "ti",
+  "bfs": 5192,
+  "uebersetzt_aus": "it",
+  "original": "a9750e165622",
+  "name": "City of Lugano",
+  "ort": "Lugano",
+  "in_ort": "in Lugano",
+  "einleitung": "In Lugano, dogs must be kept on a leash (lead) at all times. They may be off the leash in the fenced dog areas, reserved for residents of Lugano with registered dogs.",
+  "freilaufzonen": [
+    {
+      "name": "Parco Tassino",
+      "marken": [
+        "fenced",
+        "water for dogs"
+      ],
+      "text": "Open every day from 6:30 to 23:30 from March to October and from 6:30 to 21:00 from November to February."
+    },
+    {
+      "name": "Rugì, Pregassona",
+      "marken": [
+        "fenced",
+        "along the Cassarate"
+      ],
+      "text": "Open every day from 7:00 to 22:00."
+    },
+    {
+      "name": "Barbengo, Via delle Scuole",
+      "marken": [
+        "fixed hours"
+      ],
+      "text": "Open every day from 7:00 to 22:00."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ti_lugano_parchi",
+    "ti_lugano_ord"
+  ],
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 115 per dog and year",
+      "text": "The annual tax is due for each dog older than three months. Of this amount, CHF 40 goes to the canton and CHF 25 to the Fondo soccorso animali (animal rescue fund).",
+      "quellen": [
+        "ti_lugano_ord"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "always, except in the dog areas",
+      "text": "Dogs must be kept on a leash at all times. It is forbidden to let them roam unattended on public streets, squares, school grounds, sports grounds, parks and public gardens. In the dog areas they may be off the leash under constant supervision, entering and leaving is done on the leash. There, dogs of breeds that require a permit wear a muzzle and females in heat are not admitted. In the Pian Casoro recreation area, dogs must always be kept on a leash.",
+      "quellen": [
+        "ti_lugano_ord",
+        "ti_lugano_parchi"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "according to the signs",
+      "text": "The Municipio (municipal executive) may ban dogs from certain zones by means of signs, even on a leash. Dogs with transmissible diseases must not enter public areas or areas open to the public.",
+      "quellen": [
+        "ti_lugano_ord"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "immediately to the municipality",
+      "text": "Dogs coming from other cantons or countries must be notified to the municipality immediately. The death of the dog must be reported to AMICUS within 10 days.",
+      "quellen": [
+        "ti_lugano_ord"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "at least CHF 300 for dog mess not picked up",
+      "text": "Dog mess must be picked up immediately and thrown into the containers provided or into the waste containers. The minimum fine for not picking it up is CHF 300. Infringements of the ordinance are punished with a fine of up to CHF 10 000.",
+      "quellen": [
+        "ti_lugano_ord"
+      ]
+    }
+  ]
+}

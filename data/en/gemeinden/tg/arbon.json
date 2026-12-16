@@ -1,0 +1,41 @@
+{
+  "id": "arbon",
+  "kanton": "tg",
+  "bfs": 4401,
+  "uebersetzt_aus": "de",
+  "original": "a4aa3780d4b8",
+  "name": "City of Arbon",
+  "ort": "Arbon",
+  "in_ort": "in the city of Arbon",
+  "hinweis_heute": "In Arbon, a leash (lead) requirement applies at the lake and in the Weiher-Areal all year. The Seeparkareal is excepted.",
+  "einleitung": "In Arbon, the rules of the canton of Thurgau apply. The city also requires a leash at the lake and in the Weiher-Areal.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, each additional dog CHF 150",
+      "text": "The dog tax in Arbon is CHF 100 per year for the first dog and CHF 150 for each additional dog in the same household. It must be paid by the end of April or within 30 days of the invoice.",
+      "quellen": [
+        "tg_arbon_hunde",
+        "tg_arbon_broschuere"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "at the lake and in the Weiher-Areal",
+      "text": "At the lake and in the Weiher-Areal, your dog must be kept on a leash. The Seeparkareal is excepted. The canton's rules also apply: in parks, school, play and sports grounds and on busy roads, and from 1 April to 31 July in the forest and at the forest edge.",
+      "quellen": [
+        "tg_arbon_hunde",
+        "tg_arbon_broschuere"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerdienste (residents' registration office), Hauptstrasse 12",
+      "text": "You register your dog with the city's Einwohnerdienste, Hundewesen (dog matters), Hauptstrasse 12. The same applies when the owner changes and when the dog dies. In one place the city states 10 days for this, and in another 14 days. With 10 days you are on the safe side. In the AMICUS dog database, the report is due within 10 days.",
+      "quellen": [
+        "tg_arbon_broschuere",
+        "tg_arbon_hunde"
+      ]
+    }
+  ]
+}

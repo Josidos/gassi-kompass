@@ -1,0 +1,47 @@
+{
+  "id": "biasca",
+  "kanton": "ti",
+  "bfs": 5281,
+  "uebersetzt_aus": "it",
+  "original": "1729d7338140",
+  "name": "Biasca",
+  "ort": "Biasca",
+  "in_ort": "in Biasca",
+  "hinweis_heute": "In Biasca, a leash (lead) is compulsory in the built-up area and, for dogs of a restricted breed, also in outlying areas and open countryside.",
+  "einleitung": "In Biasca, the local dog rules are set out in the Ordinanza municipale concernente i cani (municipal ordinance on dogs), approved by the Municipio (municipal executive) on 17 March 2026 and displayed on the municipal notice board from 23 March to 22 April 2026. The ordinance replaces all previous provisions on the subject.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "For each dog you keep, you pay an annual tax of CHF 100. The tax is notified to you and is payable within 30 days. There are no pro rata taxes for part of a year. For a dog without a microchip or not registered in the dog register, the Municipio can invoice the back taxes and reports the case to the cantonal authority.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "at all times in the built-up area",
+      "text": "In the built-up area of Biasca, it is strictly forbidden to let your dog roam unattended. So the dog, of any breed and temperament, must be kept on a leash at all times, in particular in places frequented by the public or by other animals. In outlying areas or open countryside you must supervise it at all times, call it back and, if appropriate, put it on the leash, so that it cannot harm or bother people or other animals. For dogs of a restricted breed, the leash is compulsory in every case. The following may be exempt from the leash requirement and from the bans on access while they are working: livestock protection and herding dogs, rescue dogs, police dogs, border guard and army dogs, dogs for people with disabilities and hunting dogs.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery, parks, playgrounds, school yards",
+      "text": "Dogs must not enter, even on a leash, the yards of primary schools and kindergartens, children's playgrounds, the cemetery and public gardens and parks. The Municipio may also ban dogs, even on a leash, at any time from public property where signs clearly indicate it. Entering the banned areas is punished with a fine.",
+      "quellen": [
+        "ti_biasca_ordinanza"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Controllo abitanti",
+      "text": "For registration in AMICUS as a dog owner, the Controllo abitanti (residents' registration office) provides a registration form. Controllo abitanti: Via Lucomagno 14, 6710 Biasca, telephone 091 874 39 03, controllo.abitanti@biasca.ch. The death of the dog must be reported to AMICUS within 10 days.",
+      "quellen": [
+        "ti_biasca_abitanti",
+        "ti_biasca_ordinanza"
+      ]
+    }
+  ]
+}

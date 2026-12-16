@@ -1,0 +1,46 @@
+{
+  "id": "glarus",
+  "kanton": "gl",
+  "bfs": 1632,
+  "uebersetzt_aus": "de",
+  "original": "fba2d70763ed",
+  "name": "Municipality of Glarus",
+  "ort": "Glarus",
+  "in_ort": "in the municipality of Glarus",
+  "einleitung": "In the municipality of Glarus the rules of the canton of Glarus apply. The municipality charges a surcharge on the cantonal dog tax. The Einwohnerdienste (residents' registration office) are responsible for all dog questions.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 190 per dog and year",
+      "text": "The annual dog tax has been CHF 190 per dog since 1 January 2019. Of this, CHF 135 goes to the municipality of Glarus and CHF 55 to the canton. The exceptions are in Article 33 of the cantonal Veterinärverordnung (veterinary ordinance).",
+      "quellen": [
+        "gl_glarus_hunde",
+        "gl_vetv"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerdienste of the municipality of Glarus",
+      "text": "The contact point is the Einwohnerdienste of the municipality of Glarus. There you submit a copy of the liability insurance policy at the latest one month after acquiring the dog. If you keep a dog for the first time, you complete the KAL1 training within one year and submit proof of the course. If you acquire a dog or take it over for more than three months, you report changes of address and of owner to AMICUS within 10 days, and likewise the death of the dog. The report is made via the municipality's online tool.",
+      "quellen": [
+        "gl_glarus_hunde"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "forest, roads, playgrounds and sports grounds",
+      "text": "The municipality names the places where dogs must be kept on a leash (lead) under cantonal law: publicly accessible buildings, heavily used roads, in particular cantonal and main roads, public transport, stops and stations, schoolyards, playgrounds and sports grounds, places that the municipality signposts, as well as forest and forest edges. In the forest, hunting dogs during the hunting season and herding dogs on livestock drives are excepted.",
+      "quellen": [
+        "gl_glarus_hunde"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up in the whole municipal area",
+      "text": "In the whole municipal area you pick up your dog's mess and dispose of it properly, for example in the nearest public waste bin. This applies, among other places, to roads, paths, squares, green spaces, meadows and fields.",
+      "quellen": [
+        "gl_glarus_hunde"
+      ]
+    }
+  ]
+}

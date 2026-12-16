@@ -1,0 +1,59 @@
+{
+  "id": "paradiso",
+  "kanton": "ti",
+  "bfs": 5210,
+  "uebersetzt_aus": "it",
+  "original": "cb21dcf11b34",
+  "name": "Paradiso",
+  "ort": "Paradiso",
+  "in_ort": "in Paradiso",
+  "einleitung": "In Paradiso, the local dog rules are set out in the Ordinanza municipale sulla custodia dei cani (municipal ordinance on keeping dogs) of 23 February 2026 and in the Ordinanza municipale sull'uso dell'area Dog Park Barzaghi (municipal ordinance on the use of the Dog Park Barzaghi area).",
+  "freilaufzonen": [
+    {
+      "name": "Dog Park Barzaghi",
+      "marken": [
+        "fenced",
+        "residents only"
+      ],
+      "text": "Fenced green area on land-register parcel 154 RFD Paradiso, signposted with the sign «Area Dog Park Barzaghi». There your dog may be off the leash (lead), under your active supervision. The area is reserved for people who keep or walk a dog and who live or reside in the municipality. You enter and leave with the dog on the leash and close the gate immediately. If the area is already occupied, ask permission from those inside. If other dogs are waiting, you may stay at most 30 minutes. Children under 16 may enter only when accompanied by an adult and only if the area has only their own dog in it. Pick up dog mess and fill in holes again. The opening hours are shown on the signs outside the area. Infringements are punished with a fine of up to CHF 10 000. Version of the ordinance: 2017."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ti_paradiso_dogpark",
+    "ti_paradiso_cani"
+  ],
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year",
+      "text": "If you live in Paradiso and have a dog older than 3 months, you pay an annual tax of CHF 100 for each dog registered in the dog register. Of this amount, the municipality passes on CHF 40 to the canton and CHF 25 to the Fondo soccorso animali (animal rescue fund). The invoice must be paid within 30 days, without instalments. You submit any complaints to the Municipio (municipal executive) within 15 days of notification of the invoice.",
+      "quellen": [
+        "ti_paradiso_cani"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in places frequented by people",
+      "text": "It is forbidden to let dogs roam unattended on public streets, squares, school grounds, sports grounds, parks, gardens and flower beds. In particular in places frequented by the public or by other animals, your dog must be kept on a leash at all times and, if the circumstances require it, muzzled. The Municipio may ban dogs, even on a leash, from certain zones, streets, parks, gardens or flower beds by means of signs.",
+      "quellen": [
+        "ti_paradiso_cani"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "municipal cemetery",
+      "text": "Animals are not allowed in the municipal cemetery of Paradiso. Version of the regulation: 2007.",
+      "quellen": [
+        "ti_paradiso_cimitero"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Polizia Ceresio Sud",
+      "text": "If you have a dog and live in Paradiso, you register at the Polizia Ceresio Sud (police). For your first dog, the police create your personal ID number in the Amicus database, which you then show to the vet to register the dog. If you move your residence to Paradiso from another municipality or canton, you report to the Polizia Ceresio Sud. If you give the dog away, you and the new owner both report to the police. If you import a dog from abroad, you report it to the police within 10 days of import.",
+      "quellen": [
+        "ti_paradiso_polizia"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "kuessnacht",
+  "kanton": "sz",
+  "bfs": 1331,
+  "uebersetzt_aus": "de",
+  "original": "2b6048555110",
+  "name": "District of Küssnacht",
+  "ort": "Küssnacht",
+  "in_ort": "in the district of Küssnacht",
+  "einleitung": "In the district of Küssnacht, the rules of the canton of Schwyz apply. The information on the district comes from the brochure of the Einwohneramt (residents' registration office). Status of the brochure: April 2019.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, working dog CHF 40",
+      "text": "The dog tax in the district of Küssnacht is CHF 100 per year, and CHF 40 for a working dog. Each additional dog in the same household costs CHF 100 more than the basic tax. You pay it in January, or immediately when the tax liability begins, at the Einwohneramt in the Rathaus (town hall). Status of the brochure: April 2019.",
+      "quellen": [
+        "sz_kuessnacht_broschuere"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Luterbach area and Finnenbahn",
+      "text": "In the Luterbach area and on the Finnenbahn (jogging track), a leash (lead) requirement applies. The «Hündeler-Platz» (dog area) set aside specially for dogs is excepted. The canton's rule also applies: leash in public facilities, on public paths and in road traffic. Status of the brochure: April 2019.",
+      "quellen": [
+        "sz_kuessnacht_broschuere",
+        "sz_hug"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "free bags at the collection bins",
+      "text": "Free bags are available at the dog mess collection bins in the district. You tie the filled bag in a knot and throw it into the collection bin or into a waste bin nearby. Leaving bags behind is prohibited. Status of the brochure: April 2019.",
+      "quellen": [
+        "sz_kuessnacht_broschuere"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohneramt and AMICUS",
+      "text": "The collection point for the dog tax is the Einwohneramt, Rathaus 2, Küssnacht am Rigi. Your dog's microchip is registered in the AMICUS database. You report changes of name or address within 10 days. Status of the brochure: April 2019.",
+      "quellen": [
+        "sz_kuessnacht_broschuere"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "vs",
+  "uebersetzt_aus": "de",
+  "original": "9d645415a1bd",
+  "kurz": "VS",
+  "wald": {
+    "saison": false,
+    "text": "The Walliser Ausführungsgesetz zum Tierschutzgesetz (cantonal act implementing the Animal Welfare Act) names no leash (lead) requirement specifically for the forest and no season. Outside built-up areas, your dog must be under control. In protected and nature zones, a leash can be required, all year or for part of the year. In the federal game reserves, dogs must be kept on a leash (as of the page of the Bundesamt für Umwelt, Federal Office for the Environment: 5 September 2024). Pay attention to the signs on site.",
+    "quellen": [
+      "vs_agtschg",
+      "vs_vet_sicherheit",
+      "ch_bafu_jagdbann"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "inside built-up areas, unless your municipality decides otherwise",
+      "around schools and on public playgrounds and sports facilities",
+      "on public transport, at railway stations and at stops",
+      "in very busy places and directly next to busy roads or roads with poor visibility",
+      "near farm animals",
+      "in places with a signposted leash requirement and in protected and nature zones where a leash is required",
+      "in the federal game reserves. According to information from the cantonal veterinary office dated 26 November 2026, game reserves and nature parks have rules of their own, for which it is not responsible: ask the Dienststelle für Jagd, Fischerei und Wildtiere (service for hunting, fishing and wildlife) or the park.",
+      "everywhere else: keep your dog under control"
+    ],
+    "quellen": [
+      "vs_agtschg",
+      "vs_vet_sicherheit",
+      "vs_vet_hundewesen",
+      "ch_bafu_jagdbann"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The cantonal law itself names no places where dogs are banned. The municipalities can designate such places.",
+    "punkte": [
+      "places that your municipality has closed to dogs",
+      "letting dogs run unsupervised is banned in public spaces and on farmed agricultural land"
+    ],
+    "quellen": [
+      "vs_agtschg",
+      "vs_vet_sicherheit"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for every dog",
+      "text": "You are liable for damage your dog causes and must have liability insurance for it. The municipality checks this: it asks for confirmation from the insurer when you register your first dog and when you pay the dog tax.",
+      "quellen": [
+        "vs_agtschg",
+        "vs_steuerregl",
+        "vs_vet_erwerb"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for new dog owners, at least 6 hours",
+      "text": "Since 1 January 2020. If you live in Valais, are older than 16 and cannot prove that you have kept a dog before, you attend a practical course with a recognised dog trainer. The course lasts at least 6 hours (8 units of 45 minutes). You complete it at the latest 12 months after taking on the dog and at the earliest when the dog is 8 months old. You show the course certificate to the municipality. Exempt are, among others, people who hold the Brevet NHB. On its page, the veterinary office links to a list of approved course instructors: it leads to the list of NHB specialists.",
+      "quellen": [
+        "vs_agtschg",
+        "vs_kursv",
+        "vs_vet_erwerb"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Municipality and AMICUS",
+      "text": "For your first dog, you report to your municipality of residence. It creates your profile in the AMICUS database and asks for confirmation of the liability insurance. After that, a vet registers the dog. The chip must be implanted at the latest three months after birth. You report the sale, giving away or death of the dog and a new address yourself in AMICUS.",
+      "quellen": [
+        "vs_vet_erwerb",
+        "vs_agtschg"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 100 to 250, depending on the municipality",
+      "text": "The municipality where you live collects the tax. The Gemeinderat (municipal council) sets the amount, and the tax law specifies CHF 100 to 250 per year. To be paid by 31 March. Exempt are, among others, guide and assistance dogs, recognised rescue dogs, dogs that are younger than six months on 31 December, dogs that are in the canton for less than three months a year, and one dog of people who receive supplementary benefits. Anyone who does not pay on time risks a fine of up to three times the tax.",
+      "quellen": [
+        "vs_steuerregl",
+        "vs_lf"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Ban",
+      "ton": "must",
+      "wert": "12 breeds banned",
+      "text": "Since 2005, keeping these breeds and their crossbreeds has been banned: American Staffordshire Terrier, Bull Terrier, Staffordshire Bull Terrier, Pit Bull Terrier, Dobermann, Dogo Argentino, Fila Brasileiro, Tosa, Rottweiler, Mastiff, Neapolitan Mastiff and Spanish Mastiff. The American Bully is considered a crossbreed of two banned breeds and is also banned.",
+      "mehr": {
+        "titel": "Holidays with such a dog",
+        "punkte": [
+          "a stay of at most 30 days per year is allowed",
+          "outside private premises, on a leash and with a muzzle or a tooth guard that prevents bites",
+          "breaches are prosecuted, and the dog can be seized"
+        ]
+      },
+      "quellen": [
+        "vs_vet_sicherheit",
+        "vs_agtschg"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Pick up dog mess, keep your dog under control",
+      "text": "You pick up your dog's mess, carry the material for it with you and dispose of it in the facilities provided. If your dog attacks a person, you report this to the cantonal veterinary office. On alpine pastures with livestock guardian dogs, rules of conduct apply, and the canton refers to the website of the Herdenschutz (livestock protection) for them.",
+      "quellen": [
+        "vs_agtschg",
+        "vs_vet_hundewesen",
+        "vs_vet_bisse",
+        "vs_vet_sicherheit"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "no season in the animal welfare implementing act, under control outside built-up areas",
+    "haft": "compulsory",
+    "kurs": "compulsory for new dog owners, at least 6 hours",
+    "rassen": "12 breeds and their crossbreeds banned",
+    "steuer": "CHF 100 to 250, depending on the municipality",
+    "anm": "municipality and AMICUS"
+  },
+  "umzug": {
+    "text": "Dogs of the twelve banned breeds and their crossbreeds must not be newly kept in Valais. Only a stay of at most 30 days per year is allowed, on a leash and with a muzzle.",
+    "quellen": [
+      "vs_vet_sicherheit"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Valais, the municipality where an animal was found is responsible for looking after it. You report a dog you have found to the municipal administration or the Stadtpolizei (municipal police), or you register it with the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre) on stmz.ch. Anyone who finds an animal must inform the owner or, if that is not possible, the competent authority (Art. 720a Zivilgesetzbuch, Civil Code).",
+    "punkte": [
+      "Dog lost: look in the STMZ database of found animals, or contact the nearest animal shelter.",
+      "The municipality takes in a stray or escaped dog that has been found and returns it to the owner. If it cannot find the owner within a reasonable period, the dog goes to an official animal shelter (Ausführungsgesetz zum Tierschutzgesetz, as of 1 January 2020).",
+      "The municipality bears the costs of care until the dog is placed in the animal shelter. If the owner is found, they pay all the costs.",
+      "Once the periods under the Zivilgesetzbuch have expired, an escaped animal passes into the sole responsibility of the animal shelter."
+    ],
+    "quellen": [
+      "vs_vet_fundtiere",
+      "vs_agtschg"
+    ]
+  },
+  "gewerbe": {
+    "text": "In Valais, anyone who runs an animal boarding facility or an animal shelter with more than 5 places needs a cantonal permit. Up to 5 places, no cantonal permit is required.",
+    "punkte": [
+      "The page of the Dienststelle für Verbraucherschutz und Veterinärwesen (service for consumer protection and veterinary affairs) has the form «Bewilligungsgesuch für die Betreuung, Pflege, Zucht und Haltung von Heimtieren» (application for a permit for the care, keeping and breeding of pets) for this."
+    ],
+    "quellen": [
+      "vs_professionell"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "veyrier",
+  "kanton": "ge",
+  "bfs": 6645,
+  "uebersetzt_aus": "fr",
+  "original": "af5c37b09c4f",
+  "name": "Veyrier",
+  "ort": "Veyrier",
+  "in_ort": "in Veyrier",
+  "einleitung": "In Veyrier, your dog must be kept on a leash (lead) at all times on public roads. The municipality's regulation on public spaces (règlement des espaces publics) of 28 June 2022, amended on 27 March 2023, bans dogs from several places even on a leash.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "100 additional centimes, dog tag free of charge",
+      "text": "On top of the cantonal tax, the municipality levies additional centimes (centimes additionnels): 100 centimes, that is 100% of the cantonal tax, every year from 2021 to 2025 according to the table of the cantonal tax administration. For a first dog, that meant CHF 50 more. The dog tag is handed over to you free of charge at the town hall. If it is lost or destroyed, you get a new one at the town hall for CHF 20.",
+      "quellen": [
+        "ge_impot_centimes",
+        "ge_impot_calcul",
+        "ge_veyrier_regles"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "at all times on public roads",
+      "text": "According to the municipality, your dog must be kept on a leash at all times on public roads. You prevent it from fouling public land, crops and natural areas, and you pick up its dog mess.",
+      "quellen": [
+        "ge_veyrier_regles"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, school yards, sports grounds, fountains",
+      "text": "Even when kept on a leash, your dog is not allowed in playgrounds, school yards or sports grounds. It is also banned in paddling pools, water play areas, fountains, basins and ponds, as well as in flower beds and borders. Version of the regulation: 2023.",
+      "quellen": [
+        "ge_veyrier_rep"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "dog tag from the town hall",
+      "text": "You collect the dog tag (marque de contrôle) at the town hall of Veyrier, place de l'Église 7. It is handed over to you after checking the certificate of valid liability insurance for dog owners, the dog's passport with a valid rabies vaccination and proof that the dog is registered in the AMICUS database. Your dog wears the numbered annual dog tag on its collar at all times. Without it, you can be fined during a check.",
+      "quellen": [
+        "ge_veyrier_regles",
+        "ge_veyrier_mairie"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "administrative fine depending on the seriousness",
+      "text": "Infringements of the regulation on public spaces that are not already governed by higher-ranking law are punishable by an administrative fine, imposed by the municipal police. Its amount is set according to the seriousness of the infringement and can be doubled for a repeat offence. The regulation does not set an amount. The municipal police can also order removal measures and a ban on entering a given perimeter, for a period set according to the seriousness of the infringement. Version of the regulation: 2023.",
+      "quellen": [
+        "ge_veyrier_rep"
+      ]
+    }
+  ]
+}

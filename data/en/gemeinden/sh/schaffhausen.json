@@ -1,0 +1,55 @@
+{
+  "id": "schaffhausen",
+  "kanton": "sh",
+  "bfs": 2939,
+  "uebersetzt_aus": "de",
+  "original": "b082709fa72b",
+  "name": "City of Schaffhausen",
+  "ort": "Schaffhausen",
+  "in_ort": "in the city of Schaffhausen",
+  "hinweis_heute": "In the city of Schaffhausen, your dog must be kept on a leash (lead) in public grounds all year.",
+  "einleitung": "In the city of Schaffhausen, the rules of the canton of Schaffhausen apply. The city also prescribes the leash in public grounds and allows dogs in its cemeteries only with a permit.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 160 for the first dog",
+      "text": "The city charges CHF 160 per year for the first dog and CHF 200 for each further dog. The cantonal contribution of CHF 30 per dog is included. Breeders pay a flat rate of CHF 790. If your dog dies or you give it away, you can request a waiver in writing: in January and February the city waives the whole tax, from March to June it refunds half, and from July nothing more. The same applies if you leave the canton. If you move to another municipality in the canton of Schaffhausen, there is no refund, but the tax is not owed again at the new place of residence. For the refund, there is an application form of the city. Stadtratsbeschluss (city council decision) as of 8 May 2018, valid since 1 January 2018.",
+      "quellen": [
+        "sh_stadt_hundesteuer",
+        "sh_stadt_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerkontrolle, within 10 days",
+      "text": "You register your dog with the Einwohnerkontrolle (residents' registration office) within 10 days of moving in or getting the dog. It keeps the city's dog register and collects the dog tax. Registration is done with the city's online form. You need the registration form, the pet passport (with a customs stamp if you move from abroad) and proof of your liability insurance. If you are not yet recorded in AMICUS, the Einwohnerkontrolle registers you. You report a change of address, a change of owner or the death of the dog to it within 10 days. You must also report a move away.",
+      "quellen": [
+        "sh_stadt_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in public grounds",
+      "text": "In the city's public grounds, dogs must be kept on a leash. This is in Article 30 of the Polizeiverordnung (police ordinance). Dogs must also be kept so that they do not soil public and private paths, grounds and squares. Polizeiverordnung as of 1 January 2016.",
+      "quellen": [
+        "sh_stadt_polv"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemeteries, except with a permit",
+      "text": "You must not take dogs into the city's cemeteries without a special permit. The Reglement (regulations) applies to the Waldfriedhof and, by analogy, to the cemeteries Buchthalen, Hemmental and Herblingen.",
+      "quellen": [
+        "sh_stadt_friedhof"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 1000",
+      "text": "Anyone who breaks the city's Polizeiverordnung is punished by the Stadtpolizei (city police) with a fine of up to CHF 1000. Fees and costs are added. Negligence is also punishable. Polizeiverordnung as of 1 January 2016.",
+      "quellen": [
+        "sh_stadt_polv"
+      ]
+    }
+  ]
+}

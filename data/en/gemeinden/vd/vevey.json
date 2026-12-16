@@ -1,0 +1,71 @@
+{
+  "id": "vevey",
+  "kanton": "vd",
+  "bfs": 5890,
+  "uebersetzt_aus": "fr",
+  "original": "a1ba562b6030",
+  "name": "Vevey",
+  "ort": "Vevey",
+  "in_ort": "in Vevey",
+  "hinweis_heute": "In Vevey, your dog must be kept on a short leash (lead) on the breakwaters and quays of a harbour.",
+  "einleitung": "In Vevey, the police rules on dogs are in the règlement général de police (general police regulations) of the Association de communes Sécurité Riviera (ASR, association of municipalities), of 15 April 2010, in its version of 10 April 2025. You register your dog at the Office de la Population (population office), at the Hôtel de Ville (town hall).",
+  "karten": [
+    {
+      "titel": "Registration",
+      "wert": "Office de la Population, rue du Lac 2",
+      "text": "You register your dog at the Office de la Population, at the Hôtel de Ville, rue du Lac 2. You attach the dog registration form, duly completed and signed, a copy of its vaccination record and a copy of its passport. You can send everything by post or by email. The same form is used to report a gift, a disappearance, a change of owner or the death of the dog.",
+      "quellen": [
+        "vd_vevey_chiens"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150 per dog",
+      "text": "The municipality levies a tax of CHF 150 per dog. For a dog that died, or was sold or given away outside the canton, before 1 July, or that was acquired from 1 July when the tax was not owed before that date, the tax is CHF 30. The first dog of recipients of AVS/AI (old-age and disability insurance) supplementary benefits or of the revenu d'insertion (social integration income) is exempt, as are guide dogs for the blind, avalanche dogs, therapy dogs and training dogs placed at the service of a civil, police or military authority, on presentation of an official certificate. These rules are in the arrêté d'imposition (tax decree) for 2026, which the Conseil communal (municipal council) adopted on 2 October 2025.",
+      "quellen": [
+        "vd_vevey_impot"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "short leash on the breakwaters and quays of a harbour",
+      "text": "Vevey is part of the Association de communes Sécurité Riviera (ASR). According to its règlement général de police, your dog must be kept on a short leash on the breakwaters and quays of a harbour. Otherwise the fixed penalty is CHF 70. The Municipalité (municipal executive) can also define public places where dogs are banned and public places where they must be kept on a leash.",
+      "quellen": [
+        "vd_asr_rgpi",
+        "vd_asr_communes"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries and columbariums",
+      "text": "The ASR's règlement général de police punishes taking a dog into a cemetery or columbarium with a fixed penalty of CHF 70. In a harbour, only a owner who accompanies their dog on a boat may let it go onto the jetties. Otherwise the fixed penalty is also CHF 70.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up immediately",
+      "text": "According to the ASR's règlement général de police, you must take all useful measures to keep your dog from soiling or damaging the areas reserved for pedestrians, the doorsteps and façades of buildings, and the basins, tubs, planters and other decorative objects placed on public roads and on squares open to the public. This also applies to green spaces and floral decorations, public or private, laid out at the edge of a square or public road without a fence. If you pick up its mess immediately in these places or in places protected by a rule of the Municipalité, you are not liable to punishment.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 70 to CHF 150",
+      "text": "Leaving animal excrement on public land or next to it, directly or not, costs a fixed penalty of CHF 150. The fixed penalty is CHF 70 if you take a dog into a cemetery or columbarium, if you let a dog go onto the jetties of a harbour without being its owner accompanying it on a boat, or if you do not keep it on a short leash on the breakwaters and quays of a harbour.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    },
+    {
+      "titel": "Potentially dangerous dogs",
+      "wert": "from age 18, only one dog without a permit",
+      "text": "According to the ASR's règlement général de police, a person under the age of 18 must not walk a dangerous or potentially dangerous dog on public land. To walk more than one dangerous or potentially dangerous dog, a special permit from the ASR is required.",
+      "quellen": [
+        "vd_asr_rgpi"
+      ]
+    }
+  ]
+}

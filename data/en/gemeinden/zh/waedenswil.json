@@ -1,0 +1,37 @@
+{
+  "id": "waedenswil",
+  "kanton": "zh",
+  "bfs": 293,
+  "uebersetzt_aus": "de",
+  "original": "a49c75cb0bf5",
+  "name": "Wädenswil",
+  "ort": "Wädenswil",
+  "in_ort": "in Wädenswil",
+  "einleitung": "The city charges the dog tax and a fee for registration.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150 per year",
+      "text": "The dog tax is CHF 150 per year. The city invoices it every year.",
+      "quellen": [
+        "zh_waedenswil_hundewesen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Within 10 days, CHF 20",
+      "text": "You report your dog within 10 days to the city and in the Amicus database. The city offers an online service for this. Registration costs CHF 20, a late report CHF 40. If it is your first dog, you first contact the Stabstelle Gesellschaft (society staff unit).",
+      "quellen": [
+        "zh_waedenswil_hundewesen"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "bags free of charge at the Einwohnerdienste",
+      "text": "You get Robidog bags free of charge at the counter of the Einwohnerdienste (residents' registration office).",
+      "quellen": [
+        "zh_waedenswil_hundewesen"
+      ]
+    }
+  ]
+}

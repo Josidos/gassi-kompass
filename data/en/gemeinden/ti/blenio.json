@@ -1,0 +1,46 @@
+{
+  "id": "blenio",
+  "kanton": "ti",
+  "bfs": 5049,
+  "uebersetzt_aus": "it",
+  "original": "3259364689da",
+  "name": "Blenio",
+  "ort": "Blenio",
+  "in_ort": "in Blenio",
+  "hinweis_heute": "In Blenio, your dog must be kept on a leash (lead) of at most 2 metres in all public areas of the municipality.",
+  "einleitung": "In Blenio, the local dog rules are set out in the Ordinanza municipale concernente la tenuta e la tassazione dei cani (municipal ordinance on keeping and taxing dogs) of 17 April 2026, in force with retroactive effect from 1 January 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 115 per dog and year",
+      "text": "If you live in Blenio and have a dog older than 3 months, you pay an annual tax of CHF 115 for each dog. Of this amount, CHF 25 goes to the cantonal fund for animal rescue, CHF 40 to the canton and CHF 50 to the municipality. If you change your place of residence or the dog changes owner during the year, the tax is due only once: you just need to show the receipt. If the dog dies in the first quarter of the year, you can ask the municipality for a refund within 30 days of its death.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in all public areas",
+      "text": "In the public areas of the municipality, your dog must be kept on a leash by an adult who is able to manage it. The leash must not be longer than 2 metres. The Municipio (municipal executive) can indicate other zones with a stricter leash requirement by means of signs, for example markets, events and children's playgrounds.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "public swimming pool of the Centro POLI",
+      "text": "Dogs and animals of any kind must not be brought into the area around the public swimming pool of the Centro POLI. Exceptions are guide dogs for people with impaired vision and dogs used on duty by the police or by private security services.",
+      "quellen": [
+        "ti_blenio_piscina"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 10 000",
+      "text": "Infringements of the dog ordinance are punished with a fine of up to CHF 10 000. The Municipio prosecutes in particular failure to register the dog, failure to comply with the duties on handling the dog, an unreported escape and dog mess that is not picked up.",
+      "quellen": [
+        "ti_blenio_cani"
+      ]
+    }
+  ]
+}

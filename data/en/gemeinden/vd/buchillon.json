@@ -1,0 +1,55 @@
+{
+  "id": "buchillon",
+  "kanton": "vd",
+  "bfs": 5623,
+  "uebersetzt_aus": "fr",
+  "original": "9db7d9b93b08",
+  "name": "Buchillon",
+  "ort": "Buchillon",
+  "in_ort": "in Buchillon",
+  "einleitung": "The rules on the leash (lead) and on places where dogs are banned are in the règlement de police (police regulations) of Buchillon, approved by the Conseil d'Etat (cantonal government) in 2001.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 cantonal share and CHF 100 municipal share",
+      "text": "According to the municipality, the dog tax is CHF 100 for the cantonal share and CHF 100 for the municipal share. The municipal tax is owed by every owner or keeper of a dog who lives in the municipality. The dog kept on 1 January is what counts, and the tax is levied every year. Owners of guide dogs for the blind and of avalanche dogs are exempt from it. The Municipalité (municipal executive) can grant other exemptions.",
+      "quellen": [
+        "vd_buchillon_chiens",
+        "vd_buchillon_impot"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days, at the municipal administration",
+      "text": "According to the municipality, you report the acquisition or transfer of a dog, a change of address and the death of your dog to the municipal administration and in AMICUS within 14 days. You register using the municipality's form and a copy of the vaccination record. If you have a dog for the first time, the Contrôle des habitants (residents' registration office) registers you as the owner in AMICUS. Your dog wears a collar with the name and place of residence of the owner.",
+      "quellen": [
+        "vd_buchillon_chiens",
+        "vd_buchillon_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "gardens, public parks, sports grounds and public baths",
+      "text": "In gardens, public parks, on sports grounds and in public baths, you keep your dog on a leash. On public roads and in places accessible to the public, a leash is required, except if your dog is trained well enough never to bother others. The Municipalité can set other places where a leash is required. You keep your dog from straying on public land and from soiling public roads, in particular pavements, parks and promenades. Status of the regulations: 2001.",
+      "quellen": [
+        "vd_buchillon_police"
+      ]
+    },
+    {
+      "titel": "Dog zones",
+      "wert": "municipal plan, 3 types of zones",
+      "text": "The municipality publishes a plan of the zones open to dogs (status: 9 February 2024). It distinguishes three types of zones. In the first, you keep your dog on a leash as indicated on site. In the second, the leash requirement depends on the season: from 1 April to 15 July, and your dog may be off the leash from 16 July to 31 March. The third are nature protection zones: your dog stays on a leash there all year. The plan is indicative: only the official signs, the police regulations and the règlement sur la faune (regulations on wildlife) are authoritative. Access to private property is a matter of private law.",
+      "quellen": [
+        "vd_buchillon_zones"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "Animals must not be allowed into the cemetery. The Municipalité can ban dogs from other places and premises. Status of the regulations: 2001.",
+      "quellen": [
+        "vd_buchillon_police"
+      ]
+    }
+  ]
+}

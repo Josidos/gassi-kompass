@@ -1,0 +1,72 @@
+{
+  "id": "geneve",
+  "kanton": "ge",
+  "bfs": 6621,
+  "uebersetzt_aus": "fr",
+  "original": "e694bf1ffae2",
+  "name": "City of Geneva",
+  "ort": "Geneva",
+  "in_ort": "in the city of Geneva",
+  "einleitung": "In the city of Geneva, dogs are kept on a leash (lead) in public space. They may be let off the leash only in the off-leash areas, under the control of their owner.",
+  "freilaufzonen": [
+    {
+      "name": "Fenced off-leash areas",
+      "marken": [
+        "fenced"
+      ],
+      "text": "Pelouse de Château-Banquet, parc Saint-Jean, Maison de la Concorde, parc des Franchises, rue Soubeyran, parc Liotard, promenade des Crêts, parc Eglantyne Jebb, parc des Falaises de Champel, parc Bertrand, rue des Contamines, parc Belmont. The area of the parc Geisendorf has been closed since 1 June 2026."
+    },
+    {
+      "name": "Unfenced off-leash areas",
+      "marken": [
+        "unfenced"
+      ],
+      "text": "Promenade des Crêts, pelouse de Moillebeau, sentier des Falaises, parc de Budé, parcelle Rigot, Jonction-Butin, Bois de la Bâtie, right bank of the Arve at La Jonction, left bank of the Arve at Les Vernets, plaine de Plainpalais, parc Bertrand, parc La Grange."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ge_ville_lieux"
+  ],
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "everywhere in public space",
+      "text": "In streets, squares, quays and promenades, and in parks where dogs are allowed, your dog is kept on a leash. It may be let off the leash only in the off-leash areas. You remain responsible for it and never leave it alone.",
+      "quellen": [
+        "ge_ville_lieux"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "12 parks and any signed place",
+      "text": "The city bans dogs, even on a leash, from: Jardin de la Paix, parc Liotard, parc Bourgogne, parc des Délices, Jardin botanique, île Rousseau, sentier des Saules, parc Gourgas, parc Baud-Bovy, promenade du Pin, terrasse Agrippa-d'Aubigné, plage des Eaux-Vives. The parc Liotard is also on the list of fenced off-leash areas. Also banned are: the lawns of the parks, the flower beds and plantings of the promenades, children's playgrounds and paddling pools, schools and school yards, cemeteries and religious buildings, public baths, beaches and swimming pools, including the jetée des Pâquis, performance venues, hospitals and premises selling food, nature and forest reserves, the banks and water of the bird reserve (rade and Rhône) from October to March, and any place where a sign forbids it.",
+      "quellen": [
+        "ge_ville_lieux"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "100 additional centimes",
+      "text": "In addition to the cantonal tax, the city of Geneva levies 100 additional centimes (centimes additionnels), that is 100% of the cantonal tax. For a first dog, this comes to CHF 50 more (2025 scale of the cantonal tax administration).",
+      "quellen": [
+        "ge_impot_centimes"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "dog tag at the municipal police",
+      "text": "Residents of the city of Geneva obtain the annual dog tag (marque de contrôle) at a municipal police station. You present the liability insurance certificate, the vaccination record with a valid rabies vaccination and proof of registration in AMICUS. Version of the canton's page: 2023.",
+      "quellen": [
+        "ge_marque"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fine, amount not published",
+      "text": "The municipal police can issue a fine in particular for the absence of a dog tag or microchip, droppings not picked up, failure to respect the leash requirement or the banned places, unpaid tax and the absence of liability insurance. The city's page does not give any amounts.",
+      "quellen": [
+        "ge_ville_obligations"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "staefa",
+  "kanton": "zh",
+  "bfs": 158,
+  "uebersetzt_aus": "de",
+  "original": "2cc6cfe6343d",
+  "name": "Stäfa",
+  "ort": "Stäfa",
+  "in_ort": "in Stäfa",
+  "hinweis_heute": "In the nature reserves of Stäfa, you must not let your dog run free. The municipality's ordinance names no time of year for this.",
+  "einleitung": "For dogs, the Polizeiverordnung (police ordinance) of Stäfa refers to the cantonal Hundegesetz (Dog Act). The municipality's own rules mainly concern the nature reserves and the facilities at the lake.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "nature reserves of the municipality",
+      "text": "In the nature reserves of the municipality, letting dogs run free is forbidden, and a leash (lead) requirement applies. This applies in the nature protection zone (zone I) and in the surrounding protection zone (zone II) of the protected sites, for example in the habitat networks Unterer Lattenberg, Vorderer Risirain, Torlen and Brünishausen, in the reed beds Fischzuchtanstalt, Wannenmösli, Lächler West, Lächler Nord, Heidenmösli and Fangen and at the Stauteich Matt. The overview plan and the detail plans of the ordinance show where the zones lie. Status of the ordinance: December 2017.",
+      "quellen": [
+        "zh_staefa_naturschutz"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "facilities at the lake, 15 May to 15 September",
+      "text": "During the bathing season from 15 May to 15 September, dogs are not allowed into the public facilities at the lake. Outside the bathing season, you may enter the facilities with your dog. The Gemeinderat (municipal council) decided this (municipality's announcement of 10 March 2026), and the signage has been adjusted. The Badeanstalten (bathing establishments) remain dog-free outside the bathing season too.",
+      "quellen": [
+        "zh_staefa_seeanlagen"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120, cantonal contribution CHF 30",
+      "text": "On its page for the dog registration office, the municipality states a dog fee of CHF 120 and a cantonal contribution of CHF 30.",
+      "quellen": [
+        "zh_staefa_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "police, Goethestrasse 16, CHF 20",
+      "text": "In Stäfa, the dog registration office is run by the Abteilung Polizei (police department) at Goethestrasse 16. You register your dog there, and the municipality links a «Meldeformular Hundehaltung» (dog keeping registration form) for this. Registration costs CHF 20, a late registration CHF 40. The municipality requires proof of valid liability insurance.",
+      "quellen": [
+        "zh_staefa_hundekontrolle",
+        "zh_staefa_polizei"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 for improper animal keeping",
+      "text": "The Polizeiverordnung requires animals to be kept so that nobody is bothered and neither people, animals, the environment nor property are endangered or damaged. For improper animal keeping, the municipality's list of fines states a fixed penalty of CHF 100. In minor cases, a reprimand can be given instead of a fine. Status of the list of fines: November 2022, of the Polizeiverordnung: August 2023.",
+      "quellen": [
+        "zh_staefa_polizeiverordnung",
+        "zh_staefa_ordnungsbussen"
+      ]
+    }
+  ]
+}

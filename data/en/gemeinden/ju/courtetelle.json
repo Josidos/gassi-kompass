@@ -1,0 +1,75 @@
+{
+  "id": "courtetelle",
+  "kanton": "ju",
+  "bfs": 6710,
+  "uebersetzt_aus": "fr",
+  "original": "1afa6102784e",
+  "name": "Courtételle",
+  "ort": "Courtételle",
+  "in_ort": "in Courtételle",
+  "hinweis_heute": "In Courtételle, dogs must be kept on a leash (lead) throughout the built-up area, on public roads and in spaces open to the public.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog per year",
+      "text": "The municipality bills the dog tax every year to dog owners. It is currently CHF 100 per dog. The table of municipal fees gives this amount for the 2025 budget as well as for the 2026 budget. The situation on 1 May of each year decides whether you have to pay the tax. The bill is sent in May.",
+      "quellen": [
+        "ju_courtetelle_chiens",
+        "ju_courtetelle_taxes",
+        "ju_courtetelle_factures"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "throughout the built-up area, public roads, spaces open to the public",
+      "text": "The règlement de police locale (local police regulation) requires dogs to be kept on a leash throughout the built-up area of the municipality. The dog regulation requires a leash on public roads and in spaces open to the public, in particular in cafés, restaurants and public gardens. It is forbidden to let your dog stray; the police are authorised to seize it. The owner of a dangerous dog must muzzle it. You make sure that your dog does not disturb public peace and quiet or public health in any way. Version of the regulations: 1992 (police) and 2002 (dogs).",
+      "quellen": [
+        "ju_courtetelle_police",
+        "ju_courtetelle_reglement_chiens",
+        "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery, schools, playgrounds, food shops",
+      "text": "Dogs are banned from the cemetery, school complexes and playgrounds. Sports and leisure grounds are open to dogs of persons with disabilities kept on a leash. Dogs are not allowed in food shops, laboratories, kitchens and premises for public use, except for the rooms of bars, cafés and restaurants. Version of the regulation: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal administration, with the vaccination record",
+      "text": "You register your dog at the municipal administration, rue Emile Sanglard 5, by presenting its vaccination record. Your dog must also be registered in the national AMICUS database. You also report every change: replacement, sale, disappearance or death of the dog. You can do this through the secure virtual counter of the canton of Jura.",
+      "quellen": [
+        "ju_courtetelle_chiens",
+        "ju_courtetelle_contact"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "not on pavements, public squares and gardens, pick it up",
+      "text": "It is forbidden to take your dog onto pavements, public squares and ornamental gardens to relieve itself. Dog mess stations (canisettes) are located at several spots in the village. You always pick up your dog's droppings and put them in the bins provided for this purpose.",
+      "quellen": [
+        "ju_courtetelle_police",
+        "ju_courtetelle_chiens"
+      ]
+    },
+    {
+      "titel": "By car",
+      "wert": "not in the boot",
+      "text": "It is forbidden to transport a dog in the boot of a car. If you leave your dog in a car, you park it in the shade and leave enough ventilation. When parked for a long time, you leave the dog a container filled with water. Version of the regulation: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 1000",
+      "text": "Subject to special provisions, an infringement of the dog regulation is punished by a fine of up to CHF 1000. The criminal provisions of cantonal and federal law still apply. Version of the regulation: 2002.",
+      "quellen": [
+        "ju_courtetelle_reglement_chiens"
+      ]
+    }
+  ]
+}

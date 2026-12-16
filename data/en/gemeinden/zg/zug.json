@@ -1,0 +1,53 @@
+{
+  "id": "zug",
+  "kanton": "zg",
+  "bfs": 1711,
+  "uebersetzt_aus": "de",
+  "original": "b14f41e42a6c",
+  "name": "City of Zug",
+  "ort": "Zug",
+  "in_ort": "in the city of Zug",
+  "einleitung": "The city of Zug regulates dogs in the Benützungsordnungen (rules of use) of its facilities. In the lido baths, a dog ban applies in summer. In the Badeanlage Brüggli and in the St. Michael cemetery, a leash (lead) requirement applies.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "none since 1 January 2020",
+      "text": "The city of Zug has not charged a dog tax since 1 January 2020.",
+      "quellen": [
+        "zg_zug_hunde"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "lido baths, 1 May to 30 September",
+      "text": "From 1 May up to and including 30 September, a dog ban applies in the Seebad Seeliken, in the Strandbad Chamer Fussweg and in the public bathing facilities Trubikon, Sagiplatzareal, Tellenörtli and Siehbach. Guide dogs are exempt (Benützungsordnung für die Seebäder, § 7).",
+      "quellen": [
+        "zg_zug_seebaeder"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Badeanlage Brüggli, 1 May to 30 September",
+      "text": "In the public Badeanlage Brüggli, a leash requirement for dogs applies from 1 May up to and including 30 September (Benützungsordnung für die Seebäder, § 7).",
+      "quellen": [
+        "zg_zug_seebaeder"
+      ]
+    },
+    {
+      "titel": "Cemetery",
+      "wert": "leash requirement on the whole site",
+      "text": "On the whole site of the St. Michael cemetery, a leash requirement applies for dogs (Benützungsordnung Friedhof St. Michael, § 11).",
+      "quellen": [
+        "zg_zug_friedhof"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Stadthaus reception",
+      "text": "If you keep a dog for the first time, you register at the reception in the Stadthaus (city hall) at Gubelstrasse 22 or by e-mail. The city records you in the AMICUS dog database, after which you receive your identification number and the access details. You report a new home address or a new name to the city, and you record all other changes yourself in AMICUS.",
+      "quellen": [
+        "zg_zug_hunde"
+      ]
+    }
+  ]
+}

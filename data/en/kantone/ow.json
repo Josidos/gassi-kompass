@@ -1,0 +1,146 @@
+{
+  "id": "ow",
+  "uebersetzt_aus": "de",
+  "original": "be0902060553",
+  "kurz": "OW",
+  "wald": {
+    "saison": false,
+    "titel": "Leash requirement in the forest: depending on the municipality",
+    "text": "Cantonal law names no leash (lead) period in the forest. According to the Amt für Wald und Landschaft (Office for Forest and Landscape), however, a leash requirement applies in and along all forests throughout Obwalden except in the municipality of Alpnach (notice as of 2022). It is regulated in the Hundeverordnungen (dog ordinances) of the municipalities, which also state the period. An example: In Sarnen it applies from mid-December to the end of June (ordinance as of 2009).",
+    "quellen": [
+      "ow_leine_2022",
+      "ow_sarnen_hv"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in and along all forests, except in the municipality of Alpnach. The period is named in the Hundeverordnung of your municipality (notice as of 2022)",
+      "in the nature conservation zones all year round, for example Usser Allmend, Städerried and Hinteregg-Andresen (notice as of 2022)",
+      "in all cantonal wildlife quiet zones (Wildruhezonen) from 1 December to 30 April",
+      "in wildlife quiet zones no. 1 to 7 from 1 December to 15 July",
+      "if the cantonal veterinarian has ordered it for your dog"
+    ],
+    "quellen": [
+      "ow_leine_2022",
+      "ow_wildruhe",
+      "ow_vetg"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "not named in cantonal law",
+      "text": "The Hundegesetz (Dog Act, as of 2007) and the Veterinärgesetz (Veterinary Act) of the canton contain no provision on liability insurance. The Hundeverordnung of the municipality of Sarnen does not require it either (ordinance as of 2009). Municipalities can issue further-reaching rules on keeping dogs. What applies in your municipality is stated in its Hundeverordnung.",
+      "quellen": [
+        "ow_hug",
+        "ow_vetg",
+        "ow_sarnen_hv"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Not compulsory",
+      "ton": "note",
+      "wert": "only as a measure in individual cases",
+      "text": "The Veterinärgesetz and the Hundegesetz name no course for all dog owners. In an individual case, the cantonal veterinarian can oblige you to attend a training course with the dog, for example after a reported bite injury.",
+      "quellen": [
+        "ow_vetg",
+        "ow_hug"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Microchip and AMICUS",
+      "text": "Dogs of owners resident in the canton of Obwalden are registered with a microchip in the AMICUS database. Your municipality of residence checks whether the dogs on its territory are identified and registered and reports missing entries to the cantonal veterinarian. You show the dog registration certificate to the police and municipal authorities on request.",
+      "quellen": [
+        "ow_vetg",
+        "ow_abvetg"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "depending on the municipality",
+      "text": "The municipalities can introduce a dog tax by ordinance and set the amount themselves (Hundegesetz as of 2007). They collect the tax on the basis of the data in the dog database. An example: Sarnen charges from CHF 120 per dog and year.",
+      "quellen": [
+        "ow_hug",
+        "ow_vetg",
+        "ow_sarnen_steuer"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "No list",
+      "ton": "note",
+      "wert": "Measures in individual cases",
+      "text": "The Veterinärgesetz and the Hundegesetz name no banned breeds or breeds that require a permit. The cantonal veterinarian orders measures for the individual dog, for example after a bite injury: leash and muzzle requirement, temperament test, training course, ban on keeping dogs, seizure or euthanasia. Measures that another canton has ordered with legal effect also apply in Obwalden.",
+      "quellen": [
+        "ow_vetg",
+        "ow_hug"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Control and cleanliness",
+      "text": "You must have your dog under control at all times and supervise it so that it neither attacks people or animals nor bothers anyone with unreasonable barking. It must not soil pavements, footpaths and hiking trails, other people's gardens, parks, children's playgrounds and, during the growing season, agricultural crops (Hundegesetz as of 2007). Breaches of the Hundegesetz are punished with a fine. Anyone who breaches the Veterinärgesetz or orders of the veterinary bodies is punished with a fine of up to CHF 20 000.",
+      "quellen": [
+        "ow_vet",
+        "ow_hug",
+        "ow_vetg"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "leash requirement in and along forests, except Alpnach",
+    "haft": "not named in cantonal law",
+    "kurs": "no general requirement",
+    "rassen": "no list named",
+    "steuer": "depending on the municipality",
+    "anm": "Microchip and AMICUS"
+  },
+  "umzug": {
+    "text": "Measures that another canton has ordered with legal effect for your dog also apply in the canton of Obwalden.",
+    "quellen": [
+      "ow_vetg"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The cantonal Hundegesetz names no places where dogs are banned. It requires that your dog does not soil certain places and allows the municipalities to issue entry bans (law as of 2007). The Hundeverordnung and the signs of your municipality are binding. One example: Sarnen does not allow dogs at these places (ordinance as of 2009).",
+    "punkte": [
+      "cemeteries, public baths and hospital grounds",
+      "public children's playgrounds and school playgrounds",
+      "public play and sports fields"
+    ],
+    "quellen": [
+      "ow_hug",
+      "ow_sarnen_hv"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Obwalden, the Kantonspolizei (cantonal police) is the reporting office for found pets that have escaped from their owner. You report a dog you have found there.",
+    "punkte": [
+      "Kantonspolizei Obwalden: telephone 041 666 65 00"
+    ],
+    "quellen": [
+      "ur_vdu_tierschutz"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Obwalden, commercial animal care services for more than 5 animals and animal shelters with more than 5 care places need a permit from the Veterinärdienst der Urkantone (veterinary service of the founding cantons). It enforces animal protection law in Uri, Schwyz, Obwalden and Nidwalden.",
+    "punkte": [
+      "You submit the application to the Veterinärdienst in advance. The form is called «Bewilligungsgesuch für die Betreuung, Pflege, Zucht und Haltung von Heimtieren» (permit application for the care, nursing, breeding and keeping of pets). It comes with supplementary forms (personal details sheet, size of the business, animal keeping).",
+      "A permit is granted only if you have completed the necessary training. For this, the Veterinärdienst names subject-specific training independent of any occupation for 6 to 19 animals and, from 20 animals, training as an animal caretaker.",
+      "According to the Veterinärdienst, dog trainers are among those who must report incidents with dangerous dogs to it."
+    ],
+    "quellen": [
+      "ur_vdu_tierschutz"
+    ]
+  }
+}

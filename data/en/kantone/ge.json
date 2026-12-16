@@ -1,0 +1,214 @@
+{
+  "id": "ge",
+  "uebersetzt_aus": "fr",
+  "original": "5da4194b20ef",
+  "kurz": "GE",
+  "wald": {
+    "saison": true,
+    "von": "04-01",
+    "bis": "07-15",
+    "wo": "in the forest",
+    "quellen": [
+      "ge_rchiens",
+      "ge_promenade"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in the forest, 1 April to 15 July",
+      "in the forest for the rest of the year, if you do not have strict control of your dog",
+      "in built-up areas and on public roads open to traffic",
+      "on promenades and waterfront walks, in public gardens and parks and in similar places accessible to the public",
+      "at Geneva International Airport",
+      "on campsites",
+      "on the authorised paths of the protected site of Moulin-de-Vert",
+      "in the reinforced protection perimeter of the waterfowl reserve «Rade et Rhône genevois», according to the signs"
+    ],
+    "quellen": [
+      "ge_rchiens",
+      "ge_promenade"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The cantonal regulation bans dogs from these places, even if kept on a leash (lead). Guide dogs and assistance dogs for people with disabilities are not affected. In an establishment where food is consumed, the dog may enter the dining room if the person in charge allows it.",
+    "punkte": [
+      "places of worship and their outbuildings, cemeteries",
+      "performance venues and hospitals",
+      "schools and their schoolyards",
+      "children's playgrounds and paddling pools",
+      "public baths, beaches and swimming pools, and the Pâquis pier",
+      "premises for the sale or consumption of food",
+      "the lawns, flower beds and plantings of public promenades, gardens and parks",
+      "public parks designated as closed to dogs",
+      "nature reserves (except by derogation in the management plan), forest reserves and areas under an official ban (secteurs mis à ban)",
+      "from October to March, the banks and the water within the perimeter of the waterfowl reserve (the harbour and the course of the Rhône) and in the valleys of the Laire and the Allondon, according to the signs",
+      "all crops"
+    ],
+    "quellen": [
+      "ge_rchiens",
+      "ge_promenade"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for every owner",
+      "text": "You must hold valid liability insurance. The law sets no minimum amount. To obtain the official dog tag (marque de contrôle), you present a certificate stating that the dog is insured for the whole period of validity of the tag.",
+      "quellen": [
+        "ge_lchiens",
+        "ge_rchiens",
+        "ge_marque"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Depends on the dog",
+      "ton": "note",
+      "wert": "test for large dogs",
+      "text": "Dog training courses are not compulsory, but the canton strongly recommends them. The test de maîtrise et de comportement (TMC, control and behaviour test) remains compulsory for large dogs: from 56 cm at the withers and more than 25 kg, both at once. You report such a dog to a recognised dog trainer before it is 18 months old. If you acquire a large dog that is older than 18 months and younger than 8 years, you take the TMC within 3 months of acquiring it. The test can be attempted 3 times within one year. Passing the TMC counts as a permit to keep the dog. Status of the canton's page: 2023.",
+      "quellen": [
+        "ge_tmc",
+        "ge_lchiens",
+        "ge_rchiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "10 days",
+      "ton": "note",
+      "wert": "AMICUS, then official dog tag",
+      "text": "Registering the dog in the AMICUS database is compulsory, within 10 days of acquiring it. If you have never kept a dog, you first register with your town hall or the municipal police to obtain an AMICUS identifier, which you pass on to your vet. A change of address or owner and the death of the dog must also be reported within 10 days. You must be at least 18 years old to keep a dog. From the age of 6 months, your dog wears the annual official dog tag on its collar. You obtain it by 1 April from your municipality, in the City of Geneva from a municipal police station. It is valid until 31 March of the following year and costs between CHF 0 and CHF 24, depending on the municipality. A lost tag is replaced for CHF 20. Your dog also wears a tag showing your telephone contact details. Status of the canton's pages: 2021 and 2023.",
+      "quellen": [
+        "ge_lchiens",
+        "ge_rchiens",
+        "ge_declarer",
+        "ge_detenir",
+        "ge_marque"
+      ],
+      "mehr": {
+        "titel": "Show the documents to present for the tag",
+        "punkte": [
+          "certificate of valid liability insurance",
+          "vaccination record with a valid rabies vaccination",
+          "proof of the dog's registration in AMICUS"
+        ]
+      }
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 50 to the canton, plus the municipality",
+      "text": "The cantonal tax is CHF 50 for the first dog, CHF 70 for the second and CHF 100 for the third and every additional dog. To this are added the centimes additionnels (municipal surcharge) of your municipality, calculated as a percentage of the cantonal tax, as well as CHF 1 per dog for the insurance against damage caused by stray dogs and CHF 4 per dog for the cantonal epizootic fund. The tax is due if you live in the canton, for a dog that is at least 6 months old and has been kept for at least 3 months. It is calculated per quarter of keeping. You receive a first bill once you have kept the dog for 3 full months, payable within 30 days, then an annual bill between October and November. Assistance dogs for people with disabilities and working dogs of the army, the police, customs, environmental rangers or rescue services are exempt, among others. The tax administration publishes the list of centimes additionnels by municipality (status: 2025).",
+      "quellen": [
+        "ge_impot_calcul",
+        "ge_impot_qui",
+        "ge_impot_centimes"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Bans",
+      "ton": "must",
+      "wert": "15 breeds and their crosses",
+      "text": "Dogs of so-called attack breeds or breeds considered dangerous, and their crosses, are banned on cantonal territory. It is forbidden to acquire one. Dogs that were already present before their breed was listed and that hold a permit to keep them remain allowed. They are kept on a leash and wear a so-called basket muzzle as soon as they leave home, also in off-leash areas. They must be neutered or sterilised and pass the TMC every year until they are 8 full years old. The theft or disappearance of such a dog must be reported to the canton immediately. Dogs trained to attack are also banned.",
+      "mehr": {
+        "titel": "Show the list",
+        "punkte": [
+          "American Staffordshire Terrier (Am'staff)",
+          "Boerboel",
+          "Cane Corso",
+          "Dogo Argentino",
+          "Fila Brasileiro",
+          "Mastiff",
+          "Spanish Mastiff",
+          "Neapolitan Mastiff",
+          "Pit Bull",
+          "Presa Canario",
+          "Rottweiler",
+          "Tosa",
+          "Dogue de Bordeaux",
+          "Bullmastiff",
+          "Thai Ridgeback",
+          "crosses of these breeds"
+        ]
+      },
+      "quellen": [
+        "ge_lchiens",
+        "ge_rchiens",
+        "ge_races"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Pick up, control, at most 3 dogs entrusted to you",
+      "text": "You pick up your dog's mess. Outside the places where a leash is compulsory, for example on country paths or in off-leash areas, your dog stays under your control. The canton publishes a map of the off-leash areas and of the public parks closed to dogs. You make sure that your dog does not disturb public peace by barking or howling. Anyone who walks more than three dogs entrusted by third parties needs a permit from the canton and does not lead more than 5 dogs at a time, their own included. You report to the canton serious injuries that your dog causes to a person or another animal, as well as damage to crops. Offences against the loi sur les chiens (Dog Act) are punishable by a fine. The law does not set its amount.",
+      "quellen": [
+        "ge_lchiens",
+        "ge_rchiens",
+        "ge_promenade",
+        "ge_espaces"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "1.4. to 15.7., in the forest",
+    "haft": "compulsory, no minimum amount in the law",
+    "kurs": "no compulsory course, test (TMC) for dogs of more than 25 kg and 56 cm",
+    "rassen": "15 breeds and their crosses banned",
+    "steuer": "CHF 50 to the canton for the first dog, plus the municipality",
+    "anm": "within 10 days in AMICUS, annual official dog tag"
+  },
+  "umzug": {
+    "text": "Anyone who stays in the canton with their dog for less than 3 months does not have to register it in the database, pay the tax or obtain the official dog tag. The listed breeds are banned on the territory of the canton. If the dog lives outside the territory of Geneva and you wish to settle in the canton, an exceptional derogation is possible under cumulative conditions. Among others, you have kept the dog for at least 2 years, it has no history of aggression, it is neutered or sterilised at the latest 6 months after its arrival and it passes the TMC in Geneva within 30 days. The application is sent in writing, before the dog is imported, to the direction de la sécurité sanitaire et de la santé environnementale (health safety and environmental health directorate; on ge.ch still: service de la consommation et des affaires vétérinaires, SCAV, consumer protection and veterinary affairs service), quai Ernest-Ansermet 22, 1205 Geneva.",
+    "quellen": [
+      "ge_lchiens",
+      "ge_rchiens",
+      "ge_races",
+      "ge_roac",
+      "ge_scav"
+    ]
+  },
+  "vermisst": {
+    "text": "If you have lost or found a dog in the canton of Geneva, contact the cantonal pound as soon as possible. It takes in dogs that have strayed on the public highway and looks for their owner. If the owner remains untraceable, the dog is entrusted to an animal protection society to be rehomed.",
+    "punkte": [
+      "Cantonal pound: chemin de la Fourrière 11, 1239 Collex, tel. 022 546 59 77. Dogs are received every day from 9:00 to 11:30 and from 13:30 to 16:00. Return by appointment only.",
+      "Dog found: it is forbidden to take possession of a stray dog. Anyone who picks one up immediately informs the police, the municipal security officers or the canton and hands the animal over to them.",
+      "The canton has delegated the receipt of reports on stray and found dogs to the Société genevoise pour la protection des animaux (Geneva animal protection society) and to Tierdatenbank.ch.",
+      "Return to an owner in Geneva: the dog is registered in their name in AMICUS, wears the official dog tag of the current year and has a valid rabies vaccination. For an owner from another canton, registration in their name in AMICUS is enough. For an owner from abroad: registration in the national database of the country of origin and a valid rabies vaccination. Status of the canton's page: 2023.",
+      "Pound fees and veterinary costs are in principle payable in cash.",
+      "Keeping in the pound lasts in principle 6 days. After that, a dog whose owner remains unknown or who has not been searched for is handed over to an animal protection organisation, on the decision of the cantonal veterinarian.",
+      "Large dog or authorised listed dog: you also report the theft or disappearance to the canton, immediately for a listed dog, within 10 days for a large dog."
+    ],
+    "quellen": [
+      "ge_fourriere",
+      "ge_perdus",
+      "ge_restitution",
+      "ge_rfour",
+      "ge_rchiens",
+      "ge_lchiens"
+    ]
+  },
+  "gewerbe": {
+    "text": "In Geneva, professional dog care (boarding kennel, day care) from 6 dogs and the walking of more than 3 dogs require a permit from the Service de la consommation et des affaires vétérinaires (SCAV, consumer protection and veterinary affairs service). To give dog training courses, you must first hold an approval as a Geneva dog trainer.",
+    "punkte": [
+      "Care: according to the SCAV, caring for dogs or cats up to five animals in total does not require a permit.",
+      "Walking: according to the law, persons who walk more than 3 dogs kept by third parties must be authorised by the department (art. 18 LChiens). The SCAV also counts the person's own dogs. The application is made in writing, duly substantiated, and addressed to the SCAV. The permit is personal and non-transferable.",
+      "While walking, you do not lead more than 5 dogs under your responsibility, your own dogs included (art. 10 RChiens). You must have successfully completed the theoretical training (awareness course) for dog owners. The SCAV organises an approval course.",
+      "Transport of the dogs walked: each transport crate holds only one dog, and transport is limited to journeys between the owners' homes and the place of the walk.",
+      "The department charges fees of CHF 100 to CHF 5000 for all its permits. They are issued only against payment of the fee (art. 42 LChiens)."
+    ],
+    "quellen": [
+      "ge_pro",
+      "ge_chenils",
+      "ge_promeneur",
+      "ge_educateur",
+      "ge_lchiens",
+      "ge_rchiens"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lausanne",
+  "kanton": "vd",
+  "bfs": 5586,
+  "uebersetzt_aus": "fr",
+  "original": "a8c995ffc394",
+  "name": "City of Lausanne",
+  "ort": "Lausanne",
+  "in_ort": "in Lausanne",
+  "einleitung": "Since 2004, Lausanne has been setting up areas for dogs to run free in public parks and on the lakeshore. The city levies its own dog tax, in addition to the cantonal tax.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 190 per dog and year",
+      "text": "The amount includes the municipal tax of CHF 90 and the cantonal tax of CHF 100. The tax is owed by the person who owns the dog on 1 January. One dog per person is exempt, on proof, for recipients of AVS/AI (old-age and disability insurance) supplementary benefits or of the revenu d'insertion (social integration income). A health insurance premium subsidy, PC Familles (family supplementary benefits) or the rente-pont (bridging pension) do not give a right to the exemption.",
+      "quellen": [
+        "vd_lausanne_faq",
+        "vd_lausanne_impot"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 15 days, at the Bureau des impôts (tax office)",
+      "text": "A dog acquired or received during the year, or that stays in the municipality for more than three months, is registered within 15 days at the Bureau des impôts, place Chauderon 9, by telephone, at the counter or with the online form. Registering a new dog costs CHF 20, or CHF 50 in case of omission. Deregistration is also compulsory.",
+      "quellen": [
+        "vd_lausanne_impot",
+        "vd_lausanne_faq"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "according to the signs, off-leash areas in parks",
+      "text": "Most parks and almost all districts have areas for dogs to run free. The city's map distinguishes three types of zones: leash (lead), leash depending on the season, dogs banned. It is indicative, only the official signs are authoritative. The leash requirement from 1 April to 15 July also applies in the forests in the city, at the forest edge and in the adjoining meadows.",
+      "quellen": [
+        "vd_lausanne_zones"
+      ]
+    }
+  ]
+}

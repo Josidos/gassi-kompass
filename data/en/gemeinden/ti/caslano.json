@@ -1,0 +1,52 @@
+{
+  "id": "caslano",
+  "kanton": "ti",
+  "bfs": 5171,
+  "uebersetzt_aus": "it",
+  "original": "5f7da8634e93",
+  "name": "Caslano",
+  "ort": "Caslano",
+  "in_ort": "in Caslano",
+  "hinweis_heute": "In Caslano, your dog must be kept on a leash (lead) at all times on public streets and squares, on school grounds, on sports grounds and in public parks and gardens.",
+  "einleitung": "In Caslano, the local dog rules are set out in the Ordinanza municipale sui cani (municipal ordinance on dogs) of 19 May 2014, updated on 11 November 2024 and 31 August 2026. Other ordinances apply to Piazza Lago, to the path around Monte Sassalto, to the cemetery and to the municipal allotments.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 125 per dog and year",
+      "text": "The municipality levies an annual tax of CHF 125 for each dog registered in the dog register with residence in Caslano. The dog's owner pays it, within 30 days of notification. You do not pay the tax for a dog younger than 3 months, for a dog that died before 1 April or if you took possession of the dog after 30 September. If the dog died before 1 April, you can ask for a refund of the tax you paid.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "at all times, also in Piazza Lago and on the Sassalto path",
+      "text": "It is forbidden to let dogs roam unattended on public streets, squares, school grounds, sports grounds and in public parks and gardens. Dogs of any breed and temperament must be kept on a leash at all times, in particular in places frequented by the public or by other animals. In marked-out and signposted off-leash areas for dogs, the dog may be off the leash. In Piazza Lago and on the path around Monte Sassalto, dogs must strictly be kept on a leash and you must remove dog mess immediately. Version of the ordinances for Piazza Lago and Sassalto: 2004 and 2006.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani",
+        "ti_caslano_piazza_lago",
+        "ti_caslano_sassalto"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery and municipal allotments",
+      "text": "In the cemetery area, it is forbidden to bring in animals of any kind. In the municipal allotments in Via Orti, access for dogs or other animals is forbidden. The Municipio (municipal executive) may also ban dogs from certain zones, streets, parks or public gardens by means of signs, even if they are on a leash. Version of the cemetery regulation: 2013.",
+      "quellen": [
+        "ti_caslano_cimitero",
+        "ti_caslano_orti",
+        "ti_caslano_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 10 000",
+      "text": "Infringements of the dog ordinance are punished with a fine of up to CHF 10 000, for example if the dog is not on a leash, if it runs away or if it enters banned areas. If you do not pick up dog mess, the fine is at least CHF 100. In Piazza Lago and on the path around Monte Sassalto, the fine ranges from CHF 50 to CHF 2000.",
+      "quellen": [
+        "ti_caslano_ordinanza_cani",
+        "ti_caslano_piazza_lago",
+        "ti_caslano_sassalto"
+      ]
+    }
+  ]
+}

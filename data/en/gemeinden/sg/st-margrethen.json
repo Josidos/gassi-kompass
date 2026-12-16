@@ -1,0 +1,53 @@
+{
+  "id": "st-margrethen",
+  "kanton": "sg",
+  "bfs": 3236,
+  "uebersetzt_aus": "de",
+  "original": "7d7655dc527e",
+  "name": "St. Margrethen",
+  "ort": "St. Margrethen",
+  "in_ort": "in St. Margrethen",
+  "einleitung": "St. Margrethen regulates dogs in the Hundereglement (Dog Regulations), which has applied since 1 January 2020. It supplements the cantonal Hundegesetz (Dog Act) with places with a leash (lead) requirement and places where dogs are banned. The Gemeinderat (municipal council) sets the amount of the dog tax in a separate Gebührentarif (fee tariff).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "busy streets and squares, nature reserves, Camping Bruggerhorn",
+      "text": "In addition to the cantonal Hundegesetz, you keep your dog on a leash on busy or much-frequented public roads, paths, pavements and squares and in nature reserves. The annex to the Reglement names the Campingablage Bruggerhorn (camping site) and the nature reserves Käsiweiher and Eselschwanz. In-heat, biting and sick dogs are always on a leash, and biting dogs also always wear a muzzle. The leash requirement can be signposted (Hundereglement, Art. 3 and annex).",
+      "quellen": [
+        "sg_stmargrethen_hundereglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemeteries, playgrounds, lido, sports fields, children's playgrounds",
+      "text": "Dogs are banned in cemetery grounds, on the playgrounds of school grounds, at the Strandbad Bruggerhorn (lido), on sports fields and on children's playgrounds. The annex names the Fussballplatz Rheinau (football pitch), the Kindergartenanlage Fahr, the school grounds Rosenberg, Johannes Brassel (Oberstufenzentrum, lower secondary school centre) and Wiesenau, on the school grounds except on classified roads and paths, and the Strandbadanlage Bruggerhorn. Excepted are guide dogs for the blind, service dogs and dogs with an exemption permit (Hundereglement, Art. 4 and annex).",
+      "quellen": [
+        "sg_stmargrethen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Supervision",
+      "wert": "never unsupervised in the forest, at the forest edge and at night",
+      "text": "In forests, at forest edges and outdoors at night, you must not leave your dog unsupervised. The rules of hunting legislation apply in addition (Hundereglement, Art. 5).",
+      "quellen": [
+        "sg_stmargrethen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipality's dog registration office",
+      "text": "The municipality's dog registration office (Hundekontrollstelle) carries out dog registration. It works together with the AMICUS database and collects the details for the dog tax. The Reglement does not name the amount of the tax; it is in the Gebührentarif of the Gemeinderat. A waiver of the tax is only possible under the cantonal Hundegesetz (Hundereglement, Art. 2, 7 and 8).",
+      "quellen": [
+        "sg_stmargrethen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "Fine, in minor cases a warning",
+      "text": "Anyone who breaks the Hundereglement or orders issued on the basis of it is fined; the Reglement names no maximum amount. In minor cases, it can stay with a warning. If your dog damages or soils public grounds, roads or pavements, the Bauamt (building office) can charge you the costs of cleaning and repair (Art. 6 and 9).",
+      "quellen": [
+        "sg_stmargrethen_hundereglement"
+      ]
+    }
+  ]
+}

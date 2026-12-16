@@ -1,0 +1,58 @@
+{
+  "id": "baar",
+  "kanton": "zg",
+  "bfs": 1701,
+  "uebersetzt_aus": "de",
+  "original": "427746ff8d7c",
+  "name": "Baar",
+  "ort": "Baar",
+  "in_ort": "in Baar",
+  "hinweis_heute": "In Baar, under the Hundereglement (dog regulations), your dog must be kept on a leash (lead) in forests and in the immediate forest area, not only from 1 April to 31 July.",
+  "einleitung": "Baar regulates dog keeping in the Hundereglement of 19 June 1980. In addition, there are rules for playgrounds and public facilities in two ordinances of 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "The dog tax in Baar is CHF 120 per dog subject to registration and year. The department Finanzen/Wirtschaft (finance/economy) invoices it on the reference date. Trained service and protection dogs are exempt, as are guide dogs if the owner is blind. If your dog dies, you pay no tax for a replacement dog until the end of the tax year.",
+      "quellen": [
+        "zg_baar_hundesteuer",
+        "zg_baar_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "residential zones, forest, at night",
+      "text": "Your dog must be kept on a leash in publicly accessible premises such as pubs and shops, in residential zones, in school yards and in parks, in the vicinity of playgrounds and sports grounds, on busy roads, in forests and in the immediate forest area and at night. Hunting dogs during the hunt are excepted in the forest. You always keep dogs in heat, biting dogs and sick dogs on a leash, and biting dogs also wear a muzzle.",
+      "quellen": [
+        "zg_baar_hundereglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, playgrounds, baths",
+      "text": "You must not take dogs into cemeteries, onto playgrounds and sports grounds, into public swimming baths, food shops and sports halls. At playgrounds, you keep your dog on a leash and outside the playground.",
+      "quellen": [
+        "zg_baar_hundereglement",
+        "zg_baar_anlagen",
+        "zg_baar_spielplaetze"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up immediately",
+      "text": "If your dog leaves dog mess on roads, walkways, pavements and school yards, in public facilities or, during the growing season, in agricultural crops, you pick it up immediately. You carry something with you for this.",
+      "quellen": [
+        "zg_baar_hundereglement",
+        "zg_baar_anlagen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerdienste (residents' registration office)",
+      "text": "If you keep a dog for the first time, you report to the Einwohnerdienste beforehand. They enter your personal details in the AMICUS dog database. You report changes of name and address directly to the Einwohnerdienste.",
+      "quellen": [
+        "zg_baar_hundesteuer"
+      ]
+    }
+  ]
+}

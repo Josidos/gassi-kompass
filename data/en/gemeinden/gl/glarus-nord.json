@@ -1,0 +1,37 @@
+{
+  "id": "glarus-nord",
+  "kanton": "gl",
+  "bfs": 1630,
+  "uebersetzt_aus": "de",
+  "original": "ae205fe96ee0",
+  "name": "Municipality of Glarus Nord",
+  "ort": "Glarus Nord",
+  "in_ort": "in the municipality of Glarus Nord",
+  "einleitung": "In the municipality of Glarus Nord the rules of the canton of Glarus apply. The municipality collects part of the dog tax and requires you to pick up your dog's mess in the whole municipal area. The contact point is the Einwohneramt (residents' registration office).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 160 per dog and year",
+      "text": "The dog tax is CHF 105 per dog and year for the municipality of Glarus Nord and CHF 55 for the canton, together CHF 160. The Einwohneramt collects the tax. A kennel flat rate applies to sled dogs and breeding kennels.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "via the cantonal service portal",
+      "text": "You can register your dog in the cantonal service portal. If you acquire a dog or take it over for longer than three months, you report changes of address and of owner to AMICUS within 10 days. If your dog dies, you report this to the Einwohneramt.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up in the whole municipal area",
+      "text": "In the whole municipal area you pick up your dog's mess and dispose of it properly, for example in the Robidog bins. This applies especially on roads, paths, squares, public green spaces, meadows and fields.",
+      "quellen": [
+        "gl_nord_hunde"
+      ]
+    }
+  ]
+}

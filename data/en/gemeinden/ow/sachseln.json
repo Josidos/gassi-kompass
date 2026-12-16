@@ -1,0 +1,56 @@
+{
+  "id": "sachseln",
+  "kanton": "ow",
+  "bfs": 1406,
+  "uebersetzt_aus": "de",
+  "original": "5de8220acbba",
+  "name": "Municipality of Sachseln",
+  "ort": "Sachseln",
+  "in_ort": "in Sachseln",
+  "einleitung": "In Sachseln, the Verordnung über das Halten von Hunden und die Hundesteuer (Ordinance on Keeping Dogs and the Dog Tax) of 11 November 1991 applies, last amended by a Nachtrag (supplement) of 11 February 2008. The Finanzverwaltung (finance administration) of the municipality is responsible for the dog tax and registration.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 for the first dog",
+      "text": "The dog tax is CHF 120 for the first dog and CHF 130 for each further one. For dogs kept for agricultural purposes, you pay CHF 70 for the first dog and CHF 130 for the second and each further one. The invoice comes in the first half of the year. If you get the dog after 30 June, you pay half. After 1 November, you pay nothing in the same year. Exempt are blood-tracking, service, military and guide dogs for the blind.",
+      "quellen": [
+        "ow_sachseln_steuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 30 days at the Finanzverwaltung",
+      "text": "You report a new dog and changes to the Finanzverwaltung within 30 days. As a new dog owner, you first have yourself registered with the municipality. After that, the vet puts a microchip in your dog and reports in AMICUS that you keep it.",
+      "quellen": [
+        "ow_sachseln_steuer",
+        "ow_sachseln_registrierung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Roads, walking paths, forest, premises, grounds",
+      "text": "You keep your dog on a short leash (lead) in publicly accessible premises such as inns and shops, in public grounds, on roads and walking paths, in and along forests and on hiking trails through stocked alpine pastures. Excepted are dogs at livestock operations. In-heat, biting and sick dogs are always on a leash, and biting dogs also with a muzzle (Art. 3). Outside your own property, you must not let your dog roam free; hunting legislation still applies (Art. 4). Ordinance as of 2008.",
+      "quellen": [
+        "ow_sachseln_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemeteries, swimming baths, playgrounds, sports fields",
+      "text": "No dogs in cemeteries, swimming baths and hospital grounds, on public children's playgrounds and on public play and sports fields. Exceptions are possible for dog sport events (Art. 2 of the Hundeverordnung, as of 2008). You must not take your dog into the interior rooms of the municipality's school facilities (provisions as of 2019).",
+      "quellen": [
+        "ow_sachseln_hundeverordnung",
+        "ow_sachseln_benuetzung"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up and dispose of",
+      "text": "When you take your dog into publicly accessible premises and grounds, on public roads and walking paths or through intensively used agricultural land, you pick up its mess and dispose of it. Exempt are guide dogs for the blind and hunting dogs while hunting (Art. 7). Breaches of the ordinance are punished with detention or a fine (Art. 18).",
+      "quellen": [
+        "ow_sachseln_hundeverordnung"
+      ]
+    }
+  ],
+  "hinweis_heute": "In Sachseln, your dog must be kept on a short leash in and along forests all year."
+}

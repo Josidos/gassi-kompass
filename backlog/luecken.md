@@ -224,3 +224,7 @@ Die Glieder der Kette haben jede Originalfassung Satz für Satz gelesen und noti
 - [ ] Zug (ZG), `data/gemeinden/zg/zug.json`: Stadtratsbeschluss Nr. 20.19 vom 15. Januar 2019 (Leinenpflicht auf Spielplätzen und an den Seeuferanlagen) suchen, Amtliche Sammlung der Ratsbeschlüsse, Band 15.
 - [ ] Plateau de Diesse (BE), `data/fr-ch/gemeinden/be/plateau-de-diesse.json`, Karte Hundetaxe: Tarif mit Stand 2021. Im Januar prüfen, ob es einen neueren gibt.
 - [ ] Prilly (VD), `data/fr-ch/gemeinden/vd/prilly.json`: Steuer der Gemeinde fehlt weiter (arrêté d'imposition).
+- [ ] Sachseln (OW), `data/gemeinden/ow/sachseln.json`, Karte zur Leine: «Ausgenommen sind Hunde beim Viehbetrieb». Andere Obwaldner Gemeinden sagen «Viehtrieb». Am Reglement prüfen, welches Wort dort steht (Hinweis des Gegenlesers der englischen Fassung, 16.12.2026).
+- [ ] Brig-Glis (VS), `data/gemeinden/vs/brig-glis.json`, Karte Leine: Der Satz «ausserhalb der von der Gemeinde definierten Gebiete» lässt offen, ob die Leine innerhalb oder ausserhalb dieser Gebiete gilt. Am Merkblatt prüfen und eindeutig schreiben (Hinweis des Gegenlesers, 16.12.2026).
+- [ ] Steffisburg (BE), `data/gemeinden/be/steffisburg.json`, Karte Hundetaxe: Wofür die «Kontrollgebühr» erhoben wird, sagt die Seite nicht. Am Gebührenreglement prüfen (Hinweis des Gegenlesers, 16.12.2026).
+- [ ] St. Margrethen (SG), `data/gemeinden/sg/st-margrethen.json`: «Campingablage Bruggerhorn»: klären, ob ein Campingplatz oder ein Abstellplatz gemeint ist, und das Wort der Quelle nennen (Hinweis des Gegenlesers, 16.12.2026).

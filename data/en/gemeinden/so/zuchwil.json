@@ -1,0 +1,37 @@
+{
+  "id": "zuchwil",
+  "kanton": "so",
+  "bfs": 2534,
+  "uebersetzt_aus": "de",
+  "original": "c40dc9a4db09",
+  "name": "Zuchwil",
+  "ort": "Zuchwil",
+  "in_ort": "in Zuchwil",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 65 per dog and year",
+      "text": "The dog tax in Zuchwil is CHF 65 per dog. Once your dog is registered, the municipality invoices the dog tax every year in April. If you pay the invoice late, it charges a reminder fee of CHF 50.",
+      "quellen": [
+        "so_zuchwil_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "register and deregister with the municipality",
+      "text": "You register your dog with the municipality as soon as it has reached the required age or when you move to Zuchwil. If you move away or the dog dies, you deregister it. The dog registration office and the dog tax are among the tasks of the departments Einwohnerdienste (residents' registration office) and Finanzen (finance).",
+      "quellen": [
+        "so_zuchwil_hundesteuer",
+        "so_zuchwil_abteilung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "cemetery: only on a leash (lead)",
+      "text": "In the cemetery, you keep pets on a leash. Anyone who does not commits an offence under the Friedhofreglement (cemetery regulations) (§ 23, decision of the municipal assembly of 27 June 2022). The Friedensrichter (justice of the peace) rules on it.",
+      "quellen": [
+        "so_zuchwil_friedhof"
+      ]
+    }
+  ]
+}

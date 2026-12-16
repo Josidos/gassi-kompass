@@ -1,0 +1,48 @@
+{
+  "id": "ecublens",
+  "kanton": "vd",
+  "bfs": 5635,
+  "uebersetzt_aus": "fr",
+  "original": "8c70fad20a9d",
+  "name": "Ecublens",
+  "ort": "Ecublens",
+  "in_ort": "in Ecublens",
+  "hinweis_heute": "In Ecublens, dogs must be kept on a leash (lead) in the streets and in pedestrian areas, even a well-trained dog.",
+  "einleitung": "In Ecublens, the police rules on dogs are in the règlement de police (police regulations) of the Association de communes «Sécurité dans l'Ouest lausannois» (association of municipalities), approved in 2011. The fixed penalties, for example for dog mess that is not picked up, are in the municipality's police regulations, amended in 2018.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog, in addition to the cantonal tax",
+      "text": "The municipality levies a tax of CHF 100 per dog and year, in addition to the cantonal tax. This amount is set by the arrêté d'imposition (tax decree) for the years 2023 to 2027, which the Conseil communal (municipal council) adopted on 30 September 2022.",
+      "quellen": [
+        "vd_ecublens_arrete",
+        "vd_ecublens_gestion"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 15 days, at the Service des habitants (residents' registration office)",
+      "text": "A dog acquired or received during the year, or that stays in the municipality for more than three months, is registered within 15 days. You can register it online, at the municipality's virtual counter, or at the counter of the Service des habitants, place du Motty 4, by presenting the vaccination record. A dog that is already registered does not need to be registered again at the start of each year. A dog that has disappeared, been sold or been given away during the year is also reported.",
+      "quellen": [
+        "vd_ecublens_chiens",
+        "vd_ecublens_habitants"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "streets and pedestrian areas",
+      "text": "On public roads and in places accessible to the public, your dog must be kept on a leash, except if it is trained well enough not to bother others, to stay close to you and to come back when called. In the streets and in pedestrian areas, a leash is required for all dogs. You must not let your dog roam. The Municipalité (municipal executive) determines the places and premises where dogs are banned and those where they must be kept on a leash. The inter-municipal police can ban dogs from public events if their presence may disturb order. Version of the regulations: 2011.",
+      "quellen": [
+        "vd_ecublens_intercommunal"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 70 to CHF 150",
+      "text": "Not picking up your dog's mess on public land or next to it costs a fixed penalty of CHF 150. This fine does not apply in forest zones. In a cemetery or columbarium, not keeping your dog on a short leash costs CHF 70. Version of the regulations: 2018.",
+      "quellen": [
+        "vd_ecublens_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "alle",
+  "kanton": "ju",
+  "bfs": 6771,
+  "uebersetzt_aus": "fr",
+  "original": "29850913961e",
+  "name": "Alle",
+  "ort": "Alle",
+  "in_ort": "in Alle",
+  "hinweis_heute": "In Alle, dogs must be kept on a leash (lead) on public roads, in spaces open to the public and on private land accessible to the public.",
+  "einleitung": "The local rules are in the règlement communal concernant la garde et la taxe des chiens (municipal regulation on keeping dogs and the dog tax) of 8 July 2004 and in the règlement de sécurité locale (local safety regulation), in force since 1 July 2025.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 per dog per year",
+      "text": "The dog tax is billed every year to dog owners. It is CHF 50 per dog. Only dogs older than three months on 1 May are subject to it. Assistance dogs and dogs used in a public service are exempt. If you replace a dog during the year, you do not pay a new tax before the next official due date, but you have the new dog identified and report it to the municipal administration. If you do not register your dog or do not pay the tax, the conseil communal (municipal council) can impose a penalty tax of up to twice the annual tax.",
+      "quellen": [
+        "ju_alle_chiens",
+        "ju_alle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public roads, spaces open to the public",
+      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land. Version of the regulation: 2004.",
+      "quellen": [
+        "ju_alle_reglement_chiens",
+        "ju_alle_chiens"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, paddling pools, cemeteries, schools",
+      "text": "Dogs are banned from children's play areas, paddling pools, cemeteries and school complexes, except for dogs for persons with disabilities kept on a leash. They are not allowed in food shops, laboratories, kitchens and premises for public use. In bars, cafés and restaurants, they may enter with the proprietor's consent. Version of the regulation: 2004.",
+      "quellen": [
+        "ju_alle_reglement_chiens",
+        "ju_alle_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal secretariat within 30 days",
+      "text": "You register the acquisition of your dog at the municipal secretariat within 30 days. You also report any change of name or address there directly. Address of the municipality: place de la Gare 1, 2942 Alle.",
+      "quellen": [
+        "ju_alle_chiens",
+        "ju_alle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Dog mess and noise",
+      "wert": "pick it up, no fouling of roads, squares, fountains and ponds",
+      "text": "You make sure that your dog does not foul public roads, in particular pavements and grass verges, or private property. You remove the excrement it leaves on public roads. The local safety regulation of 2025 also forbids letting animals foul public roads, squares and fountains as well as ponds. By day and by night, you make sure that your dog does not disturb public peace and quiet with its barking or howling.",
+      "quellen": [
+        "ju_alle_reglement_chiens",
+        "ju_alle_securite"
+      ]
+    },
+    {
+      "titel": "By car",
+      "wert": "not in a closed boot",
+      "text": "It is forbidden to transport a dog in the closed boot of a car. If you leave your dog in a car, you park it in the shade and leave enough ventilation. When parked for a long time, you leave the dog a container filled with water. Version of the regulation: 2004.",
+      "quellen": [
+        "ju_alle_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50 to CHF 1000, safety regulation CHF 50 to CHF 5000",
+      "text": "If you break the public order rules of the dog regulation, the municipal council can impose a fine of CHF 50 to CHF 1000. An infringement of the local safety regulation is punishable by a fine of CHF 50 to CHF 5000. In minor cases, the municipal council can limit itself to a written reprimand. The criminal provisions of federal and cantonal law still apply.",
+      "quellen": [
+        "ju_alle_reglement_chiens",
+        "ju_alle_securite"
+      ]
+    }
+  ]
+}

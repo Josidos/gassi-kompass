@@ -1,0 +1,72 @@
+{
+  "id": "pratteln",
+  "kanton": "bl",
+  "bfs": 2831,
+  "uebersetzt_aus": "de",
+  "original": "117561b04116",
+  "name": "Pratteln",
+  "ort": "Pratteln",
+  "in_ort": "in Pratteln",
+  "hinweis_heute": "In Pratteln, dogs must be kept on a leash (lead) all year on busy roads, heavily used pavements and squares and on school grounds.",
+  "einleitung": "Pratteln regulates dog keeping in the Reglement über die Hundehaltung (regulations on dog keeping). The annual dog tax is in the Gebührenverordnung (fee ordinance), the fixed penalties in the Polizeireglement (police regulations).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "busy roads, pavements, squares, school grounds",
+      "text": "You keep your dog on a leash on busy roads, on heavily used pavements and squares, at festivals and public events, in public buildings and on school grounds. You must not let it run free unsupervised. The Gemeinderat (municipal council) can order a general leash requirement in certain areas with signs (Hundereglement, § 5 and 6).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, sports and green spaces, swimming pools, cemeteries",
+      "text": "Dogs are not admitted in playgrounds, sports and green spaces, on the Finnenbahn (running track) and the Vitaparcours (fitness trail), in swimming pools, in cemeteries and in nature reserves. The ban also applies without a sign. Guide dogs for the blind and dogs for people with disabilities on duty are excepted (Hundereglement, § 7).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog and year",
+      "text": "For each dog older than 4 months you pay CHF 120 per year. From 1 July you pay only half for the current year. If you give the dog away in the first half of the year, move away or the dog dies, you get half back. If you have already paid in another municipality for the current year, Pratteln charges the tax only afterwards. For a young dog with proven puppy play course and training course, you pay half in the first year.",
+      "quellen": [
+        "bl_pratteln_gebv",
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "in person, within 14 days",
+      "text": "You register your dog in person and bring the necessary documents, in particular proof of insurance. You register young dogs as soon as they are 4 months old, older dogs within 14 days of acquiring them or moving in. If you move away, the dog dies or you give it away, you deregister it within 14 days. For potentially dangerous dogs you also show the cantonal permit to keep the dog (Hundereglement, § 10).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove, fixed penalty CHF 200",
+      "text": "You remove your dog's mess on public and on other people's private land. You throw bags with dog mess into a Robidog bin or another public waste bin, not onto roads, onto properties or into the forest (Hundereglement, § 8).",
+      "quellen": [
+        "bl_pratteln_hundereglement",
+        "bl_pratteln_polr"
+      ]
+    },
+    {
+      "titel": "Dog that has run away",
+      "wert": "report within two days",
+      "text": "You report a dog that has run away or strayed to you within two days to the Gemeindepolizei (municipal police) and the cantonal reporting office for found animals. The dog owner bears the costs (Hundereglement, § 13).",
+      "quellen": [
+        "bl_pratteln_hundereglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalties CHF 100 to CHF 200",
+      "text": "The fixed penalty catalogue of the Polizeireglement lists: leash requirement not complied with CHF 100, ordered leash requirement disregarded CHF 200, access ban for dogs breached CHF 100, dog mess not removed CHF 200, dog let run around free unsupervised CHF 100.",
+      "quellen": [
+        "bl_pratteln_polr"
+      ]
+    }
+  ]
+}

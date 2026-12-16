@@ -1,0 +1,37 @@
+{
+  "id": "thalwil",
+  "kanton": "zh",
+  "bfs": 141,
+  "uebersetzt_aus": "de",
+  "original": "918d5fc0d6a7",
+  "name": "Thalwil",
+  "ort": "Thalwil",
+  "in_ort": "in Thalwil",
+  "einleitung": "In Thalwil, you register your dog with the Einwohnerkontrolle (residents' registration office). The invoice for the dog tax arrives in February.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 200 per year",
+      "text": "The annual tax is CHF 170, plus the cantonal contribution of CHF 30. The municipality invoices in February.",
+      "quellen": [
+        "zh_thalwil_hunde"
+      ]
+    },
+    {
+      "titel": "Reduction",
+      "wert": "Half tax after 30 June",
+      "text": "If your dog turns three months old only after 30 June, you pay half in the current year. If the dog dies before 30 June and you do not get a replacement dog, you receive half the tax back. For police, military, guide and therapy dogs, you can apply to the Sicherheitskommission (security commission) for a reduced tax.",
+      "quellen": [
+        "zh_thalwil_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerkontrolle, within 10 days",
+      "text": "You register your dog within ten days with the Einwohnerkontrolle, also online. Bring: vaccination record, pet passport or dog passport, proof of courses and proof of insurance. Deregistration does not happen by itself: you report it via the online counter.",
+      "quellen": [
+        "zh_thalwil_hunde"
+      ]
+    }
+  ]
+}

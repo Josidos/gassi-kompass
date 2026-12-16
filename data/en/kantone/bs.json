@@ -1,0 +1,177 @@
+{
+  "id": "bs",
+  "uebersetzt_aus": "de",
+  "original": "a353091049c5",
+  "kurz": "BS",
+  "wald": {
+    "saison": true,
+    "von": "04-01",
+    "bis": "07-31",
+    "wo": "in the forest, at the forest edge and on the adjoining meadow",
+    "quellen": [
+      "bs_wjg",
+      "bs_vet"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "at night from 22 to 6 h",
+      "in pubs and restaurants, including garden restaurants and boulevard restaurants",
+      "on public transport",
+      "on very busy streets and squares",
+      "at markets",
+      "for bitches in heat",
+      "everywhere a sign shows the leash (lead) requirement. A list of the canton names these places for Basel, Riehen and Bettingen. In Bettingen, it is the Mattenwegli including the forecourt of the swimming pool entrance.",
+      "in wildlife quiet zones and wildlife protection areas"
+    ],
+    "quellen": [
+      "bs_huv",
+      "bs_vet",
+      "bs_wjg",
+      "bs_zonen"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The canton's Hundeverordnung (Dog Ordinance) names these places. The Veterinäramt (cantonal veterinary office) designates further places and puts up signs.",
+    "punkte": [
+      "food shops, except for dogs that guide or accompany a person with a disability",
+      "children's playgrounds",
+      "cemeteries",
+      "official bathing areas and public swimming pools",
+      "everywhere a dog ban sign is posted"
+    ],
+    "quellen": [
+      "bs_huv",
+      "bs_vet"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for all dogs",
+      "text": "Anyone who keeps a dog must take out liability insurance. For potentially dangerous dogs, the sum insured must be at least CHF 3 million. The insurance must then also cover people who supervise or walk the dog.",
+      "quellen": [
+        "bs_hug",
+        "bs_huv",
+        "bs_vet"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "for new dog owners",
+      "text": "Since 1 April 2025, you must attend a basic course if you keep a dog for the first time. It comprises at least 8 lessons and has no exam. You must complete it within 12 months of taking on the dog. The dog must be at least 4 months old at the start of the course. If you have already kept dogs, you do not have to attend a course. Puppy play sessions do not count as a basic course. Only NHB specialists may offer the basic course. According to the Veterinäramt, the Verband VKAS (association) is responsible for checking, recognising and publishing the courses: the recognised basic courses are on its website.",
+      "quellen": [
+        "bs_kurse",
+        "bs_hug",
+        "bs_huv"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "within 10 days",
+      "text": "You register your dog with the Kantonales Veterinäramt within 10 days of taking it on or moving to the canton, online or at the counter at Schlachthofstrasse 55 in Basel. Every dog needs a microchip and must be registered in the AMICUS dog database through a vet's practice. You also report the sale or death of the dog, or your moving away, within 10 days. The registration tag has no longer been compulsory since 1 April 2025.",
+      "quellen": [
+        "bs_anmelden",
+        "bs_steuer",
+        "bs_huv"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "yearly",
+      "ton": "note",
+      "wert": "CHF 120 to 160",
+      "text": "The dog tax per year is CHF 160 in the city of Basel, CHF 150 in Riehen and CHF 120 in Bettingen. It is owed for dogs from 3 months of age. Every further dog in the same household costs double. The tax year runs from 1 April to 31 March. If you receive supplementary benefits or social assistance, you get a 70 % reduction for the first dog. For more than two dogs, you need a permit from the Veterinäramt, which costs CHF 40 per year.",
+      "quellen": [
+        "bs_anmelden",
+        "bs_steuer",
+        "bs_hug"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Permit",
+      "ton": "must",
+      "wert": "8 breeds",
+      "text": "For potentially dangerous dogs, you need a permit from the Veterinäramt, and you need it before you acquire the dog. This also applies to crossbreeds with these breeds, to the American Bully and Pocket Bully, and to dogs whose appearance suggests one of these breeds. You must be at least 18 years old and have kept a dog before. No other dog may live in the same household. For a Cane Corso without FCI-recognised papers and for an American Bulldog, the Veterinäramt has them assessed from a photo before they are acquired.",
+      "mehr": {
+        "titel": "Show the whole list",
+        "punkte": [
+          "American Staffordshire Terrier",
+          "Bull Terrier (including Miniature Bull Terrier)",
+          "Dobermann",
+          "Dogo Argentino",
+          "Fila Brasileiro",
+          "Pit Bull Terrier",
+          "Rottweiler",
+          "Staffordshire Bull Terrier"
+        ]
+      },
+      "quellen": [
+        "bs_rassen",
+        "bs_hug",
+        "bs_huv"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Dog mess and fines",
+      "text": "You pick up your dog's mess with a dog waste bag and dispose of it in a waste bin. This applies on public ground and on agricultural land. You must not bathe or clean your dog in public fountains, or let it bathe there. For breaches of the leash requirement, a dog ban or the duty to pick up dog mess, the Kantonspolizei (cantonal police) issues a fine of CHF 100.",
+      "quellen": [
+        "bs_huv",
+        "bs_vet"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "1.4. to 31.7., in the forest, at the forest edge and on the adjoining meadow",
+    "haft": "compulsory, at least CHF 3 million for dogs that require a permit",
+    "kurs": "basic course for new dog owners",
+    "rassen": "permit required for 8 breeds",
+    "steuer": "CHF 120 to 160, depending on the municipality",
+    "anm": "within 10 days, Veterinäramt and AMICUS"
+  },
+  "umzug": {
+    "text": "After moving, you register your dog with the Veterinäramt within 10 days. If you move with a dog that requires a permit, you must apply for a keeping permit within 10 days.",
+    "quellen": [
+      "bs_steuer",
+      "bs_rassen"
+    ]
+  },
+  "vermisst": {
+    "text": "In the canton of Basel-Stadt, you report an escaped or found dog to the Schweizerische Tiermeldezentrale (STMZ, Swiss animal reporting centre), online or by telephone. You must also bring a dog you have found to the Kantonales Veterinäramt without delay for identification.",
+    "punkte": [
+      "Dog found: bring it without delay to the Veterinäramt, Schlachthofstrasse 55, 4056 Basel, telephone +41 61 267 58 58. It stays in the animal station of the Veterinäramt until the owner collects it.",
+      "If bringing it is not reasonable for you, in exceptional cases someone from the Veterinäramt can collect the dog during the day, or someone from the police service at night.",
+      "Also report the find to the STMZ as quickly as possible, online or on 0848 357 358. This also applies if you come across a dog without an owner.",
+      "Dog escaped: you must report it to the STMZ, online or on 0900 357 358. The call costs CHF 1.95 per minute. Also inform the Einsatzzentrale (operations centre) of the Kantonspolizei Basel-Stadt on +41 61 267 71 11.",
+      "You can collect your dog from the Veterinäramt within one week. Beforehand, you pay the dog tax, the release fee and the costs of accommodation, food, care and transport. The Veterinäramt makes the final decision on what happens to dogs that are not collected in time."
+    ],
+    "quellen": [
+      "bs_findeltiere"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Basel-Stadt, anyone who commercially looks after more than 5 animals belonging to others per day (24 hours) needs a permit from the Kantonales Veterinäramt. The office assesses whether a service requires a permit according to three criteria: a regular offer, the intention to make a profit or cover costs, and advertising for the service. As an example, the office names dog walking services.",
+    "punkte": [
+      "It does not matter whether the animals are looked after at the same time or one after the other, at home, on the premises of the service or only on walks. Your own animals count only if they are kept in the same facilities as the animals belonging to others.",
+      "You submit the application with a comprehensive description of the service to the Veterinäramt, with the form «Bewilligungsgesuch Betreuung Tiere VABS» (application for a permit for animal care) and the additional personal sheet form. You must document the care regardless of the number of animals.",
+      "Anyone who walks dogs in different cantons follows the dog laws of the canton concerned. The rules on potentially dangerous dogs and the breed lists differ.",
+      "The Veterinäramt decides on the recognition of dog owner training.",
+      "Anyone who trains dogs is obliged to report incidents to the competent office."
+    ],
+    "quellen": [
+      "bs_gewerbe",
+      "bs_huv",
+      "bs_hug"
+    ]
+  }
+}

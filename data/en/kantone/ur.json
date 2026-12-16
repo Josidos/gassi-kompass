@@ -1,0 +1,146 @@
+{
+  "id": "ur",
+  "uebersetzt_aus": "de",
+  "original": "ab5eac2c49b6",
+  "kurz": "UR",
+  "wald": {
+    "saison": true,
+    "von": "04-01",
+    "bis": "07-31",
+    "wo": "in the forest and up to 50 metres from the forest edge",
+    "quellen": [
+      "ur_kjsv",
+      "ur_kjsv_bericht"
+    ]
+  },
+  "leine": {
+    "punkte": [
+      "in the forest and in a strip of 50 metres from the forest edge, 1 April to 31 July. Working dogs are exempt.",
+      "in areas and periods for which the canton, in extraordinary situations, orders dogs to be kept on a leash (lead) to protect game",
+      "where your municipality requires it. Example Silenen: in municipal facilities such as school grounds and public playgrounds and sports grounds (ordinance in force since 1 January 2026)",
+      "Example Andermatt: in the village, in the forest and at forest edges, on busy roads, at events and in public buildings (ordinance as of 2008)",
+      "if the cantonal veterinarian orders it for your dog in an individual case"
+    ],
+    "quellen": [
+      "ur_kjsv",
+      "ur_silenen_hhv",
+      "ur_andermatt_hv",
+      "ur_vetv"
+    ]
+  },
+  "verbot": {
+    "einleitung": "The cantonal Jagdverordnung (Hunting Ordinance) and Veterinärverordnung (Veterinary Ordinance) name no places where dogs are banned. The ordinance and the signs of your municipality are binding. One example: Andermatt does not allow dogs at these places (ordinance as of 2008).",
+    "punkte": [
+      "schools, churches and cemeteries",
+      "hospitals, government offices and food shops",
+      "ski runs, ski practice areas and cross-country ski trails"
+    ],
+    "quellen": [
+      "ur_kjsv",
+      "ur_vetv",
+      "ur_andermatt_hv"
+    ]
+  },
+  "karten": [
+    {
+      "titel": "Liability insurance",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "not named in cantonal law",
+      "text": "The cantonal Veterinärverordnung contains no provision on liability insurance. The ordinances of the municipalities of Silenen and Andermatt that were read do not require it either. Andermatt states that liability for damage and injuries is governed by civil law (ordinance as of 2008). What applies in your municipality is stated in its Hundeverordnung (Dog Ordinance).",
+      "quellen": [
+        "ur_vetv",
+        "ur_silenen_hhv",
+        "ur_andermatt_hv"
+      ]
+    },
+    {
+      "titel": "Course",
+      "marke": "Individual case",
+      "ton": "note",
+      "wert": "only if ordered",
+      "text": "The Veterinärverordnung names no general course requirement. If you do not fulfil your duties as an owner, a bite is reported or your dog stands out in its behaviour, the cantonal veterinarian can order attendance at a training course.",
+      "quellen": [
+        "ur_vetv"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "marke": "Compulsory",
+      "ton": "must",
+      "wert": "Municipality and AMICUS",
+      "text": "Dogs kept in the canton of Uri must be registered in the AMICUS database. Municipalities and the Kantonspolizei (cantonal police) check identification and registration and report unregistered dogs to the cantonal veterinarian. You show the dog registration certificate on request. In addition, you report the dog to your municipality. The period is stated in its ordinance. Examples: In Silenen you report dogs older than three months within 30 days, likewise if you pass the dog on or it dies. Altdorf requires registration or deregistration with the Einwohnerkontrolle (residents' registration office) at the latest 30 days after a change of owner or the death of the dog.",
+      "quellen": [
+        "ur_vetv",
+        "ur_vetr",
+        "ur_silenen_hhv",
+        "ur_altdorf_steuer"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "marke": "Municipality",
+      "ton": "note",
+      "wert": "depending on the municipality",
+      "text": "The dog tax is set out in the ordinance of your municipality. The cantonal Veterinärverordnung does not regulate it. Examples: Altdorf charges CHF 80 per dog and year. Silenen charges CHF 80 per dog and calendar year (ordinance in force since 1 January 2026). In its ordinance, Andermatt names CHF 110 for the first and CHF 160 for every further dog in the household (ordinance as of 2008).",
+      "quellen": [
+        "ur_vetv",
+        "ur_altdorf_steuer",
+        "ur_silenen_hhv",
+        "ur_andermatt_hv"
+      ]
+    },
+    {
+      "titel": "Breeds",
+      "marke": "Individual case",
+      "ton": "note",
+      "wert": "no list named",
+      "text": "The cantonal Veterinärverordnung and Veterinärreglement (veterinary regulations) name no dog breeds. The cantonal veterinarian is the reporting office for incidents with dangerous dogs and orders measures in individual cases: instructions on training and supervision, a leash and muzzle requirement, a temperament test, a training course and, in serious cases, a ban on keeping dogs or seizure. Measures that another canton has ordered with legal effect in an individual case also apply in the canton of Uri.",
+      "quellen": [
+        "ur_vetv",
+        "ur_vetr"
+      ]
+    },
+    {
+      "titel": "Out and about",
+      "marke": "Rule",
+      "ton": "note",
+      "wert": "Dog under control at all times",
+      "text": "You must have your dog under control at all times. Dogs that demonstrably pursue game and whose owner has already been warned once may be neutralised by the game wardens. Bite injuries that need medical or veterinary treatment are reported by doctors, veterinarians, dog trainers, the police and municipalities to the Veterinärdienst der Urkantone (veterinary service of the founding cantons). Whether and where you must pick up dog mess is stated in the ordinance of your municipality. Silenen and Andermatt require it on public land and on other people's land.",
+      "quellen": [
+        "ur_vdu_tierschutz",
+        "ur_kjsv",
+        "ur_silenen_hhv",
+        "ur_andermatt_hv"
+      ]
+    }
+  ],
+  "vergleich": {
+    "wald": "1.4. to 31.7., up to 50 metres from the forest edge",
+    "haft": "not named in cantonal law",
+    "kurs": "only if ordered",
+    "rassen": "no list named",
+    "steuer": "depending on the municipality",
+    "anm": "Municipality and AMICUS"
+  },
+  "vermisst": {
+    "text": "In the canton of Uri, the Kantonspolizei is the reporting office for found pets that have escaped from their owner. You report a dog you have found there.",
+    "punkte": [
+      "Kantonspolizei Uri: telephone 041 874 53 53"
+    ],
+    "quellen": [
+      "ur_vdu_tierschutz"
+    ]
+  },
+  "gewerbe": {
+    "text": "In the canton of Uri, commercial animal care services for more than 5 animals and animal shelters with more than 5 care places need a permit from the Veterinärdienst der Urkantone. It enforces animal protection law in Uri, Schwyz, Obwalden and Nidwalden.",
+    "punkte": [
+      "You submit the application to the Veterinärdienst in advance. The form is called «Bewilligungsgesuch für die Betreuung, Pflege, Zucht und Haltung von Heimtieren» (permit application for the care, nursing, breeding and keeping of pets). It comes with supplementary forms (personal details sheet, size of the business, animal keeping). The Veterinärdienst grants the permit in writing.",
+      "A permit is granted only if you have completed the necessary training. For this, the Veterinärdienst names subject-specific training independent of any occupation for 6 to 19 animals and, from 20 animals, training as an animal caretaker.",
+      "According to the Veterinärdienst, dog trainers are among those who must report incidents with dangerous dogs to it."
+    ],
+    "quellen": [
+      "ur_vdu_tierschutz"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "grenchen",
+  "kanton": "so",
+  "bfs": 2546,
+  "uebersetzt_aus": "de",
+  "original": "688ba4a7f189",
+  "name": "Grenchen",
+  "ort": "Grenchen",
+  "in_ort": "in Grenchen",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 130 per dog and year (as of 2016)",
+      "text": "You pay a dog tax every year for each dog that must be registered. The Gemeinderat (municipal council) sets the amount, between CHF 50 and CHF 200 per dog and year. According to the regulations (version of 2016), an amount of CHF 130 has applied since 1 January 2017 (Gemeinderatsbeschluss 2153 of 25 October 2016). Any charges under cantonal law come on top. The city's Steuerregisteramt (tax register office) is responsible.",
+      "quellen": [
+        "so_grenchen_hundesteuer",
+        "so_grenchen_steuerregister"
+      ]
+    },
+    {
+      "titel": "Reminder fee",
+      "wert": "CHF 50 per reminder",
+      "text": "If you do not pay the dog tax on time, each reminder costs CHF 50 (§ 2 Reglement Hundesteuer, dog tax regulations).",
+      "quellen": [
+        "so_grenchen_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerdienste (residents' registration office), Bahnhofstrasse 23",
+      "text": "If you newly keep a dog in Grenchen, you register using the form «Registrierung neue Hundehalter/in mit Wohnsitz Grenchen» (registration of new dog owner resident in Grenchen). You send it to the Einwohnerkontrolle (residents' registration office), Bahnhofstrasse 23, 2540 Grenchen, or by email to the Einwohnerdienste. They enter the registration in AMICUS.",
+      "quellen": [
+        "so_grenchen_hundekontrolle",
+        "so_grenchen_formular"
+      ]
+    }
+  ]
+}

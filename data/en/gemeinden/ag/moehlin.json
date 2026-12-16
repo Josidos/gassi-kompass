@@ -1,0 +1,54 @@
+{
+  "id": "moehlin",
+  "kanton": "ag",
+  "bfs": 4254,
+  "uebersetzt_aus": "de",
+  "original": "9e2bd52591d3",
+  "name": "Möhlin",
+  "ort": "Möhlin",
+  "in_ort": "in Möhlin",
+  "hinweis_heute": "In Möhlin, according to the Polizeireglement (police regulations), your dog must be kept on a leash (lead) in the forest, not only from 1 April to 31 July.",
+  "einleitung": "Möhlin regulates dog keeping in the joint Polizeireglement of the municipalities of the Regionalpolizei Unteres Fricktal (regional police). The Zentrale Dienste (central services) of the municipality are responsible for registration and dog tax.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog year",
+      "text": "The dog tax is CHF 120 for the dog year. In the canton of Aargau, it runs from May to April. What applies on moving in, on the death of the dog and on exemption from the dog tax is in the municipality's information sheet.",
+      "quellen": [
+        "ag_moehlin_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days at the municipality",
+      "text": "You have your dog registered within 10 days with the municipality and in the AMICUS dog database. This also applies to new names and addresses, change of owner, moving away and death of the dog. You register it with the municipality using the registration form or in person at the counter in the Gemeindebüro (municipal office), Hauptstrasse 36. If you are a dog owner for the first time, you have yourself registered in AMICUS at the Zentrale Dienste or online through the Smart Service Portal. For a dog from abroad, you submit a copy of the dog passport with customs stamp. For a dog with increased potential for danger, you submit the provisional and then the definitive permit to keep it (Halteberechtigung) to the municipality without being asked.",
+      "quellen": [
+        "ag_moehlin_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "streets, paths, grounds, forest",
+      "text": "Your dog must be on a leash on busy streets, on cycle paths, footpaths and squares, in the cemetery, in public playgrounds, sports grounds, school grounds and parks and in the forest. Hunting law still applies. You must not let your dog run unsupervised.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up",
+      "text": "Except in specially designated places, your dog must not soil public land or other people's private land. You pick up the dog mess and dispose of it appropriately.",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 500, deposit from CHF 50",
+      "text": "Breaches of the Polizeireglement are punished by the Gemeinderat (municipal council) with fines of up to CHF 500. If you accept a breach, you can pay a fine deposit against a receipt: CHF 50 if you let your dog run unsupervised or do not keep it on a leash where this is required, in the forest during the breeding and nesting season. CHF 100 is the cost of causing a nuisance through improper keeping of animals. The fine can still be set by a penalty order (Strafbefehl).",
+      "quellen": [
+        "ag_rheinfelden_pr"
+      ]
+    }
+  ]
+}

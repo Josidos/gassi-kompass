@@ -1,0 +1,71 @@
+{
+  "id": "chiasso",
+  "kanton": "ti",
+  "bfs": 5250,
+  "uebersetzt_aus": "it",
+  "original": "678167406228",
+  "name": "Chiasso",
+  "ort": "Chiasso",
+  "in_ort": "in Chiasso",
+  "hinweis_heute": "In Chiasso, dogs of any size must be kept on a leash (lead) at all times throughout the municipal territory.",
+  "einleitung": "In Chiasso, the local dog rules are set out in the Ordinanza municipale sui cani (municipal ordinance on dogs), adopted by the Municipio (municipal executive) on 16 June 2026 and published from 18 June to 18 August 2026. It replaces the 2010 ordinance.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 115 per dog and year",
+      "text": "The Municipio levies an annual tax of CHF 115 for each dog older than 3 months registered in AMICUS, if the owner lives in Chiasso. You do not pay the tax if the dog died before 1 April or if you took possession of it after 30 September of the tax year. The tax is collected once a year: what counts is the entry in the database at the time of issue (art. 5).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "to the Polizia comunale by e-mail",
+      "text": "The arrival of a dog, its death and changes of ownership and address must be notified to the Polizia comunale (municipal police) by e-mail. Every dog must have a microchip registered in AMICUS. For dogs of breeds that require a permit, you submit the application to the Polizia comunale before the dog arrives. The death of the dog must be reported to the database within 10 days (art. 14).",
+      "quellen": [
+        "ti_chiasso_procedura",
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "at all times, throughout the municipal territory",
+      "text": "Dogs of any size must be kept on a leash at all times throughout the municipal territory. It is forbidden to let unattended dogs roam on public ground or on private ground open to public traffic. Dogs of a restricted breed may only be walked one at a time. The following are exempt while working: livestock protection dogs, rescue dogs, police dogs, border guard dogs, army dogs, dogs for people with disabilities and hunting dogs (art. 9).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "green areas of schools and care homes, sports facilities",
+      "text": "You must not walk your dog in the green space reserved as a recreation area of the municipal schools, of the care homes for the elderly, of viale Stoppa, via Comacini, via degli Albrici, via G. Tell, via Bossi, viale Volta, via Soldini, via 1. Agosto and Piazza Boffalora, in the Bosco della Selva area in Pedrinate, in the area of the Centro sportivo in Seseglio, in all sports facilities and wherever there are signs (art. 9).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Off-leash areas",
+      "wert": "off the leash, under supervision",
+      "text": "The Municipio may set up off-leash areas reserved for dogs, marked out or fenced and signposted. There the dog may be off the leash, but you must supervise it at all times. In outlying areas or open countryside you must supervise it, call it back and, if necessary, put it on the leash (art. 10).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up immediately",
+      "text": "Pick up your dog's dog mess immediately on public ground or ground open to public traffic and also on agricultural meadows and pastures. Always carry the necessary material with you. The dog mess, closed in bags, goes into the containers provided (art. 11).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "minimum amounts from CHF 80 to CHF 200",
+      "text": "The Municipio imposes fines with these minimum amounts: CHF 80 for a missing leash, missing muzzle, missing microchip, missing registrations or notifications in the database and missing liability insurance. CHF 100 for an unreported escape and disturbing the peace. CHF 150 for courses not attended. CHF 200 for dog mess not picked up, entering banned areas, not walking dogs one at a time, missing precautions against escape and duties not complied with in off-leash areas. For a first infringement, the Municipio may limit itself to a warning (art. 15).",
+      "quellen": [
+        "ti_chiasso_ordinanza"
+      ]
+    }
+  ]
+}

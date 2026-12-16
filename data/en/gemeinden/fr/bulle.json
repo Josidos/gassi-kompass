@@ -1,0 +1,54 @@
+{
+  "id": "bulle",
+  "kanton": "fr",
+  "bfs": 2125,
+  "uebersetzt_aus": "fr",
+  "original": "c169575b3fc5",
+  "name": "City of Bulle",
+  "ort": "Bulle",
+  "in_ort": "in the city of Bulle",
+  "hinweis_heute": "In Bulle, a leash (lead) is compulsory all year in the town centre and in residential areas, on playgrounds, in public gardens and on sports grounds.",
+  "einleitung": "The municipal regulations on keeping and taxing dogs set the municipal tax, the places where a leash is required and those where dogs are banned.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog per year",
+      "text": "Municipal tax, in addition to the cantonal tax. A dog born or acquired during the year owes the full annual tax. Exempt: assistance dogs, army dogs, police dogs, game warden dogs, avalanche dogs and dogs for searching for injured or dead animals, livestock guardian dogs and active rescue dogs. Evasion of the tax: a fine of CHF 20 to CHF 1000, in addition to the tax due.",
+      "quellen": [
+        "fr_bulle_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "town centre, residential areas, playgrounds and sports grounds",
+      "text": "A leash is compulsory on playgrounds, in public gardens and ornamental gardens, in the town centre and in residential areas and on sports grounds. In the forest, a leash is compulsory from 1 April to 15 July. The rules on nature reserves remain unaffected. Assistance dogs are not affected.",
+      "quellen": [
+        "fr_bulle_chiens"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "schools, municipal buildings, cemeteries",
+      "text": "Dogs are banned in school buildings and grounds, in municipal buildings and in cemeteries. Assistance dogs are not affected.",
+      "quellen": [
+        "fr_bulle_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "without delay, with the residents' registration office",
+      "text": "You report to the municipality's residents' registration office (contrôle des habitants) without delay that you keep a dog. You also report there any change concerning the entry of your dog in the database.",
+      "quellen": [
+        "fr_bulle_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 20 to CHF 1000",
+      "text": "Offences against the rules on the leash, the banned places and fouling are punished by a fine of CHF 20 to CHF 1000, imposed by the municipal council. You can object in writing within ten days. You pick up your dog's droppings and throw them into the municipal facilities provided for this purpose.",
+      "quellen": [
+        "fr_bulle_chiens"
+      ]
+    }
+  ]
+}

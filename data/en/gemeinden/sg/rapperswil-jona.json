@@ -1,0 +1,47 @@
+{
+  "id": "rapperswil-jona",
+  "kanton": "sg",
+  "bfs": 3340,
+  "uebersetzt_aus": "de",
+  "original": "523935e7e70c",
+  "name": "Rapperswil-Jona",
+  "ort": "Rapperswil-Jona",
+  "in_ort": "in Rapperswil-Jona",
+  "hinweis_heute": "In Rapperswil-Jona, according to the Polizeireglement (police regulations), your dog must be kept on a leash (lead) in the forest and at the forest edge from 1 April to 31 July.",
+  "einleitung": "Rapperswil-Jona regulates dog keeping in the Polizeireglement. Since 1 April 2026, it also requires the leash in the forest and at the forest edge from 1 April to 31 July.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 140 per dog and year",
+      "text": "The dog tax in Rapperswil-Jona is CHF 140 per dog and calendar year. It applies to every dog that is older than three months and falls due at the beginning of the calendar year.",
+      "quellen": [
+        "sg_rj_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Residential areas, old town, Seequai, forest in spring",
+      "text": "Your dog must be on a leash in the residential areas and in the old town with the Seequai and Bühler-Allee, in nature reserves, on and next to the playgrounds of school grounds, children's playgrounds, sports and leisure facilities, on public transport, in public buildings and in public grounds without a dog ban. The same applies on the Strandweg from the Hochschule to the level crossing at Kloster Wurmsbach with the Jonadamm from the Stampf to the railway line, on the fitness trail and the Finnenbahn (jogging trail) in the Grunau, on the Weinbergweg between Gubelgässli and the access road to the Goldenberg and on the grounds of the Stiftung Balm on Balmstrasse 49/50. From 1 April to 31 July, the leash also applies in the forest and at the forest edge, except for hunting, rescue and service dogs on duty and in training. Everywhere else, you keep your dog so that it does not endanger or bother itself, third parties or other animals.",
+      "quellen": [
+        "sg_rj_pr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Cemeteries, churches, swimming baths",
+      "text": "You must not take dogs into cemeteries, churches, food shops and swimming baths. Excepted are dogs guided by a visually impaired person and assistance dogs of people with limited mobility. Dogs are not permitted on the play and sports areas of school grounds. Regulations on school grounds as of 2010.",
+      "quellen": [
+        "sg_rj_pr",
+        "sg_rj_schulanlagen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohneramt, then AMICUS",
+      "text": "If you keep a dog for the first time, you first register with the city of Rapperswil-Jona as a dog owner. After that, you have your dog registered in the AMICUS dog database by the vet. The Einwohneramt (residents' registration office) is responsible.",
+      "quellen": [
+        "sg_rj_hundetaxe"
+      ]
+    }
+  ]
+}

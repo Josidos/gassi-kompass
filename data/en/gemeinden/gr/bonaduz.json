@@ -1,0 +1,46 @@
+{
+  "id": "bonaduz",
+  "kanton": "gr",
+  "bfs": 3721,
+  "uebersetzt_aus": "de",
+  "original": "e5efb8bd64df",
+  "name": "Bonaduz",
+  "ort": "Bonaduz",
+  "in_ort": "in Bonaduz",
+  "hinweis_heute": "In Bonaduz, dogs must be kept on a leash (lead) all year within the built-up village area.",
+  "einleitung": "The municipality's dog rules are in the Polizeigesetz (police act) of 27 October 2022, in force since 1 January 2023. The amounts of the fixed penalties are set by the Ordnungsbussenliste (fixed penalty list) of the Gemeindevorstand (municipal executive) of 2 March 2026.",
+  "karten": [
+    {
+      "titel": "Registration",
+      "wert": "every year by 31 January, new dogs within 14 days",
+      "text": "You report every dog to the municipality every year by 31 January. If you take over a dog during the year or it changes owner, you report it within 14 days. The reporting obligation begins as soon as the dog is four months old (Polizeigesetz, Art. 15).",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the built-up village area",
+      "text": "Within the built-up village area you keep your dog on a leash. Outside it you keep it under control at all times and do not let it run without supervision. The Gemeindevorstand can impose further restrictions (Polizeigesetz, Art. 17). The municipality can catch dogs that roam unsupervised and dogs without valid identification. If you do not collect your dog within one month against payment of the expenses for food, custody and care, the municipality can decide what happens to the dog (Art. 16).",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "public buildings",
+      "text": "You must not take animals into public buildings. Guide and assistance dogs are excepted. The Gemeindevorstand can permit exceptions and issue further bans (Polizeigesetz, Art. 17). You remove your dog's mess immediately on public land and on other people's private land.",
+      "quellen": [
+        "gr_bonaduz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "leash requirement disregarded: CHF 100",
+      "text": "The fixed penalty list names for dogs, among others: leash requirement in the settlement area disregarded CHF 100, bans on staying for dogs not observed CHF 100, duty to supervise dogs running free disregarded CHF 100 or CHF 150, dog mess left lying CHF 100 or CHF 200, reporting and registration obligation not met CHF 50 or CHF 100.",
+      "quellen": [
+        "gr_bonaduz_bussen"
+      ]
+    }
+  ]
+}
