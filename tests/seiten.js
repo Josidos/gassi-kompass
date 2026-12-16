@@ -9,6 +9,9 @@
 // Die Themenseiten nach Feld («vermisst», «gewerbe») führen zuoberst die Karte des Bundes und jeden Kanton mit
 // dem Feld samt Quelle, eine Kantonsseite zeigt Abschnitt und Eintrag der Sprungleiste genau dann, wenn ihre Datei
 // das Feld hat. «Hundepension» findet /thema/gewerbe/.
+// Ruhende Themen (THEMEN mit 'bund' oder 'ruht'): Ohne Daten in einer Sprache gibt es dort keine Seite, keinen Eintrag in
+// Sitemap und Suche und keinen Link darauf. Mit Daten gelten die Prüfungen nach Feld, die Karte des Bundes nur, wenn
+// schweiz.json sie hat. Ein Thema nur des Bundes zeigt so viele Karten wie sein Block, jede mit Quelle, und /schweiz/ verlinkt es.
 // Jede Kantonsseite hat genau einen Abschnitt #neuer-hund mit sechs Schritten, deren Links auf eine id derselben
 // Seite führen, die es genau einmal gibt. Keine id kommt auf einer Seite doppelt vor. Jede Seite beginnt mit dem
 // Sprunglink «Zum Inhalt», und sein Ziel gibt es. Jede Gemeindeseite hat «Auf einen Blick» mit einer Zeile je lokaler
@@ -38,7 +41,18 @@ const sollLang = s => (SPRACHEN.find(x => x[1] && s.startsWith(x[1] + '/')) || S
 const THEMEN_PY = fs.readFileSync(path.join(ROOT, 'build.py'), 'utf8').match(/^THEMEN = \[([\s\S]*?)^\]/m)[1];
 const THEMEN = (THEMEN_PY.match(/\{"id": "/g) || []).length;
 const FELDER = [...THEMEN_PY.matchAll(/"feld": "([a-z-]+)"/g)].map(m => m[1]);
+// Ruhende Themen: 'bund' (nur Karten des Bundes, Block themen.<bund> in schweiz.json) oder 'ruht' (Feld der Kantone,
+// Karte des Bundes wahlweise). Ohne Daten in einer Sprache gibt es dort keine Seite, keinen Link und keinen Abschnitt.
+const THEMEN_LISTE = [...THEMEN_PY.matchAll(/\{"id": "([a-z-]+)"([^}]*)\}/g)].map(m => ({ id: m[1], feld: (m[2].match(/"feld": "([a-z-]+)"/) || [])[1], bund: (m[2].match(/"bund": "([a-z-]+)"/) || [])[1], ruht: /"ruht": True/.test(m[2]) }));
 const ordner = (...teile) => { const p = path.join(ROOT, ...teile); return fs.existsSync(p) ? fs.readdirSync(p) : []; };
+const bundVon = dir => fs.existsSync(path.join(ROOT, ...dir, 'schweiz.json')) ? lies(...dir, 'schweiz.json') : {};
+// Hat das Thema in der Sprache dieses Datenordners Daten? Wie thema_da() in build.py.
+function themaDa(t, dir) {
+  const b = bundVon(dir);
+  if (t.bund) return !!(b.themen && b.themen[t.bund]);
+  if (t.ruht) return (b.karten || []).some(c => c.id === t.id) || ordner(...dir, 'kantone').some(f => f.endsWith('.json') && lies(...dir, 'kantone', f)[t.feld]);
+  return true;
+}
 
 function datei(url) {
   let p = decodeURIComponent(url.split('#')[0].split('?')[0]);
@@ -82,6 +96,19 @@ function datei(url) {
     }
   }
 
+  // Ruhende Themen: Adressen, die es nicht geben darf (keine Seite, kein Eintrag in Sitemap und Suche, kein Link)
+  const RUHT = new Set();
+  for (const [lg, pre, dir] of SPRACHEN) {
+    if (!seiten.includes(pre + '/')) continue;
+    for (const t of THEMEN_LISTE) {
+      const adr = `${pre}/thema/${t.id}/`;
+      if (themaDa(t, dir)) { if (!seiten.includes(adr)) fehler.push(`${adr}: Das Thema hat Daten, die Seite fehlt in der Sitemap`); continue; }
+      RUHT.add(adr);
+      if (seiten.includes(adr) || datei(adr)) fehler.push(`${adr}: Das Thema ruht in dieser Sprache, die Seite darf es nicht geben`);
+      if (fs.existsSync(path.join(ROOT, 'assets', `suche-${lg}.json`)) && fs.readFileSync(path.join(ROOT, 'assets', `suche-${lg}.json`), 'utf8').includes(`"${adr}"`)) fehler.push(`${adr}: Das Thema ruht, steht aber im Verzeichnis der Suche`);
+    }
+  }
+
   // Jede Seite, schmal und breit
   for (const breite of [390, 1280]) {
     const ctx = await browser.newContext({ viewport: { width: breite, height: 844 }, deviceScaleFactor: 1 });
@@ -119,6 +146,7 @@ function datei(url) {
       const ortSeite = /^\/([a-z]{2}(?:\/[a-z0-9-]+)?)\/$/.exec(s.replace(/^\/(fr-ch|it-ch|en)(?=\/)/, ''));
       const sollMerken = ortSeite ? ortSeite[1] : null;
       if (sollMerken ? info.merken.length !== 1 || info.merken[0].k !== sollMerken || !info.merken[0].sichtbar : info.merken.length) fehler.push(`${wo}: Knopf «Ort merken» ${sollMerken ? `fehlt, ist versteckt oder trägt nicht die Kennung ${sollMerken}` : 'gehört nicht auf diese Seite'}`);
+      for (const l of new Set(info.links)) if (RUHT.has(l.split('#')[0])) fehler.push(`${wo}: Link auf das ruhende Thema ${l}`);
       for (const w of info.wald) {
         if (!w.heute || !w.datum) fehler.push(`${wo}: Heute-Markierung oder Datum fehlt`);
         if (w.saison === '1' && !/ (must|free)$/.test(w.gross)) fehler.push(`${wo}: Wald-Status wurde nicht gesetzt`);
@@ -133,7 +161,9 @@ function datei(url) {
       const sprache = SPRACHEN.find(x => s.startsWith(x[1] + '/thema/'));
       if (s === (SPRACHEN.find(x => x[1] && s.startsWith(x[1] + '/')) || SPRACHEN[0])[1] + '/') {
         const st = await page.evaluate(() => ({ kantone: document.querySelectorAll('.raster a').length, themen: document.querySelectorAll('.topics:not(.vg-start) a').length, gemeinden: document.querySelectorAll('.index a').length, tabellen: document.querySelectorAll('table').length }));
-        if (st.kantone !== 26 || st.themen !== THEMEN || !st.gemeinden || st.tabellen) fehler.push(`${wo}: Startseite mit ${st.kantone} Kantonstafeln, ${st.themen} Thementafeln, ${st.gemeinden} Links im Gemeindeverzeichnis, ${st.tabellen} Tabellen (soll: 26, ${THEMEN}, mindestens 1, 0)`);
+        const sp0 = SPRACHEN.find(x => x[1] + '/' === s);
+        const sollT = THEMEN_LISTE.filter(t => themaDa(t, sp0[2])).length;
+        if (st.kantone !== 26 || st.themen !== sollT || !st.gemeinden || st.tabellen) fehler.push(`${wo}: Startseite mit ${st.kantone} Kantonstafeln, ${st.themen} Thementafeln, ${st.gemeinden} Links im Gemeindeverzeichnis, ${st.tabellen} Tabellen (soll: 26, ${sollT}, mindestens 1, 0)`);
       }
       const kt = s.match(/^(\/fr-ch|\/it-ch|\/en)?\/([a-z]{2})\/$/);
       if (kt) {
@@ -220,11 +250,23 @@ function datei(url) {
         }
       }
       const feldThema = sprache && FELDER.find(f => s.endsWith(`/thema/${f}/`));
+      const bundThema = sprache && THEMEN_LISTE.find(t => t.bund && s.endsWith(`/thema/${t.id}/`));
       if (feldThema) {
         const soll = ordner(...sprache[2], 'kantone').filter(f => f.endsWith('.json') && lies(...sprache[2], 'kantone', f)[feldThema]).length;
         const t = await page.evaluate(f => ({ kantone: document.querySelectorAll(`details.kt-zeile[data-${f}]`).length, mitQuelle: [...document.querySelectorAll(`details.kt-zeile[data-${f}]`)].filter(x => x.querySelector('.kt-inhalt .src a') && x.querySelector('.kt-inhalt a.text-link')).length, bund: document.querySelectorAll('.card .src a').length, zuerst: !!document.querySelector('.card') && (!document.querySelector('.kt-zeile') || !!(document.querySelector('.card').compareDocumentPosition(document.querySelector('.kt-zeile')) & Node.DOCUMENT_POSITION_FOLLOWING)), tabellen: document.querySelectorAll('table').length }), feldThema);
         if (t.kantone !== soll || t.mitQuelle !== soll) fehler.push(`${wo}: ${t.kantone} Zeilen, davon ${t.mitQuelle} mit Quelle und Link, statt ${soll} (jeder Kanton mit dem Feld '${feldThema}')`);
-        if (!t.bund || !t.zuerst || t.tabellen) fehler.push(`${wo}: Karte des Bundes mit Quelle fehlt oder steht nicht zuoberst, oder die Seite hat eine Tabelle`);
+        const sollBund = (bundVon(sprache[2]).karten || []).some(c => c.id === feldThema);
+        if (sollBund && (!t.bund || !t.zuerst)) fehler.push(`${wo}: Karte des Bundes mit Quelle fehlt oder steht nicht zuoberst`);
+        if (!sollBund && t.bund) fehler.push(`${wo}: zeigt eine Karte, schweiz.json hat keine mit "id": "${feldThema}"`);
+        if (t.tabellen) fehler.push(`${wo}: Die Seite hat eine Tabelle`);
+      } else if (bundThema) {
+        // Thema nur des Bundes: so viele Karten wie der Block, jede mit Quelle, keine Zeile eines Kantons, und /schweiz/
+        // derselben Sprache verlinkt die Seite
+        const block = bundVon(sprache[2]).themen[bundThema.bund];
+        const t = await page.evaluate(() => ({ karten: document.querySelectorAll('[data-thema-bund] .card').length, mitQuelle: [...document.querySelectorAll('[data-thema-bund] .card')].filter(c => c.querySelector('.src a')).length, zeilen: document.querySelectorAll('details.kt-zeile').length }));
+        if (t.karten !== block.karten.length || t.mitQuelle !== t.karten || t.zeilen) fehler.push(`${wo}: ${t.karten} Karten, davon ${t.mitQuelle} mit Quelle, und ${t.zeilen} Zeilen von Kantonen (soll: ${block.karten.length}, alle, keine)`);
+        const bundSeite = datei(sprache[1] + '/schweiz/');
+        if (!bundSeite || !fs.readFileSync(bundSeite, 'utf8').includes(`href="${s}"`)) fehler.push(`${sprache[1]}/schweiz/: verlinkt ${s} nicht`);
       } else if (sprache) {
         const kantone = ordner(...sprache[2], 'kantone').filter(f => f.endsWith('.json')).map(f => f.slice(0, -5));
         const t = await page.evaluate(() => ({ zeilen: [...document.querySelectorAll('details.kt-zeile')].map(x => x.id), mitQuelle: [...document.querySelectorAll('details.kt-zeile')].filter(x => x.querySelector('.kt-inhalt .src a') && x.querySelector('.kt-inhalt a.text-link') && x.querySelector('summary .chip') && !x.querySelector('summary a')).length, karten: document.querySelectorAll('.card').length, tabellen: document.querySelectorAll('table').length }));
