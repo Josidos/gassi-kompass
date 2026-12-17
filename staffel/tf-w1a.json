@@ -1,0 +1,578 @@
+[
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Auf der Jagd nur geeignete Jagdhunde",
+  "schluessel": "ag_jagdv",
+  "zitat": "Auf der Jagd sind zum Aufstöbern, zur Baujagd, zum Vorstehen, zur Nachsuche und zum Apportieren nur geeignete Jagdhunde zu verwenden.",
+  "stelle": "§ 17 Abs. 1"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Nachsuche mit geprüftem Nachsuchehund",
+  "schluessel": "ag_jagdv",
+  "zitat": "muss eine fachgerechte Nachsuche mit einem geprüften Nachsuchehund durchgeführt werden",
+  "stelle": "§ 17 Abs. 5"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Hunde im Einsatz von der Hundetaxe befreit",
+  "schluessel": "ag_huv",
+  "zitat": "Von der Hundetaxe befreit sind Hundehaltende von im Einsatz stehenden",
+  "stelle": "§ 22 Abs. 1"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Leinenpflicht gilt nicht für Jagd- und Polizeihunde",
+  "schluessel": "ag_jagdv",
+  "zitat": "Für Jagd- und Polizeihunde beim Einsatz und bei der Ausbildung gelten diese Einschränkungen nicht.",
+  "stelle": "§ 21 Abs. 2"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Hundetaxe: IRO-Rettungshunde",
+  "schluessel": "ag_huv",
+  "zitat": "Katastrophen- und Flächensuchhunden eines durch die Internationale Rettungshunde Organisation (IRO) zertifizierten Vereins",
+  "stelle": "§ 22 Abs. 1 lit. a"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Hundetaxe: Lawinenhunde ARS",
+  "schluessel": "ag_huv",
+  "zitat": "Lawinenhunden der Alpinen Rettung Schweiz (ARS)",
+  "stelle": "§ 22 Abs. 1 lit. abis"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Hundetaxe: Diensthunde Armee, BAZG, Polizei",
+  "schluessel": "ag_huv",
+  "zitat": "Diensthunden, die in der Armee, beim BAZG oder bei der Polizei eingesetzt werden",
+  "stelle": "§ 22 Abs. 1 lit. e"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Hundetaxe: offizielle Herdenschutzhunde",
+  "schluessel": "ag_huv",
+  "zitat": "Herdenschutzhunden, die durch das Bundesamt für Umwelt (BAFU) gefördert werden (offizielle Herdenschutzhunde)",
+  "stelle": "§ 22 Abs. 1 lit. f"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Hundetaxe: Herdengebrauchshunde mit Direktzahlungen",
+  "schluessel": "ag_huv",
+  "zitat": "weiteren Herdengebrauchshunden (Schäferhunde, Koppelgebrauchshunde, Treibhunde), die von direktzahlungsberechtigten Landwirtschaftsbetrieben eingesetzt werden",
+  "stelle": "§ 22 Abs. 1 lit. g"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Hundetaxe: öffentliche Aufgaben oder Ausbildung",
+  "schluessel": "ag_huv",
+  "zitat": "Hunden, die für öffentliche Aufgaben eingesetzt werden oder dafür in Ausbildung sind",
+  "stelle": "§ 22 Abs. 1 lit. h"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Nachweise an die Gemeinde",
+  "schluessel": "ag_huv",
+  "zitat": "Die Hundehaltenden gemäss Absatz 1 reichen der Gemeinde die für die Befreiung von der Hundetaxe erforderlichen Unterlagen ein.",
+  "stelle": "§ 22 Abs. 2"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Leinenpflicht 1. April bis 31. Juli",
+  "schluessel": "ag_jagdv",
+  "zitat": "Hunde sind im Wald und bis 50 m ab Waldrand vom 1. April bis 31. Juli an der Leine zu führen.",
+  "stelle": "§ 21 Abs. 1"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Katastrophen- und Sanitätshunde Prüfungen 1. August bis 31. März",
+  "schluessel": "ag_jagdv",
+  "zitat": "Anlässe zur Prüfungsvorbereitung sowie Prüfungen von Katastrophen- und Sanitätshunden dürfen im Wald und am Waldrand vom 1. August bis 31. März durchgeführt werden.",
+  "stelle": "§ 21 Abs. 3"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "vorher absprechen",
+  "schluessel": "ag_jagdv",
+  "zitat": "Sie sind mit der Fachstelle und der örtlichen Jagdgesellschaft vorgängig abzusprechen.",
+  "stelle": "§ 21 Abs. 3"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Hetzen und reizen verboten",
+  "schluessel": "ag_huv",
+  "zitat": "auf Menschen oder Tiere zu hetzen,",
+  "stelle": "§ 10 Abs. 1"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Ausnahme Polizeihunde, Schutzdienst",
+  "schluessel": "ag_huv",
+  "zitat": "Ausgenommen sind Polizeihunde und in Schutzdienstausbildung oder im Schutzdienst stehende Hunde.",
+  "stelle": "§ 10 Abs. 2"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Rottweiler Diensthunde ausgenommen",
+  "schluessel": "ag_huv",
+  "zitat": "Ausgenommen sind Rottweiler gemäss Absatz 1 lit. e, die durch das Bundesamt für Zoll und Grenzsicherheit (BAZG) sowie die Polizei als Diensthunde eingesetzt werden.",
+  "stelle": "§ 11 Abs. 2"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Apportierhunde, Wasserjagd",
+  "schluessel": "ag_jagdv",
+  "zitat": "Für die Wasserjagd und die Verlorensuche müssen geprüfte Apportierhunde eingesetzt werden.",
+  "stelle": "§ 17 Abs. 3"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Baujagd mit geprüftem Bodenhund",
+  "schluessel": "ag_jagdv",
+  "zitat": "Die Baujagd ist nur mit einem am Kunstbau geprüften Bodenhund zulässig.",
+  "stelle": "§ 17 Abs. 4"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Nachsuche bei nicht auf Sichtdistanz verendetem Wildtier",
+  "schluessel": "ag_jagdv",
+  "zitat": "Für jedes beschossene oder verunfallte Wildtier, das nicht auf Sichtdistanz verendet ist,",
+  "stelle": "§ 17 Abs. 5"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Kunstbau-Veranstaltungen 4 Wochen vorher melden",
+  "schluessel": "ag_tschv",
+  "zitat": "Der kantonalen Jagdverwaltung ist spätestens 4 Wochen vor Durchführung jede Veranstaltung zu melden, bei der Bodenhunde am Bau abgerichtet oder geprüft werden",
+  "stelle": "§ 10 Abs. 2"
+ },
+ {
+  "kanton": "AG",
+  "datei": "data/kantone/ag.json",
+  "feld": "aufgabe",
+  "angabe": "Kunstbaue bewilligt Departement",
+  "schluessel": "ag_tschv",
+  "zitat": "Das für die Jagd zuständige Departement bewilligt, nach Anhörung des kantonalen Veterinärdienstes, die Kunstbaue zum Abrichten und Prüfen von Bodenhunden",
+  "stelle": "§ 10 Abs. 1"
+ },
+ {
+  "kanton": "AG",
+  "feld": "aufgabe",
+  "ergebnis": "belegt",
+  "dateien": [
+   "data/kantone/ag.json"
+  ],
+  "notiz": "Jagdverordnung §§ 17, 21, Hundeverordnung §§ 10, 11, 22, Tierschutz-Vollzugsverordnung § 10; 7 Punkte."
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Jagdhunde Ausbildung mit Prüfung",
+  "schluessel": "lu_kjsv",
+  "zitat": "Für die Nachsuche, das Vorstehen und Apportieren, die Baujagd sowie die Jagd auf Schwarzwild müssen die Hunde und ihre Führerinnen und Führer eine mit einer Prüfung erfolgreich abgeschlossene Ausbildung",
+  "stelle": "§ 20 Abs. 1"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Steuerbefreiung Überblick",
+  "schluessel": "lu_hug",
+  "zitat": "Von der Steuer befreit sind Halterinnen und Halter von:",
+  "stelle": "§ 8 Abs. 1"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "NHB nicht für Assistenz- oder Diensthunde",
+  "schluessel": "lu_huv",
+  "zitat": "Halterinnen und Halter von Assistenz- oder Diensthunden,",
+  "stelle": "§ 4a Abs. 2 lit. b"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Diensthunde Polizei, öffentliche Dienste",
+  "schluessel": "lu_hug",
+  "zitat": "Diensthunden, die von Polizeiorganen oder von andern öffentlichen Diensten benötigt werden;",
+  "stelle": "§ 8 Abs. 1 lit. a"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Militärhunde",
+  "schluessel": "lu_huv",
+  "zitat": "für Militärhunde ein Verbal für Militärhunde sowie eine Marke für Militärhunde;",
+  "stelle": "§ 10 Abs. 1 lit. b"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Schutz-, Sanitäts-, Katastrophen-, Lawinenhunde",
+  "schluessel": "lu_hug",
+  "zitat": "ausgebildeten Schutz-, Sanitäts-, Katastrophen- und Lawinenhunden, soweit an ihrer Haltung ein öffentliches Interesse besteht;",
+  "stelle": "§ 8 Abs. 1 lit. c"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Nachsuchehunde",
+  "schluessel": "lu_hug",
+  "zitat": "für die Nachsuche geprüften Hunden, die gemäss § 20 Absatz 5 der kantonalen Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel für jede Jagdgesellschaft vorgeschrieben sind;",
+  "stelle": "§ 8 Abs. 1 lit. d"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Assistenzhunde",
+  "schluessel": "lu_hug",
+  "zitat": "ausgebildeten und zur Unterstützung benötigten Assistenzhunden;",
+  "stelle": "§ 8 Abs. 1 lit. e"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Nachweis Diensthunde",
+  "schluessel": "lu_huv",
+  "zitat": "für Diensthunde, die von den Polizeiorganen oder andern öffentlichen Diensten benötigt werden, eine Bescheinigung der vorgesetzten Amtsstelle;",
+  "stelle": "§ 10 Abs. 1 lit. a"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Nachweis Schutz- usw. Hunde",
+  "schluessel": "lu_huv",
+  "zitat": "für ausgebildete Schutz-, Sanitäts-, Katastrophen- und Lawinenhunde ein Leistungsheft der Schweizerischen Kynologischen Gesellschaft bzw. des Schweizerischen Alpen-Clubs sowie ein Ausweis über Einsatzverpflichtungen, die im öffentlichen Interesse liegen;",
+  "stelle": "§ 10 Abs. 1 lit. c"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Nachweis Assistenzhunde",
+  "schluessel": "lu_huv",
+  "zitat": "für Assistenzhunde ein Nachweis über eine entsprechende Ausbildung des Hundes sowie eine Bescheinigung der zuständigen IV-Stelle oder eines Arztes oder einer Ärztin über den Nutzen und die Zweckmässigkeit der Hundehaltung;",
+  "stelle": "§ 10 Abs. 1 lit. e"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "NHB Pflicht",
+  "schluessel": "lu_huv",
+  "zitat": "haben innert 18 Monaten nach Erwerb eines Hundes mit diesem das Nationale Hundehalter-Brevet (NHB) zu bestehen",
+  "stelle": "§ 4a Abs. 1"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "NHB Ausnahme SKG-Prüfung",
+  "schluessel": "lu_huv",
+  "zitat": "Halterinnen und Halter von Hunden, die innert 18 Monaten nach Erwerb des Hundes eine anerkannte Prüfung der Technischen Kommission für das Gebrauchs- und Sporthundewesen der Schweizerischen Kynologischen Gesellschaft bestehen.",
+  "stelle": "§ 4a Abs. 2 lit. c"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Leinenpflicht Wald",
+  "schluessel": "lu_kjsv",
+  "zitat": "Hunde sind vom 1. April bis 31. Juli im Wald und näher als 50 m zum Waldrand an der Leine zu führen.",
+  "stelle": "§ 27 Abs. 1"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Ausnahme Leinenpflicht",
+  "schluessel": "lu_kjsv",
+  "zitat": "Die Einschränkung gilt nicht für Jagd- und Herdenschutzhunde sowie Diensthunde der Polizei und des Rettungswesens beim Einsatz und bei der Ausbildung.",
+  "stelle": "§ 27 Abs. 2"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Aufsicht im Wald",
+  "schluessel": "lu_huv",
+  "zitat": "In Wäldern und an Waldrändern, an Seeufern, entlang von Ufergehölzen und Hecken sowie zur Nachtzeit im Freien dürfen Hunde nicht unbeaufsichtigt gelassen werden.",
+  "stelle": "§ 4 Abs. 2"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Ausnahme Aufsicht",
+  "schluessel": "lu_huv",
+  "zitat": "Davon ausgenommen sind für den Einsatz geeignete und in der Schweiz geprüfte Herdenschutzhunde sowie Diensthunde des Polizei- und Rettungswesens während des Einsatzes und bei der Ausbildung.",
+  "stelle": "§ 4 Abs. 2"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Betretverbot Orte",
+  "schluessel": "lu_huv",
+  "zitat": "Das Mitführen oder Laufenlassen von Hunden in Friedhöfen, Badeanstalten, Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen von Schulhausanlagen und Spiel- und Sportfeldern ist verboten.",
+  "stelle": "§ 2 Abs. 1"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Hundesport Ausnahmebewilligung",
+  "schluessel": "lu_huv",
+  "zitat": "Für hundesportliche Veranstaltungen sind Ausnahmebewilligungen möglich.",
+  "stelle": "§ 2 Abs. 1"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Jagdhunde auf Kulturen",
+  "schluessel": "lu_huv",
+  "zitat": "Zu jagdlichen Zwecken ist das Mitführen und Laufenlassen von Jagdhunden auf angebauten landwirtschaftlichen Kulturen auch ohne Einverständnis der berechtigten Person erlaubt. Die Bestimmungen der Jagdgesetzgebung bleiben vorbehalten.",
+  "stelle": "§ 2 Abs. 3"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Rehwild nur Nachsuche",
+  "schluessel": "lu_kjsv",
+  "zitat": "Für die Jagd auf Rehwild vom 1. Mai bis 30. September dürfen Hunde nur für die Nachsuche eingesetzt werden.",
+  "stelle": "§ 20 Abs. 4"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Nachsuchegespann anfordern",
+  "schluessel": "lu_kjsv",
+  "zitat": "Bei der Jagdausübung muss jede Jagdgesellschaft jederzeit ein für die Nachsuche geprüftes Hundegespann anfordern können.",
+  "stelle": "§ 20 Abs. 5"
+ },
+ {
+  "kanton": "LU",
+  "datei": "data/kantone/lu.json",
+  "feld": "aufgabe",
+  "angabe": "Meldung bis 31. März",
+  "schluessel": "lu_kjsv",
+  "zitat": "Die geprüften Hunde und deren Führerinnen und Führer sind der Dienststelle Landwirtschaft und Wald bis jeweils am 31. März bekannt zu geben.",
+  "stelle": "§ 20 Abs. 6"
+ },
+ {
+  "kanton": "LU",
+  "feld": "aufgabe",
+  "ergebnis": "belegt",
+  "dateien": [
+   "data/kantone/lu.json"
+  ],
+  "notiz": "Hundegesetz § 8, Hundeverordnung §§ 2, 4, 4a, 10, Jagdverordnung §§ 20, 27; 7 Punkte."
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Herdenschutzhund melden",
+  "schluessel": "sg_hug",
+  "zitat": "Wer einen Herdenschutzhund einsetzt, meldet dies der zuständigen Stelle des Kantons.",
+  "stelle": "Art. 13 Abs. 1"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "zuständige Stelle = AVSV",
+  "schluessel": "sg_huv",
+  "zitat": "Zuständige Stelle des Kantons für den Vollzug des Hundegesetzes vom 13. August 2019 ist das Amt für Verbraucherschutz und Veterinärwesen.",
+  "stelle": "Art. 1"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Jagdhunde Prüfung AGJ",
+  "schluessel": "sg_jagdvorschriften",
+  "zitat": "Jagdhunde haben eine von der Arbeitsgemeinschaft für das Jagdhundewesen anerkannte Prüfung bestanden, wenn sie eingesetzt werden:",
+  "stelle": "Art. 21 Abs. 1"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Nachsuche",
+  "schluessel": "sg_jagdvorschriften",
+  "zitat": "a) zur Nachsuche (Schweisshund);",
+  "stelle": "Art. 21 Abs. 1 lit. a"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Apportieren, Vorstehen",
+  "schluessel": "sg_jagdvorschriften",
+  "zitat": "b) zum Apportieren;\nc) zum Vorstehen;",
+  "stelle": "Art. 21 Abs. 1 lit. b, c"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "keine Hundesteuer Blindenführ- und Behindertenhunde",
+  "schluessel": "sg_hug",
+  "zitat": "a) Blindenführ- und Behindertenhunde;",
+  "stelle": "Art. 24 Abs. 2 lit. a"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Info an Wanderwegen",
+  "schluessel": "sg_hug",
+  "zitat": "Die Hundehalterin oder der Hundehalter informiert an den Wanderwegen, die durch das Weidgebiet führen, in geeigneter Weise über die Anwesenheit von Herdenschutzhunden und das korrekte Verhalten gegenüber diesen Hunden.",
+  "stelle": "Art. 13 Abs. 2"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Sorgfaltspflichten besondere Hunde",
+  "schluessel": "sg_hug",
+  "zitat": "Bei Hilfs-, Begleit-, Dienst-, Herdenschutzhunden und dergleichen gelten die Sorgfaltspflichten nach Abs. 1 dieser Bestimmung sowie Art. 8 bis 11 dieses Erlasses unter Berücksichtigung von deren besonderem Einsatzzweck.",
+  "stelle": "Art. 6 Abs. 2"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Art. 8 Leinenpflicht",
+  "schluessel": "sg_hug",
+  "zitat": "Wer einen Hund ausführt, hält diesen an der Leine, wenn andere wirksame Kontrollmöglichkeiten fehlen.",
+  "stelle": "Art. 8"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Art. 10 Zutrittsverbot",
+  "schluessel": "sg_hug",
+  "zitat": "Orte bezeichnen, zu denen Hunde keinen Zutritt haben.",
+  "stelle": "Art. 10"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Art. 11 Kot",
+  "schluessel": "sg_hug",
+  "zitat": "Wer einen Hund ausführt, beseitigt dessen Kot.",
+  "stelle": "Art. 11 Abs. 1"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Schweisshunde 500/1000 m",
+  "schluessel": "sg_jagdvorschriften",
+  "zitat": "Die bestandene 500-Meter-Prüfung gilt bei Schweisshunden für drei Jahre. Sie kann wiederholt werden. Die bestandene 1000-Meter-Prüfung gilt unbefristet.",
+  "stelle": "Art. 21 Abs. 2"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Hundeführer Schweisshund",
+  "schluessel": "sg_jagdvorschriften",
+  "zitat": "Hundeführerinnen und Hundeführer, die einen Schweisshund zur Nachsuche einsetzen, haben an wenigstens einer anerkannten Schweisshundeprüfung erfolgreich einen Hund geführt.",
+  "stelle": "Art. 22 Abs. 2"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "Bewegungsjagd Hunde",
+  "schluessel": "sg_jagdvorschriften",
+  "zitat": "Zur Bewegungsjagd sind nur spurlautjagende Bracken, Laufhunde, Stöberhunde, Dachshunde, Terrier und typenähnliche Mischlingshunde zugelassen.",
+  "stelle": "Art. 24 Abs. 1"
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "weitere zulassen",
+  "schluessel": "sg_jagdvorschriften",
+  "zitat": "Das Amt für Natur, Jagd und Fischerei kann weitere Hunde zur Bewegungsjagd zulassen.",
+  "stelle": "Art. 24 Abs. 2"
+ },
+ {
+  "kanton": "SG",
+  "feld": "aufgabe",
+  "ergebnis": "belegt",
+  "dateien": [
+   "data/kantone/sg.json"
+  ],
+  "notiz": "Hundegesetz Art. 6, 13, 24, Hundeverordnung Art. 1, Jagdvorschriften Art. 21, 22, 24; 6 Punkte."
+ },
+ {
+  "kanton": "SG",
+  "datei": "data/kantone/sg.json",
+  "feld": "aufgabe",
+  "angabe": "keine Hundesteuer (Einleitung)",
+  "schluessel": "sg_hug",
+  "zitat": "Keine Hundesteuer ist zu entrichten für:",
+  "stelle": "Art. 24 Abs. 2"
+ }
+]
