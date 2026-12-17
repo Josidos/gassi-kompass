@@ -121,10 +121,10 @@ Form: `text` nennt in ein bis drei Sätzen das Wichtigste, die strengste Pflicht
 
 Einstiege: Jagdgesetz und Jagdverordnung in der Gesetzessammlung, Seite des Amts für Jagd und Fischerei unter «Wildruhezonen», «Wildschutzgebiete», «Hunde», «Herdenschutz». Texte vom Änderungswächter gibt es schon für (`python3 tools/wandel.py --text <Schlüssel> --suche Hund`): Aargau `ag_jagdv`, Bern `be_wtschv`, Basel-Landschaft `bl_wjg` und `bl_wjv`, Glarus `gl_jagdv` und `gl_wrzv`, Luzern `lu_kjsv`, Nidwalden `nw_jsv` und `nw_wrg`, St. Gallen `sg_jagdg`, `sg_jagdv` und `sg_jagdvorschriften`. Für ein Themenfeld mit mehreren Kantonen darf der Lauf den `quellenleser` einsetzen. Findet sich nach zwei Suchversuchen keine amtliche Quelle: Feld weglassen und den Kanton hier als «zurückgestellt» mit Datum und Grund vermerken. Bei zweisprachigen Kantonen kommt das Feld in beide Originalfassungen, jede aus den Quellen ihrer Sprache. Ist ein Kanton belegt, hakt der Lauf ihn ab.
 
-- [ ] Graubünden (de, it)
-- [ ] Wallis (de, fr)
-- [ ] Bern (de, fr)
-- [ ] Tessin
+- [ ] Graubünden (de, it): Versuch 17.12.2026 ohne Ergebnis: WebFetch meldet für gr-lex.gr.ch «robots.txt nicht lesbar» (Jagdgesetz BR 740.000, Verordnung über die Wildschutzgebiete BR 740.200), der Wächter hat keinen Text. Nächster Ansatz: Abholliste oder Sitzung im Browser.
+- [ ] Wallis (de, fr): Versuch 17.12.2026: Das Ausführungsreglement (SGS 922.100, Stand 1.7.2024) regelt nur Jagdhunde und Schweisshunde (Art. 33, 34, 36), nichts zu wildernden Hunden, Leine oder Ruhezonen. Das Jagdgesetz selbst und der Jahresbeschluss (922.110) sind noch nicht gelesen.
+- [ ] Bern (de, fr): 17.12.2026 nicht begonnen. Wildtierschutzverordnung beim Wächter (Abruf 30.11.2026) zu alt; Art. 3 Kat. E (Leinenpflicht in Wildschutzgebieten) und Art. 7 (Laufenlassen) stehen darin. Erst nach neuem Abruf belegen.
+- [ ] Tessin: Versuch 17.12.2026: Das Regolamento sulla caccia (Art. 36 Leine in Jagdverbotszonen, Art. 37 streunende Hunde) lag nur in der Fassung 2021/2022 vor, die aktuelle Fassung (Tavola sinottica 2026) nicht. Nicht belegt, bleibt offen.
 - [ ] Uri
 - [ ] Schwyz
 - [ ] Obwalden

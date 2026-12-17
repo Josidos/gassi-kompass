@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-17, Lauf: Themenfeld «Wild» für Graubünden, Wallis, Bern, Tessin nicht gelungen
+
+- Takt: Arbeitstag, weil in 9.6 noch Kantone offen sind. Keine Daten geändert, nichts nachgeprüft (Abrufe scheiterten, siehe unten).
+- Graubünden: gr-lex.gr.ch lieferte «robots.txt nicht lesbar». Wallis: Das Ausführungsreglement (Stand 1.7.2024) enthält nichts zu wildernden Hunden, Leine oder Ruhezonen. Bern: Text der Wildtierschutzverordnung vom 30.11.2026 ist zu alt für Qualitätsregel 2. Tessin: nur die alte Fassung des Jagdreglements (2021/2022) abrufbar. Im Zweifel nichts ins Feld geschrieben. Einzelheiten in `BACKLOG.md`, 9.6.
+- Der Wächter nennt viele fällige Dateien (Stand 14.12.2026, unter anderem bs, gr, vs, Gemeinden ZH und LU): im nächsten Lauf nachprüfen.
+- Link-Prüfung: Durchgang vom 11.12.2026 war schon ausgewertet, kein neuer.
+
 ## 2026-12-17, Sitzung in der Nacht: Durchsicht für Suchmaschinen («SEO»)
 
 - Auftrag von Joss um 01:14 Uhr: «Continue with SEO.» Das Stichwort war seit dem 28.11.2026 vorgemerkt: fünf Skills aus `coreyhaines31/marketingskills` lesen, die Seiten damit durchgehen, Befunde an Joss.
