@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-17, Nacht: Alle Gemeinden, Stapel 4
+
+- Neu, in allen vier Sprachen, 21 Gemeinden: Fiesch, Leytron (VS); Bois-d'Amont, Treyvaux, Siviriez (FR); Corbeyrier, Ogens, Borex, Essertines-sur-Rolle (VD); Schwarzenburg, Wilderswil, Hilterfingen, Laupen, Rüti bei Büren, Bühl, Zweisimmen (BE); Lantsch/Lenz (GR); Waldenburg, Seltisberg (BL); Herznach-Ueken (AG); Vezia (TI). Damit 314 Gemeinden.
+- Bühl, Siviriez und Waldenburg: heutiger Betrag der Hundetaxe nicht lesbar oder nicht veröffentlicht, nur der Rahmen aus dem Reglement steht in der Karte.
+- Herznach-Ueken: Polizeireglement Oberes Fricktal nach der Fassung auf der Website Kaisten (Stand 1. Juli 2023).
+- Zu wenig belegte lokale Angaben, keine Seite: Mont-Tramelan, Lütschental, Wangen an der Aare, Bönigen (BE); Gletterens (FR); Lignières (NE); Céligny, Vandoeuvres, Collex-Bossy (GE); Hohentannen (TG); Ottenbach (ZH). In Genf wiederholen die Gemeindeseiten meist das Kantonsrecht.
+
 ## 2026-12-17, Nacht: Alle Gemeinden, Stapel 3
 
 - Neu, in allen vier Sprachen, 26 Gemeinden: Bitsch, Ernen, Termen, Isérables, Vétroz (VS); Corminboeuf, Vuadens, Belmont-Broye, Tentlingen (FR); Villars-le-Terroir (VD); Leissigen, Münchenbuchsee, Perrefitte, Corcelles (BE); Eichberg (SG); Seelisberg (UR); Klingnau, Siglistorf, Schneisingen, Rüfenach, Riniken, Kaisten, Wölflinswil (AG); Braunau (TG); Langenbruck (BL); Büttenhardt (SH). Damit 293 Gemeinden.
@@ -71,11 +78,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Übersetzungen: fünf Sonnet-Agenten, fünf Gegenleser auf Opus. Gefunden und berichtigt: vertauschte Rollen bei Führhunden (BS), falsche Hundeart (VS «Treibhunde», SH «braque»), «und» zu «oder», Hundesteuer als Gebühr (ZH), «Wildhüter» als «wardens» ausserhalb des Glossars und weitere Wortwahl. Nach der Anpassung des deutschen FR-Originals (Ausweis und jährliche Übungen) wurden FR it und en nachgeführt.
 - Offen, bewusst nicht behoben: TI aufgabe «famiglie adottive» steht wörtlich (gemeint vermutlich Pflegefamilien, am Erlass nicht geklärt). FR wild: die beiden Originale stützen sich auf verschiedene Mitteilungen (2022 und 2024). Quellen ohne Zitat: zh_vet, zh_broschuere, vd_rlfaune, vd_laisse, vd_impot, vd_ricc, ge_promenade, ju_milieux_2026 (Angaben aus bestehenden Karten wiederholt, mit Schlüssel KARTE belegt oder Quelle ungelesen). VS: `vs_reglement_impot` zeigt auf die Kopie der Gemeinde Savièse. GR stützt sich auf lexfind, nicht auf gr-lex.gr.ch. Die Jagdverordnung OW endet am 31.12.2026.
 - Aufgeräumt: Einträge der Abholliste mit `fuer: Kanton …` gestrichen (ausser Bern und Schwyz), Protokolle der Aufträge hier zusammengefasst und gelöscht, Vorgabe und Aufgaben der Staffel gelöscht, Backlog 9.6 und 9.7 nachgeführt.
-
-## 2026-12-17, Abend: Staffel «Themenfelder», Welle 1 veröffentlicht
-
-- Neu: Feld `aufgabe` für AG, LU, SG, BL, GL, NW in allen vier Sprachen, dazu die Karte des Bundes «Schutzdienst, Jagd und Zug» auf `/thema/aufgabe/`. Abnahme: 133 Zitate maschinell im Text gefunden, jeder Satz von einem zweiten Agenten gegen seine Belege gelesen, Korrekturen eingearbeitet (BL: Punkt Schutzdienst gestrichen, Ausnahmen der Fachstelle ergänzt; AG: Liste der Befreiungen abschliessend formuliert; SG: Liste der Jagdhunde offen formuliert; GL: Prüfung als eine von mehreren Voraussetzungen; LU: Nachweise und Brevet-Pflicht ergänzt).
-- Übersetzt (18 Dateien, zwei Sonnet-Agenten) und von einem dritten Agenten gegengelesen: drei Sinnfehler behoben (LU fr und it «Hundegespann», NW en «Vorbehalten bleiben»), weitere Wortwahl angepasst.
-- Die Texte von Bern und Schwyz fehlen weiter (`robots.txt`), Welle 2 liegt auf Zweigen und wird abgenommen.
-- Technik: `tests/seiten.js` lief auf diesem Laptop mit Playwright aus einem Ordner ausserhalb des Repositorys (`NODE_PATH`). `abnahme_feld.py` braucht unter Windows `PYTHONUTF8=1`.
 

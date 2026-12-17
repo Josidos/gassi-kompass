@@ -1,0 +1,44 @@
+{
+  "id": "rueti-bei-bueren",
+  "kanton": "be",
+  "bfs": 393,
+  "name": "Rüti bei Büren",
+  "ort": "Rüti bei Büren",
+  "in_ort": "in Rüti bei Büren",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100, auf den Aussenhöfen CHF 50",
+      "text": "Die Hundesteuer beträgt in Rüti bei Büren CHF 100 pro Hund, auf den Aussenhöfen CHF 50 pro Hund. Sie ist für alle Hunde zu entrichten, die am 1. August älter als 3 Monate sind. Die Hundemarken beziehst du bei der Gemeinde. Du musst sie bis spätestens 31. Juli einlösen. Gibst du einen Hund ab, informierst du die Gemeinde, damit du keine unnötigen Rechnungen und Mahnungen bekommst.",
+      "quellen": [
+        "be_ruetibeibueren_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "nicht unbeaufsichtigt, Leinenzwang möglich",
+      "text": "Auf öffentlichem Grund darfst du deinen Hund nicht unbeaufsichtigt frei laufen lassen. Beaufsichtige ihn so, dass er niemanden gefährdet oder belästigt und Wege, Trottoirs, Gärten oder landwirtschaftliche Kulturen nicht verunreinigt oder beschädigt. Der Gemeinderat kann mit einer Allgemeinverfügung Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen sind. Jeder Hund muss eine Kontrollmarke tragen. Stand des Reglements: 1. Juni 2008.",
+      "quellen": [
+        "be_ruetibeibueren_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "aufnehmen und im Sammelbehälter entsorgen",
+      "text": "Den Hundekot musst du aufnehmen und im entsprechenden Sammelbehälter entsorgen (Polizeireglement, Art. 6). Robidogsäcke bekommst du gratis bei der Gemeindeverwaltung. Stand des Reglements: 1. Juni 2008.",
+      "quellen": [
+        "be_ruetibeibueren_polizeireglement",
+        "be_ruetibeibueren_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "mindestens CHF 80, bei Wiederholung bis CHF 1'000",
+      "text": "Wer die Vorschriften zur Hundehaltung missachtet, wird mit einer Busse von mindestens CHF 80 bestraft. Im Wiederholungsfall kann die Busse bis zu CHF 1'000 betragen. Der Gemeinderat setzt einen Kontrolleur ein, der Bussen erteilen darf. Stand des Reglements: 1. Juni 2008.",
+      "quellen": [
+        "be_ruetibeibueren_polizeireglement"
+      ]
+    }
+  ]
+}

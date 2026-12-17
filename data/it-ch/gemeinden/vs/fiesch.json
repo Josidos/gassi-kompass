@@ -1,0 +1,52 @@
+{
+  "id": "fiesch",
+  "kanton": "vs",
+  "bfs": 6057,
+  "uebersetzt_aus": "de",
+  "original": "f9e3012a121f",
+  "name": "Fiesch",
+  "ort": "Fiesch",
+  "in_ort": "a Fiesch",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 141 all'anno",
+      "text": "Per ogni cane di età superiore a 6 mesi a Fiesch è dovuta l'imposta annuale sui cani di CHF 141. Vale se abiti a Fiesch o se vi soggiorni per più di 3 mesi. Contano anche i cani acquistati nel corso dell'anno o che compiono 6 mesi. L'imposta viene riscossa per un anno intero e non è suddivisa in base alla durata della detenzione. Chi non la paga entro marzo può essere perseguito con un'imposta suppletiva e una multa fino al triplo dell'imposta.",
+      "quellen": [
+        "vs_fiesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso l'amministrazione comunale",
+      "text": "I nuovi detentori di cani si annunciano in anticipo presso l'amministrazione comunale. Lì vengono registrati come nuovi detentori nella banca dati AMICUS e ricevono un numero ID personale. Il veterinario o la veterinaria ha bisogno di questo numero per registrare il tuo nuovo cane in AMICUS. Un'assicurazione di responsabilità civile è obbligatoria. Il comprovante lo depositi ogni anno presso l'amministrazione comunale.",
+      "quellen": [
+        "vs_fiesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nelle località e nelle zone abitate",
+      "text": "Tutti i cani devono essere tenuti al guinzaglio all'interno delle località e delle zone abitate ed essere controllati. Fuori dalle località come al loro interno il tuo cane deve restare sotto il tuo controllo.",
+      "quellen": [
+        "vs_fiesch_leinenpflicht"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "non lasciarli sul posto",
+      "text": "Chi su terreni pubblici o su terreni privati di terzi non rimuove gli escrementi dei propri animali viene punito secondo il Polizeireglement (regolamento di polizia).",
+      "quellen": [
+        "vs_fiesch_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 5'000",
+      "text": "Secondo il Polizeireglement viene punito chi non custodisce o non sorveglia gli animali in modo che non mettano in pericolo né disturbino altre persone (art. 4). Lo stesso vale per chi lascia gli escrementi sul posto e per il mancato rispetto di un obbligo di guinzaglio ordinato. Le infrazioni al regolamento sono punite con multe fino a CHF 5'000.",
+      "quellen": [
+        "vs_fiesch_polizeireglement"
+      ]
+    }
+  ]
+}

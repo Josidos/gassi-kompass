@@ -1,0 +1,53 @@
+{
+  "id": "wilderswil",
+  "kanton": "be",
+  "bfs": 594,
+  "uebersetzt_aus": "de",
+  "original": "277dd8abcd68",
+  "name": "Wilderswil",
+  "ort": "Wilderswil",
+  "in_ort": "in Wilderswil",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 90 per year",
+      "text": "The dog tax in Wilderswil is CHF 90. With the revenue, the municipality finances, among other things, a network of dog mess bins across the whole municipality. There you can also get the special bags with which you dispose of dog mess cleanly.",
+      "quellen": [
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Gemeindeschreiberei, AMICUS",
+      "text": "You register your dog at the Gemeindeschreiberei (municipal secretary's office) in Wilderswil. You must also enter it in the AMICUS dog database.",
+      "quellen": [
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "where the municipality orders a leash requirement",
+      "text": "By a general order, the municipal police authority can designate places, squares and streets where dogs must be kept on a leash (lead). You must keep your dogs so that they do not endanger or annoy the public. Status of the regulations: 1 January 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "removal is compulsory",
+      "text": "You are obliged to remove your dog's mess on public land and on other people's private land (Polizeireglement, Art. 21). Status of the regulations: 1 January 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement",
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 100 for keeping and dog mess",
+      "text": "Violations of the duty to keep your dog so that it does not endanger or annoy the public, and of the duty to remove dog mess, are punished with a fine of up to CHF 100 (Art. 21 para. 4). For other violations of the regulations or of orders based on them, a fine of up to CHF 5'000 applies, unless federal or cantonal penal provisions are applicable. In minor cases, a warning may be enough (Art. 28). Status of the regulations: 1 January 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement"
+      ]
+    }
+  ]
+}

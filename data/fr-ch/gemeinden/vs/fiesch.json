@@ -1,0 +1,52 @@
+{
+  "id": "fiesch",
+  "kanton": "vs",
+  "bfs": 6057,
+  "uebersetzt_aus": "de",
+  "original": "f9e3012a121f",
+  "name": "Fiesch",
+  "ort": "Fiesch",
+  "in_ort": "à Fiesch",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 141 par an",
+      "text": "Pour chaque chien de plus de 6 mois, l'impôt annuel sur les chiens de CHF 141 est dû à Fiesch. Cela s'applique si vous habitez à Fiesch ou si vous y séjournez plus de 3 mois. Les chiens acquis dans le courant de l'année ou qui atteignent l'âge de 6 mois comptent aussi. L'impôt est perçu pour une année entière et n'est pas réparti selon la durée de détention. Qui ne le paie pas d'ici à mars s'expose à un rappel d'impôt et à une amende pouvant aller jusqu'au triple de l'impôt.",
+      "quellen": [
+        "vs_fiesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès de l'administration communale",
+      "text": "Les nouveaux détenteurs de chiens s'annoncent au préalable auprès de l'administration communale. Ils y sont enregistrés comme nouveaux détenteurs dans la banque de données AMICUS et reçoivent un numéro d'ID de personne. Le vétérinaire a besoin de ce numéro pour enregistrer votre nouveau chien dans AMICUS. Une assurance responsabilité civile est obligatoire. Vous déposez chaque année la preuve auprès de l'administration communale.",
+      "quellen": [
+        "vs_fiesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "à l'intérieur des localités et des zones habitées",
+      "text": "Tous les chiens doivent être tenus en laisse à l'intérieur des localités et des zones habitées et être maîtrisés. Hors des localités comme à l'intérieur, votre chien doit rester sous votre contrôle.",
+      "quellen": [
+        "vs_fiesch_leinenpflicht"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ne pas les laisser sur place",
+      "text": "Qui ne ramasse pas les crottes de ses animaux sur des terrains publics ou sur des terrains privés appartenant à des tiers est puni conformément au Polizeireglement (règlement de police).",
+      "quellen": [
+        "vs_fiesch_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5'000",
+      "text": "Selon le Polizeireglement, est puni quiconque ne garde pas ou ne surveille pas ses animaux de manière qu'ils ne mettent personne en danger et n'importunent personne (art. 4). Il en va de même pour le fait de laisser des crottes sur place et pour le non-respect d'une obligation de laisse ordonnée. Les infractions au règlement sont punies d'amendes jusqu'à CHF 5'000.",
+      "quellen": [
+        "vs_fiesch_polizeireglement"
+      ]
+    }
+  ]
+}

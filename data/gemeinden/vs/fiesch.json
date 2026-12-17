@@ -1,0 +1,51 @@
+{
+  "id": "fiesch",
+  "kanton": "vs",
+  "bfs": 6057,
+  "name": "Fiesch",
+  "ort": "Fiesch",
+  "in_ort": "in Fiesch",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 141 pro Jahr",
+      "text": "Für jeden Hund, der älter als 6 Monate ist, fällt in Fiesch die jährliche Hundesteuer von CHF 141 an. Das gilt, wenn du in Fiesch wohnst oder dich länger als 3 Monate in Fiesch aufhältst. Hunde, die im Lauf des Jahres angeschafft werden oder 6 Monate alt werden, zählen auch. Die Steuer wird für ein ganzes Jahr erhoben und nicht nach der Haltedauer aufgeteilt. Wer sie bis im März nicht bezahlt, kann mit einer Nachsteuer und einer Busse bis zum Dreifachen der Steuer belangt werden.",
+      "quellen": [
+        "vs_fiesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeverwaltung",
+      "text": "Neue Hundehalter melden sich vorgängig bei der Gemeindeverwaltung. Sie werden dort als neue Halter in der Datenbank AMICUS erfasst und bekommen eine Personen-ID-Nummer. Die Tierärztin oder der Tierarzt braucht diese Nummer, um deinen neuen Hund in AMICUS zu erfassen. Eine Haftpflichtversicherung ist Pflicht. Den Nachweis hinterlegst du jährlich bei der Gemeindeverwaltung.",
+      "quellen": [
+        "vs_fiesch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "innerorts und in bewohnten Gebieten",
+      "text": "Alle Hunde müssen innerhalb der Ortschaften und der bewohnten Gebiete an der Leine geführt werden und kontrolliert sein. Ausserorts wie innerorts muss dein Hund unter deiner Kontrolle stehen.",
+      "quellen": [
+        "vs_fiesch_leinenpflicht"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "nicht liegen lassen",
+      "text": "Wer auf öffentlichen Grundstücken oder auf privaten Grundstücken Dritter den Kot seiner Tiere nicht beseitigt, wird nach dem Polizeireglement bestraft.",
+      "quellen": [
+        "vs_fiesch_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5'000",
+      "text": "Laut Polizeireglement wird bestraft, wer Tiere nicht so verwahrt oder beaufsichtigt, dass sie andere weder gefährden noch belästigen (Art. 4). Dasselbe gilt für das Liegenlassen von Kot und für das Missachten eines angeordneten Leinenzwangs. Widerhandlungen gegen das Reglement werden mit Bussen bis CHF 5'000 bestraft.",
+      "quellen": [
+        "vs_fiesch_polizeireglement"
+      ]
+    }
+  ]
+}

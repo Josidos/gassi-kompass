@@ -1,0 +1,53 @@
+{
+  "id": "essertines-sur-rolle",
+  "kanton": "vd",
+  "bfs": 5856,
+  "name": "Essertines-sur-Rolle",
+  "ort": "Essertines-sur-Rolle",
+  "in_ort": "à Essertines-sur-Rolle",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Annonce",
+      "wert": "au contrôle des habitants, 2 semaines ou 15 jours",
+      "text": "Selon la page «Contrôle des habitants», vous déclarez votre chien directement au guichet du contrôle des habitants de la commune, dans un délai de 2 semaines dès son acquisition, en présentant le carnet de vaccination. La page «Vivre à Essertines-sur-Rolle» indique un délai de 15 jours. En cas de donation ou de décès, vous l'annoncez aussi à l'administration communale. Le décès se communique par écrit, avec la confirmation du vétérinaire.",
+      "quellen": [
+        "vd_essertines_controle",
+        "vd_essertines_vivre"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "forêt et vignes, selon la page de la commune",
+      "text": "Selon la page de la commune, lors de promenades en forêt, les chiens doivent être tenus en laisse du 15 avril au 15 juillet et en tout temps dans les vignes. Le règlement général de police prévoit que la Municipalité peut définir des lieux publics où les chiens doivent être tenus en laisse. Version du règlement: adopté par la Municipalité le 5 août 2024.",
+      "quellen": [
+        "vd_essertines_vivre",
+        "vd_essertines_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "herbages et cultures, cimetières, préaux et terrains scolaires",
+      "text": "Selon le règlement général de police, vous prenez toutes les mesures utiles pour empêcher votre animal de pénétrer dans les herbages et cultures de toutes natures, dans les cimetières, les préaux et les terrains scolaires. La Municipalité peut en plus définir des lieux publics dont l'accès est interdit aux chiens. Version du règlement: adopté par la Municipalité le 5 août 2024.",
+      "quellen": [
+        "vd_essertines_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "à ramasser",
+      "text": "Selon le règlement général de police, il est interdit de déposer, répandre ou déverser des excréments humains ou animaux, ou de ne pas ramasser les excréments de personnes ou d'animaux placés sous votre responsabilité. Vous empêchez aussi votre animal de salir la voie publique, les trottoirs, les parcs et les promenades. Version du règlement: adopté par la Municipalité le 5 août 2024.",
+      "quellen": [
+        "vd_essertines_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 150 pour des excréments non ramassés, CHF 70 au cimetière",
+      "text": "Sur le domaine public, déposer, répandre ou déverser des excréments d'animaux, ou ne pas ramasser ceux d'un animal placé sous votre responsabilité, coûte une amende d'ordre de CHF 150. Introduire des chiens ou d'autres animaux dans un cimetière ou un columbarium coûte CHF 70. La police et les membres assermentés du personnel communal peuvent infliger ces amendes. Version du règlement: adopté par la Municipalité le 5 août 2024.",
+      "quellen": [
+        "vd_essertines_police"
+      ]
+    }
+  ]
+}

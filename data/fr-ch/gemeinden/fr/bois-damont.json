@@ -1,0 +1,43 @@
+{
+  "id": "bois-damont",
+  "kanton": "fr",
+  "bfs": 2238,
+  "name": "Bois-d'Amont",
+  "ort": "Bois-d'Amont",
+  "in_ort": "à Bois-d'Amont",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 75 par an et par chien",
+      "text": "Selon la page «Impôts et taxes» de la commune, l'impôt sur les chiens est de CHF 75 par an et par chien.",
+      "quellen": [
+        "fr_boisdamont_taxes"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration communale",
+      "text": "Si vous devenez propriétaire d'un chien, vous devez vous annoncer auprès de l'administration communale. Selon la page de la commune, les communes enregistrent les nouveaux détenteurs de chien, de même que les changements d'adresse ou le décès du chien.",
+      "quellen": [
+        "fr_boisdamont_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "quartiers d'habitation et centres des villages",
+      "text": "Selon la page de la commune, le règlement communal de police prévoit la tenue en laisse dans les quartiers d'habitation et au centre des villages. La même page rappelle que du 1er avril au 15 juillet, les chiens doivent être tenus en laisse en forêt.",
+      "quellen": [
+        "fr_boisdamont_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux et de sport, cimetières, aires de pique-nique",
+      "text": "Selon la page de la commune, le règlement communal de police prévoit des espaces interdits aux chiens, tels que les places de jeux et de sport, les enceintes des cimetières, ainsi qu'à proximité et sur les aires de pique-nique.",
+      "quellen": [
+        "fr_boisdamont_chiens"
+      ]
+    }
+  ]
+}

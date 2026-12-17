@@ -1,0 +1,63 @@
+{
+  "id": "lantsch-lenz",
+  "kanton": "gr",
+  "bfs": 3513,
+  "uebersetzt_aus": "de",
+  "original": "b31e7851e048",
+  "name": "Lantsch/Lenz",
+  "ort": "Lantsch/Lenz",
+  "in_ort": "in Lantsch/Lenz",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 75 first dog, CHF 100 each further dog",
+      "text": "You pay a tax for every dog over three months old kept in Lantsch/Lenz. It is CHF 75 for the first dog and CHF 100 for each further dog in the same household. If you do not keep the dog for the whole year, the tax is calculated proportionally, for at least three months. Assessment and invoice come at the start of the year. You must report the dog to the municipality within 30 days. Exempt are police, avalanche and search dogs, guide dogs for the blind and hearing dogs for the deaf, blood-tracking dogs with a valid permit from the Bündner Schweisshunde-Club (Graubünden blood-tracking dog club) and registered livestock guardian dogs.",
+      "quellen": [
+        "gr_lantschlenz_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days at the municipality",
+      "text": "You must report keeping a dog, every change of owner and the death of a dog to the municipality within 10 days. You also register the dog in AMICUS. For the tax, you must report the dog to the municipality within 30 days. Status of the Polizeigesetz (police act): 3 December 2008.",
+      "quellen": [
+        "gr_lantschlenz_hunde",
+        "gr_lantschlenz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "residential areas and wildlife quiet zones",
+      "text": "On the whole municipal territory you must not let dogs run free without supervision. Outside secured areas, you keep your dog on a leash (lead) in the whole residential area, except in your own private area, and in wildlife quiet zones (Wildruhezonen). Outside these areas too, you must make sure that your dog does not endanger or bother people or animals in any way. Your dog must not bathe in fountains. Status of the Polizeigesetz: 3 December 2008.",
+      "quellen": [
+        "gr_lantschlenz_polizeigesetz",
+        "gr_lantschlenz_hunde"
+      ]
+    },
+    {
+      "titel": "Fields",
+      "wert": "no free running in the growing season",
+      "text": "During the growing season, from 1 April or 1 May to 15 November, unauthorised people are not allowed to enter agricultural land. Dogs must not run free there. Toys for throwing must not be thrown into fields or left there. The municipality gives as its reason the parasite Neospora caninum in dog mess, which can cause infertility, miscarriages and stillbirths in cows.",
+      "quellen": [
+        "gr_lantschlenz_hunde"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove immediately",
+      "text": "You must remove dog mess immediately on the whole municipal territory, on public and private land. Dispose of it properly, for example in Robidog bins. Status of the Polizeigesetz: 3 December 2008.",
+      "quellen": [
+        "gr_lantschlenz_polizeigesetz",
+        "gr_lantschlenz_hunde"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 10'000, fixed penalties up to CHF 300",
+      "text": "Anyone who breaks the municipality's Polizeigesetz is punished with a fine of up to CHF 10'000 in the ordinary administrative penalty procedure. The municipal council draws up a list of offences that can be punished with fixed penalties of up to CHF 300. As a rule, the municipality punishes offences in the fixed penalty procedure. The sources do not name the list, so the amounts for individual dog offences are not known.",
+      "quellen": [
+        "gr_lantschlenz_polizeigesetz"
+      ]
+    }
+  ]
+}
