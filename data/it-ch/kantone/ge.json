@@ -2,7 +2,7 @@
   "id": "ge",
   "kurz": "GE",
   "uebersetzt_aus": "fr",
-  "original": "b6dee5e53919",
+  "original": "99dae486bd20",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -113,7 +113,7 @@
       "marke": "Vietate",
       "ton": "must",
       "wert": "15 razze e i loro incroci",
-      "text": "I cani di razze dette d'attacco o ritenute pericolose, come pure i loro incroci, sono vietati sul territorio cantonale. È vietato acquistarne uno. Restano ammessi i cani già presenti prima dell'iscrizione della loro razza nell'elenco e titolari di un'autorizzazione di detenzione. Sono tenuti al guinzaglio e portano una museruola a cestello non appena lasciano il domicilio, anche nelle aree di svago per cani. Devono essere castrati o sterilizzati e superare il TMC ogni anno fino al compimento degli 8 anni. Il furto o la scomparsa di un cane di questo tipo va annunciato immediatamente al Cantone. Sono vietati anche i cani addestrati all'attacco.",
+      "text": "I cani di razze dette d'attacco o ritenute pericolose, come pure i loro incroci, sono vietati sul territorio cantonale. È vietato acquistarne uno. Restano ammessi i cani già presenti prima dell'iscrizione della loro razza nell'elenco e titolari di un'autorizzazione di detenzione. Sono tenuti al guinzaglio e portano una museruola a cestello non appena lasciano il domicilio, anche nelle aree di svago per cani. Devono essere castrati o sterilizzati e superare il TMC ogni anno fino al compimento degli 8 anni. Per guinzaglio, museruola e castrazione la legge riserva una controindicazione medica comprovata e approvata dal Cantone. Il furto o la scomparsa di un cane di questo tipo va annunciato immediatamente al Cantone. Sono vietati anche i cani addestrati all'attacco, tranne, secondo la pagina del Cantone, quelli della polizia, della dogana, dell'esercito e degli agenti di sicurezza che hanno superato un esame presso la polizia.",
       "mehr": {
         "titel": "Mostra l'elenco",
         "punkte": [
@@ -146,12 +146,13 @@
       "marke": "Regola",
       "ton": "note",
       "wert": "Raccogliere, controllare, al massimo 3 cani affidati",
-      "text": "Raccogli gli escrementi del tuo cane. Fuori dai luoghi con obbligo di guinzaglio, per esempio sulle strade di campagna o nelle aree di svago per cani, il tuo cane resta sotto il tuo controllo. Il Cantone pubblica una carta delle aree di svago per cani e dei parchi pubblici vietati ai cani. Provvedi affinché il tuo cane non disturbi la quiete pubblica con latrati o ululati. Chi porta a spasso più di tre cani affidati da terzi ha bisogno di un'autorizzazione del Cantone e non conduce più di 5 cani alla volta, compresi i propri. Annunci al Cantone le ferite gravi che il tuo cane causa a una persona o a un altro animale e i danni alle colture. Le infrazioni alla loi sur les chiens (legge sui cani) sono punibili con la multa. La legge non ne fissa l'importo.",
+      "text": "Raccogli gli escrementi del tuo cane. Fuori dai luoghi con obbligo di guinzaglio, per esempio sulle strade di campagna o nelle aree di svago per cani, il tuo cane resta sotto il tuo controllo. Il Cantone pubblica una carta delle aree di svago per cani e dei parchi pubblici vietati ai cani. Provvedi affinché il tuo cane non disturbi la quiete pubblica con latrati o ululati. Chi porta a spasso più di tre cani alla volta (secondo la legge: affidati da terzi; secondo il servizio veterinario: compresi i propri) ha bisogno di un'autorizzazione del Cantone e non conduce più di 5 cani alla volta, compresi i propri. Annunci al Cantone le ferite gravi che il tuo cane causa a una persona o a un altro animale e i danni alle colture. Le infrazioni alla loi sur les chiens (legge sui cani) sono punibili con la multa. La legge non ne fissa l'importo.",
       "quellen": [
         "ge_lchiens",
         "ge_rchiens",
         "ge_promenade",
-        "ge_espaces"
+        "ge_espaces",
+        "ge_promeneur"
       ]
     }
   ],
@@ -179,7 +180,7 @@
       "Fourrière cantonale: chemin de la Fourrière 11, 1239 Collex, tel. 022 546 59 77. Accoglienza dei cani tutti i giorni dalle 9.00 alle 11.30 e dalle 13.30 alle 16.00. Restituzione solo su appuntamento.",
       "Cane trovato: è vietato appropriarsi di un cane randagio. Chi ne accoglie uno informa immediatamente la polizia, gli agenti di sicurezza municipali o il Cantone e consegna loro l'animale.",
       "Il Cantone ha delegato la ricezione delle dichiarazioni relative ai cani randagi e trovati alla Société genevoise pour la protection des animaux (società ginevrina per la protezione degli animali) e a Tierdatenbank.ch.",
-      "Restituzione a un detentore ginevrino: il cane è registrato a suo nome in AMICUS, porta il contrassegno di controllo dell'anno in corso e ha una vaccinazione antirabbica valida. Per un detentore di un altro Cantone basta la registrazione a suo nome in AMICUS. Per un detentore estero: registrazione nella banca dati nazionale del Paese di provenienza e vaccinazione antirabbica valida. Stato della pagina del Cantone: 2023.",
+      "Restituzione a un detentore ginevrino: il cane è registrato a suo nome in AMICUS, porta il contrassegno di controllo dell'anno in corso e ha una vaccinazione antirabbica valida. Per un detentore di un altro Cantone basta la registrazione a suo nome in AMICUS. Per un detentore estero: registrazione nella banca dati nazionale del Paese di provenienza e vaccinazione antirabbica valida. Stato della pagina del Cantone: 2023. Il regolamento della fourrière (art. 7) chiede per ogni cane il libretto di vaccinazione antirabbica e la prova della registrazione: porta entrambi con te.",
       "Le tasse del canile e le spese veterinarie sono di regola pagabili in contanti.",
       "La custodia nel canile dura di regola 6 giorni. In seguito un cane il cui proprietario resta sconosciuto o che non è stato cercato è consegnato a un'organizzazione di protezione degli animali, su decisione del veterinario cantonale.",
       "Cane di grossa taglia o cane dell'elenco autorizzato: annunci il furto o la scomparsa anche al Cantone, immediatamente per un cane dell'elenco, entro 10 giorni per un cane di grossa taglia."

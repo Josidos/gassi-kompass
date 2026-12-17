@@ -4,7 +4,7 @@
   "kurz": "GE",
   "im": "dans le canton de Genève",
   "des": "du canton de Genève",
-  "geprueft": "2026-11-27",
+  "geprueft": "2026-12-17",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -115,7 +115,7 @@
       "marke": "Interdites",
       "ton": "must",
       "wert": "15 races et leurs croisements",
-      "text": "Les chiens de races dites d'attaque ou jugées dangereuses, ainsi que leurs croisements, sont interdits sur le territoire cantonal. Il est interdit d'en acquérir un. Restent admis les chiens déjà présents avant l'inscription de leur race et titulaires d'une autorisation de détention. Ils sont tenus en laisse et portent une muselière de type dit à panier dès qu'ils quittent le domicile, aussi dans les espaces de liberté. Ils doivent être castrés ou stérilisés et réussir le TMC chaque année jusqu'à l'âge de 8 ans révolus. Le vol ou la disparition d'un tel chien s'annonce immédiatement au canton. Les chiens dressés à l'attaque sont également interdits.",
+      "text": "Les chiens de races dites d'attaque ou jugées dangereuses, ainsi que leurs croisements, sont interdits sur le territoire cantonal. Il est interdit d'en acquérir un. Restent admis les chiens déjà présents avant l'inscription de leur race et titulaires d'une autorisation de détention. Ils sont tenus en laisse et portent une muselière de type dit à panier dès qu'ils quittent le domicile, aussi dans les espaces de liberté. Ils doivent être castrés ou stérilisés et réussir le TMC chaque année jusqu'à l'âge de 8 ans révolus. Pour la laisse, la muselière et la castration, la loi réserve une contre-indication médicale avérée et approuvée par le canton. Le vol ou la disparition d'un tel chien s'annonce immédiatement au canton. Les chiens dressés à l'attaque sont également interdits, sauf, selon la page du canton, ceux de la police, de la douane, de l'armée et des agents de sécurité ayant réussi un examen auprès de la police.",
       "mehr": {
         "titel": "Afficher la liste",
         "punkte": [
@@ -148,12 +148,13 @@
       "marke": "Règle",
       "ton": "note",
       "wert": "Ramasser, maîtriser, 3 chiens confiés au plus",
-      "text": "Vous ramassez les déjections de votre chien. Hors des lieux où la laisse est obligatoire, par exemple sur les chemins de campagne ou dans les espaces de liberté, votre chien reste sous votre maîtrise. Le canton publie une carte des espaces de liberté et des parcs publics interdits aux chiens. Vous veillez à ce que votre chien ne trouble pas la tranquillité publique par ses aboiements ou ses hurlements. Qui promène plus de trois chiens confiés par des tiers a besoin d'une autorisation du canton et ne conduit pas plus de 5 chiens à la fois, les siens compris. Vous annoncez au canton les blessures graves que votre chien cause à une personne ou à un autre animal ainsi que les dégâts aux cultures. Les infractions à la loi sur les chiens sont passibles de l'amende. La loi n'en fixe pas le montant.",
+      "text": "Vous ramassez les déjections de votre chien. Hors des lieux où la laisse est obligatoire, par exemple sur les chemins de campagne ou dans les espaces de liberté, votre chien reste sous votre maîtrise. Le canton publie une carte des espaces de liberté et des parcs publics interdits aux chiens. Vous veillez à ce que votre chien ne trouble pas la tranquillité publique par ses aboiements ou ses hurlements. Qui promène plus de trois chiens à la fois (selon la loi: confiés par des tiers; selon le service vétérinaire: les siens compris) a besoin d'une autorisation du canton et ne conduit pas plus de 5 chiens à la fois, les siens compris. Vous annoncez au canton les blessures graves que votre chien cause à une personne ou à un autre animal ainsi que les dégâts aux cultures. Les infractions à la loi sur les chiens sont passibles de l'amende. La loi n'en fixe pas le montant.",
       "quellen": [
         "ge_lchiens",
         "ge_rchiens",
         "ge_promenade",
-        "ge_espaces"
+        "ge_espaces",
+        "ge_promeneur"
       ]
     }
   ],
@@ -181,7 +182,7 @@
       "Fourrière cantonale: chemin de la Fourrière 11, 1239 Collex, tél. 022 546 59 77. Accueil des chiens tous les jours de 9h00 à 11h30 et de 13h30 à 16h00. Restitution sur rendez-vous uniquement.",
       "Chien trouvé: il est interdit de s'approprier un chien errant. Qui en recueille un informe immédiatement la police, les agents de sécurité municipaux ou le canton et leur remet l'animal.",
       "Le canton a délégué la réception des déclarations relatives aux chiens errants et trouvés à la Société genevoise pour la protection des animaux et à Tierdatenbank.ch.",
-      "Restitution à un détenteur genevois: le chien est enregistré à son nom dans AMICUS, porte la marque de contrôle de l'année en cours et a une vaccination contre la rage valide. Pour un détenteur d'un autre canton, l'enregistrement à son nom dans AMICUS suffit. Pour un détenteur étranger: enregistrement dans la banque de données nationale du pays de provenance et vaccination contre la rage valide. État de la page du canton: 2023.",
+      "Restitution à un détenteur genevois: le chien est enregistré à son nom dans AMICUS, porte la marque de contrôle de l'année en cours et a une vaccination contre la rage valide. Pour un détenteur d'un autre canton, l'enregistrement à son nom dans AMICUS suffit. Pour un détenteur étranger: enregistrement dans la banque de données nationale du pays de provenance et vaccination contre la rage valide. État de la page du canton: 2023. Le règlement de la fourrière (art. 7) demande pour tout chien le carnet de vaccination antirabique et la preuve de l'enregistrement: prenez les deux avec vous.",
       "Les taxes de fourrière et les frais vétérinaires sont en principe payables au comptant.",
       "La garde en fourrière dure en principe 6 jours. Ensuite, un chien dont le propriétaire reste inconnu ou qui n'a pas été recherché est remis à un organisme de protection des animaux, sur décision du vétérinaire cantonal.",
       "Chien de grande taille ou chien listé autorisé: vous annoncez aussi le vol ou la disparition au canton, immédiatement pour un chien listé, dans les 10 jours pour un chien de grande taille."

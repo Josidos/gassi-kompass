@@ -1,7 +1,7 @@
 {
   "id": "vs",
   "uebersetzt_aus": "de",
-  "original": "a4eb1b14c431",
+  "original": "31c7fe0013bf",
   "kurz": "VS",
   "wald": {
     "saison": false,
@@ -112,7 +112,7 @@
       "marke": "Rule",
       "ton": "note",
       "wert": "Pick up dog mess, keep your dog under control",
-      "text": "You pick up your dog's mess, carry the material for it with you and dispose of it in the facilities provided. If your dog attacks a person, you report this to the cantonal veterinary office. On alpine pastures with livestock guardian dogs, rules of conduct apply, and the canton refers to the website of the Herdenschutz (livestock protection) for them.",
+      "text": "You pick up your dog's mess, carry the material for it with you and dispose of it in the facilities provided. If your dog attacks a person or seriously injures another animal, you report this to the cantonal veterinary office. On alpine pastures with livestock guardian dogs, rules of conduct apply, and the canton refers to the website of the Herdenschutz (livestock protection) for them.",
       "quellen": [
         "vs_agtschg",
         "vs_vet_hundewesen",
@@ -130,7 +130,7 @@
     "anm": "municipality and AMICUS"
   },
   "umzug": {
-    "text": "Dogs of the twelve banned breeds and their crossbreeds must not be newly kept in Valais. Only a stay of at most 30 days per year is allowed, on a leash and with a muzzle.",
+    "text": "Dogs of the twelve banned breeds and their crossbreeds must not be newly kept in Valais. Only a stay of at most 30 days per year is allowed, outside private premises on a leash and with a muzzle or a dental guard that prevents bites.",
     "quellen": [
       "vs_vet_sicherheit"
     ]
@@ -172,7 +172,7 @@
     ]
   },
   "aufgabe": {
-    "text": "In Valais, herding dogs, livestock guardian dogs and hunting dogs do not have to be on a leash while they are working. Certain service, assistance, rescue, therapy and livestock guardian dogs are exempt from the dog tax.",
+    "text": "In Valais, herding dogs, livestock guardian dogs and hunting dogs do not have to be on a leash while they are working. In protected zones where a leash is required, this also applies to hunting dogs, according to the canton. Certain service, assistance, rescue, therapy and livestock guardian dogs are exempt from the dog tax.",
     "punkte": [
       "Only dogs listed in a contract with the recognised organisation count as livestock guardian dogs. The Ausführungsgesetz zum Tierschutzgesetz (cantonal act implementing the Animal Welfare Act) does not apply to them, only federal law does.",
       "Fully exempt from the dog tax are the service dogs of the police, the customs administration, the game wardens and the auxiliary game wardens, as well as certified and available blood-tracking dogs.",
@@ -185,7 +185,8 @@
     "quellen": [
       "vs_agtschg",
       "vs_steuerregl",
-      "vs_jagdv"
+      "vs_jagdv",
+      "vs_vet_sicherheit"
     ]
   }
 }

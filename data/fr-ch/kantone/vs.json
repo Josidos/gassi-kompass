@@ -4,7 +4,7 @@
   "kurz": "VS",
   "im": "dans le canton du Valais",
   "des": "du canton du Valais",
-  "geprueft": "2026-11-18",
+  "geprueft": "2026-12-17",
   "wald": {
     "saison": false,
     "text": "Les pages du Service cantonal de la consommation et affaires vétérinaires ne mentionnent ni obligation de laisse propre à la forêt ni période. Hors des localités, votre chien doit rester sous contrôle. Dans les sites protégés et les zones naturelles, la laisse peut être imposée, toute l'année ou par période. Dans les districts francs fédéraux, les chiens doivent être tenus en laisse (état de la page de l'Office fédéral de l'environnement: 5 septembre 2024). Suivez la signalisation sur place.",
@@ -109,11 +109,12 @@
       "marke": "Règle",
       "ton": "note",
       "wert": "Déjections et contrôle",
-      "text": "Ramassez les crottes de votre chien et déposez-les dans les endroits prévus à cet effet. Si votre chien agresse une personne, vous l'annoncez à l'Office vétérinaire cantonal. Sur les alpages gardés par des chiens de protection des troupeaux, des règles de comportement s'appliquent: le canton renvoie au site de la protection des troupeaux.",
+      "text": "Ramassez les crottes de votre chien et déposez-les dans les endroits prévus à cet effet. Si votre chien agresse une personne ou blesse gravement un autre animal, vous l'annoncez à l'Office vétérinaire cantonal. Sur les alpages gardés par des chiens de protection des troupeaux, des règles de comportement s'appliquent: le canton renvoie au site de la protection des troupeaux.",
       "quellen": [
         "vs_scav_canines",
         "vs_scav_morsures",
-        "vs_scav_securite"
+        "vs_scav_securite",
+        "vs_lalpa_fr"
       ]
     }
   ],
@@ -126,7 +127,7 @@
     "anm": "commune de domicile et AMICUS"
   },
   "umzug": {
-    "text": "Les chiens des douze races interdites et leurs croisements ne peuvent pas faire l'objet d'une nouvelle détention en Valais. Seul un séjour de 30 jours par année au maximum est toléré, en laisse et avec muselière.",
+    "text": "Les chiens des douze races interdites et leurs croisements ne peuvent pas faire l'objet d'une nouvelle détention en Valais. Seul un séjour de 30 jours par année au maximum est toléré, en laisse et avec une muselière ou une applique dentaire neutralisant les morsures en dehors de la sphère privée.",
     "quellen": [
       "vs_scav_securite"
     ]
@@ -164,7 +165,7 @@
     ]
   },
   "aufgabe": {
-    "text": "En Valais, les chiens de conduite de troupeaux, les chiens de protection de troupeaux et les chiens de chasse ne sont pas soumis à l'obligation d'être tenus en laisse pendant leur engagement. Certains chiens de service, d'assistance, d'intervention, de thérapie et de protection des troupeaux sont exonérés de l'impôt sur les chiens.",
+    "text": "En Valais, les chiens de conduite de troupeaux, les chiens de protection de troupeaux et les chiens de chasse ne sont pas soumis à l'obligation d'être tenus en laisse pendant leur engagement. Dans les zones protégées où la laisse est obligatoire, cette obligation s'applique aussi aux chiens de chasse, selon le canton. Certains chiens de service, d'assistance, d'intervention, de thérapie et de protection des troupeaux sont exonérés de l'impôt sur les chiens.",
     "punkte": [
       "Seuls les chiens visés par un contrat conclu avec l'institution reconnue sont considérés comme chiens de protection des troupeaux. La loi d'application de la loi fédérale sur la protection des animaux ne s'applique pas à eux: ils sont exclusivement soumis au droit fédéral.",
       "Sont totalement exonérés de l'impôt les chiens de service de la police, des douanes, des gardes-chasse et des gardes-chasse auxiliaires, ainsi que les chiens de rouge brevetés et disponibles.",
@@ -177,7 +178,8 @@
     "quellen": [
       "vs_lalpa_fr",
       "vs_reglement_impot",
-      "vs_rchasse_fr"
+      "vs_rchasse_fr",
+      "vs_scav_securite"
     ]
   }
 }

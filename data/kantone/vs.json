@@ -4,7 +4,7 @@
   "kurz": "VS",
   "im": "im Kanton Wallis",
   "des": "des Kantons Wallis",
-  "geprueft": "2026-11-18",
+  "geprueft": "2026-12-17",
   "wald": {
     "saison": false,
     "text": "Das Walliser Ausführungsgesetz zum Tierschutzgesetz nennt keine Leinenpflicht eigens für den Wald und keine Saison. Ausserhalb der Ortschaften muss dein Hund unter Kontrolle sein. In Schutz- und Naturzonen kann die Leine vorgeschrieben sein, ganzjährig oder zeitweise. In den eidgenössischen Jagdbanngebieten sind Hunde an der Leine zu führen (Stand der Seite des Bundesamts für Umwelt: 5. September 2024). Achte auf die Schilder vor Ort.",
@@ -114,7 +114,7 @@
       "marke": "Regel",
       "ton": "note",
       "wert": "Kot aufnehmen, Hund unter Kontrolle",
-      "text": "Du nimmst den Kot deines Hundes auf, hast das Material dafür dabei und entsorgst ihn in den dafür vorgesehenen Einrichtungen. Greift dein Hund eine Person an, meldest du das dem kantonalen Veterinäramt. Auf Alpen mit Herdenschutzhunden gelten Verhaltensregeln, der Kanton verweist dafür auf die Website des Herdenschutzes.",
+      "text": "Du nimmst den Kot deines Hundes auf, hast das Material dafür dabei und entsorgst ihn in den dafür vorgesehenen Einrichtungen. Greift dein Hund eine Person an oder verletzt er ein anderes Tier erheblich, meldest du das dem kantonalen Veterinäramt. Auf Alpen mit Herdenschutzhunden gelten Verhaltensregeln, der Kanton verweist dafür auf die Website des Herdenschutzes.",
       "quellen": [
         "vs_agtschg",
         "vs_vet_hundewesen",
@@ -132,7 +132,7 @@
     "anm": "Gemeinde und AMICUS"
   },
   "umzug": {
-    "text": "Hunde der zwölf verbotenen Rassen und ihre Kreuzungen dürfen im Wallis nicht neu gehalten werden. Erlaubt ist nur ein Aufenthalt von höchstens 30 Tagen pro Jahr, an der Leine und mit Maulkorb.",
+    "text": "Hunde der zwölf verbotenen Rassen und ihre Kreuzungen dürfen im Wallis nicht neu gehalten werden. Erlaubt ist nur ein Aufenthalt von höchstens 30 Tagen pro Jahr, ausserhalb des Privatbereichs an der Leine und mit Maulkorb oder einem Zahnschutz, der Bisse verhindert.",
     "quellen": [
       "vs_vet_sicherheit"
     ]
@@ -174,7 +174,7 @@
     ]
   },
   "aufgabe": {
-    "text": "Im Wallis müssen Treibhunde, Herdenschutzhunde und Jagdhunde während ihres Einsatzes nicht an die Leine. Bestimmte Dienst-, Assistenz-, Rettungs-, Therapie- und Herdenschutzhunde sind von der Hundesteuer befreit.",
+    "text": "Im Wallis müssen Treibhunde, Herdenschutzhunde und Jagdhunde während ihres Einsatzes nicht an die Leine. In Schutzzonen mit Leinenpflicht gilt diese laut dem Kanton auch für Jagdhunde. Bestimmte Dienst-, Assistenz-, Rettungs-, Therapie- und Herdenschutzhunde sind von der Hundesteuer befreit.",
     "punkte": [
       "Als Herdenschutzhunde gelten nur Hunde, die in einem Vertrag mit der anerkannten Einrichtung aufgeführt sind. Für sie gilt das kantonale Ausführungsgesetz zum Tierschutzgesetz nicht, sondern ausschliesslich das Bundesrecht.",
       "Ganz von der Hundesteuer befreit sind die Diensthunde der Polizei, der Zollverwaltung, der Wildhüter und der Hilfswildhüter sowie die brevetierten und verfügbaren Schweisshunde.",
@@ -187,7 +187,8 @@
     "quellen": [
       "vs_agtschg",
       "vs_steuerregl",
-      "vs_jagdv"
+      "vs_jagdv",
+      "vs_vet_sicherheit"
     ]
   }
 }

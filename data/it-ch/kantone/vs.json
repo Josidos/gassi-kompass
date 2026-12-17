@@ -2,7 +2,7 @@
   "id": "vs",
   "kurz": "VS",
   "uebersetzt_aus": "de",
-  "original": "a4eb1b14c431",
+  "original": "31c7fe0013bf",
   "wald": {
     "saison": false,
     "text": "L'Ausführungsgesetz zum Tierschutzgesetz (legge d'applicazione della legge sulla protezione degli animali) del Vallese non indica un obbligo di guinzaglio specifico per il bosco né una stagione. Fuori dalle località il tuo cane deve essere sotto controllo. Nelle zone protette e nelle zone naturali il guinzaglio può essere prescritto, tutto l'anno o per determinati periodi. Nelle bandite federali di caccia i cani vanno tenuti al guinzaglio (stato della pagina dell'Ufficio federale dell'ambiente: 5 settembre 2024). Fai attenzione alla segnaletica sul posto.",
@@ -112,7 +112,7 @@
       "marke": "Regola",
       "ton": "note",
       "wert": "raccogliere gli escrementi, cane sotto controllo",
-      "text": "Raccogli gli escrementi del tuo cane, porti con te il materiale necessario e li smaltisci nelle strutture previste a questo scopo. Se il tuo cane aggredisce una persona, lo annunci all'ufficio veterinario cantonale. Sugli alpeggi con cani da protezione delle greggi valgono regole di comportamento, per le quali il Cantone rinvia al sito web della protezione delle greggi.",
+      "text": "Raccogli gli escrementi del tuo cane, porti con te il materiale necessario e li smaltisci nelle strutture previste a questo scopo. Se il tuo cane aggredisce una persona o ferisce gravemente un altro animale, lo annunci all'ufficio veterinario cantonale. Sugli alpeggi con cani da protezione delle greggi valgono regole di comportamento, per le quali il Cantone rinvia al sito web della protezione delle greggi.",
       "quellen": [
         "vs_agtschg",
         "vs_vet_hundewesen",
@@ -130,7 +130,7 @@
     "anm": "Comune e AMICUS"
   },
   "umzug": {
-    "text": "Nel Vallese non è permesso iniziare a detenere cani delle dodici razze vietate o loro incroci. È permesso solo un soggiorno di al massimo 30 giorni all'anno, al guinzaglio e con museruola.",
+    "text": "Nel Vallese non è permesso iniziare a detenere cani delle dodici razze vietate o loro incroci. È permesso solo un soggiorno di al massimo 30 giorni all'anno, fuori dalla sfera privata al guinzaglio e con museruola o una protezione dentale che impedisce i morsi.",
     "quellen": [
       "vs_vet_sicherheit"
     ]
@@ -172,7 +172,7 @@
     ]
   },
   "aufgabe": {
-    "text": "Nel Vallese i cani da conduzione del bestiame, i cani da protezione del bestiame e i cani da caccia non devono stare al guinzaglio durante il loro impiego. Determinati cani di servizio, d'assistenza, da soccorso, da terapia e da protezione del bestiame sono esentati dall'imposta sui cani.",
+    "text": "Nel Vallese i cani da conduzione del bestiame, i cani da protezione del bestiame e i cani da caccia non devono stare al guinzaglio durante il loro impiego. Nelle zone protette con obbligo di guinzaglio questo vale, secondo il Cantone, anche per i cani da caccia. Determinati cani di servizio, d'assistenza, da soccorso, da terapia e da protezione del bestiame sono esentati dall'imposta sui cani.",
     "punkte": [
       "Sono considerati cani da protezione del bestiame solo i cani elencati in un contratto con l'istituzione riconosciuta. Per loro non vale l'Ausführungsgesetz zum Tierschutzgesetz (legge cantonale d'applicazione della legge sulla protezione degli animali), ma esclusivamente il diritto federale.",
       "Sono completamente esentati dall'imposta sui cani i cani di servizio della polizia, dell'amministrazione delle dogane, dei guardiacaccia e dei guardiacaccia ausiliari nonché i cani da traccia brevettati e disponibili.",
@@ -185,7 +185,8 @@
     "quellen": [
       "vs_agtschg",
       "vs_steuerregl",
-      "vs_jagdv"
+      "vs_jagdv",
+      "vs_vet_sicherheit"
     ]
   }
 }
