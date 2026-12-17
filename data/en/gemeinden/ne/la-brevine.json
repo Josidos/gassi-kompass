@@ -1,0 +1,45 @@
+{
+  "id": "la-brevine",
+  "kanton": "ne",
+  "bfs": 6432,
+  "uebersetzt_aus": "fr",
+  "original": "61953f0dab69",
+  "name": "La Brévine",
+  "ort": "La Brévine",
+  "in_ort": "in La Brévine",
+  "einleitung": "In La Brévine, the local dog rules are on the municipality's page «Annonce et taxe des chiens» (registration and dog tax). The tax is based on a decree of 2005.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 40 or CHF 50 per year",
+      "text": "In La Brévine, the dog tax is CHF 40 if you live outside the village and have only one dog. It is CHF 50 if you live in the village or have more than one dog. If you change municipality during the year, show proof of payment of the tax you have already paid. Otherwise the tax is invoiced to you pro rata.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "on your arrival",
+      "text": "If you have a dog, you must register it when you arrive. The municipality makes a copy of the vaccination record or passport to have the identification data. Your address is also changed in the AMICUS database.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up everywhere",
+      "text": "You must always pick up your dog's mess, wherever you are. The municipality provides waste bins with bag dispensers.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the forest from 15 April to 30 June",
+      "text": "According to the municipality, from 15 April to 30 June dogs must be kept on a leash (lead) on walks in the forest, so as not to disturb the birth and feeding of the young animals. From 1 May, the municipality advises against walking in the fields, because this can destroy the crops and damage the hay.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    }
+  ]
+}

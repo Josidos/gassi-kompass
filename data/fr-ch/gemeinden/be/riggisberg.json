@@ -1,0 +1,54 @@
+{
+  "id": "riggisberg",
+  "kanton": "be",
+  "bfs": 879,
+  "uebersetzt_aus": "de",
+  "original": "80e3a795aeaa",
+  "name": "Riggisberg",
+  "ort": "Riggisberg",
+  "in_ort": "à Riggisberg",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien, date déterminante 1er août",
+      "text": "Pour chaque chien de plus de six mois, vous payez à Riggisberg un impôt de CHF 100. La date déterminante est le 1er août: quiconque habite dans la commune ce jour-là et détient un chien paie. La facture arrive en automne. L'impôt repose sur l'art. 28a du règlement sur les émoluments de la commune.",
+      "quellen": [
+        "be_riggisberg_steuern",
+        "be_riggisberg_ortspolizei"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès de la Gemeindeschreiberei",
+      "text": "Vous annoncez immédiatement un chien nouvellement repris à la Gemeindeschreiberei (secrétariat communal). Vous communiquez la remise, le décès ou la reprise à la Gemeindeschreiberei au plus tard le 31 août. Sur le guichet en ligne de la commune, il y a pour cela le formulaire «Hundekontrolle» (contrôle des chiens).",
+      "quellen": [
+        "be_riggisberg_steuern",
+        "be_riggisberg_formulare"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "pas sans surveillance, laisse obligatoire aux endroits désignés",
+      "text": "Dans l'espace public, vous ne pouvez pas laisser votre chien courir librement sans surveillance. Vous devez le garder à tout moment efficacement sous contrôle (Polizeireglement [règlement de police], art. 6 al. 1). L'autorité de police communale peut désigner par décision de portée générale des lieux, des places et des rues où les chiens doivent être tenus en laisse (art. 6 al. 2). L'extrait ne mentionne pas de laisse obligatoire générale. État du règlement: y compris les modifications jusqu'au 5 août 2022.",
+      "quellen": [
+        "be_riggisberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser sur le domaine public",
+      "text": "Vous devez ramasser les crottes de votre chien sur le domaine public (Polizeireglement, art. 6 al. 3).",
+      "quellen": [
+        "be_riggisberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende jusqu'à CHF 5'000",
+      "text": "Quiconque enfreint le Polizeireglement est puni d'une amende allant jusqu'à CHF 5'000. Cela vaut aussi pour les règles sur les chiens dans l'espace public (art. 6 al. 1 et 3) et pour les infractions aux décisions de portée générale à ce sujet (art. 14). C'est le plafond. La source n'indique pas de montant fixe par infraction.",
+      "quellen": [
+        "be_riggisberg_polizeireglement"
+      ]
+    }
+  ]
+}

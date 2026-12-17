@@ -1,0 +1,56 @@
+{
+  "id": "zaeziwil",
+  "kanton": "be",
+  "bfs": 628,
+  "name": "Zäziwil",
+  "ort": "Zäziwil",
+  "in_ort": "in Zäziwil",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 90 pro Hund und Jahr, Stichtag 1. August",
+      "text": "Die Hundetaxe beträgt CHF 90 pro Hund und Jahr. Seit dem 1. Januar 2025 gilt dieser Betrag, vorher waren es CHF 50. Du zahlst für jeden Hund, der am 1. August älter als sechs Monate ist. Die Rechnung kommt anfangs September. Keine Taxe zahlst du zum Beispiel für Hilfs- und Begleithunde, für Hunde im Tierheim zur Neuplatzierung, für Hunde, für die du im gleichen Jahr schon in einer anderen Gemeinde oder einem anderen Kanton bezahlt hast, und für Diensthunde. Bei Diensthunden muss der Arbeitgeber den Einsatz jährlich bescheinigen.",
+      "quellen": [
+        "be_zaeziwil_hund",
+        "be_zaeziwil_hundeverordnung",
+        "be_zaeziwil_hundereglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Gemeindeverwaltung oder online",
+      "text": "Neue Hundehalterinnen und Hundehalter melden sich bei der Gemeindeverwaltung. Auf der Website der Gemeinde kannst du den Hund online an- oder abmelden. Die Gemeindeverwaltung ist an der Bernstrasse 1, 3532 Zäziwil, Telefon +41 31 710 33 33. Die Gemeinden erfassen die Hundehalter in der Datenbank Amicus, die Tierärzte kennzeichnen die Hunde und übernehmen die Erstregistrierung.",
+      "quellen": [
+        "be_zaeziwil_hund",
+        "be_zaeziwil_anmelden"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Orte nach Art. 7 des kantonalen Hundegesetzes",
+      "text": "Auf dem Gemeindegebiet gilt laut Hundeverordnung die allgemeine Leinen- und Maulkorbtragepflicht gemäss Art. 7 des kantonalen Hundegesetzes. Die Gemeinde bezeichnet keine weiteren Orte mit Leinen- und Maulkorbpflicht. Der Gemeinderat kann im Einzelfall Ausnahmen von der Leinenpflicht bewilligen. Leinenpflichten nach Jagd- und Naturschutzgesetzgebung bleiben vorbehalten. Stand: Verordnung mit Änderung vom 1. Januar 2025.",
+      "quellen": [
+        "be_zaeziwil_hundeverordnung",
+        "be_zaeziwil_hundereglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "keine Orte bezeichnet",
+      "text": "Die Gemeinde bezeichnet keine Orte, zu denen Hunde keinen Zutritt haben (Hundeverordnung, Art. 2). Das Reglement erlaubt dem Gemeinderat, solche Orte zu bezeichnen.",
+      "quellen": [
+        "be_zaeziwil_hundeverordnung",
+        "be_zaeziwil_hundereglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5'000 bei Taxhinterziehung",
+      "text": "Das Hundereglement nennt eine Busse bis CHF 5'000 für taxpflichtige Personen, die vorsätzlich oder fahrlässig bewirken oder zu bewirken versuchen, dass die Hundetaxe zu Unrecht nicht erhoben, unrechtmässig zurückerstattet oder ungerechtfertigt erlassen wird. Der Gemeinderat setzt die Busse fest. Bussen für Leine oder Kot nennt die Gemeinde nicht.",
+      "quellen": [
+        "be_zaeziwil_hundereglement"
+      ]
+    }
+  ]
+}

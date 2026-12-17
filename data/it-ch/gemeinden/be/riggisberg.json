@@ -1,0 +1,54 @@
+{
+  "id": "riggisberg",
+  "kanton": "be",
+  "bfs": 879,
+  "uebersetzt_aus": "de",
+  "original": "80e3a795aeaa",
+  "name": "Riggisberg",
+  "ort": "Riggisberg",
+  "in_ort": "a Riggisberg",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane, data determinante 1° agosto",
+      "text": "Per ogni cane di età superiore a sei mesi paghi a Riggisberg un'imposta di CHF 100. La data determinante è il 1° agosto: chi quel giorno abita nel Comune e detiene un cane paga. La fattura arriva in autunno. L'imposta si basa sull'art. 28a del regolamento sulle tasse del Comune.",
+      "quellen": [
+        "be_riggisberg_steuern",
+        "be_riggisberg_ortspolizei"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso la Gemeindeschreiberei",
+      "text": "Annunci subito alla Gemeindeschreiberei (cancelleria comunale) un cane appena preso a carico. Cessione, morte o presa a carico le comunichi alla Gemeindeschreiberei al più tardi entro il 31 agosto. Sullo sportello online del Comune c'è per questo il modulo «Hundekontrolle» (controllo dei cani).",
+      "quellen": [
+        "be_riggisberg_steuern",
+        "be_riggisberg_formulare"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "non incustodito, obbligo di guinzaglio nei luoghi designati",
+      "text": "Nello spazio pubblico non puoi lasciare il tuo cane libero e incustodito. Devi tenerlo in ogni momento efficacemente sotto controllo (Polizeireglement [regolamento di polizia], art. 6 cpv. 1). L'autorità di polizia comunale può designare con decisione generale luoghi, piazze e strade dove i cani devono essere tenuti al guinzaglio (art. 6 cpv. 2). L'estratto non menziona un obbligo generale di guinzaglio. Stato del regolamento: comprese le modifiche fino al 5 agosto 2022.",
+      "quellen": [
+        "be_riggisberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere dal suolo pubblico",
+      "text": "Devi raccogliere gli escrementi del tuo cane dal suolo pubblico (Polizeireglement, art. 6 cpv. 3).",
+      "quellen": [
+        "be_riggisberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multa fino a CHF 5'000",
+      "text": "Chi viola il Polizeireglement è punito con una multa fino a CHF 5'000. Questo vale anche per le regole sui cani nello spazio pubblico (art. 6 cpv. 1 e 3) e per le infrazioni alle decisioni generali al riguardo (art. 14). È il limite massimo. La fonte non indica un importo fisso per infrazione.",
+      "quellen": [
+        "be_riggisberg_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "treycovagnes",
+  "kanton": "vd",
+  "bfs": 5931,
+  "uebersetzt_aus": "fr",
+  "original": "3587197efaf4",
+  "name": "Treycovagnes",
+  "ort": "Treycovagnes",
+  "in_ort": "in Treycovagnes",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Jahr und Hund",
+      "text": "In Treycovagnes beträgt die Hundesteuer CHF 100 pro Jahr und Hund. Sie kann unter bestimmten Bedingungen um die Hälfte ermässigt werden, und es können auch Befreiungen gewährt werden. Für Einzelheiten schreibst du an die bourse communale (Gemeindekasse).",
+      "quellen": [
+        "vd_treycovagnes_services",
+        "vd_treycovagnes_reglements"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeverwaltung, innert 15 Tagen",
+      "text": "Du musst der Gemeindeverwaltung innert 15 Tagen jede Mutation melden, die deinen Hund betrifft: Geburt, Zuzug, Wegzug oder Tod. Wenn nötig, legst du den Pass des Hundes und die Nummer des Chips oder der Tätowierung vor. Ein neuer Halter meldet sich bei der Gemeindeverwaltung, die ihm eine AMICUS-Halternummer mitteilt.",
+      "quellen": [
+        "vd_treycovagnes_services"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof, auch an der Leine",
+      "text": "Das Polizeireglement des Friedhofs verbietet, Tiere dorthin mitzunehmen, auch Hunde, selbst an der Leine.",
+      "quellen": [
+        "vd_treycovagnes_cimetiere"
+      ]
+    }
+  ]
+}

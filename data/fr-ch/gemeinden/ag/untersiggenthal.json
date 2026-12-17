@@ -1,0 +1,61 @@
+{
+  "id": "untersiggenthal",
+  "kanton": "ag",
+  "bfs": 4044,
+  "uebersetzt_aus": "de",
+  "original": "ee1e410939fb",
+  "name": "Untersiggenthal",
+  "ort": "Untersiggenthal",
+  "in_ort": "à Untersiggenthal",
+  "einleitung": "Untersiggenthal règle la détention de chiens dans le Polizeireglement (règlement de police) commun aux communes de Baden, Birmenstorf, Ehrendingen, Ennetbaden, Freienwil, Gebenstorf, Obersiggenthal, Untersiggenthal et Würenlingen. L'annonce et l'impôt sur les chiens passent par les Einwohnerdienste (contrôle des habitants).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par an, facture en mai",
+      "text": "L'impôt sur les chiens s'élève à CHF 120 par an. Vous recevez la facture chaque année en mai.",
+      "quellen": [
+        "ag_untersiggenthal_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès des Einwohnerdienste",
+      "text": "Si vous détenez un nouveau chien, vous vous faites enregistrer comme détenteur de chien dans AMICUS auprès des Einwohnerdienste. Vous recevez ensuite par la poste ou par e-mail votre ID de personne et votre mot de passe. Avec eux, vous pouvez vous connecter à AMICUS. Le site de la commune propose aussi une page «Hund abmelden» (désinscrire un chien).",
+      "quellen": [
+        "ag_untersiggenthal_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "installations scolaires et sportives, rues très fréquentées, espaces de jeu, établissements publics",
+      "text": "Vous ne devez pas laisser courir votre chien sans surveillance (§ 32). Aux abords des installations scolaires et sportives, sur les rues très fréquentées, sur les places de jeu et les espaces verts publics et dans les établissements publics, vous devez impérativement le tenir en laisse (§ 34 al. 2). État: modifications en vigueur depuis le 1er juillet 2025.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières",
+      "text": "Vous ne devez pas emmener votre chien dans les cimetières (§ 34 al. 1). Les chiens d'aveugles et les chiens d'accompagnement spécialement formés font exception.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer dans des conteneurs",
+      "text": "Vous êtes tenu de ramasser les crottes de chien et de les éliminer dans les conteneurs prévus à cet effet (§ 33).",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100, interdiction des chiens CHF 50",
+      "text": "Selon le catalogue des amendes d'ordre, il vous en coûte CHF 100 si vous laissez courir un chien sans surveillance. Le même montant s'applique si vous ne ramassez pas les crottes de chien. Qui ne respecte pas l'interdiction des chiens (§ 34) paie CHF 50. État: modifications en vigueur depuis le 1er juillet 2025.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    }
+  ]
+}

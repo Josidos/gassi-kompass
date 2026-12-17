@@ -1,0 +1,45 @@
+{
+  "id": "la-brevine",
+  "kanton": "ne",
+  "bfs": 6432,
+  "uebersetzt_aus": "fr",
+  "original": "61953f0dab69",
+  "name": "La Brévine",
+  "ort": "La Brévine",
+  "in_ort": "in La Brévine",
+  "einleitung": "In La Brévine stehen die lokalen Regeln für Hunde auf der Seite «Annonce et taxe des chiens» (Anmeldung und Hundesteuer) der Gemeinde. Die Steuer beruht auf einem Beschluss von 2005.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 40 oder CHF 50 pro Jahr",
+      "text": "In La Brévine beträgt die Hundesteuer CHF 40, wenn du ausserhalb des Dorfs wohnst und nur einen Hund hast. Sie beträgt CHF 50, wenn du im Dorf wohnst oder mehrere Hunde hast. Wechselst du im Laufe des Jahres die Gemeinde, legst du einen Nachweis über die bereits bezahlte Steuer vor. Sonst wird dir die Steuer anteilsmässig in Rechnung gestellt.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei deiner Ankunft",
+      "text": "Wenn du einen Hund hast, musst du ihn bei deiner Ankunft anmelden. Die Gemeinde kopiert das Impfbüchlein oder den Pass, um die Identifikationsdaten zu haben. Deine Adresse wird auch in der Datenbank AMICUS geändert.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "überall einsammeln",
+      "text": "Du musst den Kot deines Hundes unbedingt einsammeln, egal wo. Die Gemeinde stellt Abfalleimer mit Beutelspender zur Verfügung.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "im Wald vom 15. April bis 30. Juni",
+      "text": "Laut Gemeinde müssen Hunde vom 15. April bis 30. Juni bei Spaziergängen im Wald an der Leine geführt werden, um die Geburt und die Ernährung der Jungtiere nicht zu stören. Ab dem 1. Mai rät die Gemeinde davon ab, in den Feldern zu gehen, weil das die Kulturen zerstören und das Heu beschädigen kann.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    }
+  ]
+}

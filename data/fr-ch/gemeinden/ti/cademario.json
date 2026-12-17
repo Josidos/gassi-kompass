@@ -1,0 +1,54 @@
+{
+  "id": "cademario",
+  "kanton": "ti",
+  "bfs": 5161,
+  "uebersetzt_aus": "it",
+  "original": "d6d4253fd817",
+  "name": "Cademario",
+  "ort": "Cademario",
+  "in_ort": "à Cademario",
+  "hinweis_heute": "À Cademario, la laisse est obligatoire sur les rues et places publiques, dans les zones scolaires, sur les terrains de sport et dans les parcs et jardins publics.",
+  "einleitung": "À Cademario, les règles locales sur les chiens figurent dans l'Ordinanza municipale sulla custodia dei cani (ordonnance municipale sur la garde des chiens) d'août 2010, en vigueur depuis le 1er septembre 2010.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "rues, places, écoles, terrains de sport, parcs",
+      "text": "Il est absolument interdit de laisser votre chien vagabonder sans surveillance sur les rues et places publiques, dans les zones scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Le chien, quelles que soient sa race et son caractère, doit donc être tenu en permanence en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Vous devez en outre prendre toutes les précautions nécessaires pour qu'il ne vous échappe pas et ne nuise pas à des personnes ou à d'autres animaux. Dans les zones périphériques ou en pleine campagne, vous devez le surveiller en permanence, le rappeler et, si nécessaire, le mettre en laisse. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. État de l'ordonnance: août 2010.",
+      "quellen": [
+        "ti_cademario_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "selon la signalisation",
+      "text": "Le Municipio (exécutif communal) peut interdire en tout temps l'accès aux chiens, même tenus en laisse, dans certaines zones, rues, parcs ou jardins publics, au moyen d'une signalisation appropriée.",
+      "quellen": [
+        "ti_cademario_ordinanza"
+      ]
+    },
+    {
+      "titel": "Espaces de liberté",
+      "wert": "si définis par le Municipio",
+      "text": "Le Municipio peut définir des espaces de liberté pour chiens, délimités ou clôturés et signalés au public. Dans ces espaces, le chien peut être sans laisse. Vous devez néanmoins le surveiller constamment, afin qu'il ne nuise pas à des personnes ou à d'autres animaux.",
+      "quellen": [
+        "ti_cademario_ordinanza"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à ramasser immédiatement, aussi dans les prés et pâturages",
+      "text": "Vous devez ramasser immédiatement avec les moyens les plus appropriés les crottes de votre chien sur le sol public ou ouvert à la circulation publique, et aussi dans les prés ou pâturages utilisés à des fins agricoles. Pour cela, vous devez toujours avoir sur vous le matériel nécessaire. Les crottes, enfermées dans un sachet, vont dans les conteneurs prévus ou, à défaut, dans les conteneurs à déchets. Là où il y en a, vous pouvez utiliser les sachets mis à disposition par la commune.",
+      "quellen": [
+        "ti_cademario_ordinanza"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "dès CHF 150 pour les crottes non ramassées",
+      "text": "Le Municipio punit entre autres le non-respect de l'obligation de tenir le chien en laisse, le fait de ne pas ramasser les crottes et l'accès aux zones interdites. Le montant minimal de l'amende pour les crottes non ramassées est de CHF 150. État de l'ordonnance: août 2010.",
+      "quellen": [
+        "ti_cademario_ordinanza"
+      ]
+    }
+  ]
+}

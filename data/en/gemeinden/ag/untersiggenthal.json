@@ -1,0 +1,61 @@
+{
+  "id": "untersiggenthal",
+  "kanton": "ag",
+  "bfs": 4044,
+  "uebersetzt_aus": "de",
+  "original": "ee1e410939fb",
+  "name": "Untersiggenthal",
+  "ort": "Untersiggenthal",
+  "in_ort": "in Untersiggenthal",
+  "einleitung": "Untersiggenthal regulates dog keeping in the joint Polizeireglement (police regulations) of the municipalities of Baden, Birmenstorf, Ehrendingen, Ennetbaden, Freienwil, Gebenstorf, Obersiggenthal, Untersiggenthal and Würenlingen. Registration and dog tax are handled by the Einwohnerdienste (residents' registration office).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 a year, invoice in May",
+      "text": "The dog tax is CHF 120 per year. You receive the invoice for it each year in May.",
+      "quellen": [
+        "ag_untersiggenthal_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerdienste",
+      "text": "If you start keeping a dog, you have yourself registered as a dog owner in AMICUS at the Einwohnerdienste. You then receive your person ID and password by post or e-mail. With these, you can log in to AMICUS. The municipality's website also has a page «Hund abmelden» (deregister a dog).",
+      "quellen": [
+        "ag_untersiggenthal_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "school and sports grounds, busy streets, play areas, restaurants",
+      "text": "You must not let your dog run unsupervised (§ 32). Near school and sports grounds, on busy streets, on public playgrounds and green spaces and in restaurants, you must keep it on a leash (lead) (§ 34 para. 2). Status: amendments in force since 1 July 2025.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries",
+      "text": "You must not take your dog into cemeteries (§ 34 para. 1). Guide dogs and specially trained companion dogs are exempt.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it in bins",
+      "text": "You are required to pick up dog mess and dispose of it in the bins provided for this (§ 33).",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100, dog ban CHF 50",
+      "text": "According to the fixed penalty catalogue, it costs CHF 100 if you let a dog run unsupervised. It costs the same if you do not pick up dog mess. Anyone who ignores the dog ban (§ 34) pays CHF 50. Status: amendments in force since 1 July 2025.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    }
+  ]
+}

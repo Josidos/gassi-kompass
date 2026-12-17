@@ -1,0 +1,45 @@
+{
+  "id": "moosseedorf",
+  "kanton": "be",
+  "bfs": 544,
+  "uebersetzt_aus": "de",
+  "original": "2d1abadcdec2",
+  "name": "Moosseedorf",
+  "ort": "Moosseedorf",
+  "in_ort": "in Moosseedorf",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog and year, reference date 1 August",
+      "text": "The dog tax is currently CHF 100 per dog and year. You pay it for every dog you keep in the municipality on the reference date of 1 August. The invoice arrives in August. Police dogs, guide dogs for the blind, military dogs, medical service dogs and avalanche dogs are exempt. You must prove this. Dogs that are not yet 6 months old on the reference date are also exempt.",
+      "quellen": [
+        "be_moosseedorf_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "online form, report changes",
+      "text": "On the municipality's website there is the online form «An- und Abmelden von Hunden» (registering and deregistering dogs). You report changes such as a change of address, a change of owner or a death to the municipal administration immediately, by telephone, by e-mail or at the counter. First-time owners first report to the Einwohnerdienste (residents' registration office). It records the personal details in the Amicus dog database. After that, the vet registers the dog. You report transfer, takeover, export and death in Amicus within ten days.",
+      "quellen": [
+        "be_moosseedorf_hundetaxe",
+        "be_moosseedorf_anmelden"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "not unsupervised, leash requirement at designated places",
+      "text": "On public land you must not let your dog run free unsupervised (Polizeireglement [police regulation], Art. 24 para. 1). The Gemeinderat (municipal council) can designate places, squares and streets by general order where dogs must be kept on a leash (lead) (para. 2). The extract does not mention a general leash requirement. Breaches of Art. 24 paras 1 to 3 are punished with a fine under Art. 15 of the cantonal Hundegesetz (Dog Act). The municipality gives no amount there. Status: municipal assembly of 25 June 2024.",
+      "quellen": [
+        "be_moosseedorf_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove it in every case",
+      "text": "You must remove your dog's mess in every case, on public as well as on private land (Polizeireglement, Art. 24 para. 4).",
+      "quellen": [
+        "be_moosseedorf_polizeireglement"
+      ]
+    }
+  ]
+}

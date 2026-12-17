@@ -1,0 +1,44 @@
+{
+  "id": "la-brevine",
+  "kanton": "ne",
+  "bfs": 6432,
+  "name": "La Brévine",
+  "ort": "La Brévine",
+  "in_ort": "à La Brévine",
+  "geprueft": "2026-12-17",
+  "einleitung": "À La Brévine, les règles locales pour les chiens figurent sur la page «Annonce et taxe des chiens» de la commune. La taxe repose sur un arrêté de 2005.",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 40 ou CHF 50 par an",
+      "text": "À La Brévine, la taxe des chiens est de CHF 40 si vous habitez à l'extérieur du village et n'avez qu'un chien. Elle est de CHF 50 si vous habitez au village ou si vous possédez plusieurs chiens. Si vous changez de commune en cours d'année, présentez une preuve de paiement de la taxe déjà versée. Sinon, la taxe vous est facturée au prorata.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à votre arrivée",
+      "text": "Si vous possédez un chien, vous devez l'annoncer au moment de votre arrivée. La commune fait une copie du carnet de vaccination ou du passeport pour avoir les données d'identification. Votre adresse est aussi modifiée dans la banque de données AMICUS.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "à ramasser partout",
+      "text": "Vous devez impérativement ramasser les déjections de votre chien, quel que soit l'endroit. La commune met à disposition des poubelles avec distributeur de sacs.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en forêt du 15 avril au 30 juin",
+      "text": "Selon la commune, du 15 avril au 30 juin, les chiens doivent être tenus en laisse durant les promenades en forêt, pour ne pas déranger la mise bas et le nourrissage des jeunes animaux. Dès le 1er mai, la commune déconseille de marcher dans les champs, car cela peut détruire les cultures et endommager le foin.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    }
+  ]
+}

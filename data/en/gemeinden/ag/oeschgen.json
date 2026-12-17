@@ -1,0 +1,46 @@
+{
+  "id": "oeschgen",
+  "kanton": "ag",
+  "bfs": 4175,
+  "uebersetzt_aus": "de",
+  "original": "283205c7617b",
+  "name": "Oeschgen",
+  "ort": "Oeschgen",
+  "in_ort": "in Oeschgen",
+  "einleitung": "Oeschgen is covered by the Polizeireglement (police regulations) Oberes Fricktal. The municipality is responsible for the dog registration office and the dog tax.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120, reference date 30 April",
+      "text": "The dog tax is invoiced once a year, the reference date is 30 April. Since 1 March 2024, there is no tax during the year any more. Even when you move to another canton, no second tax is due. All dogs from the 3rd month of life are subject to the tax, including dogs from your own breeding. According to the canton, the amount is CHF 120 per dog per year.",
+      "quellen": [
+        "ag_oeschgen_hundekontrolle",
+        "ag_hunde_kanton"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipality, report within 10 days",
+      "text": "Since 1 January 2016, all dogs in Switzerland have been registered in the AMICUS dog database. You report a change of owner, the death of the dog and a change of name or address to the municipality within 10 days. The municipal building is at Mitteldorfstrasse 60, telephone 062 865 60 20.",
+      "quellen": [
+        "ag_oeschgen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "school, sports and cemetery grounds, playgrounds and green spaces",
+      "text": "Near school grounds, sports grounds and cemeteries and on public playgrounds and green spaces, you must keep your dog on a leash (lead). The Gemeinderat (municipal council) can order a leash requirement for further places if needed. Dogs that bark often must be kept inside the building. Status of the Polizeireglement: 1 July 2023.",
+      "quellen": [
+        "ag_oeschgen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 per dog offence",
+      "text": "The list of fines in the Polizeireglement gives CHF 100 for all the dog offences it lists. These include breaches of the leash and handling requirement, of the duty to pick up and dispose of dog mess, of the duty of supervision and of the duty to report to the municipality, as well as not paying the dog tax. Status of the Polizeireglement: 1 July 2023.",
+      "quellen": [
+        "ag_oeschgen_polizeireglement"
+      ]
+    }
+  ]
+}

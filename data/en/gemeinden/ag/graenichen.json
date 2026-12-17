@@ -1,0 +1,54 @@
+{
+  "id": "graenichen",
+  "kanton": "ag",
+  "bfs": 4006,
+  "uebersetzt_aus": "de",
+  "original": "143bda42e59b",
+  "name": "Gränichen",
+  "ort": "Gränichen",
+  "in_ort": "in Gränichen",
+  "einleitung": "Gränichen regulates dog keeping in the joint Polizeireglement (police regulations) 2020 of the municipalities of Buchs, Suhr and Gränichen.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120, reference date 30 April",
+      "text": "The dog tax is CHF 120 per dog. It falls due in May for all dogs registered in the municipality on the reference date of 30 April. If you move in after the reference date or get a dog after it, you only pay the tax the following year. In return, no half tax is refunded if you give up the dog. This rule has applied since 1 March 2024.",
+      "quellen": [
+        "ag_graenichen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerkontrolle, from three months",
+      "text": "Dogs older than three months must be entered in the municipality's dog register. To do so, you go to the municipality and bring the pet passport with the microchip number. If you are keeping a dog for the first time, you can also register online via the Smart Service Portal. You report changes of name, owner, place of residence and address and the death of the dog within 10 days to the Einwohnerkontrolle (residents' registration office) and AMICUS.",
+      "quellen": [
+        "ag_graenichen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "busy streets, cycle paths, squares",
+      "text": "You must not let your dog run unsupervised. On busy streets, cycle paths, squares and roads between villages, it must be kept on a leash (lead). In the forest, hunting law applies (Polizeireglement).",
+      "quellen": [
+        "ag_graenichen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up",
+      "text": "Except in specially designated places, your dog must not soil public land or other people's private land. You pick up the dog mess and dispose of it appropriately (Polizeireglement). Dog mess does not belong in the green waste collection (Abfallreglement (waste regulations), valid from 1 January 2027).",
+      "quellen": [
+        "ag_graenichen_polizeireglement",
+        "ag_graenichen_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Nature reserves",
+      "wert": "do not let dogs run free",
+      "text": "In nature reserve zones, letting dogs run free is prohibited. Leaving the paths is also prohibited there (Bau- und Nutzungsordnung, building and land-use regulations).",
+      "quellen": [
+        "ag_graenichen_bno"
+      ]
+    }
+  ]
+}

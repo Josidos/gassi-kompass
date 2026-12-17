@@ -1,0 +1,60 @@
+{
+  "id": "untersiggenthal",
+  "kanton": "ag",
+  "bfs": 4044,
+  "name": "Untersiggenthal",
+  "ort": "Untersiggenthal",
+  "in_ort": "in Untersiggenthal",
+  "geprueft": "2026-12-17",
+  "einleitung": "Untersiggenthal regelt die Hundehaltung im gemeinsamen Polizeireglement der Gemeinden Baden, Birmenstorf, Ehrendingen, Ennetbaden, Freienwil, Gebenstorf, Obersiggenthal, Untersiggenthal und Würenlingen. Anmeldung und Hundesteuer laufen über die Einwohnerdienste.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 120 im Jahr, Rechnung im Mai",
+      "text": "Die Hundesteuer beträgt jährlich CHF 120. Die Rechnung dafür bekommst du jeweils im Mai.",
+      "quellen": [
+        "ag_untersiggenthal_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei den Einwohnerdiensten",
+      "text": "Hältst du neu einen Hund, lässt du dich bei den Einwohnerdiensten als Hundehalter in AMICUS registrieren. Deine Personen-ID und das Passwort bekommst du danach per Post oder E-Mail. Damit kannst du dich bei AMICUS einloggen. Auf der Website der Gemeinde gibt es auch eine Seite «Hund abmelden».",
+      "quellen": [
+        "ag_untersiggenthal_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Schul- und Sportanlagen, verkehrsreiche Strassen, Spielflächen, Wirtschaftslokale",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht (§ 32). Im Bereich von Schul- und Sportanlagen, auf verkehrsreichen Strassen, auf öffentlichen Spiel- und Grünflächen und in Wirtschaftslokalen musst du ihn zwingend an die Leine nehmen (§ 34 Abs. 2). Stand: Änderungen in Kraft seit 1. Juli 2025.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe",
+      "text": "Auf Friedhöfen darfst du deinen Hund nicht mitführen (§ 34 Abs. 1). Ausgenommen sind Blindenhunde und speziell ausgebildete Betreuungshunde.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und in Behältern entsorgen",
+      "text": "Du bist verpflichtet, den Hundekot einzusammeln und in den dafür bestimmten Behältern zu entsorgen (§ 33).",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100, Hundeverbot CHF 50",
+      "text": "Laut Ordnungsbussenkatalog kostet es CHF 100, wenn du einen Hund unbeaufsichtigt laufen lässt. Gleich viel kostet es, wenn du den Hundekot nicht einsammelst. Wer das Hundeverbot (§ 34) missachtet, zahlt CHF 50. Stand: Änderungen in Kraft seit 1. Juli 2025.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    }
+  ]
+}

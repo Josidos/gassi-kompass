@@ -1,0 +1,45 @@
+{
+  "id": "staffelbach",
+  "kanton": "ag",
+  "bfs": 4284,
+  "uebersetzt_aus": "de",
+  "original": "cf6a1f1e12ea",
+  "name": "Staffelbach",
+  "ort": "Staffelbach",
+  "in_ort": "in Staffelbach",
+  "einleitung": "Staffelbach regulates dog keeping in the Polizeireglement (police regulations) of the contracting municipalities of the Regionalpolizei Zofingen (regional police) of 1 July 2014.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "busy streets, paths, squares, cemetery, grounds",
+      "text": "You must not let your dog run unsupervised. It must be kept on a leash (lead) on busy streets, on cycle paths and footpaths, on squares, in the cemetery and in public playgrounds, sports grounds, school grounds and parks. In the forest, hunting law applies. Status of the regulations: 1 July 2014.",
+      "quellen": [
+        "ag_staffelbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it appropriately",
+      "text": "Except in specially designated places, your dog must not soil public land or other people's private land. You are required to pick up the dog mess and dispose of it appropriately. Status of the regulations: 1 July 2014.",
+      "quellen": [
+        "ag_staffelbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Nature reserves",
+      "wert": "do not let dogs run",
+      "text": "In nature reserve zones, letting dogs run is prohibited. Leaving the paths is also prohibited there. Only people carrying out maintenance work, monitoring, scientific studies and guided excursions may enter the zones. The municipal assembly adopted the Bau- und Nutzungsordnung (building and land-use regulations) on 21 November 1997 and 15 June 2007.",
+      "quellen": [
+        "ag_staffelbach_bno"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 100",
+      "text": "If you do not keep your dog on a leash on busy streets, in the cemetery or on playgrounds, sports grounds and school grounds, it costs CHF 100 under the fixed penalty catalogue. A breach of the rules on keeping animals costs the same. Status of the catalogue: 1 July 2014.",
+      "quellen": [
+        "ag_staffelbach_polizeireglement"
+      ]
+    }
+  ]
+}

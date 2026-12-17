@@ -1,0 +1,55 @@
+{
+  "id": "bretigny-sur-morrens",
+  "kanton": "vd",
+  "bfs": 5515,
+  "uebersetzt_aus": "fr",
+  "original": "3b4779c96115",
+  "name": "Bretigny-sur-Morrens",
+  "ort": "Bretigny-sur-Morrens",
+  "in_ort": "in Bretigny-sur-Morrens",
+  "hinweis_heute": "In Bretigny-sur-Morrens muss jeder Hund im Dorf an der Leine geführt werden.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 kantonaler Anteil und CHF 100 Gemeindeanteil",
+      "text": "Laut Gemeinde beträgt die Hundesteuer CHF 100 für den kantonalen Anteil und CHF 100 für den Gemeindeanteil.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "im Dorf",
+      "text": "Laut Gemeinde muss jeder Hund im Dorf an der Leine geführt werden.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Sportplätze, Spielplätze, Friedhof, Schulareale",
+      "text": "Laut Gemeinde sind die Fussballplätze, die Trainingsplätze, die Spielplätze, der Friedhof und die Schulareale für Hunde streng verboten. Das Friedhofsreglement verbietet auch, Hunde oder andere Tiere auf den Friedhof mitzunehmen.",
+      "quellen": [
+        "vd_bretigny_inscription",
+        "vd_bretigny_cimetiere"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln, auch auf Wiesen und im Wald",
+      "text": "Du musst den Kot deines Hundes einsammeln, auch auf Wiesen und im Wald, und in die dafür vorgesehenen Abfalleimer werfen.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Contrôle des habitants (Einwohnerkontrolle), innert 15 Tagen",
+      "text": "Du musst deinen Hund innert 15 Tagen nach der Anschaffung beim Contrôle des habitants anmelden. Das Impfbüchlein muss vorgelegt werden. Eine Meldung ist auch bei Schenkung oder Tod des Hundes nötig. Das Contrôle des habitants befindet sich an der rue du Village 3b, Telefon +41 21 731 25 74.",
+      "quellen": [
+        "vd_bretigny_inscription",
+        "vd_bretigny_controle"
+      ]
+    }
+  ]
+}

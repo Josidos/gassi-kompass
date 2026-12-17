@@ -1,0 +1,54 @@
+{
+  "id": "seedorf-ur",
+  "kanton": "ur",
+  "bfs": 1214,
+  "uebersetzt_aus": "de",
+  "original": "e32e7e84fa47",
+  "name": "Seedorf (UR)",
+  "ort": "Seedorf",
+  "in_ort": "à Seedorf",
+  "einleitung": "Seedorf règle la détention de chiens dans la Hundehalteverordnung (ordonnance sur la détention de chiens) du 25 mai 2023. Elle s'applique à la détention de chiens et à l'impôt sur les chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80 par chien et par année civile",
+      "text": "L'impôt sur les chiens s'élève à CHF 80 par chien et par année civile. C'est un impôt annuel, qui n'est pas perçu au prorata. La commune le perçoit au printemps. Si vous annoncez le chien plus tard, il est dû immédiatement. Qui prend un chien seulement après le 1er novembre ne paie pas d'impôt pour l'année en question. Cela vaut aussi si vous détenez le chien moins de deux mois par année. Sont exonérés par exemple les chiens au service d'organisations publiques, les chiens d'accompagnement d'aveugles et de sourds, les chiens de thérapie et les chiens de protection des troupeaux. Vous avez besoin d'un justificatif pour cela. Dans les cas de rigueur, le Gemeinderat (conseil communal) peut remettre l'impôt en tout ou en partie.",
+      "quellen": [
+        "ur_seedorf_hundehalteverordnung"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 30 jours, formulaire en ligne",
+      "text": "Si vous détenez un chien de plus de trois mois, vous l'annoncez à la commune dans les 30 jours. Vous annoncez aussi la remise et la mort du chien. Le site de la commune propose pour cela les formulaires «Anmeldung Hund» (annonce d'un chien) et «Abmeldung Hund» (désinscription d'un chien).",
+      "quellen": [
+        "ur_seedorf_hundehalteverordnung",
+        "ur_seedorf_anmeldung_hund"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser sans délai",
+      "text": "Si votre chien fait ses besoins sur le sol public ou sur le sol d'autrui, vous ramassez les crottes sans délai. Vous les éliminez dans le sachet pour crottes de chien prévu à cet effet. La commune met des points d'élimination à disposition sur le territoire communal. Votre chien ne doit pas non plus souiller les rues, trottoirs, chemins, jardins, cimetières, parcs, places de jeu pour enfants et terres exploitées par l'agriculture.",
+      "quellen": [
+        "ur_seedorf_hundehalteverordnung"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans des zones définies",
+      "text": "Vous devez respecter la laisse obligatoire dans des zones définies. Le Gemeinderat (conseil communal) peut édicter par règlement des charges telles que la laisse obligatoire. L'ordonnance ne dit pas de quelles zones il s'agit.",
+      "quellen": [
+        "ur_seedorf_hundehalteverordnung"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 1000",
+      "text": "Qui enfreint la Hundehalteverordnung intentionnellement ou par négligence peut être puni d'une amende jusqu'à CHF 1000. Dans les cas légers, un avertissement peut remplacer la peine la première fois.",
+      "quellen": [
+        "ur_seedorf_hundehalteverordnung"
+      ]
+    }
+  ]
+}

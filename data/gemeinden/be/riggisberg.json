@@ -1,0 +1,53 @@
+{
+  "id": "riggisberg",
+  "kanton": "be",
+  "bfs": 879,
+  "name": "Riggisberg",
+  "ort": "Riggisberg",
+  "in_ort": "in Riggisberg",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund, Stichtag 1. August",
+      "text": "Für jeden Hund, der älter als sechs Monate ist, zahlst du in Riggisberg eine Taxe von CHF 100. Stichtag ist der 1. August: Wer an diesem Tag in der Gemeinde wohnt und einen Hund hält, zahlt. Die Rechnung kommt im Herbst. Die Taxe stützt sich auf Art. 28a des Gebührenreglements der Gemeinde.",
+      "quellen": [
+        "be_riggisberg_steuern",
+        "be_riggisberg_ortspolizei"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeschreiberei",
+      "text": "Einen neu übernommenen Hund meldest du sofort bei der Gemeindeschreiberei an. Weitergabe, Tod oder Übernahme teilst du der Gemeindeschreiberei bis spätestens 31. August mit. Auf dem Online-Schalter der Gemeinde gibt es dafür das Formular «Hundekontrolle».",
+      "quellen": [
+        "be_riggisberg_steuern",
+        "be_riggisberg_formulare"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "nicht unbeaufsichtigt, Leinenzwang an bezeichneten Orten",
+      "text": "Im öffentlichen Raum darfst du deinen Hund nicht unbeaufsichtigt frei laufen lassen. Du musst ihn jederzeit wirksam unter Kontrolle halten (Polizeireglement, Art. 6 Abs. 1). Die Gemeindepolizeibehörde kann per Allgemeinverfügung Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen sind (Art. 6 Abs. 2). Eine allgemeine Leinenpflicht nennt der Auszug nicht. Stand des Reglements: inklusive Änderungen bis 5. August 2022.",
+      "quellen": [
+        "be_riggisberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "vom öffentlichen Grund wegräumen",
+      "text": "Du musst den Kot deines Hundes vom öffentlichen Grund wegräumen (Polizeireglement, Art. 6 Abs. 3).",
+      "quellen": [
+        "be_riggisberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Busse bis CHF 5'000",
+      "text": "Wer gegen das Polizeireglement verstösst, wird mit Busse bis zu CHF 5'000 bestraft. Das gilt auch für die Regeln zu Hunden im öffentlichen Raum (Art. 6 Abs. 1 und 3) und für Verstösse gegen Allgemeinverfügungen dazu (Art. 14). Das ist der Höchstrahmen. Einen festen Betrag je Verstoss nennt die Quelle nicht.",
+      "quellen": [
+        "be_riggisberg_polizeireglement"
+      ]
+    }
+  ]
+}

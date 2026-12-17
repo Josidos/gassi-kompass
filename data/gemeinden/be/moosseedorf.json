@@ -1,0 +1,44 @@
+{
+  "id": "moosseedorf",
+  "kanton": "be",
+  "bfs": 544,
+  "name": "Moosseedorf",
+  "ort": "Moosseedorf",
+  "in_ort": "in Moosseedorf",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr, Stichtag 1. August",
+      "text": "Die Hundetaxe beträgt zur Zeit CHF 100 pro Hund und Jahr. Du zahlst sie für jeden Hund, den du am Stichtag 1. August in der Gemeinde hältst. Die Rechnung kommt im August. Befreit sind Polizei-, Blinden-, Militär-, Sanitäts- und Lawinenhunde. Das musst du nachweisen. Befreit sind auch Hunde, die am Stichtag noch nicht 6 Monate alt sind.",
+      "quellen": [
+        "be_moosseedorf_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Onlineformular, Änderungen melden",
+      "text": "Auf der Website der Gemeinde gibt es das Onlineformular «An- und Abmelden von Hunden». Änderungen wie Adresswechsel, Besitzerwechsel oder Todesfall meldest du umgehend der Gemeindeverwaltung, telefonisch, per Mail oder am Schalter. Erstmalige Hundehaltende melden sich zuerst bei den Einwohnerdiensten. Diese erfassen die Personalien in der Hundedatenbank Amicus. Danach registriert die Tierärztin oder der Tierarzt den Hund. Weitergabe, Übernahme, Export und Tod meldest du innert zehn Tagen in Amicus.",
+      "quellen": [
+        "be_moosseedorf_hundetaxe",
+        "be_moosseedorf_anmelden"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "nicht unbeaufsichtigt, Leinenzwang an bezeichneten Orten",
+      "text": "Auf öffentlichem Grund darfst du deinen Hund nicht unbeaufsichtigt frei laufen lassen (Polizeireglement, Art. 24 Abs. 1). Der Gemeinderat kann per Allgemeinverfügung Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen sind (Abs. 2). Eine allgemeine Leinenpflicht nennt der Auszug nicht. Verstösse gegen Art. 24 Abs. 1 bis 3 werden mit Busse nach Art. 15 des kantonalen Hundegesetzes bestraft. Einen Betrag nennt die Gemeinde dort nicht. Stand: Gemeindeversammlung vom 25. Juni 2024.",
+      "quellen": [
+        "be_moosseedorf_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "in jedem Fall wegräumen",
+      "text": "Du musst den Kot deines Hundes in jedem Fall wegräumen, auf öffentlichem wie auf privatem Grund (Polizeireglement, Art. 24 Abs. 4).",
+      "quellen": [
+        "be_moosseedorf_polizeireglement"
+      ]
+    }
+  ]
+}

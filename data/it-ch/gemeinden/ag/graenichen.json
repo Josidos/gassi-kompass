@@ -1,0 +1,54 @@
+{
+  "id": "graenichen",
+  "kanton": "ag",
+  "bfs": 4006,
+  "uebersetzt_aus": "de",
+  "original": "143bda42e59b",
+  "name": "Gränichen",
+  "ort": "Gränichen",
+  "in_ort": "a Gränichen",
+  "einleitung": "Gränichen disciplina la detenzione di cani nel Polizeireglement (regolamento di polizia) 2020 comune dei comuni di Buchs, Suhr e Gränichen.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120, giorno di riferimento 30 aprile",
+      "text": "L'imposta sui cani ammonta a CHF 120 per cane. Scade a maggio per tutti i cani annunciati nel Comune al giorno di riferimento del 30 aprile. Se ti trasferisci dopo il giorno di riferimento o prendi un cane dopo tale data, paghi l'imposta solo l'anno seguente. In compenso non c'è alcun rimborso di mezza imposta se cedi il cane. Questa regola vale dal 1° marzo 2024.",
+      "quellen": [
+        "ag_graenichen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Einwohnerkontrolle, da tre mesi",
+      "text": "I cani di età superiore a tre mesi devono essere iscritti nel controllo dei cani del Comune. Per farlo passi dal Comune e porti il passaporto per animali da compagnia con il numero del microchip. Se detieni un cane per la prima volta, puoi anche registrarti online tramite lo Smart Service Portal. Entro 10 giorni annunci all'Einwohnerkontrolle (controllo abitanti) e ad AMICUS i cambi di nome, di detentore, di luogo di domicilio e di indirizzo e la morte del cane.",
+      "quellen": [
+        "ag_graenichen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade molto trafficate, piste ciclabili, piazze",
+      "text": "Non puoi lasciare correre il tuo cane senza sorveglianza. Sulle strade molto trafficate, sulle piste ciclabili, sulle piazze e sulle strade di collegamento tra località va tenuto al guinzaglio. Nel bosco vale il diritto di caccia (Polizeireglement).",
+      "quellen": [
+        "ag_graenichen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere",
+      "text": "Al di fuori delle aree appositamente attrezzate, il tuo cane non deve sporcare il suolo pubblico né il suolo privato altrui. Raccogli gli escrementi e li smaltisci in modo appropriato (Polizeireglement). Gli escrementi del cane non vanno nella raccolta dei rifiuti verdi (Abfallreglement (regolamento sui rifiuti), valido dal 1° gennaio 2027).",
+      "quellen": [
+        "ag_graenichen_polizeireglement",
+        "ag_graenichen_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Zone naturali protette",
+      "wert": "non lasciare correre i cani liberi",
+      "text": "Nelle zone di protezione della natura è vietato lasciare correre liberi i cani. Lì è vietato anche abbandonare i sentieri (Bau- und Nutzungsordnung, regolamento edilizio e di utilizzazione).",
+      "quellen": [
+        "ag_graenichen_bno"
+      ]
+    }
+  ]
+}

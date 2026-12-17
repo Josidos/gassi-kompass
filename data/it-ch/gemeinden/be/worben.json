@@ -1,0 +1,55 @@
+{
+  "id": "worben",
+  "kanton": "be",
+  "bfs": 755,
+  "uebersetzt_aus": "de",
+  "original": "b2c5fc9c1b52",
+  "name": "Worben",
+  "ort": "Worben",
+  "in_ort": "a Worben",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 50 per il primo, CHF 80 per ogni altro cane",
+      "text": "L'imposta annuale sui cani è di CHF 50 per il primo cane e di CHF 80 per ogni altro cane. La data determinante è il 1° agosto. Paghi per i cani che a questa data hanno almeno sei mesi. L'amministrazione delle finanze fattura l'imposta ogni anno al 1° agosto. Sono esenti i cani guida per ciechi, di polizia, militari, da valanga, da catastrofe, da ricerca in superficie e da ricerca in superficie in montagna, se addestrati. Devi fornire la prova ogni anno. I proventi vanno ai gabinetti pubblici per cani (distributori di sacchetti, sacchetti Robidog, svuotamento). Stato dell'ordinanza: in vigore dal 1° gennaio 2014.",
+      "quellen": [
+        "be_worben_dienstleistungen",
+        "be_worben_hundetaxe_verordnung"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Gemeindeschreiberei, anche online",
+      "text": "Puoi annunciare o disdire il tuo cane di persona alla Gemeindeschreiberei (cancelleria comunale) di Worben, per telefono al numero 032 387 20 50, per e-mail oppure online. L'amministrazione delle finanze ti registra come detentore nella banca dati sui cani AMICUS, mentre il veterinario registra il cane. Secondo la Verordnung über die Hundetaxe (ordinanza sull'imposta sui cani), annunci i nuovi cani e le disdette entro un mese.",
+      "quellen": [
+        "be_worben_dienstleistungen",
+        "be_worben_hundetaxe_verordnung"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "non incustodito, obbligo di guinzaglio nei luoghi designati",
+      "text": "Sul suolo pubblico non puoi lasciare il tuo cane libero e incustodito (Polizeireglement [regolamento di polizia], art. 24 cpv. 3). Il Gemeinderat (esecutivo comunale) può designare con decisione generale luoghi, piazze e strade dove i cani devono essere tenuti al guinzaglio (cpv. 4). Il regolamento non menziona un obbligo generale di guinzaglio. Devi sorvegliare il tuo cane in modo che non disturbi né metta in pericolo nessuno con abbaiare o ululati continui o in altro modo (cpv. 1). Stato del regolamento: luglio 2012.",
+      "quellen": [
+        "be_worben_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire correttamente",
+      "text": "Devi raccogliere gli escrementi del tuo cane e smaltirli correttamente (Polizeireglement, art. 24 cpv. 2). Gli escrementi dei cani non vanno nella raccolta dei rifiuti verdi.",
+      "quellen": [
+        "be_worben_polizeireglement",
+        "be_worben_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 5'000",
+      "text": "Chi viola la disposizione sulla detenzione di cani (art. 24) o una decisione generale fondata su di essa è punito con una multa fino a CHF 5'000 (art. 33). È il limite massimo. La fonte non indica un importo fisso per infrazione.",
+      "quellen": [
+        "be_worben_polizeireglement"
+      ]
+    }
+  ]
+}

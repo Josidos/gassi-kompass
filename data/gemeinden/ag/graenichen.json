@@ -1,0 +1,53 @@
+{
+  "id": "graenichen",
+  "kanton": "ag",
+  "bfs": 4006,
+  "name": "Gränichen",
+  "ort": "Gränichen",
+  "in_ort": "in Gränichen",
+  "geprueft": "2026-12-17",
+  "einleitung": "Gränichen regelt die Hundehaltung im gemeinsamen Polizeireglement 2020 der Gemeinden Buchs, Suhr und Gränichen.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120, Stichtag 30. April",
+      "text": "Die Hundetaxe beträgt CHF 120 pro Hund. Sie wird im Mai fällig für alle Hunde, die am Stichtag 30. April in der Gemeinde gemeldet sind. Ziehst du nach dem Stichtag zu oder schaffst du dir danach einen Hund an, zahlst du die Taxe erst im Folgejahr. Dafür gibt es keine halbe Taxe zurück, wenn du den Hund abgibst. Diese Regel gilt seit 1. März 2024.",
+      "quellen": [
+        "ag_graenichen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerkontrolle, ab drei Monaten",
+      "text": "Hunde, die älter als drei Monate sind, müssen in die Hundekontrolle der Gemeinde eingetragen werden. Du gehst dafür bei der Gemeinde vorbei und bringst den Heimtierausweis mit der Mikrochip-Nummer mit. Wer zum ersten Mal einen Hund hält, kann sich auch online über das Smart Service Portal registrieren. Namens-, Halter-, Wohnorts- und Adressänderungen und den Tod des Hundes meldest du innert 10 Tagen der Einwohnerkontrolle und AMICUS.",
+      "quellen": [
+        "ag_graenichen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen, Radwege, Plätze",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. Auf verkehrsreichen Strassen, Radwegen, Plätzen und Ortsverbindungsstrassen gehört er an die Leine. Im Wald gilt die Jagdgesetzgebung (Polizeireglement).",
+      "quellen": [
+        "ag_graenichen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln",
+      "text": "Ausserhalb besonders eingerichteter Versäuberungsplätze darf dein Hund öffentlichen und fremden privaten Grund nicht verunreinigen. Du sammelst den Kot ein und beseitigst ihn zweckmässig (Polizeireglement). In die Grünabfuhr gehört Hundekot nicht (Abfallreglement, gültig ab 1. Januar 2027).",
+      "quellen": [
+        "ag_graenichen_polizeireglement",
+        "ag_graenichen_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Naturschutzzonen",
+      "wert": "Hunde nicht frei laufen lassen",
+      "text": "In den Naturschutzzonen ist das freie Laufenlassen von Hunden verboten. Auch das Verlassen der Wege ist dort verboten (Bau- und Nutzungsordnung).",
+      "quellen": [
+        "ag_graenichen_bno"
+      ]
+    }
+  ]
+}

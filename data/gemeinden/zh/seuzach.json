@@ -1,0 +1,45 @@
+{
+  "id": "seuzach",
+  "kanton": "zh",
+  "bfs": 227,
+  "name": "Seuzach",
+  "ort": "Seuzach",
+  "in_ort": "in Seuzach",
+  "geprueft": "2026-12-17",
+  "einleitung": "In Seuzach laufen Anmeldung und Hundesteuer über die Einwohnerdienste an der Stationsstrasse 1. Die Gemeinde gibt eine Infobroschüre für Hundehalter heraus.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 180 pro Hund",
+      "text": "Die Hundesteuer beträgt in Seuzach CHF 180 pro Hund. Die Rechnung kommt laut Infobroschüre jeweils Ende Februar, fällig ist die Abgabe laut Gemeinde bis Ende März. Die Hälfte zahlst du, wenn die Hundehaltung nach dem 30. Juni beginnt oder wenn dein Hund erst nach dem 30. Juni drei Monate alt wird. Die Hälfte wird zurückerstattet, wenn der Hund vor dem 30. Juni stirbt und du keinen neuen anschaffst. Befreit sind mit Belegen zum Beispiel Diensthunde sowie anerkannte Blinden-, Begleit- und Hilfshunde. Mit der Steuer bezahlt die Gemeinde unter anderem die Robidog-Systeme.",
+      "quellen": [
+        "zh_seuzach_hundeanmeldung",
+        "zh_seuzach_infobroschuere"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerdienste, innert 10 Tagen",
+      "text": "Du meldest deinen Hund innert 10 Tagen nach der Übernahme bei der Gemeinde an und lässt ihn von einer Tierärztin oder einem Tierarzt in AMICUS registrieren. Namens- und Adressänderung, Halterwechsel und Tod des Hundes meldest du ebenfalls innert 10 Tagen. Bei verspäteten Meldungen kann die Gemeinde CHF 40 verlangen. Hast du noch nie einen Hund gehalten, meldest du dich zuerst bei den Einwohnerdiensten. Sie erstellen dein Benutzerprofil in AMICUS, erst danach vereinbarst du den Termin beim Tierarzt. Das Anmeldeformular schickst du per Mail oder Post an die Einwohnerdienste, Stationsstrasse 1, 8472 Seuzach, Telefon 052 320 40 40.",
+      "quellen": [
+        "zh_seuzach_hundeanmeldung"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "in Robidog-Behälter, Säckli gratis",
+      "text": "Hundekot beseitigst du in jeder Situation in den dafür vorgesehenen Robidog-Behältern. Hundesäckli bekommst du gratis am Schalter der Einwohnerdienste.",
+      "quellen": [
+        "zh_seuzach_infobroschuere"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Begegnungen, Freilauf in Sichtweite",
+      "text": "Laut Infobroschüre der Gemeinde führst du deinen Hund bei Begegnungen mit Passanten oder anderen Hundehaltern auf der abgewandten Seite und an kurzer Leine. Während des Freilaufs bleibt er stets in Sichtweite und Abrufdistanz. Im Wald und am Waldrand (bis 50 Meter vom Wald) gilt vom 1. April bis 31. Juli Leinenpflicht.",
+      "quellen": [
+        "zh_seuzach_infobroschuere"
+      ]
+    }
+  ]
+}

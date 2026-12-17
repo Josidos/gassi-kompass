@@ -1,0 +1,53 @@
+{
+  "id": "seedorf-ur",
+  "kanton": "ur",
+  "bfs": 1214,
+  "name": "Seedorf (UR)",
+  "ort": "Seedorf",
+  "in_ort": "in Seedorf",
+  "geprueft": "2026-12-17",
+  "einleitung": "Seedorf regelt die Hundehaltung in der Hundehalteverordnung vom 25. Mai 2023. Sie gilt für das Halten von Hunden und die Hundesteuer.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 80 pro Hund und Kalenderjahr",
+      "text": "Die Hundesteuer beträgt CHF 80 pro Hund und Kalenderjahr. Sie ist eine Jahressteuer und wird nicht anteilsmässig erhoben. Die Gemeinde erhebt sie im Frühjahr. Meldest du den Hund später an, ist sie sofort fällig. Wer einen Hund erst nach dem 1. November anschafft, zahlt im betreffenden Jahr keine Steuer. Das gilt auch, wenn du den Hund weniger als zwei Monate im Jahr hältst. Befreit sind zum Beispiel Hunde im Dienst öffentlicher Organisationen, Begleithunde von Blinden und Gehörlosen, Therapiehunde und Herdenschutzhunde. Dafür brauchst du einen Nachweis. In Härtefällen kann der Gemeinderat die Steuer ganz oder teilweise erlassen.",
+      "quellen": [
+        "ur_seedorf_hundehalteverordnung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 30 Tagen, Formular online",
+      "text": "Hältst du einen Hund, der älter als drei Monate ist, meldest du das der Gemeinde innert 30 Tagen. Auch die Weitergabe und den Tod des Hundes meldest du. Auf der Website der Gemeinde gibt es dafür die Formulare «Anmeldung Hund» und «Abmeldung Hund».",
+      "quellen": [
+        "ur_seedorf_hundehalteverordnung",
+        "ur_seedorf_anmeldung_hund"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "unverzüglich aufnehmen",
+      "text": "Verrichtet dein Hund die Notdurft auf öffentlichem oder fremdem Grund, nimmst du den Kot unverzüglich auf. Du entsorgst ihn im dafür vorgesehenen Hundekotbeutel. Die Gemeinde stellt auf dem Gemeindegebiet Entsorgungsstellen zur Verfügung. Verunreinigen darf dein Hund auch Strassen, Trottoirs, Wege, Gärten, Friedhöfe, Parkanlagen, Kinderspielplätze und landwirtschaftlich genutztes Land nicht.",
+      "quellen": [
+        "ur_seedorf_hundehalteverordnung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "in definierten Gebieten",
+      "text": "Die Leinenpflicht musst du in definierten Gebieten einhalten. Der Gemeinderat kann Auflagen wie die Leinenpflicht mit einem Reglement erlassen. Welche Gebiete das sind, nennt die Verordnung nicht.",
+      "quellen": [
+        "ur_seedorf_hundehalteverordnung"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 1000",
+      "text": "Wer vorsätzlich oder fahrlässig gegen die Hundehalteverordnung verstösst, kann mit einer Busse bis CHF 1000 bestraft werden. In leichten Fällen kann erstmals eine Verwarnung an die Stelle der Strafe treten.",
+      "quellen": [
+        "ur_seedorf_hundehalteverordnung"
+      ]
+    }
+  ]
+}

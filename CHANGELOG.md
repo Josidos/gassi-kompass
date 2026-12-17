@@ -2,6 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-17, Nacht: Alle Gemeinden, Stapel 2
+
+- Neu, in allen vier Sprachen, 25 Gemeinden: Lengnau, Worben, Rüschegg, Lauterbrunnen, Unterseen, Zäziwil, Moosseedorf, Riggisberg (BE); Gränichen, Oeschgen, Untersiggenthal, Villigen, Staffelbach (AG); Buus, Tenniken (BL); Seuzach (ZH); Seedorf (UR); La Brévine (NE); Bretigny-sur-Morrens, Treycovagnes (VD); Cademario, Bissone, Neggio, Sant'Antonino, Lumino (TI). Damit 267 Gemeinden.
+- Untersiggenthal: Die Gemeinde hat noch die Fassung 2016 des gemeinsamen Polizeireglements auf der Website. Massgebend ist die Fassung mit den Änderungen ab 1. Juli 2025 (Website Würenlingen), die Busse für eine nicht bezahlte Hundesteuer ist dort gestrichen.
+- Buus: Das Hundereglement ist von 1996, der Stand steht in den Karten. Beträge bei Gelegenheit bei der Gemeinde bestätigen lassen.
+- Zu wenig belegte lokale Angaben, keine Seite: Saules (BE), Mumpf (AG), Jorat-Menthue (VD), Bioggio (TI).
+- Suchprogramm: Bremse je Anbieter. Viele Gemeinden liegen auf denselben Servern, ab 22:26 Uhr antwortete ein Anbieter mit Fehler 500. Der Lauf wurde gestoppt; jetzt mindestens 1,2 Sekunden zwischen zwei Abrufen je Server-Netz und zehn Minuten Ruhe nach vier Serverfehlern in Folge.
+
 ## 2026-12-17, spät: Alle Gemeinden, Stapel 1
 
 - Neu, in allen vier Sprachen: Beinwil (Freiamt), Niederlenz, Birrhard, Würenlingen (AG), Penthaz, Bourg-en-Lavaux, Gimel (VD), Courtedoux (JU). Damit 242 Gemeinden.
@@ -71,13 +79,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Neu: `tools/staffel/auftrag-themenfeld.md` (Auftrag der Schreib-Läufe) und `tools/staffel/abnahme_feld.py` (sucht jedes Zitat im Text und zeigt jedes Feld mit seinen Belegen).
 - Übergabe (Entscheid von 16:51 Uhr, Sitzungen laufen ab jetzt in Claude Code): `backlog/vorgabe-themenfelder.md` nennt Stand, Schritte und Aufträge, `backlog/staffel-themenfelder/` die zehn Aufgaben der Welle 2. Diese Sitzung arbeitet nicht weiter an der Staffel.
 - Handbuch: `CLAUDE.md`, neuer Abschnitt «So schreibst du Joss».
-
-## 2026-12-17, Sitzung am Nachmittag: Mails an Ämter und Hundeschulen
-
-- Neue Regel: Claude verschickt die Mails wieder selbst, über das Webmail im Browser von Joss, jede Runde nach seinem Ja (Wortlaut in `handbuch/freigaben.md`, 02:48 und 13:58 Uhr). Handbuch nachgeführt: `CLAUDE.md` («Was nur Joss tun kann», «Verbreitung und Kontakt nach aussen»), `handbuch/kontakt.md` («Senden», «Versand im Webmail», «Zustellung», «Wer schreibt», «Zweite Runde»).
-- Verschickt: die Bitte um einen Link an die Ämter von Luzern, beiden Appenzell und Bern, je als Antwort in der bestehenden Unterhaltung. Bern hat den Eingang automatisch bestätigt.
-- Verschickt: Tag 1 der zweiten Runde an Hundeschulen, 33 von 34 Mails, jede einzeln. Nachgezählt im Ordner der gesendeten Nachrichten. Drei kamen zurück: zwei Adressen gibt es nicht mehr, bei einer wies das Postfach hinter einer Weiterleitung die Mail ab («DMARC validation failed»). Eine Adresse lehnte der Server schon beim Senden ab, die Mail liegt unter den Entwürfen.
-- Fehler: Nach einem Unterbruch ging um 13:47 Uhr eine Mail an zwei Hundeschulen zugleich, mit vermischtem Betreff und Text. Auf das Wort von Joss («Ja, Korrektur senden.») bekamen beide um 14:22 und 14:23 Uhr einzeln die richtige Fassung mit einer Entschuldigung. Seither prüft vor jedem Füllen ein Skript, dass genau ein leeres Schreibfenster offen ist, und nach dem Senden, dass es zu ist (`handbuch/kontakt.md`, «Versand im Webmail»).
-- Geprüft: DKIM, SPF und DMARC von gassi-kompass.ch sind eingerichtet (öffentliche DNS-Einträge). Der Rückläufer wegen DMARC liegt an der Weiterleitung beim Empfänger.
-- Offen: Tag 2 mit 32 Mails am 18.12.2026. Der Stand je Hundeschule steht auf der Seite «Hundeschulen Runde 2» von Joss, nicht im Repository.
 

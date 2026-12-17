@@ -1,0 +1,54 @@
+{
+  "id": "worben",
+  "kanton": "be",
+  "bfs": 755,
+  "name": "Worben",
+  "ort": "Worben",
+  "in_ort": "in Worben",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 für den ersten, CHF 80 für jeden weiteren Hund",
+      "text": "Die jährliche Hundetaxe beträgt CHF 50 für den ersten und CHF 80 für jeden weiteren Hund. Massgebend ist der 1. August. Du zahlst für Hunde, die an diesem Datum mindestens sechs Monate alt sind. Die Finanzverwaltung stellt die Taxe jährlich per 1. August in Rechnung. Befreit sind ausgebildete Blindenführ-, Polizei-, Militär-, Lawinen-, Katastrophen-, Flächensuch- und Gebirgsflächensuchhunde. Den Nachweis musst du jedes Jahr erbringen. Die Einnahmen gehen in die öffentlichen Hundetoiletten (Beuteldispenser, Robidogsäcke, Leerung). Stand der Verordnung: in Kraft seit 1. Januar 2014.",
+      "quellen": [
+        "be_worben_dienstleistungen",
+        "be_worben_hundetaxe_verordnung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Gemeindeschreiberei, auch online",
+      "text": "Du kannst deinen Hund persönlich bei der Gemeindeschreiberei Worben, telefonisch unter 032 387 20 50, per E-Mail oder online an- und abmelden. Die Finanzverwaltung erfasst dich als Halterin oder Halter in der Hundedatenbank AMICUS, den Hund registriert die Tierärztin oder der Tierarzt. Neue Hunde und Abmeldungen meldest du laut Verordnung über die Hundetaxe innert Monatsfrist.",
+      "quellen": [
+        "be_worben_dienstleistungen",
+        "be_worben_hundetaxe_verordnung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "nicht unbeaufsichtigt, Leinenzwang an bezeichneten Orten",
+      "text": "Auf öffentlichem Grund darfst du deinen Hund nicht unbeaufsichtigt frei laufen lassen (Polizeireglement, Art. 24 Abs. 3). Der Gemeinderat kann per Allgemeinverfügung Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen sind (Abs. 4). Eine allgemeine Leinenpflicht nennt das Reglement nicht. Du musst deinen Hund so beaufsichtigen, dass er niemanden durch fortwährendes Bellen oder Heulen oder auf andere Weise belästigt oder gefährdet (Abs. 1). Stand des Reglements: Juli 2012.",
+      "quellen": [
+        "be_worben_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "entfernen und ordnungsgemäss entsorgen",
+      "text": "Du musst die Exkremente deines Hundes entfernen und ordnungsgemäss entsorgen (Polizeireglement, Art. 24 Abs. 2). Hundekot gehört nicht in die Grüngutabfuhr.",
+      "quellen": [
+        "be_worben_polizeireglement",
+        "be_worben_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5'000",
+      "text": "Wer gegen die Bestimmung zur Hundehaltung (Art. 24) oder gegen eine darauf gestützte Allgemeinverfügung verstösst, wird mit Busse bis zu CHF 5'000 bestraft (Art. 33). Das ist der Höchstrahmen. Einen festen Betrag je Verstoss nennt die Quelle nicht.",
+      "quellen": [
+        "be_worben_polizeireglement"
+      ]
+    }
+  ]
+}

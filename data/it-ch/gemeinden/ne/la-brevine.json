@@ -1,0 +1,45 @@
+{
+  "id": "la-brevine",
+  "kanton": "ne",
+  "bfs": 6432,
+  "uebersetzt_aus": "fr",
+  "original": "61953f0dab69",
+  "name": "La Brévine",
+  "ort": "La Brévine",
+  "in_ort": "a La Brévine",
+  "einleitung": "A La Brévine le regole locali per i cani si trovano sulla pagina «Annonce et taxe des chiens» (notifica e tassa sui cani) del Comune. La tassa si basa su un decreto del 2005.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 40 o CHF 50 all'anno",
+      "text": "A La Brévine l'imposta sui cani è di CHF 40 se abiti fuori dal villaggio e hai un solo cane. È di CHF 50 se abiti nel villaggio o se hai più cani. Se cambi Comune nel corso dell'anno, presenta una prova del pagamento dell'imposta già versata. Altrimenti l'imposta ti viene fatturata pro rata.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "al tuo arrivo",
+      "text": "Se hai un cane, devi annunciarlo al momento del tuo arrivo. Il Comune fa una copia del libretto delle vaccinazioni o del passaporto per avere i dati di identificazione. Il tuo indirizzo viene modificato anche nella banca dati AMICUS.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere ovunque",
+      "text": "Devi assolutamente raccogliere gli escrementi del tuo cane, in qualsiasi luogo. Il Comune mette a disposizione cestini con distributore di sacchetti.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nel bosco dal 15 aprile al 30 giugno",
+      "text": "Secondo il Comune, dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio durante le passeggiate nel bosco, per non disturbare il parto e l'alimentazione dei giovani animali. Dal 1° maggio il Comune sconsiglia di camminare nei campi, perché ciò può distruggere le colture e rovinare il fieno.",
+      "quellen": [
+        "ne_labrevine_taxe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "moosseedorf",
+  "kanton": "be",
+  "bfs": 544,
+  "uebersetzt_aus": "de",
+  "original": "2d1abadcdec2",
+  "name": "Moosseedorf",
+  "ort": "Moosseedorf",
+  "in_ort": "à Moosseedorf",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an, date déterminante 1er août",
+      "text": "L'impôt sur les chiens est actuellement de CHF 100 par chien et par an. Vous le payez pour chaque chien que vous détenez dans la commune à la date déterminante du 1er août. La facture arrive en août. Sont exonérés les chiens de police, d'aveugles, militaires, sanitaires et d'avalanche. Vous devez le prouver. Sont aussi exonérés les chiens qui n'ont pas encore 6 mois à la date déterminante.",
+      "quellen": [
+        "be_moosseedorf_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "formulaire en ligne, annoncer les changements",
+      "text": "Sur le site de la commune, vous trouvez le formulaire en ligne «An- und Abmelden von Hunden» (annonce et désinscription des chiens). Vous annoncez immédiatement à l'administration communale les changements tels qu'un changement d'adresse, un changement de détenteur ou un décès, par téléphone, par e-mail ou au guichet. Les personnes qui détiennent un chien pour la première fois s'annoncent d'abord au contrôle des habitants (Einwohnerdienste). Celui-ci enregistre les données personnelles dans la banque de données sur les chiens Amicus. Ensuite, le vétérinaire enregistre le chien. Vous annoncez dans Amicus, dans un délai de dix jours, la remise, la reprise, l'exportation et le décès.",
+      "quellen": [
+        "be_moosseedorf_hundetaxe",
+        "be_moosseedorf_anmelden"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "pas sans surveillance, laisse obligatoire aux endroits désignés",
+      "text": "Sur le domaine public, vous ne pouvez pas laisser votre chien courir librement sans surveillance (Polizeireglement [règlement de police], art. 24 al. 1). Le Gemeinderat (exécutif communal) peut désigner par décision de portée générale des lieux, des places et des rues où les chiens doivent être tenus en laisse (al. 2). L'extrait ne mentionne pas de laisse obligatoire générale. Les infractions à l'art. 24 al. 1 à 3 sont punies d'une amende selon l'art. 15 du Hundegesetz cantonal (loi cantonale sur les chiens). La commune n'y indique pas de montant. État: assemblée communale du 25 juin 2024.",
+      "quellen": [
+        "be_moosseedorf_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser dans tous les cas",
+      "text": "Vous devez ramasser les crottes de votre chien dans tous les cas, sur terrain public comme sur terrain privé (Polizeireglement, art. 24 al. 4).",
+      "quellen": [
+        "be_moosseedorf_polizeireglement"
+      ]
+    }
+  ]
+}

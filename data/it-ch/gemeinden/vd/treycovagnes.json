@@ -1,0 +1,37 @@
+{
+  "id": "treycovagnes",
+  "kanton": "vd",
+  "bfs": 5931,
+  "uebersetzt_aus": "fr",
+  "original": "3587197efaf4",
+  "name": "Treycovagnes",
+  "ort": "Treycovagnes",
+  "in_ort": "a Treycovagnes",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 all'anno per cane",
+      "text": "A Treycovagnes l'imposta sui cani è di CHF 100 all'anno per cane. Può essere ridotta della metà a determinate condizioni, e possono essere concesse anche esenzioni. Per i dettagli scrivi alla bourse communale (cassa comunale).",
+      "quellen": [
+        "vd_treycovagnes_services",
+        "vd_treycovagnes_reglements"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "all'amministrazione comunale, entro 15 giorni",
+      "text": "Devi annunciare all'amministrazione comunale, entro 15 giorni, ogni mutazione riguardante il tuo cane: nascita, arrivo, partenza o decesso. Se necessario, presenta il passaporto del cane e il numero del chip o del tatuaggio. Un nuovo proprietario si annuncia all'amministrazione comunale, che gli comunica un numero di proprietario AMICUS.",
+      "quellen": [
+        "vd_treycovagnes_services"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero, anche al guinzaglio",
+      "text": "Il regolamento di polizia del cimitero vieta di introdurvi animali, compresi i cani, anche se tenuti al guinzaglio.",
+      "quellen": [
+        "vd_treycovagnes_cimetiere"
+      ]
+    }
+  ]
+}

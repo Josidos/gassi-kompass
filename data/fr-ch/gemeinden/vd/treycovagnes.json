@@ -1,0 +1,36 @@
+{
+  "id": "treycovagnes",
+  "kanton": "vd",
+  "bfs": 5931,
+  "name": "Treycovagnes",
+  "ort": "Treycovagnes",
+  "in_ort": "à Treycovagnes",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par an et par chien",
+      "text": "À Treycovagnes, l'impôt sur les chiens est de CHF 100 par an et par chien. Il peut être réduit de moitié sous certaines conditions, et des exemptions peuvent aussi être accordées. Pour les détails, écrivez à la bourse communale.",
+      "quellen": [
+        "vd_treycovagnes_services",
+        "vd_treycovagnes_reglements"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration communale, sous 15 jours",
+      "text": "Vous devez déclarer à l'administration communale, sous 15 jours, toute mutation concernant votre chien: naissance, arrivée, départ ou décès. Si nécessaire, présentez le passeport du chien et le numéro de la puce ou du tatouage. Un nouveau propriétaire s'annonce à l'administration communale, qui lui communique un numéro de propriétaire AMICUS.",
+      "quellen": [
+        "vd_treycovagnes_services"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière, même en laisse",
+      "text": "Le règlement de police du cimetière interdit d'y introduire des animaux, y compris les chiens, même tenus en laisse.",
+      "quellen": [
+        "vd_treycovagnes_cimetiere"
+      ]
+    }
+  ]
+}

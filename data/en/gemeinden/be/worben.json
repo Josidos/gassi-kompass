@@ -1,0 +1,55 @@
+{
+  "id": "worben",
+  "kanton": "be",
+  "bfs": 755,
+  "uebersetzt_aus": "de",
+  "original": "b2c5fc9c1b52",
+  "name": "Worben",
+  "ort": "Worben",
+  "in_ort": "in Worben",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 for the first dog, CHF 80 for each further dog",
+      "text": "The annual dog tax is CHF 50 for the first dog and CHF 80 for each further dog. The relevant date is 1 August. You pay for dogs that are at least six months old on that date. The finance department invoices the tax every year as of 1 August. Trained guide dogs for the blind, police dogs, military dogs, avalanche dogs, disaster dogs, area search dogs and mountain area search dogs are exempt. You must provide proof every year. The revenue goes to the public dog toilets (bag dispensers, Robidog bags, emptying). Status of the ordinance: in force since 1 January 2014.",
+      "quellen": [
+        "be_worben_dienstleistungen",
+        "be_worben_hundetaxe_verordnung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Gemeindeschreiberei, also online",
+      "text": "You can register or deregister your dog in person at the Gemeindeschreiberei (municipal clerk's office) in Worben, by telephone on 032 387 20 50, by e-mail or online. The finance department records you as owner in the AMICUS dog database, and the vet registers the dog. Under the Verordnung über die Hundetaxe (ordinance on the dog tax), you report new dogs and deregistrations within one month.",
+      "quellen": [
+        "be_worben_dienstleistungen",
+        "be_worben_hundetaxe_verordnung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "not unsupervised, leash requirement at designated places",
+      "text": "On public land you must not let your dog run free unsupervised (Polizeireglement [police regulation], Art. 24 para. 3). The Gemeinderat (municipal council) can designate places, squares and streets by general order where dogs must be kept on a leash (lead) (para. 4). The regulation does not mention a general leash requirement. You must supervise your dog so that it does not disturb or endanger anyone through constant barking or howling or in any other way (para. 1). Status of the regulation: July 2012.",
+      "quellen": [
+        "be_worben_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove it and dispose of it properly",
+      "text": "You must remove your dog's mess and dispose of it properly (Polizeireglement, Art. 24 para. 2). Dog mess does not belong in the green waste collection.",
+      "quellen": [
+        "be_worben_polizeireglement",
+        "be_worben_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5'000",
+      "text": "Anyone who breaches the provision on keeping dogs (Art. 24) or a general order based on it is punished with a fine of up to CHF 5'000 (Art. 33). This is the maximum. The source gives no fixed amount per offence.",
+      "quellen": [
+        "be_worben_polizeireglement"
+      ]
+    }
+  ]
+}

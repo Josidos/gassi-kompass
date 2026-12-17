@@ -1,0 +1,45 @@
+{
+  "id": "oeschgen",
+  "kanton": "ag",
+  "bfs": 4175,
+  "name": "Oeschgen",
+  "ort": "Oeschgen",
+  "in_ort": "in Oeschgen",
+  "geprueft": "2026-12-17",
+  "einleitung": "Oeschgen gehört zum Polizeireglement Oberes Fricktal. Für Hundekontrolle und Hundetaxe ist die Gemeinde zuständig.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120, Stichtag 30. April",
+      "text": "Die Hundetaxe wird einmal pro Jahr verrechnet, Stichtag ist der 30. April. Seit dem 1. März 2024 gibt es keine Taxe mehr während des Jahres. Auch bei einem Kantonswechsel fällt keine zweite Taxe an. Taxpflichtig sind alle Hunde ab dem 3. Lebensmonat, auch Hunde aus eigener Zucht. Der Betrag liegt laut Kanton bei CHF 120 pro Hund und Jahr.",
+      "quellen": [
+        "ag_oeschgen_hundekontrolle",
+        "ag_hunde_kanton"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde, Meldung innert 10 Tagen",
+      "text": "Seit dem 1. Januar 2016 sind alle Hunde in der Schweiz in der Hundedatenbank AMICUS registriert. Halterwechsel, Tod des Hundes und Namens- oder Adressänderung meldest du der Gemeinde innert 10 Tagen. Das Gemeindehaus liegt an der Mitteldorfstrasse 60, Telefon 062 865 60 20.",
+      "quellen": [
+        "ag_oeschgen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Schul-, Sport-, Friedhofanlagen, Spiel- und Grünflächen",
+      "text": "Im Bereich von Schul-, Sport- und Friedhofanlagen sowie auf öffentlichen Spiel- und Grünflächen musst du deinen Hund zwingend an die Leine nehmen. Der Gemeinderat kann bei Bedarf für weitere Orte eine Leinenpflicht verfügen. Häufig bellende Hunde gehören ins Gebäudeinnere. Stand des Polizeireglements: 1. Juli 2023.",
+      "quellen": [
+        "ag_oeschgen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 je Hundetatbestand",
+      "text": "Die Bussenliste im Polizeireglement nennt für alle aufgeführten Hundetatbestände CHF 100. Dazu zählen die Verletzung der Leinen- und Führpflicht, der Pflicht zur Aufnahme und Entsorgung von Hundekot, der Aufsichtspflicht und der Meldepflicht gegenüber der Gemeinde sowie das Nichtbezahlen der Hundetaxe. Stand des Polizeireglements: 1. Juli 2023.",
+      "quellen": [
+        "ag_oeschgen_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "unterseen",
+  "kanton": "be",
+  "bfs": 593,
+  "name": "Unterseen",
+  "ort": "Unterseen",
+  "in_ort": "in Unterseen",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund und Jahr, Stichtag 1. August",
+      "text": "Die Hundetaxe beträgt seit dem 1. Januar 2023 CHF 120 pro Hund und Jahr. Die Seite der Gemeinde nennt für 2026 weiterhin CHF 120. Du zahlst sie, wenn du am 1. August in Unterseen wohnst und dein Hund älter als sechs Monate ist. Bist du bereits registriert, kommt die Rechnung im August automatisch. Zahlst du die Taxe nicht oder meldest du den Hund nicht an, kommt zur Taxe eine Busse dazu (Art. 16 kantonales Hundegesetz).",
+      "quellen": [
+        "be_unterseen_hundehalter",
+        "be_unterseen_gemeinde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Polizeiinspektorat oder Online-Schalter",
+      "text": "Anmeldung, Abmeldung und Adressänderung gehen an das Polizeiinspektorat, Obere Gasse 2, 3800 Unterseen, Telefon 033 826 19 41. Du kannst das auch über das Formular «Hund An-/Abmeldung» im Online-Schalter erledigen. Melde dich bei der Gemeinde, wenn du keinen Hund mehr hast oder neu einen besitzt. Adress- und Halterwechsel oder den Tod des Hundes meldest du zusätzlich in der Datenbank AMICUS.",
+      "quellen": [
+        "be_unterseen_hundehalter",
+        "be_unterseen_formulare"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "an bezeichneten Orten",
+      "text": "Die Gemeindebehörde kann Orte bezeichnen, an denen du deinen Hund an der Leine führen musst. Eine solche Anordnung muss sie in geeigneter Weise bekannt machen (Polizeireglement, Art. 34 Abs. 4). Eine allgemeine Leinenpflicht nennt das Reglement nicht. Du musst ausserdem dafür sorgen, dass dein Hund keine anderen Tiere oder Menschen belästigt, verletzt oder sonst wie Schaden anrichtet (Art. 34 Abs. 1). Stand des Reglements: in Kraft ab 1. Januar 2012.",
+      "quellen": [
+        "be_unterseen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "beseitigen auf Strassen, Plätzen, Wegen, Feldern, Wiesen, Wäldern",
+      "text": "Wer die Obhut über einen Hund hat, muss dessen Kot auf Strassen, Plätzen, Wegen, Feldern, Wiesen und Wäldern beseitigen (Polizeireglement, Art. 34 Abs. 3).",
+      "quellen": [
+        "be_unterseen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5'000",
+      "text": "Wer gegen die Tierhaltungsbestimmungen des Polizeireglements (Art. 33 bis 35) oder darauf gestützte Verfügungen verstösst, wird mit Busse bis zu CHF 5'000 bestraft, sofern nicht Bundes- oder Kantonsrecht gilt. Das ist der Höchstrahmen. Einen festen Betrag je Verstoss nennt die Quelle nicht.",
+      "quellen": [
+        "be_unterseen_polizeireglement"
+      ]
+    }
+  ]
+}

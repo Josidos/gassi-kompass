@@ -1,0 +1,61 @@
+{
+  "id": "untersiggenthal",
+  "kanton": "ag",
+  "bfs": 4044,
+  "uebersetzt_aus": "de",
+  "original": "ee1e410939fb",
+  "name": "Untersiggenthal",
+  "ort": "Untersiggenthal",
+  "in_ort": "a Untersiggenthal",
+  "einleitung": "Untersiggenthal disciplina la detenzione di cani nel Polizeireglement (regolamento di polizia) comune dei comuni di Baden, Birmenstorf, Ehrendingen, Ennetbaden, Freienwil, Gebenstorf, Obersiggenthal, Untersiggenthal e Würenlingen. La notifica e l'imposta sui cani passano dagli Einwohnerdienste (servizi agli abitanti).",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 all'anno, fattura a maggio",
+      "text": "L'imposta sui cani ammonta a CHF 120 all'anno. Ricevi la relativa fattura ogni anno a maggio.",
+      "quellen": [
+        "ag_untersiggenthal_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso gli Einwohnerdienste",
+      "text": "Se detieni un nuovo cane, ti fai registrare come detentore di cani in AMICUS presso gli Einwohnerdienste. Il tuo ID personale e la password li ricevi poi per posta o per e-mail. Con questi puoi accedere ad AMICUS. Sul sito del Comune c'è anche una pagina «Hund abmelden» (disdire un cane).",
+      "quellen": [
+        "ag_untersiggenthal_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "impianti scolastici e sportivi, strade molto trafficate, aree di gioco, esercizi pubblici",
+      "text": "Non puoi lasciare correre il tuo cane senza sorveglianza (§ 32). In prossimità di impianti scolastici e sportivi, sulle strade molto trafficate, sulle aree di gioco e sulle aree verdi pubbliche e negli esercizi pubblici devi tenerlo obbligatoriamente al guinzaglio (§ 34 cpv. 2). Stato: modifiche in vigore dal 1° luglio 2025.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri",
+      "text": "Nei cimiteri non puoi portare con te il tuo cane (§ 34 cpv. 1). Fanno eccezione i cani guida per ciechi e i cani di accompagnamento appositamente addestrati.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire nei contenitori",
+      "text": "Sei tenuto a raccogliere gli escrementi del cane e a smaltirli negli appositi contenitori (§ 33).",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 100, divieto per i cani CHF 50",
+      "text": "Secondo il catalogo delle multe disciplinari, costa CHF 100 lasciare correre un cane senza sorveglianza. Costa lo stesso importo non raccogliere gli escrementi del cane. Chi non rispetta il divieto per i cani (§ 34) paga CHF 50. Stato: modifiche in vigore dal 1° luglio 2025.",
+      "quellen": [
+        "ag_wuerenlingen_polizeireglement"
+      ]
+    }
+  ]
+}

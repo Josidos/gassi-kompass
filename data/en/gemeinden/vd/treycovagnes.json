@@ -1,0 +1,37 @@
+{
+  "id": "treycovagnes",
+  "kanton": "vd",
+  "bfs": 5931,
+  "uebersetzt_aus": "fr",
+  "original": "3587197efaf4",
+  "name": "Treycovagnes",
+  "ort": "Treycovagnes",
+  "in_ort": "in Treycovagnes",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per year per dog",
+      "text": "In Treycovagnes, the dog tax is CHF 100 per year per dog. It can be halved under certain conditions, and exemptions can also be granted. For details, write to the bourse communale (municipal treasury).",
+      "quellen": [
+        "vd_treycovagnes_services",
+        "vd_treycovagnes_reglements"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal administration, within 15 days",
+      "text": "You must report to the municipal administration, within 15 days, any change concerning your dog: birth, arrival, departure or death. If necessary, present the dog's passport and the number of the chip or tattoo. A new owner registers with the municipal administration, which gives them an AMICUS owner number.",
+      "quellen": [
+        "vd_treycovagnes_services"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery, even on a leash",
+      "text": "The police regulations for the cemetery forbid taking animals into it, including dogs, even on a leash.",
+      "quellen": [
+        "vd_treycovagnes_cimetiere"
+      ]
+    }
+  ]
+}

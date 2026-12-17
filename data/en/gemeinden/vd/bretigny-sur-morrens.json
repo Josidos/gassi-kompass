@@ -1,0 +1,55 @@
+{
+  "id": "bretigny-sur-morrens",
+  "kanton": "vd",
+  "bfs": 5515,
+  "uebersetzt_aus": "fr",
+  "original": "3b4779c96115",
+  "name": "Bretigny-sur-Morrens",
+  "ort": "Bretigny-sur-Morrens",
+  "in_ort": "in Bretigny-sur-Morrens",
+  "hinweis_heute": "In Bretigny-sur-Morrens, every dog must be kept on a leash (lead) in the village.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 cantonal share and CHF 100 municipal share",
+      "text": "According to the municipality, the dog tax is CHF 100 for the cantonal share and CHF 100 for the municipal share.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the village",
+      "text": "According to the municipality, every dog must be kept on a leash in the village.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "sports grounds, playgrounds, cemetery, school grounds",
+      "text": "According to the municipality, the football pitches, the training grounds, the playgrounds, the cemetery and the school grounds are strictly forbidden to dogs. The cemetery regulations also forbid taking dogs or any other animal into the cemetery.",
+      "quellen": [
+        "vd_bretigny_inscription",
+        "vd_bretigny_cimetiere"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up, even in meadows and forest",
+      "text": "You must pick up your dog's mess, including in meadows and in the forest, and put it in the bins provided for this purpose.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Contrôle des habitants (residents' registration office), within 15 days",
+      "text": "You must register your dog with the Contrôle des habitants within 15 days of getting it. The vaccination record must be presented. A report is also required if the dog is given away or dies. The Contrôle des habitants is at rue du Village 3b, telephone +41 21 731 25 74.",
+      "quellen": [
+        "vd_bretigny_inscription",
+        "vd_bretigny_controle"
+      ]
+    }
+  ]
+}

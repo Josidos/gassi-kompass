@@ -1,0 +1,54 @@
+{
+  "id": "bretigny-sur-morrens",
+  "kanton": "vd",
+  "bfs": 5515,
+  "name": "Bretigny-sur-Morrens",
+  "ort": "Bretigny-sur-Morrens",
+  "in_ort": "à Bretigny-sur-Morrens",
+  "geprueft": "2026-12-17",
+  "hinweis_heute": "À Bretigny-sur-Morrens, chaque chien doit être tenu en laisse dans le village.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 part cantonale et CHF 100 part communale",
+      "text": "D'après la commune, l'impôt sur les chiens s'élève à CHF 100 pour la part cantonale et à CHF 100 pour la part communale.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans le village",
+      "text": "Selon la commune, chaque chien doit être tenu en laisse dans le village.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "terrains de sport, places de jeux, cimetière, terrains scolaires",
+      "text": "Selon la commune, les terrains de football, les terrains d'entraînement, les places de jeux, le cimetière et les terrains scolaires sont strictement interdits aux chiens. Le règlement sur le cimetière interdit aussi d'y introduire des chiens ou tout autre animal.",
+      "quellen": [
+        "vd_bretigny_inscription",
+        "vd_bretigny_cimetiere"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "à ramasser, même en prairie ou en forêt",
+      "text": "Vous devez ramasser les déjections de votre chien, y compris dans les prairies et en forêt, et les déposer dans les poubelles prévues à cet effet.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Contrôle des habitants, dans les 15 jours",
+      "text": "Vous devez déclarer votre chien au Contrôle des habitants dans un délai de 15 jours dès son acquisition. Le carnet de vaccination doit être présenté. Une annonce est aussi nécessaire en cas de donation ou de décès du chien. Le Contrôle des habitants se trouve à la rue du Village 3b, téléphone +41 21 731 25 74.",
+      "quellen": [
+        "vd_bretigny_inscription",
+        "vd_bretigny_controle"
+      ]
+    }
+  ]
+}

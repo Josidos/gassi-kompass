@@ -1,0 +1,63 @@
+{
+  "id": "villigen",
+  "kanton": "ag",
+  "bfs": 4121,
+  "uebersetzt_aus": "de",
+  "original": "4c96aff6010b",
+  "name": "Villigen",
+  "ort": "Villigen",
+  "in_ort": "à Villigen",
+  "einleitung": "Villigen règle la détention de chiens dans le Polizeireglement (règlement de police) commun aux communes de Bözberg, Birr, Birrhard, Brugg et d'autres communes. L'annonce et l'impôt sur les chiens passent par les Einwohnerdienste (contrôle des habitants).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120, jour de référence 30 avril",
+      "text": "Pour un chien de plus de trois mois, vous payez un impôt sur les chiens, y compris pour les chiens de votre propre élevage. Il s'élève à CHF 120 par chien. L'Abteilung Finanzen (service des finances) le facture chaque année avec le 30 avril comme jour de référence. Il n'y a pas de demi-impôt, ni à la facturation ni au remboursement. Les arrivées et les départs en cours d'année ne comptent pas.",
+      "quellen": [
+        "ag_villigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Einwohnerdienste, annonce dans les 10 jours",
+      "text": "Vous annoncez à la commune dans les 10 jours la détention d'un chien de plus de trois mois. Il en va de même pour un changement de détenteur, la mort du chien ainsi qu'un changement de nom ou d'adresse. Le chien est enregistré dans la banque de données AMICUS par une vétérinaire ou un vétérinaire. Vous trouvez les Einwohnerdienste à la Schulstrasse 2, téléphone 056 297 89 89. Si vous détenez un chien pour la première fois, vous pouvez aussi vous enregistrer en ligne via le Smart Service Portal.",
+      "quellen": [
+        "ag_villigen_merkblatt",
+        "ag_villigen_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "lors de rencontres, installations scolaires, sportives, cimetières, espaces de jeu",
+      "text": "Vous ne devez pas laisser courir votre chien sans surveillance. Lors de rencontres avec des personnes et des animaux, vous le tenez en laisse. Les exceptions sont le terrain privé non accessible au public et l'accord mutuel entre détenteurs de chiens. Près des installations scolaires, sportives et des cimetières, sur les places de jeu et les espaces verts publics et dans d'autres lieux désignés par le Gemeinderat (conseil communal), le chien doit être tenu en laisse. En forêt et en lisière de forêt, la laisse est obligatoire du 1er avril au 31 juillet. Le reste du temps, il peut courir sans laisse sur les routes forestières sous surveillance directe. Le Gemeinderat peut décréter une interdiction des chiens pour certains secteurs ou bâtiments publics. État du Polizeireglement: 1er juillet 2025.",
+      "quellen": [
+        "ag_villigen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser, conteneurs Robidog",
+      "text": "L'espace public ne doit pas être souillé par votre animal. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée (Polizeireglement). Dans les zones d'habitation et agricoles ainsi que le long des rues et des chemins, vous les éliminez selon la notice dans des conteneurs Robidog. Qui ne le fait pas peut se voir infliger une amende d'ordre de CHF 100.",
+      "quellen": [
+        "ag_villigen_polizeireglement",
+        "ag_villigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Prés et champs",
+      "wert": "y renoncer pendant la période de végétation",
+      "text": "Il n'est en principe pas permis de pénétrer dans les prés et les champs. Cela n'est permis que si cela n'entraîne ni gêne ni dommage pour la propriété foncière. Vous devez renoncer à y laisser courir les chiens en liberté, en particulier du 15 mars au 30 novembre.",
+      "quellen": [
+        "ag_villigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100",
+      "text": "Le catalogue des amendes d'ordre du Polizeireglement indique CHF 100 pour le fait de laisser courir un chien sans surveillance, pour la violation de l'obligation de tenir en laisse et de conduire le chien et pour le fait de ne pas éliminer les crottes sur les rues, chemins et installations publics. État du Polizeireglement: 1er juillet 2025.",
+      "quellen": [
+        "ag_villigen_polizeireglement"
+      ]
+    }
+  ]
+}

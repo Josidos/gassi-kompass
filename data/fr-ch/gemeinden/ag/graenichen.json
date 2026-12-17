@@ -1,0 +1,54 @@
+{
+  "id": "graenichen",
+  "kanton": "ag",
+  "bfs": 4006,
+  "uebersetzt_aus": "de",
+  "original": "143bda42e59b",
+  "name": "Gränichen",
+  "ort": "Gränichen",
+  "in_ort": "à Gränichen",
+  "einleitung": "Gränichen règle la détention de chiens dans le Polizeireglement (règlement de police) 2020 commun aux communes de Buchs, Suhr et Gränichen.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120, jour de référence 30 avril",
+      "text": "L'impôt sur les chiens s'élève à CHF 120 par chien. Il est dû en mai pour tous les chiens annoncés dans la commune au jour de référence du 30 avril. Si vous arrivez après le jour de référence ou si vous prenez un chien après cette date, vous ne payez l'impôt que l'année suivante. En revanche, il n'y a pas de remboursement d'une demi-taxe si vous cédez le chien. Cette règle s'applique depuis le 1er mars 2024.",
+      "quellen": [
+        "ag_graenichen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Einwohnerkontrolle, dès trois mois",
+      "text": "Les chiens de plus de trois mois doivent être inscrits au contrôle des chiens de la commune. Vous passez pour cela à la commune et apportez le passeport pour animaux de compagnie avec le numéro de la puce électronique. Si vous détenez un chien pour la première fois, vous pouvez aussi vous enregistrer en ligne via le Smart Service Portal. Vous annoncez dans les 10 jours à l'Einwohnerkontrolle (contrôle des habitants) et dans AMICUS les changements de nom, de détenteur, de lieu de domicile et d'adresse ainsi que la mort du chien.",
+      "quellen": [
+        "ag_graenichen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues très fréquentées, pistes cyclables, places",
+      "text": "Vous ne devez pas laisser courir votre chien sans surveillance. Sur les rues très fréquentées, les pistes cyclables, les places et les routes reliant les localités, il doit être tenu en laisse. En forêt, le droit de la chasse s'applique (Polizeireglement).",
+      "quellen": [
+        "ag_graenichen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser",
+      "text": "En dehors des places spécialement aménagées, votre chien ne doit pas souiller le sol public ni le sol privé d'autrui. Vous ramassez les crottes et les éliminez de manière appropriée (Polizeireglement). Les crottes de chien n'ont pas leur place dans la collecte des déchets verts (Abfallreglement (règlement sur les déchets), valable dès le 1er janvier 2027).",
+      "quellen": [
+        "ag_graenichen_polizeireglement",
+        "ag_graenichen_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Zones protégées",
+      "wert": "ne pas laisser courir les chiens en liberté",
+      "text": "Dans les zones de protection de la nature, il est interdit de laisser courir les chiens en liberté. Il y est aussi interdit de quitter les chemins (Bau- und Nutzungsordnung, règlement sur les constructions et l'affectation).",
+      "quellen": [
+        "ag_graenichen_bno"
+      ]
+    }
+  ]
+}

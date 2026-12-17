@@ -1,0 +1,45 @@
+{
+  "id": "moosseedorf",
+  "kanton": "be",
+  "bfs": 544,
+  "uebersetzt_aus": "de",
+  "original": "2d1abadcdec2",
+  "name": "Moosseedorf",
+  "ort": "Moosseedorf",
+  "in_ort": "a Moosseedorf",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane all'anno, data determinante 1° agosto",
+      "text": "L'imposta sui cani è attualmente di CHF 100 per cane all'anno. La paghi per ogni cane che detieni nel Comune alla data determinante del 1° agosto. La fattura arriva in agosto. Sono esenti i cani di polizia, per ciechi, militari, sanitari e da valanga. Devi dimostrarlo. Sono esenti anche i cani che alla data determinante non hanno ancora 6 mesi.",
+      "quellen": [
+        "be_moosseedorf_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "modulo online, annunciare le modifiche",
+      "text": "Sul sito del Comune trovi il modulo online «An- und Abmelden von Hunden» (notifica e disdetta dei cani). Le modifiche come cambio di indirizzo, cambio di detentore o decesso le annunci subito all'amministrazione comunale, per telefono, per e-mail o allo sportello. Chi detiene un cane per la prima volta si annuncia prima al controllo abitanti (Einwohnerdienste). Questo registra i dati personali nella banca dati sui cani Amicus. Poi il veterinario registra il cane. Cessione, presa a carico, esportazione e morte li annunci in Amicus entro dieci giorni.",
+      "quellen": [
+        "be_moosseedorf_hundetaxe",
+        "be_moosseedorf_anmelden"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "non incustodito, obbligo di guinzaglio nei luoghi designati",
+      "text": "Sul suolo pubblico non puoi lasciare il tuo cane libero e incustodito (Polizeireglement [regolamento di polizia], art. 24 cpv. 1). Il Gemeinderat (esecutivo comunale) può designare con decisione generale luoghi, piazze e strade dove i cani devono essere tenuti al guinzaglio (cpv. 2). L'estratto non menziona un obbligo generale di guinzaglio. Le infrazioni all'art. 24 cpv. 1 a 3 sono punite con una multa secondo l'art. 15 dell'Hundegesetz cantonale (legge cantonale sui cani). Il Comune non indica lì alcun importo. Stato: assemblea comunale del 25 giugno 2024.",
+      "quellen": [
+        "be_moosseedorf_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere in ogni caso",
+      "text": "Devi raccogliere in ogni caso gli escrementi del tuo cane, sia su suolo pubblico sia su suolo privato (Polizeireglement, art. 24 cpv. 4).",
+      "quellen": [
+        "be_moosseedorf_polizeireglement"
+      ]
+    }
+  ]
+}

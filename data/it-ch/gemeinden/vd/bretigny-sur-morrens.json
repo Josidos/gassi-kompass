@@ -1,0 +1,55 @@
+{
+  "id": "bretigny-sur-morrens",
+  "kanton": "vd",
+  "bfs": 5515,
+  "uebersetzt_aus": "fr",
+  "original": "3b4779c96115",
+  "name": "Bretigny-sur-Morrens",
+  "ort": "Bretigny-sur-Morrens",
+  "in_ort": "a Bretigny-sur-Morrens",
+  "hinweis_heute": "A Bretigny-sur-Morrens ogni cane deve essere tenuto al guinzaglio nel villaggio.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 quota cantonale e CHF 100 quota comunale",
+      "text": "Secondo il Comune, l'imposta sui cani ammonta a CHF 100 per la quota cantonale e a CHF 100 per la quota comunale.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nel villaggio",
+      "text": "Secondo il Comune, ogni cane deve essere tenuto al guinzaglio nel villaggio.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "campi sportivi, aree giochi, cimitero, aree scolastiche",
+      "text": "Secondo il Comune, i campi da calcio, i campi di allenamento, le aree giochi, il cimitero e le aree scolastiche sono severamente vietati ai cani. Il regolamento sul cimitero vieta inoltre di introdurvi cani o altri animali.",
+      "quellen": [
+        "vd_bretigny_inscription",
+        "vd_bretigny_cimetiere"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere, anche nei prati e nel bosco",
+      "text": "Devi raccogliere gli escrementi del tuo cane, anche nei prati e nel bosco, e gettarli negli appositi contenitori.",
+      "quellen": [
+        "vd_bretigny_inscription"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Contrôle des habitants (controllo abitanti), entro 15 giorni",
+      "text": "Devi annunciare il tuo cane al Contrôle des habitants entro 15 giorni dall'acquisizione. Il libretto delle vaccinazioni deve essere presentato. Una notifica è necessaria anche in caso di donazione o di morte del cane. Il Contrôle des habitants si trova in rue du Village 3b, telefono +41 21 731 25 74.",
+      "quellen": [
+        "vd_bretigny_inscription",
+        "vd_bretigny_controle"
+      ]
+    }
+  ]
+}
