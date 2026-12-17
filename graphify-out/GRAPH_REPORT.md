@@ -1,7 +1,7 @@
 # Graph Report - gassi-kompass  (2026-12-17)
 
 ## Corpus Check
-- Large corpus: 1239 files · ~817,424 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
+- Large corpus: 1239 files · ~820,381 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
 
 ## Summary
 - 2532 nodes · 6032 edges · 266 communities (206 shown, 60 thin omitted)

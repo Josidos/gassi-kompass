@@ -110,6 +110,8 @@ Erledigt am 16.12.2026 in der Sitzung. Das Thema hat nur Angaben des Bundes: Blo
 
 ### 9.6 Thema 4: Hund, Wild und Weidetiere
 
+**In der Sitzung seit 17.12.2026, 16:55 Uhr** (Staffel «Themenfelder», Entscheid von Joss): Die Sitzung belegt `wild` (9.6) und `aufgabe` (9.7) für alle offenen Kantone mit Unteragenten, aus Texten des Abholdienstes und des Wächters. Der automatische Lauf fasst 9.6, 9.7 und die Einträge der Abholliste mit `fuer: Kanton …` nicht an, bis die Sitzung diese Zeile entfernt. Für die «Reihenfolge» gilt solange Punkt 5.
+
 Feld `wild`, Gerüst vom 16.12.2026 (Abschnitt 5). Der Lauf belegt die Kantone, bis zu 4 pro Lauf, in der Reihenfolge der Liste unten (Berg- und Jagdkantone zuerst). Je Kanton zu belegen, jede Angabe aus einer amtlichen Quelle des Kantons, die im Lauf abgerufen wurde:
 
 - Hunde, die Wild jagen oder hetzen: was Jagdgesetz und Jagdverordnung des Kantons von Halterinnen und Haltern verlangen (Hunde nicht wildern, jagen oder unbeaufsichtigt laufen lassen), was die Wildhut tun darf und welche Busse der Erlass nennt. Nur was im Erlass steht, mit Artikel.
