@@ -1,0 +1,45 @@
+{
+  "id": "niederlenz",
+  "kanton": "ag",
+  "bfs": 4204,
+  "uebersetzt_aus": "de",
+  "original": "129cb2306324",
+  "name": "Niederlenz",
+  "ort": "Niederlenz",
+  "in_ort": "a Niederlenz",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 all'anno, giorno di riferimento 30 aprile",
+      "text": "L'imposta sui cani è di CHF 120 all'anno per cane. Il Comune la riscuote in maggio, con il 30 aprile come giorno di riferimento.",
+      "quellen": [
+        "ag_niederlenz_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso gli Einwohnerdienste",
+      "text": "Se detieni un cane per la prima volta, ti annunci prima presso gli Einwohnerdienste (servizi agli abitanti). Essi registrano i tuoi dati personali nella banca dati dei cani AMICUS. Poi ricevi per posta o per e-mail i tuoi dati di accesso. Quindi il tuo veterinario o la tua veterinaria registra il cane. All'atto della notifica presso il Comune di domicilio consegni una copia del documento del cane (passaporto per animali da compagnia o libretto delle vaccinazioni). Entro dieci giorni annunci in AMICUS la cessione, la presa a carico, l'esportazione e la morte del cane. Comunichi direttamente agli Einwohnerdienste i cambiamenti di nome e di indirizzo.",
+      "quellen": [
+        "ag_niederlenz_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, piazze, cimitero, impianti di gioco, parchi, sportivi e scolastici",
+      "text": "Non puoi lasciare il tuo cane correre senza sorveglianza. Va tenuto al guinzaglio sulle strade molto trafficate e sulle piazze, nel cimitero, sui parchi giochi pubblici e nei parchi, nonché negli impianti sportivi e scolastici e in luoghi comparabili (Polizeireglement (regolamento di polizia), § 17 cpv. 3). Il regolamento vale per i Comuni della Regionalpolizei Lenzburg (polizia regionale) ed è in vigore dal 1° aprile 2026.",
+      "quellen": [
+        "ag_niederlenz_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "non sporcare, non nella raccolta degli scarti verdi",
+      "text": "Al di fuori delle aree appositamente attrezzate, il tuo cane non deve sporcare il suolo pubblico né il suolo privato altrui (Polizeireglement, § 17 cpv. 4). Gli escrementi dei cani non vanno nella raccolta degli scarti verdi. L'Abfallreglement (regolamento sui rifiuti) li esclude (valido dal 1° gennaio 2025).",
+      "quellen": [
+        "ag_niederlenz_polizeireglement",
+        "ag_niederlenz_abfallreglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "penthaz",
+  "kanton": "vd",
+  "bfs": 5496,
+  "name": "Penthaz",
+  "ort": "Penthaz",
+  "in_ort": "à Penthaz",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe sur les chiens",
+      "wert": "CHF 200 par chien et par an",
+      "text": "À Penthaz, la taxe est facturée chaque année à chaque détenteur de chien. Elle s'élève à CHF 200 par chien: CHF 100 d'impôt cantonal et CHF 100 d'impôt communal.",
+      "quellen": [
+        "vd_penthaz_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 15 jours, à la réception communale",
+      "text": "Vous devez annoncer votre chien à la réception communale et dans Amicus dans les 15 jours qui suivent son arrivée. Selon le règlement de police, les chiots sont à annoncer au greffe municipal dans les 90 jours dès la naissance. Le décès ou la donation d'un chien se déclarent aussi dans les 15 jours. Les changements de nom et d'adresse vont directement aux services des habitants.",
+      "quellen": [
+        "vd_penthaz_chiens",
+        "vd_penthaz_attestations",
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "sur la voie publique, dans les parcs, jardins, terrains de sport et places de jeu",
+      "text": "Sur la voie publique et dans les lieux accessibles au public, votre chien est tenu en laisse, sauf s'il est assez dressé pour ne pas importuner autrui. Dans les jardins, parcs publics, terrains de sport et places de jeu, la laisse est obligatoire sans cette exception. La Municipalité peut désigner d'autres lieux où la laisse est obligatoire. Vous empêchez votre chien d'errer sur le domaine public. Votre chien porte un collier avec votre nom et votre domicile.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et magasins d'alimentation",
+      "text": "Il est interdit d'introduire des chiens dans les cimetières et dans les magasins d'alimentation. La Municipalité peut interdire l'accès des chiens à d'autres lieux et locaux.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "interdit de salir la voie publique",
+      "text": "Vous devez empêcher votre chien de salir la voie publique, notamment les trottoirs, les parcs et promenades publics. Il est interdit de déposer des excréments animaux sur les voies publiques, les places, les trottoirs et dans les parcs.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    }
+  ]
+}

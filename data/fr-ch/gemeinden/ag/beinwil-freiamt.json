@@ -1,0 +1,53 @@
+{
+  "id": "beinwil-freiamt",
+  "kanton": "ag",
+  "bfs": 4224,
+  "uebersetzt_aus": "de",
+  "original": "8eccf52efe7f",
+  "name": "Beinwil (Freiamt)",
+  "ort": "Beinwil (Freiamt)",
+  "in_ort": "à Beinwil (Freiamt)",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120, facture début mai",
+      "text": "L'impôt sur les chiens s'élève à CHF 120. La commune vous envoie la facture directement début mai. Vous n'avez plus besoin de vous rendre pour cela aux Einwohnerdienste (contrôle des habitants).",
+      "quellen": [
+        "ag_beinwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès des Einwohnerdienste",
+      "text": "Lors de l'annonce de votre chien à la commune de domicile, vous remettez une copie du passeport pour animaux de compagnie ou du carnet de vaccination. Pour toute question, les Einwohnerdienste vous aident: Gemeindeverwaltung (administration communale), Kirchfeld 5, 5637 Beinwil (Freiamt), téléphone 056 668 18 60, gemeindekanzlei@beinwil.ch.",
+      "quellen": [
+        "ag_beinwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, places et forêt",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Sur les rues très fréquentées, sur les places et en forêt, vous le tenez en laisse. Les dispositions de la loi sur la chasse sont réservées (Polizeireglement (règlement de police), § 18 al. 3). État du règlement: 23 mai 2018.",
+      "quellen": [
+        "ag_beinwil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser, emplacements Robidog",
+      "text": "Vous veillez à ce que votre chien ne souille pas le sol public ni le sol privé d'autrui. Vous ramassez les crottes et les éliminez de manière appropriée (Polizeireglement, § 18 al. 4). Qui ne le respecte pas peut se voir infliger une amende d'ordre. Vous trouvez un aperçu des emplacements Robidog sur le site de la commune.",
+      "quellen": [
+        "ag_beinwil_polizeireglement",
+        "ag_beinwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "prairies de jeu, espaces verts, bâtiment polyvalent, école",
+      "text": "Dans l'installation scolaire et polyvalente, il est interdit de laisser courir les chiens sur les prairies de jeu et les espaces verts, ou de les emmener dans le bâtiment polyvalent et dans le bâtiment scolaire. Le Gemeinderat (conseil communal), respectivement la Schulpflege (commission scolaire), décident des exceptions. Le règlement porte l'année 2011.",
+      "quellen": [
+        "ag_beinwil_benuetzungsreglement"
+      ]
+    }
+  ]
+}

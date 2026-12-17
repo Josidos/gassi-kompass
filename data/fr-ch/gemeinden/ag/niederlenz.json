@@ -1,0 +1,45 @@
+{
+  "id": "niederlenz",
+  "kanton": "ag",
+  "bfs": 4204,
+  "uebersetzt_aus": "de",
+  "original": "129cb2306324",
+  "name": "Niederlenz",
+  "ort": "Niederlenz",
+  "in_ort": "à Niederlenz",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par an, jour de référence 30 avril",
+      "text": "L'impôt sur les chiens s'élève à CHF 120 par an et par chien. La commune le perçoit en mai, avec le 30 avril comme jour de référence.",
+      "quellen": [
+        "ag_niederlenz_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès des Einwohnerdienste",
+      "text": "Si vous détenez un chien pour la première fois, vous vous annoncez au préalable auprès des Einwohnerdienste (contrôle des habitants). Ils enregistrent vos données personnelles dans la banque de données sur les chiens AMICUS. Vous recevez ensuite vos données d'utilisateur par la poste ou par e-mail. Votre vétérinaire enregistre alors le chien. Lors de l'annonce auprès de la commune de domicile, vous remettez une copie du document du chien (passeport pour animaux de compagnie ou carnet de vaccination). Vous annoncez dans AMICUS, dans les dix jours, la remise, la prise en charge, l'exportation et la mort du chien. Vous communiquez directement aux Einwohnerdienste les changements de nom et d'adresse.",
+      "quellen": [
+        "ag_niederlenz_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, places, cimetière, installations de jeu, de parc, de sport et scolaires",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Il doit être tenu en laisse sur les rues très fréquentées et sur les places, au cimetière, sur les places de jeux publiques et dans les parcs, ainsi que dans les installations sportives et scolaires et les lieux comparables (Polizeireglement (règlement de police), § 17 al. 3). Le règlement s'applique aux communes de la Regionalpolizei Lenzburg (police régionale) et est en vigueur depuis le 1er avril 2026.",
+      "quellen": [
+        "ag_niederlenz_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ne pas souiller, pas dans la collecte des déchets verts",
+      "text": "En dehors des places spécialement aménagées, votre chien ne doit pas souiller le sol public ni le sol privé d'autrui (Polizeireglement, § 17 al. 4). Les crottes de chien n'ont pas leur place dans la collecte des déchets verts. L'Abfallreglement (règlement sur les déchets) les en exclut (valable dès le 1er janvier 2025).",
+      "quellen": [
+        "ag_niederlenz_polizeireglement",
+        "ag_niederlenz_abfallreglement"
+      ]
+    }
+  ]
+}

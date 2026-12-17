@@ -1,0 +1,46 @@
+{
+  "id": "gimel",
+  "kanton": "vd",
+  "bfs": 5428,
+  "uebersetzt_aus": "fr",
+  "original": "ea65fcd89ed1",
+  "name": "Gimel",
+  "ort": "Gimel",
+  "in_ort": "in Gimel",
+  "einleitung": "In Gimel, the police rules on dogs are in the règlement communal de police (municipal police regulations), adopted by the Conseil communal (municipal parliament) on 22 May 1990 and approved by the Conseil d'État (cantonal government) on 28 August 1992.",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 100 per dog per year",
+      "text": "The municipal dog tax is CHF 100 per dog per year, under the municipal arrêté d'imposition (tax order).",
+      "quellen": [
+        "vd_gimel_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Contrôle des habitants, within fifteen days",
+      "text": "You register your dog at the Contrôle des habitants (residents' registration office) of Gimel, place de l'Union 4. According to the municipality's page, any acquisition of a dog during the year must be registered within fifteen days. The municipality also cites the cantonal law, which says 2 weeks. One form must be filled in per dog.",
+      "quellen": [
+        "vd_gimel_chiens",
+        "vd_gimel_formulaire"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on public roads and in places open to the public",
+      "text": "On public roads and in a place open to the public, your dog must be on a leash (lead), unless it is trained well enough not to bother others. The Municipalité (municipal executive) determines the places and events where dogs are not allowed. Règlement communal de police, approved on 28 August 1992.",
+      "quellen": [
+        "vd_gimel_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "it is forbidden to let your dog soil pavements and promenades",
+      "text": "It is forbidden to soil the public road. In particular, you do not let your dog soil pavements, house façades and public promenades. Règlement communal de police, approved on 28 August 1992.",
+      "quellen": [
+        "vd_gimel_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "birrhard",
+  "kanton": "ag",
+  "bfs": 4093,
+  "name": "Birrhard",
+  "ort": "Birrhard",
+  "in_ort": "in Birrhard",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 im Jahr",
+      "text": "Die Hundesteuer beträgt CHF 120 im Jahr. Deine Wohngemeinde stellt sie dir anfangs Hundejahr in Rechnung, ungefähr im April oder Mai. Arbeitshunde im Einsatz, zum Beispiel Blindenführhunde, Lawinenhunde oder Behindertenhunde, sind von der Hundetaxe befreit. Die nötigen Unterlagen reichst du bei der Wohngemeinde ein.",
+      "quellen": [
+        "ag_birrhard_onlineschalter"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei den Einwohnerdiensten",
+      "text": "Du meldest deinen Hund ab dem dritten Lebensmonat bei deiner Wohngemeinde an. Die Pflicht umfasst auch Adressänderung, Halterwechsel, Tod des Hundes und Massnahmen, die ein anderer Kanton angeordnet hat. Die Hundekontrolle gehört zu den Einwohnerdiensten. Telefon +41 56 225 17 36, E-Mail gemeindeverwaltung@birrhard.ch.",
+      "quellen": [
+        "ag_birrhard_onlineschalter",
+        "ag_birrhard_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Begegnungen, Anlagen, Wald vom 1. April bis 31. Juli",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt laufen lassen. Bei Begegnungen von Menschen und Tieren führst du ihn an der Leine. Ausgenommen sind Hunde auf privatem, nicht öffentlich zugänglichem Areal und Begegnungen nach gegenseitiger Absprache unter Hundehaltern. Im Bereich von Schul-, Sport- und Friedhofanlagen, öffentlichen Spiel- und Grünflächen sowie an anderen vom Gemeinderat bezeichneten Orten gehört der Hund an die Leine. Im Wald und am Waldrand gilt das vom 1. April bis 31. Juli. In der übrigen Zeit darf er auf Waldstrassen unter direkter Aufsicht ohne Leine laufen. Der Gemeinderat kann für bestimmte Bereiche oder öffentliche Gebäude ein Hundeverbot erlassen (Polizeireglement, § 30). Das Reglement der Regionalpolizei Brugg gilt seit 1. Juli 2025.",
+      "quellen": [
+        "ag_birrhard_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln, Busse CHF 100",
+      "text": "Du sammelst den Kot deines Hundes ein und beseitigst ihn zweckmässig. Das gilt für den öffentlichen Raum wie Strassen, Gehwege und Plätze (Polizeireglement, § 29 Abs. 3). Laut Gemeinde ist das Aufnehmen und Entsorgen des Hundekots in Siedlungs- und Landwirtschaftsgebieten sowie entlang von Strassen und Wegen obligatorisch. Wer das missachtet, kann mit einer Ordnungsbusse von CHF 100 belegt werden.",
+      "quellen": [
+        "ag_birrhard_polizeireglement",
+        "ag_birrhard_onlineschalter"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbusse CHF 100",
+      "text": "Laut Bussenkatalog des Polizeireglements kostet es CHF 100, wenn du deinen Hund unbeaufsichtigt laufen lässt, die Leinenpflicht missachtest oder ein Hundeverbot des Gemeinderats nicht beachtest.",
+      "quellen": [
+        "ag_birrhard_polizeireglement"
+      ]
+    }
+  ]
+}

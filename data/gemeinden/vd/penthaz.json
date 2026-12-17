@@ -1,0 +1,54 @@
+{
+  "id": "penthaz",
+  "kanton": "vd",
+  "bfs": 5496,
+  "uebersetzt_aus": "fr",
+  "original": "b24e52964198",
+  "name": "Penthaz",
+  "ort": "Penthaz",
+  "in_ort": "in Penthaz",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 200 pro Hund und Jahr",
+      "text": "In Penthaz wird die Taxe jedes Jahr jedem Hundehaltenden in Rechnung gestellt. Sie beträgt CHF 200 pro Hund: CHF 100 Kantonssteuer und CHF 100 Gemeindesteuer.",
+      "quellen": [
+        "vd_penthaz_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 15 Tagen, am Empfang der Gemeinde",
+      "text": "Du musst deinen Hund innerhalb von 15 Tagen nach seiner Ankunft am Empfang der Gemeinde und in Amicus anmelden. Nach dem règlement de police (Polizeireglement) sind Welpen innerhalb von 90 Tagen ab der Geburt bei der Gemeindeschreiberei (greffe municipal) anzumelden. Der Tod oder die Schenkung eines Hundes werden ebenfalls innerhalb von 15 Tagen gemeldet. Namens- und Adressänderungen gehen direkt an die Einwohnerdienste.",
+      "quellen": [
+        "vd_penthaz_chiens",
+        "vd_penthaz_attestations",
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf öffentlichen Strassen, in Parks, Gärten, Sportplätzen und Spielplätzen",
+      "text": "Auf öffentlichen Strassen und an öffentlich zugänglichen Orten führst du deinen Hund an der Leine, ausser er ist so gut erzogen, dass er andere nicht belästigt. In Gärten, öffentlichen Parks, Sportplätzen und Spielplätzen gilt die Leinenpflicht ohne diese Ausnahme. Die Municipalité (Exekutive der Gemeinde) kann weitere Orte bezeichnen, an denen die Leinenpflicht gilt. Du hinderst deinen Hund daran, auf öffentlichem Grund zu streunen. Dein Hund trägt ein Halsband mit deinem Namen und deinem Wohnort.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe und Lebensmittelgeschäfte",
+      "text": "Es ist verboten, Hunde in Friedhöfe und in Lebensmittelgeschäfte mitzunehmen. Die Municipalité kann den Zutritt für Hunde zu weiteren Orten und Räumen verbieten.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "die öffentliche Strasse darf nicht verschmutzt werden",
+      "text": "Du musst verhindern, dass dein Hund die öffentliche Strasse verschmutzt, insbesondere die Trottoirs, die öffentlichen Parks und Promenaden. Es ist verboten, Tierkot auf öffentlichen Strassen, Plätzen, Trottoirs und in Parks abzulegen.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    }
+  ]
+}

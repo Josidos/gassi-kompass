@@ -1,0 +1,54 @@
+{
+  "id": "penthaz",
+  "kanton": "vd",
+  "bfs": 5496,
+  "uebersetzt_aus": "fr",
+  "original": "b24e52964198",
+  "name": "Penthaz",
+  "ort": "Penthaz",
+  "in_ort": "a Penthaz",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 200 per cane e all'anno",
+      "text": "A Penthaz l'imposta viene fatturata ogni anno a ogni detentore di cani. Ammonta a CHF 200 per cane: CHF 100 di imposta cantonale e CHF 100 di imposta comunale.",
+      "quellen": [
+        "vd_penthaz_chiens"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 15 giorni, alla ricezione comunale",
+      "text": "Devi annunciare il tuo cane alla ricezione comunale e in Amicus entro 15 giorni dal suo arrivo. Secondo il règlement de police (regolamento di polizia), i cuccioli vanno annunciati al greffe municipal (cancelleria comunale) entro 90 giorni dalla nascita. Anche il decesso o la donazione di un cane si dichiarano entro 15 giorni. I cambiamenti di nome e di indirizzo vanno direttamente ai servizi agli abitanti.",
+      "quellen": [
+        "vd_penthaz_chiens",
+        "vd_penthaz_attestations",
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "sulla via pubblica, nei parchi, giardini, campi sportivi e aree giochi",
+      "text": "Sulla via pubblica e nei luoghi accessibili al pubblico il tuo cane va tenuto al guinzaglio, salvo che sia abbastanza addestrato da non importunare gli altri. Nei giardini, nei parchi pubblici, nei campi sportivi e nelle aree giochi l'obbligo di guinzaglio vale senza questa eccezione. La Municipalité (esecutivo comunale) può designare altri luoghi in cui vale l'obbligo di guinzaglio. Impedisci al tuo cane di vagare sul suolo pubblico. Il tuo cane porta un collare con il tuo nome e il tuo domicilio.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri e negozi di alimentari",
+      "text": "È vietato introdurre cani nei cimiteri e nei negozi di alimentari. La Municipalité può vietare l'accesso ai cani ad altri luoghi e locali.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "vietato sporcare la via pubblica",
+      "text": "Devi impedire al tuo cane di sporcare la via pubblica, in particolare i marciapiedi, i parchi e le passeggiate pubbliche. È vietato depositare escrementi di animali sulle vie pubbliche, sulle piazze, sui marciapiedi e nei parchi.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    }
+  ]
+}

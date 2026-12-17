@@ -1,0 +1,45 @@
+{
+  "id": "gimel",
+  "kanton": "vd",
+  "bfs": 5428,
+  "name": "Gimel",
+  "ort": "Gimel",
+  "in_ort": "à Gimel",
+  "geprueft": "2026-12-17",
+  "einleitung": "À Gimel, les règles de police sur les chiens figurent dans le règlement communal de police, adopté par le Conseil communal le 22 mai 1990 et approuvé par le Conseil d'État le 28 août 1992.",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 100 par chien et par an",
+      "text": "L'impôt communal sur les chiens est de CHF 100 par chien et par an, selon l'arrêté d'imposition communal.",
+      "quellen": [
+        "vd_gimel_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Contrôle des habitants, dans les quinze jours",
+      "text": "Vous annoncez votre chien au Contrôle des habitants de Gimel, place de l'Union 4. Selon la page de la commune, toute acquisition de chien dans le courant de l'année s'annonce dans un délai de quinze jours. La commune cite aussi la loi cantonale, qui parle de 2 semaines. Un formulaire par chien est à remplir.",
+      "quellen": [
+        "vd_gimel_chiens",
+        "vd_gimel_formulaire"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "sur la voie publique et dans les lieux accessibles au public",
+      "text": "Sur la voie publique et dans un lieu accessible au public, votre chien est tenu en laisse, sauf s'il est assez dressé pour ne pas importuner autrui. La Municipalité détermine les lieux et les manifestations dont l'accès est interdit aux chiens. Règlement communal de police, approuvé le 28 août 1992.",
+      "quellen": [
+        "vd_gimel_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "interdit de laisser son chien souiller trottoirs et promenades",
+      "text": "Il est interdit de salir la voie publique. En particulier, vous ne laissez pas votre chien souiller les trottoirs, les façades des maisons et les promenades publiques. Règlement communal de police, approuvé le 28 août 1992.",
+      "quellen": [
+        "vd_gimel_police"
+      ]
+    }
+  ]
+}

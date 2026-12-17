@@ -2,6 +2,12 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-17, spät: Alle Gemeinden, Stapel 1
+
+- Neu, in allen vier Sprachen: Beinwil (Freiamt), Niederlenz, Birrhard, Würenlingen (AG), Penthaz, Bourg-en-Lavaux, Gimel (VD), Courtedoux (JU). Damit 242 Gemeinden.
+- Quellen: heute von den Websites der Gemeinden geholt (Suchprogramm ohne Modell, robots.txt eingehalten). Entwürfe von Sonnet mit wörtlichen Zitaten, ein Skript hat Zitate und Zahlen im Text gesucht, die Sitzung hat jede Karte und jede Übersetzung gelesen.
+- Zu wenig belegte lokale Angaben, keine Seite: Schötz (LU, nur Steuer und Anmeldung), Hauptwil-Gottshaus (TG, zwei widersprüchliche Steuerbeträge), Avry (FR), Corcelles-le-Jorat (VD, Reglemente nur als Scan).
+
 ## 2026-12-17, Nacht: Nachprüfung der fälligen Originalfassungen, Teil Bund und Kantone
 
 - Damit sind alle 66 fälligen Originalfassungen verglichen: 48 ganz, 18 nur teilweise (siehe «Nicht gelungen» hier und im Eintrag zum Teil Gemeinden).
@@ -74,11 +80,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Fehler: Nach einem Unterbruch ging um 13:47 Uhr eine Mail an zwei Hundeschulen zugleich, mit vermischtem Betreff und Text. Auf das Wort von Joss («Ja, Korrektur senden.») bekamen beide um 14:22 und 14:23 Uhr einzeln die richtige Fassung mit einer Entschuldigung. Seither prüft vor jedem Füllen ein Skript, dass genau ein leeres Schreibfenster offen ist, und nach dem Senden, dass es zu ist (`handbuch/kontakt.md`, «Versand im Webmail»).
 - Geprüft: DKIM, SPF und DMARC von gassi-kompass.ch sind eingerichtet (öffentliche DNS-Einträge). Der Rückläufer wegen DMARC liegt an der Weiterleitung beim Empfänger.
 - Offen: Tag 2 mit 32 Mails am 18.12.2026. Der Stand je Hundeschule steht auf der Seite «Hundeschulen Runde 2» von Joss, nicht im Repository.
-
-## 2026-12-17, Lauf: Themenfeld «Wild» für Graubünden, Wallis, Bern, Tessin nicht gelungen
-
-- Takt: Arbeitstag, weil in 9.6 noch Kantone offen sind. Keine Daten geändert, nichts nachgeprüft (Abrufe scheiterten, siehe unten).
-- Graubünden: gr-lex.gr.ch lieferte «robots.txt nicht lesbar». Wallis: Das Ausführungsreglement (Stand 1.7.2024) enthält nichts zu wildernden Hunden, Leine oder Ruhezonen. Bern: Text der Wildtierschutzverordnung vom 30.11.2026 ist zu alt für Qualitätsregel 2. Tessin: nur die alte Fassung des Jagdreglements (2021/2022) abrufbar. Im Zweifel nichts ins Feld geschrieben. Einzelheiten in `BACKLOG.md`, 9.6.
-- Der Wächter nennt viele fällige Dateien (Stand 14.12.2026, unter anderem bs, gr, vs, Gemeinden ZH und LU): im nächsten Lauf nachprüfen.
-- Link-Prüfung: Durchgang vom 11.12.2026 war schon ausgewertet, kein neuer.
 

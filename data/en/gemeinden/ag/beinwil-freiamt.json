@@ -1,0 +1,53 @@
+{
+  "id": "beinwil-freiamt",
+  "kanton": "ag",
+  "bfs": 4224,
+  "uebersetzt_aus": "de",
+  "original": "8eccf52efe7f",
+  "name": "Beinwil (Freiamt)",
+  "ort": "Beinwil (Freiamt)",
+  "in_ort": "in Beinwil (Freiamt)",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120, invoice at the start of May",
+      "text": "The dog tax is CHF 120. The municipality sends you the invoice directly at the start of May. You no longer need to go to the Einwohnerdienste (residents' registration office) for this.",
+      "quellen": [
+        "ag_beinwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerdienste",
+      "text": "When you register your dog with your municipality of residence, you hand in a copy of the pet passport or vaccination booklet. If you have questions, the Einwohnerdienste can help: Gemeindeverwaltung (municipal administration), Kirchfeld 5, 5637 Beinwil (Freiamt), telephone 056 668 18 60, gemeindekanzlei@beinwil.ch.",
+      "quellen": [
+        "ag_beinwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "streets, squares and forest",
+      "text": "You must not let your dog run unsupervised. On busy streets, on squares and in the forest, you keep it on a leash (lead). The provisions of the hunting law still apply (Polizeireglement (police regulations), § 18 para. 3). Status of the regulations: 23 May 2018.",
+      "quellen": [
+        "ag_beinwil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up, Robidog locations",
+      "text": "You make sure that your dog does not soil public land or other people's private land. You pick up the dog mess and dispose of it appropriately (Polizeireglement, § 18 para. 4). Anyone who ignores this can be given a fixed penalty. You can find an overview of the Robidog locations on the municipality's website.",
+      "quellen": [
+        "ag_beinwil_polizeireglement",
+        "ag_beinwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playing fields, green areas, multi-purpose building, school building",
+      "text": "In the school and multi-purpose complex, it is forbidden to let dogs run on the playing fields and green areas or to take them into the multi-purpose building and the school building. The Gemeinderat (municipal council) or the Schulpflege (school board), as the case may be, decides on exceptions. The regulations bear the year 2011.",
+      "quellen": [
+        "ag_beinwil_benuetzungsreglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "niederlenz",
+  "kanton": "ag",
+  "bfs": 4204,
+  "name": "Niederlenz",
+  "ort": "Niederlenz",
+  "in_ort": "in Niederlenz",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 im Jahr, Stichtag 30. April",
+      "text": "Die Hundetaxe beträgt CHF 120 pro Jahr und Hund. Die Gemeinde erhebt sie im Mai mit Stichtag 30. April.",
+      "quellen": [
+        "ag_niederlenz_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei den Einwohnerdiensten",
+      "text": "Hältst du zum ersten Mal einen Hund, meldest du dich vorher bei den Einwohnerdiensten. Sie erfassen deine Personalien in der Hundedatenbank AMICUS. Deine Benutzerdaten bekommst du danach per Post oder E-Mail. Dann registriert deine Tierärztin oder dein Tierarzt den Hund. Bei der Anmeldung bei der Wohngemeinde gibst du eine Kopie des Hundeausweises ab (Heimtierausweis oder Impfpass). Weitergabe, Übernahme, Export und Tod des Hundes meldest du innert zehn Tagen in AMICUS. Namens- und Adressänderungen teilst du direkt den Einwohnerdiensten mit.",
+      "quellen": [
+        "ag_niederlenz_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Friedhof, Spiel-, Park-, Sport- und Schulanlagen",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt laufen lassen. An die Leine gehört er auf verkehrsreichen Strassen und Plätzen, im Friedhof, auf öffentlichen Spielplätzen und Parkanlagen sowie in Sport- und Schulanlagen und vergleichbaren Örtlichkeiten (Polizeireglement, § 17 Abs. 3). Das Reglement gilt für die Gemeinden der Regionalpolizei Lenzburg und ist seit 1. April 2026 in Kraft.",
+      "quellen": [
+        "ag_niederlenz_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "nicht verunreinigen, nicht in die Grünabfuhr",
+      "text": "Ausserhalb besonders eingerichteter Plätze darf dein Hund den öffentlichen und den fremden privaten Grund nicht verunreinigen (Polizeireglement, § 17 Abs. 4). Hundekot gehört nicht in die Grünabfuhr. Das Abfallreglement schliesst ihn davon aus (gültig ab 1. Januar 2025).",
+      "quellen": [
+        "ag_niederlenz_polizeireglement",
+        "ag_niederlenz_abfallreglement"
+      ]
+    }
+  ]
+}

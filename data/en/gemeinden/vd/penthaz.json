@@ -1,0 +1,54 @@
+{
+  "id": "penthaz",
+  "kanton": "vd",
+  "bfs": 5496,
+  "uebersetzt_aus": "fr",
+  "original": "b24e52964198",
+  "name": "Penthaz",
+  "ort": "Penthaz",
+  "in_ort": "in Penthaz",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 200 per dog per year",
+      "text": "In Penthaz, the tax is invoiced every year to every dog owner. It is CHF 200 per dog: CHF 100 cantonal tax and CHF 100 municipal tax.",
+      "quellen": [
+        "vd_penthaz_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 15 days, at the municipal reception",
+      "text": "You must register your dog at the municipal reception and in Amicus within 15 days of its arrival. According to the règlement de police (police regulations), puppies must be registered at the greffe municipal (municipal clerk's office) within 90 days of birth. The death or giving away of a dog must also be reported within 15 days. Changes of name and address go directly to the services des habitants (residents' registration office).",
+      "quellen": [
+        "vd_penthaz_chiens",
+        "vd_penthaz_attestations",
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on public roads, in parks, gardens, sports grounds and playgrounds",
+      "text": "On public roads and in places open to the public, your dog must be on a leash (lead), unless it is trained well enough not to bother others. In gardens, public parks, sports grounds and playgrounds, the leash requirement applies without this exception. The Municipalité (municipal executive) can designate other places where the leash requirement applies. You stop your dog from roaming on public land. Your dog wears a collar with your name and place of residence.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries and food shops",
+      "text": "It is forbidden to bring dogs into cemeteries and food shops. The Municipalité can ban dogs from other places and premises.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "it is forbidden to soil the public road",
+      "text": "You must stop your dog from soiling the public road, in particular pavements, public parks and promenades. It is forbidden to leave animal excrement on public roads, squares, pavements and in parks.",
+      "quellen": [
+        "vd_penthaz_police"
+      ]
+    }
+  ]
+}

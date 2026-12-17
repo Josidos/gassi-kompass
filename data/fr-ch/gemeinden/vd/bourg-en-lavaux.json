@@ -1,0 +1,61 @@
+{
+  "id": "bourg-en-lavaux",
+  "kanton": "vd",
+  "bfs": 5613,
+  "name": "Bourg-en-Lavaux",
+  "ort": "Bourg-en-Lavaux",
+  "in_ort": "à Bourg-en-Lavaux",
+  "geprueft": "2026-12-17",
+  "einleitung": "À Bourg-en-Lavaux, les règles sur les chiens figurent dans le règlement de police de la commune du 7 octobre 2019. La loi cantonale du 31 octobre 2006 sur la police des chiens et son règlement d'application sont réservés.",
+  "karten": [
+    {
+      "titel": "Taxe sur les chiens",
+      "wert": "CHF 200 par an (taxe cantonale et communale)",
+      "text": "Tout propriétaire de chien paie une taxe cantonale et communale d'un montant total de CHF 200. Les personnes qui touchent des prestations complémentaires AVS ou AI, l'aide sociale ou le RI peuvent être exonérées de l'impôt sur présentation d'une pièce justificative.",
+      "quellen": [
+        "vd_bourgenlavaux_chien"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Office de la population, dans les 15 jours",
+      "text": "Vous annoncez l'acquisition ou le décès de votre chien à l'Office de la population, route de Lausanne 2, à Cully (+41 21 821 04 54), dans les 15 jours. Le règlement de police parle de deux semaines et mentionne aussi la naissance, la cession et tout changement d'adresse. Un formulaire d'annonce est disponible sur le site de la commune.",
+      "quellen": [
+        "vd_bourgenlavaux_chien",
+        "vd_bourgenlavaux_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "obligatoire sur le domaine public et dans les lieux accessibles au public",
+      "text": "Vous tenez votre chien en laisse sur le domaine public et dans les lieux accessibles au public. Vous empêchez votre chien d'errer sur le domaine public. Règlement de police du 7 octobre 2019.",
+      "quellen": [
+        "vd_bourgenlavaux_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "vignes, champs pâturés, cimetières, écoles, commerces d'alimentation, bains publics",
+      "text": "Les chiens sont interdits sur les terrains viticoles et les champs pâturés. Vous devez aussi empêcher votre chien d'entrer dans les cimetières, les préaux et terrains scolaires, les commerces d'alimentation et les établissements de bain publics. La Municipalité peut interdire l'accès des chiens aux manifestations publiques si leur présence gêne le bon déroulement. Les chiens guides d'aveugles et assistants de handicapés peuvent entrer dans tous les lieux ouverts au public.",
+      "quellen": [
+        "vd_bourgenlavaux_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "CHF 200 d'amende d'ordre pour des excréments sur le domaine public",
+      "text": "Vous devez empêcher votre chien de salir la voie publique, notamment les trottoirs, les parcs et promenades publics. Si vous ramassez immédiatement les souillures, vous n'êtes pas punissable. Déposer ou laisser des excréments animaux sur le domaine public ou à ses abords coûte une amende d'ordre de CHF 200.",
+      "quellen": [
+        "vd_bourgenlavaux_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 80 pour un chien au cimetière ou sans laisse sur les quais",
+      "text": "Introduire un chien dans un cimetière ou un columbarium coûte CHF 80. Dans un port, laisser des chiens sur les estacades sans les accompagner sur les bateaux coûte CHF 80, et ne pas tenir les chiens en laisse sur les digues et les quais aussi CHF 80. Les excréments sur le domaine public coûtent CHF 200. Règlement de police du 7 octobre 2019.",
+      "quellen": [
+        "vd_bourgenlavaux_police"
+      ]
+    }
+  ]
+}
