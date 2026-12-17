@@ -322,6 +322,7 @@ TEXTE = {
         "gm_kanton": "Alle Regeln {des}", "gm_weiter_h2": "Weiterlesen",
         "link_suche": "Anderen Ort suchen",
         "kt_titel": "Hunde {im}: Leinenpflicht, Hundesteuer, Hundegesetz | Gassi-Kompass",
+        "kt_titel_ohne": "Hunde {im}: Leinenpflicht, Hundesteuer, Kurs, Rassen | Gassi-Kompass",
         "beschr_kopf": "{name}: geprüft am {d}, mit amtlichen Quellen.",
         "gm_h1": "Hunderegeln {in_ort}",
         "gm_weitere": "Weitere Orte {im}", "gm_uebrige": "Übrige Gemeinden",
@@ -3247,7 +3248,11 @@ def seite_kanton(k, Q):
 {themenleiste()}
 {vergleich_verweis(k, bei_umzug=False)}
 </section>"""
-    return seite(pfad, S["kt_titel"].format(**f), beschr_kanton(k),
+    # «Hundegesetz» steht nur im Titel, wenn die Seite einen Erlass dieses Namens zitiert. Sonst nennt der Titel
+    # die Themen ohne das Wort (Text kt_titel_ohne, nur auf Deutsch nötig: Die anderen Sprachen nennen kein Gesetz).
+    gesetz = any("hundegesetz" in (Q[key]["kurz"] + " " + Q[key]["lang"]).lower() for key in benutzt)
+    titel = S["kt_titel"] if gesetz or "kt_titel_ohne" not in S else S["kt_titel_ohne"]
+    return seite(pfad, titel.format(**f), beschr_kanton(k),
                  inhalt, [(S["start"], start), (k["name"], pfad)], k["geprueft"], benutzt, Q,
                  alt={l: k_pfad(l, k["id"]) for l in k_sprachen(k["id"])}, skripte=MERKEN)
 

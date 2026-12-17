@@ -274,7 +274,7 @@ Besucher kommen über die Google-Suche. Gesucht wird nach Ort und Thema zusammen
 
 Regeln für jede Seite:
 
-- Der Seitentitel beginnt mit dem Ort und nennt die Themen, nach denen laut Search Console gesucht wird, das meistgesuchte zuerst. Stand 17. Dezember 2026 auf Deutsch: Leinenpflicht, Hundesteuer, Hundegesetz. Nach «Hunderegeln» sucht niemand. Nicht verspielter machen. Titel ändert nur eine Sitzung nach einer Auslesung der Suchdaten, nie der Lauf.
+- Der Seitentitel beginnt mit dem Ort und nennt die Themen, nach denen laut Search Console gesucht wird, das meistgesuchte zuerst. Stand 17. Dezember 2026 auf Deutsch: Leinenpflicht, Hundesteuer, Hundegesetz (dieses Wort nur, wo die Seite einen Erlass dieses Namens zitiert). Nach «Hunderegeln» sucht niemand. Nicht verspielter machen. Titel ändert nur eine Sitzung nach einer Auslesung der Suchdaten, nie der Lauf.
 - Die Beschreibung im Kopf von Kantons- und Gemeindeseiten entsteht aus den Daten: Ort, Prüfdatum, dann die Kurzangaben. Siehe «Suchmaschinen» in `handbuch/generator.md`.
 - Zuoberst steht die Antwort auf die häufigste Frage: Muss mein Hund hier an die Leine?
 - Beträge, Daten und Meter ausschreiben, weil genau danach gesucht wird.
