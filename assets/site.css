@@ -466,6 +466,11 @@ thead th a{text-underline-offset:2px}
 .kt-inhalt>ul li{position:relative;padding:7px 0 7px 22px;border-bottom:1px solid var(--rule-soft)}
 .kt-inhalt>ul li:last-child{border-bottom:0}
 .kt-inhalt>ul li::before{content:"";position:absolute;left:2px;top:calc(7px + .6em);width:8px;height:8px;background:var(--ink-2)}
+/* Hundesteuer nach Gemeinde: je Kanton ein Block, je Gemeinde Name als Link und der Wert der Steuerkarte */
+.kt-inhalt>ul.gem-liste li{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;padding-left:0}
+.kt-inhalt>ul.gem-liste li::before{display:none}
+.gem-liste a{font-weight:600}
+.gem-wert{color:var(--ink-2)}
 .kt-liste.nur-name .kt-zeile>summary{grid-template-columns:minmax(0,1fr) 1rem}
 .kt-liste.nur-name .kt-zeile>summary::after{grid-column:2}
 @media (max-width:640px){
@@ -651,6 +656,7 @@ thead th a{text-underline-offset:2px}
   .index ul{gap:0;margin-inline:-8px}
   .index li a{display:inline-flex;align-items:center;min-height:44px;padding-inline:8px}
   .kt-zeile>summary{min-height:44px;align-content:center}
+  .gem-liste a{display:inline-flex;align-items:center;min-height:44px}
   .foot ol{gap:23px}
   .foot ol a{padding-block:11.5px}
   .sprung{row-gap:0}

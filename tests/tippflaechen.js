@@ -6,6 +6,7 @@
 //   Leinenpflicht, «|suche:park» tippt ein Suchwort, damit die Einträge gemessen werden.
 //   «/|merken» misst die Startseite mit zwei gemerkten Orten (Abschnitt «Meine Orte»), «/|standort» nach «Standort
 //   verwenden» mit einem Standort in Lyss (Abschnitt «In deiner Nähe»).
+//   «/thema/hundesteuer/|gemeinden» öffnet alle Kantone im Abschnitt «Hundesteuer nach Gemeinde», damit die Links gemessen werden.
 //   «/thema/rassen/|rasse:rottweiler» tippt einen Namen in «Rasse nachschlagen», damit die Treffer gemessen werden.
 //   node tests/tippflaechen.js /zh/ /ueber/    prüft nur diese Seiten
 // Gemessen wird durch die Mitte jedes Ziels (Link, Knopf, Feld, summary): wie viele Pixel nach oben und unten
@@ -18,7 +19,7 @@ const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium, devices } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
 const TYP = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
-const MUSTER = ['/', '/|merken', '/|standort', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/rassen/|rasse:rottweiler', '/thema/vermisst/', '/thema/reisen/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/'];
+const MUSTER = ['/', '/|merken', '/|standort', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/hundesteuer/|gemeinden', '/fr-ch/thema/hundesteuer/|gemeinden', '/it-ch/thema/hundesteuer/|gemeinden', '/en/thema/hundesteuer/|gemeinden', '/thema/rassen/|rasse:rottweiler', '/thema/vermisst/', '/thema/reisen/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/'];
 const FEHLER_UNTER = 28, HINWEIS_UNTER = 40;
 
 function datei(url) {
@@ -56,6 +57,9 @@ function datei(url) {
       await ctx.setGeolocation({ latitude: 47.074, longitude: 7.306 });
       await page.tap('#standort');
       await page.waitForSelector('#naehe:not([hidden])', { timeout: 15000 }).catch(() => fehler.push(`${s}: «In deiner Nähe» erscheint nicht.`));
+    } else if (kanton === 'gemeinden') {
+      await page.evaluate(() => document.querySelectorAll('details[data-gemeinden]').forEach(d => { d.open = true; }));
+      if (!(await page.$('section#gemeinden'))) fehler.push(`${s}: Der Abschnitt «Gemeinden» fehlt.`);
     } else if (kanton && kanton.startsWith('gruppe:')) {
       const summary = await page.$(`[data-zl-gruppe="${kanton.slice(7)}"] > summary`);
       if (!summary) fehler.push(`${s}: Die Gruppe ${kanton.slice(7)} der Liste fehlt.`);

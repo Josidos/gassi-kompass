@@ -299,12 +299,22 @@ function datei(url) {
         if (!bundSeite || !fs.readFileSync(bundSeite, 'utf8').includes(`href="${s}"`)) fehler.push(`${sprache[1]}/schweiz/: verlinkt ${s} nicht`);
       } else if (sprache) {
         const kantone = ordner(...sprache[2], 'kantone').filter(f => f.endsWith('.json')).map(f => f.slice(0, -5));
-        const t = await page.evaluate(() => ({ zeilen: [...document.querySelectorAll('details.kt-zeile')].map(x => x.id), mitQuelle: [...document.querySelectorAll('details.kt-zeile')].filter(x => x.querySelector('.kt-inhalt .src a') && x.querySelector('.kt-inhalt a.text-link') && x.querySelector('summary .chip') && !x.querySelector('summary a')).length, karten: document.querySelectorAll('.card').length, tabellen: document.querySelectorAll('table').length }));
+        const t = await page.evaluate(() => ({ zeilen: [...document.querySelectorAll('details.kt-zeile:not([data-gemeinden])')].map(x => x.id), mitQuelle: [...document.querySelectorAll('details.kt-zeile:not([data-gemeinden])')].filter(x => x.querySelector('.kt-inhalt .src a') && x.querySelector('.kt-inhalt a.text-link') && x.querySelector('summary .chip') && !x.querySelector('summary a')).length, karten: document.querySelectorAll('.card').length, tabellen: document.querySelectorAll('table').length }));
         const fehlt = kantone.filter(k => !t.zeilen.includes('kt-' + k));
         if (t.zeilen.length !== kantone.length || fehlt.length) fehler.push(`${wo}: ${t.zeilen.length} Zeilen statt ${kantone.length}, es fehlen: ${fehlt.join(', ')}`);
         if (t.mitQuelle !== kantone.length) fehler.push(`${wo}: ${kantone.length - t.mitQuelle} Zeilen ohne Quelle, Marke oder Link zur Kantonsseite, oder mit Link in der summary`);
         if (t.karten || t.tabellen) fehler.push(`${wo}: ${t.karten} Karten und ${t.tabellen} Tabellen (soll: keine)`);
       }
+        // Hundesteuer nach Gemeinde (#gemeinden): ein Abschnitt, je Kanton ein Block, jeder Link auf eine bestehende Seite
+        // derselben Sprache, zusammen mindestens 200 Gemeinden
+        if (s.endsWith('/thema/hundesteuer/')) {
+          const gs = await page.evaluate(() => ({ abschnitte: document.querySelectorAll('section#gemeinden').length, h2: (document.querySelector('section#gemeinden > .sec-head h2') || {}).textContent, bloecke: document.querySelectorAll('section#gemeinden details[data-gemeinden]').length, links: [...document.querySelectorAll('section#gemeinden details[data-gemeinden] li > a')].map(a => a.getAttribute('href')), ohneWert: [...document.querySelectorAll('section#gemeinden details[data-gemeinden] li')].filter(l => !(l.querySelector('.gem-wert') || {}).textContent).length }));
+          const sollH2 = { '': 'Hundesteuer nach Gemeinde', '/fr-ch': 'Impôt sur les chiens par commune', '/it-ch': 'Imposta sui cani per Comune', '/en': 'Dog tax by municipality' }[sprache[1]];
+          if (gs.abschnitte !== 1 || gs.h2 !== sollH2) fehler.push(`${wo}: ${gs.abschnitte} Abschnitte «Gemeinden», Titel «${gs.h2}» statt «${sollH2}»`);
+          if (gs.links.length < 200) fehler.push(`${wo}: nur ${gs.links.length} Gemeinden in der Liste (soll: mindestens 200, in ${gs.bloecke} Blöcken)`);
+          if (new Set(gs.links).size !== gs.links.length || gs.ohneWert) fehler.push(`${wo}: Gemeinden doppelt oder ohne Wert (ohne Wert: ${gs.ohneWert})`);
+          for (const h of gs.links) if (!h.startsWith(sprache[1] + '/') || (!sprache[1] && /^\/(fr-ch|it-ch|en)\//.test(h)) || !seiten.includes(h)) fehler.push(`${wo}: Gemeindelink ${h} führt nicht auf eine Seite dieser Sprache`);
+        }
       // Nur wo es die Zeile von Zürich gibt (eine Seite nach Feld führt nur Kantone mit dem Feld)
       if (sprache && breite === 390 && await page.$('#kt-zh')) {
         // Sprung auf einen Kanton: …/#kt-zh klappt genau diese Zeile auf

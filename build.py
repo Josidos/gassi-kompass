@@ -78,7 +78,7 @@ THEMEN = [
     {"id": "haftpflicht", "key": "haft", "karte": 0, "zaehlt": True},
     {"id": "hundekurs", "key": "kurs", "karte": 1, "zaehlt": True},
     {"id": "rassen", "key": "rassen", "karte": 4, "zaehlt": True},
-    {"id": "hundesteuer", "key": "steuer", "karte": 3},
+    {"id": "hundesteuer", "key": "steuer", "karte": 3, "gemeinden": True},
     {"id": "anmeldung", "key": "anm", "karte": 2},
     # feld: Die Seite vergleicht nicht, sie führt je Kanton das wahlweise Feld dieses Namens auf (seite_thema_feld).
     {"id": "vermisst", "feld": "vermisst"},
@@ -400,6 +400,9 @@ TEXTE = {
                 "spalte": "Hundesteuer",
                 "kurz": "Was ein Hund pro Jahr kostet und wer den Betrag festlegt.",
                 "sonst": "Je nach Kanton legt der Kanton oder die Gemeinde den Betrag fest.",
+                "gem_h2": "Hundesteuer nach Gemeinde",
+                "gem_p": "Die Beträge sind nicht vergleichbar: Manche Gemeinden rechnen den Anteil des Kantons ein, andere nicht. Ausnahmen und die Quelle stehen auf der Seite der Gemeinde. Die Liste nennt nur Gemeinden, die hier eine Seite haben.",
+                "gem_n": "{n} Gemeinden",
                 "beschr": "Hundesteuer in der Schweiz: was ein Hund pro Jahr kostet und wer den Betrag festlegt, Kanton für Kanton. Mit amtlicher Quelle zu jeder Angabe."
             },
             "gewerbe": {
@@ -701,6 +704,9 @@ TEXTE = {
                 "spalte": "Impôt sur les chiens",
                 "kurz": "Ce que coûte un chien par an et qui fixe le montant.",
                 "sonst": "Selon le canton, le montant est fixé par le canton ou par la commune.",
+                "gem_h2": "Impôt sur les chiens par commune",
+                "gem_p": "Les montants ne sont pas comparables : certaines communes y incluent la part du canton, d'autres non. Les exceptions et la source figurent sur la page de la commune. La liste ne nomme que les communes qui ont une page ici.",
+                "gem_n": "{n} communes",
                 "beschr": "Impôt sur les chiens en Suisse : ce que coûte un chien par an et qui fixe le montant, canton par canton. Avec la source officielle de chaque indication."
             },
             "gewerbe": {
@@ -1001,6 +1007,9 @@ TEXTE = {
                 "spalte": "Imposta sui cani",
                 "kurz": "Quanto costa un cane all'anno e chi fissa l'importo.",
                 "sonst": "A seconda del Cantone, l'importo è fissato dal Cantone o dal Comune.",
+                "gem_h2": "Imposta sui cani per Comune",
+                "gem_p": "Gli importi non sono confrontabili: alcuni Comuni includono la quota del Cantone, altri no. Le eccezioni e la fonte si trovano nella pagina del Comune. L'elenco cita solo i Comuni che hanno una pagina qui.",
+                "gem_n": "{n} Comuni",
                 "beschr": "Imposta sui cani in Svizzera: quanto costa un cane all'anno e chi fissa l'importo, Cantone per Cantone. Con la fonte ufficiale per ogni indicazione."
             },
             "gewerbe": {
@@ -1497,6 +1506,9 @@ TEXTE["en"] = {
             "spalte": "Dog tax",
             "kurz": "What a dog costs per year and who sets the amount.",
             "sonst": "Depending on the canton, the canton or the municipality sets the amount.",
+            "gem_h2": "Dog tax by municipality",
+            "gem_p": "Amounts are not comparable: some municipalities include the canton's share, others do not. Exceptions and the source are on the municipality's page. The list names only municipalities that have a page here.",
+            "gem_n": "{n} municipalities",
             "beschr": "Dog tax in Switzerland: what a dog costs per year and who sets the amount, canton by canton. With the official source for every piece of information."
         },
         "gewerbe": {
@@ -3646,6 +3658,46 @@ def rassensuche(kantone):
 """
 
 
+# Titel der Karte zur Hundesteuer in den Originalfassungen der Gemeinden (so, wie sie in data/ vorkommen). Die erste Karte
+# mit einem dieser Titel gilt. «Anmeldung und Steuer» (Zürich) und «Halbe Abgabe» (Volketswil) gehören nicht dazu.
+STEUER_TITEL = ("Hundetaxe", "Hundesteuer", "Hundeabgabe", "Impôt sur les chiens", "Imposta sui cani")
+
+
+def steuerkarte(g):
+    """Karte zur Hundesteuer einer Gemeinde in ihrer Sprache oder None. Die Stelle bestimmt die Originalfassung, die
+    Übersetzungen übernehmen sie (die Titel der Übersetzungen sind frei gewählt)."""
+    o = g.get("_original") if "uebersetzt_aus" in g else g
+    if not o:
+        return None
+    for pos, c in enumerate(o["karten"]):
+        if c["titel"] in STEUER_TITEL:
+            return g["karten"][pos] if pos < len(g["karten"]) else None
+    return None
+
+
+def abschnitt_gemeinden_steuer():
+    """Themenseite Hundesteuer: unter der Kantonsliste je Kanton ein Block zum Aufklappen mit den Gemeinden dieser
+    Sprache, die eine Karte zur Hundesteuer haben. Je Gemeinde ein Link auf ihre Seite und das Feld 'wert' der Karte,
+    wörtlich. Kein Rang und keine Sortierung nach Betrag: Manche Beträge enthalten den Anteil des Kantons, andere nicht."""
+    tt = S["themen"]["hundesteuer"]
+    bloecke = []
+    for k in W[LANG]["k"]:
+        zeilen = sorted(((g, steuerkarte(g)) for g in W[LANG]["g"] if g["kanton"] == k["id"]),
+                        key=lambda x: (ohne_akzent(x[0]["ort"]), x[0]["id"]))
+        zeilen = [(g, c) for g, c in zeilen if c]
+        if not zeilen:
+            continue
+        lis = "".join(f'<li><a href="{g_pfad(LANG, g)}">{e(g["ort"])}</a><span class="gem-wert">{e(c["wert"])}</span></li>'
+                      for g, c in zeilen)
+        bloecke.append(f'<details class="kt-zeile" id="gem-{k["id"]}" data-gemeinden><summary><span class="kt-name">'
+                       f'{e(KANTONSNAMEN[LANG][k["id"]])}</span><span class="kt-kurz">{e(tt["gem_n"].format(n=len(zeilen)))}'
+                       f'</span></summary><div class="kt-inhalt"><ul class="gem-liste">{lis}</ul></div></details>')
+    if not bloecke:
+        return ""
+    return (f'<section class="sec" id="gemeinden"><div class="sec-head"><h2>{e(tt["gem_h2"])}</h2><p>{e(tt["gem_p"])}</p></div>\n'
+            f'<div class="kt-liste" data-gemeinden-liste>{"".join(bloecke)}</div>\n</section>\n')
+
+
 def seite_thema(t, Q):
     """Vergleich aller Kantone, die es in der Sprache der Seite gibt, zu einem Thema. Alle Angaben
     stammen aus den Kantonsdateien dieser Sprache. Die übrigen Kantone stehen in einer Zeile darunter."""
@@ -3708,7 +3760,7 @@ def seite_thema(t, Q):
 <div class="kt-liste"{' id="kantone"' if rs else ""} data-kt-liste><div class="kt-kopf" aria-hidden="true"><span>{S["vg_kanton"]}</span><span>{T["blick"]}</span><span>{e(tt["spalte"])}</span></div>{"".join(zeilen)}</div>
 {andere_kantone(T["andere"])}{uebersetzt}
 </section>
-<section class="sec">
+{abschnitt_gemeinden_steuer() if t.get("gemeinden") else ""}<section class="sec">
 <div class="sec-head"><h2>{T["weitere_h2"]}</h2></div>
 {themenleiste(t["id"])}
 <p><a class="text-link" href="{start}">{S["bund"]["suche"]}</a></p>
