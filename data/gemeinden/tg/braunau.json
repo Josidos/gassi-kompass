@@ -1,0 +1,54 @@
+{
+  "id": "braunau",
+  "kanton": "tg",
+  "bfs": 4723,
+  "name": "Braunau",
+  "ort": "Braunau",
+  "in_ort": "in Braunau",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 150 laut Merkblatt, weiterer Hund CHF 190",
+      "text": "Das Merkblatt der Gemeinde (Stand März 2026) nennt CHF 150 für den ersten Hund und CHF 190 für jeden weiteren. Auf der Seite «Hundekontrolle» stehen für den ersten Hund noch CHF 120. Steuerpflichtig sind alle Hunde ab einem Alter von fünf Monaten. Wird ein Hund im Lauf des Jahres angeschafft oder erreicht er in diesem das Alter von fünf Monaten, bemisst sich die Steuer nach Quartalen. Befreit sind Nutzhunde gemäss Art. 69 Abs. 2 der Tierschutzverordnung und Hunde, die als Ersatz für einen bereits versteuerten Hund angeschafft werden. Im Zweifel fragst du bei der Gemeinde nach.",
+      "quellen": [
+        "tg_braunau_hundekontrolle",
+        "tg_braunau_merkblatt"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 30 Tagen bei der Gemeinde",
+      "text": "Alle Hundehaltenden melden ihren Hund innert 30 Tagen nach der Anschaffung bei der Gemeinde an. Das geht per E-Mail oder persönlich am Schalter der Einwohnerkontrolle. Dafür brauchst du eine Kopie des Hundepasses und das Anschaffungsdatum. Der Hund muss ausserdem in der Datenbank AMICUS registriert sein. Das übernimmt eine in der Schweiz praktizierende Tierärztin oder ein Tierarzt.",
+      "quellen": [
+        "tg_braunau_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Anlagen, verkehrsreiche Strassen, Wald",
+      "text": "In Park-, Schul-, Spiel- oder Sportanlagen sowie an verkehrsreichen Strassen führst du deinen Hund an der Leine. Vom 1. April bis 31. Juli gilt das auch im Wald und am Waldrand. Diese Bestimmung gilt nicht für Jagd- und Herdenschutzhunde sowie Diensthunde der Polizei und des Rettungswesens im Einsatz und bei der Ausbildung.",
+      "quellen": [
+        "tg_braunau_hundekontrolle",
+        "tg_braunau_merkblatt"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Kirchen, Friedhöfe, Spital- und Badeanlagen",
+      "text": "Es ist verboten, Hunde in Kirchen, Friedhöfen, Spital- oder Badeanlagen mitzuführen.",
+      "quellen": [
+        "tg_braunau_hundekontrolle",
+        "tg_braunau_merkblatt"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Robidog-Behälter, Beutel gratis",
+      "text": "Auf dem ganzen Gemeindegebiet stehen ausreichend Robidog-Behälter für die Entsorgung des Hundekots zur Verfügung. Die Hundekotbeutel bekommst du auch gratis am Schalter der Gemeindeverwaltung.",
+      "quellen": [
+        "tg_braunau_merkblatt"
+      ]
+    }
+  ]
+}

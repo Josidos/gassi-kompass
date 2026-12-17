@@ -1,0 +1,45 @@
+{
+  "id": "bitsch",
+  "kanton": "vs",
+  "bfs": 6173,
+  "uebersetzt_aus": "de",
+  "original": "c4dc6303b2c5",
+  "name": "Bitsch",
+  "ort": "Bitsch",
+  "in_ort": "a Bitsch",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 145 per cane, ogni anno",
+      "text": "L'imposta sui cani a Bitsch è di CHF 145 per cane. La paghi ogni anno.",
+      "quellen": [
+        "vs_bitsch_gebuehren"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso la Gemeindekanzlei (cancelleria comunale)",
+      "text": "I nuovi detentori di cani si annunciano prima presso la Gemeindekanzlei (cancelleria comunale). Il Comune li registra come nuovi detentori nella banca dati AMICUS. Ricevi un numero d'identificazione personale. Al Comune mostri il libretto del cane (Hundebüchlein), una copia della prova dell'assicurazione e l'attestato del corso. L'attestato del corso riguarda chi detiene un cane per la prima volta e ha acquistato un cane dopo il 1° gennaio 2020.",
+      "quellen": [
+        "vs_bitsch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "all'interno delle località e delle zone abitate",
+      "text": "Tutti i cani devono essere tenuti al guinzaglio e condotti in modo controllato all'interno delle località e delle zone abitate. Fuori dalle località come all'interno, il tuo cane deve restare sotto il tuo controllo. Secondo il Polizeireglement (regolamento di polizia) è punito chi non tiene il proprio cane al guinzaglio, tranne nelle zone definite dal Comune (art. 17 cpv. 3).",
+      "quellen": [
+        "vs_bitsch_hundehaltung",
+        "vs_bitsch_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multa fino a CHF 5'000",
+      "text": "Chi non tiene il proprio cane al guinzaglio, tranne nelle zone definite dal Comune, è punito secondo il Polizeireglement. La pena è una multa fino a CHF 5'000. Stato del regolamento: approvato dall'Urversammlung (assemblea primaria) il 23 maggio 2019, ratificato dal Consiglio di Stato il 20 maggio 2020.",
+      "quellen": [
+        "vs_bitsch_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "villars-le-terroir",
+  "kanton": "vd",
+  "bfs": 5537,
+  "name": "Villars-le-Terroir",
+  "ort": "Villars-le-Terroir",
+  "in_ort": "à Villars-le-Terroir",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 200 par année, dont CHF 100 pour la commune",
+      "text": "L'impôt annuel sur les chiens s'élève à CHF 200. Il se compose de CHF 100 pour la commune et de CHF 100 pour le canton, avec des factures séparées.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les deux semaines",
+      "text": "Tout propriétaire de chien doit annoncer dans les deux semaines à la banque de données et à l'administration communale toute acquisition d'un chien, toute cession, tout changement d'adresse et la mort de son animal. Pour votre premier chien, vous vous enregistrez auprès de votre commune en tant que détenteur de chien. Vos données d'utilisateur AMICUS vous sont ensuite envoyées par la poste.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Laisse et comportement",
+      "wert": "ne pas promener son chien sans laisse",
+      "text": "La Municipalité indique qu'elle ne saurait tolérer les agissements suivants: promener son chien sans le tenir en laisse, le laisser hurler à toute heure du jour ou de la nuit, le laisser déambuler sans aucune surveillance dans la rue et ne pas avoir sous contrôle un chien qui pourrait être agressif ou dangereux. Des contrôles plus stricts seront effectués et, si nécessaire, les détenteurs fautifs seront verbalisés et sanctionnés.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "pas sur la voie publique ni sur les propriétés privées",
+      "text": "La Municipalité indique qu'elle ne saurait tolérer que votre chien fasse ses besoins sur la voie publique ou sur des propriétés privées. Des sachets ainsi que des poubelles adaptées existent pour le ramassage et l'élimination des excréments.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    }
+  ]
+}

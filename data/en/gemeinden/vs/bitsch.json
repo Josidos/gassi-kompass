@@ -1,0 +1,45 @@
+{
+  "id": "bitsch",
+  "kanton": "vs",
+  "bfs": 6173,
+  "uebersetzt_aus": "de",
+  "original": "c4dc6303b2c5",
+  "name": "Bitsch",
+  "ort": "Bitsch",
+  "in_ort": "in Bitsch",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 145 per dog, yearly",
+      "text": "The dog tax in Bitsch is CHF 145 per dog. You pay it every year.",
+      "quellen": [
+        "vs_bitsch_gebuehren"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Gemeindekanzlei",
+      "text": "New dog owners register in advance at the Gemeindekanzlei (municipal clerk's office). The municipality records them as new owners in the AMICUS database. You receive a person ID number. At the municipality, you show your dog booklet (Hundebüchlein), a copy of your proof of insurance and your course confirmation. The course confirmation applies to first-time owners who acquired a dog after 1 January 2020.",
+      "quellen": [
+        "vs_bitsch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "within localities and inhabited areas",
+      "text": "All dogs must be kept on a leash (lead) and under control within localities and inhabited areas. Outside localities as well as within them, your dog must be under your control. According to the Polizeireglement (police regulations), anyone who does not keep their dog on a leash is punished, except in the areas defined by the municipality (Art. 17 para. 3).",
+      "quellen": [
+        "vs_bitsch_hundehaltung",
+        "vs_bitsch_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fine up to CHF 5'000",
+      "text": "Anyone who does not keep their dog on a leash, except in the areas defined by the municipality, is punished under the Polizeireglement. The penalty is a fine of up to CHF 5'000. Status of the regulations: adopted by the Urversammlung (primary assembly) on 23 May 2019, approved by the Council of State on 20 May 2020.",
+      "quellen": [
+        "vs_bitsch_polizeireglement"
+      ]
+    }
+  ]
+}

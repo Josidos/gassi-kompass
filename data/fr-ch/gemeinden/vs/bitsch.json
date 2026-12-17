@@ -1,0 +1,45 @@
+{
+  "id": "bitsch",
+  "kanton": "vs",
+  "bfs": 6173,
+  "uebersetzt_aus": "de",
+  "original": "c4dc6303b2c5",
+  "name": "Bitsch",
+  "ort": "Bitsch",
+  "in_ort": "à Bitsch",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 145 par chien, par an",
+      "text": "L'impôt sur les chiens est de CHF 145 par chien à Bitsch. Vous le payez chaque année.",
+      "quellen": [
+        "vs_bitsch_gebuehren"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès de la Gemeindekanzlei (chancellerie communale)",
+      "text": "Les nouveaux détenteurs de chiens s'annoncent au préalable auprès de la Gemeindekanzlei (chancellerie communale). La commune les enregistre comme nouveaux détenteurs dans la banque de données AMICUS. Vous recevez un numéro d'identification personnel. Auprès de la commune, vous présentez le carnet du chien (Hundebüchlein), une copie de l'attestation d'assurance et l'attestation de cours. L'attestation de cours concerne les personnes qui détiennent un chien pour la première fois et qui ont acquis un chien après le 1er janvier 2020.",
+      "quellen": [
+        "vs_bitsch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "à l'intérieur des localités et des zones habitées",
+      "text": "Tous les chiens doivent être tenus en laisse et conduits de manière contrôlée à l'intérieur des localités et des zones habitées. Hors des localités comme dans les localités, votre chien doit rester sous votre contrôle. Selon le Polizeireglement (règlement de police), est puni quiconque ne tient pas son chien en laisse, sauf dans les zones définies par la commune (art. 17 al. 3).",
+      "quellen": [
+        "vs_bitsch_hundehaltung",
+        "vs_bitsch_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende jusqu'à CHF 5'000",
+      "text": "Quiconque ne tient pas son chien en laisse, sauf dans les zones définies par la commune, est puni selon le Polizeireglement. La peine est une amende jusqu'à CHF 5'000. État du règlement: adopté par l'Urversammlung (assemblée primaire) le 23 mai 2019, approuvé par le Conseil d'État le 20 mai 2020.",
+      "quellen": [
+        "vs_bitsch_polizeireglement"
+      ]
+    }
+  ]
+}

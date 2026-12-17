@@ -2,6 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-17, Nacht: Alle Gemeinden, Stapel 3
+
+- Neu, in allen vier Sprachen, 26 Gemeinden: Bitsch, Ernen, Termen, Isérables, Vétroz (VS); Corminboeuf, Vuadens, Belmont-Broye, Tentlingen (FR); Villars-le-Terroir (VD); Leissigen, Münchenbuchsee, Perrefitte, Corcelles (BE); Eichberg (SG); Seelisberg (UR); Klingnau, Siglistorf, Schneisingen, Rüfenach, Riniken, Kaisten, Wölflinswil (AG); Braunau (TG); Langenbruck (BL); Büttenhardt (SH). Damit 293 Gemeinden.
+- Münchenbuchsee: Der Gemeinderat hat am 14. Dezember 2026 die Hundetaxe ab 1. Januar 2027 auf CHF 175 erhöht (bisher CHF 125). Beides steht in der Karte, im Januar auf CHF 175 umstellen.
+- Siglistorf und Schneisingen zeigen noch die Fassung 2025 des Polizeireglements im Zurzibiet. Massgebend ist die Fassung ab 28. Mai 2026 (Website Klingnau), die Hunderegeln sind unverändert.
+- Braunau (Merkblatt CHF 150, Gemeindeseite CHF 120) und Langenbruck (Gebührenseite CHF 120, Reglement 2004 CHF 100): beide Beträge mit Quelle in der Karte.
+- Zu wenig belegte lokale Angaben, keine Seite: Gossau (ZH), Pfäffikon (ZH), Schwarzhäusern (BE), Subingen (SO), Stalden (VS).
+
 ## 2026-12-17, Nacht: Alle Gemeinden, Stapel 2
 
 - Neu, in allen vier Sprachen, 25 Gemeinden: Lengnau, Worben, Rüschegg, Lauterbrunnen, Unterseen, Zäziwil, Moosseedorf, Riggisberg (BE); Gränichen, Oeschgen, Untersiggenthal, Villigen, Staffelbach (AG); Buus, Tenniken (BL); Seuzach (ZH); Seedorf (UR); La Brévine (NE); Bretigny-sur-Morrens, Treycovagnes (VD); Cademario, Bissone, Neggio, Sant'Antonino, Lumino (TI). Damit 267 Gemeinden.
@@ -70,13 +78,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Übersetzt (18 Dateien, zwei Sonnet-Agenten) und von einem dritten Agenten gegengelesen: drei Sinnfehler behoben (LU fr und it «Hundegespann», NW en «Vorbehalten bleiben»), weitere Wortwahl angepasst.
 - Die Texte von Bern und Schwyz fehlen weiter (`robots.txt`), Welle 2 liegt auf Zweigen und wird abgenommen.
 - Technik: `tests/seiten.js` lief auf diesem Laptop mit Playwright aus einem Ordner ausserhalb des Repositorys (`NODE_PATH`). `abnahme_feld.py` braucht unter Windows `PYTHONUTF8=1`.
-
-## 2026-12-17, Sitzung am späten Nachmittag: Staffel «Themenfelder» begonnen und an Claude Code übergeben
-
-- Entscheid von Joss (16:31 Uhr): Staffel von Unteragenten. Ziel: `wild` für die 20 offenen Kantone und `aufgabe` für alle 26, übersetzt und veröffentlicht.
-- Erledigt: Fünf `quellenleser` haben die amtlichen Adressen gesucht (je rund 45'000 Token, rund eine Minute). 165 Einträge in der Abholliste, der Abholdienst hat 125 Texte geholt. Bern (15 Einträge, `robots.txt` nicht lesbar) und Schwyz (7, gesperrt) fehlen ganz, bei Graubünden die sechs Erlasse von gr-lex.gr.ch.
-- Geschrieben, nicht abgenommen: `aufgabe` für AG, LU, SG und BL, GL, NW (zwei Agenten auf Opus, je 5 bis 6 Minuten, 133 Zitate). Liegt auf den Zweigen `staffel-tf-w1a` und `staffel-tf-w1b`, nicht auf `main`. Auf der Website ist davon nichts.
-- Neu: `tools/staffel/auftrag-themenfeld.md` (Auftrag der Schreib-Läufe) und `tools/staffel/abnahme_feld.py` (sucht jedes Zitat im Text und zeigt jedes Feld mit seinen Belegen).
-- Übergabe (Entscheid von 16:51 Uhr, Sitzungen laufen ab jetzt in Claude Code): `backlog/vorgabe-themenfelder.md` nennt Stand, Schritte und Aufträge, `backlog/staffel-themenfelder/` die zehn Aufgaben der Welle 2. Diese Sitzung arbeitet nicht weiter an der Staffel.
-- Handbuch: `CLAUDE.md`, neuer Abschnitt «So schreibst du Joss».
 

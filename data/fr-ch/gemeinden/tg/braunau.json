@@ -1,0 +1,55 @@
+{
+  "id": "braunau",
+  "kanton": "tg",
+  "bfs": 4723,
+  "uebersetzt_aus": "de",
+  "original": "05290096e268",
+  "name": "Braunau",
+  "ort": "Braunau",
+  "in_ort": "à Braunau",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 150 d'après la notice, chien supplémentaire CHF 190",
+      "text": "La notice de la commune (état: mars 2026) indique CHF 150 pour le premier chien et CHF 190 pour chaque chien supplémentaire. Sur la page «Hundekontrolle», le premier chien est encore à CHF 120. Sont soumis à l'impôt tous les chiens à partir de l'âge de cinq mois. Si un chien est acquis en cours d'année ou atteint dans l'année l'âge de cinq mois, l'impôt se calcule par trimestre. Sont exonérés les chiens d'utilité selon l'art. 69 al. 2 de la Tierschutzverordnung (ordonnance sur la protection des animaux) et les chiens acquis en remplacement d'un chien déjà imposé. En cas de doute, vous demandez à la commune.",
+      "quellen": [
+        "tg_braunau_hundekontrolle",
+        "tg_braunau_merkblatt"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 30 jours auprès de la commune",
+      "text": "Tous les détenteurs de chiens annoncent leur chien à la commune dans les 30 jours suivant l'acquisition. Cela se fait par e-mail ou personnellement au guichet de l'Einwohnerkontrolle (contrôle des habitants). Pour cela, vous avez besoin d'une copie du passeport du chien et de la date d'acquisition. Le chien doit en outre être enregistré dans la banque de données AMICUS. Cela est fait par une vétérinaire ou un vétérinaire pratiquant en Suisse.",
+      "quellen": [
+        "tg_braunau_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "installations, rues très fréquentées, forêt",
+      "text": "Dans les installations de parc, scolaires, de jeu ou de sport ainsi que sur les rues très fréquentées, vous tenez votre chien en laisse. Du 1er avril au 31 juillet, cela vaut aussi en forêt et en lisière de forêt. Cette disposition ne s'applique pas aux chiens de chasse et de protection des troupeaux ni aux chiens de service de la police et du sauvetage en intervention et à l'entraînement.",
+      "quellen": [
+        "tg_braunau_hundekontrolle",
+        "tg_braunau_merkblatt"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "églises, cimetières, hôpitaux et installations de bain",
+      "text": "Il est interdit d'emmener des chiens dans les églises, les cimetières, les hôpitaux ou les installations de bain.",
+      "quellen": [
+        "tg_braunau_hundekontrolle",
+        "tg_braunau_merkblatt"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "boîtes Robidog, sachets gratuits",
+      "text": "Sur tout le territoire communal, il y a suffisamment de boîtes Robidog pour l'élimination des crottes de chien. Vous obtenez aussi gratuitement les sachets pour crottes de chien au guichet de l'administration communale.",
+      "quellen": [
+        "tg_braunau_merkblatt"
+      ]
+    }
+  ]
+}

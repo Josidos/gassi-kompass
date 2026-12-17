@@ -1,0 +1,35 @@
+{
+  "id": "buettenhardt",
+  "kanton": "sh",
+  "bfs": 2914,
+  "name": "Büttenhardt",
+  "ort": "Büttenhardt",
+  "in_ort": "in Büttenhardt",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 120, weiterer Hund CHF 140",
+      "text": "Die Hundesteuer wird jeweils im Januar oder Februar verrechnet. Sie beträgt CHF 120 pro Hund. Für jeden weiteren Hund zahlst du CHF 140.",
+      "quellen": [
+        "sh_buettenhardt_dienstleistungen"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei den Einwohnerdiensten",
+      "text": "Ersthundehaltende melden sich vorgängig bei den Einwohnerdiensten des Wohnorts. Diese erfassen die Personalien in der zentralen Hundedatenbank Amicus. Die Benutzerdaten bekommst du danach per Post oder E-Mail. Namens- und Adressänderungen gibst du direkt den Einwohnerdiensten bekannt. Den Nachweis einer Haftpflichtversicherung mit einer Deckungssumme von mindestens 1 Mio. Franken legst du bei der Anmeldung vor.",
+      "quellen": [
+        "sh_buettenhardt_dienstleistungen"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Auf dem Friedhof dürfen keine Hunde mitgebracht werden. Das steht in der Friedhofverordnung der Gemeinden Lohn, Stetten und Büttenhardt vom 25. Juni 2007, geändert 2016.",
+      "quellen": [
+        "sh_buettenhardt_friedhofverordnung"
+      ]
+    }
+  ]
+}

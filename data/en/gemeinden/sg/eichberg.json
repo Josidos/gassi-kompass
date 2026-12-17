@@ -1,0 +1,46 @@
+{
+  "id": "eichberg",
+  "kanton": "sg",
+  "bfs": 3252,
+  "uebersetzt_aus": "de",
+  "original": "08b004cefe51",
+  "name": "Eichberg",
+  "ort": "Eichberg",
+  "in_ort": "in Eichberg",
+  "einleitung": "Eichberg regulates dog keeping in the Polizeireglement (police regulations) of 30 March 2020. The Hundekontrolle (dog registration office) of the municipality is responsible for registration and dog tax.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog",
+      "text": "The dog tax is CHF 120 for each dog. It is invoiced every year at the start of the year. If the tax liability arises during the year, the dog tax falls due in full at the end of the calendar month in which the liability arose.",
+      "quellen": [
+        "sg_eichberg_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the Hundekontrolle, immediately",
+      "text": "You report to the Hundekontrolle immediately when you acquire a dog, when a dog dies or is given away, and any change of address or personal details. Anyone who keeps a dog older than three months reports it to the political municipality where the dog is mainly kept.",
+      "quellen": [
+        "sg_eichberg_hundekontrolle",
+        "sg_eichberg_hundekontrolle2"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "streets, squares, playgrounds, cemetery, parks",
+      "text": "Your dog must be on a leash (lead) on busy streets, paths and squares, in school playgrounds, on children's playgrounds and in the cemetery. This also applies in green spaces and parks, in nature reserves and in public buildings. Status of the Polizeireglement: 30 March 2020.",
+      "quellen": [
+        "sg_eichberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "places designated by the municipal council",
+      "text": "The municipal council can designate squares and places where dogs are not allowed. The ban does not apply to guide dogs for the blind, assistance and companion dogs for people with disabilities on duty, service dogs of the police, the border guard corps, the military and commissioned organisations, or search and rescue and disaster dogs on duty.",
+      "quellen": [
+        "sg_eichberg_polizeireglement"
+      ]
+    }
+  ]
+}

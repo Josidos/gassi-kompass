@@ -1,0 +1,44 @@
+{
+  "id": "villars-le-terroir",
+  "kanton": "vd",
+  "bfs": 5537,
+  "uebersetzt_aus": "fr",
+  "original": "d003e06e3d68",
+  "name": "Villars-le-Terroir",
+  "ort": "Villars-le-Terroir",
+  "in_ort": "a Villars-le-Terroir",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 200 all'anno, di cui CHF 100 per il Comune",
+      "text": "L'imposta annuale sui cani è di CHF 200. Si compone di CHF 100 per il Comune e di CHF 100 per il Cantone, con fatture separate.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro due settimane",
+      "text": "Ogni proprietario di cani deve annunciare entro due settimane alla banca dati e all'amministrazione comunale ogni acquisto di un cane, ogni cessione, ogni cambio di indirizzo e la morte del suo animale. Per il tuo primo cane ti registri presso il tuo Comune come detentore di cani. I tuoi dati d'utente AMICUS ti vengono poi inviati per posta.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Guinzaglio e comportamento",
+      "wert": "non portare a spasso il cane senza guinzaglio",
+      "text": "La Municipalité (esecutivo comunale) indica di non poter tollerare i seguenti comportamenti: portare a spasso il cane senza tenerlo al guinzaglio, lasciarlo ululare a qualsiasi ora del giorno o della notte, lasciarlo vagare senza alcuna sorveglianza per strada e non avere sotto controllo un cane che potrebbe essere aggressivo o pericoloso. Saranno effettuati controlli più severi e, se necessario, i detentori inadempienti saranno denunciati e sanzionati.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "non sul suolo pubblico né sulle proprietà private",
+      "text": "La Municipalité (esecutivo comunale) indica di non poter tollerare che il tuo cane faccia i suoi bisogni sul suolo pubblico o sulle proprietà private. Esistono sacchetti e cestini adatti per la raccolta e lo smaltimento degli escrementi.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    }
+  ]
+}

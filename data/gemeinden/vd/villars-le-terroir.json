@@ -1,0 +1,44 @@
+{
+  "id": "villars-le-terroir",
+  "kanton": "vd",
+  "bfs": 5537,
+  "uebersetzt_aus": "fr",
+  "original": "d003e06e3d68",
+  "name": "Villars-le-Terroir",
+  "ort": "Villars-le-Terroir",
+  "in_ort": "in Villars-le-Terroir",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 200 pro Jahr, davon CHF 100 für die Gemeinde",
+      "text": "Die jährliche Hundesteuer beträgt CHF 200. Sie besteht aus CHF 100 für die Gemeinde und CHF 100 für den Kanton, mit getrennten Rechnungen.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert zwei Wochen",
+      "text": "Jeder Hundeeigentümer muss innert zwei Wochen der Datenbank und der Gemeindeverwaltung jeden Erwerb eines Hundes, jede Abgabe, jeden Adresswechsel und den Tod seines Tieres melden. Für deinen ersten Hund registrierst du dich bei deiner Gemeinde als Hundehalter. Deine AMICUS-Benutzerdaten werden dir danach per Post zugeschickt.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Leine und Verhalten",
+      "wert": "den Hund nicht ohne Leine ausführen",
+      "text": "Die Municipalité (Gemeinderat) hält fest, dass sie folgendes Verhalten nicht dulden kann: den Hund ohne Leine spazieren führen, ihn zu jeder Tages- und Nachtzeit heulen lassen, ihn ohne jede Aufsicht auf der Strasse umherstreifen lassen und einen Hund, der aggressiv oder gefährlich sein könnte, nicht unter Kontrolle haben. Es werden strengere Kontrollen durchgeführt, und wenn nötig werden fehlbare Halter verzeigt und bestraft.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "nicht auf öffentlichem Grund und nicht auf Privatgrundstücken",
+      "text": "Die Municipalité (Gemeinderat) hält fest, dass sie nicht dulden kann, dass dein Hund seine Notdurft auf öffentlichem Grund oder auf Privatgrundstücken verrichtet. Für das Aufnehmen und Entsorgen des Kots gibt es Beutel und passende Abfalleimer.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    }
+  ]
+}

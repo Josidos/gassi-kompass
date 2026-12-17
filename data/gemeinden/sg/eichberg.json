@@ -1,0 +1,45 @@
+{
+  "id": "eichberg",
+  "kanton": "sg",
+  "bfs": 3252,
+  "name": "Eichberg",
+  "ort": "Eichberg",
+  "in_ort": "in Eichberg",
+  "geprueft": "2026-12-17",
+  "einleitung": "Eichberg regelt die Hundehaltung im Polizeireglement vom 30. März 2020. Für Meldungen und die Hundesteuer ist die Hundekontrolle der Gemeinde zuständig.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 120 pro Hund",
+      "text": "Die Hundesteuer beträgt für jeden Hund CHF 120. Sie wird jährlich zu Beginn des Jahres in Rechnung gestellt. Entsteht die Steuerpflicht im Verlauf des Jahres, wird die Hundesteuer in vollem Umfang am Ende des Kalendermonats fällig, in dem die Steuerpflicht entstanden ist.",
+      "quellen": [
+        "sg_eichberg_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Hundekontrolle, umgehend",
+      "text": "Der Hundekontrolle meldest du umgehend die Anschaffung, den Tod und die Abgabe eines Hundes sowie Adressänderungen und Änderungen deiner Personalien. Wer einen Hund hält, der älter als drei Monate ist, meldet das der Politischen Gemeinde, in der der Hund vorwiegend gehalten wird.",
+      "quellen": [
+        "sg_eichberg_hundekontrolle",
+        "sg_eichberg_hundekontrolle2"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Spielplätze, Friedhof, Parks",
+      "text": "An die Leine gehört dein Hund auf verkehrsreichen Strassen, Wegen und Plätzen, auf Pausenplätzen von Schulhäusern, auf Kinderspielplätzen und auf dem Friedhof. Das gilt auch in Grün- und Parkanlagen, in Naturschutzgebieten und in öffentlichen Gebäuden. Stand des Polizeireglements: 30. März 2020.",
+      "quellen": [
+        "sg_eichberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Orte, die der Gemeinderat bezeichnet",
+      "text": "Der Gemeinderat kann Plätze und Orte bezeichnen, zu denen Hunde keinen Zutritt haben. Das Zutrittsverbot gilt nicht für Blindenführhunde, Behinderten- und Begleithunde im Einsatz, für Diensthunde der Polizei, des Grenzwachtkorps, des Militärs und beauftragter Organisationen sowie für Rettungs- und Katastrophenhunde im Einsatz.",
+      "quellen": [
+        "sg_eichberg_polizeireglement"
+      ]
+    }
+  ]
+}

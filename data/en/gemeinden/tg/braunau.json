@@ -1,0 +1,55 @@
+{
+  "id": "braunau",
+  "kanton": "tg",
+  "bfs": 4723,
+  "uebersetzt_aus": "de",
+  "original": "05290096e268",
+  "name": "Braunau",
+  "ort": "Braunau",
+  "in_ort": "in Braunau",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150 according to the information sheet, further dog CHF 190",
+      "text": "The municipality's information sheet (status: March 2026) states CHF 150 for the first dog and CHF 190 for each further dog. The page «Hundekontrolle» still gives CHF 120 for the first dog. All dogs from the age of five months are taxable. If a dog is acquired during the year or reaches the age of five months in that year, the tax is calculated by quarter. Exempt are working dogs under Art. 69 para. 2 of the Tierschutzverordnung (Animal Welfare Ordinance) and dogs acquired to replace a dog that has already been taxed. If in doubt, ask the municipality.",
+      "quellen": [
+        "tg_braunau_hundekontrolle",
+        "tg_braunau_merkblatt"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 30 days at the municipality",
+      "text": "All dog owners register their dog with the municipality within 30 days of acquiring it. This can be done by e-mail or in person at the counter of the Einwohnerkontrolle (residents' registration office). For this you need a copy of the dog passport and the date of acquisition. The dog must also be registered in the AMICUS database. A vet practising in Switzerland takes care of this.",
+      "quellen": [
+        "tg_braunau_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "grounds, busy roads, forest",
+      "text": "In parks, school grounds, playgrounds and sports grounds, and on busy roads, you keep your dog on a leash (lead). From 1 April to 31 July this also applies in the forest and at the forest edge. This rule does not apply to hunting dogs, livestock guardian dogs, or police and rescue service dogs on duty and in training.",
+      "quellen": [
+        "tg_braunau_hundekontrolle",
+        "tg_braunau_merkblatt"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "churches, cemeteries, hospitals and swimming facilities",
+      "text": "Dogs must not be taken into churches, cemeteries, hospitals or swimming facilities.",
+      "quellen": [
+        "tg_braunau_hundekontrolle",
+        "tg_braunau_merkblatt"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "Robidog bins, bags free of charge",
+      "text": "There are enough Robidog bins across the municipal area for disposing of dog mess. You can also get the dog mess bags free of charge at the counter of the municipal administration.",
+      "quellen": [
+        "tg_braunau_merkblatt"
+      ]
+    }
+  ]
+}

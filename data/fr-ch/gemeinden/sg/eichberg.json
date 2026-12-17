@@ -1,0 +1,46 @@
+{
+  "id": "eichberg",
+  "kanton": "sg",
+  "bfs": 3252,
+  "uebersetzt_aus": "de",
+  "original": "08b004cefe51",
+  "name": "Eichberg",
+  "ort": "Eichberg",
+  "in_ort": "à Eichberg",
+  "einleitung": "Eichberg règle la détention de chiens dans le Polizeireglement (règlement de police) du 30 mars 2020. Pour les annonces et l'impôt sur les chiens, c'est la Hundekontrolle (contrôle des chiens) de la commune qui est compétente.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien",
+      "text": "L'impôt sur les chiens s'élève à CHF 120 pour chaque chien. Il est facturé chaque année au début de l'année. Si l'assujettissement naît en cours d'année, l'impôt sur les chiens est dû en totalité à la fin du mois civil au cours duquel l'assujettissement est né.",
+      "quellen": [
+        "sg_eichberg_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès de la Hundekontrolle, sans délai",
+      "text": "Vous annoncez sans délai à la Hundekontrolle l'acquisition, le décès et la remise d'un chien, ainsi que les changements d'adresse et de vos données personnelles. Quiconque détient un chien de plus de trois mois l'annonce à la commune politique dans laquelle le chien est principalement détenu.",
+      "quellen": [
+        "sg_eichberg_hundekontrolle",
+        "sg_eichberg_hundekontrolle2"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, places, places de jeux, cimetière, parcs",
+      "text": "Votre chien doit être tenu en laisse sur les rues, chemins et places à fort trafic, dans les cours de récréation des écoles, sur les places de jeux pour enfants et au cimetière. Cela vaut aussi dans les espaces verts et les parcs, dans les réserves naturelles et dans les bâtiments publics. État du Polizeireglement: 30 mars 2020.",
+      "quellen": [
+        "sg_eichberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "lieux désignés par le Conseil communal",
+      "text": "Le Conseil communal peut désigner des places et des lieux où les chiens n'ont pas accès. L'interdiction d'accès ne s'applique pas aux chiens guides d'aveugles, aux chiens pour personnes handicapées et aux chiens d'accompagnement en service, aux chiens de service de la police, du Corps des gardes-frontière, de l'armée et d'organisations mandatées, ni aux chiens de sauvetage et de catastrophe en service.",
+      "quellen": [
+        "sg_eichberg_polizeireglement"
+      ]
+    }
+  ]
+}

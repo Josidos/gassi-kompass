@@ -1,0 +1,47 @@
+{
+  "id": "leissigen",
+  "kanton": "be",
+  "bfs": 585,
+  "name": "Leissigen",
+  "ort": "Leissigen",
+  "in_ort": "in Leissigen",
+  "geprueft": "2026-12-17",
+  "einleitung": "Leissigen erklärt die Regeln für Hundehalterinnen und Hundehalter auf der Seite «Hundehaltung» und im Merkblatt der Gemeinde (Januar 2021, zuletzt aktualisiert im Juli 2025).",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 im Jahr, Rechnung im August",
+      "text": "Für jeden Hund, der am 1. August älter als sechs Monate ist, erhebt die Gemeinde eine jährliche Hundetaxe von CHF 100. Die Rechnung wird jeweils im Verlauf des Monats August verschickt. Laut Merkblatt beruht der Betrag auf der Gebührenverordnung vom 2. Juli 2018.",
+      "quellen": [
+        "be_leissigen_hundehaltung",
+        "be_leissigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde, auch online",
+      "text": "Bist du neu Hundehalterin oder Hundehalter, meldest du dich bei der Gemeinde und teilst mit, dass du einen Hund hast. Die Gemeinde registriert dich in der Datenbank AMICUS. Danach bekommst du dein AMICUS-Login. Adressänderungen meldest du der Gemeindeverwaltung. Auf der Website der Gemeinde kannst du deinen Hund online an- oder abmelden.",
+      "quellen": [
+        "be_leissigen_merkblatt",
+        "be_leissigen_hundehaltung",
+        "be_leissigen_anmeldung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "nicht unbeaufsichtigt, wirksam unter Kontrolle",
+      "text": "Laut Merkblatt der Gemeinde dürfen Hunde im öffentlichen Raum nicht unbeaufsichtigt laufen gelassen werden. Du musst sie jederzeit wirksam unter Kontrolle halten. Kannst du das nicht gewährleisten, darfst du deinen Hund nicht von der Leine lassen.",
+      "quellen": [
+        "be_leissigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln, Robidog-Standorte",
+      "text": "Wer Hunde ausführt, beseitigt ihren Kot. Du nimmst ihn mit einem Robidog-Säckchen auf und entsorgst ihn in den Robidog-Behältern oder in Abfallbehältern. Robidog-Standorte gibt es in Leissigen West und in Leissigen Ost, ausserdem auf der Meielisalp und entlang des Uferwegs Richtung Spiez.",
+      "quellen": [
+        "be_leissigen_merkblatt"
+      ]
+    }
+  ]
+}

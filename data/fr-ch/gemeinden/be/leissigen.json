@@ -1,0 +1,48 @@
+{
+  "id": "leissigen",
+  "kanton": "be",
+  "bfs": 585,
+  "uebersetzt_aus": "de",
+  "original": "aa3d794b29d8",
+  "name": "Leissigen",
+  "ort": "Leissigen",
+  "in_ort": "à Leissigen",
+  "einleitung": "Leissigen explique les règles pour les détenteurs de chiens sur la page «Hundehaltung» (détention de chiens) et dans la notice de la commune (janvier 2021, dernière mise à jour en juillet 2025).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par an, facture en août",
+      "text": "Pour chaque chien de plus de six mois au 1er août, la commune perçoit un impôt annuel sur les chiens de CHF 100. La facture est envoyée dans le courant du mois d'août. Selon la notice, le montant repose sur la Gebührenverordnung (ordonnance sur les émoluments) du 2 juillet 2018.",
+      "quellen": [
+        "be_leissigen_hundehaltung",
+        "be_leissigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès de la commune, aussi en ligne",
+      "text": "Si vous détenez un chien pour la première fois, vous vous adressez à la commune et lui indiquez que vous avez un chien. La commune vous enregistre dans la banque de données AMICUS. Ensuite, vous recevez votre identifiant AMICUS. Vous annoncez les changements d'adresse à l'administration communale. Sur le site de la commune, vous pouvez annoncer votre chien ou le désinscrire en ligne.",
+      "quellen": [
+        "be_leissigen_merkblatt",
+        "be_leissigen_hundehaltung",
+        "be_leissigen_anmeldung"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "pas sans surveillance, sous contrôle effectif",
+      "text": "Selon la notice de la commune, les chiens ne doivent pas être laissés courir sans surveillance dans l'espace public. Vous devez les garder en tout temps sous contrôle effectif. Si vous ne pouvez pas le garantir, vous n'avez pas le droit de détacher votre chien.",
+      "quellen": [
+        "be_leissigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser, emplacements Robidog",
+      "text": "Quiconque promène des chiens en élimine les crottes. Vous les ramassez avec un sachet Robidog et les jetez dans les conteneurs Robidog ou dans les poubelles. Il y a des emplacements Robidog à Leissigen West et à Leissigen Ost, ainsi que sur la Meielisalp et le long du chemin de la rive en direction de Spiez.",
+      "quellen": [
+        "be_leissigen_merkblatt"
+      ]
+    }
+  ]
+}

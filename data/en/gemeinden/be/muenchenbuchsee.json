@@ -1,0 +1,58 @@
+{
+  "id": "muenchenbuchsee",
+  "kanton": "be",
+  "bfs": 546,
+  "uebersetzt_aus": "de",
+  "original": "671935a02999",
+  "name": "Münchenbuchsee",
+  "ort": "Münchenbuchsee",
+  "in_ort": "in Münchenbuchsee",
+  "einleitung": "Münchenbuchsee regulates the dog tax in a regulation and an ordinance, and dog keeping in the Polizeireglement (police regulations) of 1 September 2011. You register dogs with the Abteilung Öffentliche Sicherheit (public safety department).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 125, increase to CHF 175 decided",
+      "text": "The dog tax is currently CHF 125 per dog. The reference date is 1 August, and the invoice comes every year in August. On 14 December 2026 the municipal council decided on the partial revision of the ordinance and set the tax at CHF 175 per dog. The municipality lists this version as «valid from 01.01.2027» and the previous version as «valid until 31.12.2026».",
+      "quellen": [
+        "be_muenchenbuchsee_hundeformular",
+        "be_muenchenbuchsee_hundetaxeverordnung",
+        "be_muenchenbuchsee_hundetaxeverordnung2027",
+        "be_muenchenbuchsee_erlasse"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the Abteilung Öffentliche Sicherheit, within one month",
+      "text": "You report new dogs to the Abteilung Öffentliche Sicherheit within one month. The same applies to deregistering dogs that you no longer keep. The municipality's page also states: dogs that are six months old on 1 August must be registered with the municipality. There is an online form for this.",
+      "quellen": [
+        "be_muenchenbuchsee_hundetaxeverordnung",
+        "be_muenchenbuchsee_hundeformular"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "no unsupervised off-leash running",
+      "text": "On public land you must not let your dog run free unsupervised. The municipal council can designate places, squares and streets by general order where dogs must be kept on a leash (lead). Status of the Polizeireglement: 1 September 2011.",
+      "quellen": [
+        "be_muenchenbuchsee_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "always pick it up",
+      "text": "You must always pick up your dog's mess, on public as well as private land. The income from the dog tax is used for the public dog toilets, that is bag dispensers, Robidog bags, and checking and emptying.",
+      "quellen": [
+        "be_muenchenbuchsee_polizeireglement",
+        "be_muenchenbuchsee_hundetaxeverordnung"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5'000",
+      "text": "Anyone who breaks the leash and dog mess rule of the Polizeireglement (art. 27) is punished with a fine of up to CHF 5'000. You can lodge an objection against a fine order within 10 days. The order is issued by the head of the Abteilung Öffentliche Sicherheit.",
+      "quellen": [
+        "be_muenchenbuchsee_polizeireglement"
+      ]
+    }
+  ]
+}

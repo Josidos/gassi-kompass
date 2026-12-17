@@ -1,0 +1,48 @@
+{
+  "id": "leissigen",
+  "kanton": "be",
+  "bfs": 585,
+  "uebersetzt_aus": "de",
+  "original": "aa3d794b29d8",
+  "name": "Leissigen",
+  "ort": "Leissigen",
+  "in_ort": "a Leissigen",
+  "einleitung": "Leissigen spiega le regole per chi detiene un cane sulla pagina «Hundehaltung» (detenzione di cani) e nel promemoria del Comune (gennaio 2021, ultimo aggiornamento a luglio 2025).",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 all'anno, fattura in agosto",
+      "text": "Per ogni cane che il 1° agosto ha più di sei mesi, il Comune riscuote un'imposta annuale sui cani di CHF 100. La fattura viene inviata nel corso del mese di agosto. Secondo il promemoria, l'importo si basa sulla Gebührenverordnung (ordinanza sulle tasse) del 2 luglio 2018.",
+      "quellen": [
+        "be_leissigen_hundehaltung",
+        "be_leissigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso il Comune, anche online",
+      "text": "Se detieni un cane per la prima volta, ti rivolgi al Comune e comunichi che hai un cane. Il Comune ti registra nella banca dati AMICUS. In seguito ricevi il tuo login AMICUS. Le modifiche di indirizzo le comunichi all'amministrazione comunale. Sul sito del Comune puoi notificare il tuo cane online oppure cancellarne la notifica.",
+      "quellen": [
+        "be_leissigen_merkblatt",
+        "be_leissigen_hundehaltung",
+        "be_leissigen_anmeldung"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "mai senza sorveglianza, sotto controllo efficace",
+      "text": "Secondo il promemoria del Comune, nello spazio pubblico i cani non devono essere lasciati correre senza sorveglianza. Devi tenerli sempre sotto controllo efficace. Se non puoi garantirlo, non puoi togliere il guinzaglio al tuo cane.",
+      "quellen": [
+        "be_leissigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere, punti Robidog",
+      "text": "Chi porta a spasso i cani ne rimuove gli escrementi. Li raccogli con un sacchetto Robidog e li smaltisci nei contenitori Robidog o nei cestini dei rifiuti. Ci sono punti Robidog a Leissigen West e a Leissigen Ost, inoltre sulla Meielisalp e lungo il sentiero sulla riva in direzione di Spiez.",
+      "quellen": [
+        "be_leissigen_merkblatt"
+      ]
+    }
+  ]
+}

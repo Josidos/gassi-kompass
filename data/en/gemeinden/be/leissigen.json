@@ -1,0 +1,48 @@
+{
+  "id": "leissigen",
+  "kanton": "be",
+  "bfs": 585,
+  "uebersetzt_aus": "de",
+  "original": "aa3d794b29d8",
+  "name": "Leissigen",
+  "ort": "Leissigen",
+  "in_ort": "in Leissigen",
+  "einleitung": "Leissigen explains the rules for dog owners on the «Hundehaltung» (dog keeping) page and in the municipality's information sheet (January 2021, last updated in July 2025).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 a year, invoice in August",
+      "text": "For every dog that is older than six months on 1 August, the municipality charges an annual dog tax of CHF 100. The invoice is sent in the course of August. According to the information sheet, the amount is based on the Gebührenverordnung (fee ordinance) of 2 July 2018.",
+      "quellen": [
+        "be_leissigen_hundehaltung",
+        "be_leissigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipality, also online",
+      "text": "If you are a new dog owner, you contact the municipality and tell them that you have a dog. The municipality registers you in the AMICUS database. After that you receive your AMICUS login. You report changes of address to the municipal administration. On the municipality's website you can register or deregister your dog online.",
+      "quellen": [
+        "be_leissigen_merkblatt",
+        "be_leissigen_hundehaltung",
+        "be_leissigen_anmeldung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "not unsupervised, effectively under control",
+      "text": "According to the municipality's information sheet, dogs must not be allowed to run unsupervised in public spaces. You must keep them effectively under control at all times. If you cannot guarantee this, you must not let your dog off the leash (lead).",
+      "quellen": [
+        "be_leissigen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up, Robidog locations",
+      "text": "Anyone walking dogs removes their mess. You pick it up with a Robidog bag and dispose of it in the Robidog bins or in waste bins. There are Robidog locations in Leissigen West and Leissigen Ost, and also on the Meielisalp and along the lakeside path towards Spiez.",
+      "quellen": [
+        "be_leissigen_merkblatt"
+      ]
+    }
+  ]
+}

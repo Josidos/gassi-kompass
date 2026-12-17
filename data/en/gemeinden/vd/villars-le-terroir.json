@@ -1,0 +1,44 @@
+{
+  "id": "villars-le-terroir",
+  "kanton": "vd",
+  "bfs": 5537,
+  "uebersetzt_aus": "fr",
+  "original": "d003e06e3d68",
+  "name": "Villars-le-Terroir",
+  "ort": "Villars-le-Terroir",
+  "in_ort": "in Villars-le-Terroir",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 200 per year, of which CHF 100 for the municipality",
+      "text": "The annual dog tax is CHF 200. It consists of CHF 100 for the municipality and CHF 100 for the canton, with separate invoices.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within two weeks",
+      "text": "Every dog owner must report to the database and to the municipal administration, within two weeks, any acquisition of a dog, any transfer, any change of address and the death of their animal. For your first dog, you register with your municipality as a dog owner. Your AMICUS user details are then sent to you by post.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Leash and behaviour",
+      "wert": "do not walk your dog without a leash",
+      "text": "The Municipalité (municipal executive) states that it cannot tolerate the following: walking your dog without keeping it on a leash (lead), letting it howl at any hour of the day or night, letting it wander in the street without any supervision, and not keeping under control a dog that could be aggressive or dangerous. Stricter checks will be carried out and, if necessary, owners at fault will be reported and penalised.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "not on public land or private property",
+      "text": "The Municipalité (municipal executive) states that it cannot tolerate your dog relieving itself on public land or on private property. Bags and suitable bins are available for picking up and disposing of dog mess.",
+      "quellen": [
+        "vd_villarsleterroir_chien"
+      ]
+    }
+  ]
+}

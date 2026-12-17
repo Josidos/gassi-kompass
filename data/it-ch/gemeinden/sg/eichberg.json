@@ -1,0 +1,46 @@
+{
+  "id": "eichberg",
+  "kanton": "sg",
+  "bfs": 3252,
+  "uebersetzt_aus": "de",
+  "original": "08b004cefe51",
+  "name": "Eichberg",
+  "ort": "Eichberg",
+  "in_ort": "a Eichberg",
+  "einleitung": "Eichberg disciplina la detenzione di cani nel Polizeireglement (regolamento di polizia) del 30 marzo 2020. Per le notifiche e l'imposta sui cani è competente la Hundekontrolle (controllo dei cani) del Comune.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane",
+      "text": "L'imposta sui cani ammonta a CHF 120 per ogni cane. Viene fatturata ogni anno all'inizio dell'anno. Se l'assoggettamento all'imposta sorge nel corso dell'anno, l'imposta sui cani è dovuta per intero alla fine del mese civile in cui è sorto l'assoggettamento.",
+      "quellen": [
+        "sg_eichberg_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso la Hundekontrolle, subito",
+      "text": "Alla Hundekontrolle notifichi subito l'acquisto, la morte e la cessione di un cane, nonché i cambiamenti di indirizzo e dei tuoi dati personali. Chi detiene un cane di età superiore a tre mesi lo notifica al Comune politico in cui il cane è detenuto prevalentemente.",
+      "quellen": [
+        "sg_eichberg_hundekontrolle",
+        "sg_eichberg_hundekontrolle2"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, piazze, parchi giochi, cimitero, parchi",
+      "text": "Il tuo cane va tenuto al guinzaglio sulle strade, sulle vie e sulle piazze molto trafficate, nei cortili ricreativi delle scuole, nei parchi giochi per bambini e nel cimitero. Vale anche negli spazi verdi e nei parchi, nelle riserve naturali e negli edifici pubblici. Stato del Polizeireglement: 30 marzo 2020.",
+      "quellen": [
+        "sg_eichberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "luoghi designati dall'esecutivo comunale",
+      "text": "L'esecutivo comunale può designare piazze e luoghi a cui i cani non hanno accesso. Il divieto di accesso non vale per i cani guida per ciechi, per i cani per persone disabili e i cani di accompagnamento in servizio, per i cani di servizio della polizia, del Corpo delle guardie di confine, dell'esercito e di organizzazioni incaricate, né per i cani da soccorso e da catastrofe in servizio.",
+      "quellen": [
+        "sg_eichberg_polizeireglement"
+      ]
+    }
+  ]
+}

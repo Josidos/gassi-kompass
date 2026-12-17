@@ -1,0 +1,36 @@
+{
+  "id": "buettenhardt",
+  "kanton": "sh",
+  "bfs": 2914,
+  "uebersetzt_aus": "de",
+  "original": "86794238442d",
+  "name": "Büttenhardt",
+  "ort": "Büttenhardt",
+  "in_ort": "in Büttenhardt",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120, further dog CHF 140",
+      "text": "The dog tax is invoiced every year in January or February. It is CHF 120 per dog. For every further dog you pay CHF 140.",
+      "quellen": [
+        "sh_buettenhardt_dienstleistungen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerdienste",
+      "text": "First-time owners register beforehand with the Einwohnerdienste (residents' registration office) of their place of residence. They enter the personal details in the central dog database Amicus. You then receive your access data by post or e-mail. You tell the Einwohnerdienste directly about changes of name and address. You present proof of liability insurance with a coverage of at least 1 million francs when you register.",
+      "quellen": [
+        "sh_buettenhardt_dienstleistungen"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "Dogs must not be brought into the cemetery. This is set out in the Friedhofverordnung (cemetery ordinance) of the municipalities of Lohn, Stetten and Büttenhardt of 25 June 2007, amended in 2016.",
+      "quellen": [
+        "sh_buettenhardt_friedhofverordnung"
+      ]
+    }
+  ]
+}

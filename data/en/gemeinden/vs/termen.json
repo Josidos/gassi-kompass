@@ -1,0 +1,46 @@
+{
+  "id": "termen",
+  "kanton": "vs",
+  "bfs": 6010,
+  "uebersetzt_aus": "de",
+  "original": "cb78b5ae3c05",
+  "name": "Termen",
+  "ort": "Termen",
+  "in_ort": "in Termen",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150 per dog, by 30 January",
+      "text": "The dog tax in Termen is CHF 150 per dog. You pay it in cash at the Kanzlei Termen (municipal clerk's office), without a personal reminder and by 30 January at the latest. If you have completed a training course with your dog, you get a reduction of CHF 30. You show the course certificate at the Kanzlei. For a dog bought during the year or reaching the age of 6 months, you pay the yearly dog tax within 15 days. The tax applies for a whole year and is not split according to how long the dog is kept.",
+      "quellen": [
+        "vs_termen_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnergemeinde",
+      "text": "First-time owners register at the Einwohnergemeinde (resident municipality) to record their personal details in the Amicus dog database. You then receive your personal user details. With these, the vet can register your dog. Every change of owner, export and death of the dog must be reported to Amicus within ten days. Since January 2020, first-time owners must complete a dog owner course within one year and submit the confirmation to the municipal administration.",
+      "quellen": [
+        "vs_termen_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in building zones, on school paths and hiking trails",
+      "text": "Within building zones and on school paths and hiking trails, a leash (lead) requirement applies. Your dog must not run around freely without supervision. According to the Polizeireglement (police regulations), anyone who does not keep their dog on a leash, except in the areas defined by the municipality, is also punished (Art. 17 para. 3).",
+      "quellen": [
+        "vs_termen_hundehaltung",
+        "vs_termen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fine up to CHF 5'000",
+      "text": "According to the Polizeireglement, the penalty is a fine of up to CHF 5'000. Anyone who does not redeem the dog tag (Hundemarke) can be hit with a back tax and a fine of up to three times the amount of the tax. Status of the Polizeireglement: adopted by the Urversammlung (primary assembly) on 16 May 2017.",
+      "quellen": [
+        "vs_termen_hundehaltung",
+        "vs_termen_polizeireglement"
+      ]
+    }
+  ]
+}

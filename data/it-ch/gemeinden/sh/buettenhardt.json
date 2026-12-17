@@ -1,0 +1,36 @@
+{
+  "id": "buettenhardt",
+  "kanton": "sh",
+  "bfs": 2914,
+  "uebersetzt_aus": "de",
+  "original": "86794238442d",
+  "name": "Büttenhardt",
+  "ort": "Büttenhardt",
+  "in_ort": "a Büttenhardt",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120, cane ulteriore CHF 140",
+      "text": "L'imposta sui cani viene fatturata ogni anno in gennaio o in febbraio. Ammonta a CHF 120 per cane. Per ogni cane ulteriore paghi CHF 140.",
+      "quellen": [
+        "sh_buettenhardt_dienstleistungen"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso gli Einwohnerdienste",
+      "text": "Chi detiene un cane per la prima volta si annuncia in anticipo presso gli Einwohnerdienste (servizi agli abitanti) del luogo di domicilio. Questi registrano i dati personali nella banca dati centrale dei cani Amicus. I dati di accesso li ricevi poi per posta o per e-mail. Le modifiche di nome e di indirizzo le comunichi direttamente agli Einwohnerdienste. Alla notifica presenti la prova di un'assicurazione di responsabilità civile con una somma di copertura di almeno 1 milione di franchi.",
+      "quellen": [
+        "sh_buettenhardt_dienstleistungen"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero",
+      "text": "Nel cimitero non è consentito portare cani. Lo stabilisce la Friedhofverordnung (ordinanza sui cimiteri) dei Comuni di Lohn, Stetten e Büttenhardt del 25 giugno 2007, modificata nel 2016.",
+      "quellen": [
+        "sh_buettenhardt_friedhofverordnung"
+      ]
+    }
+  ]
+}

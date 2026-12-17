@@ -1,0 +1,44 @@
+{
+  "id": "bitsch",
+  "kanton": "vs",
+  "bfs": 6173,
+  "name": "Bitsch",
+  "ort": "Bitsch",
+  "in_ort": "in Bitsch",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 145 pro Hund, jährlich",
+      "text": "Die Hundesteuer kostet in Bitsch CHF 145 pro Hund. Du zahlst sie jährlich.",
+      "quellen": [
+        "vs_bitsch_gebuehren"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindekanzlei",
+      "text": "Neue Hundehalter melden sich vorgängig bei der Gemeindekanzlei. Die Gemeinde erfasst sie als neue Halter in der AMICUS-Datenbank. Du erhältst eine Personen-ID-Nummer. Bei der Gemeinde zeigst du Hundebüchlein, Kopie des Versicherungsnachweises und Kursbestätigung vor. Die Kursbestätigung betrifft Ersthundehalter, die nach dem 1. Januar 2020 einen Hund erworben haben.",
+      "quellen": [
+        "vs_bitsch_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "innerhalb der Ortschaften und bewohnten Gebiete",
+      "text": "Alle Hunde müssen innerhalb der Ortschaften und der bewohnten Gebiete an der Leine und kontrolliert geführt werden. Ausserorts wie auch innerorts muss dein Hund unter deiner Kontrolle stehen. Laut Polizeireglement wird bestraft, wer seinen Hund ausser in den von der Gemeinde definierten Gebieten nicht an der Leine hält (Art. 17 Abs. 3).",
+      "quellen": [
+        "vs_bitsch_hundehaltung",
+        "vs_bitsch_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Busse bis CHF 5'000",
+      "text": "Wer seinen Hund ausser in den von der Gemeinde definierten Gebieten nicht an der Leine hält, wird nach dem Polizeireglement bestraft. Die Strafe ist eine Busse bis CHF 5'000. Stand des Reglements: von der Urversammlung am 23. Mai 2019 angenommen, vom Staatsrat am 20. Mai 2020 genehmigt.",
+      "quellen": [
+        "vs_bitsch_polizeireglement"
+      ]
+    }
+  ]
+}

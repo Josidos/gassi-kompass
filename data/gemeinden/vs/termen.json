@@ -1,0 +1,45 @@
+{
+  "id": "termen",
+  "kanton": "vs",
+  "bfs": 6010,
+  "name": "Termen",
+  "ort": "Termen",
+  "in_ort": "in Termen",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 150 pro Hund, bis 30. Januar",
+      "text": "Die Hundesteuer kostet in Termen CHF 150 pro Hund. Du zahlst sie bei der Kanzlei Termen in bar, ohne persönliche Aufforderung und spätestens am 30. Januar. Hast du mit deinem Hund einen Erziehungskurs absolviert, erhältst du eine Ermässigung von CHF 30. Die Kursbescheinigung zeigst du bei der Kanzlei vor. Für einen Hund, der im Lauf des Jahres gekauft wird oder das Alter von 6 Monaten erreicht, zahlst du die jährliche Hundetaxe innert 15 Tagen. Die Steuer gilt für ein ganzes Jahr und wird nicht nach der Haltedauer aufgeteilt.",
+      "quellen": [
+        "vs_termen_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Einwohnergemeinde",
+      "text": "Ersthundehaltende melden sich bei der Einwohnergemeinde, um ihre Personalien in der Hundedatenbank Amicus zu registrieren. Danach erhältst du die persönlichen Benutzerdaten. Mit diesen kann der Tierarzt deinen Hund registrieren. Jeder Halterwechsel, Export und Tod des Hundes ist innert zehn Tagen bei Amicus zu melden. Ersthundehalter sind seit Januar 2020 verpflichtet, innerhalb eines Jahres einen Hundehalterkurs zu absolvieren und der Gemeindeverwaltung die Bestätigung vorzulegen.",
+      "quellen": [
+        "vs_termen_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "in Bauzonen, auf Schul- und Wanderwegen",
+      "text": "Innerhalb der Bauzonen und auf den Schul- und Wanderwegen gilt ein Leinenzwang. Dein Hund darf nicht ohne Aufsicht frei herumlaufen. Laut Polizeireglement wird ausserdem bestraft, wer seinen Hund ausser in den von der Gemeinde definierten Gebieten nicht an der Leine hält (Art. 17 Abs. 3).",
+      "quellen": [
+        "vs_termen_hundehaltung",
+        "vs_termen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Busse bis CHF 5'000",
+      "text": "Nach dem Polizeireglement ist die Strafe eine Busse bis CHF 5'000. Wer die Hundemarke nicht einlöst, kann mit einer Nachsteuer und einer Busse bis zum dreifachen Betrag der Steuer belegt werden. Stand des Polizeireglements: von der Urversammlung am 16. Mai 2017 angenommen.",
+      "quellen": [
+        "vs_termen_hundehaltung",
+        "vs_termen_polizeireglement"
+      ]
+    }
+  ]
+}

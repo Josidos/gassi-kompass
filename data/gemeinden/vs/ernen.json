@@ -1,0 +1,53 @@
+{
+  "id": "ernen",
+  "kanton": "vs",
+  "bfs": 6056,
+  "name": "Ernen",
+  "ort": "Ernen",
+  "in_ort": "in Ernen",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 150 pro Hund, bis 31. März",
+      "text": "Die Hundesteuer beträgt CHF 150 pro Hund. Du zahlst sie bis am 31. März des laufenden Jahres auf der Gemeindekanzlei. Hunde, die sich länger als 3 Monate im Kanton Wallis aufhalten, sind steuerpflichtig.",
+      "quellen": [
+        "vs_ernen_hundesteuern"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Wohngemeinde",
+      "text": "Beim Erwerb des ersten Hundes kontaktierst du deine Wohngemeinde für die Registrierung des Profils in der Datenbank AMICUS. Zudem gibst du die Bestätigung der Haftpflichtversicherung für Heimtiere ab. Danach zeigst du den Hund einem Tierarzt, der ihn in AMICUS registriert. Bei der Gemeinde weist du Hundebüchlein, Kopie des Versicherungsnachweises und Kursbestätigung vor. Die Kursbestätigung betrifft Ersthundehalter, die nach dem 1. Januar 2020 einen Hund erworben haben.",
+      "quellen": [
+        "vs_ernen_hundehaltung",
+        "vs_ernen_anmeldung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "innerhalb der Ortschaften und bewohnten Gebiete",
+      "text": "Alle Hunde müssen innerhalb der Ortschaften und der bewohnten Gebiete an der Leine und kontrolliert geführt werden. Ausserorts wie auch innerorts muss dein Hund unter deiner Kontrolle stehen. Laut Polizeireglement wird bestraft, wer Hunde innerorts oder in bewohntem Gebiet nicht an der Leine führt und ausserorts nicht unter Kontrolle hat. Bestraft wird auch, wer Hunde an vom Gemeinderat bestimmten Orten aufhalten lässt und nicht an der Leine führt. Streunende Hunde bringt die Polizei auf Kosten des Hundehalters ins Tierheim.",
+      "quellen": [
+        "vs_ernen_leinenpflicht",
+        "vs_ernen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "nach den Vorschriften entsorgen",
+      "text": "Das Polizeireglement bestraft, wer Hundekot nicht gemäss den Vorschriften des Ausführungsgesetzes zum eidgenössischen Tierschutzgesetz vom 19. Dezember 2014 entsorgt (Art. 4).",
+      "quellen": [
+        "vs_ernen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 10 bis CHF 5'000",
+      "text": "Verstösse gegen das Polizeireglement werden mit Bussen zwischen CHF 10 und CHF 5'000 bestraft. In besonders leichten Fällen kann ein Verweis erteilt werden. Stand des Reglements: vom Gemeinderat am 13. September 2021 genehmigt.",
+      "quellen": [
+        "vs_ernen_polizeireglement"
+      ]
+    }
+  ]
+}
