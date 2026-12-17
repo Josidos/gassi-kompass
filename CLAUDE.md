@@ -36,6 +36,7 @@ Diese Datei ist der Kern: was in jedem Lauf gilt. Die Dateien unter `handbuch/` 
 | `handbuch/generator.md` | Wie Ortssuche, Themenseiten, Sprachfassungen, Darstellung, die Seiten des Bundes, die Karte der Hundezonen, das Quellenverzeichnis und die Bedienung auf dem Telefon gebaut sind | `build.py`, `assets/` oder `tests/` änderst (Sonderlauf) oder die Stadt Zürich nachprüfst |
 | `handbuch/kette-parallel.md` | Kette und Parallel-Läufe | als Glied einer Kette oder als Parallel-Lauf arbeitest oder etwas unter `data/protokoll/` einsammelst |
 | `handbuch/kontakt.md` | Postfach, Antworten der Ämter, Partner-Einträge von Hundeschulen | in einer Sitzung Mails entwirfst, das Postfach liest oder einen Hinweis aus einer Mail einarbeitest |
+| `handbuch/anfrage-gemeinden.md` | Freigegebener Mustertext für Anfragen an Gemeinden ohne auffindbare Angaben | in einer Sitzung Gemeinden anschreibst |
 | `handbuch/sitzung.md` | Quellen im Browser von Joss lesen, Skills, der Wissensgraph im Einzelnen | in einer Sitzung mit Joss arbeitest |
 | `handbuch/freigaben.md` | Alle Freigaben von Joss mit Datum und Wortlaut, erledigte Schritte | etwas tust, das eine Freigabe braucht, oder eine neue einträgst |
 
