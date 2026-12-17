@@ -257,7 +257,7 @@ Diese Schritte verlangen sein Konto, sein Geld oder seine Entscheidung. Nie selb
 - Entscheiden, welche Angaben zu seiner Person in Impressum und Datenschutzerklärung stehen dürfen. Fällig zusammen mit dem AdSense-Konto.
 - Domain verlängern. Registriert Mitte November 2026, ab Oktober 2027 daran erinnern.
 - Verbreitung freigeben: Empfänger und Wortlaut der Anschreiben. Absender ist kontakt@gassi-kompass.ch. Fällig, sobald alle deutschsprachigen Kantone erfasst sind.
-- Mails versenden. Seit dem 27. November 2026, 12:33 Uhr verschickt Joss jede Mail selbst. Claude liefert Empfänger, Betreff und Text und sendet nichts. Siehe «Postfach und Antworten der Ämter» in `handbuch/kontakt.md`.
+- Mails freigeben. Seit dem 17. Dezember 2026 verschickt Claude die Mails in einer Sitzung selbst, über das Webmail im Browser von Joss, aber jede Runde und jede Korrektur erst nach seinem Ja zu Empfängern und Wortlaut. Vom 27. November bis 17. Dezember 2026 verschickte Joss selbst. Der automatische Lauf sendet nie. Siehe «Postfach und Antworten der Ämter» in `handbuch/kontakt.md`.
 - Das Postfach kontakt@gassi-kompass.ch lesen. Die Post wird seit dem 17. November 2026 an die private Adresse von Joss weitergeleitet, eine Kopie bleibt im Postfach. Meldet jemand dort einen Fehler, gibt Joss ihn an Claude weiter. Seit dem 26. November 2026 liest Claude das Postfach in einer Sitzung auch selbst, wenn der Browser von Joss verbunden ist, siehe «Postfach und Antworten der Ämter» in `handbuch/kontakt.md`.
 
 Was schon erledigt ist (Anschreiben, Search Console, HTTPS), steht in `handbuch/freigaben.md` unter «Schon erledigt».
@@ -308,7 +308,7 @@ Was der Lauf für die Verbreitung tut:
 - Die Seite so bauen, dass andere sie verlinken wollen: vollständige Kantone, Themenseiten mit Vergleich, saubere Quellen.
 - Im Bericht melden, wenn ein Meilenstein erreicht ist: 10 Kantone, alle deutschsprachigen Kantone, alle 26 Kantone.
 
-Anschreiben verschickt seit dem 27. November 2026 nur noch Joss selbst. Claude stellt Empfänger, Betreff und Text zusammen, der Empfänger steht zuoberst. Sinnvolle Empfänger in dieser Reihenfolge: kantonale Veterinärdienste mit der Bitte, die Zusammenfassung ihres Kantons zu prüfen. Hundeschulen, Hundevereine und Tierheime im Kanton. Lokalmedien, mit dem Vergleich der Hundesteuern als Aufhänger. Keine Massenmails.
+Anschreiben stellt Claude zusammen (Empfänger, Betreff und Text, der Empfänger zuoberst) und verschickt sie seit dem 17. Dezember 2026 in einer Sitzung selbst, sobald Joss sie freigegeben hat. Vom 27. November bis 17. Dezember 2026 verschickte Joss selbst. Sinnvolle Empfänger in dieser Reihenfolge: kantonale Veterinärdienste mit der Bitte, die Zusammenfassung ihres Kantons zu prüfen. Hundeschulen, Hundevereine und Tierheime im Kanton. Lokalmedien, mit dem Vergleich der Hundesteuern als Aufhänger. Keine Massenmails.
 
 Erfahrung aus der ersten Runde vom 18. November 2026: Vor dem Anschreiben klären, welche Stelle im Kanton zuständig ist. Im Thurgau haben die Politischen Gemeinden den Vollzug, das Veterinäramt erteilt nur die Bewilligungen für potenziell gefährliche Hunde und verwies an den Verband Thurgauer Gemeinden. Und vorher das Ergebnis der Link-Prüfung ansehen: Das erste Amt, das antwortete, meldete einen toten Link.
 

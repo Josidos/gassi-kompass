@@ -159,7 +159,7 @@ Die vorgemerkten Themen und die Themenlandkarte stehen in `backlog/spaeter.md`.
 
 ## 10. Ausbau vor der Verbreitung
 
-Stand 17.12.2026 (Search Console, Durchsicht «SEO»): Fast keine andere Website verlinkt die Seite. Für die Suche ist die Verbreitung damit der grösste Hebel. Wege und Stand: `backlog/spaeter.md`, «Links von anderen Websites».
+Stand 17.12.2026 (Search Console, Durchsicht «SEO»): Fast keine andere Website verlinkt die Seite. Für die Suche ist die Verbreitung damit der grösste Hebel. Wege und Stand: `backlog/spaeter.md`, «Links von anderen Websites». Die zweite Runde an Hundeschulen läuft: Tag 1 am 17.12.2026 verschickt, Tag 2 am 18.12.2026, in einer Sitzung (`CHANGELOG.md`). Der Lauf schreibt niemanden an.
 
 Entscheid von Joss vom 27.11.2026, 01:50 Uhr: zuerst die Seite so vollständig und gut wie möglich machen, dann die Tierheime und die zweite Runde an Hundeschulen anschreiben. Damit das ein Ende hat, gilt dieses Programm. Stehen die Punkte 1 bis 4, meldet der Bericht zuoberst «bereit für die Verbreitung». Empfänger und Texte liegen bereit (Seiten «Hundeschulen Runde 2» und «Tierheime Runde 1» von Joss). Die Adressen der Hundeschulen stammen aus der Liste vom 20.11.2026 und werden vor dem Versand noch einmal geprüft. Spätestens Ende Februar 2027 gehen die Mails raus, auch wenn nicht alles steht: Am 1. April beginnt in vielen Kantonen die Leinenpflicht im Wald, dann wird am meisten gesucht.
 
