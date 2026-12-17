@@ -110,7 +110,7 @@ Erledigt am 16.12.2026 in der Sitzung. Das Thema hat nur Angaben des Bundes: Blo
 
 ### 9.6 Thema 4: Hund, Wild und Weidetiere
 
-**In der Sitzung seit 17.12.2026, 16:55 Uhr** (Staffel «Themenfelder», Entscheid von Joss): Eine Sitzung belegt `wild` (9.6) und `aufgabe` (9.7) für alle offenen Kantone mit Unteragenten, aus Texten des Abholdienstes und des Wächters. Seit 17:00 Uhr führt eine Sitzung in Claude Code die Staffel weiter (Entscheid von Joss, 16:51 Uhr): Stand, Schritte und Aufträge stehen in `backlog/vorgabe-themenfelder.md`. Der automatische Lauf fasst 9.6, 9.7 und die Einträge der Abholliste mit `fuer: Kanton …` nicht an, bis die Sitzung diese Zeile entfernt. Für die «Reihenfolge» gilt solange Punkt 5.
+**Stand 17.12.2026, Staffel «Themenfelder» abgeschlossen:** `wild` ist für 23 von 26 Kantonen belegt, zurückgestellt sind Bern, Schwyz und Zürich (siehe unten). Die Einträge der Abholliste für Bern und Schwyz bleiben, die der übrigen Kantone sind gestrichen.
 
 Feld `wild`, Gerüst vom 16.12.2026 (Abschnitt 5). Der Lauf belegt die Kantone, bis zu 4 pro Lauf, in der Reihenfolge der Liste unten (Berg- und Jagdkantone zuerst). Je Kanton zu belegen, jede Angabe aus einer amtlichen Quelle des Kantons, die im Lauf abgerufen wurde:
 
@@ -123,30 +123,14 @@ Form: `text` nennt in ein bis drei Sätzen das Wichtigste, die strengste Pflicht
 
 Einstiege: Jagdgesetz und Jagdverordnung in der Gesetzessammlung, Seite des Amts für Jagd und Fischerei unter «Wildruhezonen», «Wildschutzgebiete», «Hunde», «Herdenschutz». Texte vom Änderungswächter gibt es schon für (`python3 tools/wandel.py --text <Schlüssel> --suche Hund`): Aargau `ag_jagdv`, Bern `be_wtschv`, Basel-Landschaft `bl_wjg` und `bl_wjv`, Glarus `gl_jagdv` und `gl_wrzv`, Luzern `lu_kjsv`, Nidwalden `nw_jsv` und `nw_wrg`, St. Gallen `sg_jagdg`, `sg_jagdv` und `sg_jagdvorschriften`. Für ein Themenfeld mit mehreren Kantonen darf der Lauf den `quellenleser` einsetzen. Findet sich nach zwei Suchversuchen keine amtliche Quelle: Feld weglassen und den Kanton hier als «zurückgestellt» mit Datum und Grund vermerken. Bei zweisprachigen Kantonen kommt das Feld in beide Originalfassungen, jede aus den Quellen ihrer Sprache. Ist ein Kanton belegt, hakt der Lauf ihn ab.
 
-- [ ] Graubünden (de, it): Versuch 17.12.2026 ohne Ergebnis: WebFetch meldet für gr-lex.gr.ch «robots.txt nicht lesbar» (Jagdgesetz BR 740.000, Verordnung über die Wildschutzgebiete BR 740.200), der Wächter hat keinen Text. Nächster Ansatz: Abholliste oder Sitzung im Browser.
-- [ ] Wallis (de, fr): Versuch 17.12.2026: Das Ausführungsreglement (SGS 922.100, Stand 1.7.2024) regelt nur Jagdhunde und Schweisshunde (Art. 33, 34, 36), nichts zu wildernden Hunden, Leine oder Ruhezonen. Das Jagdgesetz selbst und der Jahresbeschluss (922.110) sind noch nicht gelesen.
-- [ ] Bern (de, fr): 17.12.2026 nicht begonnen. Wildtierschutzverordnung beim Wächter (Abruf 30.11.2026) zu alt; Art. 3 Kat. E (Leinenpflicht in Wildschutzgebieten) und Art. 7 (Laufenlassen) stehen darin. Erst nach neuem Abruf belegen.
-- [ ] Tessin: Versuch 17.12.2026: Das Regolamento sulla caccia (Art. 36 Leine in Jagdverbotszonen, Art. 37 streunende Hunde) lag nur in der Fassung 2021/2022 vor, die aktuelle Fassung (Tavola sinottica 2026) nicht. Nicht belegt, bleibt offen.
-- [ ] Uri
-- [ ] Schwyz
-- [ ] Obwalden
-- [ ] Freiburg (de, fr)
-- [ ] Waadt
-- [ ] Appenzell Ausserrhoden
-- [ ] Appenzell Innerrhoden
-- [ ] Zürich
-- [ ] Solothurn
-- [ ] Thurgau
-- [ ] Jura
-- [ ] Neuenburg
-- [ ] Zug
-- [ ] Schaffhausen
-- [ ] Genf
-- [ ] Basel-Stadt
+- [ ] Bern (de, fr): zurückgestellt am 17.12.2026. Der Abholdienst meldet für alle 15 Einträge FEHLER «robots.txt nicht lesbar» (belex.sites.be.ch, weu.be.ch), die Texte des Wächters sind von 30.11.2026 und zu alt. Nächster Ansatz: neuer Abruf des Abholdienstes, dann `wild` und `aufgabe` belegen (Art. 3 Kat. E und Art. 7 der Wildtierschutzverordnung stehen im alten Text).
+- [ ] Schwyz: zurückgestellt am 17.12.2026. sz.ch sperrt den Abruf (7 Einträge), es gibt keinen Text. Nächster Ansatz: Browser von Joss oder die Klickliste (`backlog/zulieferung.md`).
+- [ ] Zürich: nur `wild` zurückgestellt am 17.12.2026. Es liegt kein Erlasstext zu Jagdgesetz und Wildruhezonen vor (der Abholdienst holte nur eine Webseite und ein PDF von 154 Bytes). `aufgabe` ist belegt, stützt sich aber teils nur auf die Karte «Hundesteuer».
+- Belegt am 17.12.2026: AG, AI, AR, BL, BS, FR, GE, GL, GR, JU, LU, NE, NW, OW, SG, SH, SO, TG, TI, UR, VD, VS, ZG. Im Protokoll (`CHANGELOG.md`) stehen die Lücken je Kanton, zum Beispiel Quellen ohne Zitat.
 
 ### 9.7 Thema 5: Hunde mit besonderer Aufgabe
 
-Feld `aufgabe`, Gerüst vom 16.12.2026 (Abschnitt 5). Das Thema ruht noch: Es beginnt, wenn in 9.6 kein Kanton mehr offen ist. Erster Schritt im ersten Lauf: In den drei Fassungen von `schweiz.json` bekommt die Karte «Schutzdienst, Jagd und Zug» («Travail de défense, chasse et trait», «Servizi di difesa, caccia e traino») den Schlüssel `"id": "aufgabe"`, die englische Fassung wird nachgeführt. Die Karte steht seit dem 16.12.2026 ohne `id` auf `/schweiz/`, erst die `id` weckt die Themenseite. Danach belegt der Lauf die Kantone, bis zu 4 pro Lauf, in der Reihenfolge von 9.6. Die Liste der Kantone legt der erste Lauf hier an. Je Kanton zu belegen, jede Angabe aus einer amtlichen Quelle des Kantons:
+Feld `aufgabe`, Gerüst vom 16.12.2026 (Abschnitt 5). **Stand 17.12.2026: belegt für 23 von 26 Kantonen** (Staffel «Themenfelder»), die Karte des Bundes trägt die `id` und die Themenseite `/thema/aufgabe/` steht. Offen: Bern und Schwyz (zurückgestellt, Gründe in 9.6) und Obwalden (die Quellen des Kantons regeln dazu nichts, kein `aufgabe`). Je Kanton zu belegen, jede Angabe aus einer amtlichen Quelle des Kantons:
 
 - Ausnahmen für Assistenz- und Blindenführhunde, Dienst- und Rettungshunde, Jagdhunde, Herdenschutz-, Hüte- und Treibhunde: von Leinenpflicht, Zutrittsverboten, Maulkorb, Hundesteuer des Kantons, Kurs- oder Bewilligungspflicht. Immer mit der Bedingung, die der Erlass nennt (im Einsatz, in Ausbildung, mit Ausweis).
 - Jagdhunde: was das Jagdrecht des Kantons zu Ausbildung, Prüfung und Einsatz verlangt (zum Beispiel Nachsuche, Hunde auf der Jagd).
@@ -181,4 +165,4 @@ Wortlaut in `handbuch/freigaben.md`, Eintrag vom 11.12.2026, 00:13 bis 00:21 Uhr
 
 1. [ ] Vorrat zu Seiten: Abholliste und `backlog/adressen.json` abarbeiten («Reihenfolge», Punkt 5, und Kette). Fertig, wenn `python3 tools/nachschub.py --liste` keine Gemeinde mit Stand «offen» mehr nennt und kein Dokument mehr «BEREIT» ist. Stand 11.12.2026, 05:30 Uhr: Der Vorrat hat keine Gemeinde mit Stand «offen» mehr, 226 Gemeinden haben eine Seite. Offen sind nur Dokumente, die der Abholdienst nicht erreicht, und die Nachträge vom 11.12.2026 in der Abholliste (Abschnitt «Kette»).
 2. [x] (erledigt 16.12.2026: alle 26 Kantone, 234 Gemeinden und der Bund, 258 Dateien in einer Staffel der Sitzung mit Gegenlesern, `CHANGELOG.md` vom 16.12.2026) Englisch als vierte Sprache unter `/en/`, alle Seiten als gekennzeichnete Übersetzung. Zuerst ein Sonderlauf am Generator (Abschnitt 5), dann die Übersetzungen mit dem Unteragenten `uebersetzer`. Der Sonderlauf vom 11.12.2026 hat das Gerüst gebaut, drei Dateien sind übersetzt (Bund, Kanton Zürich, Stadt Zürich). Offen: 258 englische Dateien (`python3 build.py --fehlend | grep ' en '`). Seit dem 16.12.2026, 02:00 Uhr übersetzt statt einer Kette eine Staffel von Unteragenten in der Sitzung (Sonnet), mit einem zweiten Unteragenten als Gegenleser je Stapel und Stichproben der Sitzung. Der Lauf legt weiterhin keine englischen Dateien an, bis dieser Punkt abgehakt ist.
-3. [ ] Funktionen der Ausbauliste, jede als eigener Umbau mit Vorgabe. Stand 16.12.2026: erledigt sind «Standort verwenden» und gemerkte Orte, die Hundezonen der Stadt Zürich als Liste mit Filter, der Kantonsvergleich (`/vergleich/`), die kurze Zusammenfassung zuoberst auf Gemeindeseiten (seit 28.11.2026) und das Gerüst der Themenfelder 3 bis 5 mit der Themenseite «Reisen und Einreise». Erledigt am 16.12.2026 ist auch «Rasse nachschlagen» auf `/thema/rassen/`. Offen: die Kantone der Themenfelder 4 und 5 (Abschnitt 9.6 und 9.7, automatischer Lauf) und die Anleitungen für besondere Lagen (`backlog/spaeter.md`, Rückmeldung aus Sicht eines Hundehalters, Punkt 7): Sie brauchen je Kanton amtliche Quellen für Meldestellen und Notrufnummern und kommen als Themenfeld nach 9.7, die Vorgabe schreibt Claude in einer Sitzung. Was dort ein eigenes Wort von Joss braucht («SEO», «Offline», Karten weiterer Städte, Hundeakte, Inhalte ohne amtliche Quelle, App) oder am Impressum hängt, bleibt, bis er es sagt.
+3. [ ] Funktionen der Ausbauliste, jede als eigener Umbau mit Vorgabe. Stand 16.12.2026: erledigt sind «Standort verwenden» und gemerkte Orte, die Hundezonen der Stadt Zürich als Liste mit Filter, der Kantonsvergleich (`/vergleich/`), die kurze Zusammenfassung zuoberst auf Gemeindeseiten (seit 28.11.2026) und das Gerüst der Themenfelder 3 bis 5 mit der Themenseite «Reisen und Einreise». Erledigt am 16.12.2026 ist auch «Rasse nachschlagen» auf `/thema/rassen/`. Offen: Bern, Schwyz und Zürich bei den Themenfeldern 4 und 5 (Abschnitt 9.6, 9.7) und die Anleitungen für besondere Lagen (`backlog/spaeter.md`, Rückmeldung aus Sicht eines Hundehalters, Punkt 7): Sie brauchen je Kanton amtliche Quellen für Meldestellen und Notrufnummern und kommen als Themenfeld nach 9.7, die Vorgabe schreibt Claude in einer Sitzung. Was dort ein eigenes Wort von Joss braucht («SEO», «Offline», Karten weiterer Städte, Hundeakte, Inhalte ohne amtliche Quelle, App) oder am Impressum hängt, bleibt, bis er es sagt.
