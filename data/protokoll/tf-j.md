@@ -19,6 +19,14 @@ Alle Texte vom Abholdienst, Abruf 17. Dezember 2026, ohne Hinweis «ACHTUNG».
 - Weggelassen: Strafe «arrêts» aus dem Arrêté du Doubs (nur «amendes» genannt); Art. 62 Abs. 2 (Einschränkungen während der Fortpflanzungszeit), weil nicht auf Hunde bezogen und ohne konkrete Regel; die Busse von Art. 71 (bis CHF 20 000), weil der Bezug auf Hundehaltende nur mittelbar über Art. 46 läuft.
 - `aufgabe` belegt: Loi sur la chasse Art. 13, 27 Bst. e, 46 und 65. Keine kantonale Befreiung für Assistenz-, Dienst- oder Herdenschutzhunde lesbar: `ju_rsju_taxe` ist nur die Inhaltsseite der Sammlung ohne Text der Erlasse zur Hundetaxe; `ju_opa` enthält keine Ausnahme.
 
+### Nach der Abnahme (17. Dezember 2026)
+
+- JU `wild`: Liste der Gemeinden aus Art. 2 des Arrêté du Doubs gestrichen (Stand 1980, seither Fusionen), nur die Karte 1:25 000 als Teil des Arrêté genannt.
+- JU `wild`, Punkt zur Mitteilung vom 30. April 2026: wörtlich aus dem Feld `wald` übernommen. Die Quelle `ju_milieux_2026` hat keinen abgeholten Text und ist in diesem Lauf ungelesen.
+- JU `aufgabe`: Art. 27 LChasse als «kann» wiedergegeben («l'autorité cantonale peut délivrer des autorisations spéciales»), ohne Amtsnamen.
+- NE `aufgabe`: RELChiens Art. 2 Abs. 2 im Wortlaut «peuvent être considérés comme chiens d'alerte».
+- Nicht auf Aktualität geprüft: Fassung der Loi sur la chasse JU (letzte Änderung laut Fussnoten mit Wirkung ab 1. Januar 2015) und des Règlement de chasse NE (Stand 1. Januar 2023).
+
 ## Backlog
 
 - Neuenburg (NE): wild belegt, aufgabe belegt
