@@ -1,0 +1,53 @@
+{
+  "id": "aarberg",
+  "kanton": "be",
+  "bfs": 301,
+  "uebersetzt_aus": "de",
+  "original": "b3efa5fa113d",
+  "name": "Aarberg",
+  "ort": "Aarberg",
+  "in_ort": "à Aarberg",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien",
+      "text": "L'impôt sur les chiens est de CHF 100 par chien. Sont assujettis au paiement tous les chiens de plus de 6 mois au jour déterminant du 1er août de l'année concernée. Vous payez l'impôt en août pour l'année en cours. Un fractionnement en montants partiels n'est pas possible. La facture est envoyée en août aux détenteurs de chiens annoncés.",
+      "quellen": [
+        "be_aarberg_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "annoncer sans délai, formulaire en ligne",
+      "text": "Annoncez votre nouveau chien sans délai. Vous l'annoncez aussi à la commune si votre chien est mort ou n'est plus en votre possession. Le site Internet de la ville d'Aarberg propose pour cela le formulaire «An- und Abmeldung Hund» (annonce et désinscription du chien).",
+      "quellen": [
+        "be_aarberg_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "sous contrôle en tout temps, laisse obligatoire selon décision de portée générale",
+      "text": "Selon le Polizeireglement (règlement de police, du 1er juillet 2015), vous ne laissez pas votre chien courir librement sans surveillance sur le domaine public et vous le maintenez en tout temps sous un contrôle efficace. La loi cantonale sur les chiens désigne les lieux et les places où la laisse est obligatoire. En outre, l'autorité de police communale peut, par une décision de portée générale, désigner des lieux, des places et des rues où les chiens doivent être tenus en laisse.",
+      "quellen": [
+        "be_aarberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser dans tous les cas",
+      "text": "Selon le Polizeireglement (du 1er juillet 2015), vous ramassez dans tous les cas les crottes de votre chien, que ce soit dans les toilettes pour chiens ou sur un sol public ou privé. Vous veillez en outre à ce que votre chien ne souille ni n'endommage les parties de bâtiments, les trottoirs, les parcs et installations sportives, les places de jeux, les jardins d'autrui, les cultures agricoles et les forêts.",
+      "quellen": [
+        "be_aarberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5'000",
+      "text": "Selon le Polizeireglement (du 1er juillet 2015), quiconque enfreint le règlement ou les décisions rendues sur sa base est puni d'une amende pouvant aller jusqu'à CHF 5'000, pour autant que des dispositions pénales fédérales ou cantonales ne soient pas applicables. Dans les cas bénins, il peut être renoncé à une amende. Selon la commune, la personne assujettie qui soustrait l'impôt sur les chiens est également punie d'une amende pouvant aller jusqu'à CHF 5'000.",
+      "quellen": [
+        "be_aarberg_polizeireglement",
+        "be_aarberg_hundetaxe"
+      ]
+    }
+  ]
+}

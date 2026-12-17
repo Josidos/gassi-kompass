@@ -1,0 +1,53 @@
+{
+  "id": "saint-aubin-fr",
+  "kanton": "fr",
+  "bfs": 2041,
+  "uebersetzt_aus": "fr",
+  "original": "7db783afd6e2",
+  "name": "Saint-Aubin (FR)",
+  "ort": "Saint-Aubin",
+  "in_ort": "in Saint-Aubin",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 per dog per year",
+      "text": "According to the municipality, the tax is CHF 50 per dog per year. Dogs are registered in the AMICUS database, which serves as the tax register for collecting the cantonal and municipal tax.",
+      "quellen": [
+        "fr_saintaubin_chien",
+        "fr_saintaubin_taxes"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "residents' registration office, then vet",
+      "text": "According to the municipality, you register with the online form. The St-Aubin Contrôle des habitants (residents' registration office) then sends you the owner's ID number by e-mail. You take this number to your vet, who registers the dog.",
+      "quellen": [
+        "fr_saintaubin_chien"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "built-up area, playgrounds and sports grounds, events",
+      "text": "According to the police regulations (adopted on 15 December 2008), dogs in public places must be kept on a leash (lead) within the built-up area, on playgrounds and sports grounds and at events. Outside residential zones, you keep them on a leash when passers-by approach. Stray dogs can be taken to the pound at the owner's expense.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "no fouling on private land",
+      "text": "According to the police regulations (adopted on 15 December 2008), it is prohibited to let your dog relieve itself on private land, unless the owner of the private land allows it.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 20 to 1'000",
+      "text": "According to the police regulations (adopted on 15 December 2008), breaches of the regulations are punished with a fine of CHF 20 to 1'000.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    }
+  ]
+}

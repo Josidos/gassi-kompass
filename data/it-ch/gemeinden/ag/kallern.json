@@ -1,0 +1,45 @@
+{
+  "id": "kallern",
+  "kanton": "ag",
+  "bfs": 4233,
+  "uebersetzt_aus": "de",
+  "original": "049c1ef6bace",
+  "name": "Kallern",
+  "ort": "Kallern",
+  "in_ort": "a Kallern",
+  "einleitung": "Kallern disciplina la detenzione di cani nel Polizeireglement (regolamento di polizia) comune dei comuni del Freiamt (stato al 1° gennaio 2019). Per la notifica e l'imposta sui cani sono competenti gli Einwohnerdienste (servizi agli abitanti).",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane e per anno",
+      "text": "L'imposta sui cani viene fatturata ogni anno ai detentori. La tassa annuale per cane è di CHF 120.",
+      "quellen": [
+        "ag_kallern_hundewesen"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso i servizi agli abitanti",
+      "text": "Se detieni un cane per la prima volta, ti notifichi in anticipo presso gli Einwohnerdienste del luogo di domicilio. Essi registrano i tuoi dati personali nella banca dati sui cani Amicus. In seguito ricevi i dati di accesso per posta o e-mail. I cambiamenti di nome e di indirizzo li comunichi direttamente agli Einwohnerdienste.",
+      "quellen": [
+        "ag_kallern_hundewesen"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade molto trafficate, piazze, bosco",
+      "text": "È vietato lasciare correre i cani senza sorveglianza. Sulle strade molto trafficate, sulle piazze e nel bosco i cani devono essere tenuti al guinzaglio. Restano riservate le disposizioni della legge sulla caccia (Polizeireglement, § 18). Stato del regolamento: 1° gennaio 2019.",
+      "quellen": [
+        "ag_kallern_polr"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire",
+      "text": "Fai in modo che il suolo pubblico e il suolo privato di terzi non siano sporcati dal tuo cane. Sei tenuto a raccogliere gli escrementi del tuo cane e a smaltirli in modo appropriato (Polizeireglement, § 18).",
+      "quellen": [
+        "ag_kallern_polr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "churwalden",
+  "kanton": "gr",
+  "bfs": 3911,
+  "uebersetzt_aus": "de",
+  "original": "656168a62a69",
+  "name": "Churwalden",
+  "ort": "Churwalden",
+  "in_ort": "à Churwalden",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80, chaque chien supplémentaire CHF 160",
+      "text": "Pour chaque chien de plus de trois mois détenu sur le territoire communal, un impôt doit être payé. Il s'élève à CHF 80 pour le premier chien et à CHF 160 pour chaque chien supplémentaire dans le même ménage, et il doit être payé chaque année. Sont exemptés les chiens de police, les chiens d'avalanche et de catastrophe, les chiens guides d'aveugles et les chiens pour personnes sourdes ainsi que les chiens de rouge titulaires d'une autorisation de recherche valable.",
+      "quellen": [
+        "gr_churwalden_steuern"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "zone d'habitation et zones de tranquillité pour la faune",
+      "text": "À l'intérieur de la zone d'habitation (à l'intérieur des limites de la zone à bâtir) et à l'intérieur des zones de tranquillité pour la faune et des zones de protection de la faune, les chiens doivent être tenus en laisse. Sont exceptés les chiens de ferme, les chiens de berger et les chiens de protection des troupeaux sur leurs exploitations ou sur les pâturages exploités (Polizeigesetz (loi de police), art. 14). La loi est en vigueur depuis le 1er juillet 2026.",
+      "quellen": [
+        "gr_churwalden_polg"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser immédiatement, Robidogs",
+      "text": "Vous veillez à ce que votre chien ne souille pas les trottoirs, les routes, les terrains et installations publics et privés ni les terres agricoles. Vous ramassez sans délai les crottes de chien et les éliminez de manière appropriée. La commune met à disposition des récipients à cet effet, comme les Robidogs (Polizeigesetz, art. 14).",
+      "quellen": [
+        "gr_churwalden_polg"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "laisse CHF 50 à CHF 100, crottes CHF 100",
+      "text": "Selon le catalogue des amendes d'ordre, le non-respect de l'obligation de laisse coûte CHF 50 dans la zone d'habitation et CHF 100 dans les zones de tranquillité pour la faune. Laisser des crottes de chien coûte CHF 100, tout comme le non-respect de l'obligation d'annonce et d'enregistrement des chiens. État du catalogue: valable dès le 1er juillet 2026.",
+      "quellen": [
+        "gr_churwalden_polv"
+      ]
+    }
+  ]
+}

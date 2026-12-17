@@ -1,0 +1,52 @@
+{
+  "id": "koelliken",
+  "kanton": "ag",
+  "bfs": 4276,
+  "uebersetzt_aus": "de",
+  "original": "a77f0acba623",
+  "name": "Kölliken",
+  "ort": "Kölliken",
+  "in_ort": "a Kölliken",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane, in scadenza a maggio",
+      "text": "Il comune riscuote l'imposta sui cani di CHF 120 tramite fattura. Per tutti i cani notificati a Kölliken al giorno determinante del 30 aprile, l'imposta è dovuta a maggio. Se ti trasferisci dopo il giorno determinante o se ti procuri un cane dopo questa data, paghi l'imposta solo l'anno successivo.",
+      "quellen": [
+        "ag_koelliken_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso gli Einwohnerdienste, modifiche entro 10 giorni",
+      "text": "Se hai un cane di più di tre mesi, lo registri con il passaporto per animali da compagnia presso gli Einwohnerdienste (servizi agli abitanti). Tutti i cambiamenti (di nome, di detentore, di domicilio, di indirizzo, morte del cane) li notifichi entro 10 giorni al controllo abitanti e ad AMICUS.",
+      "quellen": [
+        "ag_koelliken_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, piste ciclabili e marciapiedi, piazze, cimitero, impianti di gioco, sportivi, scolastici e parchi",
+      "text": "Secondo il Polizeireglement (regolamento di polizia) dei comuni convenzionati della Regionalpolizei Zofingen (polizia regionale di Zofingen, del 1° luglio 2014), è vietato lasciare correre i cani senza sorveglianza. Sulle strade molto trafficate, sulle piste ciclabili e sui marciapiedi nonché sulle piazze, nel cimitero e negli impianti pubblici di gioco, sportivi, scolastici e nei parchi tieni il tuo cane al guinzaglio. Nel bosco vale il diritto di caccia.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire in modo appropriato",
+      "text": "Secondo il Polizeireglement (del 1° luglio 2014), fai in modo che il tuo cane non sporchi il suolo pubblico né il suolo privato altrui, tranne che nelle aree appositamente attrezzate. Sei tenuto a raccogliere gli escrementi e a smaltirli in modo appropriato.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 100 per un cane senza guinzaglio",
+      "text": "Secondo l'elenco delle multe disciplinari del Polizeireglement (in vigore dal 1° luglio 2014), portare un cane non tenuto al guinzaglio sulle strade molto trafficate, nel cimitero e negli impianti di gioco, sportivi e scolastici costa CHF 100. Costa CHF 100 anche una violazione delle norme sulla detenzione di animali (§ 18 cpv. 1 e 2). Gli importi valgono in caso di prima trasgressione della legge.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    }
+  ]
+}

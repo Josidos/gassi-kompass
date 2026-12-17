@@ -1,0 +1,43 @@
+{
+  "id": "churwalden",
+  "kanton": "gr",
+  "bfs": 3911,
+  "name": "Churwalden",
+  "ort": "Churwalden",
+  "in_ort": "in Churwalden",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 80, jeder weitere Hund CHF 160",
+      "text": "Für jeden Hund, der über drei Monate alt ist und auf Gemeindegebiet gehalten wird, ist eine Steuer zu entrichten. Sie beträgt für den ersten Hund CHF 80, für jeden weiteren Hund im selben Haushalt CHF 160, und sie ist jährlich zu entrichten. Befreit sind Polizeihunde, Lawinen- und Katastrophenhunde, Blindenführ- und Gehörlosenhunde sowie Schweisshunde mit gültiger Nachsuchebewilligung.",
+      "quellen": [
+        "gr_churwalden_steuern"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Siedlungsgebiet und Wildruhezonen",
+      "text": "Innerhalb des Siedlungsgebietes (innerhalb der Bauzonengrenzen) und innerhalb von Wildruhe- und Wildschutzzonen müssen Hunde an der Leine geführt werden. Ausgenommen sind Hof-, Hüte- und Herdenschutzhunde auf deren Höfen oder auf bestossenen Weiden (Polizeigesetz, Art. 14). Das Gesetz gilt seit dem 1. Juli 2026.",
+      "quellen": [
+        "gr_churwalden_polg"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort aufnehmen, Robidogs",
+      "text": "Du sorgst dafür, dass dein Hund Trottoirs, Strassen, öffentliche und private Grundstücke und Anlagen sowie landwirtschaftliches Nutzland nicht verunreinigt. Hundekot nimmst du unverzüglich auf und beseitigst ihn sachgerecht. Die Gemeinde stellt entsprechende Behältnisse wie Robidogs zur Verfügung (Polizeigesetz, Art. 14).",
+      "quellen": [
+        "gr_churwalden_polg"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Leine CHF 50 bis CHF 100, Hundekot CHF 100",
+      "text": "Laut Ordnungsbussenkatalog kostet die Missachtung der Leinenpflicht im Siedlungsgebiet CHF 50 und in Wildruhezonen CHF 100. Liegenlassen von Hundekot kostet CHF 100, ebenso das Nichterfüllen der Melde- und Registrierungspflicht für Hunde. Stand des Katalogs: gültig ab 1. Juli 2026.",
+      "quellen": [
+        "gr_churwalden_polv"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "saint-sulpice-vd",
+  "kanton": "vd",
+  "bfs": 5648,
+  "uebersetzt_aus": "fr",
+  "original": "c51b1f8b159d",
+  "name": "Saint-Sulpice (VD)",
+  "ort": "Saint-Sulpice",
+  "in_ort": "in Saint-Sulpice",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 100 pro Jahr",
+      "text": "Laut Gemeinde beträgt der Gemeindeanteil der Hundesteuer CHF 100 pro Jahr. Dazu kommt die kantonale Steuer von CHF 100, also insgesamt CHF 200.",
+      "quellen": [
+        "vd_saintsulpice_population",
+        "vd_saintsulpice_recensement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Schalter des Einwohneramts oder per E-Mail",
+      "text": "Laut Gemeinde meldest du deinen Hund direkt am Schalter des Office de la population et réception (Einwohneramt und Empfang) oder per E-Mail mit dem Anmeldeformular an. Zum Formular gehört der Heimtierausweis des Hundes oder sein Impfausweis. Neue Besitzerinnen und Besitzer erhalten ihre AMICUS-Identifikationsnummer beim Office de la population et réception.",
+      "quellen": [
+        "vd_saintsulpice_recensement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen, Fussgängerstrassen und Fussgängerplätze",
+      "text": "Nach dem Polizeireglement des Gemeindeverbands «Sécurité dans l'Ouest lausannois» (genehmigt am 23. März 2011) führst du deinen Hund in Fussgängerstrassen und auf Fussgängerplätzen an der Leine. Auf öffentlichen Strassen oder an einem öffentlich zugänglichen Ort muss er ebenfalls an der Leine geführt werden, ausser er ist ausreichend erzogen, um andere nicht zu belästigen, in deiner Nähe zu bleiben und auf deinen Ruf zu hören. Es ist verboten, deinen Hund herumstreunen zu lassen. Der Gemeinderat (Municipalité) bestimmt die Orte und Räume, zu denen Hunde keinen Zutritt haben, und jene, wo sie an der Leine geführt werden müssen. Die Interkommunale Polizei (police intercommunale) kann Hunden den Zutritt zu Orten öffentlicher Veranstaltungen verbieten, wenn ihre Anwesenheit die Ordnung der Veranstaltung beeinträchtigen kann.",
+      "quellen": [
+        "vd_saintsulpice_polouest"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Verschmutzung verhindern, sofort aufnehmen",
+      "text": "Nach dem interkommunalen Polizeireglement (genehmigt am 23. März 2011) triffst du alle nötigen Massnahmen, damit dein Hund die Fussgängerflächen, die Türschwellen und Fassaden von Gebäuden, die Grünflächen und den Blumenschmuck am Rand eines Platzes oder einer öffentlichen Strasse sowie die Kulturen und Pflanzungen nicht verschmutzt. Wer die auf der öffentlichen Strasse oder auf Grasflächen hinterlassenen Verschmutzungen sofort aufnimmt, ist nicht strafbar.",
+      "quellen": [
+        "vd_saintsulpice_polouest"
+      ]
+    }
+  ]
+}

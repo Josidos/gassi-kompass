@@ -1,0 +1,54 @@
+{
+  "id": "hermenches",
+  "kanton": "vd",
+  "bfs": 5673,
+  "uebersetzt_aus": "fr",
+  "original": "8746d4e46882",
+  "name": "Hermenches",
+  "ort": "Hermenches",
+  "in_ort": "in Hermenches",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 50 pro Hund, CHF 100 für 2026",
+      "text": "Nach der Seite «Impôts et taxes» (Steuern und Taxen) der Gemeinde beträgt die Hundesteuer CHF 50 pro Hund (CHF 100 für 2026). Die Seite fügt den Vermerk «Avec les impôts cantonaux» (mit den Kantonssteuern) hinzu.",
+      "quellen": [
+        "vd_hermenches_impots"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeschreiberei, innert 15 Tagen",
+      "text": "Hundehaltende müssen ihre Hunde innert 15 Tagen ab dem Erwerb oder innert 90 Tagen ab der Geburt bei der Gemeindeschreiberei anmelden (Polizeireglement, Art. 68). Die Einwohnerkontrolle führt das Hunderegister. Der virtuelle Schalter der Gemeinde erwähnt die «inscriptions des chiens» (Hundeeintragungen).",
+      "quellen": [
+        "vd_hermenches_reglement",
+        "vd_hermenches_controle",
+        "vd_hermenches_guichet"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentlicher Grund, öffentliche Orte, Gärten, Parks",
+      "text": "Wer sich auf öffentlichem Grund oder an einem öffentlich zugänglichen Ort in Begleitung eines Hundes befindet, muss ihn an der Leine führen, es sei denn, er ist ausreichend erzogen und verhält sich so, dass er andere nicht belästigt. In Gärten, öffentlichen Parks und auf Sportplätzen müssen Hunde an der Leine geführt werden. Der Gemeinderat (Municipalité) bestimmt weitere Orte, wo sie an der Leine geführt werden müssen (Polizeireglement, Art. 68).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe und Lebensmittelgeschäfte",
+      "text": "Es ist verboten, Hunde in Friedhöfe und in Lebensmittelgeschäfte zu bringen. Der Gemeinderat (Municipalité) bestimmt weitere Orte und Räume, zu denen Hunde keinen Zutritt haben (Polizeireglement, Art. 68).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "aufnehmen in Gärten, Parks, auf Sportplätzen",
+      "text": "In Gärten, öffentlichen Parks und auf Sportplätzen ist der Hundekot aufzunehmen (Polizeireglement, Art. 68). Tierhaltende müssen ausserdem alle nötigen Massnahmen treffen, damit ihre Tiere den öffentlichen Grund, namentlich die Trottoirs, die öffentlichen Parks und Promenaden, nicht verschmutzen (Art. 67).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    }
+  ]
+}

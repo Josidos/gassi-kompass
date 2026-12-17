@@ -1,0 +1,45 @@
+{
+  "id": "kallern",
+  "kanton": "ag",
+  "bfs": 4233,
+  "uebersetzt_aus": "de",
+  "original": "049c1ef6bace",
+  "name": "Kallern",
+  "ort": "Kallern",
+  "in_ort": "in Kallern",
+  "einleitung": "Kallern regulates dog keeping in the joint Polizeireglement (police regulations) of the municipalities in the Freiamt (status of 1 January 2019). The Einwohnerdienste (residents' registration office) are responsible for registration and the dog tax.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog per year",
+      "text": "The dog tax is invoiced to dog owners every year. The annual fee per dog is CHF 120.",
+      "quellen": [
+        "ag_kallern_hundewesen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the residents' registration office",
+      "text": "If you keep a dog for the first time, you register beforehand at the Einwohnerdienste of your place of residence. They enter your personal details in the Amicus dog database. You then receive your user details by post or email. You report changes of name and address directly to the Einwohnerdienste.",
+      "quellen": [
+        "ag_kallern_hundewesen"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "busy streets, squares, forest",
+      "text": "It is prohibited to let dogs run unsupervised. On busy streets, on squares and in the forest, dogs must be kept on a leash (lead). The provisions of the hunting act still apply (Polizeireglement, § 18). Status of the regulations: 1 January 2019.",
+      "quellen": [
+        "ag_kallern_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it",
+      "text": "You make sure that public land and other people's private land are not soiled by your dog. You are required to pick up your dog's mess and dispose of it properly (Polizeireglement, § 18).",
+      "quellen": [
+        "ag_kallern_polr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "kallern",
+  "kanton": "ag",
+  "bfs": 4233,
+  "uebersetzt_aus": "de",
+  "original": "049c1ef6bace",
+  "name": "Kallern",
+  "ort": "Kallern",
+  "in_ort": "à Kallern",
+  "einleitung": "Kallern règle la détention de chiens dans le Polizeireglement (règlement de police) commun des communes du Freiamt (état au 1er janvier 2019). Les Einwohnerdienste (services aux habitants) sont compétents pour l'annonce et l'impôt sur les chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien et par année",
+      "text": "L'impôt sur les chiens est facturé chaque année aux détenteurs. L'émolument annuel par chien est de CHF 120.",
+      "quellen": [
+        "ag_kallern_hundewesen"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "aux services aux habitants",
+      "text": "Si vous détenez un chien pour la première fois, vous vous annoncez au préalable aux Einwohnerdienste du lieu de domicile. Ils saisissent vos données personnelles dans la banque de données sur les chiens Amicus. Vous recevez ensuite vos données d'utilisateur par la poste ou par courriel. Vous communiquez directement aux Einwohnerdienste les changements de nom et d'adresse.",
+      "quellen": [
+        "ag_kallern_hundewesen"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues très fréquentées, places, forêt",
+      "text": "Il est interdit de laisser courir les chiens sans surveillance. Sur les rues très fréquentées, sur les places et en forêt, les chiens doivent être tenus en laisse. Les dispositions de la loi sur la chasse sont réservées (Polizeireglement, § 18). État du règlement: 1er janvier 2019.",
+      "quellen": [
+        "ag_kallern_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer",
+      "text": "Vous veillez à ce que le domaine public et le terrain privé de tiers ne soient pas souillés par votre chien. Vous êtes tenu de ramasser les crottes de votre chien et de les éliminer de manière appropriée (Polizeireglement, § 18).",
+      "quellen": [
+        "ag_kallern_polr"
+      ]
+    }
+  ]
+}

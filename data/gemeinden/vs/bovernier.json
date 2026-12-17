@@ -1,0 +1,37 @@
+{
+  "id": "bovernier",
+  "kanton": "vs",
+  "bfs": 6131,
+  "uebersetzt_aus": "fr",
+  "original": "f8ff84eec126",
+  "name": "Bovernier",
+  "ort": "Bovernier",
+  "in_ort": "in Bovernier",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 130 pro Jahr, vor dem 31. März",
+      "text": "Laut Gemeinde zahlst du für einen Hund, der älter als 6 Monate ist, eine jährliche Steuer von CHF 130, jeweils vor dem 31. März. Erwirbst du den Hund im Lauf des Jahres, hast du 15 Tage Zeit, diesen Betrag am Gemeindeschalter zu bezahlen.",
+      "quellen": [
+        "vs_bovernier_guichet",
+        "vs_bovernier_impots"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Ortschaften, Schulumgebung, Spiel- und Sportplätze, belebte öffentliche Orte",
+      "text": "Laut Polizeireglement (Juli 2017) führst du deinen Hund an der Leine in Ortschaften, in der Umgebung von Schulen, auf öffentlichen Spiel- und Sportplätzen, in öffentlichen Verkehrsmitteln, an Bahnhöfen und Haltestellen, an belebten öffentlichen Orten, in unmittelbarer Nähe von stark befahrenen oder unübersichtlichen Strassen, in der Nähe von Nutztieren und an anderen gekennzeichneten Orten. Diese Regel gilt vorbehaltlich gesetzlicher Grundlagen und eines gegenteiligen Entscheids der Behörde. Überall sonst behältst du deinen Hund unter Kontrolle. Es ist verboten, Hunde unbeaufsichtigt in öffentlichen Räumen und auf bewirtschafteten landwirtschaftlichen Parzellen herumstreunen zu lassen.",
+      "quellen": [
+        "vs_bovernier_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "auf öffentlichem Grund und landwirtschaftlichen Flächen aufnehmen",
+      "text": "Laut Polizeireglement (Juli 2017) nimmst du den Kot deines Hundes auf öffentlichem Grund und auf allen landwirtschaftlichen Flächen auf. Du hast das nötige Material dabei. Andernfalls spricht das Polizeigericht eine Busse aus.",
+      "quellen": [
+        "vs_bovernier_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "saint-aubin-fr",
+  "kanton": "fr",
+  "bfs": 2041,
+  "uebersetzt_aus": "fr",
+  "original": "7db783afd6e2",
+  "name": "Saint-Aubin (FR)",
+  "ort": "Saint-Aubin",
+  "in_ort": "a Saint-Aubin",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 50 per cane e per anno",
+      "text": "Secondo il comune, l'importo dell'imposta è di CHF 50 per cane e per anno. I cani sono registrati nella banca dati AMICUS, che serve da registro fiscale per la riscossione dell'imposta cantonale e comunale.",
+      "quellen": [
+        "fr_saintaubin_chien",
+        "fr_saintaubin_taxes"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "controllo abitanti, poi veterinario",
+      "text": "Secondo il comune, ti iscrivi con il modulo online. Il controllo abitanti di St-Aubin ti invia poi per e-mail il numero ID del detentore. Con questo numero vai dal tuo veterinario, che registra il cane.",
+      "quellen": [
+        "fr_saintaubin_chien"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "località, aree di gioco e sportive, manifestazioni",
+      "text": "Secondo il regolamento di polizia (adottato il 15 dicembre 2008), i cani che si trovano nei luoghi pubblici devono essere tenuti al guinzaglio all'interno della località, sulle aree di gioco e sportive e durante le manifestazioni. Al di fuori delle zone residenziali li tieni al guinzaglio all'avvicinarsi di passanti. I cani randagi possono essere portati al canile a spese del detentore.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "nessun bisogno su terreni privati",
+      "text": "Secondo il regolamento di polizia (adottato il 15 dicembre 2008), è vietato lasciare che il tuo cane faccia i suoi bisogni naturali su terreni privati, salvo autorizzazione del proprietario del terreno privato.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 20 a 1'000",
+      "text": "Secondo il regolamento di polizia (adottato il 15 dicembre 2008), le infrazioni al regolamento sono punite con una multa da CHF 20 a 1'000.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    }
+  ]
+}

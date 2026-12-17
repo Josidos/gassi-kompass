@@ -1,0 +1,52 @@
+{
+  "id": "koelliken",
+  "kanton": "ag",
+  "bfs": 4276,
+  "uebersetzt_aus": "de",
+  "original": "a77f0acba623",
+  "name": "Kölliken",
+  "ort": "Kölliken",
+  "in_ort": "à Kölliken",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien, échéance en mai",
+      "text": "La commune perçoit l'impôt sur les chiens de CHF 120 au moyen d'une facture. Pour tous les chiens annoncés à Kölliken au jour déterminant du 30 avril, l'impôt est dû en mai. Si vous emménagez après le jour déterminant ou si vous acquérez un chien après cette date, vous ne payez l'impôt que l'année suivante.",
+      "quellen": [
+        "ag_koelliken_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès des Einwohnerdienste, changements dans les 10 jours",
+      "text": "Si vous avez un chien de plus de trois mois, vous l'enregistrez avec le passeport pour animaux de compagnie auprès des Einwohnerdienste (contrôle des habitants). Vous annoncez tous les changements (de nom, de détenteur, de domicile, d'adresse, mort du chien) dans les 10 jours au contrôle des habitants et à AMICUS.",
+      "quellen": [
+        "ag_koelliken_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, pistes cyclables et trottoirs, places, cimetière, installations de jeu, de sport, scolaires et parcs",
+      "text": "Selon le Polizeireglement (règlement de police) des communes contractantes de la Regionalpolizei Zofingen (police régionale de Zofingue, du 1er juillet 2014), il est interdit de laisser courir les chiens sans surveillance. Sur les rues très fréquentées, sur les pistes cyclables et les trottoirs ainsi que sur les places, au cimetière et dans les installations publiques de jeu, de sport, scolaires et les parcs, vous tenez votre chien en laisse. En forêt, le droit de la chasse s'applique.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer de manière appropriée",
+      "text": "Selon le Polizeireglement (du 1er juillet 2014), vous veillez à ce que votre chien ne souille pas le sol public ni le sol privé d'autrui, sauf sur les places spécialement aménagées. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 pour un chien sans laisse",
+      "text": "Selon la liste des amendes d'ordre relative au Polizeireglement (en vigueur depuis le 1er juillet 2014), mener un chien non tenu en laisse sur des rues très fréquentées, au cimetière et sur les installations de jeu, de sport et scolaires coûte CHF 100. Une infraction aux prescriptions sur la détention d'animaux (§ 18 al. 1 et 2) coûte aussi CHF 100. Les montants s'appliquent en cas de première infraction à la loi.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    }
+  ]
+}

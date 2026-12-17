@@ -1,0 +1,62 @@
+{
+  "id": "sales",
+  "kanton": "fr",
+  "bfs": 2152,
+  "uebersetzt_aus": "fr",
+  "original": "4c7179a669fc",
+  "name": "Sâles",
+  "ort": "Sâles",
+  "in_ort": "a Sâles",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 30 per cane e per anno",
+      "text": "La tassa comunale annuale per la detenzione di cani è di CHF 30 per cane. L'imposta viene fatturata entro tre mesi dalla nascita o dall'acquisto del cane. Sono esenti i cani d'aiuto, dell'esercito, della polizia, dei guardiacaccia, da valanga e da ricerca di animali feriti o morti.",
+      "quellen": [
+        "fr_sales_taxes",
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "all'amministrazione comunale",
+      "text": "I nuovi cani o la loro morte vanno notificati rapidamente all'amministrazione comunale. Ogni modifica dell'iscrizione del tuo cane nella banca dati AMICUS va notificata al controllo abitanti del comune.",
+      "quellen": [
+        "fr_sales_taxes",
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "vicinanze delle scuole, aree giochi e sportive, quartieri residenziali",
+      "text": "I cani devono obbligatoriamente essere tenuti al guinzaglio nei pressi dei cortili delle scuole, nei pressi e sulle aree giochi, nei pressi e sui campi sportivi e nei quartieri residenziali. Dal 1° aprile al 15 luglio devono essere tenuti al guinzaglio anche nel bosco. Le prescrizioni relative alle riserve naturali sono fatte salve (regolamento comunale, art. 7 e 8). Regolamento adottato il 10 maggio 2011.",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cortili delle scuole, scuole, amministrazione, cimitero",
+      "text": "I cani sono vietati nei cortili delle scuole, negli edifici scolastici, nell'amministrazione comunale e nel cimitero (regolamento comunale, art. 7).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire",
+      "text": "Fai in modo che il tuo cane non sporchi il suolo pubblico e il suolo privato altrui. Ti incombe di raccogliere gli escrementi del tuo cane e di smaltirli negli impianti comunali previsti a tale scopo (regolamento comunale, art. 9).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 20 a CHF 1'000",
+      "text": "Una contravvenzione al divieto di lasciar vagare il proprio cane (art. 4 cpv. 2), alle norme sugli spazi vietati ai cani e sul guinzaglio (art. 7) o alla norma sulle sporcizie (art. 9) è punibile, secondo la gravità del caso, con una multa da CHF 20 a CHF 1'000, pronunciata dall'esecutivo comunale (regolamento comunale, art. 16).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "buchs-sg",
+  "kanton": "sg",
+  "bfs": 3271,
+  "uebersetzt_aus": "de",
+  "original": "522d7d383be8",
+  "name": "Buchs (SG)",
+  "ort": "Buchs",
+  "in_ort": "a Buchs",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane e per anno",
+      "text": "A Buchs l'imposta annuale sui cani è di CHF 120 per cane. La fattura viene emessa ogni anno nel primo trimestre. Deve pagarla il detentore nel luogo in cui il cane si trova all'inizio dell'anno civile. Non viene riscossa alcuna imposta per i cani guida per ciechi e per persone con disabilità, per i cani per i quali nello stesso anno è già stata pagata un'imposta sui cani in un altro comune politico o in un altro Cantone, e per i cani acquistati nell'anno in corso in sostituzione di cani morti.",
+      "quellen": [
+        "sg_buchs_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso l'amministrazione finanziaria",
+      "text": "Chi detiene un cane deve notificarlo al comune di domicilio. Nella città di Buchs è competente l'amministrazione finanziaria (Finanzverwaltung). Essa registra il tuo cane nella banca dati propria del comune e ti fattura l'imposta sui cani. Il comune non rilascia medagliette.",
+      "quellen": [
+        "sg_buchs_anmelden"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "cortili scolastici, aree giochi, cimitero, bus locale",
+      "text": "Nei cortili delle scuole dell'obbligo, sulle aree giochi per bambini, nel cimitero e nel bus locale tieni il tuo cane al guinzaglio (Polizeireglement (regolamento di polizia), art. 18).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "stabilimento balneare",
+      "text": "Nello stabilimento balneare i cani sono vietati. Fanno eccezione i cani condotti da una persona con disabilità visiva o motoria (Polizeireglement, art. 18).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multa o ammonimento scritto",
+      "text": "Chi viola intenzionalmente o per negligenza le disposizioni del Polizeireglement o non rispetta le disposizioni emanate in base ad esso è punito con una multa. Nei casi lievi l'ammonimento scritto può sostituire la multa (art. 36). Il regolamento risale al 2009 (votazione alle urne del 17 maggio 2009).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    }
+  ]
+}
