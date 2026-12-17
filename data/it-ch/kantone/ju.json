@@ -2,7 +2,7 @@
   "id": "ju",
   "kurz": "JU",
   "uebersetzt_aus": "fr",
-  "original": "baa2bacf6185",
+  "original": "ea67d8e8f405",
   "wald": {
     "saison": false,
     "text": "Il diritto cantonale non fissa un periodo di guinzaglio obbligatorio nel bosco. Nel bosco devi poter tenere il tuo cane sotto controllo in permanenza. Altrimenti va tenuto al guinzaglio. Stato del testo consultato: 2012. Il Cantone lo ha ricordato il 30 aprile 2026: devi poter tenere il tuo cane sotto controllo in ogni momento e, se necessario, tenerlo al guinzaglio. I cani disturbano la fauna in modo particolare durante il periodo di riproduzione.",
@@ -129,6 +129,32 @@
     ],
     "quellen": [
       "ju_scav_activites"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone Giura i guardacaccia, i guardacaccia ausiliari e gli agenti della gendarmeria cantonale o delle polizie comunali possono abbattere un cane randagio alla ricerca o all'inseguimento della selvaggina, se non è possibile catturarlo. Nella riserva naturale del Doubs è vietato lasciare vagare i cani.",
+    "punkte": [
+      "Riserva naturale del Doubs: è vietato disturbare o inquietare gli animali e lasciarvi vagare i cani. I contravventori sono passibili di multe.",
+      "La riserva comprende il Doubs e i suoi immediati dintorni in territorio giurassiano; figura su una carta in scala 1:25 000 che fa parte del decreto.",
+      "Il Cantone conta 10 riserve naturali. L'Office de l'environnement (ENV, Ufficio dell'ambiente) mostra la loro ubicazione e i loro perimetri su una carta e ne pubblica l'elenco.",
+      "Il Cantone lo ha ricordato il 30 aprile 2026: devi poter controllare il tuo cane in ogni momento e, se necessario, tenerlo al guinzaglio. I cani disturbano in modo particolare la fauna durante il periodo della riproduzione."
+    ],
+    "quellen": [
+      "ju_lchasse",
+      "ju_doubs",
+      "ju_reserves",
+      "ju_milieux_2026"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone Giura l'autorità cantonale può rilasciare autorizzazioni speciali per l'addestramento di cani da caccia al di fuori dei periodi di caccia. Il Dipartimento emana le prescrizioni sull'impiego dei cani da caccia.",
+    "punkte": [
+      "Gli esami per l'attestato di idoneità alla caccia vertono in particolare sulla conoscenza dei cani da caccia.",
+      "Il Dipartimento fissa anche le condizioni alle quali i cani da caccia e da compagnia possono essere lasciati liberi.",
+      "La loi sur la chasse (legge sulla caccia) cita l'acquisto di animali da guardia (asino, cane, ecc.) tra le misure di prevenzione dei danni causati dalla fauna selvatica. Chi vuole essere indennizzato dal Cantone per un danno alle sue colture, ai suoi boschi o ai suoi animali da reddito deve avere preso in precedenza le misure di prevenzione dettate dalle circostanze."
+    ],
+    "quellen": [
+      "ju_lchasse"
     ]
   }
 }

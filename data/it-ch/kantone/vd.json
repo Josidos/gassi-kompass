@@ -2,7 +2,7 @@
   "id": "vd",
   "kurz": "VD",
   "uebersetzt_aus": "fr",
-  "original": "53bf786f6b79",
+  "original": "aefa4cef3af6",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -161,6 +161,34 @@
       "vd_protection",
       "vd_form_pension",
       "vd_educateurs"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Vaud l'obbligo di guinzaglio vale tutto l'anno nelle riserve della fauna, nella maggior parte delle riserve naturali del Cantone e in tutti i pascoli occupati dal bestiame, come il Cantone ha ricordato a marzo 2026. Nel bosco, al margine del bosco e nei prati adiacenti in zona agricola vale dal 1° aprile al 15 luglio.",
+    "punkte": [
+      "Zone di tranquillità per la selvaggina: le prime sono state definite nelle Alpi. 17 sono vincolanti e per 6 c'è una raccomandazione. Secondo la pagina del Cantone, le direttive sottopongono le zone vincolanti a restrizioni di accesso e all'obbligo di tenere i cani al guinzaglio, e il periodo di limitazione dell'accesso è definito zona per zona. La segnalazione delle zone è ancora in fase di pianificazione.",
+      "Il Cantone pubblica una carta interattiva delle zone di tranquillità per la selvaggina. Indica lo stato di protezione di ogni zona e le disposizioni particolari che vi si applicano.",
+      "Il Cantone conta 4 bandite federali di caccia (districts francs fédéraux): Le Noirmont, Grand Muveran, Les Bimis-Ciernes Picat e Pierreuse-Gummfluh. Al Noirmont i cani devono essere tenuti al guinzaglio tutto l'anno.",
+      "Il Cantone pubblica anche le carte delle riserve di uccelli acquatici e migratori (OROEM) situate sul suo territorio, per esempio Les Grangettes, Grandson-Champ-Pittet e Salavaux.",
+      "Cane randagio: un cane è considerato randagio se si trova a più di 200 m da te in terreno aperto, a più di 200 m dalla tua abitazione o, nel bosco, fuori dal tuo controllo visivo."
+    ],
+    "quellen": [
+      "vd_laisse_2026",
+      "vd_sites_faune",
+      "vd_rlfaune",
+      "vd_laisse"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Vaud alcuni cani d'assistenza e di servizio sono esenti dall'imposta cantonale sui cani, su decisione del Département des finances. Secondo la pagina del Cantone, i cani da utilità costituiscono un'eccezione alle misure delle zone di tranquillità per la selvaggina vincolanti.",
+    "punkte": [
+      "Imposta cantonale: su decisione del Département des finances sono esenti i cani guida per ciechi e i cani d'assistenza, i cani dell'esercito e della polizia e i cani da valanga al servizio di un'autorità.",
+      "Zone di tranquillità per la selvaggina vincolanti: secondo la pagina del Cantone fanno eccezione i cani da utilità come i cani di polizia o di soccorso, i cani da traccia e i cani da conduzione o da protezione del bestiame."
+    ],
+    "quellen": [
+      "vd_impot",
+      "vd_ricc",
+      "vd_sites_faune"
     ]
   }
 }

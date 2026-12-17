@@ -2,7 +2,7 @@
   "id": "bs",
   "kurz": "BS",
   "uebersetzt_aus": "de",
-  "original": "a353091049c5",
+  "original": "705eb54a05f3",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -172,6 +172,40 @@
       "bs_gewerbe",
       "bs_huv",
       "bs_hug"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton de Bâle-Ville, tous les chiens doivent être tenus en laisse pendant la période principale de mise bas et de nidification, du 1er avril au 31 juillet, en forêt, à la lisière et dans la prairie attenante. Dans les zones de tranquillité pour la faune, les chiens doivent être tenus en laisse, y compris sur les routes et chemins qui les délimitent.",
+    "punkte": [
+      "Si vous ne pouvez pas garder votre chien sous contrôle, vous devez aussi le tenir en laisse en dehors de la période principale de mise bas et de nidification.",
+      "Sont exemptés de l'obligation de laisse de 6 à 22 heures, sur le territoire cantonal, tout le côté droit de la Wiese (en aval). La Wiese, ses terrains riverains et le Wiesedammweg dans le Landschaftspark Wiese sont aussi exemptés de cette obligation de laisse. La nuit, de 22 à 6 heures, l'obligation de laisse de la Hundeverordnung s'applique toutefois partout à Bâle-Ville.",
+      "Dans les zones de tranquillité pour la faune, vous ne devez pas quitter les routes forestières et les chemins de randonnée signalisés. Les communes de Bettingen et de Riehen sont responsables du balisage des zones de tranquillité pour la faune.",
+      "Dans les corridors à faune, les animaux sauvages ne doivent pas être dérangés lorsqu'ils les traversent librement, notamment pas par des chiens en liberté.",
+      "Les chiens qui braconnent ou errent en forêt, qui représentent un danger direct pour les animaux sauvages et ne peuvent pas être capturés, peuvent être abattus par la surveillance de la chasse si l'avertissement adressé à la détentrice ou au détenteur est resté sans effet ou si les rapports de propriété ne peuvent pas être clarifiés. Les mesures moins sévères ont la priorité. Les chiens surpris en train de tuer du gibier peuvent être abattus sur-le-champ.",
+      "Vous indemnisez la société de chasse compétente pour les dommages que votre chien cause à l'effectif de gibier. Jusqu'à ce que les rapports de propriété ou les faits soient clarifiés, le chien peut être mis en pension à vos frais.",
+      "Quiconque enfreint la Wildtier- und Jagdgesetz (loi sur la faune sauvage et la chasse) ou ses dispositions d'exécution est puni d'une amende jusqu'à CHF 20 000."
+    ],
+    "quellen": [
+      "bs_wjg",
+      "bs_wjv",
+      "bs_huv"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton de Bâle-Ville, vous ne payez pas d'impôt sur les chiens pour les chiens de service de la police, du Corps des gardes-frontière et de l'armée. L'obligation de formation pour les personnes qui détiennent un chien pour la première fois ne s'applique pas aux chiens de service de l'armée, de la police ou du Corps des gardes-frontière, aux chiens guides d'aveugles et aux chiens pour personnes handicapées ni aux chiens de sauvetage.",
+    "punkte": [
+      "Vous ne pouvez pas emmener de chien dans les commerces d'alimentation. Sont exceptés les chiens qui conduisent ou accompagnent une personne handicapée.",
+      "Pour les chiens guides d'aveugles, l'impôt sur les chiens peut être remis en tout ou en partie. Le service compétent décide des demandes.",
+      "Sont exemptés de l'obligation de formation les détentrices et détenteurs de chiens de service de l'armée, de la police ou du Corps des gardes-frontière, de chiens guides d'aveugles et de chiens pour personnes handicapées ainsi que de chiens de sauvetage.",
+      "Les chiens engagés à la chasse doivent être formés et avoir réussi un examen. Pour les chasses à l'affût-battue et les courtes chasses en battue en dehors de la chasse bruyante, l'engagement de chiens nécessite une autorisation du service spécialisé.",
+      "Chaque société de chasse doit disposer d'au moins un chien de chasse ayant réussi l'examen de recherche au sang. Pour chaque animal sauvage sur lequel on a tiré ou qui a subi un accident qui n'est pas mort à portée de vue, une recherche au sang rapide et dans les règles de l'art doit être effectuée avec un chien de recherche au sang ou de rapport ayant réussi l'examen.",
+      "Les chiens de chasse admis peuvent être lâchés dans leur district de chasse : pour la recherche au sang ; lors de la chasse en battue ; pour la chasse à l'intérieur des terriers, seulement avec l'autorisation du service spécialisé ; en dehors de la période principale de nidification et de mise bas ; à des fins de formation ; pour d'autres formes de chasse avec l'autorisation du service spécialisé."
+    ],
+    "quellen": [
+      "bs_huv",
+      "bs_hug",
+      "bs_wjg",
+      "bs_wjv"
     ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "ne",
   "kurz": "NE",
   "uebersetzt_aus": "fr",
-  "original": "c0693bda16d5",
+  "original": "e8265d67fe84",
   "wald": {
     "saison": true,
     "von": "04-15",
@@ -134,6 +134,41 @@
     ],
     "quellen": [
       "ne_animaux"
+    ]
+  },
+  "wild": {
+    "text": "Im Kanton Neuenburg ist es verboten, Hunde streunen, Wildtiere aufstöbern, verfolgen oder jagen zu lassen. Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. In den kantonalen Naturschutzgebieten müssen sie an der Leine geführt werden.",
+    "punkte": [
+      "Dein Hund darf die Wildtiere nicht stören. Kannst du ihn nicht jederzeit mit Stimme oder Handzeichen beherrschen, muss er an der Leine geführt werden.",
+      "Die Beamten der Wildpolizei können einen Hund, der beim Streunen, Aufstöbern, Verfolgen oder Jagen von Wildtieren angetroffen wird, einfangen und auf deine Kosten in Verwahrung (fourrière) geben. Du wirst sofort informiert.",
+      "Holst du deinen Hund nicht innerhalb der festgesetzten Frist ab, nachdem du förmlich dazu aufgefordert wurdest, verfügt die Dienststelle über den Hund.",
+      "Die kantonalen Naturschutzgebiete sind jene von Creux-du-Van, Combe-Biosse, Bois des Lattes (mit einer Zone von 100 Metern um den Waldrand), Bas-Lac und Parc sauvage de la Vieille Thielle. Ihre Grenzen sind vor Ort durch Schilder und Markierungen gekennzeichnet.",
+      "In diesen Naturschutzgebieten ist es verboten, die Tiere zu stören. Ein Verstoss gegen den Beschluss über die Naturschutzgebiete ist mit Busse bis CHF 2000 bedroht.",
+      "Das Service de la faune, des forêts et de la nature (SFFN, Dienststelle für Wild, Wald und Natur) bittet in einer Mitteilung von 2013, die Hunde hauptsächlich im Winter an der Leine zu führen, vor allem wenn Schnee liegt.",
+      "Ein Verstoss gegen die loi sur la faune sauvage (Wildtiergesetz) ist mit Busse bis CHF 40 000 bedroht."
+    ],
+    "quellen": [
+      "ne_lfs",
+      "ne_relfs",
+      "ne_reserves",
+      "ne_hiver_laisse"
+    ]
+  },
+  "aufgabe": {
+    "text": "Im Kanton Neuenburg sind mehrere Hunde mit besonderer Aufgabe von jeder Steuer befreit, namentlich Assistenz- oder Warnhunde, Polizeihunde, anerkannte Katastrophenhunde und vom Bund subventionierte Herdenschutzhunde. Für die Jagd legt das Jagdreglement fest, wann die Hunde geprüft werden dürfen und wo die Jäger sie an der Leine führen müssen.",
+    "punkte": [
+      "Assistenz- oder Warnhunde für Menschen mit Behinderung oder chronischer Krankheit: von jeder Steuer befreit, wenn sie über eine Bescheinigung einer von der Dienststelle anerkannten Organisation verfügen. Nur Hunde, die darauf ausgebildet sind, die Vorzeichen einer Unterzuckerung, einer Überzuckerung und von Epilepsie zu erkennen, können als Warnhunde gelten.",
+      "Ebenfalls von jeder Steuer befreit sind: Polizeihunde, deren Halterin oder Halter einem anerkannten Polizeikorps angehört, vom Bund als militärdiensttauglich anerkannte Hunde und Arbeitshunde der Grenzwächter.",
+      "Ebenfalls von jeder Steuer befreit sind: anerkannte Katastrophenhunde und vom Bund subventionierte Herdenschutzhunde.",
+      "Zootherapie: Nur Hunde, die von einer zertifizierten Zootherapeutin oder einem zertifizierten Zootherapeuten gehalten und zu therapeutischen Zwecken eingesetzt werden, sind von allen Steuern befreit. Als zertifiziert gilt eine Person, die eine Ausbildung einer von der Dienststelle anerkannten Organisation hat.",
+      "Jagd: Am Ende der Abrichtung oder Prüfung dürfen Vorsteh- und Apportierhunde vom 18. August bis zum Eröffnungsdatum der Federwildjagd, Laufhunde vom 1. September bis zum Eröffnungsdatum der allgemeinen Landjagd geprüft werden.",
+      "Ausserhalb dieser Zeiten dürfen Hundeprüfungen, Abrichtungen und Wettbewerbe nur mit Bewilligung der Dienststelle stattfinden, gegen eine Gebühr. Die Hunde dürfen nicht in den Zeiten und an den Orten geprüft werden, in denen die Jagd verboten ist.",
+      "Um ein Naturschutzgebiet zu durchqueren oder zu betreten, müssen die Jäger ihre Hunde an der Leine führen. Jeder Hund, der in ein Naturschutzgebiet eindringt, muss von seiner Halterin, seinem Halter oder von der Person, der er anvertraut wurde, sofort zurückgerufen werden."
+    ],
+    "quellen": [
+      "ne_lchiens",
+      "ne_relchiens",
+      "ne_rch"
     ]
   }
 }

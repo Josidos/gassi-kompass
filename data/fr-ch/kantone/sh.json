@@ -2,7 +2,7 @@
   "id": "sh",
   "kurz": "SH",
   "uebersetzt_aus": "de",
-  "original": "ac755d64fbac",
+  "original": "a74f85df0d5b",
   "wald": {
     "saison": true,
     "von": "04-15",
@@ -152,6 +152,35 @@
     "quellen": [
       "sh_vet_fund",
       "sh_hundeg"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton de Schaffhouse, il est interdit de lancer votre chien contre des animaux ou de le laisser courir sans surveillance dans l'espace librement accessible. La surveillance de la chasse et les ayants droit à la chasse peuvent, sous conditions, abattre les chiens errants sans maître et les chiens qui braconnent et qui ne peuvent pas être capturés.",
+    "punkte": [
+      "Abattage : les organes de la surveillance de la chasse et les ayants droit à la chasse peuvent abattre de tels chiens sans indemnité lorsqu'ils représentent un danger immédiat pour le gibier ou que l'avertissement adressé à la propriétaire ou au propriétaire est resté plusieurs fois sans succès.",
+      "Si votre chien attaque un animal ou le pourchasse, vous devez, en tant que personne responsable de la surveillance, intervenir par tous les moyens à votre disposition.",
+      "En forêt et à proximité immédiate de celle-ci, vous tenez votre chien au pied, et en laisse pendant la période de couvaison et de mise bas.",
+      "À proximité immédiate des pâturages où se trouvent des animaux, votre chien doit être tenu en laisse.",
+      "Les infractions à la Hundegesetz peuvent être punies d'une amende jusqu'à CHF 10'000, dans les cas légers d'une réprimande."
+    ],
+    "quellen": [
+      "sh_hundeg",
+      "sh_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton de Schaffhouse, les obligations et interdictions de la Hundegesetz relatives à la surveillance, à l'accès, à la laisse, aux crottes et au bruit ne s'appliquent pas à l'engagement de chiens conforme au devoir dans le service public et dans le cadre de la législation sur la chasse. Les chiens de service, les chiens de catastrophe et d'aveugle et les chiens de recherche au sang inscrits sont exonérés de l'impôt sur les chiens (Hundeabgabe).",
+    "punkte": [
+      "Impôt sur les chiens (Hundeabgabe) : sont exonérés les chiens de service de l'armée, des organes des douanes et de la police, les chiens de catastrophe et d'aveugle ainsi que les chiens inscrits comme chiens de recherche au sang dans un territoire de chasse du canton.",
+      "Préaux des complexes scolaires : l'interdiction d'accès ne s'applique pas aux visites organisées à des fins pédagogiques au cours desquelles des chiens sont emmenés. La direction de l'école peut, sur demande, exempter d'autres chiens de l'interdiction.",
+      "Chiens de chasse : sauf lors de battues, ils ne peuvent être engagés que pour la recherche au sang, l'arrêt et le rapport, la chasse sous terre et les chasses spéciales au sanglier, et seulement s'ils sont formés et examinés selon les standards minimaux de l'Arbeitsgemeinschaft für das Jagdhundewesen (AGJ-TKJ, communauté de travail pour les chiens de chasse). L'autorité cantonale de la chasse décide des exceptions.",
+      "Battues : sont admis les chiens qui donnent de la voix sur la trace et la piste, à savoir les chiens courants bas (Niederlaufhunde), les teckels, les terriers de chasse allemands, les fox-terriers, les Deutsche Wachtel, les spaniels et les beagles ainsi que les chiens courants (Bracken) avec un certificat d'ascendance reconnu, ou les chiens d'une hauteur au garrot de 38 cm au maximum.",
+      "Recherche au sang : chaque société de chasse doit avoir à disposition un chien examiné pour la recherche au sang et le faire connaître, avec son conducteur ou sa conductrice, à l'autorité cantonale de la chasse. L'autorité décide de l'admission et tient un registre. S'il n'est pas établi sans aucun doute qu'un animal touché par un tir est indemne, la société de chasse doit effectuer ou faire effectuer une recherche au sang avec un chien inscrit au registre cantonal."
+    ],
+    "quellen": [
+      "sh_hundeg",
+      "sh_jagdv",
+      "sh_jagdg"
     ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "zh",
   "kurz": "ZH",
   "uebersetzt_aus": "de",
-  "original": "5485f04b96c4",
+  "original": "228fca667e94",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -176,6 +176,21 @@
       "zh_betreuung",
       "zh_ausbildner",
       "zh_vet"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Zurigo devi annunciare al Veterinäramt la detenzione di un cane che viene addestrato come cane da protezione. Per determinati cani di servizio, di soccorso, di accompagnamento, di assistenza, di terapia e guida per ciechi non paghi l'imposta sui cani al Comune.",
+    "punkte": [
+      "Cane da protezione: dopo la tua notifica il Veterinäramt fa registrare il cane nella banca dati AMICUS. La registrazione è gratuita.",
+      "Non paghi l'imposta sui cani per i cani di servizio della polizia e del personale carcerario, per i cani militari e per i cani di servizio del Corpo delle guardie di confine.",
+      "Non paghi l'imposta sui cani per i cani addestrati da traccia, sanitari, da valanga e da catastrofe, se la loro detenzione è di interesse pubblico.",
+      "Non paghi l'imposta sui cani per i cani di accompagnamento e di assistenza per persone con disabilità motoria e per i cani da terapia, se sono dimostrati un addestramento adeguato e un impiego regolare.",
+      "Non paghi l'imposta sui cani per i cani guida per ciechi di una scuola per cani guida per ciechi riconosciuta dall'assicurazione per l'invalidità."
+    ],
+    "quellen": [
+      "zh_schutzhund",
+      "zh_vet",
+      "zh_broschuere"
     ]
   }
 }

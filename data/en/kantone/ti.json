@@ -1,7 +1,7 @@
 {
   "id": "ti",
   "uebersetzt_aus": "it",
-  "original": "d3326950ab99",
+  "original": "0ff98d0c6ede",
   "kurz": "TI",
   "wald": {
     "saison": false,
@@ -176,6 +176,37 @@
       "ti_uvc_professionali",
       "ti_rcani",
       "ti_uvc_corso"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Ticino, you must not let your dog roam free, all year round. The exception is hunting dogs on trial days and during hunting, in compliance with the rules on the use of dogs in hunting. In no-hunting areas and in the other zones where hunting is prohibited, dogs must be kept on a leash, unless the Ufficio della caccia e della pesca (hunting and fisheries office) has given special authorisation.",
+    "punkte": [
+      "Fixed penalty for failing to comply with the leash requirement in the cantonal no-hunting areas: CHF 150.",
+      "Fixed penalty for letting a dog roam unsupervised: CHF 100.",
+      "Unsupervised dogs roaming free that are caught chasing game can be shot by game wardens.",
+      "Stray dogs roaming more than three hundred metres from inhabited buildings can be caught or shot by game wardens, with no compensation from the canton. The owner reimburses the Ufficio della caccia e della pesca for the costs of catching or shooting.",
+      "The boundaries of the no-hunting areas are marked with signs or with red and yellow markers: red indicates the protected zone.",
+      "On request, the Ufficio della caccia e della pesca can authorise dogs to roam under supervision in designated zones where game is not actually disturbed."
+    ],
+    "quellen": [
+      "ti_rcaccia"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Ticino, the leash requirement does not apply to certain categories of dogs while they are working in their specific field of use: livestock guardian dogs and livestock driving dogs, rescue dogs, dogs of the police, of the Federal Office for Customs and Border Security and of the army, dogs for people with disabilities and hunting dogs.",
+    "punkte": [
+      "In areas open to the public, dogs of breeds subject to restrictions are led individually. Exempt while working are livestock guardian dogs and livestock driving dogs, rescue dogs and police, customs and army dogs.",
+      "You do not pay the dog tax if the dog was assigned to you as an aid by the Invalidity Insurance Office. The same applies to adoptive families of these dogs during the period of stay.",
+      "Owners of service dogs under the federal animal protection ordinance and of livestock guardian dogs under the federal hunting ordinance are also exempt from the tax.",
+      "Dogs used by the Alpine Rescue Team, Protezione civile (civil protection), Soccorso Alpino Svizzero, Società cani da traccia Canton Ticino, Società Svizzera di Salvataggio (Sezione Lugano) and Redog are also exempt from the tax, if the owner has a certificate confirming their use in the public interest.",
+      "Hunting dogs: in the high hunt, the late autumn hunt for deer and roe deer and the winter hunt for wild boar, using dogs is prohibited. Exempt are special blood-tracking dogs, only for searching for wounded game and after prior notice to a game warden or to the Ufficio della caccia e della pesca (hunting and fisheries office).",
+      "In zones closed to hunting and in cultivated fields, testing hunting dogs is prohibited."
+    ],
+    "quellen": [
+      "ti_rcani",
+      "ti_lcani_rl",
+      "ti_rcaccia",
+      "ti_lcaccia"
     ]
   }
 }

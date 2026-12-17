@@ -2,7 +2,7 @@
   "id": "zh",
   "kurz": "ZH",
   "uebersetzt_aus": "de",
-  "original": "5485f04b96c4",
+  "original": "228fca667e94",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -176,6 +176,21 @@
       "zh_betreuung",
       "zh_ausbildner",
       "zh_vet"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton de Zurich, vous devez annoncer au Veterinäramt la détention d'un chien en cours de formation comme chien de protection. Pour certains chiens de service, de sauvetage, d'accompagnement, d'assistance, de thérapie et guides d'aveugles, vous ne payez pas d'impôt sur les chiens à la commune.",
+    "punkte": [
+      "Chien de protection : après votre annonce, le Veterinäramt fait inscrire le chien dans la banque de données AMICUS. L'inscription est gratuite.",
+      "Vous ne payez pas d'impôt sur les chiens pour les chiens de service de la police et du personnel pénitentiaire, pour les chiens militaires et pour les chiens de service du Corps des gardes-frontière.",
+      "Vous ne payez pas d'impôt sur les chiens pour les chiens de recherche au sang, sanitaires, d'avalanche et de catastrophe formés, pour autant que leur détention présente un intérêt public.",
+      "Vous ne payez pas d'impôt sur les chiens pour les chiens d'accompagnement et d'assistance pour personnes à mobilité réduite et pour les chiens de thérapie, si une formation appropriée et un engagement régulier sont prouvés.",
+      "Vous ne payez pas d'impôt sur les chiens pour les chiens guides d'aveugles issus d'une école de chiens guides d'aveugles reconnue par l'assurance-invalidité."
+    ],
+    "quellen": [
+      "zh_schutzhund",
+      "zh_vet",
+      "zh_broschuere"
     ]
   }
 }

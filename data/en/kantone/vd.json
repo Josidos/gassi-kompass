@@ -1,7 +1,7 @@
 {
   "id": "vd",
   "uebersetzt_aus": "fr",
-  "original": "53bf786f6b79",
+  "original": "aefa4cef3af6",
   "kurz": "VD",
   "wald": {
     "saison": true,
@@ -161,6 +161,34 @@
       "vd_protection",
       "vd_form_pension",
       "vd_educateurs"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Vaud, dogs must be kept on a leash all year round in the wildlife protection areas, in most of the canton's nature reserves and on all pastures occupied by livestock, as the canton reminded people in March 2026. In the forest, at the forest edge and on adjoining meadows in agricultural zones, this applies from 1 April to 15 July.",
+    "punkte": [
+      "Wildlife quiet zones: the first ones have been defined in the Alps. 17 are binding and 6 are the subject of a recommendation. According to the canton's page, the guidelines subject the binding zones to access restrictions and to the requirement to keep dogs on a leash, and the period of restricted access is defined zone by zone. The marking of the zones is still being planned.",
+      "The canton publishes an interactive map of the wildlife quiet zones. It shows the protection status of each zone and the particular rules that apply there.",
+      "The canton has 4 federal wildlife protection sites (federal no-hunting areas, districts francs fédéraux): Le Noirmont, Grand Muveran, Les Bimis-Ciernes Picat and Pierreuse-Gummfluh. At Le Noirmont, dogs must be kept on a leash all year round.",
+      "The canton also publishes the maps of the waterfowl and migratory bird reserves (OROEM) on its territory, for example Les Grangettes, Grandson-Champ-Pittet and Salavaux.",
+      "Roaming dog: a dog is considered to be roaming if it is more than 200 m from you in open terrain, more than 200 m from your home or, in the forest, out of your sight."
+    ],
+    "quellen": [
+      "vd_laisse_2026",
+      "vd_sites_faune",
+      "vd_rlfaune",
+      "vd_laisse"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Vaud, certain assistance and service dogs are exempt from the cantonal dog tax, by decision of the Département des finances. According to the canton's page, working dogs are an exception to the measures of the binding wildlife quiet zones.",
+    "punkte": [
+      "Cantonal tax: by decision of the Département des finances, guide dogs for the blind and assistance dogs, army and police dogs and avalanche dogs serving an authority are exempt.",
+      "Binding wildlife quiet zones: according to the canton's page, working dogs such as police or rescue dogs, blood-tracking dogs and herding or livestock guardian dogs are an exception."
+    ],
+    "quellen": [
+      "vd_impot",
+      "vd_ricc",
+      "vd_sites_faune"
     ]
   }
 }

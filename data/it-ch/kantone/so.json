@@ -2,7 +2,7 @@
   "id": "so",
   "kurz": "SO",
   "uebersetzt_aus": "de",
-  "original": "5f86e3848b4c",
+  "original": "40a5d93d9637",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -153,6 +153,39 @@
     ],
     "quellen": [
       "so_gewerbe"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Soletta dal 1° aprile al 31 luglio nel bosco vige l'obbligo di guinzaglio per i cani. I cani randagi senza padrone e i cani che cacciano la selvaggina possono essere abbattuti, senza conseguenze in materia di risarcimento, dagli organi della sorveglianza della caccia e dalle persone autorizzate a cacciare, nei casi che la Jagdverordnung (ordinanza sulla caccia) indica.",
+    "punkte": [
+      "Abbattimento di cani che cacciano la selvaggina: la Jagdverordnung elenca i casi seguenti: il cane rappresenta un pericolo diretto per la selvaggina. La detentrice o il detentore non è noto o non può essere identificato e ammonito subito. L'ammonimento alla detentrice o al detentore è rimasto senza esito.",
+      "A prescindere dalla stagione, un cane deve stare al guinzaglio se non può essere tenuto sotto controllo costante, in particolare se non si può escludere che cacci la selvaggina senza esservi autorizzato.",
+      "Da agosto a marzo, secondo l'ufficio, i cani possono correre liberi nel bosco, purché tu possa controllarli e richiamarli in ogni momento. I cani di razze per le quali vale un obbligo generale di guinzaglio fuori dalla sfera privata devono rimanere al guinzaglio anche nel bosco.",
+      "La sorveglianza della caccia delle società di caccia controlla nel proprio distretto di caccia, tra l'altro, se le disposizioni sull'obbligo di guinzaglio per i cani vengono rispettate.",
+      "Se trovi un animale giovane da solo, come un capriolo appena nato o un uccellino, l'ufficio consiglia di non toccarlo: di solito i genitori sono nelle vicinanze. Se hai dei dubbi, ti rivolgi alla polizia. Essa ti indirizza alla sorveglianza della caccia competente."
+    ],
+    "quellen": [
+      "so_hundev",
+      "so_jagdv",
+      "so_hund_wald"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Soletta devi annunciare al Veterinärdienst l'inizio dell'addestramento di protezione del tuo cane con il modulo dell'ufficio. Sono esenti dall'imposta sui cani i cani di servizio dell'esercito, della polizia e del Corpo delle guardie di confine nonché i cani d'assistenza.",
+    "punkte": [
+      "Addestramento di protezione: dopo il ricevimento del modulo il Veterinärdienst registra l'inizio dell'addestramento nella banca dati AMICUS.",
+      "Obbligo di guinzaglio nel bosco: su richiesta il Veterinärdienst può autorizzare un'eccezione all'obbligo generale di guinzaglio nel bosco per i cani da protezione del bestiame riconosciuti e per i cani impiegati nella lotta contro le epizoozie.",
+      "Cani da protezione del bestiame: secondo il Bildungszentrum Wallierhof (centro di formazione), chi è interessato si rivolge al servizio specializzato per la protezione del bestiame del Cantone. Lì si trovano per esempio informazioni sui corsi introduttivi per chi detiene cani da protezione del bestiame.",
+      "I cani da traccia per il recupero della selvaggina ferita devono aver superato, per la caccia, una prova di traccia di 500 metri. Essa deve essere ripetuta e superata ogni quattro anni. Al posto della ripetizione basta anche una prova di traccia di 1'000 metri superata una sola volta. Valgono come superate anche le attestazioni di esame riconosciute dalla Arbeitsgemeinschaft für das Jagdhundewesen (AGJ, comunità di lavoro per i cani da caccia), rilasciate da giudici di prestazione sulla base delle prestazioni dei cani da caccia nella pratica venatoria.",
+      "Per ogni animale selvatico a cui è stato sparato o che è stato investito, che non sia morto a portata di vista, deve essere eseguito un recupero a regola d'arte con un cane da traccia o da riporto che abbia superato l'esame.",
+      "Impiego di cani da caccia: sono consentiti la caccia con i cani da cerca e da seguita nel bosco dal 1° ottobre al 15 dicembre, la caccia al cinghiale nel bosco fino a fine febbraio e nei campi di mais durante il periodo vegetativo e la caccia in tana dal 1° ottobre al 31 gennaio. Altri impieghi può autorizzarli il dipartimento se circostanze particolari lo richiedono."
+    ],
+    "quellen": [
+      "so_schutzdienst",
+      "so_hundeg",
+      "so_hundev",
+      "so_herdenschutzhunde",
+      "so_jagdv"
     ]
   }
 }

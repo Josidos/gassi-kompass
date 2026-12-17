@@ -1,7 +1,7 @@
 {
   "id": "bs",
   "uebersetzt_aus": "de",
-  "original": "a353091049c5",
+  "original": "705eb54a05f3",
   "kurz": "BS",
   "wald": {
     "saison": true,
@@ -22,7 +22,7 @@
       "at markets",
       "for bitches in heat",
       "everywhere a sign shows the leash (lead) requirement. A list of the canton names these places for Basel, Riehen and Bettingen. In Bettingen, it is the Mattenwegli including the forecourt of the swimming pool entrance.",
-      "in wildlife quiet zones and wildlife protection areas"
+      "in wildlife quiet zones (Wildruhegebiete) and wildlife protection areas"
     ],
     "quellen": [
       "bs_huv",
@@ -172,6 +172,40 @@
       "bs_gewerbe",
       "bs_huv",
       "bs_hug"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Basel-Stadt, all dogs must be on a leash in the forest, at the forest edge and on the adjoining meadow during the main breeding and nesting season from 1 April to 31 July. In wildlife quiet zones, dogs must be kept on a leash, including on the roads and paths that border them.",
+    "punkte": [
+      "If you cannot keep your dog under control, you must also keep it on a leash outside the main breeding and nesting season.",
+      "Exempt from the leash requirement during the day from 6 to 22 h is, on cantonal territory, the whole right bank of the Wiese (downstream). The Wiese, its foreland and the Wiesedammweg in the Landschaftspark Wiese are also exempt from this leash requirement. At night from 22 to 6 h, however, the leash requirement of the Hundeverordnung applies everywhere in Basel-Stadt.",
+      "In wildlife quiet zones, you must not leave the forest roads and the signposted hiking trails. The municipalities of Bettingen and Riehen are responsible for marking the wildlife quiet zones.",
+      "In wildlife corridors, wild animals must not be disturbed when they move through freely, in particular not by dogs running free.",
+      "Dogs in the forest that chase or hunt game or stray, that pose an immediate danger to wild animals and cannot be caught may be shot by the hunting supervisors if the warning to the owner had no effect or if the ownership cannot be clarified. Milder measures take priority. Dogs found killing game may be shot on the spot.",
+      "You compensate the responsible hunting society for damage your dog causes to the game population. Until the ownership or the facts are clarified, the dog may be kept in custody at your expense.",
+      "Anyone who breaches the Wildtier- und Jagdgesetz (Wildlife and Hunting Act) or its implementing provisions is punished with a fine of up to CHF 20 000."
+    ],
+    "quellen": [
+      "bs_wjg",
+      "bs_wjv",
+      "bs_huv"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Basel-Stadt, you pay no dog tax for service dogs of the police, the border guard corps and the military. The training requirement for first-time owners does not apply to service dogs of the army, the police or the border guard corps, to guide dogs and disability dogs, or to rescue dogs.",
+    "punkte": [
+      "You must not take a dog into food shops. Dogs that lead or accompany a person with a disability are excepted.",
+      "For guide dogs, the dog tax may be waived in full or in part. The responsible body decides on applications.",
+      "Owners of service dogs of the army, the police or the border guard corps, of guide dogs and disability dogs, and of rescue dogs are exempt from the training requirement.",
+      "Dogs used for hunting must be trained and tested. For slow driven hunts and short drive hunts outside hunting with baying hounds, the use of dogs requires a permit from the specialist unit.",
+      "Every hunting society must have at least one hunting dog tested for tracking at its disposal. For every wild animal that has been shot at or hit in an accident and has not died within sight, a timely and proper tracking search must be carried out with a tested blood-tracking or retrieving dog.",
+      "Approved hunting dogs may be allowed to run free in their hunting district: for tracking wounded game; on the drive hunt; for hunting in burrows, only with a permit from the specialist unit; outside the main breeding and nesting season; for training purposes; for other types of hunting with a permit from the specialist unit."
+    ],
+    "quellen": [
+      "bs_huv",
+      "bs_hug",
+      "bs_wjg",
+      "bs_wjv"
     ]
   }
 }

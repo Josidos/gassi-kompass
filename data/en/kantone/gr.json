@@ -1,7 +1,7 @@
 {
   "id": "gr",
   "uebersetzt_aus": "de",
-  "original": "d8805b88aa49",
+  "original": "b9e9536ce0f2",
   "kurz": "GR",
   "wald": {
     "saison": false,
@@ -132,6 +132,29 @@
       "gr_bewilligung",
       "gr_kal",
       "gr_hundewesen"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Graubünden, dogs are regarded as chasing or hunting game if they roam unsupervised in the game refuge areas (Wildeinstände) and follow game tracks, pursue game, harry it or kill it. Only game wardens are allowed to shoot a dog, and only if it has killed game or has repeatedly chased or hunted game.",
+    "punkte": [
+      "Game must be protected from disturbance. The government issues provisions on this, in particular on the elimination of dogs that chase or hunt game.",
+      "Game refuge areas: if disturbances exceed the level usual for the place and impair the life and wellbeing of game, the municipalities can restrict access locally and for limited periods, if the purpose of the Jagdgesetz justifies it. Opposing interests must be taken into account in the decision.",
+      "Anyone who intentionally or negligently breaches the Jagdgesetz or the enactments and orders based on it is punished with a fine of up to CHF 20 000, unless the offence is already punished under federal law."
+    ],
+    "quellen": [
+      "gr_jagdv",
+      "gr_jagdg"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Graubünden, hunting of waterfowl can be carried out only with a dog that has passed a test. The use of hunting dogs is regulated by the government.",
+    "punkte": [
+      "Tracking: if the signs left after the shot are unfavourable for finding the animal, a blood-tracking dog must be called in.",
+      "There is a separate licence fee for using a hunting dog: CHF 149 for Swiss citizens and foreign nationals with a settlement permit and tax domicile in the canton, CHF 449 for other Swiss citizens and foreign nationals."
+    ],
+    "quellen": [
+      "gr_jagdg",
+      "gr_jagdv"
     ]
   }
 }

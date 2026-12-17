@@ -2,7 +2,7 @@
   "id": "fr",
   "kurz": "FR",
   "uebersetzt_aus": "de",
-  "original": "fb68e2931163",
+  "original": "3fc433626586",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -141,6 +141,40 @@
       "fr_faq_hhg",
       "fr_gesuch_ausbildner",
       "fr_gewerbe"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Friburgo devi tenere il tuo cane al guinzaglio nel bosco dal 1° aprile al 15 luglio e nella zona di tranquillità per la selvaggina La Berra dal 1° dicembre al 30 giugno. Fai in modo che il tuo cane non causi danni agli animali da reddito, agli animali domestici e agli animali che vivono in libertà, e lo hai sempre sotto controllo.",
+    "punkte": [
+      "Bosco: l'obbligo di guinzaglio vale dal 1° aprile al 15 luglio. Secondo l'Amt für Wald und Natur (ufficio dei boschi e della natura) il tuo cane deve essere sempre sotto controllo anche al di fuori di questo periodo.",
+      "Secondo un'informazione del Cantone del 2022, ogni infrazione all'obbligo di guinzaglio nel bosco può essere punita con una multa disciplinare e, nei casi più gravi, essere denunciata al Ministero pubblico.",
+      "Zona di tranquillità per la selvaggina La Berra: si trova sulla cresta Cousimbert-Berra-Auta-Chia. Dal 1° dicembre al 30 giugno vi vale l'obbligo di guinzaglio e resti sui sentieri autorizzati. Il Cantone pubblica una carta della zona.",
+      "Nelle riserve naturali valgono anche le loro prescrizioni.",
+      "Danni causati da un cane: chi subisce un danno agli animali causato da un cane lo annuncia all'Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW, ufficio della sicurezza alimentare e di veterinaria). Per i danni alla selvaggina e alle piante selvatiche, l'Amt für Wald und Natur e la polizia cantonale li annunciano all'LSVW.",
+      "Pascoli e colture: impedisci che il tuo cane li sporchi e rimuovi i suoi escrementi."
+    ],
+    "quellen": [
+      "fr_hhg",
+      "fr_hhr",
+      "fr_leine_news",
+      "fr_berra"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Friburgo un cane nato dopo il 1° gennaio 2024 e impiegato nella caccia deve seguire un corso obbligatorio di educazione cinofila del Freiburger Jagdverband (federazione friburghese dei cacciatori). Prima di poter essere impiegato nella caccia, ha bisogno di una valutazione di base «caccia» da parte di un'educatrice cinofila o di un educatore cinofilo per la caccia riconosciuti dall'Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW, ufficio della sicurezza alimentare e di veterinaria). I cani d'aiuto, militari, di polizia e da valanga, i cani dei guardiacaccia-guardapesca, i cani per la ricerca di animali feriti o morti e i cani da protezione del bestiame sono esentati dall'imposta sui cani.",
+    "punkte": [
+      "Cani da traccia: per la ricerca di selvaggina colpita o morta, la squadra con il cane da traccia deve portare con sé un attestato degli esami superati e aver svolto le esercitazioni annuali. Deve figurare nell'elenco del Freiburger Jagdverband per la stagione in corso.",
+      "Imposta sui cani: sono considerati cani d'aiuto i cani guida per ciechi e i cani per persone con disabilità che sono stati addestrati in un centro riconosciuto di pubblica utilità e che hanno lo scopo di favorire l'integrazione sociale e professionale della loro detentrice o del loro detentore. Sono esentati anche i cani impiegati nel soccorso attivo (p. es. cani da ricerca sotto le macerie, da valanga e da ricerca in superficie) e i cani del programma friburghese di prevenzione delle morsicature. L'esenzione vale anche per l'imposta sui cani del Comune.",
+      "Prova per l'esenzione dall'imposta: un attestato, rilasciato dall'LSVW per i cani d'aiuto e i cani del programma contro le morsicature, da un'istituzione riconosciuta dall'LSVW come di pubblica utilità per i cani da soccorso, dalla polizia cantonale per i cani della polizia, dall'Amt für Wald und Natur per i cani dei guardiacaccia-guardapesca, i cani per la ricerca di animali feriti e i cani da protezione del bestiame. Per i cani da traccia presenti un attestato degli esami superati vistato dall'Amt für Wald und Natur.",
+      "Le zone vietate ai cani e le zone con obbligo di guinzaglio dei Comuni non valgono per i cani d'aiuto e per i cani impiegati per interventi della polizia, della dogana, dell'esercito e di agenti di sicurezza con un'autorizzazione secondo il Concordato sulle imprese di sicurezza.",
+      "I cani d'aiuto e i cani della polizia sono esentati dalla valutazione della conducibilità.",
+      "Cani da protezione del bestiame: la legge cantonale sui cani non vale per loro, sono soggetti esclusivamente al diritto federale. L'esenzione dall'imposta sui cani vale comunque per loro.",
+      "Addestramento alla difesa nello sport cinofilo: l'LSVW disciplina la formazione in una direttiva. Provocare comportamenti aggressivi nel cane è vietato, tranne nei cani per addestramenti e interventi della polizia, della dogana, dell'esercito e di agenti di sicurezza con un'autorizzazione secondo il concordato."
+    ],
+    "quellen": [
+      "fr_jagdv",
+      "fr_hhg",
+      "fr_hhr"
     ]
   }
 }

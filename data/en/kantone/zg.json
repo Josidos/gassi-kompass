@@ -1,7 +1,7 @@
 {
   "id": "zg",
   "uebersetzt_aus": "de",
-  "original": "567c9e51b60b",
+  "original": "ad72fd4c7f85",
   "kurz": "ZG",
   "wald": {
     "saison": true,
@@ -115,6 +115,35 @@
     "quellen": [
       "zg_leistungsvereinbarungen",
       "ch_chch_fund"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Zug it is forbidden to let dogs hunt outside the ordinary hunt. A dog that is found chasing or hunting game may be killed by the game wardens. In the forest and at the forest edge, a leash requirement applies from 1 April to 31 July.",
+    "punkte": [
+      "If your dog chases or hunts game, you compensate the canton for the damage to the game population and reimburse its costs.",
+      "Disturbing wild animals is forbidden.",
+      "In nature reserves a leash requirement applies according to the Veterinärdienst, and in some of them dogs are not allowed at all.",
+      "If disturbance in game habitat areas exceeds a tolerable level and harms the life and well-being of the game, the Direktion des Innern (Directorate of the Interior) may restrict access to these areas for a limited time.",
+      "Anyone who intentionally breaks the Jagdgesetz (Hunting Act) or the Jagdverordnung (Hunting Ordinance), for example by letting a dog hunt outside the hunt or by disturbing wild animals, is punished with a fine of up to CHF 20 000."
+    ],
+    "quellen": [
+      "zg_jagdv",
+      "zg_jagdg",
+      "zg_hunde_seite"
+    ]
+  },
+  "aufgabe": {
+    "text": "The Jagdverordnung of the canton of Zug sets out which dogs are admitted for hunting. For tracking wounded game, the dog needs a passed test; for pointing, retrieving and water work, suitable training.",
+    "punkte": [
+      "Tracking game that has been shot at: only dogs that have passed a test; the minimum standard is the TKJ 500-metre overnight track.",
+      "Pointing, retrieving and water work: working hunting dogs with suitable training. The Direktion des Innern designates in the Jagdbetriebsvorschriften (hunting operation rules) which training is suitable.",
+      "Small-game hunting of furred game: working hunting dogs that give tongue on the scent or track.",
+      "Each licence holder may use at most one hunting dog. Only one dog may be used at a time at the burrow.",
+      "The Direktion des Innern may permit hunters to let their dogs search for game in the hunting area, for training or for a test, in the first three weeks of August.",
+      "When hunting deer and other large game, dogs may be taken along on a leash, unless the Jagdbetriebsvorschriften for hunting wild boar provide otherwise."
+    ],
+    "quellen": [
+      "zg_jagdv"
     ]
   }
 }

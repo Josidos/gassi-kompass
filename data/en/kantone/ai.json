@@ -1,7 +1,7 @@
 {
   "id": "ai",
   "uebersetzt_aus": "de",
-  "original": "f30fe9d0df28",
+  "original": "70c0f8ffafa5",
   "kurz": "AI",
   "wald": {
     "saison": false,
@@ -130,6 +130,39 @@
     ],
     "quellen": [
       "ar_vet_findeltiere"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Appenzell Innerrhoden, quiet periods are set for the wildlife quiet zones (Wildruhegebiete) Chalberer, Marwees and Brugger Wald, during which a leash requirement for dogs applies in principle. On the alpine pastures to which the Alpgesetz applies, your dog must be kept on a leash during the alpine season, except the dogs of the operators. Dogs that pursue game without authorisation may be killed by the game warden and by persons appointed by the warden.",
+    "punkte": [
+      "Wildlife quiet zones: during the quiet periods, a requirement to stay on paths and routes and a ban on hunting also apply there in principle. The Grosser Rat (Grand Council) sets the boundaries of the zones. It regulates general use and may provide for exceptions to the requirements and bans.",
+      "Alpine pastures: the leash requirement applies during the alpine season.",
+      "The Alpverordnung (Alpine Pasture Ordinance) names these alpine pastures, including, in the Fähnerengebiet, the pastures Bildstein and unterer Bildstein and the individual pastures Feusenalp, Göbsi, Ochsenhöhi and Stigershöhi.",
+      "You must not set your dog on animals.",
+      "If your dog threatens or attacks an animal, the person supervising it must intervene with all the means at their disposal."
+    ],
+    "quellen": [
+      "ai_jagdg",
+      "ai_alpv",
+      "ai_jav",
+      "ai_hug"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Appenzell Innerrhoden, service dogs of the army, the police and the border guard corps and assistance dogs for disabled people and guide dogs for the blind for which the Invalidenversicherung (disability insurance) provides benefits are exempt from the dog tax. Dogs guiding a blind person are exempt from the ban on dogs in rooms where food is processed, prepared, stored or handed out.",
+    "punkte": [
+      "Also exempt from the dog tax are blood-tracking dogs that have passed the test, belonging to the game wardens and the hunting inspectors, who the canton has tasked with searching for game that has been shot or wounded.",
+      "Also exempt are terrain and avalanche search dogs with a call-out commitment to the Alpine Rettung Schweiz (ARS, Swiss alpine rescue) and search and rescue dogs with a call-out commitment to REDOG.",
+      "Setting dogs on people or animals or deliberately provoking them is banned. The ban does not apply, by analogy, to hunting purposes, ordinary driving of livestock and training for a recognised protection dog test (Schutzhund).",
+      "Protection work (Schutzdienst): you report the start of your dog's protection work training to the district.",
+      "Blood-tracking dogs: for tracking by blood trail, blood-tracking dogs that have passed the test may be used, having passed at least one 500-metre test under the rules of the Technische Kommission für das Jagdhundewesen (technical commission for hunting dogs). When hunting, their handler may take them along on a leash with an annual permit from the hunting administrator.",
+      "Hunting dogs: in high-game hunting, apart from blood-tracking dogs that have passed the test under the rules above, dogs must not be taken along. In open lower-game hunting with voice, only hunting utility dogs that give voice on the trail or by sight are permitted.",
+      "Pointing dogs, retrieving dogs and earth-hunting dogs need training recognised by the hunting administration. Hunting utility dogs must be entered in the hunting licence with breed, sex, colour and call name; other dogs must not be used for hunting."
+    ],
+    "quellen": [
+      "ai_huv",
+      "ai_hug",
+      "ai_jav"
     ]
   }
 }

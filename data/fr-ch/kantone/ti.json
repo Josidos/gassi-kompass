@@ -2,7 +2,7 @@
   "id": "ti",
   "kurz": "TI",
   "uebersetzt_aus": "it",
-  "original": "d3326950ab99",
+  "original": "0ff98d0c6ede",
   "wald": {
     "saison": false,
     "text": "La Legge sui cani (loi sur les chiens) ne prévoit pas de période de laisse obligatoire en forêt. La règle générale vaut toute l'année : laisse dans les lieux fréquentés par le public ou par d'autres animaux.",
@@ -176,6 +176,37 @@
       "ti_uvc_professionali",
       "ti_rcani",
       "ti_uvc_corso"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton du Tessin, vous ne pouvez pas laisser errer votre chien, toute l'année. Font exception les chiens de chasse pendant les jours d'essai et pendant l'exercice de la chasse, dans le respect des règles sur l'utilisation des chiens à la chasse. Dans les districts francs et dans les autres zones où la chasse est interdite, les chiens doivent être tenus en laisse, sauf autorisation spéciale de l'Ufficio della caccia e della pesca (office de la chasse et de la pêche).",
+    "punkte": [
+      "Amende d'ordre en cas de non-respect de l'obligation de laisse dans les districts francs cantonaux : CHF 150.",
+      "Amende d'ordre pour avoir laissé errer un chien sans surveillance : CHF 100.",
+      "Les chiens en divagation sans surveillance, surpris à poursuivre le gibier, peuvent être abattus par les agents de la police de la chasse.",
+      "Les chiens errants qui divaguent à plus de trois cents mètres des bâtiments habités peuvent être capturés ou abattus par les agents de la police de la chasse, sans indemnisation de la part du canton. Les frais de capture ou d'abattage sont remboursés par le propriétaire à l'Ufficio della caccia e della pesca.",
+      "Les limites des districts francs sont signalées par des écriteaux ou par des marques rouge et jaune : le rouge indique la zone protégée.",
+      "Sur demande, l'Ufficio della caccia e della pesca peut autoriser à laisser errer les chiens sous surveillance dans des zones déterminées, où le gibier n'est pas effectivement dérangé."
+    ],
+    "quellen": [
+      "ti_rcaccia"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton du Tessin, l'obligation de laisse ne vaut pas pour certaines catégories de chiens pendant leur engagement dans leur domaine d'utilité spécifique : chiens de protection des troupeaux et de conduite du bétail, chiens de sauvetage, chiens des organes de police, de l'Office fédéral de la douane et de la sécurité des frontières et de l'armée, chiens pour personnes handicapées et chiens de chasse.",
+    "punkte": [
+      "Dans les espaces accessibles au public, les chiens des races soumises à des restrictions se conduisent un par un. Font exception, pendant leur engagement, les chiens de protection des troupeaux et de conduite du bétail, les chiens de sauvetage et les chiens de police, de douane et d'armée.",
+      "Vous ne payez pas l'impôt sur les chiens si le chien vous a été attribué comme moyen auxiliaire par l'Office de l'assurance-invalidité. Il en va de même pour les familles adoptives de ces chiens pendant la durée du séjour.",
+      "Sont aussi exonérés de l'impôt les détenteurs de chiens de service selon l'ordonnance fédérale sur la protection des animaux et de chiens de protection des troupeaux selon l'ordonnance fédérale sur la chasse.",
+      "Sont aussi exonérés de l'impôt les chiens engagés par l'Alpine Rescue Team, la Protezione civile (protection civile), le Soccorso Alpino Svizzero, la Società cani da traccia Canton Ticino, la Società Svizzera di Salvataggio (Sezione Lugano) et la Redog, si le détenteur dispose d'une attestation certifiant leur engagement d'intérêt public.",
+      "Chiens de chasse : pendant la chasse haute, la chasse tardive d'automne au cerf et au chevreuil et la chasse d'hiver au sanglier, il est interdit d'utiliser des chiens. Font exception les chiens de rouge spéciaux, uniquement pour la recherche du gibier blessé et après communication préalable à un agent de la police de la chasse ou à l'Ufficio della caccia e della pesca (office de la chasse et de la pêche).",
+      "Dans les zones fermées à la chasse et dans les champs cultivés, l'essai des chiens de chasse est interdit."
+    ],
+    "quellen": [
+      "ti_rcani",
+      "ti_lcani_rl",
+      "ti_rcaccia",
+      "ti_lcaccia"
     ]
   }
 }

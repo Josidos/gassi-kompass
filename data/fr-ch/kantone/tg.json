@@ -2,7 +2,7 @@
   "id": "tg",
   "kurz": "TG",
   "uebersetzt_aus": "de",
-  "original": "e9f7b015076f",
+  "original": "71dd8eaf277e",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -194,6 +194,39 @@
       "tg_hundev",
       "tg_vet_pgh",
       "tg_formulare_pgh"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton de Thurgovie, vous tenez votre chien en laisse en forêt et à la lisière du 1er avril au 31 juillet. Les chiens surpris en train de tuer un animal sauvage peuvent être abattus immédiatement sans avertissement. Les chiens surpris à plusieurs reprises en train de poursuivre des animaux sauvages peuvent être abattus.",
+    "punkte": [
+      "En cas de poursuite répétée : si la détentrice ou le détenteur peut être identifié sans difficulté ou si le chien est reconnaissable comme chien de chasse, guide d'aveugle, sanitaire ou de police, il ne peut être abattu qu'après un avertissement écrit à la détentrice ou au détenteur.",
+      "Selon la Jagdgesetz (loi sur la chasse), les organes de la police de la chasse ou les membres de la société de chasse peuvent abattre les chiens surpris en train de poursuivre du gibier en forêt.",
+      "L'abattage d'un chien doit être annoncé sans délai à la Jagd- und Fischereiverwaltung (administration de la chasse et de la pêche) et à la Kantonspolizei (police cantonale).",
+      "Votre chien ne doit pas être sans surveillance dans les forêts et à leur lisière. Si vous l'y laissez vagabonder sans surveillance, l'amende d'ordre est de CHF 200.",
+      "Si vous promenez votre chien sans laisse en forêt ou à la lisière du 1er avril au 31 juillet, l'amende d'ordre est de CHF 100."
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev",
+      "tg_jagdg",
+      "tg_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton de Thurgovie, l'obligation de laisse du 1er avril au 31 juillet en forêt et à la lisière ne s'applique pas aux chiens de chasse et de protection des troupeaux ni aux chiens de service de la police et du sauvetage en intervention et pendant la formation. Sont exonérés de l'impôt sur les chiens en tant que chiens d'utilité les chiens de service, guides d'aveugles, pour personnes handicapées, de sauvetage, de protection des troupeaux, de conduite des troupeaux et de chasse, si vous apportez la preuve. La commune décide de l'exonération et peut aussi accepter d'autres preuves que celles que mentionne l'ordonnance.",
+    "punkte": [
+      "Chiens de service : chiens que l'armée suisse, l'Office fédéral de la douane et de la sécurité des frontières (OFDF) ou la police utilisent à des fins de service, et chiens utilisés à des fins de lutte contre les épizooties, de protection de l'environnement, de police forestière ou de police de la chasse. Une confirmation du service compétent fait office de preuve.",
+      "Chiens guides d'aveugles et chiens pour personnes handicapées : chiens qu'une personne malvoyante ou une personne limitée physiquement ou mentalement, ou une personne de son ménage, détient et dont cette personne a besoin dans sa vie quotidienne, pour les chiens pour personnes handicapées aussi pour atténuer ses infirmités. Une confirmation de l'office AI compétent ou du médecin traitant fait office de preuve.",
+      "Chiens de sauvetage : chiens utilisés dans le sauvetage comme chiens sanitaires, de catastrophe, de recherche ou similaires. Une confirmation de l'organisation de sauvetage fait office de preuve.",
+      "Chiens de protection des troupeaux : font office de preuve l'examen d'aptitude de chien de protection des troupeaux réussi et la désignation comme « chien de protection des troupeaux reconnu » dans la banque de données selon la loi sur les épizooties. Chiens de conduite des troupeaux : chiens qui conduisent des animaux de rente détenus à titre commercial et qui appartiennent à une race de chiens de conduite reconnue par la FCI ou à une race de bouviers suisses, ou qui sont des croisements entre ces races. Font office de preuve une confirmation de l'office de l'agriculture et un certificat d'ascendance.",
+      "Chiens de chasse : chiens qu'une personne autorisée à chasser détient et qui sont admis pour la chasse ou la recherche au sang. Le permis de chasse valable fait office de preuve.",
+      "Un chien qui a été exonéré de l'impôt le reste jusqu'à sa mort.",
+      "Recherche au sang : les chiens peuvent être engagés à tout moment pour rechercher des animaux sauvages sur lesquels on a tiré ou qui sont blessés. Pour cela, ils ont besoin d'une admission de la Jagd- und Fischereiverwaltung et doivent participer chaque année à au moins un exercice de chiens de recherche au sang organisé en Suisse. La Jagd- und Fischereiverwaltung règle les exceptions."
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev",
+      "tg_jagdv"
     ]
   }
 }

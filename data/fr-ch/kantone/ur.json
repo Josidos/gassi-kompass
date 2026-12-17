@@ -2,7 +2,7 @@
   "id": "ur",
   "kurz": "UR",
   "uebersetzt_aus": "de",
-  "original": "ab5eac2c49b6",
+  "original": "32314d53a390",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -141,6 +141,33 @@
     ],
     "quellen": [
       "ur_vdu_tierschutz"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton d'Uri, la laisse est obligatoire pour les chiens du 1er avril au 31 juillet en forêt et jusqu'à 50 m de la lisière. Le garde-faune ou une personne mandatée peut mettre hors d'état de nuire les chiens dont il est prouvé qu'ils poursuivent le gibier, si leur propriétaire a déjà été averti.",
+    "punkte": [
+      "Le garde-faune ou la personne mandatée le signale immédiatement à l'Amt für Forst und Jagd (office des forêts et de la chasse).",
+      "Dans des situations extraordinaires pour le gibier, la Sicherheitsdirektion (direction de la sécurité) peut ordonner la laisse obligatoire pour les chiens dans certaines zones et pour certaines périodes.",
+      "Le gibier doit être protégé contre les dérangements qui nuisent à sa vie et à sa prospérité, en particulier dans les habitats sensibles comme les zones de tranquillité et les lieux de reproduction.",
+      "Quiconque enfreint, intentionnellement ou par négligence, la Jagdverordnung ou les actes et décisions qui en découlent est puni d'une amende, pour autant que la contravention ne soit pas déjà sanctionnée par le droit fédéral.",
+      "Chiens de protection des troupeaux: un communiqué de presse de 2019, diffusé par l'Amt für Landwirtschaft (office de l'agriculture), recommande de ne pas emmener de chiens dans les régions où des chiens de protection des troupeaux protègent des troupeaux. Si vous rencontrez des chiens de protection des troupeaux, il recommande de rester calme, d'attendre qu'ils se soient calmés, de contourner si possible le troupeau et les chiens et, en cas de doute, de faire demi-tour."
+    ],
+    "quellen": [
+      "ur_kjsv",
+      "ur_herdenschutzhund_mm"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton d'Uri, les chiens de travail sont exemptés de la laisse obligatoire en forêt et jusqu'à 50 m de la lisière du 1er avril au 31 juillet. À la chasse au gros gibier, seuls les chiens de rouge ayant réussi l'examen sont autorisés pour rechercher le gibier blessé par balle.",
+    "punkte": [
+      "Pour la chasse au petit gibier, les chiens de chasse à voix sur la piste et les chiens de terrier sont admis; pour la chasse au gibier d'eau, les chiens d'arrêt et les chiens rapporteurs.",
+      "Un émolument de CHF 110 est à payer pour chaque chien utilisé à la chasse. Les chiens de rouge ayant réussi l'examen et reconnus par l'Amt für Forst und Jagd en sont exemptés. Lors de la délivrance de la patente de chasse, la carte d'identité du chien (Hundeausweis) coûte CHF 10.",
+      "Les chiens de chasse ne peuvent être dressés que dans les secteurs attribués par un organe de la garde-faune.",
+      "Pour la recherche de gibier blessé par balle, la chasseuse ou le chasseur doit requérir un chien de rouge ayant réussi l'examen."
+    ],
+    "quellen": [
+      "ur_kjsv",
+      "ur_jbv"
     ]
   }
 }

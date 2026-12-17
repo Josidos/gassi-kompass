@@ -1,7 +1,7 @@
 {
   "id": "sh",
   "uebersetzt_aus": "de",
-  "original": "ac755d64fbac",
+  "original": "a74f85df0d5b",
   "kurz": "SH",
   "wald": {
     "saison": true,
@@ -152,6 +152,35 @@
     "quellen": [
       "sh_vet_fund",
       "sh_hundeg"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Schaffhausen it is forbidden to set your dog on animals or to let it run unsupervised in freely accessible areas. The hunting supervision and those with hunting rights may, under certain conditions, shoot stray dogs without an owner and dogs that are chasing or hunting game and cannot be caught.",
+    "punkte": [
+      "Shooting: Officers of the hunting supervision and those with hunting rights may shoot such dogs without compensation if they pose an immediate danger to game or if warnings to the owner have repeatedly been unsuccessful.",
+      "If your dog attacks or chases an animal, you must, as the person supervising it, intervene with every means at your disposal.",
+      "In the forest and in its immediate vicinity you keep your dog at heel, and on a leash (lead) during the breeding and nesting season.",
+      "In the immediate vicinity of pastures with animals on them, your dog must be on a leash.",
+      "Breaches of the Hundegesetz may be punished with a fine of up to CHF 10'000, in minor cases with a reprimand."
+    ],
+    "quellen": [
+      "sh_hundeg",
+      "sh_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Schaffhausen, the duties and bans of the Hundegesetz on supervision, access, leash, dog mess and noise do not apply to the dutiful use of dogs in public service and within the framework of hunting legislation. Service dogs, disaster and guide dogs and registered tracking dogs for wounded game are exempt from the dog tax (Hundeabgabe).",
+    "punkte": [
+      "Dog tax (Hundeabgabe): Exempt are service dogs of the army, the customs and police bodies, disaster and guide dogs, and dogs registered as tracking dogs for wounded game in a hunting district of the canton.",
+      "School playgrounds: The ban on access does not apply to organised visits for educational purposes where dogs are taken along. The school management may, on request, exempt further dogs from the ban.",
+      "Hunting dogs: Except at drive hunts, they may be used only for tracking wounded game, pointing and retrieving, hunting at the burrow and special hunts for wild boar, and only if they are trained and tested to the minimum standards of the Arbeitsgemeinschaft für das Jagdhundewesen (AGJ-TKJ, working group for hunting dogs). The cantonal hunting authority decides on exceptions.",
+      "Drive hunts: Dogs that give tongue on the scent and track are permitted, namely short-legged hounds (Niederlaufhunde), Dachshunds, German Hunting Terriers, Fox Terriers, Deutsche Wachtel (German Spaniels), Spaniels and Beagles, and scenthounds with a recognised pedigree certificate, or dogs with a height at the withers of at most 38 cm.",
+      "Tracking wounded game: Every hunting party must have a dog tested for tracking available and must notify the cantonal hunting authority of it, together with its handler. The authority decides on admission and keeps a register. If it is not beyond doubt that an animal that has been shot at is unhurt, the hunting party must carry out, or have carried out, a search with a dog entered in the cantonal register."
+    ],
+    "quellen": [
+      "sh_hundeg",
+      "sh_jagdv",
+      "sh_jagdg"
     ]
   }
 }

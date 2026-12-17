@@ -1,7 +1,7 @@
 {
   "id": "fr",
   "uebersetzt_aus": "de",
-  "original": "fb68e2931163",
+  "original": "3fc433626586",
   "kurz": "FR",
   "wald": {
     "saison": true,
@@ -141,6 +141,40 @@
       "fr_faq_hhg",
       "fr_gesuch_ausbildner",
       "fr_gewerbe"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Fribourg, you must keep your dog on a leash in the forest from 1 April to 15 July, and in the La Berra wildlife quiet zone (Wildruhezone) from 1 December to 30 June. You make sure your dog does not cause harm to farm animals, pets and free-living animals, and you have it under control at all times.",
+    "punkte": [
+      "Forest: The leash requirement applies from 1 April to 15 July. According to the Amt für Wald und Natur (office for forests and nature), your dog must be under control at all times outside this period too.",
+      "According to a notice from the canton from 2022, any breach of the leash requirement in the forest can be punished with a fixed penalty and, in more serious cases, reported to the public prosecutor's office.",
+      "La Berra wildlife quiet zone: It lies on the mountain ridge Cousimbert-Berra-Auta-Chia. From 1 December to 30 June, the leash requirement applies there, and you stay on the authorised paths. The canton publishes a map of the zone.",
+      "In nature reserves, their own rules also apply.",
+      "Damage caused by a dog: Anyone who suffers damage to animals caused by a dog reports it to the Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW, food safety and veterinary office). For damage to game and wild plants, the Amt für Wald und Natur and the cantonal police report it to the LSVW.",
+      "Pastures and crops: You prevent your dog from fouling them, and you remove its dog mess."
+    ],
+    "quellen": [
+      "fr_hhg",
+      "fr_hhr",
+      "fr_leine_news",
+      "fr_berra"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Fribourg, a dog born after 1 January 2024 and used for hunting must take a compulsory dog training course of the Freiburger Jagdverband (Fribourg hunting association). Before it may be used for hunting, it needs a basic «hunting» assessment by a dog trainer for hunting who is recognised by the Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW, food safety and veterinary office). Assistance, army, police and avalanche dogs, dogs of the game and fishing wardens, dogs for tracking wounded or dead animals and livestock guardian dogs are exempt from the dog tax.",
+    "punkte": [
+      "Blood-tracking dogs: For tracking game that has been shot or has died, the blood-tracking dog team must carry a certificate of the passed tests and have carried out the annual exercises. It must be on the list of the Freiburger Jagdverband for the current season.",
+      "Dog tax: Assistance dogs are guide dogs for the blind and dogs for people with disabilities that were trained in a centre recognised as non-profit and whose aim is the social and professional integration of their owner. Also exempt are dogs used for active rescue (e.g. rubble search, avalanche and area search dogs) and dogs in the Fribourg programme for preventing bite injuries. The exemption also applies to the municipality's dog tax.",
+      "Proof of the tax exemption: a certificate, from the LSVW for assistance dogs and dogs of the bite prevention programme, from an institution recognised by the LSVW as non-profit for rescue dogs, from the cantonal police for police dogs, from the Amt für Wald und Natur for dogs of the game and fishing wardens, dogs for tracking wounded game and livestock guardian dogs. For blood-tracking dogs, you present a certificate of the passed tests endorsed by the Amt für Wald und Natur.",
+      "Dog ban zones and zones with a leash requirement of the municipalities do not apply to assistance dogs and to dogs used for operations of the police, customs, the army and security officers with a permit under the Konkordat über die Sicherheitsunternehmen (intercantonal agreement on security companies).",
+      "Assistance dogs and police dogs are exempt from the assessment of how well they can be handled.",
+      "Livestock guardian dogs: The cantonal dog act does not apply to them; they are subject only to federal law. The exemption from the dog tax still applies to them.",
+      "Protection work in dog sports: The LSVW regulates the training in a directive. Provoking aggressive behaviour in the dog is banned, except in dogs for training and operations of the police, customs, the army and security officers with a permit under the Konkordat."
+    ],
+    "quellen": [
+      "fr_jagdv",
+      "fr_hhg",
+      "fr_hhr"
     ]
   }
 }

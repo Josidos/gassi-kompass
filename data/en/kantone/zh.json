@@ -1,7 +1,7 @@
 {
   "id": "zh",
   "uebersetzt_aus": "de",
-  "original": "5485f04b96c4",
+  "original": "228fca667e94",
   "kurz": "ZH",
   "wald": {
     "saison": true,
@@ -176,6 +176,21 @@
       "zh_betreuung",
       "zh_ausbildner",
       "zh_vet"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Zurich, you must report to the Veterinäramt if you keep a dog that is being trained as a protection dog. For certain service, rescue, companion, assistance, therapy and guide dogs, you pay no dog tax to the municipality.",
+    "punkte": [
+      "Protection dog: After your report, the Veterinäramt has the dog entered in the AMICUS dog database. The entry is free of charge.",
+      "You pay no dog tax for service dogs of the police and prison staff, for military dogs and for service dogs of the border guard corps.",
+      "You pay no dog tax for trained blood-tracking, search and rescue, avalanche and disaster dogs, as long as there is a public interest in keeping them.",
+      "You pay no dog tax for companion and assistance dogs for people with motor disabilities and for therapy dogs, if suitable training and regular use are proven.",
+      "You pay no dog tax for guide dogs from a guide dog school recognised by the invalidity insurance."
+    ],
+    "quellen": [
+      "zh_schutzhund",
+      "zh_vet",
+      "zh_broschuere"
     ]
   }
 }

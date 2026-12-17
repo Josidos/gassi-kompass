@@ -2,7 +2,7 @@
   "id": "zg",
   "kurz": "ZG",
   "uebersetzt_aus": "de",
-  "original": "567c9e51b60b",
+  "original": "ad72fd4c7f85",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -115,6 +115,35 @@
     "quellen": [
       "zg_leistungsvereinbarungen",
       "ch_chch_fund"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton de Zoug, il est interdit de laisser chasser des chiens en dehors de la chasse ordinaire. Un chien surpris en train de braconner peut être abattu par la Wildhut (garde-faune). En forêt et à la lisière, la laisse est obligatoire du 1er avril au 31 juillet.",
+    "punkte": [
+      "Si votre chien braconne, vous remboursez au canton le dommage causé aux effectifs de gibier et lui remboursez les frais engagés.",
+      "Il est interdit de déranger les animaux sauvages.",
+      "Dans les réserves naturelles, la laisse est obligatoire selon le Veterinärdienst, et dans certaines, les chiens ne sont pas du tout admis.",
+      "Si les dérangements dans les zones de séjour du gibier dépassent la mesure supportable et nuisent à la vie et à la prospérité du gibier, la Direktion des Innern (Direction de l'intérieur) peut limiter dans le temps l'accès à ces zones.",
+      "Quiconque enfreint intentionnellement le Jagdgesetz (loi sur la chasse) ou la Jagdverordnung (ordonnance sur la chasse), par exemple en laissant chasser son chien en dehors de la chasse ou en dérangeant des animaux sauvages, est puni d'une amende jusqu'à CHF 20 000."
+    ],
+    "quellen": [
+      "zg_jagdv",
+      "zg_jagdg",
+      "zg_hunde_seite"
+    ]
+  },
+  "aufgabe": {
+    "text": "La Jagdverordnung du canton de Zoug fixe quels chiens sont admis à la chasse. Pour la recherche au sang, le chien doit avoir réussi un examen ; pour l'arrêt, le rapport et le travail dans l'eau, il lui faut une formation appropriée.",
+    "punkte": [
+      "Recherche au sang sur le gibier touché par un tir : uniquement des chiens ayant réussi l'examen ; le standard minimal est la piste d'une nuit de 500 m de la TKJ.",
+      "Arrêt, rapport et travail dans l'eau : chiens de chasse d'utilité ayant une formation appropriée. La Direktion des Innern désigne dans les Jagdbetriebsvorschriften (prescriptions sur l'exploitation de la chasse) les formations qui sont appropriées.",
+      "Chasse au petit gibier sur le gibier à poil : chiens de chasse d'utilité qui donnent de la voix sur la trace ou la piste.",
+      "Chaque titulaire de patente ne peut engager qu'un seul chien de chasse au maximum. Au terrier, un seul chien peut être engagé à la fois.",
+      "La Direktion des Innern peut autoriser les chasseuses et chasseurs à faire chercher du gibier par leurs chiens dans le territoire de chasse, pour le dressage ou pour un examen, pendant les trois premières semaines d'août.",
+      "À la chasse au cerf et à l'autre gros gibier, les chiens peuvent être emmenés en laisse, pour autant que les Jagdbetriebsvorschriften ne prévoient pas autre chose pour la chasse au sanglier."
+    ],
+    "quellen": [
+      "zg_jagdv"
     ]
   }
 }

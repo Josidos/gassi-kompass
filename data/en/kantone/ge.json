@@ -1,7 +1,7 @@
 {
   "id": "ge",
   "uebersetzt_aus": "fr",
-  "original": "5da4194b20ef",
+  "original": "b6dee5e53919",
   "kurz": "GE",
   "wald": {
     "saison": true,
@@ -40,7 +40,7 @@
       "premises for the sale or consumption of food",
       "the lawns, flower beds and plantings of public promenades, gardens and parks",
       "public parks designated as closed to dogs",
-      "nature reserves (except by derogation in the management plan), forest reserves and areas under an official ban (secteurs mis à ban)",
+      "nature reserves (except by derogation in the management plan), forest reserves and areas placed off limits (secteurs mis à ban)",
       "from October to March, the banks and the water within the perimeter of the waterfowl reserve (the harbour and the course of the Rhône) and in the valleys of the Laire and the Allondon, according to the signs",
       "all crops"
     ],
@@ -209,6 +209,42 @@
       "ge_educateur",
       "ge_lchiens",
       "ge_rchiens"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Geneva, your dog must not threaten or disturb wildlife: you keep control of it and limit its running free according to the place and time. In the forest, dogs must be kept on a leash from 1 April to 15 July. A dog caught in the act of hunting that cannot be caught may be shot.",
+    "punkte": [
+      "During the breeding periods of wildlife, and at its crossing and resting places, you keep your dog at a good distance to avoid any disturbance to the animals.",
+      "You take the necessary precautions so that your dog cannot escape from you, or injure, threaten or chase other animals, or harm wildlife. The office cantonal de l'agriculture et de la nature (cantonal office for agriculture and nature) is authorised to take any useful measure against dogs whose behaviour is likely to attack wildlife.",
+      "Waterfowl and migratory bird reserve of the harbour and the course of the Rhône: dogs must be kept on a leash. From October to March, they are not allowed on the banks and in the water within the perimeter of the reserve and in the valleys of the Laire and the Allondon, according to the signs. The office cantonal may lift these restrictions in whole or in part if the protection objectives are not put at risk.",
+      "Dogs are not allowed in nature reserves, except by derogation set in the management plans, nor in forest reserves and in areas placed off limits (secteurs mis à ban). The canton advises you to find out before your walk and to follow the signs on the ground (page as of 2023).",
+      "Dogs are not allowed in any cultivated field. You report to the canton any injuries your dog causes to farm animals or wildlife.",
+      "Offences against the loi sur la faune (Wildlife Act) are punishable by a fine. The law does not set the amount."
+    ],
+    "quellen": [
+      "ge_lfaune",
+      "ge_rfaune",
+      "ge_rchiens",
+      "ge_lchiens",
+      "ge_promenade",
+      "ge_chien_nature"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Geneva, places closed to dogs remain accessible to people whose movement requires a guide dog for the blind or the dog of a person with a disability. Assistance dogs and certain working dogs are exempt from the cantonal dog tax.",
+    "punkte": [
+      "Cantonal tax: in particular, assistance dogs for people with disabilities and working dogs of the army, the police, customs, environmental wardens or rescue services are exempt.",
+      "Test de maîtrise et de comportement (TMC, control and behaviour test): the department may grant an exemption for guide dogs for the blind and dogs of people with disabilities, where the training is judged equivalent.",
+      "Intervention dogs of the police and security companies: only approved dog trainers are authorised to teach canine skills to their handlers. A dog of a security company that has definitively failed the aptitude test, or that can no longer be used for this activity, must pass the TMC.",
+      "Pointing dogs: from 15 August to 30 September, on Wednesdays and Thursdays, owners who live in the canton may train them on land more than one kilometre from the border, unless the Conseil d'État (cantonal government) has banned training there, and subject to the restrictions above (in particular keeping a good distance during breeding periods). This training must not harm wildlife or crops.",
+      "Dog sports: dog sport clubs must use, for their training and competitions, land approved for this purpose by the office cantonal de l'agriculture et de la nature."
+    ],
+    "quellen": [
+      "ge_rchiens",
+      "ge_lchiens",
+      "ge_impot_qui",
+      "ge_impot_calcul",
+      "ge_rfaune"
     ]
   }
 }

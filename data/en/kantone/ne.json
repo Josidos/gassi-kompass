@@ -1,7 +1,7 @@
 {
   "id": "ne",
   "uebersetzt_aus": "fr",
-  "original": "c0693bda16d5",
+  "original": "e8265d67fe84",
   "kurz": "NE",
   "wald": {
     "saison": true,
@@ -134,6 +134,41 @@
     ],
     "quellen": [
       "ne_animaux"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Neuchâtel, it is prohibited to let dogs roam, search for, pursue or hunt wild animals. From 15 April to 30 June, dogs must be kept on a leash in the forest. In the cantonal nature reserves, they must be kept on a leash.",
+    "punkte": [
+      "Your dog must not disturb wildlife. If you cannot control it at all times by voice or gesture, it must be kept on a leash.",
+      "Wildlife police officers can seize a dog found roaming, searching for, pursuing or hunting wild animals and put it in the pound at your expense. You are informed immediately.",
+      "If you do not collect your dog within the set period after being formally asked to do so, the service decides what happens to the dog.",
+      "The cantonal nature reserves are those of Creux-du-Van, Combe-Biosse, Bois des Lattes (with a zone of 100 metres around its forest edge), Bas-Lac and Parc sauvage de la Vieille Thielle. Their boundaries are marked on the ground with signs and markers.",
+      "In these reserves, it is prohibited to disturb the animals. A breach of the decree on the reserves is punishable by a fine of up to CHF 2000.",
+      "The Service de la faune, des forêts et de la nature (SFFN, wildlife, forestry and nature service) asks, in a 2013 notice, that dogs be kept on a leash mainly in winter, especially when there is snow.",
+      "An offence against the loi sur la faune sauvage (wildlife act) is punishable by a fine of up to CHF 40 000."
+    ],
+    "quellen": [
+      "ne_lfs",
+      "ne_relfs",
+      "ne_reserves",
+      "ne_hiver_laisse"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Neuchâtel, several dogs with a special task are exempt from any tax, in particular assistance or alert dogs, police dogs, recognised disaster dogs and livestock guardian dogs subsidised by the Confederation. For hunting, the hunting regulation sets when dogs can be tested and where hunters must keep them on a leash.",
+    "punkte": [
+      "Assistance or alert dogs for people with disabilities or chronic illnesses: exempt from any tax if they have a certificate from an organisation approved by the service. Only dogs trained to detect the warning signs of hypoglycaemia, hyperglycaemia and epilepsy can be considered alert dogs.",
+      "Also exempt from any tax: police dogs whose owner is a member of a recognised police force, dogs recognised by the Confederation as fit for military service and working dogs of the border guards.",
+      "Also exempt from any tax: recognised disaster dogs and livestock guardian dogs subsidised by the Confederation.",
+      "Animal-assisted therapy: only dogs kept by a certified animal-assisted therapist and used for therapeutic purposes are exempt from all taxes. A person is certified if they have training provided by an organisation approved by the service.",
+      "Hunting: at the end of training or testing, pointing or retrieving dogs can be tested from 18 August to the opening date of the feathered game hunt, hounds from 1 September to the opening date of the general land hunt.",
+      "Outside these periods, dog trials, training sessions and competitions can only take place with the permission of the service, for a fee. Dogs cannot be tested during the periods and in the places where hunting is prohibited.",
+      "To cross a reserve or enter it, hunters must keep their dogs on a leash. Any dog that enters a reserve must be called back immediately by its owner or by the person to whom it was entrusted."
+    ],
+    "quellen": [
+      "ne_lchiens",
+      "ne_relchiens",
+      "ne_rch"
     ]
   }
 }

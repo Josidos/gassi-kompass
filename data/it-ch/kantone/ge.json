@@ -2,7 +2,7 @@
   "id": "ge",
   "kurz": "GE",
   "uebersetzt_aus": "fr",
-  "original": "5da4194b20ef",
+  "original": "b6dee5e53919",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -209,6 +209,42 @@
       "ge_educateur",
       "ge_lchiens",
       "ge_rchiens"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Ginevra il tuo cane non deve costituire una minaccia o un disturbo per la selvaggina: ne mantieni il controllo e limiti i suoi spostamenti liberi secondo i luoghi e i momenti. Nel bosco l'obbligo di guinzaglio vale dal 1° aprile al 15 luglio. Un cane sorpreso mentre caccia e che non può essere catturato può essere abbattuto.",
+    "punkte": [
+      "Durante i periodi di riproduzione della selvaggina e nei luoghi di passaggio e di riposo di questa, tieni il tuo cane a debita distanza, per evitare ogni disturbo agli animali.",
+      "Prendi le precauzioni necessarie affinché il tuo cane non possa sfuggirti, né ferire, minacciare o inseguire gli altri animali, né arrecare pregiudizio alla fauna selvatica. L'office cantonal de l'agriculture et de la nature (ufficio cantonale dell'agricoltura e della natura) è autorizzato a prendere ogni misura utile contro i cani il cui comportamento è tale da aggredire la fauna.",
+      "Riserva di uccelli acquatici e migratori della rada e del corso del Rodano: i cani devono essere tenuti al guinzaglio. Da ottobre a marzo non sono ammessi sulle rive e nell'acqua, nel perimetro della riserva e nelle valli della Laire e dell'Allondon, secondo la segnaletica. L'office cantonal può revocare queste restrizioni in tutto o in parte se gli obiettivi di protezione non sono messi in discussione.",
+      "I cani non sono ammessi nelle riserve naturali, salvo deroghe fissate nei piani di gestione, né nelle riserve forestali e nei settori con divieto di accesso (secteurs mis à ban). Il Cantone consiglia di informarsi prima della passeggiata e di seguire la segnaletica sul terreno (stato della pagina: 2023).",
+      "I cani non sono ammessi in nessuna coltura. Annunci al Cantone le ferite che il tuo cane infligge agli animali da reddito o alla fauna selvatica.",
+      "Le infrazioni alla loi sur la faune (legge sulla fauna) sono punibili con la multa. La legge non ne fissa l'importo."
+    ],
+    "quellen": [
+      "ge_lfaune",
+      "ge_rfaune",
+      "ge_rchiens",
+      "ge_lchiens",
+      "ge_promenade",
+      "ge_chien_nature"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Ginevra i luoghi vietati ai cani restano accessibili alle persone i cui spostamenti richiedono un cane guida per ciechi o il cane di una persona con disabilità. I cani d'assistenza e alcuni cani da utilità sono esenti dall'imposta cantonale sui cani.",
+    "punkte": [
+      "Imposta cantonale: sono esenti in particolare i cani d'assistenza per persone con disabilità e i cani da utilità dell'esercito, della polizia, delle dogane, dei guardiani dell'ambiente o del soccorso.",
+      "Test de maîtrise et de comportement (TMC, test di padronanza e di comportamento): il dipartimento può concedere una dispensa per i cani guida per ciechi e per persone con disabilità, in caso di formazione ritenuta equivalente.",
+      "Cani d'intervento della polizia e delle imprese di sicurezza: solo i monitori cinofili riconosciuti sono autorizzati a insegnare la cinologia ai loro conduttori. Un cane di un'impresa di sicurezza che ha definitivamente fallito il test di idoneità, o che non può più essere impiegato per questa attività, deve superare il TMC.",
+      "Cani da ferma: dal 15 agosto al 30 settembre, il mercoledì e il giovedì, i detentori domiciliati nel Cantone possono addestrarli sui terreni situati a più di un chilometro dal confine, salvo se il Conseil d'État (Consiglio di Stato) vi ha vietato l'addestramento, e fatte salve le restrizioni summenzionate (in particolare la debita distanza durante i periodi di riproduzione). Questi addestramenti non devono pregiudicare né la fauna né le colture.",
+      "Sport cinofilo: le società cinofile devono utilizzare, per i loro addestramenti e le loro gare, terreni riconosciuti a tal fine dall'office cantonal de l'agriculture et de la nature."
+    ],
+    "quellen": [
+      "ge_rchiens",
+      "ge_lchiens",
+      "ge_impot_qui",
+      "ge_impot_calcul",
+      "ge_rfaune"
     ]
   }
 }

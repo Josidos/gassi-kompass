@@ -2,7 +2,7 @@
   "id": "tg",
   "kurz": "TG",
   "uebersetzt_aus": "de",
-  "original": "e9f7b015076f",
+  "original": "71dd8eaf277e",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -194,6 +194,39 @@
       "tg_hundev",
       "tg_vet_pgh",
       "tg_formulare_pgh"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Turgovia dal 1° aprile al 31 luglio conduci il tuo cane al guinzaglio nel bosco e al margine del bosco. I cani sorpresi mentre sbranano un animale selvatico possono essere abbattuti subito senza ammonimento. I cani sorpresi più volte mentre inseguono animali selvatici possono essere abbattuti.",
+    "punkte": [
+      "In caso di inseguimento ripetuto: se la detentrice o il detentore può essere individuato senza difficoltà o se il cane è riconoscibile come cane da caccia, guida per ciechi, sanitario o di polizia, può essere abbattuto solo dopo un ammonimento scritto alla detentrice o al detentore.",
+      "Secondo la Jagdgesetz (legge sulla caccia), gli organi della polizia della caccia o i membri della società di caccia possono abbattere i cani sorpresi mentre inseguono selvaggina nel bosco.",
+      "L'abbattimento di un cane deve essere annunciato senza indugio alla Jagd- und Fischereiverwaltung (amministrazione della caccia e della pesca) e alla Kantonspolizei (polizia cantonale).",
+      "Il tuo cane non deve essere incustodito nei boschi e ai margini del bosco. Se lo lasci vagare lì senza sorveglianza, la multa disciplinare è di CHF 200.",
+      "Se porti il tuo cane senza guinzaglio nel bosco o al margine del bosco dal 1° aprile al 31 luglio, la multa disciplinare è di CHF 100."
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev",
+      "tg_jagdg",
+      "tg_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Turgovia l'obbligo di guinzaglio dal 1° aprile al 31 luglio nel bosco e al margine del bosco non vale per i cani da caccia e da protezione del bestiame né per i cani di servizio della polizia e del soccorso durante l'impiego e l'addestramento. Sono esenti dall'imposta sui cani come cani da utilità i cani di servizio, guida per ciechi, per persone con disabilità, da salvataggio, da protezione del bestiame, da conduzione del bestiame e da caccia, se ne fornisci la prova. Sull'esenzione decide il Comune, che può accettare anche prove diverse da quelle indicate nell'ordinanza.",
+    "punkte": [
+      "Cani di servizio: cani che l'esercito svizzero, l'Ufficio federale della dogana e della sicurezza dei confini (UDSC) o la polizia impiegano per scopi di servizio, e cani per scopi di lotta contro le epizoozie, di protezione dell'ambiente, di polizia forestale o di polizia della caccia. Come prova vale una conferma del servizio competente.",
+      "Cani guida per ciechi e cani per persone con disabilità: cani che una persona ipovedente o con limitazioni fisiche o mentali, o una persona del suo nucleo familiare, detiene e di cui questa persona ha bisogno nella vita quotidiana, nel caso dei cani per persone con disabilità anche per attenuare i suoi disturbi. Come prova vale una conferma dell'ufficio AI competente o del medico curante.",
+      "Cani da salvataggio: cani impiegati nel soccorso come cani sanitari, da catastrofe, da ricerca o simili. Come prova vale una conferma dell'organizzazione di soccorso.",
+      "Cani da protezione del bestiame: come prova valgono l'esame di idoneità superato come cane da protezione del bestiame e la designazione come «cane da protezione del bestiame riconosciuto» nella banca dati secondo la legge sulle epizoozie. Cani da conduzione del bestiame: cani che conducono animali da reddito detenuti a titolo professionale e che appartengono a una razza di cani da conduzione riconosciuta dalla FCI o a una razza di bovari svizzeri, oppure sono incroci tra queste razze. Come prova valgono una conferma dell'ufficio dell'agricoltura e un certificato di discendenza.",
+      "Cani da caccia: cani che una persona autorizzata a cacciare detiene e che sono ammessi per la caccia o per il recupero della selvaggina ferita. Come prova vale la licenza di caccia valida.",
+      "Un cane che è stato esentato dall'imposta lo resta fino alla sua morte.",
+      "Recupero della selvaggina ferita: i cani possono essere impiegati in qualsiasi momento per il recupero di animali selvatici a cui è stato sparato o feriti. Per questo hanno bisogno di un'ammissione della Jagd- und Fischereiverwaltung e devono partecipare ogni anno ad almeno un'esercitazione di cani da traccia organizzata in Svizzera. Le eccezioni le regola la Jagd- und Fischereiverwaltung."
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev",
+      "tg_jagdv"
     ]
   }
 }

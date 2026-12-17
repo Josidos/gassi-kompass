@@ -2,7 +2,7 @@
   "id": "vd",
   "kurz": "VD",
   "uebersetzt_aus": "fr",
-  "original": "53bf786f6b79",
+  "original": "aefa4cef3af6",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -161,6 +161,34 @@
       "vd_protection",
       "vd_form_pension",
       "vd_educateurs"
+    ]
+  },
+  "wild": {
+    "text": "Im Kanton Waadt gilt die Leinenpflicht ganzjährig in den Wildschutzgebieten, in den meisten Naturschutzgebieten des Kantons und auf allen Weiden, auf denen Vieh ist, wie der Kanton im März 2026 in Erinnerung gerufen hat. Im Wald, am Waldrand und auf den angrenzenden Wiesen in der Landwirtschaftszone gilt sie vom 1. April bis 15. Juli.",
+    "punkte": [
+      "Wildruhezonen: Die ersten wurden in den Alpen festgelegt. 17 sind verbindlich, für 6 gibt es eine Empfehlung. Laut der Seite des Kantons unterstellen die Richtlinien die verbindlichen Zonen Zutrittsbeschränkungen und der Pflicht, Hunde an der Leine zu führen, und der Zeitraum der Zutrittsbeschränkung wird zonenweise festgelegt. Die Markierung der Zonen ist noch in Planung.",
+      "Der Kanton veröffentlicht eine interaktive Karte der Wildruhezonen. Sie zeigt den Schutzstatus jeder Zone und die besonderen Bestimmungen, die dort gelten.",
+      "Der Kanton zählt 4 eidgenössische Jagdbanngebiete (districts francs fédéraux): Le Noirmont, Grand Muveran, Les Bimis-Ciernes Picat und Pierreuse-Gummfluh. Am Noirmont müssen Hunde das ganze Jahr an der Leine geführt werden.",
+      "Der Kanton veröffentlicht auch die Karten der Wasser- und Zugvogelreservate (OROEM) auf seinem Gebiet, zum Beispiel Les Grangettes, Grandson-Champ-Pittet und Salavaux.",
+      "Streunender Hund: Ein Hund gilt als streunend, wenn er sich im offenen Gelände mehr als 200 m von dir entfernt befindet, mehr als 200 m von deiner Wohnung entfernt oder im Wald ausserhalb deiner Sichtkontrolle."
+    ],
+    "quellen": [
+      "vd_laisse_2026",
+      "vd_sites_faune",
+      "vd_rlfaune",
+      "vd_laisse"
+    ]
+  },
+  "aufgabe": {
+    "text": "Im Kanton Waadt sind gewisse Assistenz- und Diensthunde auf Verfügung des Département des finances von der kantonalen Hundesteuer befreit. Laut der Seite des Kantons sind Nutzhunde von den Massnahmen der verbindlichen Wildruhezonen ausgenommen.",
+    "punkte": [
+      "Kantonale Steuer: Auf Verfügung des Département des finances sind Blindenführ- und Assistenzhunde, Hunde der Armee und der Polizei und Lawinenhunde im Dienst einer Behörde befreit.",
+      "Verbindliche Wildruhezonen: Laut der Seite des Kantons sind Nutzhunde wie Polizei- oder Rettungshunde, Schweisshunde und Hüte- oder Herdenschutzhunde ausgenommen."
+    ],
+    "quellen": [
+      "vd_impot",
+      "vd_ricc",
+      "vd_sites_faune"
     ]
   }
 }

@@ -2,7 +2,7 @@
   "id": "ar",
   "kurz": "AR",
   "uebersetzt_aus": "de",
-  "original": "8160c1bd9353",
+  "original": "9b75ccb83c7f",
   "wald": {
     "saison": false,
     "text": "Hundegesetz (legge sui cani), Hundeverordnung (ordinanza sui cani), Jagdgesetz (legge sulla caccia) e Jagdverordnung (ordinanza sulla caccia) del Cantone non prevedono un obbligo di guinzaglio nel bosco in date fisse. Devi però avere il tuo cane in ogni momento sotto sorveglianza e sotto controllo efficace. Se non è possibile altrimenti, va tenuto al guinzaglio. Nella zona di tranquillità per la selvaggina «südliches Appenzeller Hinterland», nella regione Schwägalp-Hochalp (Comuni di Hundwil e Urnäsch), i cani vanno tenuti al guinzaglio in ogni momento (Schutzverordnung del 2009, ordinanza di protezione, approvata nel 2011). I cani che cacciano di frodo possono essere abbattuti dagli organi di polizia della caccia.",
@@ -144,6 +144,42 @@
     ],
     "quellen": [
       "ar_vet_tierbetreuung"
+    ]
+  },
+  "wild": {
+    "text": "Nella zona di tranquillità per la selvaggina «südliches Appenzeller Hinterland», nella regione Schwägalp-Hochalp (Comuni di Hundwil e Urnäsch), tieni il cane al guinzaglio in ogni momento. I cani che cacciano la selvaggina possono essere abbattuti senza indennizzo dagli organi della polizia venatoria. Ne fanno parte l'amministrazione della caccia, i guardiacaccia, i sorveglianti della caccia a titolo accessorio e la polizia cantonale.",
+    "punkte": [
+      "Zona di tranquillità in inverno: dal 1° dicembre al 30 aprile puoi entrarvi solo lungo i sentieri e gli itinerari indicati nel piano o ufficialmente segnalati sul terreno.",
+      "Zona di tranquillità tutto l'anno: nelle zone centrali dell'habitat non puoi mai entrare, nelle zone di particolare importanza per gli animali selvatici sensibili al disturbo solo lungo i sentieri e gli itinerari indicati o segnalati. Le infrazioni vengono denunciate d'ufficio.",
+      "Il Cantone presenta la zona di tranquillità per la selvaggina su un piano e su una carta di dettaglio interattiva nella sua pagina «Wildruhezone». Come regola di comportamento più importante indica: restare sui sentieri e sugli itinerari ufficiali e tenere i cani al guinzaglio.",
+      "Pascoli: se entri in un pascolo in cui si trovano animali da reddito, tieni il cane al guinzaglio.",
+      "Cani da protezione del bestiame: chi li impiega informa, lungo i sentieri pedonali ed escursionistici che attraversano la zona di pascolo, della loro presenza e del comportamento corretto nei confronti dei cani.",
+      "Non puoi aizzare il tuo cane contro animali. Chi viola questo divieto o l'obbligo di guinzaglio sui pascoli è punito con una multa.",
+      "Per la selvaggina che un cane che la caccia sbrana, valgono le tariffe dell'elenco sul risarcimento dovuto allo Stato in caso di abbattimento illecito di selvaggina."
+    ],
+    "quellen": [
+      "ar_wrz",
+      "ar_jav",
+      "ar_wildruhezone",
+      "ar_hug"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Appenzello Esterno gli obblighi del detentore e di guinzaglio della Hundegesetz valgono per i cani da protezione del bestiame e per i cani di servizio in impiego solo nella misura in cui lo scopo dell'impiego del cane lo consente. La sicurezza pubblica deve essere garantita. I cani da utilità il cui impiego è comprovato sono esenti dall'imposta sui cani.",
+    "punkte": [
+      "Sono esenti dall'imposta sui cani i cani da ricerca e salvataggio di REDOG, i cani da valanga e da ricerca in terreno dell'Alpine Rettung Schweiz, i cani d'assistenza, i cani da ricerca del selvatico ferito, i cani di servizio dell'esercito, del Grenzwachtkorps (Corpo delle guardie di confine) e della polizia e i cani da protezione del bestiame.",
+      "La prova dell'esenzione la presenti con la notifica del cane al Veterinäramt e la rinnovi poi ogni anno, senza essere invitato, entro il 31 gennaio al più tardi. Se la prova non arriva in tempo, l'esenzione decade per quell'anno.",
+      "Valgono per esempio come prova, per i cani d'assistenza, una prescrizione medica specialistica valida e la prova che il centro di formazione è certificato da Assistance Dogs International (ADI), per i cani da protezione del bestiame un attestato annuale di cane da protezione del bestiame riconosciuto dalla Confederazione o dal Cantone.",
+      "Sono cani da protezione del bestiame solo i cani che sorvegliano in gran parte in modo autonomo animali da reddito e respingono animali estranei. Il loro impiego lo comunichi ai Comuni interessati, tra l'altro con il numero del microchip, il luogo d'impiego, la durata prevista e le misure d'informazione previste.",
+      "È vietato aizzare cani contro persone o animali o irritarli intenzionalmente. Fanno eccezione, se lo scopo dell'impiego lo richiede, i cani in addestramento alla difesa o in servizio di difesa e i cani da conduzione e da caccia in addestramento o in impiego.",
+      "Nella zona di tranquillità per la selvaggina «südliches Appenzeller Hinterland» sono esenti dall'obbligo di guinzaglio i cani da pastore e i cani con funzioni speciali (polizia, ricerca del selvatico ferito in ambito venatorio, ricerca in valanga e di soccorso). Durante la caccia l'obbligo di guinzaglio vale anche lì.",
+      "Cani da caccia: per la caccia possono essere usati solo cani da caccia di utilità e meticci all'interno di queste razze. I cani per la caccia e per la ricerca del selvatico ferito devono essere addestrati ed esaminati secondo gli standard minimi della Technische Kommission für das Jagdhundewesen (commissione tecnica per i cani da caccia). Delle eccezioni decide l'amministrazione della caccia."
+    ],
+    "quellen": [
+      "ar_huv",
+      "ar_hug",
+      "ar_wrz",
+      "ar_jav"
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "ar",
   "uebersetzt_aus": "de",
-  "original": "8160c1bd9353",
+  "original": "9b75ccb83c7f",
   "kurz": "AR",
   "wald": {
     "saison": false,
@@ -144,6 +144,42 @@
     ],
     "quellen": [
       "ar_vet_tierbetreuung"
+    ]
+  },
+  "wild": {
+    "text": "In the Wildruhezone «südliches Appenzeller Hinterland» in the Schwägalp-Hochalp area (municipalities of Hundwil and Urnäsch), you keep your dog on a leash at all times. Dogs that are chasing or hunting game may be shot without compensation by the hunting police bodies. These include the hunting administration, the game wardens, the part-time hunting supervisors and the cantonal police.",
+    "punkte": [
+      "Wildlife quiet zone in winter: From 1 December to 30 April you may enter it only on the paths and routes shown on the plan or officially marked in the terrain.",
+      "Wildlife quiet zone all year round: You must never enter the core habitat areas, and the areas of particular importance for wild animals sensitive to disturbance only on the designated or marked paths and routes. Offences are officially reported.",
+      "The canton shows the wildlife quiet zone on a plan and an interactive detailed map on its page «Wildruhezone». It names as the most important rule of conduct there: stay on the official paths and routes and keep dogs on a leash.",
+      "Pastures: If you enter a pasture where farm animals are kept, you keep your dog on a leash.",
+      "Livestock guardian dogs: Anyone who uses them informs people on the footpaths and hiking trails through the grazing area about their presence and the correct behaviour towards the dogs.",
+      "You must not set your dog on animals. Anyone who breaks this ban or the leash requirement on pastures is punished with a fine.",
+      "For game killed by a dog that is chasing or hunting game, the rates in the list of compensation owed to the canton for the unlawful killing of game apply."
+    ],
+    "quellen": [
+      "ar_wrz",
+      "ar_jav",
+      "ar_wildruhezone",
+      "ar_hug"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Appenzell Ausserrhoden, the owner and leash duties of the Hundegesetz apply to livestock guardian dogs and service dogs on duty only as far as the purpose of the dog's use allows. Public safety must be guaranteed. Working dogs that are demonstrably in use are exempt from the dog tax.",
+    "punkte": [
+      "Exempt from the dog tax are search and rescue dogs of REDOG, avalanche and terrain search dogs of the Alpine Rettung Schweiz, assistance dogs, blood-tracking dogs, service dogs of the army, the Grenzwachtkorps (border guard corps) and the police, and livestock guardian dogs.",
+      "You submit the proof for the exemption when you register the dog with the Veterinäramt and renew it every year without being asked, by 31 January at the latest. If the proof does not arrive in time, the exemption lapses for that year.",
+      "Proof is, for example, for assistance dogs a valid specialist medical prescription and proof that the training centre is certified by Assistance Dogs International (ADI), and for livestock guardian dogs an annual certificate that the dog is a livestock guardian dog recognised by the Confederation or the canton.",
+      "Livestock guardian dogs are only dogs that largely independently guard farm animals and ward off strange animals. You report their use to the municipalities concerned, including the chip number, place of use, planned duration and planned information measures.",
+      "It is forbidden to set dogs on people or animals or to provoke them deliberately. Exceptions, where the purpose of use requires it, are dogs in protection training or in protection service and driving and hunting dogs in training or in use.",
+      "In the Wildruhezone «südliches Appenzeller Hinterland», herding dogs and dogs with special functions (police, hunting-related tracking of wounded game, avalanche and rescue search) are exempt from the leash requirement. During hunting, the leash requirement applies there too.",
+      "Hunting dogs: Only working hunting dogs and crossbreeds within these breeds may be used for hunting. Dogs for hunting and for tracking wounded game must be trained and tested to the minimum standards of the Technische Kommission für das Jagdhundewesen (technical commission for hunting dogs). The hunting administration decides on exceptions."
+    ],
+    "quellen": [
+      "ar_huv",
+      "ar_hug",
+      "ar_wrz",
+      "ar_jav"
     ]
   }
 }

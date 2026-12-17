@@ -2,7 +2,7 @@
   "id": "sh",
   "kurz": "SH",
   "uebersetzt_aus": "de",
-  "original": "ac755d64fbac",
+  "original": "a74f85df0d5b",
   "wald": {
     "saison": true,
     "von": "04-15",
@@ -152,6 +152,35 @@
     "quellen": [
       "sh_vet_fund",
       "sh_hundeg"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Sciaffusa è vietato aizzare il tuo cane contro animali o lasciarlo correre senza sorveglianza nello spazio liberamente accessibile. La vigilanza venatoria e chi ha il diritto di cacciare possono abbattere, a determinate condizioni, i cani randagi senza padrone e i cani che cacciano la selvaggina e che non possono essere catturati.",
+    "punkte": [
+      "Abbattimento: gli organi della vigilanza venatoria e chi ha il diritto di cacciare possono abbattere tali cani senza indennizzo se rappresentano un pericolo immediato per la selvaggina o se l'avvertimento rivolto alla proprietaria o al proprietario è rimasto più volte senza esito.",
+      "Se il tuo cane attacca un animale o lo insegue, come persona responsabile della sorveglianza devi intervenire con tutti i mezzi a tua disposizione.",
+      "Nel bosco e nelle sue immediate vicinanze tieni il cane al piede, durante il periodo di cova e di parto al guinzaglio.",
+      "Nelle immediate vicinanze dei pascoli in cui si trovano animali il tuo cane deve stare al guinzaglio.",
+      "Le violazioni della Hundegesetz possono essere punite con una multa fino a CHF 10'000, nei casi lievi con un ammonimento."
+    ],
+    "quellen": [
+      "sh_hundeg",
+      "sh_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Sciaffusa gli obblighi e i divieti della Hundegesetz in materia di sorveglianza, accesso, guinzaglio, escrementi e rumore non valgono per l'impiego di cani, conforme al dovere, nel servizio pubblico e nell'ambito della legislazione sulla caccia. I cani di servizio, i cani per le catastrofi e i cani guida per ciechi e i cani da ricerca del selvatico ferito iscritti sono esenti dall'imposta sui cani (Hundeabgabe).",
+    "punkte": [
+      "Imposta sui cani (Hundeabgabe): sono esenti i cani di servizio dell'esercito, degli organi doganali e di polizia, i cani per le catastrofi e i cani guida per ciechi nonché i cani iscritti come cani da ricerca del selvatico ferito in una riserva di caccia del Cantone.",
+      "Cortili delle scuole: il divieto di accesso non vale per le visite organizzate a scopi pedagogici in cui vengono portati cani. La direzione scolastica può, su richiesta, esentare altri cani dal divieto.",
+      "Cani da caccia: tranne che nelle battute, possono essere impiegati solo per la ricerca del selvatico ferito, la ferma e il riporto, la caccia in tana e le cacce speciali al cinghiale, e solo se sono addestrati ed esaminati secondo gli standard minimi dell'Arbeitsgemeinschaft für das Jagdhundewesen (AGJ-TKJ, comunità di lavoro per i cani da caccia). Delle eccezioni decide l'autorità cantonale della caccia.",
+      "Battute: sono ammessi cani che abbaiano sulla traccia e sulla pista, cioè cani da seguita bassi (Niederlaufhunde), bassotti, Deutsche Jagdterrier, foxterrier, Deutsche Wachtel, spaniel e beagle nonché segugi con un certificato di discendenza riconosciuto, oppure cani con un'altezza al garrese di al massimo 38 cm.",
+      "Ricerca del selvatico ferito: ogni società di caccia deve avere a disposizione un cane esaminato per la ricerca del selvatico ferito e comunicarlo, insieme al suo conduttore o alla sua conduttrice, all'autorità cantonale della caccia. L'autorità decide sull'ammissione e tiene un elenco. Se non è accertato senza dubbio che un animale colpito da un colpo sia illeso, la società di caccia deve effettuare o far effettuare una ricerca con un cane iscritto nell'elenco cantonale."
+    ],
+    "quellen": [
+      "sh_hundeg",
+      "sh_jagdv",
+      "sh_jagdg"
     ]
   }
 }

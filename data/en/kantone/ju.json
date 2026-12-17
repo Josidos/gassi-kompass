@@ -1,7 +1,7 @@
 {
   "id": "ju",
   "uebersetzt_aus": "fr",
-  "original": "baa2bacf6185",
+  "original": "ea67d8e8f405",
   "kurz": "JU",
   "wald": {
     "saison": false,
@@ -129,6 +129,32 @@
     ],
     "quellen": [
       "ju_scav_activites"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Jura, game wardens, auxiliary game wardens and officers of the cantonal gendarmerie or of the municipal police forces can shoot a stray dog that is searching for or chasing game, if it is not possible to catch it. In the Doubs nature reserve, it is prohibited to let dogs roam.",
+    "punkte": [
+      "Doubs nature reserve: it is prohibited to disturb or disquiet animals there and to let dogs roam there. Offenders are liable to fines.",
+      "The reserve covers the Doubs and its immediate surroundings in the territory of Jura; it appears on a 1:25 000 map that forms part of the decree.",
+      "The canton has 10 nature reserves. The Office de l'environnement (ENV, environment office) shows their locations and perimeters on a map and publishes the list.",
+      "The canton reminded people on 30 April 2026: you must be able to control your dog at all times and, if necessary, keep it on a leash. Dogs disturb wildlife especially during the breeding season."
+    ],
+    "quellen": [
+      "ju_lchasse",
+      "ju_doubs",
+      "ju_reserves",
+      "ju_milieux_2026"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Jura, the cantonal authority can issue special permits for training hunting dogs outside the hunting seasons. The Département (department) sets the rules on the use of hunting dogs.",
+    "punkte": [
+      "The examinations for the hunting aptitude certificate cover, among other things, knowledge of hunting dogs.",
+      "The department also sets the conditions under which hunting dogs and companion dogs can be let loose.",
+      "The loi sur la chasse (hunting act) lists acquiring guard animals (donkey, dog, etc.) among the measures to prevent damage caused by wildlife. Anyone who wants to be compensated by the canton for damage to their crops, forests or farm animals must have taken beforehand the prevention measures called for by the circumstances."
+    ],
+    "quellen": [
+      "ju_lchasse"
     ]
   }
 }

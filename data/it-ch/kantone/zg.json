@@ -2,7 +2,7 @@
   "id": "zg",
   "kurz": "ZG",
   "uebersetzt_aus": "de",
-  "original": "567c9e51b60b",
+  "original": "ad72fd4c7f85",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -115,6 +115,35 @@
     "quellen": [
       "zg_leistungsvereinbarungen",
       "ch_chch_fund"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Zugo è vietato far cacciare i cani al di fuori della caccia ordinaria. Un cane sorpreso a cacciare la selvaggina può essere abbattuto dalla Wildhut (guardiacaccia). Nel bosco e al margine del bosco vige, dal 1° aprile al 31 luglio, l'obbligo di guinzaglio.",
+    "punkte": [
+      "Se il tuo cane caccia la selvaggina, risarcisci al Cantone il danno agli effettivi di selvaggina e rimborsi le spese sostenute.",
+      "È vietato disturbare gli animali selvatici.",
+      "Nelle riserve naturali vige, secondo il Veterinärdienst, l'obbligo di guinzaglio; in alcune i cani non sono ammessi affatto.",
+      "Se i disturbi nelle zone di stazionamento della selvaggina superano la misura sopportabile e pregiudicano la vita e la prosperità della selvaggina, la Direktion des Innern (Direzione dell'interno) può limitare nel tempo l'accesso a queste zone.",
+      "Chi viola intenzionalmente la Jagdgesetz (legge sulla caccia) o la Jagdverordnung (ordinanza sulla caccia), per esempio facendo cacciare il proprio cane al di fuori della caccia o disturbando animali selvatici, è punito con una multa fino a CHF 20 000."
+    ],
+    "quellen": [
+      "zg_jagdv",
+      "zg_jagdg",
+      "zg_hunde_seite"
+    ]
+  },
+  "aufgabe": {
+    "text": "La Jagdverordnung del Cantone di Zugo stabilisce quali cani sono ammessi alla caccia. Per la ricerca del selvatico ferito il cane deve aver superato un esame; per la ferma, il riporto e il lavoro in acqua occorre una formazione idonea.",
+    "punkte": [
+      "Ricerca del selvatico colpito da un colpo: solo cani che hanno superato l'esame; lo standard minimo è la pista di una notte di 500 m della TKJ.",
+      "Ferma, riporto e lavoro in acqua: cani da caccia di utilità con una formazione idonea. Quali formazioni siano idonee lo stabilisce la Direktion des Innern nelle Jagdbetriebsvorschriften (prescrizioni sull'esercizio della caccia).",
+      "Caccia minuta alla selvaggina da pelo: cani da caccia di utilità che abbaiano sulla traccia o sulla pista.",
+      "Ogni titolare di patente può impiegare al massimo un cane da caccia. Alla tana può essere impiegato un solo cane alla volta.",
+      "La Direktion des Innern può autorizzare i cacciatori e le cacciatrici a far cercare selvaggina ai loro cani nel territorio di caccia, per l'addestramento o per un esame, nelle prime tre settimane di agosto.",
+      "Nella caccia al cervo e ad altra selvaggina grossa i cani possono essere portati al guinzaglio, purché le Jagdbetriebsvorschriften per la caccia al cinghiale non dispongano diversamente."
+    ],
+    "quellen": [
+      "zg_jagdv"
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "vs",
   "uebersetzt_aus": "de",
-  "original": "9d645415a1bd",
+  "original": "a4eb1b14c431",
   "kurz": "VS",
   "wald": {
     "saison": false,
@@ -155,6 +155,37 @@
     ],
     "quellen": [
       "vs_professionell"
+    ]
+  },
+  "wild": {
+    "text": "In Valais, you must not let your dog run unsupervised in public spaces and on farmed agricultural land. If a stray dog is chasing or hunting game and cannot be caught, the sworn officers of the hunting service and the police officers may shoot it.",
+    "punkte": [
+      "Near farm animals and in places where a leash requirement is signposted, your dog must be on a leash. Different legal bases and orders of the municipalities still apply.",
+      "Where no leash requirement applies, your dog must be under control.",
+      "Shooting a stray dog must be in the public interest and proportionate.",
+      "The hunting map sets where the no-hunting areas are. It is part of the periodic hunting decree, which the Staatsrat (cantonal government) approves."
+    ],
+    "quellen": [
+      "vs_agtschg",
+      "vs_jagdg",
+      "vs_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "In Valais, herding dogs, livestock guardian dogs and hunting dogs do not have to be on a leash while they are working. Certain service, assistance, rescue, therapy and livestock guardian dogs are exempt from the dog tax.",
+    "punkte": [
+      "Only dogs listed in a contract with the recognised organisation count as livestock guardian dogs. The Ausführungsgesetz zum Tierschutzgesetz (cantonal act implementing the Animal Welfare Act) does not apply to them, only federal law does.",
+      "Fully exempt from the dog tax are the service dogs of the police, the customs administration, the game wardens and the auxiliary game wardens, as well as certified and available blood-tracking dogs.",
+      "Also exempt are companion dogs of blind and deaf people and assistance dogs of people with disabilities if the organisation «Le Copain» or another body recognised by the cantonal veterinary office has trained them, and rescue dogs recognised by the Kantonale Walliser Rettungsorganisation (KWRO, cantonal Valais rescue organisation).",
+      "Therapy dogs and livestock guardian dogs are exempt if proof of suitable training and regular use is provided every year. You must report all these exempt dogs to the municipal administration.",
+      "Tracking wounded game: Only blood-tracking dog handlers who are on the official list may track for themselves and for other hunters. Anyone who meets the requirements but does not want to be on the list tracks only for themselves and the members of their own hunting party.",
+      "During the main hunt (Hochjagd), the blood-tracking dog must be led on a short leash. You may release it from the tracking line only in justified cases, and in every case you must tell the game warden beforehand.",
+      "Hunters who bought a licence the previous year and young hunters who have passed the hunting course may train hunting dogs: in the training areas on the hunting map and from 1 to 31 August in the open hunting areas on Tuesday, Thursday, Saturday and Sunday. You must accompany your dog and do everything to bring it home again; if it hunts around unsupervised, you are liable to prosecution. If it leaves the training area, you report it to the game warden or the police. Pointing dogs only from 15 August. Training is banned in no-hunting areas and other protection zones, unless the periodic decree or an addendum provides otherwise. Special cases need a permit from the Dienststelle für Jagd, Fischerei und Wildtiere (service for hunting, fishing and wildlife)."
+    ],
+    "quellen": [
+      "vs_agtschg",
+      "vs_steuerregl",
+      "vs_jagdv"
     ]
   }
 }

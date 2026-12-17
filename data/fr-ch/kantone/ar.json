@@ -2,7 +2,7 @@
   "id": "ar",
   "kurz": "AR",
   "uebersetzt_aus": "de",
-  "original": "8160c1bd9353",
+  "original": "9b75ccb83c7f",
   "wald": {
     "saison": false,
     "text": "Le Hundegesetz (loi sur les chiens), la Hundeverordnung (ordonnance sur les chiens), le Jagdgesetz (loi sur la chasse) et la Jagdverordnung (ordonnance sur la chasse) du canton ne prévoient pas de laisse obligatoire en forêt à des dates fixes. Vous devez toutefois avoir votre chien en tout temps sous surveillance et sous contrôle effectif. Si ce n'est pas possible autrement, il doit être tenu en laisse. Dans la zone de tranquillité pour la faune «südliches Appenzeller Hinterland», dans la région Schwägalp-Hochalp (communes de Hundwil et d'Urnäsch), les chiens doivent être tenus en laisse en tout temps (Schutzverordnung de 2009, ordonnance de protection, approuvée en 2011). Les chiens qui braconnent peuvent être abattus par les organes de la police de la chasse.",
@@ -144,6 +144,42 @@
     ],
     "quellen": [
       "ar_vet_tierbetreuung"
+    ]
+  },
+  "wild": {
+    "text": "Dans la zone de tranquillité pour la faune «südliches Appenzeller Hinterland», dans la région Schwägalp-Hochalp (communes de Hundwil et d'Urnäsch), vous tenez votre chien en laisse en tout temps. Les chiens qui braconnent peuvent être abattus sans indemnité par les organes de la police de la chasse. En font partie l'administration de la chasse, les gardes-faune, les surveillants et surveillantes de la chasse à titre accessoire et la police cantonale.",
+    "punkte": [
+      "Zone de tranquillité en hiver : du 1er décembre au 30 avril, vous ne pouvez y entrer que sur les chemins et itinéraires indiqués dans le plan ou officiellement balisés sur le terrain.",
+      "Zone de tranquillité toute l'année : vous ne pouvez jamais entrer dans les zones centrales de l'habitat, et dans les zones d'importance particulière pour les animaux sauvages sensibles au dérangement uniquement sur les chemins et itinéraires désignés ou balisés. Les infractions sont dénoncées d'office.",
+      "Le canton présente la zone de tranquillité pour la faune sur un plan et sur une carte de détail interactive sur sa page «Wildruhezone». Comme règle de comportement la plus importante, il y indique : rester sur les chemins et itinéraires officiels et tenir les chiens en laisse.",
+      "Pâturages : si vous entrez dans un pâturage où se trouvent des animaux de rente, vous tenez votre chien en laisse.",
+      "Chiens de protection des troupeaux : quiconque les engage informe, sur les chemins pédestres et de randonnée qui traversent la zone de pâturage, de leur présence et du comportement correct à adopter envers les chiens.",
+      "Vous ne devez pas lancer votre chien contre des animaux. Quiconque enfreint cette interdiction ou l'obligation de laisse sur les pâturages est puni d'une amende.",
+      "Pour le gibier qu'un chien qui braconne tue, les tarifs de la liste des dommages-intérêts dus à l'État en cas d'abattage illicite de gibier s'appliquent."
+    ],
+    "quellen": [
+      "ar_wrz",
+      "ar_jav",
+      "ar_wildruhezone",
+      "ar_hug"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton d'Appenzell Rhodes-Extérieures, les obligations de détenteur et de laisse de la Hundegesetz ne s'appliquent aux chiens de protection des troupeaux et aux chiens de service en intervention que dans la mesure où le but de l'intervention du chien le permet. La sécurité publique doit être garantie. Les chiens d'utilité dont l'engagement est attesté sont exonérés de l'impôt sur les chiens.",
+    "punkte": [
+      "Sont exonérés de l'impôt sur les chiens les chiens de recherche et de sauvetage de REDOG, les chiens d'avalanche et de recherche en terrain de l'Alpine Rettung Schweiz, les chiens d'assistance, les chiens de rouge, les chiens de service de l'armée, du Grenzwachtkorps (corps des gardes-frontière) et de la police, et les chiens de protection des troupeaux.",
+      "Vous remettez la preuve de l'exonération avec l'annonce du chien au Veterinäramt et la renouvelez ensuite chaque année, sans y être invité, au plus tard le 31 janvier. Si la preuve n'arrive pas à temps, l'exonération tombe pour cette année.",
+      "Valent par exemple comme preuve, pour les chiens d'assistance, une prescription médicale spécialisée valable et la preuve que le centre de formation est certifié par Assistance Dogs International (ADI), pour les chiens de protection des troupeaux, une attestation annuelle de chien de protection des troupeaux reconnu par la Confédération ou le canton.",
+      "Sont des chiens de protection des troupeaux uniquement les chiens qui gardent largement de manière autonome des animaux de rente et repoussent les animaux étrangers. Vous annoncez leur engagement aux communes concernées, entre autres avec le numéro de puce, le lieu d'engagement, la durée prévue et les mesures d'information prévues.",
+      "Il est interdit de lancer des chiens contre des personnes ou des animaux ou de les irriter volontairement. Font exception, pour autant que le but de l'engagement l'exige, les chiens en formation de protection ou en service de protection ainsi que les chiens de conduite et de chasse en formation ou en service.",
+      "Dans la zone de tranquillité pour la faune «südliches Appenzeller Hinterland», les chiens de berger et les chiens à fonction spéciale (police, recherche au sang à la chasse, recherche en avalanche et de sauvetage) sont exceptés de l'obligation de laisse. À la chasse, l'obligation de laisse s'y applique aussi.",
+      "Chiens de chasse : pour la chasse, seuls des chiens de chasse d'utilité et des croisements au sein de ces races peuvent être utilisés. Les chiens pour la chasse et la recherche au sang doivent être formés et examinés selon les standards minimaux de la Technische Kommission für das Jagdhundewesen (commission technique pour les chiens de chasse). L'administration de la chasse décide des exceptions."
+    ],
+    "quellen": [
+      "ar_huv",
+      "ar_hug",
+      "ar_wrz",
+      "ar_jav"
     ]
   }
 }

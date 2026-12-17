@@ -2,7 +2,7 @@
   "id": "ge",
   "kurz": "GE",
   "uebersetzt_aus": "fr",
-  "original": "5da4194b20ef",
+  "original": "b6dee5e53919",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -209,6 +209,42 @@
       "ge_educateur",
       "ge_lchiens",
       "ge_rchiens"
+    ]
+  },
+  "wild": {
+    "text": "Im Kanton Genf darf dein Hund das Wild weder bedrohen noch stören: Du behältst ihn unter Kontrolle und begrenzt seinen Auslauf nach Ort und Zeit. Im Wald gilt die Leinenpflicht vom 1. April bis 15. Juli. Ein Hund, der bei der Jagd auf Wild angetroffen wird und nicht eingefangen werden kann, darf erschossen werden.",
+    "punkte": [
+      "Während der Fortpflanzungszeiten des Wildes und an dessen Durchzugs- und Ruheorten hältst du deinen Hund in gutem Abstand, um jede Störung der Tiere zu vermeiden.",
+      "Du triffst die nötigen Vorkehrungen, damit dein Hund dir nicht entwischen und andere Tiere weder verletzen, bedrohen noch verfolgen und auch dem Wild keinen Schaden zufügen kann. Das Office cantonal de l'agriculture et de la nature (kantonales Amt für Landwirtschaft und Natur) ist befugt, gegen Hunde, deren Verhalten geeignet ist, das Wild anzugreifen, jede zweckmässige Massnahme zu treffen.",
+      "Wasser- und Zugvogelreservat des Seebeckens und des Rhonelaufs: Hunde müssen an der Leine geführt werden. Von Oktober bis März sind sie gemäss Signalisation an den Ufern und im Wasser im Perimeter des Reservats sowie in den Tälern der Laire und der Allondon nicht zugelassen. Das Office cantonal kann diese Einschränkungen ganz oder teilweise aufheben, wenn die Schutzziele nicht in Frage gestellt werden.",
+      "In Naturschutzgebieten sind Hunde nicht zugelassen, ausser bei Ausnahmen in den Managementplänen, ebenso nicht in Waldreservaten und in mit Betretungsverbot belegten Gebieten (secteurs mis à ban). Der Kanton rät, sich vor dem Spaziergang zu informieren und der Beschilderung vor Ort zu folgen (Stand der Seite: 2023).",
+      "In keiner Kultur sind Hunde zugelassen. Verletzungen, die dein Hund Nutztieren oder Wildtieren zufügt, meldest du dem Kanton.",
+      "Verstösse gegen die loi sur la faune (Gesetz über die Wildtiere) sind mit Busse bedroht. Das Gesetz legt den Betrag nicht fest."
+    ],
+    "quellen": [
+      "ge_lfaune",
+      "ge_rfaune",
+      "ge_rchiens",
+      "ge_lchiens",
+      "ge_promenade",
+      "ge_chien_nature"
+    ]
+  },
+  "aufgabe": {
+    "text": "Im Kanton Genf bleiben Orte, an denen Hunde verboten sind, für Personen zugänglich, die für ihre Fortbewegung einen Blindenführhund oder den Hund einer Person mit Behinderung brauchen. Assistenzhunde und gewisse Nutzhunde sind von der kantonalen Hundesteuer befreit.",
+    "punkte": [
+      "Kantonale Steuer: Befreit sind insbesondere Assistenzhunde für Menschen mit Behinderung und Nutzhunde der Armee, der Polizei, des Zolls, der Umweltaufseher oder der Rettung.",
+      "Test de maîtrise et de comportement (TMC, Test der Beherrschung und des Verhaltens): Das Departement kann für Blindenführhunde und Hunde von Menschen mit Behinderung bei als gleichwertig beurteilter Ausbildung eine Dispens gewähren.",
+      "Einsatzhunde der Polizei und der Sicherheitsunternehmen: Nur zugelassene Hundetrainerinnen und Hundetrainer sind befugt, ihren Hundeführerinnen und Hundeführern die Kynologie beizubringen. Ein Hund eines Sicherheitsunternehmens, der den Eignungstest endgültig nicht bestanden hat oder für diese Tätigkeit nicht mehr eingesetzt werden kann, muss das TMC bestehen.",
+      "Vorstehhunde: Vom 15. August bis 30. September, mittwochs und donnerstags, dürfen Hundehaltende, die im Kanton wohnen, sie auf Gelände trainieren, die mehr als einen Kilometer von der Grenze entfernt liegen, ausser der Conseil d'État (Staatsrat) hat dort das Training verboten, und unter Vorbehalt der oben genannten Einschränkungen (namentlich der gute Abstand während der Fortpflanzungszeiten). Dieses Training darf weder das Wild noch die Kulturen beeinträchtigen.",
+      "Hundesport: Die Hundesportvereine müssen für ihre Trainings und Wettkämpfe Gelände benutzen, die das Office cantonal de l'agriculture et de la nature dafür zugelassen hat."
+    ],
+    "quellen": [
+      "ge_rchiens",
+      "ge_lchiens",
+      "ge_impot_qui",
+      "ge_impot_calcul",
+      "ge_rfaune"
     ]
   }
 }

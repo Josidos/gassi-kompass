@@ -1,7 +1,7 @@
 {
   "id": "ur",
   "uebersetzt_aus": "de",
-  "original": "ab5eac2c49b6",
+  "original": "32314d53a390",
   "kurz": "UR",
   "wald": {
     "saison": true,
@@ -141,6 +141,33 @@
     ],
     "quellen": [
       "ur_vdu_tierschutz"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Uri, dogs must be kept on a leash from 1 April to 31 July in the forest and up to 50 metres from the forest edge. The game wardens or a person appointed by them may neutralise dogs that are demonstrably chasing game, if their owner has already been warned once.",
+    "punkte": [
+      "The game wardens or the appointed person report this immediately to the Amt für Forst und Jagd (cantonal office for forestry and hunting).",
+      "In extraordinary situations for game, the Sicherheitsdirektion (Security Directorate) may order a leash requirement for dogs for certain areas and periods.",
+      "Game must be protected from disturbance that harms its life and wellbeing, especially in sensitive habitats such as quiet zones and breeding sites.",
+      "Anyone who intentionally or negligently breaks the Jagdverordnung or the acts and orders based on it is punished with a fine, unless the offence is already punished under federal law.",
+      "Livestock guardian dogs: a 2019 media release distributed by the Amt für Landwirtschaft (cantonal agriculture office) recommends not taking dogs into regions where livestock guardian dogs protect herds. If you meet livestock guardian dogs, it recommends staying calm, waiting until they have calmed down, going around the herd and the dogs where possible and, if in doubt, turning back."
+    ],
+    "quellen": [
+      "ur_kjsv",
+      "ur_herdenschutzhund_mm"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Uri, working dogs are exempt from the leash requirement in the forest and up to 50 metres from the forest edge from 1 April to 31 July. In high-game hunting, only blood-tracking dogs that have passed the test are allowed, to search for game that has been shot and wounded.",
+    "punkte": [
+      "For lower-game hunting, hunting dogs that give voice on the trail and earth dogs are permitted; for waterfowl hunting, pointing and retrieving dogs.",
+      "A fee of CHF 110 must be paid for every dog used for hunting. Blood-tracking dogs that have passed the test and are recognised by the Amt für Forst und Jagd are exempt from the fee. When the hunting licence is issued, the Hundeausweis (dog ID card) costs CHF 10.",
+      "Hunting dogs may only be trained in the areas assigned by a game warden.",
+      "To search for wounded game, the hunter must call in a blood-tracking dog that has passed the test."
+    ],
+    "quellen": [
+      "ur_kjsv",
+      "ur_jbv"
     ]
   }
 }

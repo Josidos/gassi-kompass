@@ -2,7 +2,7 @@
   "id": "ai",
   "kurz": "AI",
   "uebersetzt_aus": "de",
-  "original": "f30fe9d0df28",
+  "original": "70c0f8ffafa5",
   "wald": {
     "saison": false,
     "text": "Hundegesetz (legge sui cani), Verordnung zum Hundegesetz (ordinanza concernente la legge sui cani) e Verordnung zum Jagdgesetz (ordinanza concernente la legge sulla caccia) del Cantone non prevedono un obbligo di guinzaglio nel bosco in date fisse. Sugli alpeggi, però, il tuo cane va tenuto al guinzaglio per tutta la stagione alpestre. I cani che inseguono la selvaggina senza averne il diritto possono essere abbattuti dal guardacaccia o dai suoi incaricati.",
@@ -130,6 +130,39 @@
     ],
     "quellen": [
       "ar_vet_findeltiere"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone Appenzello Interno, per le zone di tranquillità per la selvaggina Chalberer, Marwees e Brugger Wald sono fissati periodi di tranquillità durante i quali vale in linea di principio l'obbligo di guinzaglio per i cani. Sugli alpeggi ai quali si applica la Alpgesetz, il tuo cane va tenuto al guinzaglio durante la stagione alpestre, esclusi i cani dei gestori. I cani che inseguono la selvaggina senza averne il diritto possono essere abbattuti dal guardacaccia e dalle persone da lui incaricate.",
+    "punkte": [
+      "Zone di tranquillità della selvaggina: durante i periodi di tranquillità valgono in linea di principio anche l'obbligo di restare su sentieri e itinerari e il divieto di caccia. I confini delle zone sono fissati dal Grosser Rat (Gran Consiglio). Esso disciplina l'esercizio generale e può prevedere eccezioni agli obblighi e ai divieti.",
+      "Alpeggi: l'obbligo di guinzaglio vale durante la stagione alpestre.",
+      "La Alpverordnung (ordinanza sugli alpeggi) designa questi alpeggi, tra cui, nel Fähnerengebiet, gli alpeggi Bildstein e unterer Bildstein e i singoli alpeggi Feusenalp, Göbsi, Ochsenhöhi e Stigershöhi.",
+      "Non devi aizzare il tuo cane contro gli animali.",
+      "Se il tuo cane minaccia o attacca un animale, la persona che lo sorveglia deve intervenire con tutti i mezzi a sua disposizione."
+    ],
+    "quellen": [
+      "ai_jagdg",
+      "ai_alpv",
+      "ai_jav",
+      "ai_hug"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone Appenzello Interno i cani di servizio dell'esercito, della polizia e del Corpo delle guardie di confine e i cani guida per ciechi e per persone con disabilità, per i quali l'assicurazione per l'invalidità fornisce prestazioni, sono esenti dall'imposta sui cani. I cani che guidano una persona cieca sono esclusi dal divieto di cani nei locali in cui si lavorano, preparano, depositano o consegnano derrate alimentari.",
+    "punkte": [
+      "Sono esenti dall'imposta sui cani anche i cani da traccia con esame superato del guardacaccia e dei sorveglianti della caccia, incaricati dal Cantone della ricerca di selvaggina colpita o ferita.",
+      "Sono esenti anche i cani da ricerca in terreno e in valanga con un obbligo di intervento presso Alpine Rettung Schweiz (ARS, Soccorso alpino svizzero) e i cani da ricerca e salvataggio con un obbligo di intervento presso REDOG.",
+      "Aizzare cani contro persone o animali o irritarli intenzionalmente è vietato. Per analogia, il divieto non vale per scopi di caccia, per la normale conduzione del bestiame e per l'addestramento in vista di un esame riconosciuto di cane da difesa (Schutzhund).",
+      "Servizio di difesa (Schutzdienst): comunichi al distretto l'inizio dell'addestramento del tuo cane al Schutzdienst.",
+      "Cani da traccia: per una ricerca sulla traccia di sangue possono essere impiegati cani da traccia con esame superato, che hanno superato almeno una prova di 500 metri secondo le direttive della Technische Kommission für das Jagdhundewesen (commissione tecnica per i cani da caccia). Durante la caccia il loro conduttore può portarli al guinzaglio con un'autorizzazione annuale dell'amministratore della caccia.",
+      "Cani da caccia: nella caccia all'alta selvaggina, oltre ai cani da traccia con esame superato secondo le regole sopra, non si possono portare cani. Nella caccia alla bassa selvaggina aperta, a voce, sono ammessi solo cani da utilità per la caccia che danno voce sulla traccia o a vista.",
+      "I cani da ferma, i cani da riporto e i cani da tana hanno bisogno di un addestramento riconosciuto dall'amministrazione della caccia. I cani da utilità per la caccia vanno iscritti nella patente di caccia con razza, sesso, colore e nome usuale; altri cani non possono essere impiegati nella caccia."
+    ],
+    "quellen": [
+      "ai_huv",
+      "ai_hug",
+      "ai_jav"
     ]
   }
 }

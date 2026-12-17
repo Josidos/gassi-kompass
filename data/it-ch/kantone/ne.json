@@ -2,7 +2,7 @@
   "id": "ne",
   "kurz": "NE",
   "uebersetzt_aus": "fr",
-  "original": "c0693bda16d5",
+  "original": "e8265d67fe84",
   "wald": {
     "saison": true,
     "von": "04-15",
@@ -134,6 +134,41 @@
     ],
     "quellen": [
       "ne_animaux"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Neuchâtel è vietato lasciare che i cani vaghino, ricerchino, inseguano o cacciino animali selvatici. Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco. Nelle riserve naturali cantonali devono essere tenuti al guinzaglio.",
+    "punkte": [
+      "Il tuo cane non deve disturbare la fauna selvatica. Se non riesci a controllarlo in ogni momento con la voce o con il gesto, deve essere tenuto al guinzaglio.",
+      "Gli agenti della polizia della fauna possono sequestrare un cane sorpreso a vagare, a ricercare, a inseguire o a cacciare animali selvatici e metterlo in custodia a tue spese. Ne sei informato immediatamente.",
+      "Se, dopo esserne stato formalmente invitato, non riprendi il tuo cane entro il termine fissato, il servizio dispone del cane.",
+      "Le riserve naturali cantonali sono quelle di Creux-du-Van, Combe-Biosse, Bois des Lattes (con una zona di 100 metri attorno al suo margine), Bas-Lac e Parc sauvage de la Vieille Thielle. I loro confini sono segnalati sul terreno con cartelli e segnali.",
+      "In queste riserve è vietato disturbare gli animali. Una violazione del decreto sulle riserve è punibile con una multa fino a CHF 2000.",
+      "Il Service de la faune, des forêts et de la nature (SFFN, servizio della fauna, delle foreste e della natura) chiede, in un comunicato del 2013, di tenere i cani al guinzaglio principalmente in periodo invernale, soprattutto quando c'è neve.",
+      "Una violazione della loi sur la faune sauvage (legge sulla fauna selvatica) è punibile con una multa fino a CHF 40 000."
+    ],
+    "quellen": [
+      "ne_lfs",
+      "ne_relfs",
+      "ne_reserves",
+      "ne_hiver_laisse"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Neuchâtel diversi cani con un compito particolare sono esonerati da ogni tassa, in particolare i cani d'assistenza o d'allerta, i cani di polizia, i cani da catastrofe riconosciuti e i cani da protezione del bestiame sovvenzionati dalla Confederazione. Per la caccia, il regolamento di caccia stabilisce quando i cani possono essere provati e dove i cacciatori devono tenerli al guinzaglio.",
+    "punkte": [
+      "Cani d'assistenza o d'allerta per persone con disabilità o affette da malattie croniche: esonerati da ogni tassa se dispongono di un attestato rilasciato da un organismo riconosciuto dal servizio. Solo i cani addestrati a individuare i segnali premonitori di ipoglicemia, iperglicemia ed epilessia possono essere considerati cani d'allerta.",
+      "Sono esonerati da ogni tassa anche: i cani di polizia il cui detentore o la cui detentrice è membro di un corpo di polizia riconosciuto, i cani riconosciuti idonei al servizio militare dalla Confederazione e i cani da lavoro delle guardie di confine.",
+      "Sono esonerati da ogni tassa anche: i cani da catastrofe riconosciuti e i cani da protezione del bestiame sovvenzionati dalla Confederazione.",
+      "Zooterapia: solo i cani detenuti da uno zooterapeuta o da una zooterapeuta certificato/a e impiegati a scopi terapeutici sono esonerati da tutte le tasse. È certificata la persona che ha una formazione impartita da un organismo riconosciuto dal servizio.",
+      "Caccia: al termine dell'addestramento o della prova, i cani da ferma o da riporto possono essere provati dal 18 agosto fino alla data di apertura della caccia ai pennuti, i cani da seguita dal 1° settembre fino alla data di apertura della caccia generale terrestre.",
+      "Al di fuori di questi periodi, le prove di cani, le sedute di addestramento e i concorsi possono svolgersi solo con l'autorizzazione del servizio, dietro pagamento di una tassa. I cani non possono essere provati nei periodi e nei luoghi in cui la caccia è vietata.",
+      "Per attraversare una riserva o entrarvi, i cacciatori devono tenere i loro cani al guinzaglio. Ogni cane che entra in una riserva deve essere richiamato immediatamente dal suo detentore o dalla persona a cui è stato affidato."
+    ],
+    "quellen": [
+      "ne_lchiens",
+      "ne_relchiens",
+      "ne_rch"
     ]
   }
 }

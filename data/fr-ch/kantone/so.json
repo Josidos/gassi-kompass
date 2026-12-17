@@ -2,7 +2,7 @@
   "id": "so",
   "kurz": "SO",
   "uebersetzt_aus": "de",
-  "original": "5f86e3848b4c",
+  "original": "40a5d93d9637",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -153,6 +153,39 @@
     ],
     "quellen": [
       "so_gewerbe"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton de Soleure, la laisse est obligatoire pour les chiens en forêt du 1er avril au 31 juillet. Les chiens errants sans maître et les chiens qui braconnent peuvent être abattus, sans conséquences en matière d'indemnisation, par les organes de la surveillance de la chasse et par les personnes autorisées à chasser, dans les cas que mentionne la Jagdverordnung (ordonnance sur la chasse).",
+    "punkte": [
+      "Abattage de chiens qui braconnent : la Jagdverordnung énumère les cas suivants : le chien représente un danger direct pour le gibier. La détentrice ou le détenteur n'est pas connu ou ne peut pas être identifié et averti immédiatement. L'avertissement adressé à la détentrice ou au détenteur est resté sans effet.",
+      "Quelle que soit la saison, un chien doit être tenu en laisse s'il ne peut pas être maintenu sous contrôle permanent, en particulier s'il ne peut pas être exclu qu'il chasse ou braconne sans y être autorisé.",
+      "D'août à mars, selon l'office, les chiens peuvent courir librement en forêt, à condition que vous puissiez les contrôler et les rappeler à tout moment. Les chiens de races pour lesquelles une obligation générale de laisse s'applique en dehors de la sphère privée doivent aussi rester en laisse en forêt.",
+      "La surveillance de la chasse des sociétés de chasse contrôle dans son district de chasse, entre autres, si les prescriptions sur l'obligation de laisse des chiens sont respectées.",
+      "Si vous trouvez un jeune animal seul, comme un faon ou un jeune oiseau, l'office conseille de ne pas le toucher : le plus souvent, les parents sont à proximité. En cas de doute, vous vous adressez à la police. Elle vous met en contact avec la surveillance de la chasse compétente."
+    ],
+    "quellen": [
+      "so_hundev",
+      "so_jagdv",
+      "so_hund_wald"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton de Soleure, vous devez annoncer au Veterinärdienst le début de la formation de protection de votre chien au moyen du formulaire de l'office. Sont exonérés de l'impôt sur les chiens les chiens de service de l'armée, de la police et du Corps des gardes-frontière ainsi que les chiens d'assistance.",
+    "punkte": [
+      "Formation de protection : une fois le formulaire reçu, le Veterinärdienst enregistre le début de la formation dans la banque de données AMICUS.",
+      "Obligation de laisse en forêt : sur demande, le Veterinärdienst peut autoriser une exception à l'obligation générale de laisse en forêt pour les chiens de protection des troupeaux reconnus et pour les chiens utilisés pour la lutte contre les épizooties.",
+      "Chiens de protection des troupeaux : selon le Bildungszentrum Wallierhof (centre de formation), quiconque s'y intéresse s'adresse au service spécialisé dans la protection des troupeaux du canton. On y obtient par exemple des informations sur les cours d'introduction pour les détentrices et détenteurs de chiens de protection des troupeaux.",
+      "Les chiens de recherche au sang pour la recherche du gibier blessé doivent avoir réussi, pour la chasse, un examen de recherche au sang de 500 mètres. Il doit être répété et réussi tous les quatre ans. Au lieu de le répéter, un examen de recherche au sang de 1'000 mètres passé une seule fois suffit aussi. Sont aussi considérées comme réussies les attestations d'examen reconnues par la Arbeitsgemeinschaft für das Jagdhundewesen (AGJ, communauté de travail pour les chiens de chasse), délivrées par des juges de performance sur la base des prestations des chiens de chasse dans la pratique de la chasse.",
+      "Pour chaque animal sauvage sur lequel on a tiré ou qui a été heurté par un véhicule qui n'est pas mort à portée de vue, une recherche au sang dans les règles de l'art doit être effectuée avec un chien de recherche au sang ou de rapport ayant réussi l'examen.",
+      "Engagement de chiens de chasse : sont autorisés le débusquage et la chasse aux chiens courants en forêt du 1er octobre au 15 décembre, la chasse au sanglier en forêt jusqu'à fin février et dans les champs de maïs pendant la période de végétation, et la chasse à l'intérieur des terriers du 1er octobre au 31 janvier. Le département peut autoriser d'autres engagements si des circonstances particulières l'exigent."
+    ],
+    "quellen": [
+      "so_schutzdienst",
+      "so_hundeg",
+      "so_hundev",
+      "so_herdenschutzhunde",
+      "so_jagdv"
     ]
   }
 }

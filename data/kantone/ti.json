@@ -2,7 +2,7 @@
   "id": "ti",
   "kurz": "TI",
   "uebersetzt_aus": "it",
-  "original": "d3326950ab99",
+  "original": "0ff98d0c6ede",
   "wald": {
     "saison": false,
     "text": "Die Legge sui cani (Hundegesetz) sieht keine Zeit mit Leinenpflicht im Wald vor. Das ganze Jahr gilt die allgemeine Regel: Leine an Orten, an denen sich Publikum oder andere Tiere aufhalten.",
@@ -176,6 +176,37 @@
       "ti_uvc_professionali",
       "ti_rcani",
       "ti_uvc_corso"
+    ]
+  },
+  "wild": {
+    "text": "Im Kanton Tessin darfst du deinen Hund das ganze Jahr über nicht frei umherstreifen lassen. Ausgenommen sind Jagdhunde an den Prüfungstagen und während der Jagdausübung, unter Beachtung der Regeln über den Einsatz von Hunden bei der Jagd. In den Jagdbanngebieten und in den anderen Zonen, in denen die Jagd verboten ist, müssen Hunde an der Leine geführt werden, ausser mit Sonderbewilligung des Ufficio della caccia e della pesca (Amt für Jagd und Fischerei).",
+    "punkte": [
+      "Ordnungsbusse bei Missachtung der Leinenpflicht in den kantonalen Jagdbanngebieten: CHF 150.",
+      "Ordnungsbusse dafür, einen Hund unbeaufsichtigt frei umherstreifen zu lassen: CHF 100.",
+      "Unbeaufsichtigt frei umherstreifende Hunde, die beim Hetzen von Wild angetroffen werden, können von den Beamten der Jagdpolizei erschossen werden.",
+      "Streunende Hunde, die sich mehr als dreihundert Meter von bewohnten Gebäuden entfernt herumtreiben, können von den Beamten der Jagdpolizei eingefangen oder erschossen werden, ohne Entschädigung durch den Kanton. Die Kosten für das Einfangen oder Erschiessen erstattet die Eigentümerin oder der Eigentümer dem Ufficio della caccia e della pesca.",
+      "Die Grenzen der Jagdbanngebiete sind mit Schildern oder mit rot-gelben Markierungen gekennzeichnet: Rot bezeichnet die geschützte Zone.",
+      "Auf Gesuch kann das Ufficio della caccia e della pesca erlauben, Hunde unter Aufsicht in festgelegten Zonen frei umherstreifen zu lassen, in denen das Wild nicht tatsächlich gestört wird."
+    ],
+    "quellen": [
+      "ti_rcaccia"
+    ]
+  },
+  "aufgabe": {
+    "text": "Im Kanton Tessin gilt die Leinenpflicht für einige Kategorien von Hunden nicht, solange sie in ihrem jeweiligen Nutzungsbereich eingesetzt werden: Herdenschutz- und Viehtreibhunde, Rettungshunde, Hunde der Polizeiorgane, des Bundesamts für Zoll und Grenzsicherheit und der Armee, Hunde für Menschen mit Behinderung und Jagdhunde.",
+    "punkte": [
+      "Hunde der Rassen mit Einschränkungen werden in öffentlich zugänglichen Bereichen einzeln geführt. Ausgenommen sind während des Einsatzes Herdenschutz- und Viehtreibhunde, Rettungshunde sowie Polizei-, Zoll- und Armeehunde.",
+      "Du zahlst keine Hundesteuer, wenn dir der Hund von der IV-Stelle als Hilfsmittel zugeteilt wurde. Dasselbe gilt für Adoptivfamilien dieser Hunde während der Aufenthaltsdauer.",
+      "Von der Steuer befreit sind auch Halterinnen und Halter von Diensthunden nach der Tierschutzverordnung des Bundes und von Herdenschutzhunden nach der Jagdverordnung des Bundes.",
+      "Von der Steuer befreit sind auch Hunde, die von Alpine Rescue Team, Protezione civile (Zivilschutz), Soccorso Alpino Svizzero, Società cani da traccia Canton Ticino, Società Svizzera di Salvataggio (Sezione Lugano) und Redog eingesetzt werden, wenn die Halterin oder der Halter über eine Bescheinigung verfügt, die den Einsatz im öffentlichen Interesse bestätigt.",
+      "Jagdhunde: Bei der Hochjagd, bei der Spätherbstjagd auf Hirsch und Reh und bei der Winterjagd auf Wildschwein ist der Einsatz von Hunden verboten. Ausgenommen sind besondere Schweisshunde, nur für die Suche nach verletztem Wild und nach vorheriger Mitteilung an einen Beamten der Jagdpolizei oder an das Ufficio della caccia e della pesca (Amt für Jagd und Fischerei).",
+      "In den für die Jagd gesperrten Zonen und auf bestellten Feldern ist die Prüfung von Jagdhunden verboten."
+    ],
+    "quellen": [
+      "ti_rcani",
+      "ti_lcani_rl",
+      "ti_rcaccia",
+      "ti_lcaccia"
     ]
   }
 }

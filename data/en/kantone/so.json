@@ -1,7 +1,7 @@
 {
   "id": "so",
   "uebersetzt_aus": "de",
-  "original": "5f86e3848b4c",
+  "original": "40a5d93d9637",
   "kurz": "SO",
   "wald": {
     "saison": true,
@@ -153,6 +153,39 @@
     ],
     "quellen": [
       "so_gewerbe"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Solothurn, dogs must be kept on a leash in the forest from 1 April to 31 July. Stray dogs without an owner and dogs that chase or hunt game may be shot, without any liability to pay compensation, by the hunting supervisors and by those entitled to hunt, in the cases named in the Jagdverordnung (Hunting Ordinance).",
+    "punkte": [
+      "Shooting dogs that chase or hunt game: The Jagdverordnung lists these cases: The dog is an immediate danger to the game. The owner is not known or cannot be identified and warned straight away. The warning to the owner has had no effect.",
+      "Whatever the time of year, a dog must be on a leash if it cannot be kept under constant control, in particular if it cannot be ruled out that it hunts or chases game without permission.",
+      "From August to March, according to the office, dogs may run free in the forest as long as you can control them and call them back at any time. Dogs of breeds for which a general leash requirement applies outside private grounds must also stay on a leash in the forest.",
+      "The hunting supervisors of the hunting associations check in their hunting district, among other things, whether the rules on the leash requirement for dogs are followed.",
+      "If you find a young animal such as a roe fawn or a young bird on its own, the office advises you not to touch it: In most cases the parents are nearby. If you are unsure, you contact the police. They pass you on to the hunting supervisors responsible."
+    ],
+    "quellen": [
+      "so_hundev",
+      "so_jagdv",
+      "so_hund_wald"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Solothurn, you must report the start of your dog's protection training to the Veterinärdienst on the office's form. Service dogs of the army, the police and the border guard corps and assistance dogs are exempt from the dog tax.",
+    "punkte": [
+      "Protection training: After receiving the form, the Veterinärdienst records the start of the training in the AMICUS database.",
+      "Leash requirement in the forest: On request, the Veterinärdienst can grant an exception to the general leash requirement in the forest for recognised livestock guardian dogs and for dogs used to control animal diseases.",
+      "Livestock guardian dogs: According to the Bildungszentrum Wallierhof (training centre), anyone who is interested contacts the canton's livestock protection unit. There you can find, for example, information on the introductory courses for owners of livestock guardian dogs.",
+      "Blood-tracking dogs used for tracking wounded game must have passed a 500 metre blood-tracking test for hunting. It must be repeated and passed every four years. Instead of repeating it, a 1'000 metre blood-tracking test passed once is also enough. Test certificates recognised by the Arbeitsgemeinschaft für das Jagdhundewesen (AGJ, working group for hunting dogs) and issued by performance judges on the basis of the hunting dogs' performance in hunting practice also count as passed.",
+      "For every wild animal that has been shot at or hit by a vehicle and has not died within sight, a proper tracking search must be carried out with a tested blood-tracking or retrieving dog.",
+      "Use of hunting dogs: Permitted are flushing game and hunting with hounds in the forest from 1 October to 15 December, wild boar hunting in the forest until the end of February and in maize fields during the growing season, and hunting in burrows from 1 October to 31 January. The department may permit other uses if special circumstances require it."
+    ],
+    "quellen": [
+      "so_schutzdienst",
+      "so_hundeg",
+      "so_hundev",
+      "so_herdenschutzhunde",
+      "so_jagdv"
     ]
   }
 }

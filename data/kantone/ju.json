@@ -2,7 +2,7 @@
   "id": "ju",
   "kurz": "JU",
   "uebersetzt_aus": "fr",
-  "original": "baa2bacf6185",
+  "original": "ea67d8e8f405",
   "wald": {
     "saison": false,
     "text": "Das kantonale Recht legt keine Zeit mit Leinenpflicht im Wald fest. Im Wald musst du deinen Hund ständig unter Kontrolle halten können. Sonst muss er an der Leine geführt werden. Stand des abgerufenen Textes: 2012. Der Kanton hat am 30. April 2026 daran erinnert: Du musst deinen Hund jederzeit unter Kontrolle halten und ihn wenn nötig an die Leine nehmen können. Hunde stören die Wildtiere besonders während der Fortpflanzungszeit.",
@@ -129,6 +129,32 @@
     ],
     "quellen": [
       "ju_scav_activites"
+    ]
+  },
+  "wild": {
+    "text": "Im Kanton Jura können die Wildhüter, die Hilfswildhüter und die Angehörigen der Gendarmerie cantonale (Kantonspolizei) oder der Gemeindepolizeien einen streunenden Hund, der Wild sucht oder verfolgt, erschiessen, wenn es nicht möglich ist, ihn einzufangen. Im Naturschutzgebiet Doubs ist es verboten, Hunde herumstreifen zu lassen.",
+    "punkte": [
+      "Naturschutzgebiet Doubs: Es ist verboten, dort die Tiere zu stören oder zu beunruhigen und Hunde herumstreifen zu lassen. Wer dagegen verstösst, ist mit Bussen bedroht.",
+      "Das Naturschutzgebiet umfasst den Doubs und seine unmittelbare Umgebung auf Gebiet des Kantons Jura; es ist auf einer Karte im Massstab 1:25 000 eingezeichnet, die Teil des Beschlusses ist.",
+      "Der Kanton hat 10 Naturschutzgebiete. Das Office de l'environnement (ENV, Amt für Umwelt) zeigt ihre Standorte und Perimeter auf einer Karte und veröffentlicht die Liste.",
+      "Der Kanton hat am 30. April 2026 daran erinnert: Du musst deinen Hund jederzeit beherrschen können und ihn nötigenfalls an der Leine führen. Hunde stören die Wildtiere besonders während der Fortpflanzungszeit."
+    ],
+    "quellen": [
+      "ju_lchasse",
+      "ju_doubs",
+      "ju_reserves",
+      "ju_milieux_2026"
+    ]
+  },
+  "aufgabe": {
+    "text": "Im Kanton Jura kann die kantonale Behörde Sonderbewilligungen für das Training von Jagdhunden ausserhalb der Jagdzeiten erteilen. Das Departement erlässt die Vorschriften über die Verwendung von Jagdhunden.",
+    "punkte": [
+      "Die Prüfungen für den Jagdfähigkeitsausweis betreffen namentlich die Kenntnis der Jagdhunde.",
+      "Das Departement legt auch die Bedingungen fest, unter denen Jagd- und Haushunde freigelassen werden dürfen.",
+      "Die loi sur la chasse (Jagdgesetz) nennt die Anschaffung von Wachtieren (Esel, Hund usw.) unter den Massnahmen zur Verhütung von Schäden durch Wildtiere. Wer vom Kanton für einen Schaden an seinen Kulturen, seinen Wäldern oder seinen Nutztieren entschädigt werden will, muss zuvor die den Umständen entsprechenden Verhütungsmassnahmen getroffen haben."
+    ],
+    "quellen": [
+      "ju_lchasse"
     ]
   }
 }

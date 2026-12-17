@@ -2,7 +2,7 @@
   "id": "gr",
   "kurz": "GR",
   "uebersetzt_aus": "de",
-  "original": "d8805b88aa49",
+  "original": "b9e9536ce0f2",
   "wald": {
     "saison": false,
     "text": "Le Jagdgesetz (loi sur la chasse), la Jagdverordnung (ordonnance sur la chasse) et le Veterinärgesetz (loi vétérinaire) du canton ne prévoient ni laisse obligatoire en forêt ni période fixe de laisse obligatoire. Les communes peuvent édicter leurs propres dispositions. Respectez les règles et les panneaux de votre commune.",
@@ -132,6 +132,29 @@
       "gr_bewilligung",
       "gr_kal",
       "gr_hundewesen"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton des Grisons, les chiens sont considérés comme des chiens qui braconnent lorsqu'ils errent sans surveillance dans les zones de refuge de la faune (Wildeinstände) et suivent des traces de gibier, poursuivent le gibier, le traquent ou le tuent. Seuls les gardes-faune peuvent abattre un chien, et seulement s'il a tué du gibier ou braconné à plusieurs reprises.",
+    "punkte": [
+      "Le gibier doit être protégé contre les dérangements. Le gouvernement édicte à ce sujet des dispositions, notamment sur l'élimination des chiens qui braconnent.",
+      "Zones de refuge de la faune : si les dérangements dépassent la mesure usuelle du lieu et nuisent à la vie et à la prospérité du gibier, les communes peuvent restreindre l'accès localement et pour une durée limitée, si le but du Jagdgesetz le justifie. Les intérêts contraires doivent être pris en compte lors de la décision.",
+      "Quiconque enfreint, intentionnellement ou par négligence, le Jagdgesetz ou les actes et décisions qui en découlent est puni d'une amende jusqu'à CHF 20 000, si la contravention n'est pas déjà sanctionnée par le droit fédéral."
+    ],
+    "quellen": [
+      "gr_jagdv",
+      "gr_jagdg"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton des Grisons, la chasse au gibier d'eau ne peut être pratiquée qu'avec un chien ayant réussi l'examen. L'utilisation des chiens de chasse est réglée par le gouvernement.",
+    "punkte": [
+      "Recherche au sang : si les indices laissés après le tir sont défavorables pour retrouver l'animal, un chien de rouge doit être demandé.",
+      "L'utilisation d'un chien de chasse est soumise à un émolument de patente propre : CHF 149 pour les citoyens suisses et les étrangers établis ayant leur domicile fiscal dans le canton, CHF 449 pour les autres citoyens suisses et étrangers."
+    ],
+    "quellen": [
+      "gr_jagdg",
+      "gr_jagdv"
     ]
   }
 }

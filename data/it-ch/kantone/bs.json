@@ -2,7 +2,7 @@
   "id": "bs",
   "kurz": "BS",
   "uebersetzt_aus": "de",
-  "original": "a353091049c5",
+  "original": "705eb54a05f3",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -172,6 +172,40 @@
       "bs_gewerbe",
       "bs_huv",
       "bs_hug"
+    ]
+  },
+  "wild": {
+    "text": "Nel Cantone di Basilea Città tutti i cani devono stare al guinzaglio durante il periodo principale di nascita dei piccoli e di nidificazione, dal 1° aprile al 31 luglio, nel bosco, al margine del bosco e nel prato adiacente. Nelle zone di tranquillità per la selvaggina i cani vanno condotti al guinzaglio, anche sulle strade e sui sentieri che le delimitano.",
+    "punkte": [
+      "Se non riesci a tenere il tuo cane sotto controllo, devi condurlo al guinzaglio anche al di fuori del periodo principale di nascita dei piccoli e di nidificazione.",
+      "Sono esentati dall'obbligo di guinzaglio di giorno, dalle 6 alle 22, sul territorio cantonale, tutto il lato destro della Wiese (a valle). Anche la Wiese, le sue golene e il Wiesedammweg nel Landschaftspark Wiese sono esentati da questo obbligo di guinzaglio. Di notte, dalle 22 alle 6, a Basilea Città vale però ovunque l'obbligo di guinzaglio della Hundeverordnung.",
+      "Nelle zone di tranquillità per la selvaggina non devi lasciare le strade forestali e i sentieri escursionistici segnalati. Della segnalazione delle zone di tranquillità per la selvaggina sono responsabili i Comuni di Bettingen e Riehen.",
+      "Nei corridoi faunistici gli animali selvatici non devono essere disturbati nel loro libero spostamento, in particolare non da cani lasciati liberi.",
+      "I cani che cacciano la selvaggina o vagano nel bosco, che rappresentano un pericolo diretto per gli animali selvatici e non possono essere catturati, possono essere abbattuti dalla sorveglianza della caccia se l'ammonimento alla detentrice o al detentore è rimasto senza esito o se non si può chiarire a chi appartiene il cane. Le misure meno incisive hanno la precedenza. I cani sorpresi mentre sbranano selvaggina possono essere abbattuti sul posto.",
+      "I danni che il tuo cane causa alla selvaggina li risarcisci alla società di caccia competente. Finché non è chiaro a chi appartiene il cane o che cosa è successo, il cane può essere custodito a tue spese.",
+      "Chi viola la Wildtier- und Jagdgesetz (legge sulla fauna selvatica e sulla caccia) o le sue disposizioni d'esecuzione è punito con la multa fino a CHF 20 000."
+    ],
+    "quellen": [
+      "bs_wjg",
+      "bs_wjv",
+      "bs_huv"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Basilea Città non paghi l'imposta sui cani per i cani di servizio della polizia, del Corpo delle guardie di confine e dell'esercito. L'obbligo di formazione per chi detiene un cane per la prima volta non vale per i cani di servizio dell'esercito, della polizia o del Corpo delle guardie di confine, per i cani guida per ciechi e i cani per persone con disabilità né per i cani da salvataggio.",
+    "punkte": [
+      "Nei negozi di alimentari non puoi portare un cane. Sono esclusi i cani che conducono o accompagnano una persona con disabilità.",
+      "Per i cani guida per ciechi l'imposta sui cani può essere condonata in tutto o in parte. Sulle richieste decide il servizio competente.",
+      "Sono esentati dall'obbligo di formazione le detentrici e i detentori di cani di servizio dell'esercito, della polizia o del Corpo delle guardie di confine, di cani guida per ciechi e di cani per persone con disabilità nonché di cani da salvataggio.",
+      "I cani impiegati nella caccia devono essere addestrati ed esaminati. Per le cacce a spinta mirata e le brevi battute al di fuori della caccia rumorosa, l'impiego di cani richiede un'autorizzazione del servizio specializzato.",
+      "Ogni società di caccia deve avere a disposizione almeno un cane da caccia esaminato per il recupero della selvaggina ferita. Per ogni animale selvatico a cui è stato sparato o vittima di un incidente che non sia morto a portata di vista, deve essere eseguito un recupero tempestivo e a regola d'arte con un cane da traccia o da riporto che abbia superato l'esame.",
+      "I cani da caccia ammessi possono essere lasciati liberi nel loro distretto di caccia: per il recupero della selvaggina ferita; nella caccia a battuta; per la caccia in tana, solo con l'autorizzazione del servizio specializzato; al di fuori del periodo principale di nidificazione e di nascita dei piccoli; per scopi di addestramento; per altre forme di caccia con l'autorizzazione del servizio specializzato."
+    ],
+    "quellen": [
+      "bs_huv",
+      "bs_hug",
+      "bs_wjg",
+      "bs_wjv"
     ]
   }
 }

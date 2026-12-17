@@ -2,7 +2,7 @@
   "id": "ai",
   "kurz": "AI",
   "uebersetzt_aus": "de",
-  "original": "f30fe9d0df28",
+  "original": "70c0f8ffafa5",
   "wald": {
     "saison": false,
     "text": "Le Hundegesetz (loi sur les chiens), la Verordnung zum Hundegesetz (ordonnance relative à la loi sur les chiens) et la Verordnung zum Jagdgesetz (ordonnance relative à la loi sur la chasse) du canton ne prévoient pas de laisse obligatoire en forêt à des dates fixes. Sur les alpages, votre chien doit toutefois être tenu en laisse pendant toute la saison d'alpage. Les chiens qui poursuivent le gibier sans droit peuvent être abattus par le garde-faune ou par les personnes qu'il a mandatées.",
@@ -130,6 +130,39 @@
     ],
     "quellen": [
       "ar_vet_findeltiere"
+    ]
+  },
+  "wild": {
+    "text": "Dans le canton d'Appenzell Rhodes-Intérieures, des périodes de tranquillité sont fixées pour les zones de tranquillité pour la faune Chalberer, Marwees et Brugger Wald; la laisse obligatoire pour les chiens y est en principe de rigueur pendant ces périodes. Sur les alpages auxquels s'applique l'Alpgesetz, votre chien doit être tenu en laisse pendant la saison d'alpage, à l'exception des chiens des exploitants. Les chiens qui poursuivent le gibier sans droit peuvent être abattus par le garde-faune et par les personnes qu'il a mandatées.",
+    "punkte": [
+      "Zones de tranquillité pour la faune: pendant les périodes de tranquillité, une obligation de rester sur les chemins et itinéraires et une interdiction de chasser s'y appliquent en principe aussi. Le Grosser Rat (Grand Conseil) fixe les limites des zones. Il règle l'exploitation générale et peut prévoir des dérogations aux obligations et interdictions.",
+      "Alpages: la laisse obligatoire s'applique pendant la saison d'alpage.",
+      "L'Alpverordnung (ordonnance sur les alpages) désigne ces alpages, dont, dans le Fähnerengebiet, les alpages Bildstein et unterer Bildstein et les alpages individuels Feusenalp, Göbsi, Ochsenhöhi et Stigershöhi.",
+      "Vous ne devez pas lancer votre chien sur des animaux.",
+      "Si votre chien menace un animal ou l'attaque, la personne qui le surveille doit intervenir par tous les moyens dont elle dispose."
+    ],
+    "quellen": [
+      "ai_jagdg",
+      "ai_alpv",
+      "ai_jav",
+      "ai_hug"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton d'Appenzell Rhodes-Intérieures, les chiens de service de l'armée, de la police et du Corps des gardes-frontière ainsi que les chiens guides d'aveugles et de personnes handicapées pour lesquels l'assurance-invalidité fournit des prestations sont exonérés de l'impôt sur les chiens. Les chiens qui guident une personne aveugle sont exemptés de l'interdiction des chiens dans les locaux où des denrées alimentaires sont transformées, préparées, entreposées ou remises.",
+    "punkte": [
+      "Sont aussi exonérés de l'impôt sur les chiens les chiens de rouge ayant réussi l'examen du garde-faune et des surveillants de la chasse que le canton a chargés de la recherche du gibier blessé par balle ou autrement.",
+      "Sont aussi exonérés les chiens de recherche en terrain et en avalanche ayant une obligation d'intervention auprès d'Alpine Rettung Schweiz (ARS, Sauvetage alpin suisse) et les chiens de recherche et de sauvetage ayant une obligation d'intervention auprès de REDOG.",
+      "Lancer des chiens sur des personnes ou des animaux ou les irriter intentionnellement est interdit. Par analogie, l'interdiction ne vaut pas pour la chasse, la conduite ordinaire du bétail et la formation en vue d'un examen reconnu de chien de protection (Schutzhund).",
+      "Service de protection (Schutzdienst): vous annoncez au district le début de la formation de votre chien au Schutzdienst.",
+      "Chiens de rouge: pour une recherche au sang, on peut engager des chiens de rouge ayant réussi l'examen, qui ont passé au moins une épreuve de 500 mètres selon les directives de la Technische Kommission für das Jagdhundewesen (commission technique pour les chiens de chasse). À la chasse, leur conducteur peut les emmener en laisse avec une autorisation annuelle de l'administrateur de la chasse.",
+      "Chiens de chasse: à la chasse au gros gibier, on ne peut emmener aucun chien, sauf les chiens de rouge ayant réussi l'examen selon les règles ci-dessus. À la chasse au petit gibier ouverte, à voix, seuls sont admis les chiens d'utilité à la chasse qui donnent de la voix sur la piste ou à vue.",
+      "Les chiens d'arrêt, les chiens rapporteurs et les chiens de chasse à terrier ont besoin d'une formation reconnue par l'administration de la chasse. Les chiens d'utilité à la chasse sont à inscrire dans la patente de chasse avec race, sexe, couleur et nom usuel; d'autres chiens ne peuvent pas être utilisés à la chasse."
+    ],
+    "quellen": [
+      "ai_huv",
+      "ai_hug",
+      "ai_jav"
     ]
   }
 }

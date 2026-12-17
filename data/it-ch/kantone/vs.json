@@ -2,7 +2,7 @@
   "id": "vs",
   "kurz": "VS",
   "uebersetzt_aus": "de",
-  "original": "9d645415a1bd",
+  "original": "a4eb1b14c431",
   "wald": {
     "saison": false,
     "text": "L'Ausführungsgesetz zum Tierschutzgesetz (legge d'applicazione della legge sulla protezione degli animali) del Vallese non indica un obbligo di guinzaglio specifico per il bosco né una stagione. Fuori dalle località il tuo cane deve essere sotto controllo. Nelle zone protette e nelle zone naturali il guinzaglio può essere prescritto, tutto l'anno o per determinati periodi. Nelle bandite federali di caccia i cani vanno tenuti al guinzaglio (stato della pagina dell'Ufficio federale dell'ambiente: 5 settembre 2024). Fai attenzione alla segnaletica sul posto.",
@@ -155,6 +155,37 @@
     ],
     "quellen": [
       "vs_professionell"
+    ]
+  },
+  "wild": {
+    "text": "Nel Vallese non puoi lasciare correre il tuo cane senza sorveglianza negli spazi pubblici e sulle superfici agricole coltivate. Se un cane randagio insegue la selvaggina e non si lascia catturare, gli agenti giurati del servizio della caccia e gli agenti di polizia possono abbatterlo.",
+    "punkte": [
+      "In prossimità di animali da reddito e nei luoghi in cui è segnalato l'obbligo di guinzaglio il tuo cane deve stare al guinzaglio. Restano salve le basi giuridiche divergenti e le decisioni dei Comuni.",
+      "Dove non vale l'obbligo di guinzaglio, il tuo cane deve essere sotto controllo.",
+      "L'abbattimento di un cane randagio deve essere di interesse pubblico e proporzionato.",
+      "Dove si trovano le bandite lo stabilisce la carta della caccia. Essa fa parte della decisione periodica sulla caccia, che il Consiglio di Stato approva."
+    ],
+    "quellen": [
+      "vs_agtschg",
+      "vs_jagdg",
+      "vs_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "Nel Vallese i cani da conduzione del bestiame, i cani da protezione del bestiame e i cani da caccia non devono stare al guinzaglio durante il loro impiego. Determinati cani di servizio, d'assistenza, da soccorso, da terapia e da protezione del bestiame sono esentati dall'imposta sui cani.",
+    "punkte": [
+      "Sono considerati cani da protezione del bestiame solo i cani elencati in un contratto con l'istituzione riconosciuta. Per loro non vale l'Ausführungsgesetz zum Tierschutzgesetz (legge cantonale d'applicazione della legge sulla protezione degli animali), ma esclusivamente il diritto federale.",
+      "Sono completamente esentati dall'imposta sui cani i cani di servizio della polizia, dell'amministrazione delle dogane, dei guardiacaccia e dei guardiacaccia ausiliari nonché i cani da traccia brevettati e disponibili.",
+      "Sono inoltre esentati i cani di accompagnamento di ciechi e sordi e i cani d'aiuto di persone con disabilità, se li ha addestrati l'organizzazione «Le Copain» o un altro servizio riconosciuto dall'ufficio veterinario cantonale, e i cani da soccorso riconosciuti dalla Kantonale Walliser Rettungsorganisation (KWRO, organizzazione cantonale vallesana di soccorso).",
+      "I cani da terapia e i cani da protezione del bestiame sono esentati se ogni anno viene fornita la prova di una formazione adeguata e dell'impiego regolare. Tutti questi cani esentati devi annunciarli all'amministrazione comunale.",
+      "Ricerca di selvaggina ferita: per sé e per altri cacciatori possono effettuare ricerche solo i conduttori di cani da traccia che figurano nell'elenco ufficiale. Chi soddisfa i requisiti ma non vuole figurare nell'elenco cerca solo per sé e per i membri del proprio gruppo di caccia.",
+      "Durante la caccia alta il cane da traccia deve essere condotto al guinzaglio corto. Puoi staccarlo dalla lunga (guinzaglio da traccia) solo in casi motivati e in ogni caso devi comunicarlo prima al guardiacaccia.",
+      "Possono addestrare cani da caccia i cacciatori che l'anno precedente hanno acquistato una patente e i giovani cacciatori che hanno superato la formazione venatoria: nelle zone di addestramento indicate sulla carta della caccia e dal 1° al 31 agosto nei territori di caccia aperti il martedì, il giovedì, il sabato e la domenica. Devi accompagnare il tuo cane e fare di tutto per riportarlo a casa; se caccia in giro senza sorveglianza, sei punibile. Se si allontana dalla zona di addestramento, lo comunichi al guardiacaccia o alla polizia. I cani da ferma solo dal 15 agosto. Nelle bandite e in altre zone protette l'addestramento è vietato, salvo che la decisione periodica o un'aggiunta disponga diversamente. I casi particolari richiedono un'autorizzazione della Dienststelle für Jagd, Fischerei und Wildtiere (servizio della caccia, della pesca e della fauna selvatica)."
+    ],
+    "quellen": [
+      "vs_agtschg",
+      "vs_steuerregl",
+      "vs_jagdv"
     ]
   }
 }

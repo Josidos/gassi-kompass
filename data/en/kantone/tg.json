@@ -1,7 +1,7 @@
 {
   "id": "tg",
   "uebersetzt_aus": "de",
-  "original": "e9f7b015076f",
+  "original": "71dd8eaf277e",
   "kurz": "TG",
   "wald": {
     "saison": true,
@@ -194,6 +194,39 @@
       "tg_hundev",
       "tg_vet_pgh",
       "tg_formulare_pgh"
+    ]
+  },
+  "wild": {
+    "text": "In the canton of Thurgau, you keep your dog on a leash in the forest and at the forest edge from 1 April to 31 July. Dogs found killing a wild animal may be shot immediately without a warning. Dogs found repeatedly chasing wild animals may be shot.",
+    "punkte": [
+      "In the case of repeated chasing: If the owner can be identified without difficulty or the dog is recognisable as a hunting, guide, search and rescue or police dog, it may be shot only after a written warning to the owner.",
+      "Under the Jagdgesetz (Hunting Act), game police officers or members of the hunting society may shoot dogs found chasing game in the forest.",
+      "The shooting of a dog must be reported without delay to the Jagd- und Fischereiverwaltung (hunting and fisheries administration) and to the Kantonspolizei (cantonal police).",
+      "Your dog must not be left unsupervised in forests and at forest edges. If you let it roam there unsupervised, the fixed penalty is CHF 200.",
+      "If you take your dog without a leash in the forest or at the forest edge from 1 April to 31 July, the fixed penalty is CHF 100."
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev",
+      "tg_jagdg",
+      "tg_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Thurgau, the leash requirement from 1 April to 31 July in the forest and at the forest edge does not apply to hunting and livestock guardian dogs or to service dogs of the police and rescue services on duty and in training. Service, guide, disability, rescue, livestock guardian, herding and hunting dogs are exempt from the dog tax as working dogs if you provide proof. The municipality decides on the exemption and may also accept proof other than that named in the ordinance.",
+    "punkte": [
+      "Service dogs: Dogs that the Swiss army, the Federal Office for Customs and Border Security (FOCBS) or the police use for service purposes, and dogs for animal disease control, environmental, forest police or game police purposes. A confirmation from the responsible body counts as proof.",
+      "Guide dogs and disability dogs: Dogs that a person with a visual impairment or a physical or mental limitation, or someone in their household, keeps and that this person relies on in daily life, in the case of disability dogs also to ease their ailments. A confirmation from the responsible invalidity insurance office or the treating doctor counts as proof.",
+      "Rescue dogs: Dogs used in rescue work as search and rescue dogs, disaster dogs, search dogs or the like. A confirmation from the rescue organisation counts as proof.",
+      "Livestock guardian dogs: The passed suitability test for livestock guardian dogs and the entry as a «recognised livestock guardian dog» in the database under the Animal Diseases Act count as proof. Herding dogs: Dogs that drive commercially kept farm animals and belong to a herding dog breed recognised by the FCI or to a Swiss mountain dog breed, or are crossbreeds between these breeds. A confirmation from the agriculture office and a pedigree certificate count as proof.",
+      "Hunting dogs: Dogs that a person entitled to hunt keeps and that are approved for hunting or for tracking wounded game. The valid hunting licence counts as proof.",
+      "A dog that has once been exempted from the tax stays exempt until it dies.",
+      "Tracking wounded game: Dogs may be used at any time to track wild animals that have been shot at or injured. For this they need an approval from the Jagd- und Fischereiverwaltung (hunting and fisheries administration) and must take part every year in at least one blood-tracking dog exercise organised in Switzerland. The Jagd- und Fischereiverwaltung regulates exceptions."
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev",
+      "tg_jagdv"
     ]
   }
 }
