@@ -401,7 +401,7 @@ TEXTE = {
                 "kurz": "Was ein Hund pro Jahr kostet und wer den Betrag festlegt.",
                 "sonst": "Je nach Kanton legt der Kanton oder die Gemeinde den Betrag fest.",
                 "gem_h2": "Hundesteuer nach Gemeinde",
-                "gem_p": "Die Beträge sind nicht vergleichbar: Manche Gemeinden rechnen den Anteil des Kantons ein, andere nicht. Ausnahmen und die Quelle stehen auf der Seite der Gemeinde. Die Liste nennt nur Gemeinden, die hier eine Seite haben.",
+                "gem_p": "Die Beträge sind nicht direkt vergleichbar: Manche Gemeinden rechnen den Anteil des Kantons ein, andere nicht. Ausnahmen und die Quelle stehen auf der Seite der Gemeinde. Die Liste nennt nur Gemeinden, die hier eine Seite haben.",
                 "gem_n": "{n} Gemeinden",
                 "beschr": "Hundesteuer in der Schweiz: was ein Hund pro Jahr kostet und wer den Betrag festlegt, Kanton für Kanton. Mit amtlicher Quelle zu jeder Angabe."
             },
@@ -705,7 +705,7 @@ TEXTE = {
                 "kurz": "Ce que coûte un chien par an et qui fixe le montant.",
                 "sonst": "Selon le canton, le montant est fixé par le canton ou par la commune.",
                 "gem_h2": "Impôt sur les chiens par commune",
-                "gem_p": "Les montants ne sont pas comparables : certaines communes y incluent la part du canton, d'autres non. Les exceptions et la source figurent sur la page de la commune. La liste ne nomme que les communes qui ont une page ici.",
+                "gem_p": "Les montants ne sont pas directement comparables : certaines communes y incluent la part du canton, d'autres non. Les exceptions et la source figurent sur la page de la commune. La liste ne nomme que les communes qui ont une page ici.",
                 "gem_n": "{n} communes",
                 "beschr": "Impôt sur les chiens en Suisse : ce que coûte un chien par an et qui fixe le montant, canton par canton. Avec la source officielle de chaque indication."
             },
@@ -1008,7 +1008,7 @@ TEXTE = {
                 "kurz": "Quanto costa un cane all'anno e chi fissa l'importo.",
                 "sonst": "A seconda del Cantone, l'importo è fissato dal Cantone o dal Comune.",
                 "gem_h2": "Imposta sui cani per Comune",
-                "gem_p": "Gli importi non sono confrontabili: alcuni Comuni includono la quota del Cantone, altri no. Le eccezioni e la fonte si trovano nella pagina del Comune. L'elenco cita solo i Comuni che hanno una pagina qui.",
+                "gem_p": "Gli importi non sono direttamente confrontabili: alcuni Comuni includono la quota del Cantone, altri no. Le eccezioni e la fonte si trovano nella pagina del Comune. L'elenco cita solo i Comuni che hanno una pagina qui.",
                 "gem_n": "{n} Comuni",
                 "beschr": "Imposta sui cani in Svizzera: quanto costa un cane all'anno e chi fissa l'importo, Cantone per Cantone. Con la fonte ufficiale per ogni indicazione."
             },
@@ -1507,7 +1507,7 @@ TEXTE["en"] = {
             "kurz": "What a dog costs per year and who sets the amount.",
             "sonst": "Depending on the canton, the canton or the municipality sets the amount.",
             "gem_h2": "Dog tax by municipality",
-            "gem_p": "Amounts are not comparable: some municipalities include the canton's share, others do not. Exceptions and the source are on the municipality's page. The list names only municipalities that have a page here.",
+            "gem_p": "Amounts are not directly comparable: some municipalities include the canton's share, others do not. Exceptions and the source are on the municipality's page. The list names only municipalities that have a page here.",
             "gem_n": "{n} municipalities",
             "beschr": "Dog tax in Switzerland: what a dog costs per year and who sets the amount, canton by canton. With the official source for every piece of information."
         },
