@@ -1,0 +1,677 @@
+[
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Gemeinden dürfen keine Gebühr erheben für Diensthunde …",
+  "schluessel": "bl_hug",
+  "zitat": "Keine Gebühren dürfen erhoben werden für",
+  "stelle": "§ 8 Abs. 2"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Diensthunde der Armee",
+  "schluessel": "bl_hug",
+  "zitat": "a. Diensthunde der Armee,",
+  "stelle": "§ 8 Abs. 2 lit. a"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Diensthunde der Polizei",
+  "schluessel": "bl_hug",
+  "zitat": "b. Diensthunde der Polizei,",
+  "stelle": "§ 8 Abs. 2 lit. b"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Diensthunde des Grenzwachtkorps",
+  "schluessel": "bl_hug",
+  "zitat": "c. Diensthunde des Grenzwachtkorps,",
+  "stelle": "§ 8 Abs. 2 lit. c"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Blindenführhunde",
+  "schluessel": "bl_hug",
+  "zitat": "d. Blindenführhunde,",
+  "stelle": "§ 8 Abs. 2 lit. d"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "ausgebildete Rettungs- und Katastrophenhunde",
+  "schluessel": "bl_hug",
+  "zitat": "f. ausgebildete Rettungs- und Katastrophenhunde;",
+  "stelle": "§ 8 Abs. 2 lit. f"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "geprüfte Schweisshunde, wenn zur Nachsuche eingesetzt",
+  "schluessel": "bl_hug",
+  "zitat": "h. geprüfte Schweisshunde, wenn sie zur Nachsuche eingesetzt werden.",
+  "stelle": "§ 8 Abs. 2 lit. h"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Befreiung steht schon in der Karte Hundesteuer",
+  "schluessel": "KARTE",
+  "zitat": "geprüfte Schweisshunde, wenn sie zur Nachsuche eingesetzt werden",
+  "stelle": "Karte Hundesteuer"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Bewilligungspflicht gilt nicht für Diensthunde",
+  "schluessel": "bl_hug",
+  "zitat": "Das Halten von Diensthunden der Polizei, des Militärs und des Grenzschutzes ist von der Bewilligungspflicht dieses Gesetzes ausgenommen.",
+  "stelle": "§ 2a Abs. 2"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Gemeinden können weitere Gründe für Befreiung oder Ermässigung vorsehen",
+  "schluessel": "bl_hug",
+  "zitat": "Die Gemeinden können weitere Gründe für die Gebührenbefreiung oder -reduktion vorsehen.",
+  "stelle": "§ 8 Abs. 3"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Jagdgesellschaft muss geprüften Jagdhund zur Verfügung haben",
+  "schluessel": "bl_wjg",
+  "zitat": "Jede Jagdgesellschaft muss einen zur Nachsuche geprüften Jagdhund zur Verfügung haben.",
+  "stelle": "§ 34 Abs. 1"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Nachsuche mit geprüftem Schweiss- oder Apportierhund",
+  "schluessel": "bl_wjv",
+  "zitat": "Auf jedes beschossene oder verunfallte Wildtier, welches nicht auf Sichtdistanz verendet ist, muss eine fachgerechte Nachsuche mit einem geprüften Schweiss- oder Apportierhund durchgeführt werden.",
+  "stelle": "§ 25 Abs. 1"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Fachstelle kann Nachweis der Praxistauglichkeit verlangen",
+  "schluessel": "bl_wjv",
+  "zitat": "Für Hunde, die für die Nachsuche eingesetzt werden, kann die Fachstelle einen Nachweis der Praxistauglichkeit verlangen.",
+  "stelle": "§ 25 Abs. 2"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Zugelassene Jagdhunde dürfen frei laufen gelassen werden",
+  "schluessel": "bl_wjg",
+  "zitat": "Zugelassene Jagdhunde dürfen frei laufen gelassen werden:",
+  "stelle": "§ 34 Abs. 3"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Baujagd nur mit Bewilligung der Fachstelle",
+  "schluessel": "bl_wjg",
+  "zitat": "c. zur Ausübung der Baujagd, welche nur mit Bewilligung der Fachstelle erlaubt ist;",
+  "stelle": "§ 34 Abs. 3 lit. c"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "ausserhalb der Hauptbrut- und Setzzeit",
+  "schluessel": "bl_wjg",
+  "zitat": "d. ausserhalb der Hauptbrut- und Setzzeit.",
+  "stelle": "§ 34 Abs. 3 lit. d"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Hauptbrut- und Setzzeit 1. April bis 31. Juli",
+  "schluessel": "bl_wjg",
+  "zitat": "Während der Hauptbrut- und Setzzeit (1. April–31. Juli) sind alle Hunde im Wald und in Waldesnähe an der Leine zu führen.",
+  "stelle": "§ 12 Abs. 2"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Eine Bewegungsjagd pro Jahr im Wildruhegebiet, Jagdhunde unangeleint",
+  "schluessel": "bl_wjv",
+  "zitat": "b. 1 Bewegungsjagd pro Jahr, bei der die Jagdhunde unangeleint geführt werden dürfen.",
+  "stelle": "§ 3 Abs. 2 lit. b"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Sonst Leinenpflicht in Wildruhegebieten das ganze Jahr",
+  "schluessel": "bl_wjg",
+  "zitat": "In Wildruhegebieten sind Hunde ganzjährig an der Leine zu führen.",
+  "stelle": "§ 9 Abs. 3"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Hunde, die Wild anhaltend verfolgen oder hetzen, verboten; kurz und spurlaut",
+  "schluessel": "bl_wjv",
+  "zitat": "Der Einsatz von Hunden auf der Jagd, die das Wild anhaltend verfolgen oder hetzen, ist verboten. Die eingesetzten Hunde müssen kurz und spurlaut jagen.",
+  "stelle": "§ 26 Abs. 1"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Drück- und kurze Bewegungsjagden brauchen Bewilligung der Fachstelle",
+  "schluessel": "bl_wjv",
+  "zitat": "Der Einsatz von Hunden für Drück- und kurze Bewegungsjagden ausserhalb der lauten Jagd muss von der Fachstelle bewilligt werden.",
+  "stelle": "§ 26 Abs. 4"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Jagdaufsicht verbietet Hunde, die Bedingungen nicht erfüllen",
+  "schluessel": "bl_wjv",
+  "zitat": "Die Jagdaufsicht hat die Verwendung von Hunden, welche die geforderten Bedingungen nicht erfüllen, auf der Jagd zu verbieten.",
+  "stelle": "§ 30 Abs. 2"
+ },
+ {
+  "kanton": "BL",
+  "datei": "data/kantone/bl.json",
+  "feld": "aufgabe",
+  "angabe": "Schutzhund dem Veterinärdienst melden",
+  "schluessel": "KARTE",
+  "zitat": "Wird ein Hund zum Schutzhund ausgebildet, muss er dem Veterinärdienst gemeldet werden.",
+  "stelle": "Karte Anmeldung (Quelle bl_vet_hunde)"
+ },
+ {
+  "kanton": "BL",
+  "feld": "aufgabe",
+  "ergebnis": "belegt",
+  "dateien": [
+   "data/kantone/bl.json"
+  ],
+  "notiz": "Hundegesetz (Gebührenbefreiung, Ausnahme Bewilligung), Wildtier- und Jagdgesetz und -verordnung (Nachsuche, Jagdhunde); Schutzhund-Meldung aus der Karte Anmeldung wiederholt."
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Befreit von Hundetaxe und Zuschlag",
+  "schluessel": "gl_vetv",
+  "zitat": "Von Hundetaxe und Zuschlag befreit sind:",
+  "stelle": "Art. 33 Abs. 1"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Befreiung steht schon in der Karte Hundesteuer",
+  "schluessel": "KARTE",
+  "zitat": "Befreit sind unter anderem Blindenführhunde, Therapiehunde im Einsatz, Diensthunde von Polizei, Wildhut und Armee, Katastrophen- und Lawinenhunde und Herdenschutzhunde.",
+  "stelle": "Karte Hundesteuer"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Kantonstierarzt entscheidet über Gesuche",
+  "schluessel": "gl_vetv",
+  "zitat": "Der Kantonstierarzt oder die Kantonstierärztin entscheidet über entsprechende Gesuche.",
+  "stelle": "Art. 33 Abs. 2"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Leinenpflicht im Wald: Ausnahmen Jagdhunde, Treiberhunde, Gebrauchshunde",
+  "schluessel": "gl_jagdv",
+  "zitat": "ausgenommen hievon sind Jagdhunde während der Jagdzeit und Treiberhunde während der Viehtreiberdienste sowie die anerkannten Gebrauchshunde, soweit dies zu deren Ausbildung oder Einsatz unerlässlich ist.",
+  "stelle": "Art. 30 Abs. 1"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Blindenführhunde mit Bescheinigung",
+  "schluessel": "gl_vetv",
+  "zitat": "a. sich in Ausbildung befindende sowie ausgebildete Blindenführhunde mit einer Bescheinigung einer anerkannten Blindenführerhundeausbildungsstätte;",
+  "stelle": "Art. 33 Abs. 1 lit. a"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Therapiehunde VTHS",
+  "schluessel": "gl_vetv",
+  "zitat": "b. Therapiehunde, die regelmässig im Einsatz sind und eine aktuelle Ausbildung des Vereins Therapiehunde Schweiz (VTHS) aufweisen;",
+  "stelle": "Art. 33 Abs. 1 lit. b"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Diensthunde der Polizei",
+  "schluessel": "gl_vetv",
+  "zitat": "c. sich in Ausbildung befindende sowie ausgebildete Diensthunde der Polizei mit einer Bescheinigung des Polizeikommandos;",
+  "stelle": "Art. 33 Abs. 1 lit. c"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Diensthunde der Wildhut",
+  "schluessel": "gl_vetv",
+  "zitat": "f. sich in Ausbildung befindende sowie ausgebildete Diensthunde der Wildhut mit einer Bescheinigung der Abteilung Jagd und Fischerei;",
+  "stelle": "Art. 33 Abs. 1 lit. f"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Diensthunde der Armee",
+  "schluessel": "gl_vetv",
+  "zitat": "i. Diensthunde der Armee mit einem Verbal für Militärhunde sowie einer Militärhundemarke;",
+  "stelle": "Art. 33 Abs. 1 lit. i"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Katastrophen- und Flächensuchhunde SVKA",
+  "schluessel": "gl_vetv",
+  "zitat": "d. aktive Katastrophen- und Flächensuchhunde mit einem gültigen Ausweis des Schweizerischen Vereins für Katastrophenhunde (SVKA) über die Einsatzfähigkeit;",
+  "stelle": "Art. 33 Abs. 1 lit. d"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Lawinen- und Geländesuchhunde Alpine Rettung oder Prüfungsnachweis",
+  "schluessel": "gl_vetv",
+  "zitat": "e. Lawinenhunde und Geländesuchhunde mit einer gültigen Bescheinigung der Alpinen Rettung Schweiz oder einem gültigen Nachweis über eine in der Stufe III mit Ausbildungskennzeichen absolvierten Prüfung",
+  "stelle": "Art. 33 Abs. 1 lit. e"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "geprüfte Schweisshunde Pikettdienst",
+  "schluessel": "gl_vetv",
+  "zitat": "g. geprüfte Schweisshunde gemäss jährlicher Liste der Jagdverwaltung, die dem jagdlichen Pikettdienst zur Nachsuche zur Verfügung stehen;",
+  "stelle": "Art. 33 Abs. 1 lit. g"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Herdenschutzhunde",
+  "schluessel": "gl_vetv",
+  "zitat": "j. sich in Ausbildung befindende sowie ausgebildete Herdenschutzhunde.",
+  "stelle": "Art. 33 Abs. 1 lit. j"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Gebrauchshunde Leistungsklasse III",
+  "schluessel": "gl_vetv",
+  "zitat": "h. nach SKG-Normen geprüfte Gebrauchshunde der Leistungsklassen III gemäss VPG beziehungsweise IPO, sofern sie jährlich die Prüfung bestehen und im Bedarfsfall dem Kanton zur Verfügung stehen;",
+  "stelle": "Art. 33 Abs. 1 lit. h"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Wildruhezonen: Ausnahmen von der Leinenpflicht im Arbeitseinsatz",
+  "schluessel": "gl_wrzv",
+  "zitat": "a. Leinenpflicht für Hunde, ausgenommen Lawinen- und Rettungshunde, Herdenschutzhunde, Treibhunde, Polizeihunde und Schweisshunde während ihres Arbeitseinsatzes;",
+  "stelle": "Art. 6 Abs. 1 lit. a"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Bewilligung Jagdhund durch Hundesteuer",
+  "schluessel": "gl_jagdv",
+  "zitat": "Die Bewilligung zur Führung eines Jagdhundes während der Jagd wird durch die Bezahlung der Hundesteuer erlangt.",
+  "stelle": "Art. 10 Abs. 3"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Ausserkantonale Jäger zahlen Betrag in Höhe der Hundetaxe",
+  "schluessel": "gl_jagdv",
+  "zitat": "Ausserkantonale Jäger haben pro mitgeführten Hund, welcher nicht im Kanton Glarus besteuert wird, einen Betrag in der Höhe der kantonalen Hundetaxe zu entrichten.",
+  "stelle": "Art. 10 Abs. 4"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Bewilligung braucht anerkannte Prüfung über Gehorsam und Führigkeit",
+  "schluessel": "gl_vetv",
+  "zitat": "b. Bestehen einer anerkannten Prüfung über Gehorsam und Führigkeit (Art. 24 f.).",
+  "stelle": "Art. 21 Abs. 1 lit. b"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Ebenso anerkannt: Jagdhunde mit Anlageprüfung",
+  "schluessel": "gl_vetv",
+  "zitat": "1. Jagdhunde mit erfüllter Anlageprüfung;",
+  "stelle": "Anhang, Art. A1-1 Abs. 2 Ziff. 1"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Ebenso anerkannt: Dienst- und Einsatzhunde",
+  "schluessel": "gl_vetv",
+  "zitat": "2. Dienst- und Einsatzhunde von Polizei, Militär, REDOG, SAC und Zoll;",
+  "stelle": "Anhang, Art. A1-1 Abs. 2 Ziff. 2"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Ebenso anerkannt: Blindenführhunde",
+  "schluessel": "gl_vetv",
+  "zitat": "3. einsatzfähige Blindenführhunde;",
+  "stelle": "Anhang, Art. A1-1 Abs. 2 Ziff. 3"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Ebenso anerkannt: Therapie- und Assistenzhunde",
+  "schluessel": "gl_vetv",
+  "zitat": "4. einsatzfähige Therapie- und Assistenzhunde;",
+  "stelle": "Anhang, Art. A1-1 Abs. 2 Ziff. 4"
+ },
+ {
+  "kanton": "GL",
+  "datei": "data/kantone/gl.json",
+  "feld": "aufgabe",
+  "angabe": "Ebenso anerkannt: Herdenschutzhunde",
+  "schluessel": "gl_vetv",
+  "zitat": "5. einsatzfähige Herdenschutzhunde.",
+  "stelle": "Anhang, Art. A1-1 Abs. 2 Ziff. 5"
+ },
+ {
+  "kanton": "GL",
+  "feld": "aufgabe",
+  "ergebnis": "belegt",
+  "dateien": [
+   "data/kantone/gl.json"
+  ],
+  "notiz": "Veterinärverordnung (Taxbefreiungen Art. 33, anerkannte Prüfungen Anhang), Jagdverordnung (Wald-Ausnahmen, Jagdhund und Hundesteuer), Wildruhezonenverordnung (Ausnahmen im Arbeitseinsatz)."
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Verboten: hetzen",
+  "schluessel": "nw_hug",
+  "zitat": "1. Hunde auf Menschen oder Tiere zu hetzen;",
+  "stelle": "Art. 4 Abs. 1 Ziff. 1"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Verboten: reizen",
+  "schluessel": "nw_hug",
+  "zitat": "2. Hunde absichtlich zu reizen;",
+  "stelle": "Art. 4 Abs. 1 Ziff. 2"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Verboten: unbeaufsichtigt frei laufen lassen",
+  "schluessel": "nw_hug",
+  "zitat": "3. Hunde unbeaufsichtigt frei laufen zu lassen.",
+  "stelle": "Art. 4 Abs. 1 Ziff. 3"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Vorbehalten Ausbildung und Einsatz im Polizei- und Bewachungsdienst",
+  "schluessel": "nw_hug",
+  "zitat": "Vorbehalten bleiben die Ausbildung und der Einsatz von Hunden im Polizei- und Bewachungsdienst.",
+  "stelle": "Art. 4 Abs. 3"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Ausbildung ohne Gefahr für die Allgemeinheit",
+  "schluessel": "nw_hug",
+  "zitat": "Die Ausbildung von Hunden für den Polizei- oder Bewachungsdienst hat derart zu erfolgen, dass die Hunde für die Allgemeinheit keine Gefahr darstellen.",
+  "stelle": "Art. 3 Abs. 2"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Schweisshund auf der Hochjagd an der Leine, mit Bewilligung",
+  "schluessel": "nw_jsv",
+  "zitat": "Schweisshundeführerinnen und Schweisshundeführer dürfen auf der Hochjagd den Schweisshund für die Nachsuche an der Leine mitführen; sie benötigen für das Mitführen eines Schweisshundes eine Bewilligung.",
+  "stelle": "§ 33 Abs. 2"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Bewilligung durch das Amt",
+  "schluessel": "nw_jsv",
+  "zitat": "Das Amt hat die Bewilligung für das Mitführen von Schweisshunden zu erteilen, wenn die Schweisshundeführerin oder der Schweisshundeführer:",
+  "stelle": "§ 33a Abs. 1"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Definition Schweisshund",
+  "schluessel": "nw_jsv",
+  "zitat": "Als Schweisshunde gelten Hunde, die auf Schweiss abgeführt und gemäss dem Reglement für Schweissprüfungen auf einer Übernachtfährte geprüft sind.",
+  "stelle": "§ 33 Abs. 1"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Nachsuche binnen zwei Stunden mit auf Schweiss geprüftem Hund",
+  "schluessel": "nw_jsv",
+  "zitat": "Auf beschossenes Schalenwild ist zeitgerecht, spätestens binnen zweier Stunden nach Abgabe des Schusses, und fachgemäss mit einem auf Schweiss geprüften Hund nachzusuchen.",
+  "stelle": "§ 22 Abs. 4"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Schweisshundeführer leitet die Nachsuche",
+  "schluessel": "nw_jsv",
+  "zitat": "Die Schweisshundeführerin oder der Schweisshundeführer organisiert und leitet die Nachsuche.",
+  "stelle": "§ 22 Abs. 4"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Protokoll auf amtlichem Formular an das Amt",
+  "schluessel": "nw_jsv",
+  "zitat": "Die Schweisshundeführerin oder der Schweisshundeführer hat über die Nachsuche auf amtlichem Formular ein Protokoll zu erstellen. Das Protokoll ist unterzeichnet und unverzüglich an das Amt zu überweisen.",
+  "stelle": "§ 22 Abs. 7"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Hochjagd: keine Hunde, Vorbehalt Schweisshund",
+  "schluessel": "nw_jsv",
+  "zitat": "Auf der Hochjagd dürfen keine Hunde mitgeführt werden; § 33 Abs. 3 bleibt vorbehalten.",
+  "stelle": "§ 32 Abs. 2"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Bewilligung persönlich",
+  "schluessel": "nw_jsv",
+  "zitat": "Die Bewilligung ist persönlich und nicht übertragbar.",
+  "stelle": "§ 33a Abs. 2"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Bewilligung gilt ein Jahr",
+  "schluessel": "nw_jsv",
+  "zitat": "Sie gilt jeweils für ein Jahr.",
+  "stelle": "§ 33a Abs. 3"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Voraussetzung Jagdpatent oder Fachstelle",
+  "schluessel": "nw_jsv",
+  "zitat": "1. als Jägerin oder Jäger im Kanton zum Bezug des Jagdpatents berechtigt ist oder bei der kantonalen Fachstelle Jagd und Fischerei angestellt ist;",
+  "stelle": "§ 33a Abs. 1 Ziff. 1"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Voraussetzung 500 m Fährte",
+  "schluessel": "nw_jsv",
+  "zitat": "2. einen gemäss dem Reglement für Schweissprüfungen auf mindestens 500 m Fährte geprüften Schweisshund führt;",
+  "stelle": "§ 33a Abs. 1 Ziff. 2"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Voraussetzung Nachsuchen Dritter",
+  "schluessel": "nw_jsv",
+  "zitat": "3. sich für Nachsuchen Dritter zur Verfügung stellt;",
+  "stelle": "§ 33a Abs. 1 Ziff. 3"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Voraussetzung Haftpflichtversicherung",
+  "schluessel": "nw_jsv",
+  "zitat": "4. eine für die Jagd gültige Haftpflichtversicherung abgeschlossen hat; und",
+  "stelle": "§ 33a Abs. 1 Ziff. 4"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Voraussetzung Weiterbildung",
+  "schluessel": "nw_jsv",
+  "zitat": "5. im laufenden Kalenderjahr und vor Hochjagdbeginn die Weiterbildung des Kantons für Nachsuchegespanne erfolgreich besucht hat.",
+  "stelle": "§ 33a Abs. 1 Ziff. 5"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Jagenlassen nur Jagdberechtigten",
+  "schluessel": "nw_jsv",
+  "zitat": "Das Jagenlassen von Hunden ist nur Jagdberechtigten gestattet.",
+  "stelle": "§ 32 Abs. 1"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Laute Jagd: Lauf-, Niederlauf-, Stöber- und Erdhunde",
+  "schluessel": "nw_jsv",
+  "zitat": "Für die laute Jagd dürfen nur Lauf- und Niederlauf",
+  "stelle": "§ 32 Abs. 3"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Laute Jagd: Stöber- und Erdhunde",
+  "schluessel": "nw_jsv",
+  "zitat": "Stöber- und Erdhunde eingesetzt werden.",
+  "stelle": "§ 32 Abs. 3"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Höchstens drei Jagdhunde je Trieb und Gruppe",
+  "schluessel": "nw_jsv",
+  "zitat": "Es dürfen höchstens drei Jagdhunde je Trieb und Gruppe geschnallt werden.",
+  "stelle": "§ 32 Abs. 4"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "200-m-Streifen an Grenzen von Schutzgebieten",
+  "schluessel": "nw_jsv",
+  "zitat": "Längs der Grenzen von Jagdbann- und Wildschutzgebieten dürfen innerhalb eines Geländestreifens von 200 m keine Jagdhunde geschnallt werden.",
+  "stelle": "§ 32 Abs. 7"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Amt kann ungeeignete Jagdhunde verbieten",
+  "schluessel": "nw_jsv",
+  "zitat": "Das Amt kann die Verwendung ungeeigneter Jagdhunde jederzeit verbieten.",
+  "stelle": "§ 32 Abs. 9"
+ },
+ {
+  "kanton": "NW",
+  "datei": "data/kantone/nw.json",
+  "feld": "aufgabe",
+  "angabe": "Wasserwildjagd: Apportierhund oder Hilfsmittel",
+  "schluessel": "nw_jsv",
+  "zitat": "Bei der Wasserwildjagd hat die jagdberechtigte Person einen Apportierhund oder ein für die Bergung des erlegten Wildes geeignetes Hilfsmittel mitzuführen.",
+  "stelle": "§ 23 Abs. 1"
+ },
+ {
+  "kanton": "NW",
+  "feld": "aufgabe",
+  "ergebnis": "belegt",
+  "dateien": [
+   "data/kantone/nw.json"
+  ],
+  "notiz": "Hundegesetz (Polizei- und Bewachungsdienst) und Jagdverordnung (Schweisshunde, Bewilligung, Jagdhunde); keine kantonale Befreiung von der Hundesteuer gefunden."
+ }
+]
