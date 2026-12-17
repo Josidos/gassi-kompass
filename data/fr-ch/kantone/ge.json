@@ -212,5 +212,41 @@
       "ge_lchiens",
       "ge_rchiens"
     ]
+  },
+  "wild": {
+    "text": "Dans le canton de Genève, votre chien ne doit pas constituer une menace ou une perturbation pour la faune: vous en gardez la maîtrise et limitez ses ébats en fonction des lieux et moments. En forêt, la laisse est obligatoire du 1er avril au 15 juillet. Un chien pris en action de chasse dont on ne peut se saisir peut être tiré.",
+    "punkte": [
+      "Pendant les périodes de reproduction de la faune, et aux lieux de passage et de repos de celle-ci, vous tenez votre chien à bonne distance, afin d'éviter tout dérangement pour les animaux.",
+      "Vous prenez les précautions nécessaires pour que votre chien ne puisse pas vous échapper, ni blesser, menacer ou poursuivre les autres animaux, ni porter préjudice à la faune sauvage. L'office cantonal de l'agriculture et de la nature est habilité à prendre toute mesure utile contre les chiens dont le comportement est de nature à agresser la faune.",
+      "Réserve d'oiseaux d'eau et de migrateurs de la rade et du cours du Rhône: les chiens doivent être tenus en laisse. D'octobre à mars, ils ne sont pas admis sur les berges et dans l'eau, dans le périmètre de la réserve ainsi que dans les vallons de la Laire et de l'Allondon, selon la signalisation. L'office cantonal peut lever ces restrictions en tout ou partie si les objectifs de protection ne sont pas remis en cause.",
+      "Les chiens ne sont pas admis dans les réserves naturelles, sauf dérogations fixées dans les plans de gestion, ni dans les réserves forestières et les secteurs mis à ban. Le canton conseille de s'informer avant la promenade et de suivre la signalétique sur le terrain (état de la page: 2023).",
+      "Les chiens ne sont admis dans aucune culture. Vous annoncez au canton les blessures que votre chien inflige aux animaux de rente ou à la faune sauvage.",
+      "Les infractions à la loi sur la faune sont passibles de l'amende. La loi n'en fixe pas le montant."
+    ],
+    "quellen": [
+      "ge_lfaune",
+      "ge_rfaune",
+      "ge_rchiens",
+      "ge_lchiens",
+      "ge_promenade",
+      "ge_chien_nature"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton de Genève, les lieux interdits aux chiens restent accessibles aux personnes dont le déplacement nécessite un chien d'aveugle ou de personne handicapée. Les chiens d'assistance et certains chiens utilitaires sont exonérés de l'impôt cantonal sur les chiens.",
+    "punkte": [
+      "Impôt cantonal: les chiens d'assistance aux personnes handicapées et les chiens utilitaires de l'armée, de la police, des douanes, des gardes de l'environnement ou du sauvetage sont notamment exonérés.",
+      "Test de maîtrise et de comportement (TMC): le département peut accorder une dispense pour les chiens d'aveugles et de personnes handicapées, en cas de formation jugée équivalente.",
+      "Chiens d'intervention de la police et des entreprises de sécurité: seuls les monitrices et moniteurs canins agréés sont habilités à enseigner la cynologie à leurs conductrices et conducteurs. Un chien d'une entreprise de sécurité qui a échoué de manière définitive au test d'aptitude, ou qui ne peut plus être utilisé pour cette activité, doit réussir le TMC.",
+      "Chiens d'arrêt: du 15 août au 30 septembre, le mercredi et le jeudi, les détenteurs domiciliés dans le canton peuvent les entraîner sur les terrains situés à plus d'un kilomètre de la frontière, sauf si le Conseil d'État y a interdit l'entraînement, et sous réserve des restrictions précitées (notamment la bonne distance pendant les périodes de reproduction). Ces entraînements ne doivent porter atteinte ni à la faune, ni aux cultures.",
+      "Sport canin: les sociétés cynophiles doivent utiliser, pour leurs entraînements et concours, des terrains agréés à cet effet par l'office cantonal de l'agriculture et de la nature."
+    ],
+    "quellen": [
+      "ge_rchiens",
+      "ge_lchiens",
+      "ge_impot_qui",
+      "ge_impot_calcul",
+      "ge_rfaune"
+    ]
   }
 }

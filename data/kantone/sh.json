@@ -155,5 +155,34 @@
       "sh_vet_fund",
       "sh_hundeg"
     ]
+  },
+  "wild": {
+    "text": "Im Kanton Schaffhausen ist es verboten, deinen Hund auf Tiere zu hetzen oder ihn im frei zugänglichen Raum unbeaufsichtigt laufen zu lassen. Herrenlos herumstreifende und wildernde Hunde, die nicht eingefangen werden können, dürfen die Jagdaufsicht und die Jagdberechtigten unter Bedingungen abschiessen.",
+    "punkte": [
+      "Abschuss: Organe der Jagdaufsicht und Jagdberechtigte dürfen solche Hunde ohne Entschädigung abschiessen, wenn sie für das Wild eine unmittelbare Gefahr darstellen oder wenn die Verwarnung der Eigentümerin oder des Eigentümers mehrmals erfolglos geblieben ist.",
+      "Greift dein Hund ein Tier an oder hetzt er es, musst du als Aufsichtsperson mit allen Mitteln eingreifen, die dir zu Gebot stehen.",
+      "Im Wald und in dessen unmittelbarer Nähe hältst du den Hund bei Fuss, während der Setz- und Brutzeit an der Leine.",
+      "In unmittelbarer Nähe von Weiden, auf denen Tiere sind, muss dein Hund an die Leine.",
+      "Verstösse gegen das Hundegesetz können mit Busse bis CHF 10'000 bestraft werden, in leichten Fällen mit einem Verweis."
+    ],
+    "quellen": [
+      "sh_hundeg",
+      "sh_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "Im Kanton Schaffhausen gelten die Pflichten und Verbote des Hundegesetzes zu Aufsicht, Zutritt, Leine, Kot und Lärm nicht für den pflichtgemässen Einsatz von Hunden im öffentlichen Dienst und im Rahmen der Jagdgesetzgebung. Diensthunde, Katastrophen- und Blindenhunde und eingetragene Nachsuchehunde sind von der Hundeabgabe befreit.",
+    "punkte": [
+      "Hundeabgabe: Befreit sind Diensthunde der Armee, der Zoll- und der Polizeiorgane, Katastrophen- und Blindenhunde sowie Hunde, die in einem Jagdrevier des Kantons als Nachsuchehunde eingetragen sind.",
+      "Pausenplätze von Schulhausanlagen: Das Zutrittsverbot gilt nicht für organisierte Besuche zu pädagogischen Zwecken, bei denen Hunde mitgeführt werden. Die Schulleitung kann auf Gesuch weitere Hunde vom Verbot ausnehmen.",
+      "Jagdhunde: Ausser bei Treibjagden dürfen sie nur für die Nachsuche, das Vorstehen und Apportieren, die Baujagd und Spezialjagden auf Wildschweine eingesetzt werden, und nur wenn sie nach den Minimalstandards der Arbeitsgemeinschaft für das Jagdhundewesen (AGJ-TKJ) ausgebildet und geprüft sind. Über Ausnahmen entscheidet die kantonale Jagdbehörde.",
+      "Treibjagden: Zugelassen sind spur- und fährtenlaute Hunde, nämlich Niederlauf-, Dackel-, Deutsche Jagdterrier-, Foxterrier-, Deutsche Wachtel-, Spaniel- und Beaglehunde und Bracken mit anerkannter Abstammungsurkunde oder Hunde mit einer Risthöhe von höchstens 38 cm.",
+      "Nachsuche: Jede Jagdgesellschaft muss einen auf Nachsuchen geprüften Hund zur Verfügung haben und ihn samt Führerin oder Führer der kantonalen Jagdbehörde bekannt geben. Die Behörde entscheidet über die Zulassung und führt ein Verzeichnis. Steht nicht zweifelsfrei fest, dass ein beschossenes Tier unverletzt ist, muss die Jagdgesellschaft eine Nachsuche mit einem im kantonalen Verzeichnis eingetragenen Hund durchführen oder durchführen lassen."
+    ],
+    "quellen": [
+      "sh_hundeg",
+      "sh_jagdv",
+      "sh_jagdg"
+    ]
   }
 }

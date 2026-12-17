@@ -137,5 +137,40 @@
     "quellen": [
       "ne_animaux"
     ]
+  },
+  "wild": {
+    "text": "Dans le canton de Neuchâtel, il est interdit de laisser les chiens errer, quêter, poursuivre ou chasser des animaux sauvages. Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt. Dans les réserves naturelles cantonales, ils doivent être tenus en laisse.",
+    "punkte": [
+      "Votre chien ne doit pas déranger la faune sauvage. Si vous ne pouvez pas le maîtriser à tout moment par la voix ou le geste, il doit être tenu en laisse.",
+      "Les agents de la police de la faune peuvent saisir un chien surpris à errer, quêter, poursuivre ou chasser des animaux sauvages et le mettre en fourrière à vos frais. Vous en êtes immédiatement informé.",
+      "Si vous ne reprenez pas votre chien dans le délai fixé après y avoir été formellement invité, le service dispose du chien.",
+      "Les réserves naturelles cantonales sont celles du Creux-du-Van, de la Combe-Biosse, du Bois des Lattes (avec une zone de 100 mètres autour de sa lisière), du Bas-Lac et du Parc sauvage de la Vieille Thielle. Leurs limites sont signalées sur le terrain par des écriteaux et des balises.",
+      "Dans ces réserves, il est interdit de déranger les animaux. Une infraction à l'arrêté sur les réserves est passible d'une amende jusqu'à CHF 2000.",
+      "Le Service de la faune, des forêts et de la nature (SFFN) demande, dans un communiqué de 2013, de tenir les chiens en laisse principalement en période hivernale, surtout lorsqu'il y a de la neige.",
+      "Une infraction à la loi sur la faune sauvage est passible d'une amende jusqu'à CHF 40 000."
+    ],
+    "quellen": [
+      "ne_lfs",
+      "ne_relfs",
+      "ne_reserves",
+      "ne_hiver_laisse"
+    ]
+  },
+  "aufgabe": {
+    "text": "Dans le canton de Neuchâtel, plusieurs chiens ayant une tâche particulière sont exonérés de toute taxe, notamment les chiens d'assistance ou d'alerte, les chiens de police, les chiens de catastrophe reconnus et les chiens de protection des troupeaux subventionnés par la Confédération. Pour la chasse, le règlement de chasse fixe quand les chiens peuvent être essayés et où les chasseurs doivent les tenir en laisse.",
+    "punkte": [
+      "Chiens d'assistance ou d'alerte pour personnes en situation de handicap ou atteintes de maladies chroniques: exonérés de toute taxe s'ils sont au bénéfice d'une attestation dispensée par un organisme agréé par le service. Seuls les chiens formés pour détecter les signes avant-coureurs d'hypoglycémie, d'hyperglycémie et d'épilepsie peuvent être considérés comme chiens d'alerte.",
+      "Sont aussi exonérés de toute taxe: les chiens de police dont le détenteur ou la détentrice est membre d'un corps de police reconnu, les chiens reconnus aptes au service militaire par la Confédération et les chiens de travail des garde-frontières.",
+      "Sont également exonérés de toute taxe: les chiens de catastrophe reconnus et les chiens de protection des troupeaux subventionnés par la Confédération.",
+      "Zoothérapie: seuls les chiens détenus par un ou une zoothérapeute certifié-e et utilisés à des fins thérapeutiques sont exonérés de toutes taxes. Est certifiée la personne au bénéfice d'une formation dispensée par un organisme agréé par le service.",
+      "Chasse: à la fin du dressage ou d'épreuve, les chiens d'arrêt ou de rapport peuvent être essayés du 18 août à la date d'ouverture de la chasse à la plume, les chiens courants du 1er septembre à la date d'ouverture de la chasse générale sur terre.",
+      "En dehors de ces périodes, les essais de chiens, les séances de dressage et les concours ne peuvent avoir lieu qu'avec l'autorisation du service, moyennant un émolument. Les chiens ne peuvent pas être essayés durant les périodes et dans les lieux où la chasse est interdite.",
+      "Pour traverser une réserve ou y pénétrer, les chasseurs doivent tenir leurs chiens en laisse. Tout chien qui pénètre dans une réserve doit être immédiatement rappelé par son détenteur ou par la personne à qui il a été confié."
+    ],
+    "quellen": [
+      "ne_lchiens",
+      "ne_relchiens",
+      "ne_rch"
+    ]
   }
 }
