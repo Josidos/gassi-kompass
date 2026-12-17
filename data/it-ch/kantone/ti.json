@@ -179,5 +179,36 @@
       "ti_rcani",
       "ti_uvc_corso"
     ]
+  },
+  "wild": {
+    "text": "In Ticino, durante tutto l'anno, non puoi lasciare vagare il tuo cane. Fanno eccezione i cani da caccia durante i giorni di prova e durante l'esercizio venatorio. Nelle bandite e nelle altre zone in cui è vietata la caccia i cani devono essere tenuti al guinzaglio, salvo autorizzazione speciale dell'Ufficio della caccia e della pesca.",
+    "punkte": [
+      "Multa disciplinare per il mancato rispetto dell'obbligo di guinzaglio nelle bandite cantonali: CHF 150.",
+      "Multa disciplinare per aver lasciato vagare un cane senza sorveglianza: CHF 100.",
+      "I cani vaganti senza sorveglianza colti a rincorrere la selvaggina possono essere abbattuti dagli agenti della polizia della caccia.",
+      "I cani randagi che vagano oltre trecento metri dai fabbricati abitati possono essere catturati o abbattuti dagli agenti della polizia della caccia, senza risarcimento da parte del Cantone. Le spese di cattura o di abbattimento le rimborsa il proprietario all'Ufficio della caccia e della pesca.",
+      "I confini delle bandite sono segnalati con cartelli o con marchi rosso-giallo: il rosso indica la zona protetta.",
+      "Su richiesta, l'Ufficio della caccia e della pesca può autorizzare a lasciare vagare i cani sotto sorveglianza in zone prestabilite, dove la selvaggina non è effettivamente disturbata."
+    ],
+    "quellen": [
+      "ti_rcaccia"
+    ]
+  },
+  "aufgabe": {
+    "text": "In Ticino l'obbligo di guinzaglio non vale per alcune categorie di cani durante l'impiego nel loro specifico ramo di utilità: cani da protezione e da conduzione del bestiame, cani da soccorso, cani degli organi di polizia, dell'Ufficio federale della dogana e della sicurezza dei confini e dell'esercito, cani per disabili e cani da caccia.",
+    "punkte": [
+      "I cani delle razze soggette a restrizioni nelle aree accessibili al pubblico si conducono singolarmente. Fanno eccezione, durante l'impiego, i cani da protezione e da conduzione del bestiame, i cani da soccorso e i cani di polizia, dogana ed esercito.",
+      "Non paghi la tassa sui cani se il cane ti è stato assegnato come mezzo ausiliario dall'Ufficio dell'assicurazione invalidità. Lo stesso vale per le famiglie adottive di questi cani durante il periodo di permanenza.",
+      "Sono esonerati dalla tassa anche i detentori di cani di servizio secondo l'ordinanza federale sulla protezione degli animali e di cani da protezione del bestiame secondo l'ordinanza federale sulla caccia.",
+      "Esonero dalla tassa anche per i cani impiegati da Alpine Rescue Team, Protezione civile, Soccorso Alpino Svizzero, Società cani da traccia Canton Ticino, Società Svizzera di Salvataggio (Sezione Lugano) e Redog, se il detentore dispone di un attestato che ne certifichi l'impiego di interesse pubblico.",
+      "Cani da caccia: nella caccia alta, nella caccia tardo autunnale al cervo e al capriolo e nella caccia invernale al cinghiale è vietato usare cani. Fanno eccezione gli speciali cani da traccia, solo per la ricerca della selvaggina ferita e previa comunicazione a un agente della polizia della caccia o all'Ufficio della caccia e della pesca.",
+      "La prova dei cani da caccia è permessa solo nei periodi e negli orari fissati dal regolamento sulla caccia. Nelle zone chiuse alla caccia e nei campi coltivati è vietata."
+    ],
+    "quellen": [
+      "ti_rcani",
+      "ti_lcani_rl",
+      "ti_rcaccia",
+      "ti_lcaccia"
+    ]
   }
 }
