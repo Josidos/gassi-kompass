@@ -3186,6 +3186,7 @@ def seite_start(Q):
 <div class="sec-head"><h2>{S["start_vg_h2"]}</h2><p>{S["start_vg_p"]}</p></div>
 {themenkacheln()}
 {vergleich_kachel()}
+{gk_kachel()}
 </section>"""
     return seite(start, S["start_titel"], S["start_beschr"], inhalt, None, stand, [], Q, alt=startseiten(),
                  skripte=MERKEN)
@@ -3298,6 +3299,363 @@ def seite_gemeinde(g, k, Q):
     return seite(pfad, S["gm_titel"].format(**f), beschr_gemeinde(g, k, stand),
                  inhalt, [(S["start"], start), (k["name"], k_pfad(LANG, k["id"])), (g["name"], pfad)],
                  stand, benutzt, Q, alt=g_sprachen(g["bfs"]), skripte=MERKEN)
+
+
+# Gassi-Karte der ganzen Schweiz (/karte/, Entwurf vom 17. Dezember 2026). Die Seite lädt bis zum Klick nichts Fremdes.
+# Danach: Kartenprogramm aus /assets/karte/, Kartenbilder und amtliche Ebenen von wmts.geo.admin.ch (swisstopo, BAFU),
+# dazu die eigenen Dateien /assets/orte.json, /assets/orte-koord.json und daten.json dieser Sprache.
+# Was an einem Punkt gilt, sucht assets/gassikarte.js im Browser: nächster Ort aus dem Ortsverzeichnis, dessen Gemeinde
+# und Kanton, dazu die Regeln aus daten.json. Der Standort verlässt den Browser nie.
+GK_EBENEN = [  # (Schlüssel, Ebene auf wmts.geo.admin.ch, Endung, Deckkraft, Nachweis)
+    ("wald", "ch.swisstopo.swisstlm3d-wald", "png", 0.45, "swisstopo"),
+    ("gemeinden", "ch.swisstopo.swissboundaries3d-gemeinde-flaeche.fill", "png", 0.7, "swisstopo"),
+    ("wrz", "ch.bafu.wrz-wildruhezonen_portal", "png", 0.75, "BAFU, Kantone"),
+    ("jagd", "ch.bafu.bundesinventare-jagdbanngebiete", "png", 0.65, "BAFU"),
+    ("vogel", "ch.bafu.bundesinventare-vogelreservate", "png", 0.65, "BAFU"),
+]
+GK_GRUND = [  # Landeskarte grau bis Zoom 13, darüber die graue swissTLM-Karte wie bei der Karte der Hundezonen
+    {"u": "https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-grau/default/current/3857/{z}/{x}/{y}.jpeg", "von": 8, "bis": 13},
+    {"u": "https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.swisstlm3d-karte-grau/default/current/3857/{z}/{x}/{y}.png", "von": 14, "bis": 18},
+]
+GK_LEGENDE_WRZ = "https://api3.geo.admin.ch/rest/services/api/MapServer/ch.bafu.wrz-wildruhezonen_portal/legend?lang="
+
+TEXTE["de"]["gk"] = {
+    "pfad": "Gassi-Karte",
+    "h1": "Gassi-Karte der Schweiz",
+    "titel": "Gassi-Karte Schweiz: Leinenpflicht, Wildruhezonen, Schutzgebiete | Gassi-Kompass",
+    "beschr": "Karte der ganzen Schweiz: Wald, Wildruhezonen, Jagdbanngebiete und Vogelreservate, dazu die Hunderegeln des Kantons und der Gemeinde an der Stelle, die du wählst, auf Wunsch an deinem Standort.",
+    "lede": "Verschiebe die Karte oder such einen Ort, und du siehst, was dort für Hunde gilt: Leinenpflicht im Wald, Schutzgebiete und die Regeln von Kanton und Gemeinde.",
+    "einwilligung": "Die Karte lädt Kartenbilder und Ebenen vom Bundesamt für Landestopografie swisstopo (Server geo.admin.ch). Dessen Server erfährt dabei deine IP-Adresse und den Kartenausschnitt. Bis du die Karte lädst, ruft diese Seite nichts von fremden Servern ab.",
+    "laden": "Karte laden", "laden_ort": "Karte an meinem Standort laden",
+    "ohne_js": "Die Karte braucht JavaScript. Die Regeln jedes Kantons und vieler Gemeinden findest du über die Suche auf der Startseite.",
+    "standort_hinweis": "Dein Standort bleibt in deinem Browser. Die Seite speichert und sendet ihn nicht.",
+    "suche_label": "Ort suchen", "suche_beispiel": "Ort oder Postleitzahl",
+    "ebenen": "Ebenen",
+    "ebene": {"wald": "Wald", "gemeinden": "Gemeindegrenzen", "wrz": "Wildruhezonen", "jagd": "Jagdbanngebiete", "vogel": "Vogelreservate"},
+    "hinweis": "Die Karte fasst amtliche Regeln zusammen. Vor Ort gelten die Tafeln und die Signalisation.",
+    "nachweis": "Kartenbild, Wald und Gemeindegrenzen: © swisstopo. Wildruhezonen: BAFU und Kantone. Jagdbanngebiete und Vogelreservate: BAFU.",
+    "h2_lesen": "So liest du die Karte",
+    "lesen": [("wald", "Wald: Ob und wann dein Hund dort an die Leine muss, legt der Kanton fest. Was an der gewählten Stelle gilt, steht unter der Karte."),
+              ("wrz", "Wildruhezonen: In rechtsverbindlichen Wildruhezonen darfst du nur auf den eingezeichneten Routen und Wegen gehen. In empfohlenen Zonen sind die Wege eine Empfehlung. Das BAFU sagt selbst, dass der Datensatz Lücken hat."),
+              ("jagd", "Jagdbanngebiete und Vogelreservate des Bundes: {bund}"),
+              ("gemeinden", "Gemeindegrenzen: Die Regeln unter der Karte gehören zum nächsten Ort. Nahe einer Grenze kann die Nachbargemeinde zuständig sein.")],
+    "h3_grenzen": "Was die Karte nicht zeigt",
+    "grenzen": ["Kantonale Naturschutzgebiete, Weiden mit Vieh und die Orte, an denen eine Gemeinde Leinenpflicht oder Hundeverbot verfügt hat. Solche Orte stehen als Liste bei Kanton und Gemeinde.",
+                "Hundezonen als Flächen gibt es nur für die Stadt Zürich: {zuerich}.",
+                "Den genauen Verlauf jeder Grenze. Vor Ort gelten die Tafeln."],
+    "zuerich": "Karte der Hundezonen in Zürich",
+    "quelle_wrz": "Legende der Wildruhezonen (BAFU)",
+    "kachel": "Was gilt hier? Wald, Schutzgebiete und die Regeln von Kanton und Gemeinde auf einer Karte.",
+    "js": {
+        "blatt": "Gassi-Karte der Schweiz",
+        "laedt": "Die Karte wird geladen.",
+        "fehler": "Die Karte liess sich nicht laden. Versuch es später noch einmal.",
+        "bereit": "Verschiebe die Karte. Unter der Karte steht, was am Kreuz in der Mitte gilt.",
+        "standort": "Meinen Standort zeigen", "standort_aus": "Standort ausblenden",
+        "standort_sucht": "Dein Standort wird gesucht.",
+        "standort_da": "Dein Standort ist eingezeichnet.",
+        "standort_aussen": "Dein Standort liegt ausserhalb der Schweiz.",
+        "standort_fehlt": "Der Standort ist nicht freigegeben oder nicht verfügbar.",
+        "hier_ort": "An deinem Standort", "hier_mitte": "Am Kreuz in der Kartenmitte",
+        "naechster": "Nächster Ort: {ort}, rund {km} km entfernt.",
+        "ausland": "Hier ist kein Ort der Schweiz in der Nähe. Die Karte kennt nur die Regeln der Schweiz.",
+        "wald_h": "Leine im Wald", "wild_h": "Wild und Schutzgebiete", "bund_h": "Schutzgebiete des Bundes",
+        "gemeinde_h": "Regeln {in_ort}",
+        "gemeinde_keine": "Zu {gemeinde} hat Gassi-Kompass keine eigene Seite. Lokale Regeln kennt die Gemeindeverwaltung.",
+        "gemeinde_andere": "Seite der Gemeinde",
+        "zum_kanton": "Alle Regeln {des}", "zur_gemeinde": "Alle Regeln {in_ort}", "zu_zonen": "Karte der Hundezonen {in_ort}",
+        "km": ",", "treffer_keine": "Kein Ort gefunden.", "treffer": "{n} Orte gefunden.",
+        "zoom_rein": "Vergrössern", "zoom_raus": "Verkleinern",
+    },
+}
+TEXTE["fr"]["gk"] = {
+    "pfad": "Carte promenade",
+    "h1": "Carte des promenades en Suisse",
+    "titel": "Carte des promenades avec un chien en Suisse : laisse, zones de tranquillité, zones protégées | Gassi-Kompass",
+    "beschr": "Carte de toute la Suisse : forêts, zones de tranquillité pour la faune, districts francs et réserves d'oiseaux, avec les règles du canton et de la commune à l'endroit choisi, si tu le souhaites à ta position.",
+    "lede": "Déplace la carte ou cherche un lieu, et tu vois ce qui s'applique aux chiens à cet endroit : laisse en forêt, zones protégées et règles du canton et de la commune.",
+    "einwilligung": "La carte charge des images et des couches de l'Office fédéral de topographie swisstopo (serveur geo.admin.ch). Ce serveur apprend ainsi ton adresse IP et la partie de la carte affichée. Tant que tu ne charges pas la carte, cette page ne demande rien à des serveurs externes.",
+    "laden": "Charger la carte", "laden_ort": "Charger la carte à ma position",
+    "ohne_js": "La carte a besoin de JavaScript. Les règles de chaque canton et de nombreuses communes se trouvent avec la recherche de la page d'accueil.",
+    "standort_hinweis": "Ta position reste dans ton navigateur. La page ne l'enregistre pas et ne l'envoie pas.",
+    "suche_label": "Chercher un lieu", "suche_beispiel": "Lieu ou numéro postal",
+    "ebenen": "Couches",
+    "ebene": {"wald": "Forêt", "gemeinden": "Limites communales", "wrz": "Zones de tranquillité", "jagd": "Districts francs", "vogel": "Réserves d'oiseaux"},
+    "hinweis": "La carte résume des règles officielles. Sur place, les panneaux et la signalisation font foi.",
+    "nachweis": "Fond de carte, forêt et limites communales : © swisstopo. Zones de tranquillité : OFEV et cantons. Districts francs et réserves d'oiseaux : OFEV.",
+    "h2_lesen": "Comment lire la carte",
+    "lesen": [("wald", "Forêt : le canton fixe si et quand ton chien doit y être en laisse. Ce qui s'applique à l'endroit choisi figure sous la carte."),
+              ("wrz", "Zones de tranquillité : dans les zones juridiquement contraignantes, tu ne peux emprunter que les itinéraires et chemins indiqués. Dans les zones recommandées, les chemins sont une recommandation. L'OFEV indique lui-même que les données présentent des lacunes."),
+              ("jagd", "Districts francs et réserves d'oiseaux de la Confédération : {bund}"),
+              ("gemeinden", "Limites communales : les règles sous la carte sont celles du lieu le plus proche. Près d'une limite, la commune voisine peut être compétente.")],
+    "h3_grenzen": "Ce que la carte ne montre pas",
+    "grenzen": ["Les réserves naturelles cantonales, les pâturages avec du bétail et les lieux où une commune impose la laisse ou interdit les chiens. Ces lieux figurent en liste chez le canton et la commune.",
+                "Les zones pour chiens sous forme de surfaces n'existent que pour la ville de Zurich : {zuerich}.",
+                "Le tracé exact de chaque limite. Sur place, les panneaux font foi."],
+    "zuerich": "carte des zones pour chiens à Zurich",
+    "quelle_wrz": "Légende des zones de tranquillité (OFEV)",
+    "kachel": "Que faut-il respecter ici ? Forêt, zones protégées et règles du canton et de la commune sur une carte.",
+    "js": {
+        "blatt": "Carte des promenades en Suisse",
+        "laedt": "La carte se charge.",
+        "fehler": "La carte n'a pas pu être chargée. Réessaie plus tard.",
+        "bereit": "Déplace la carte. Sous la carte figure ce qui s'applique à la croix au centre.",
+        "standort": "Afficher ma position", "standort_aus": "Masquer ma position",
+        "standort_sucht": "Recherche de ta position.",
+        "standort_da": "Ta position est indiquée.",
+        "standort_aussen": "Ta position se trouve hors de Suisse.",
+        "standort_fehlt": "La position n'est pas autorisée ou pas disponible.",
+        "hier_ort": "À ta position", "hier_mitte": "À la croix au centre de la carte",
+        "naechster": "Lieu le plus proche : {ort}, à environ {km} km.",
+        "ausland": "Aucun lieu de Suisse n'est proche d'ici. La carte ne connaît que les règles suisses.",
+        "wald_h": "Laisse en forêt", "wild_h": "Faune sauvage et zones protégées", "bund_h": "Zones protégées fédérales",
+        "gemeinde_h": "Règles {in_ort}",
+        "gemeinde_keine": "Gassi-Kompass n'a pas de page pour {gemeinde}. L'administration communale connaît les règles locales.",
+        "gemeinde_andere": "Page de la commune",
+        "zum_kanton": "Toutes les règles {des}", "zur_gemeinde": "Toutes les règles {in_ort}", "zu_zonen": "Carte des zones pour chiens {in_ort}",
+        "km": ",", "treffer_keine": "Aucun lieu trouvé.", "treffer": "{n} lieux trouvés.",
+        "zoom_rein": "Agrandir", "zoom_raus": "Réduire",
+    },
+}
+TEXTE["it"]["gk"] = {
+    "pfad": "Mappa passeggiate",
+    "h1": "Mappa delle passeggiate in Svizzera",
+    "titel": "Mappa delle passeggiate con il cane in Svizzera: guinzaglio, zone di quiete, zone protette | Gassi-Kompass",
+    "beschr": "Mappa di tutta la Svizzera: boschi, zone di quiete per la selvaggina, bandite federali e riserve di uccelli, con le regole del Cantone e del Comune nel punto scelto, se vuoi nella tua posizione.",
+    "lede": "Sposta la mappa o cerca un luogo e vedi che cosa vale lì per i cani: guinzaglio nel bosco, zone protette e regole del Cantone e del Comune.",
+    "einwilligung": "La mappa carica immagini e livelli dell'Ufficio federale di topografia swisstopo (server geo.admin.ch). Il server riceve così il tuo indirizzo IP e la parte di mappa visualizzata. Finché non carichi la mappa, questa pagina non chiede nulla a server esterni.",
+    "laden": "Carica la mappa", "laden_ort": "Carica la mappa nella mia posizione",
+    "ohne_js": "La mappa ha bisogno di JavaScript. Le regole di ogni Cantone e di molti Comuni si trovano con la ricerca nella pagina iniziale.",
+    "standort_hinweis": "La tua posizione resta nel tuo browser. La pagina non la salva e non la invia.",
+    "suche_label": "Cerca un luogo", "suche_beispiel": "Luogo o numero postale",
+    "ebenen": "Livelli",
+    "ebene": {"wald": "Bosco", "gemeinden": "Confini comunali", "wrz": "Zone di quiete", "jagd": "Bandite federali", "vogel": "Riserve di uccelli"},
+    "hinweis": "La mappa riassume regole ufficiali. Sul posto valgono i cartelli e la segnaletica.",
+    "nachweis": "Mappa di base, bosco e confini comunali: © swisstopo. Zone di quiete: UFAM e Cantoni. Bandite federali e riserve di uccelli: UFAM.",
+    "h2_lesen": "Come leggere la mappa",
+    "lesen": [("wald", "Bosco: è il Cantone a stabilire se e quando il cane deve stare al guinzaglio. Che cosa vale nel punto scelto è indicato sotto la mappa."),
+              ("wrz", "Zone di quiete: nelle zone giuridicamente vincolanti puoi percorrere solo gli itinerari e i sentieri segnati. Nelle zone raccomandate i sentieri sono una raccomandazione. L'UFAM stesso indica che i dati sono lacunosi."),
+              ("jagd", "Bandite federali e riserve di uccelli della Confederazione: {bund}"),
+              ("gemeinden", "Confini comunali: le regole sotto la mappa sono quelle del luogo più vicino. Vicino a un confine può essere competente il Comune vicino.")],
+    "h3_grenzen": "Che cosa la mappa non mostra",
+    "grenzen": ["Le riserve naturali cantonali, i pascoli con bestiame e i luoghi in cui un Comune impone il guinzaglio o vieta i cani. Questi luoghi sono elencati presso il Cantone e il Comune.",
+                "Le zone per cani come superfici esistono solo per la città di Zurigo: {zuerich}.",
+                "Il tracciato esatto di ogni confine. Sul posto valgono i cartelli."],
+    "zuerich": "mappa delle zone per cani a Zurigo",
+    "quelle_wrz": "Legenda delle zone di quiete (UFAM)",
+    "kachel": "Che cosa vale qui? Bosco, zone protette e regole del Cantone e del Comune su una mappa.",
+    "js": {
+        "blatt": "Mappa delle passeggiate in Svizzera",
+        "laedt": "La mappa si sta caricando.",
+        "fehler": "Non è stato possibile caricare la mappa. Riprova più tardi.",
+        "bereit": "Sposta la mappa. Sotto la mappa trovi che cosa vale nel punto della croce al centro.",
+        "standort": "Mostra la mia posizione", "standort_aus": "Nascondi la posizione",
+        "standort_sucht": "Ricerca della tua posizione.",
+        "standort_da": "La tua posizione è indicata.",
+        "standort_aussen": "La tua posizione si trova fuori dalla Svizzera.",
+        "standort_fehlt": "La posizione non è autorizzata o non è disponibile.",
+        "hier_ort": "Nella tua posizione", "hier_mitte": "Alla croce al centro della mappa",
+        "naechster": "Luogo più vicino: {ort}, a circa {km} km.",
+        "ausland": "Qui vicino non c'è nessun luogo della Svizzera. La mappa conosce solo le regole svizzere.",
+        "wald_h": "Guinzaglio nel bosco", "wild_h": "Selvaggina e zone protette", "bund_h": "Zone protette federali",
+        "gemeinde_h": "Regole {in_ort}",
+        "gemeinde_keine": "Gassi-Kompass non ha una pagina per {gemeinde}. Le regole locali le conosce l'amministrazione comunale.",
+        "gemeinde_andere": "Pagina del Comune",
+        "zum_kanton": "Tutte le regole {des}", "zur_gemeinde": "Tutte le regole {in_ort}", "zu_zonen": "Mappa delle zone per cani {in_ort}",
+        "km": ",", "treffer_keine": "Nessun luogo trovato.", "treffer": "{n} luoghi trovati.",
+        "zoom_rein": "Ingrandisci", "zoom_raus": "Riduci",
+    },
+}
+TEXTE["en"]["gk"] = {
+    "pfad": "Dog walk map",
+    "h1": "Dog walk map of Switzerland",
+    "titel": "Dog walk map of Switzerland: leash rules, wildlife rest areas, protected areas | Gassi-Kompass",
+    "beschr": "Map of all of Switzerland: forests, wildlife rest areas, federal no-hunting areas and bird reserves, with the dog rules of the canton and the municipality at the place you choose, at your location if you wish.",
+    "lede": "Move the map or search for a place, and you see what applies to dogs there: leash in the forest, protected areas and the rules of the canton and the municipality.",
+    "einwilligung": "The map loads map images and layers from the Federal Office of Topography swisstopo (server geo.admin.ch). Its server thereby learns your IP address and the map section shown. Until you load the map, this page requests nothing from other servers.",
+    "laden": "Load map", "laden_ort": "Load map at my location",
+    "ohne_js": "The map needs JavaScript. The rules of every canton and of many municipalities can be found with the search on the home page.",
+    "standort_hinweis": "Your location stays in your browser. The page neither stores nor sends it.",
+    "suche_label": "Search for a place", "suche_beispiel": "Place or postcode",
+    "ebenen": "Layers",
+    "ebene": {"wald": "Forest", "gemeinden": "Municipal borders", "wrz": "Wildlife rest areas", "jagd": "No-hunting areas", "vogel": "Bird reserves"},
+    "hinweis": "The map summarises official rules. On site, the signs apply.",
+    "nachweis": "Base map, forest and municipal borders: © swisstopo. Wildlife rest areas: FOEN and cantons. No-hunting areas and bird reserves: FOEN.",
+    "h2_lesen": "How to read the map",
+    "lesen": [("wald", "Forest: the canton decides whether and when your dog must be on a leash there. What applies at the chosen place is shown below the map."),
+              ("wrz", "Wildlife rest areas: in legally binding rest areas you may only use the routes and paths marked. In recommended areas the paths are a recommendation. The FOEN itself says that the data has gaps."),
+              ("jagd", "Federal no-hunting areas and bird reserves: {bund}"),
+              ("gemeinden", "Municipal borders: the rules below the map belong to the nearest place. Close to a border, the neighbouring municipality may be responsible.")],
+    "h3_grenzen": "What the map does not show",
+    "grenzen": ["Cantonal nature reserves, pastures with livestock and the places where a municipality requires a leash or bans dogs. Such places are listed on the canton and municipality pages.",
+                "Dog zones as areas only exist for the city of Zurich: {zuerich}.",
+                "The exact course of each border. On site, the signs apply."],
+    "zuerich": "map of dog zones in Zurich",
+    "quelle_wrz": "Legend of the wildlife rest areas (FOEN, in German)",
+    "kachel": "What applies here? Forest, protected areas and the rules of canton and municipality on one map.",
+    "js": {
+        "blatt": "Dog walk map of Switzerland",
+        "laedt": "Loading the map.",
+        "fehler": "The map could not be loaded. Please try again later.",
+        "bereit": "Move the map. Below the map you see what applies at the cross in the centre.",
+        "standort": "Show my location", "standort_aus": "Hide my location",
+        "standort_sucht": "Looking for your location.",
+        "standort_da": "Your location is shown.",
+        "standort_aussen": "Your location is outside Switzerland.",
+        "standort_fehlt": "Location access is not allowed or not available.",
+        "hier_ort": "At your location", "hier_mitte": "At the cross in the centre of the map",
+        "naechster": "Nearest place: {ort}, about {km} km away.",
+        "ausland": "There is no Swiss place near here. The map only knows the rules of Switzerland.",
+        "wald_h": "Leash in the forest", "wild_h": "Wildlife and protected areas", "bund_h": "Federal protected areas",
+        "gemeinde_h": "Rules {in_ort}",
+        "gemeinde_keine": "Gassi-Kompass has no page for {gemeinde}. The municipal administration knows the local rules.",
+        "gemeinde_andere": "Page of the municipality",
+        "zum_kanton": "All rules {des}", "zur_gemeinde": "All rules {in_ort}", "zu_zonen": "Map of dog zones {in_ort}",
+        "km": ".", "treffer_keine": "No place found.", "treffer": "{n} places found.",
+        "zoom_rein": "Zoom in", "zoom_raus": "Zoom out",
+    },
+}
+
+
+def gk_pfad(lang=None):
+    return PRAEFIX[lang or LANG] + "/karte/"
+
+
+def gk_da(lang=None):
+    """Die Gassi-Karte gibt es in jeder Sprache mit Kantonen und Texten."""
+    lang = lang or LANG
+    return bool(W[lang]["k"]) and "gk" in TEXTE[lang]
+
+
+def gk_bund():
+    """Karte «Wild und Schutzgebiete» des Bundes in der Sprache der Seite: erster Satz und die Quellen dazu."""
+    b = W[LANG].get("b") or {}
+    c = next((c for c in b.get("karten", []) if c.get("id") == "wild"), None)
+    if not c:
+        return "", []
+    m = re.match(r".+?[.!?](?=\s|$)", c["text"])
+    return (m.group(0) if m else c["text"]), c["quellen"][:2]
+
+
+def gk_daten():
+    """daten.json dieser Sprache: je Kanton Leine im Wald, Wild und Schutzgebiete, Orte mit Leine oder Verbot,
+    je Gemeinde mit Seite die Kurzangaben ihrer Karten. Schlüssel der Gemeinde ist die Adresse ihrer Seite in dieser
+    Sprache, wie sie im Ortsverzeichnis steht. Nur Angaben, die schon auf den Seiten stehen."""
+    J = S["gk"]["js"]
+    kantone = {}
+    for k in W[LANG]["k"]:
+        f = {"des": k["des"]}
+        w, c = k["wald"], wald_karte(k["wald"])
+        wald = {"m": c["marke"], "t": c["ton"], "w": c["wert"], "k": k["vergleich"]["wald"]}
+        if w.get("saison"):
+            d = daten_wald(w)
+            wald.update({"v": w["von"], "b": w["bis"], "ig": S["heute"]["in_gross"], "ag": S["heute"]["aus_gross"],
+                         "it": S["heute"]["in_text"].format(**d), "at": S["heute"]["aus_text"].format(**d),
+                         "tage": S["heute"]["tage"], "tagen": S["heute"]["tagen"], "noch": S["heute"]["noch"],
+                         "letzter": S["heute"]["letzter"]})
+        kantone[k["id"]] = {
+            "n": k["name"], "u": k_pfad(LANG, k["id"]), "z": J["zum_kanton"].format(**f), "w": wald,
+            "x": (k.get("wild") or {}).get("text", ""),
+            "l": k.get("leine", {}).get("punkte", []), "v": k.get("verbot", {}).get("punkte", []),
+        }
+    gemeinden = {}
+    for g in W[LANG]["g"]:
+        f = {"in_ort": g["in_ort"]}
+        geo = karten_geo(g)
+        gemeinden[g_pfad(LANG, g)] = {
+            "n": g["name"], "h": J["gemeinde_h"].format(**f), "z": J["zur_gemeinde"].format(**f),
+            "c": [[c["titel"], c["wert"]] for c in g["karten"]], "a": g.get("hinweis_heute", ""),
+            "k": karte_pfad(LANG, g) if geo else "", "kz": J["zu_zonen"].format(**f) if geo else "",
+        }
+    bund, _ = gk_bund()
+    return json.dumps({"k": kantone, "g": gemeinden, "b": bund, "lt": S["leine_h3"], "vt": S["verbot_h3"]},
+                      ensure_ascii=False, separators=(",", ":"))
+
+
+def gk_kachel():
+    """Startseite: die Karte bei den Themen, als eigene Zeile wie der Kantonsvergleich."""
+    if not gk_da():
+        return ""
+    G = S["gk"]
+    return (f'<div class="topics vg-start"><a class="topic" href="{gk_pfad()}">'
+            f'<span class="topic-name">{e(G["h1"])}</span><span class="topic-text">{e(G["kachel"])}</span></a></div>')
+
+
+def seite_gassikarte(Q):
+    """Gassi-Karte der ganzen Schweiz. Bis zum Klick nichts Fremdes, danach Kartenbilder und Ebenen von geo.admin.ch."""
+    G = S["gk"]
+    benutzt = []
+    start = PRAEFIX[LANG] + "/"
+    pfad = gk_pfad()
+    bund, bund_q = gk_bund()
+    zh = next((g for g in W[LANG]["g"] if karten_geo(g)), None)
+    zuerich = f'<a class="text-link" href="{karte_pfad(LANG, zh)}">{e(G["zuerich"])}</a>' if zh else e(G["zuerich"])
+    ebenen = "".join(
+        f'<label><input type="checkbox" data-gk-ebene="{key}" checked>'
+        f'<span class="gk-muster {key}" aria-hidden="true"></span>{e(G["ebene"][key])}</label>'
+        for key, *_ in GK_EBENEN)
+    konfig = {"grund": GK_GRUND, "ebenen": [{"k": k, "u": f"https://wmts.geo.admin.ch/1.0.0/{lid}/default/current/3857/{{z}}/{{x}}/{{y}}.{ext}",
+                                              "o": o} for k, lid, ext, o, _ in GK_EBENEN]}
+    lesen = []
+    for key, text in G["lesen"]:
+        satz = e(text.format(bund=bund))
+        if key == "jagd" and bund_q:
+            satz += qlinks(bund_q, Q, benutzt)
+        if key == "wrz":
+            # Kein .src: Die Legende ist keine Quelle aus data/quellen.json und gehört nicht ins Quellenverzeichnis
+            satz += (f'<br><a class="text-link" href="{GK_LEGENDE_WRZ}{"de" if LANG == "en" else LANG}" '
+                     f'target="_blank" rel="noopener">{e(G["quelle_wrz"])}</a>')
+        lesen.append(f'<li><span class="gk-muster {key}" aria-hidden="true"></span>{satz}</li>')
+    grenzen = "".join(f"<li>{text.format(zuerich=zuerich) if '{zuerich}' in text else e(text)}</li>"
+                      for text in G["grenzen"])
+    js = dict(G["js"])
+    inhalt = f"""<section class="hero"><!--KRUMEN-->
+<h1>{e(G["h1"])}</h1>
+<p class="lede">{e(G["lede"])}</p>
+{hinweis_seite()}
+</section>
+<section class="sec karte gk" data-gk data-stand="start" data-daten="{pfad}daten.json" data-konfig="{e(json.dumps(konfig))}" data-sprache="{LANG}" data-texte="{e(json.dumps(js, ensure_ascii=False))}">
+<p class="gk-hinweis">{e(G["hinweis"])}</p>
+<div class="gk-suche" data-gk-suche hidden>
+<label for="gk-ort">{e(G["suche_label"])}</label>
+<input id="gk-ort" type="search" autocomplete="off" spellcheck="false" placeholder="{e(G["suche_beispiel"])}" aria-controls="gk-treffer">
+<ul class="gk-treffer" id="gk-treffer" role="list"></ul>
+</div>
+<div class="gk-haupt">
+<div class="gk-links">
+<div class="karte-feld" data-karte-feld>
+<div class="karte-start" data-karte-start>
+<p>{e(G["einwilligung"])}</p>
+<div class="gk-knoepfe">
+<button type="button" class="dest" data-gk-laden hidden><span class="dest-name">{e(G["laden"])}</span></button>
+<button type="button" class="dest gk-zwei" data-gk-laden-ort hidden><span class="dest-name">{e(G["laden_ort"])}</span></button>
+</div>
+<noscript><p>{e(G["ohne_js"])}</p></noscript>
+</div>
+<div class="gk-kreuz" aria-hidden="true" hidden></div>
+</div>
+<p class="karte-status" data-karte-status role="status"></p>
+<div class="karte-ort" hidden><button type="button" class="dest" data-gk-ort aria-pressed="false">{e(js["standort"])}</button><p>{e(G["standort_hinweis"])}</p></div>
+<fieldset class="karte-wahl gk-ebenen" data-gk-ebenen hidden><legend class="sr">{e(G["ebenen"])}</legend>{ebenen}</fieldset>
+</div>
+<div class="gk-panel" data-gk-panel aria-live="polite" hidden></div>
+</div>
+<p class="src">{e(G["nachweis"])}</p>
+</section>
+<section class="sec">
+<div class="sec-head"><h2>{e(G["h2_lesen"])}</h2></div>
+<div class="split">
+<div class="list-card legende gk-legende"><ul>{"".join(lesen)}</ul></div>
+<div class="list-card"><h3>{e(G["h3_grenzen"])}</h3><ul>{grenzen}</ul></div>
+</div>
+</section>
+<section class="sec">
+<p><a class="text-link" href="{start}">{S["link_suche"]}</a></p>
+</section>"""
+    stand = min(k["geprueft"] for k in W[LANG]["k"])
+    return seite(pfad, G["titel"], G["beschr"], inhalt, [(S["start"], start), (G["pfad"], pfad)], stand, benutzt, Q,
+                 alt={l: gk_pfad(l) for l in SPRACHEN if gk_da(l)},
+                 skripte='<script src="/assets/gassikarte.js" defer></script>\n')
 
 
 def seite_karte(g, k, geo, Q):
@@ -4256,6 +4614,12 @@ def baue(Q, orte):
             urls.append((f"{start}vergleich/", aeltester))
             if lang == "de":
                 schreibe(f"vergleich/{MARKE}", "")
+        if gk_da(lang):  # Gassi-Karte der Schweiz: Seite und Daten dieser Sprache
+            schreibe(f"{start}karte/index.html", mit_suche(f"{start}karte/", "ueber", seite_gassikarte(Q)))
+            schreibe(f"{start}karte/daten.json", gk_daten())
+            urls.append((f"{start}karte/", aeltester))
+            if lang == "de":
+                schreibe(f"karte/{MARKE}", "")
         if lang == "de":
             schreibe("404.html", seite_404(Q))
             for ordner in ("ueber", "schweiz", "thema", "quellen"):

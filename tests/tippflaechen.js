@@ -19,7 +19,7 @@ const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium, devices } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
 const TYP = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
-const MUSTER = ['/', '/|merken', '/|standort', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/hundesteuer/|gemeinden', '/fr-ch/thema/hundesteuer/|gemeinden', '/it-ch/thema/hundesteuer/|gemeinden', '/en/thema/hundesteuer/|gemeinden', '/thema/rassen/|rasse:rottweiler', '/thema/vermisst/', '/thema/reisen/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/'];
+const MUSTER = ['/', '/|merken', '/|standort', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/hundesteuer/|gemeinden', '/fr-ch/thema/hundesteuer/|gemeinden', '/it-ch/thema/hundesteuer/|gemeinden', '/en/thema/hundesteuer/|gemeinden', '/thema/rassen/|rasse:rottweiler', '/thema/vermisst/', '/thema/reisen/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/', '/karte/|gk', '/fr-ch/karte/|gk'];
 const FEHLER_UNTER = 28, HINWEIS_UNTER = 40;
 
 function datei(url) {
@@ -57,6 +57,14 @@ function datei(url) {
       await ctx.setGeolocation({ latitude: 47.074, longitude: 7.306 });
       await page.tap('#standort');
       await page.waitForSelector('#naehe:not([hidden])', { timeout: 15000 }).catch(() => fehler.push(`${s}: «In deiner Nähe» erscheint nicht.`));
+    } else if (kanton === 'gk') {  // Gassi-Karte: laden (Kartenbilder leer), Lyss suchen, Regeln darunter
+      await page.route('https://wmts.geo.admin.ch/**', r => r.fulfill({ status: 200, contentType: 'image/png', body: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP48OHDfwAJMQPcbdP1VQAAAABJRU5ErkJggg==', 'base64') }));
+      await page.tap('[data-gk-laden]');
+      await page.waitForSelector('[data-gk][data-stand="bereit"]', { timeout: 15000 }).catch(() => fehler.push(`${s}: Die Gassi-Karte lädt nicht.`));
+      await page.fill('#gk-ort', 'Lys');
+      await page.waitForTimeout(200);
+      if (!(await page.$('.gk-treffer-k'))) fehler.push(`${s}: Die Suche der Gassi-Karte findet nichts.`);
+      await page.evaluate(() => window.scrollTo(0, 0));
     } else if (kanton === 'gemeinden') {
       await page.evaluate(() => document.querySelectorAll('details[data-gemeinden]').forEach(d => { d.open = true; }));
       if (!(await page.$('section#gemeinden'))) fehler.push(`${s}: Der Abschnitt «Gemeinden» fehlt.`);
@@ -81,6 +89,9 @@ function datei(url) {
     const hoehe = await page.evaluate(() => document.documentElement.scrollHeight);
     await page.setViewportSize({ width: 390, height: Math.min(hoehe + 20, 30000) });
     await page.waitForTimeout(120);
+    // Was mit der Höhe des Fensters wächst (Kartenfeld in vh), macht die Seite länger: dann noch einmal anpassen
+    const hoehe2 = await page.evaluate(() => document.documentElement.scrollHeight);
+    if (hoehe2 > hoehe) { await page.setViewportSize({ width: 390, height: Math.min(hoehe2 + 20, 30000) }); await page.waitForTimeout(120); }
     const r = await page.evaluate(() => {
       // Inhalt eines geschlossenen details ist nicht zu sehen und nicht zu treffen, nur seine summary
       const zu = el => { for (let d = el.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) { if (!d.open && !(el.tagName === 'SUMMARY' && el.parentElement === d)) return true; } return false; };

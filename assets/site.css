@@ -709,3 +709,64 @@ thead th a{text-underline-offset:2px}
   .today,.card{box-shadow:none}
 }
 @media print{details::details-content{content-visibility:visible;block-size:auto}}
+/* Gassi-Karte der Schweiz (/karte/): Suche, Ebenen, Kreuz in der Kartenmitte und die Regeln darunter.
+   Die Farben der Muster folgen ungefähr den Ebenen von geo.admin.ch, die Kartenbilder selbst bleiben hell. */
+.gk{display:grid;gap:12px}
+.gk-hinweis{margin:0;padding:10px 14px;border-left:3px solid var(--binding);background:var(--sunk);font-family:var(--sans);font-size:.95rem}
+.gk-suche{display:grid;gap:6px;max-width:32rem}
+.gk-suche label{font-family:var(--sans);font-weight:700;font-size:.95rem}
+.gk-suche input{font:inherit;font-size:16px;min-height:48px;padding:8px 12px;border:1px solid var(--binding);border-radius:var(--r);background:var(--sheet);color:var(--ink)}
+.gk-suche input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.gk-treffer{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.gk-treffer:empty{display:none}
+.gk-treffer-k{appearance:none;font:inherit;font-family:var(--sans);width:100%;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 14px;border:1px solid var(--rule);border-radius:var(--r);background:var(--sheet);color:var(--ink);text-align:left;cursor:pointer}
+@media (hover:hover) and (pointer:fine){.gk-treffer-k:hover{background:var(--sunk);border-color:var(--binding)}}
+.gk-treffer-k:active{background:var(--sunk);border-color:var(--binding)}
+.gk-treffer-k:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.gk-t-name{font-weight:700}
+.gk-t-zu{color:var(--ink-2);font-size:.9rem;font-variant-numeric:tabular-nums}
+.gk-leer{font-family:var(--sans);font-size:.9rem;color:var(--ink-2)}
+.gk-muster{flex:none;display:inline-block;width:16px;height:16px;border-radius:2px;border:2px solid #7a8a7c;background:#dfe6df}
+.gk-muster.wald{border-color:#3d7a3f;background:#a9cf95}
+.gk-muster.gemeinden{border-color:#6b6b6b;background:#fff}
+.gk-muster.wrz{border-color:#c4471d;background:#efa27e}
+.gk-muster.jagd{border-color:#b5651d;background:#f3d4ae}
+.gk-muster.vogel{border-color:#2d6fa3;background:#bcd7ec}
+.gk-knoepfe{display:flex;flex-wrap:wrap;gap:10px}
+.karte-start .dest.gk-zwei{background:var(--sheet);color:var(--ink);border-color:var(--binding)}
+@media (hover:hover) and (pointer:fine){.karte-start .dest.gk-zwei:hover{background:var(--sunk);border-color:var(--ink)}}
+.karte-start .dest.gk-zwei:active{background:var(--sunk)}
+.gk-kreuz{position:absolute;z-index:1000;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;pointer-events:none}
+.gk-kreuz::before,.gk-kreuz::after{content:"";position:absolute;background:var(--k-ort);box-shadow:0 0 0 2px #fff}
+.gk-kreuz::before{left:15px;top:0;width:4px;height:34px;border-radius:2px}
+.gk-kreuz::after{top:15px;left:0;height:4px;width:34px;border-radius:2px}
+.gk-panel{display:grid;gap:14px;padding:16px;border:1px solid var(--rule);border-radius:var(--r);background:var(--sheet)}
+.gk-kopf{display:grid;gap:2px}
+.gk-kopf p,.gk-block p{margin:0}
+.gk-wo{font-family:var(--sans);font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-2)}
+.gk-kopf h3{margin:0;font-family:var(--sans);font-size:1.25rem;line-height:1.2;font-weight:760;font-stretch:88%}
+.gk-naechster{font-family:var(--sans);font-size:.9rem;color:var(--ink-2)}
+.gk-block{display:grid;gap:6px;padding-top:12px;border-top:1px solid var(--rule)}
+.gk-block h4{margin:0;font-family:var(--sans);font-size:1.02rem;font-weight:760}
+.gk-gross{font-family:var(--sans);font-weight:720;font-size:1.05rem}
+.gk-gross.must{color:var(--must)}
+.gk-gross.free{color:var(--free)}
+.gk-achtung{padding:6px 10px;background:var(--must-bg);color:var(--must);border-radius:var(--r);font-family:var(--sans);font-size:.95rem}
+.gk-zeilen{display:grid;grid-template-columns:minmax(7rem,max-content) 1fr;gap:4px 14px;margin:0;font-size:.95rem}
+.gk-zeilen dt{font-family:var(--sans);font-weight:700}
+.gk-zeilen dd{margin:0}
+.gk-mehr>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-family:var(--sans);font-weight:700;font-size:.95rem}
+.gk-mehr>summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.gk-mehr ul{margin:4px 0 8px;padding-left:1.2em}
+.gk-mehr p{margin:4px 0 8px}
+.gk-legende ul{list-style:none;padding:0}
+.gk-legende li{position:relative;padding-left:28px}
+.gk-legende .gk-muster{position:absolute;left:0;top:calc(7px + .28em)}
+@media (max-width:520px){.gk-zeilen{grid-template-columns:1fr}.gk-zeilen dd{margin-bottom:6px}}
+.gk-haupt,.gk-links{display:grid;gap:12px;min-width:0}
+.gk-ebenen label{min-height:44px;padding:4px 12px 4px 8px;font-size:.9rem}
+@media (min-width:1000px){
+  .gk[data-stand="bereit"] .gk-haupt{grid-template-columns:minmax(0,1fr) 370px;align-items:start;gap:18px}
+  .gk[data-stand="bereit"] .gk-panel{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+}
+@media print{.gk-suche,.gk-ebenen,.gk-panel{display:none!important}}
