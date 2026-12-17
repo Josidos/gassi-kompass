@@ -71,10 +71,30 @@ function datei(url) {
   await new Promise(r => server.listen(0, '127.0.0.1', r));
   const basis = 'http://127.0.0.1:' + server.address().port;
   const seiten = [...fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>https:\/\/[^/]+([^<]*)<\/loc>/g)].map(m => m[1]);
+  // Sitemap: jede Adresse trägt <lastmod> (Tag der letzten Änderung an Titel, Beschreibung, Text, Links oder Quellen,
+  // nicht das Prüfdatum), kein Tag liegt in der Zukunft, und data/lastmod.json führt genau diese Adressen.
+  const sitemapFehler = [];
+  {
+    const xml = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+    const morgen = new Date(Date.now() + 864e5).toISOString().slice(0, 10);
+    const tage = {};
+    for (const m of xml.matchAll(/<url><loc>https:\/\/[^/]+([^<]*)<\/loc>(?:<lastmod>([^<]*)<\/lastmod>)?<\/url>/g)) {
+      tage[m[1]] = m[2];
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(m[2] || '')) sitemapFehler.push(`sitemap.xml: ${m[1]} ohne gültiges <lastmod>`);
+      else if (m[2] > morgen) sitemapFehler.push(`sitemap.xml: ${m[1]} mit <lastmod> ${m[2]} in der Zukunft`);
+    }
+    if (Object.keys(tage).length !== seiten.length) sitemapFehler.push(`sitemap.xml: ${seiten.length} Adressen, aber ${Object.keys(tage).length} Einträge in der erwarteten Form`);
+    let stand = null;
+    try { stand = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'lastmod.json'), 'utf8')); } catch (e) { sitemapFehler.push('data/lastmod.json fehlt oder ist kein gültiges JSON: python3 build.py schreibt sie neu'); }
+    if (stand) {
+      for (const s of seiten) if (!stand[s] || stand[s][1] !== tage[s]) sitemapFehler.push(`data/lastmod.json: ${s} fehlt oder nennt einen anderen Tag als die Sitemap`);
+      for (const s of Object.keys(stand)) if (!seiten.includes(s)) sitemapFehler.push(`data/lastmod.json: ${s} steht nicht in der Sitemap`);
+    }
+  }
   seiten.push('/404.html');
   const [fotoSeite, fotoDatei, fotoBreite] = process.argv.slice(2).filter(a => !a.startsWith('--'));
   const browser = await chromium.launch();
-  const fehler = [];
+  const fehler = [...sitemapFehler];
   const alternativen = {};
 
   // Keine veröffentlichte Adresse darf verschwinden (Vergleich mit der Sitemap im letzten Commit)
@@ -126,6 +146,8 @@ function datei(url) {
         ueberlauf: document.documentElement.scrollWidth - window.innerWidth,
         h1: document.querySelectorAll('h1').length,
         titel: document.title,
+        beschr: (document.querySelector('meta[name="description"]') || { content: '' }).content,
+        kanon: (document.querySelector('link[rel="canonical"]') || { href: '' }).href,
         lang: document.documentElement.lang,
         hinweis: !!document.querySelector('[data-uebersetzung]'),
         alt: [...document.querySelectorAll('link[rel="alternate"][hreflang]')].map(x => [x.hreflang, new URL(x.href).pathname]),
@@ -133,11 +155,16 @@ function datei(url) {
         doppelt: (() => { const z = {}; for (const x of document.querySelectorAll('[id]')) z[x.id] = (z[x.id] || 0) + 1; return Object.keys(z).filter(i => z[i] > 1); })(),
         merken: [...document.querySelectorAll('button[data-merken]')].map(x => ({ k: x.getAttribute('data-merken'), sichtbar: !x.hidden && x.getAttribute('aria-pressed') === 'false' })),
         sprung: (() => { const a = document.body.firstElementChild; const h = a && a.matches('a.skip[href^="#"]') ? a.getAttribute('href').slice(1) : null; return { da: !!h, ziel: !!h && !!document.getElementById(h) }; })(),
-        wald: [...document.querySelectorAll('[data-wald]')].map(x => ({ saison: x.getAttribute('data-saison'), gross: x.querySelector('[data-heute-gross]').className, heute: !!x.querySelector('.now'), datum: x.querySelector('[data-heute-datum]').textContent }))
+        wald: [...document.querySelectorAll('[data-wald]')].map(x => ({ saison: x.getAttribute('data-saison'), gross: x.querySelector('[data-heute-gross]').className, heute: !!x.querySelector('.now'), datum: x.querySelector('[data-heute-datum]').textContent, ohneAuszug: !!x.querySelector('[data-heute-gross]').closest('[data-nosnippet]') && !!x.querySelector('[data-heute-text]').closest('[data-nosnippet]') && x.querySelector('[data-heute-datum]').hasAttribute('data-nosnippet') }))
       }));
       if (info.ueberlauf > 0) fehler.push(`${wo}: läuft seitlich über (${info.ueberlauf}px)`);
       if (info.h1 !== 1) fehler.push(`${wo}: ${info.h1} Hauptüberschriften statt 1`);
       if (!info.titel) fehler.push(`${wo}: kein Seitentitel`);
+      // Beschreibung im Kopf: nie leer; auf Kantons- und Gemeindeseiten aus den Daten (Ort, Prüfdatum, Kurzangaben), höchstens 360 Zeichen
+      if (s !== '/404.html') {
+        if (!info.beschr) fehler.push(`${wo}: keine Beschreibung im Kopf`);
+        if (new URL(info.kanon || 'http://x/').pathname !== s || !/^https:\/\/gassi-kompass\.ch\//.test(info.kanon)) fehler.push(`${wo}: kanonische Adresse ${info.kanon || 'fehlt'}`);
+      }
       for (const d of info.doppelt) fehler.push(`${wo}: id="${d}" kommt mehrfach vor`);
       if (!info.sprung.da) fehler.push(`${wo}: Der Sprunglink «Zum Inhalt» ist nicht das erste Element im body`);
       else if (!info.sprung.ziel) fehler.push(`${wo}: Das Ziel des Sprunglinks fehlt`);
@@ -145,11 +172,14 @@ function datei(url) {
       // Knopf «Ort merken»: genau einer auf jeder Kantons- und Gemeindeseite, sichtbar, Kennung ohne Sprache
       const ortSeite = /^\/([a-z]{2}(?:\/[a-z0-9-]+)?)\/$/.exec(s.replace(/^\/(fr-ch|it-ch|en)(?=\/)/, ''));
       const sollMerken = ortSeite ? ortSeite[1] : null;
+      if (ortSeite && (info.beschr.length > 360 || !/\d{2}\.\d{2}\.\d{4}/.test(info.beschr))) fehler.push(`${wo}: Beschreibung im Kopf ohne Prüfdatum oder länger als 360 Zeichen (${info.beschr.length})`);
       if (sollMerken ? info.merken.length !== 1 || info.merken[0].k !== sollMerken || !info.merken[0].sichtbar : info.merken.length) fehler.push(`${wo}: Knopf «Ort merken» ${sollMerken ? `fehlt, ist versteckt oder trägt nicht die Kennung ${sollMerken}` : 'gehört nicht auf diese Seite'}`);
       for (const l of new Set(info.links)) if (RUHT.has(l.split('#')[0])) fehler.push(`${wo}: Link auf das ruhende Thema ${l}`);
       for (const w of info.wald) {
         if (!w.heute || !w.datum) fehler.push(`${wo}: Heute-Markierung oder Datum fehlt`);
         if (w.saison === '1' && !/ (must|free)$/.test(w.gross)) fehler.push(`${wo}: Wald-Status wurde nicht gesetzt`);
+        // Der Stand von heute darf nie als Auszug in Suchergebnissen stehen: Dort wäre er Tage später falsch.
+        if (w.saison === '1' && !w.ohneAuszug) fehler.push(`${wo}: Tagesstatus der Tafel «Leine im Wald» ohne data-nosnippet`);
       }
       if (info.lang !== sollLang(s)) fehler.push(`${wo}: lang="${info.lang}" statt "${sollLang(s)}"`);
       if (info.hinweis !== uebersetzt.has(s)) fehler.push(`${wo}: ${info.hinweis ? 'trägt den Hinweis «Übersetzung», ist aber eine Originalfassung' : 'ist eine Übersetzung, der Hinweis fehlt'}`);

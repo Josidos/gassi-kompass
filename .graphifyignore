@@ -44,9 +44,11 @@ assets/karte/
 assets/fonts/
 *.png
 *.svg
+*.ico
 *.txt
 # Grosse Rohdaten ohne Zusammenhang für den Graphen
 data/orte.json
 data/geo/
+data/lastmod.json
 # Arbeitskopien von Unteragenten
 /.claude/worktrees/

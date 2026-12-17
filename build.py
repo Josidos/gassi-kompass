@@ -26,6 +26,7 @@ import hashlib
 import html
 import html.parser
 import json
+import os
 import re
 import shutil
 import sys
@@ -309,7 +310,7 @@ TEXTE = {
         "start_vg_h2": "Kantone vergleichen",
         "start_vg_p": "Jedes Thema Kanton für Kanton, Reisen für die ganze Schweiz. Hilfreich, wenn du umziehst oder wissen willst, wie es anderswo geregelt ist.",
         "vg_kanton": "Kanton",
-        "start_titel": "Hunderegeln Schweiz nach Kanton und Gemeinde | Gassi-Kompass",
+        "start_titel": "Hunde in der Schweiz: Leinenpflicht, Hundesteuer, Hundegesetze nach Kanton und Gemeinde | Gassi-Kompass",
         "start_beschr": "Gemeinde oder Postleitzahl eingeben und sehen, was für Hunde gilt: Leinenpflicht, Haftpflicht, Kurse und Hundesteuer. Mit amtlicher Quelle zu jeder Angabe.",
         "kt_h1": "Hunderegeln {im}",
         "kt_lede": "Diese Regeln gelten in allen Gemeinden {des}. Gemeinden können zusätzliche Orte mit Leinenpflicht oder Hundeverbot festlegen.",
@@ -320,12 +321,11 @@ TEXTE = {
         "kt_themen_h2": "Ein Thema, alle Kantone", "kt_themen_p": "So regeln es die anderen Kantone.",
         "gm_kanton": "Alle Regeln {des}", "gm_weiter_h2": "Weiterlesen",
         "link_suche": "Anderen Ort suchen",
-        "kt_titel": "Hunderegeln {im}: Leinenpflicht, Haftpflicht, Hundesteuer | Gassi-Kompass",
-        "kt_beschr": "Was für Hunde {im} gilt: Leinenpflicht, Zutrittsverbote, Haftpflicht, Kurse, Hundesteuer und Rassenregeln. Mit amtlicher Quelle zu jeder Angabe.",
+        "kt_titel": "Hunde {im}: Leinenpflicht, Hundesteuer, Hundegesetz | Gassi-Kompass",
+        "beschr_kopf": "{name}: geprüft am {d}, mit amtlichen Quellen.",
         "gm_h1": "Hunderegeln {in_ort}",
         "gm_weitere": "Weitere Orte {im}", "gm_uebrige": "Übrige Gemeinden",
         "gm_titel": "Hunderegeln {in_ort}: Leinenpflicht, Hundesteuer, Freilauf | Gassi-Kompass",
-        "gm_beschr": "Was für Hunde {in_ort} gilt: lokale Regeln, Leinenpflicht, Hundesteuer und die Vorschriften {des}. Mit amtlicher Quelle zu jeder Angabe.",
         "bund": {
             "h1": "Das gilt in der ganzen Schweiz",
             "lede": "Diese Regeln des Bundes gelten in jedem Kanton und in jeder Gemeinde. Leinenpflicht, Haftpflichtversicherung, Rasselisten und Kurse sind je nach Kanton verschieden und stehen auf den Kantonsseiten.",
@@ -334,7 +334,7 @@ TEXTE = {
             "kt_p": "Leinenpflicht, Haftpflicht, Kurse und Rasselisten regelt dein Kanton. Wähle ihn aus.",
             "suche": "Gemeinde oder Postleitzahl suchen",
             "hinweis": "Der Kanton {kanton} hat noch keine eigene Seite. Auf dieser Seite steht, was in der ganzen Schweiz gilt. Kanton und Gemeinde können zusätzliche Regeln haben.",
-            "titel": "Hunderegeln Schweiz: Was in allen Kantonen gilt | Gassi-Kompass",
+            "titel": "Hundegesetze in der Schweiz: was der Bund für alle Hunde vorschreibt | Gassi-Kompass",
             "beschr": "Was der Bund für alle Hunde in der Schweiz vorschreibt: Mikrochip, AMICUS, Anmeldung, Hundesteuer, Haltung und verbotene Hilfsmittel. Mit amtlicher Quelle zu jeder Angabe."
         },
         "thema": {
@@ -364,26 +364,30 @@ TEXTE = {
         "themen": {
             "leinenpflicht-wald": {
                 "name": "Leinenpflicht im Wald",
+                "titel": "Leinenpflicht im Wald: alle Kantone der Schweiz im Vergleich | Gassi-Kompass",
                 "spalte": "Leine im Wald",
                 "kurz": "Wo und von wann bis wann Hunde im Wald an die Leine müssen.",
                 "beschr": "Leinenpflicht im Wald in der Schweiz: in welchen Kantonen sie gilt, von wann bis wann und wie weit ab Waldrand. Mit amtlicher Quelle zu jeder Angabe."
             },
             "haftpflicht": {
                 "name": "Haftpflichtversicherung für Hunde",
+                "titel": "Hundehaftpflicht in der Schweiz: wo sie Pflicht ist, nach Kanton | Gassi-Kompass",
                 "spalte": "Haftpflicht",
                 "kurz": "Wo die Versicherung Pflicht ist und welche Deckung verlangt wird.",
                 "pflicht": "In {m} der {n} Kantone ist eine Haftpflichtversicherung für Hunde vorgeschrieben.",
                 "beschr": "Haftpflichtversicherung für Hunde in der Schweiz: in welchen Kantonen sie Pflicht ist und welche Deckung verlangt wird. Mit amtlicher Quelle zu jeder Angabe."
             },
             "hundekurs": {
-                "name": "Kurspflicht für Hundehaltende",
+                "name": "Obligatorische Hundekurse",
+                "titel": "Obligatorische Hundekurse in der Schweiz: Kurspflicht nach Kanton | Gassi-Kompass",
                 "spalte": "Kurs",
                 "kurz": "Wo ein Kurs Pflicht ist, für wen und in welcher Frist.",
                 "pflicht": "In {m} der {n} Kantone ist ein Kurs für Hundehaltende vorgeschrieben. Bei den übrigen steht beim Kanton, ob ein Kurs für einzelne Hunde verlangt wird.",
                 "beschr": "Hundekurs in der Schweiz: in welchen Kantonen ein Kurs Pflicht ist, für wen und in welcher Frist. Mit amtlicher Quelle zu jeder Angabe."
             },
             "rassen": {
-                "name": "Rasselisten und Hundeverbote",
+                "name": "Listenhunde und verbotene Hunderassen",
+                "titel": "Listenhunde in der Schweiz: verbotene Hunderassen nach Kanton | Gassi-Kompass",
                 "spalte": "Rassen",
                 "kurz": "Welche Kantone Rassen verbieten oder eine Bewilligung verlangen.",
                 "pflicht": "In {m} der {n} Kantone gilt für bestimmte Rassen eine Bewilligungspflicht oder ein Verbot.",
@@ -391,6 +395,7 @@ TEXTE = {
             },
             "hundesteuer": {
                 "name": "Hundesteuer",
+                "titel": "Hundesteuer in der Schweiz: alle Kantone im Vergleich | Gassi-Kompass",
                 "spalte": "Hundesteuer",
                 "kurz": "Was ein Hund pro Jahr kostet und wer den Betrag festlegt.",
                 "sonst": "Je nach Kanton legt der Kanton oder die Gemeinde den Betrag fest.",
@@ -458,6 +463,7 @@ TEXTE = {
             },
             "anmeldung": {
                 "name": "Hund anmelden",
+                "titel": "Hund anmelden: Gemeinde, AMICUS und Fristen in allen Kantonen | Gassi-Kompass",
                 "spalte": "Anmeldung",
                 "kurz": "Bei welcher Stelle und in welcher Frist du deinen Hund meldest.",
                 "sonst": "Wo und in welcher Frist du deinen Hund melden musst, ist je nach Kanton verschieden.",
@@ -621,12 +627,11 @@ TEXTE = {
         "kt_themen_h2": "Un thème, tous les cantons", "kt_themen_p": "Voici comment les autres cantons règlent la question.",
         "gm_kanton": "Toutes les règles {des}", "gm_weiter_h2": "Pour aller plus loin",
         "link_suche": "Chercher un autre lieu",
-        "kt_titel": "Règles pour les chiens {im} : laisse obligatoire, assurance RC, impôt | Gassi-Kompass",
-        "kt_beschr": "Ce qui vaut pour les chiens {im} : laisse obligatoire, lieux interdits, assurance responsabilité civile, cours, impôt sur les chiens et races. Avec la source officielle de chaque indication.",
+        "kt_titel": "Chiens {im} : laisse obligatoire, impôt, cours, races | Gassi-Kompass",
+        "beschr_kopf": "{name} : vérifié le {d}, avec des sources officielles.",
         "gm_h1": "Règles pour les chiens {in_ort}",
         "gm_weitere": "Autres lieux {im}", "gm_uebrige": "Autres communes",
         "gm_titel": "Règles pour les chiens {in_ort} : laisse obligatoire, impôt, espaces de liberté | Gassi-Kompass",
-        "gm_beschr": "Ce qui vaut pour les chiens {in_ort} : règles locales, laisse obligatoire, impôt sur les chiens et prescriptions {des}. Avec la source officielle de chaque indication.",
         "bund": {
             "h1": "Ce qui vaut dans toute la Suisse",
             "lede": "Ces règles fédérales valent dans chaque canton et dans chaque commune. La laisse obligatoire, l'assurance responsabilité civile, les listes de races et les cours varient selon le canton et figurent sur les pages des cantons.",
@@ -922,12 +927,11 @@ TEXTE = {
         "kt_themen_h2": "Un tema, tutti i Cantoni", "kt_themen_p": "Ecco come lo regolano gli altri Cantoni.",
         "gm_kanton": "Tutte le regole {des}", "gm_weiter_h2": "Per saperne di più",
         "link_suche": "Cerca un altro luogo",
-        "kt_titel": "Regole per i cani {im}: obbligo di guinzaglio, responsabilità civile, imposta | Gassi-Kompass",
-        "kt_beschr": "Cosa vale per i cani {im}: obbligo di guinzaglio, luoghi vietati, responsabilità civile, corsi, imposta sui cani e razze. Con la fonte ufficiale per ogni indicazione.",
+        "kt_titel": "Cani {im}: obbligo di guinzaglio, imposta, corsi, razze | Gassi-Kompass",
+        "beschr_kopf": "{name}: verificato il {d}, con fonti ufficiali.",
         "gm_h1": "Regole per i cani {in_ort}",
         "gm_weitere": "Altri luoghi {im}", "gm_uebrige": "Altri Comuni",
         "gm_titel": "Regole per i cani {in_ort}: obbligo di guinzaglio, imposta, aree per cani | Gassi-Kompass",
-        "gm_beschr": "Cosa vale per i cani {in_ort}: regole locali, obbligo di guinzaglio, imposta sui cani e prescrizioni {des}. Con la fonte ufficiale per ogni indicazione.",
         "bund": {
             "h1": "Cosa vale in tutta la Svizzera",
             "lede": "Queste regole federali valgono in ogni Cantone e in ogni Comune. L'obbligo di guinzaglio, l'assicurazione di responsabilità civile, gli elenchi di razze e i corsi cambiano da Cantone a Cantone e si trovano sulle pagine dei Cantoni.",
@@ -1420,11 +1424,10 @@ TEXTE["en"] = {
     "gm_kanton": "All rules {des}", "gm_weiter_h2": "Read on",
     "link_suche": "Search another place",
     "kt_titel": "Dog rules {im}: leash, dog tax, courses, breeds | Gassi-Kompass",
-    "kt_beschr": "What applies to dogs {im}: leash rules, places where dogs are not allowed, liability insurance, courses, dog tax and breed rules. With the official source for every piece of information.",
+    "beschr_kopf": "{name}: checked on {d}, with official sources.",
     "gm_h1": "Dog rules {in_ort}",
     "gm_weitere": "Other places {im}", "gm_uebrige": "Other municipalities",
     "gm_titel": "Dog rules {in_ort}: dog tax, leash, off-limits areas | Gassi-Kompass",
-    "gm_beschr": "What applies to dogs {in_ort}: local rules, leash rules, dog tax and the regulations {des}. With the official source for every piece of information.",
     "bund": {
         "h1": "What applies throughout Switzerland",
         "lede": "These federal rules apply in every canton and every municipality. Leash rules, liability insurance, breed lists and courses differ from canton to canton and are on the canton pages.",
@@ -1654,6 +1657,8 @@ LANG = "de"       # Sprache der Seite, die gerade entsteht. Wird mit sprache() g
 S = TEXTE["de"]   # Texte dieser Sprache
 W = {}            # Daten je Sprache: {"de": {"k": [Kantone], "g": [Gemeinden]}, ...}
 ZITIERT = {}      # {Sprache: {Quelle: [(Adresse, Name der Seite), ...]}}, gefüllt von seite(), gelesen von seite_quellen()
+SUMMEN = {}       # {Adresse: Prüfsumme über das, was an der Seite zählt}, gefüllt von seite(), gelesen von lastmod_stand()
+LASTMOD = DATA / "lastmod.json"  # je Adresse Prüfsumme und Tag der letzten Änderung, für <lastmod> der Sitemap
 
 
 def sprache(lang):
@@ -2315,11 +2320,18 @@ def wald(k, Q, benutzt, hinweis=None, anker=False, kurz=False):
     if kurz and not w.get("saison") and len(text) > WALD_KURZ:
         absatz = (f'<details class="more wald-mehr"><summary>{e(S["blick_wald"].format(im=k["im"]))}</summary>'
                   f'{absatz}</details>')
+    status = f'<p class="big{klasse}" data-heute-gross>{e(gross)}</p>{absatz}'
+    if w.get("saison"):
+        # assets/heute.js ersetzt diese zwei Sätze durch den Stand von heute («Heute keine Leinenpflicht im Wald»).
+        # Suchmaschinen führen das Skript aus und zeigten den Satz noch Tage später als Auszug, auch wenn er nicht
+        # mehr stimmt. data-nosnippet nimmt ihn aus Auszügen, auch in der Vorschau von KI-Antworten. Die Daten der
+        # Leinenzeit stehen weiter unter dem Jahresbalken, im Abschnitt «Neu einen Hund» und in der Beschreibung.
+        status = f'<div class="ohne-auszug" data-nosnippet>{status}</div>'
     return (f'<section class="today"{kennung} data-wald{attrs}>'
             f'<div class="today-head"><span class="eyebrow">{S["wald_kopf"]} · {e(k["name"])}</span>'
-            '<span class="today-date" data-heute-datum></span></div>'
+            '<span class="today-date" data-heute-datum data-nosnippet></span></div>'
             '<div class="today-body"><div class="today-status">'
-            f'<p class="big{klasse}" data-heute-gross>{e(gross)}</p>{absatz}{note}'
+            f'{status}{note}'
             f'{qlinks(w["quellen"], Q, benutzt)}</div>'
             f'<div class="bar" role="img" aria-label="{e(aria)}">'
             f'<div class="track" style="grid-template-columns:{spalten}">{zellen}{band}</div>'
@@ -2349,6 +2361,40 @@ def kurz_zeilen(k, ziel=""):
         key = VERGLEICH_POS[i]
         zeilen.append((f"{ziel}#{KARTEN_ANKER[i]}", c["titel"], marke, k["vergleich"][key] if key else c["wert"]))
     return zeilen
+
+
+BESCHR_MAX = 300  # so lang wird eine Beschreibung aus Daten höchstens, Suchmaschinen zeigen rund 155 Zeichen
+
+
+def beschr_aus(name, stand, teile):
+    """Beschreibung im Kopf einer Seite (meta description, og:description) aus den Daten der Seite: zuerst der Ort,
+    das Prüfdatum und der Hinweis auf die amtlichen Quellen, dann Kurzangaben als (Titel, Wert), das Wichtigste
+    zuerst. Keine neue Angabe: Jeder Teil steht so in der Datei. Was über BESCHR_MAX hinausginge, fällt weg, zwei
+    Angaben bleiben immer. Der Ort macht jede Beschreibung einmalig, auch bei gleichen Beträgen."""
+    punkt = " : " if LANG == "fr" else ": "
+    text = S["beschr_kopf"].format(name=name, d=de_datum(stand))
+    for n, (titel, wert) in enumerate(teile):
+        satz = f"{titel}{punkt}{wert}".rstrip(".") + "."
+        if n >= 2 and len(text) + 1 + len(satz) > BESCHR_MAX:
+            break
+        text += " " + satz
+    return text
+
+
+def beschr_kanton(k):
+    """Kantonsseite: die Kurzangaben aus 'vergleich' in der Reihenfolge, in der gesucht wird (Search Console,
+    17. Dezember 2026): Leine im Wald, Hundesteuer, Kurs, Rassen, Haftpflicht."""
+    teile = [(S["themen"]["leinenpflicht-wald"]["name"], k["vergleich"]["wald"])]
+    teile += [(k["karten"][VERGLEICH_POS.index(key)]["titel"], k["vergleich"][key])
+              for key in ("steuer", "kurs", "rassen", "haft")]
+    return beschr_aus(k["name"], k["geprueft"], teile)
+
+
+def beschr_gemeinde(g, k, stand):
+    """Gemeindeseite: die lokalen Karten mit ihrem 'wert', dazu die Leine im Wald des Kantons."""
+    teile = [(c["titel"], c["wert"]) for c in g["karten"]]
+    teile.append((S["themen"]["leinenpflicht-wald"]["name"], k["vergleich"]["wald"]))
+    return beschr_aus(g["name"], stand, teile)
 
 
 def pflichten(k, Q, benutzt):
@@ -3043,6 +3089,7 @@ def seite(pfad, titel, beschr, inhalt, krumen, stand, benutzt, Q, index=True, al
         for key in benutzt:
             ZITIERT.setdefault(LANG, {}).setdefault(key, []).append((pfad, name))
     robots = "" if index else '<meta name="robots" content="noindex">\n'
+    SUMMEN[pfad] = inhalt_summe(titel, beschr, inhalt, benutzt, Q)
     mail = f'<a href="mailto:{KONTAKT}?subject={quote(S["betreff"] + pfad)}">{KONTAKT}</a>'
     return f"""<!doctype html>
 <html lang="{HTMLLANG[LANG]}">
@@ -3200,7 +3247,7 @@ def seite_kanton(k, Q):
 {themenleiste()}
 {vergleich_verweis(k, bei_umzug=False)}
 </section>"""
-    return seite(pfad, S["kt_titel"].format(**f), S["kt_beschr"].format(**f),
+    return seite(pfad, S["kt_titel"].format(**f), beschr_kanton(k),
                  inhalt, [(S["start"], start), (k["name"], pfad)], k["geprueft"], benutzt, Q,
                  alt={l: k_pfad(l, k["id"]) for l in k_sprachen(k["id"])}, skripte=MERKEN)
 
@@ -3231,7 +3278,7 @@ def seite_gemeinde(g, k, Q):
 <p><a class="text-link" href="{start}">{S["link_suche"]}</a></p>
 </section>"""
     pfad = g_pfad(LANG, g)
-    return seite(pfad, S["gm_titel"].format(**f), S["gm_beschr"].format(**f),
+    return seite(pfad, S["gm_titel"].format(**f), beschr_gemeinde(g, k, stand),
                  inhalt, [(S["start"], start), (k["name"], k_pfad(LANG, k["id"])), (g["name"], pfad)],
                  stand, benutzt, Q, alt=g_sprachen(g["bfs"]), skripte=MERKEN)
 
@@ -3661,7 +3708,7 @@ def seite_thema(t, Q):
 {themenleiste(t["id"])}
 <p><a class="text-link" href="{start}">{S["bund"]["suche"]}</a></p>
 </section>"""
-    return seite(pfad, T["titel"].format(name=tt["name"]), tt["beschr"], inhalt,
+    return seite(pfad, tt.get("titel") or T["titel"].format(name=tt["name"]), tt["beschr"], inhalt,
                  [(S["start"], start), (tt["name"], pfad)], min(k["geprueft"] for k in kantone), benutzt, Q,
                  alt=thema_alt(t), skripte=AUFKLAPPEN + (RS_SKRIPT if rs else ""))
 
@@ -4072,6 +4119,45 @@ def seite_404(Q):
 
 # ---------------------------------------------------------------------- Bauen
 
+def inhalt_summe(titel, beschr, inhalt, benutzt, Q):
+    """Prüfsumme über das, was an einer Seite zählt: Titel, Beschreibung, Text und Linkziele des Inhalts und die
+    Quellen im Fuss. Kopf, Fuss, Navigation und Auszeichnung zählen nicht: Eine neue Klasse oder ein neuer Link im
+    Fuss aller Seiten ist keine Änderung der Seite. Daraus entsteht <lastmod> in der Sitemap."""
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", inhalt))).strip()
+    ziele = " ".join(re.findall(r'href="([^"]*)"', inhalt))
+    quellen = " ".join(Q[key]["url"] + " " + Q[key]["lang"] for key in benutzt)
+    roh = "\n".join((titel, beschr, text, ziele, quellen))
+    return hashlib.sha256(roh.encode("utf-8")).hexdigest()[:12]
+
+
+def lastmod_lesen():
+    """{Adresse: [(Prüfsumme, Tag), ...]} aus data/lastmod.json. Gelesen wird Zeile für Zeile: Stehen nach einem
+    Konflikt beim Zusammenführen beide Fassungen untereinander, bleibt die Datei brauchbar, und der nächste Bau
+    schreibt sie wieder sauber."""
+    alt = {}
+    if LASTMOD.exists():
+        for zeile in LASTMOD.read_text("utf-8").splitlines():
+            m = re.match(r'\s*"([^"]+)":\s*\["([0-9a-f]+)",\s*"(\d{4}-\d{2}-\d{2})"\]', zeile)
+            if m:
+                alt.setdefault(m.group(1), []).append((m.group(2), m.group(3)))
+    return alt
+
+
+def lastmod_stand(pfade):
+    """Tag der letzten Änderung je Adresse, für <lastmod> der Sitemap. Google und Bing nutzen den Wert nur, wenn er
+    stimmt: Darum zählt nicht das Prüfdatum, sondern ob sich Titel, Beschreibung, Text, Links oder Quellen der Seite
+    seit dem letzten Bau geändert haben (inhalt_summe()). Unverändert: Der Tag bleibt. Geändert oder neu: heute.
+    Der Stand liegt in data/lastmod.json und gehört in jeden Commit. GK_HEUTE setzt den Tag für Proben."""
+    alt, tag = lastmod_lesen(), os.environ.get("GK_HEUTE") or heute().isoformat()
+    neu = {}
+    for pfad in pfade:
+        gleich = [d for s, d in alt.get(pfad, []) if s == SUMMEN[pfad]]
+        neu[pfad] = (SUMMEN[pfad], min(gleich) if gleich else tag)
+    zeilen = ",\n".join(f'{json.dumps(pfad)}: ["{s}", "{d}"]' for pfad, (s, d) in sorted(neu.items()))
+    LASTMOD.write_text("{\n" + zeilen + "\n}\n", "utf-8")
+    return {pfad: d for pfad, (s, d) in neu.items()}
+
+
 def schreibe(rel, text):
     ziel = ROOT / rel.lstrip("/")
     ziel.parent.mkdir(parents=True, exist_ok=True)
@@ -4083,6 +4169,7 @@ def baue(Q, orte):
         if ordner.is_dir() and (ordner / MARKE).exists():
             shutil.rmtree(ordner)
     ZITIERT.clear()
+    SUMMEN.clear()
     urls = []
     for lang in SPRACHEN:
         kantone, gemeinden, bund = W[lang]["k"], W[lang]["g"], W[lang].get("b")
@@ -4143,9 +4230,8 @@ def baue(Q, orte):
     index, koord = ortsindex(orte)
     schreibe("assets/orte.json", index)
     schreibe("assets/orte-koord.json", koord)
-    eintraege = "".join(
-        f"  <url><loc>{SITE}{pfad}</loc>" + (f"<lastmod>{stand}</lastmod>" if stand else "") + "</url>\n"
-        for pfad, stand in urls)
+    geaendert = lastmod_stand([pfad for pfad, _ in urls])
+    eintraege = "".join(f"  <url><loc>{SITE}{pfad}</loc><lastmod>{geaendert[pfad]}</lastmod></url>\n" for pfad, _ in urls)
     schreibe("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + eintraege + "</urlset>\n")
     schreibe("robots.txt", "User-agent: *\nAllow: /\nDisallow: /data/\nDisallow: /build.py\n"

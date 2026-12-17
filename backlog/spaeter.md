@@ -12,17 +12,20 @@ Aus dem Vergleich mit anderen Seiten. Erst angehen, wenn alle Kantone erfasst si
 - Erledigt am 16.12.2026: Themenseite «Reisen und Einreise mit Hund» (`/thema/reisen/`, vier Sprachen, aus den Seiten von BLV und Zoll).
 
 - [ ] Wissensgraph: `tools/graph_wissen.txt` ergänzen, wenn neue Bausteine oder Regeln dazukommen. Kanten vom Typ «references», die Graphify aus Wörtern im Handbuch errät (zum Beispiel `quellen` als Funktion in `tools/links.py`), sind zum Teil falsch. Prüfen, ob sie sich ausschliessen lassen.
+- [ ] Quellenverzeichnis ohne Sprung beim Laden: `/quellen/` verschiebt sich beim Laden stark (Labormessung vom 17.12.2026: 0,38, gut wäre bis 0,1), weil `assets/quellen.js` die ganze Liste erst nach dem Laden zur Übersicht zusammenklappt. Lösung: die Übersicht schon im HTML, die ganze Liste ohne Skript über `<noscript>`. Kleiner Umbau in einer Sitzung, keine Eile: Die Seite ist kein Einstieg aus der Suche, alle anderen Seitenarten verschieben sich nicht.
 
 ## Braucht Zugriff, den der Lauf nicht hat
 
 - Ortsverzeichnis `data/orte.json` nachführen: Seit dem 16. Dezember 2026 ist es die Ausgabe vom 1. Dezember 2026. Eine neue Ausgabe holt die Action `orte.yml` auf den Zweig `ortsdaten` (auslösen nur in einer Sitzung). Dann `git show FETCH_HEAD:ortsdaten/AMTOVZ_CSV_WGS84.csv > <Datei ausserhalb des Repositorys>`, `python3 tools/orte.py <Datei> "Ausgabe vom …"` und jede `bfs` der Gemeindedateien mit dem neuen Verzeichnis vergleichen (siehe «Ortssuche» in `handbuch/generator.md`). Etwa einmal im Jahr, nach Gemeindefusionen am 1. Januar.
-- Suchdaten aus der Google Search Console auswerten: macht Claude in einer Sitzung über den Browser von Joss. Erste Auslesung am 26.11.2026, nächste am 15.12.2026.
+- Suchdaten aus der Google Search Console auswerten: macht Claude in einer Sitzung über den Browser von Joss (Chrome, dort ist Joss bei Google angemeldet; der eingebaute Browser der App ist es nicht). Erste Auslesung am 26.11.2026, zweite am 17.12.2026 (`CLAUDE.md`, «Strategie»). Nächste Mitte Januar 2027: nachsehen, ob die Titel und Beschreibungen vom 17.12.2026 mehr Klicks bringen, ob Google die Seiten abgeholt hat, die im Dezember noch warteten, und ob die Karte der Stadt Zürich gefunden wird.
+- Links von anderen Websites: laut Search Console vom 17.12.2026 der grösste Hebel, fast keine Website verlinkt die Seite. Drei Wege, alle bei Joss, Claude liefert die Texte: 1. die zweite Runde der Anschreiben (`BACKLOG.md`, Abschnitt 10). 2. Die vier Ämter, die ihre Kantonsseite durchgesehen haben, um einen Link bitten. 3. Die Karte der Hundezonen als «Showcase» bei opendata.swiss einreichen (Formular «Showcase einreichen», die Karte nutzt den Datensatz «Hundezonen» der Stadt Zürich; die Redaktion prüft und wählt aus).
 - Bing Webmaster Tools: Die Seite dort eintragen (Import aus der Search Console), damit auch die Suchdaten von Bing sichtbar werden. Braucht ein Microsoft-Konto von Joss. Nicht dringend: IndexNow meldet die Seiten schon an Bing.
 - Postfach kontakt@gassi-kompass.ch lesen und beantworten: macht Joss, oder Claude in einer Sitzung über den Browser von Joss. Der Lauf hat keinen Zugriff darauf.
 
 ## Später, nur nach Freigabe von Joss
 
-- «SEO» (Stichwort für Joss, vorgemerkt am 28.11.2026): Durchsicht der Seiten für Suchmaschinen mit fünf Skills aus `coreyhaines31/marketingskills` (MIT): seo-audit, programmatic-seo, schema, site-architecture, ai-seo. Claude liest die fünf Dateien im Original, ein Unteragent geht die Seiten damit durch, die Befunde gehen an Joss. Eingebaut werden höchstens diese fünf.
+- «SEO»: erledigt am 17.12.2026 (`CHANGELOG.md`, «Suchmaschinen» in `handbuch/generator.md`). Keiner der fünf Skills ist eingebaut.
+- «Themen je Kanton» (Stichwort für Joss, Idee aus der Durchsicht vom 17.12.2026): eigene Seiten für ein Thema in einem Kanton, zum Beispiel «Leinenpflicht im Kanton Zürich» mit den Regeln aller erfassten Gemeinden oder «Hundesteuer im Kanton Zürich» mit den Beträgen der Gemeinden. Genau so wird gesucht. Keine neuen Angaben, alles aus den Dateien. Erst sinnvoll, wenn Google die bestehenden Seiten abgeholt hat: Jede neue Seitenart kommt mal vier Sprachen dazu, und im Dezember 2026 warteten schon wichtige Seiten.
 - Englisch: am 11.12.2026 von Joss freigegeben, siehe `BACKLOG.md`, Abschnitt 11. Weitere Sprachen: nicht freigegeben.
 - Anzeigen und Affiliate-Links
 - Impressum und Datenschutzerklärung

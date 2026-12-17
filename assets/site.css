@@ -149,6 +149,7 @@ h2{margin:0;font-size:clamp(1.5rem,1.2rem + 1.1vw,1.9rem);line-height:1.1;font-w
 .today-body{display:grid;gap:22px}
 @media (min-width:780px){.today-body{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start;gap:36px}}
 .today-status{display:grid;gap:10px;min-width:0}
+.ohne-auszug{display:contents}
 .big{margin:0;font-size:clamp(1.75rem,1.15rem + 2.5vw,2.55rem);line-height:1.02;font-weight:800;font-stretch:76%;text-wrap:balance}
 .big.must{color:var(--must)}
 .big.free{color:var(--free)}
