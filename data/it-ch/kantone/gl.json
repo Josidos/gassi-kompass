@@ -1,8 +1,6 @@
 {
   "id": "gl",
   "kurz": "GL",
-  "uebersetzt_aus": "de",
-  "original": "79423bc38833",
   "wald": {
     "saison": false,
     "ganzjaehrig": true,
@@ -176,5 +174,23 @@
       "gl_wrzv",
       "gl_jagdbann"
     ]
-  }
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Glarona i cani guida per ciechi, i cani da terapia, i cani di servizio della polizia, della guardiacaccia e dell'esercito, i cani da catastrofe, da valanga e da ricerca, i cani da traccia che hanno superato l'esame, determinati cani da utilità che hanno superato l'esame e i cani da protezione del bestiame sono esentati dall'imposta sui cani e dal supplemento, se soddisfano le condizioni della Veterinärverordnung. Il veterinario cantonale o la veterinaria cantonale decide sulle richieste. Sono esclusi dall'obbligo di guinzaglio nel bosco i cani da caccia durante il periodo di caccia, i cani da conduzione durante i servizi di conduzione del bestiame e i cani da utilità riconosciuti, per quanto sia indispensabile per la loro formazione o il loro impiego.",
+    "punkte": [
+      "Imposta sui cani, cani guida per ciechi, da terapia e di servizio: sono esentati i cani guida per ciechi in formazione e addestrati, con un attestato di un centro di formazione riconosciuto, i cani da terapia regolarmente impiegati e con una formazione aggiornata dell'associazione Therapiehunde Schweiz, i cani di servizio della polizia in formazione e addestrati, con un attestato del comando di polizia, i cani di servizio della guardiacaccia in formazione e addestrati, con un attestato della divisione Jagd und Fischerei (caccia e pesca), e i cani di servizio dell'esercito con un Verbal per cani militari e una marca per cani militari.",
+      "Imposta sui cani, cani da ricerca e da soccorso: sono esentati i cani da catastrofe e da ricerca di superficie attivi con una tessera valida dello Schweizerischer Verein für Katastrophenhunde che attesta l'idoneità all'impiego, e i cani da valanga e da ricerca sul terreno con un attestato valido dell'Alpine Rettung Schweiz o una delle prove d'esame che l'ordinanza indica.",
+      "Imposta sui cani, altri cani: sono esentati i cani da traccia che hanno superato l'esame e figurano nell'elenco annuale dell'amministrazione della caccia e sono a disposizione del servizio di picchetto venatorio per la ricerca del selvatico ferito, i cani da protezione del bestiame in formazione e addestrati e i cani da utilità della classe di prestazione III che hanno superato l'esame secondo le norme SKG, purché superino l'esame ogni anno e siano a disposizione del Cantone in caso di bisogno.",
+      "Zone di tranquillità per la selvaggina: durante il periodo di quiete l'obbligo di guinzaglio non vale per i cani da valanga e da salvataggio, i cani da protezione del bestiame, i cani da conduzione, i cani di polizia e i cani da traccia durante il loro impiego di lavoro.",
+      "Cani da caccia: l'autorizzazione a condurre un cane da caccia durante la caccia la ottieni con il pagamento dell'imposta sui cani. I cacciatori di fuori Cantone pagano, per ogni cane portato con sé che non è tassato nel Cantone di Glarona, un importo pari all'imposta cantonale sui cani.",
+      "Cani con potenziale di pericolo accresciuto: chi detiene un cane con potenziale di pericolo accresciuto ha bisogno, per l'autorizzazione, tra l'altro di un esame riconosciuto di obbedienza e di docilità alla conduzione. Sono ugualmente riconosciuti i cani da caccia con prova attitudinale superata, i cani di servizio e d'intervento di polizia, esercito, REDOG, SAC e dogana, nonché i cani guida per ciechi, i cani da terapia e d'assistenza e i cani da protezione del bestiame idonei all'impiego."
+    ],
+    "quellen": [
+      "gl_vetv",
+      "gl_jagdv",
+      "gl_wrzv"
+    ]
+  },
+  "uebersetzt_aus": "de",
+  "original": "270987b15c80"
 }

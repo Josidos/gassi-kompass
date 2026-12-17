@@ -1,7 +1,5 @@
 {
   "id": "bl",
-  "uebersetzt_aus": "de",
-  "original": "7102b084609b",
   "kurz": "BL",
   "wald": {
     "saison": true,
@@ -191,5 +189,22 @@
       "bl_wjg",
       "bl_wjv"
     ]
-  }
+  },
+  "aufgabe": {
+    "text": "In the canton of Basel-Landschaft, municipalities must not charge a fee for service dogs of the army, the police and the Border Guard Corps, for guide dogs for the blind, for trained rescue and disaster dogs and for blood-tracking dogs that have passed the test, when they are used to track wounded game. The permit requirement for potentially dangerous dogs does not apply to service dogs of the police, the military and the border guard.",
+    "punkte": [
+      "Dog fee: The Hundegesetz requires all municipalities to grant these exemptions. Municipalities can provide further grounds for an exemption or a reduction.",
+      "Tracking wounded game: Every hunting party must have a hunting dog that has passed the test for tracking wounded game available. For every game animal that has been shot at or injured and has not died within sight, a proper search must be carried out with a blood-tracking or retrieving dog that has passed the test. The specialist unit can require proof of practical suitability for these dogs.",
+      "Approved hunting dogs may be let off the leash: for tracking wounded game, in hunting with hounds that give tongue (laute Jagd), in earth hunting, which is allowed only with the permission of the specialist unit, or outside the main breeding and nesting season (1 April to 31 July).",
+      "In a wildlife quiet zone, one drive hunt per year is allowed in which the hunting dogs may be led without a leash. Otherwise, the leash requirement applies there to all dogs all year round. The specialist unit can permit exceptions.",
+      "Dogs that persistently follow or chase game are banned from hunting. The dogs used must hunt at a short range and give tongue on the track. Dogs for stand hunts (Drückjagd) and short drive hunts outside hunting with hounds that give tongue need a permit from the specialist unit. Dogs that do not meet the conditions are banned from hunting by the hunting supervisors."
+    ],
+    "quellen": [
+      "bl_hug",
+      "bl_wjg",
+      "bl_wjv"
+    ]
+  },
+  "uebersetzt_aus": "de",
+  "original": "963e12db1303"
 }

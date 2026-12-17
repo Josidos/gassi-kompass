@@ -1,8 +1,6 @@
 {
   "id": "nw",
   "kurz": "NW",
-  "uebersetzt_aus": "de",
-  "original": "90deef9d8b90",
   "wald": {
     "saison": false,
     "text": "Le Hundegesetz (loi sur les chiens), la Jagdverordnung (ordonnance sur la chasse) et le Waldgesetz (loi sur les forêts) du canton ne prévoient pas de laisse obligatoire en forêt à des dates fixes. Vous ne pouvez toutefois laisser votre chien courir librement sans surveillance nulle part. Dans les 14 zones de tranquillité pour la faune du canton, la laisse est obligatoire en hiver et au printemps, selon la zone jusqu'au 30 avril, au 15 mai ou au 15 juin. Pendant cette période, vous ne pouvez entrer dans ces zones que par les chemins marqués en rouge sur les plans de l'ordonnance. Des panneaux d'information se trouvent sur place. L'amende d'ordre pour non-respect de la laisse obligatoire y est de CHF 150. Les chiens qui rôdent sans surveillance dans les zones de refuge du gibier et suivent des traces de gibier, ou qui poursuivent, traquent ou tuent du gibier, sont considérés comme braconnant et peuvent être abattus par les gardes-faune. Dans la mesure du possible, vous recevez un avertissement la première fois.",
@@ -173,5 +171,22 @@
       "nw_jsv",
       "nw_wrg"
     ]
-  }
+  },
+  "aufgabe": {
+    "text": "Dans le canton de Nidwald, il est interdit d'inciter des chiens contre des personnes ou des animaux, de les provoquer intentionnellement ou de les laisser courir librement sans surveillance. Restent réservés la formation et l'engagement de chiens dans le service de police et de gardiennage. Quiconque emmène à la chasse principale (Hochjagd) un chien de rouge pour la recherche au sang a besoin d'une autorisation de l'office.",
+    "punkte": [
+      "Service de police et de gardiennage : la formation des chiens doit se faire de manière à ce qu'ils ne représentent aucun danger pour la collectivité.",
+      "Chiens de rouge : sont considérés comme chiens de rouge les chiens qui sont conduits sur le sang et qui ont été examinés selon le règlement pour les épreuves de sang sur une piste d'une nuit. Pour le gibier à sabots touché par un tir, il faut effectuer la recherche au sang au plus tard dans les deux heures après le tir avec un chien examiné sur le sang. Le conducteur ou la conductrice du chien de rouge dirige la recherche et envoie à l'office un protocole sur formulaire officiel.",
+      "Chasse principale : les chiens ne doivent pas être emmenés. Les conducteurs et conductrices de chiens de rouge peuvent emmener le chien de rouge en laisse pour la recherche au sang, avec autorisation. L'autorisation est personnelle et vaut chaque fois pour un an.",
+      "Conditions de l'autorisation : droit d'obtenir le permis de chasse dans le canton ou emploi auprès du service spécialisé cantonal Jagd und Fischerei (chasse et pêche), un chien de rouge examiné sur une piste d'au moins 500 m, la disponibilité pour des recherches au sang de tiers, une assurance responsabilité civile valable pour la chasse et la formation continue du canton pour les équipes de recherche au sang suivie avec succès, dans l'année civile en cours et avant le début de la chasse principale.",
+      "Chiens de chasse : seules les personnes autorisées à chasser peuvent faire chasser des chiens. Pour la chasse à voix, seuls les chiens courants, les bassets, les chiens leveurs et les chiens de terrier sont permis, au maximum trois chiens de chasse lâchés par battue et par groupe. Dans une bande de 200 m le long des limites des districts francs et des zones de protection de la faune, aucun chien de chasse ne doit être lâché. L'office peut interdire à tout moment les chiens de chasse inappropriés.",
+      "Chasse au gibier d'eau : les personnes autorisées à chasser doivent emmener un chien rapporteur ou un autre moyen auxiliaire approprié pour récupérer le gibier abattu."
+    ],
+    "quellen": [
+      "nw_hug",
+      "nw_jsv"
+    ]
+  },
+  "uebersetzt_aus": "de",
+  "original": "d06d3386008b"
 }

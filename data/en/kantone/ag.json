@@ -1,7 +1,7 @@
 {
   "id": "ag",
   "uebersetzt_aus": "de",
-  "original": "7b89e4b76070",
+  "original": "2b986bb46251",
   "kurz": "AG",
   "wald": {
     "saison": true,
@@ -195,6 +195,23 @@
     ],
     "quellen": [
       "ag_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "In the canton of Aargau, only suitable hunting dogs may be used for hunting, and a tested tracking dog for tracking wounded game. Owners of certain dogs on duty are exempt from the dog tax, for example certified rescue dogs, guide dogs for the blind, assistance dogs and blood-tracking dogs as well as service dogs of the army, the BAZG (Federal Office for Customs and Border Security) and the police. The leash requirement in the forest does not apply to hunting and police dogs on duty and in training.",
+    "punkte": [
+      "Dog tax: Exempt are owners of dogs on duty, namely disaster and area search dogs of an association certified by the Internationale Rettungshunde Organisation (IRO, International Rescue Dog Organisation), avalanche dogs of the Alpine Rettung Schweiz (Swiss Alpine Rescue), guide dogs for the blind, assistance dogs and blood-tracking dogs, service dogs of the army, the BAZG and the police, official livestock guardian dogs that the Bundesamt für Umwelt (Federal Office for the Environment) supports, other working dogs for livestock on farms with direct payments as well as dogs for public tasks or in training for them. You submit the proof to the municipality.",
+      "Leash requirement in the forest and up to 50 metres from the forest edge from 1 April to 31 July: It does not apply to hunting and police dogs on duty and in training.",
+      "Disaster dogs and search and rescue dogs (Sanitätshunde): Events to prepare for exams and exams may take place in the forest and at the forest edge from 1 August to 31 March. They must be agreed beforehand with the specialist unit and the local hunting party.",
+      "Setting dogs on people or animals or deliberately provoking them is banned. Police dogs and dogs in protection work training or in protection work are excepted.",
+      "Rottweilers that the BAZG or the police use as service dogs are excluded from the list of dogs with a higher potential for danger.",
+      "Hunting dogs when hunting: For water hunting and searching for lost game, tested retrieving dogs are required, for earth hunting an earth dog tested in an artificial earth. For every wild animal that has been shot at or injured in an accident and has not died within sight, professional tracking must take place with a tested tracking dog.",
+      "Artificial earths: Every event at which earth dogs are trained or tested in an earth must be reported to the cantonal hunting administration at least 4 weeks beforehand. The artificial earths are approved by the department responsible for hunting."
+    ],
+    "quellen": [
+      "ag_jagdv",
+      "ag_huv",
+      "ag_tschv"
     ]
   }
 }

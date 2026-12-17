@@ -1,7 +1,5 @@
 {
   "id": "gl",
-  "uebersetzt_aus": "de",
-  "original": "79423bc38833",
   "kurz": "GL",
   "wald": {
     "saison": false,
@@ -176,5 +174,23 @@
       "gl_wrzv",
       "gl_jagdbann"
     ]
-  }
+  },
+  "aufgabe": {
+    "text": "In the canton of Glarus, guide dogs for the blind, therapy dogs, service dogs of the police, the game wardens and the army, disaster, avalanche and search dogs, blood-tracking dogs that have passed the test, certain working dogs that have passed the test and livestock guardian dogs are exempt from the dog tax and the surcharge if they meet the conditions of the Veterinärverordnung. The cantonal veterinarian decides on the applications. Exempt from the leash requirement in the forest are hunting dogs during the hunting season, driving dogs during livestock driving and recognised working dogs, insofar as it is indispensable for their training or use.",
+    "punkte": [
+      "Dog tax, guide, therapy and service dogs: Exempt are guide dogs for the blind in training and trained ones, with a certificate from a recognised training centre, therapy dogs that are regularly in use and have current training from the Verein Therapiehunde Schweiz, police service dogs in training and trained ones, with a certificate from the police command, game warden service dogs in training and trained ones, with a certificate from the Abteilung Jagd und Fischerei (hunting and fisheries division), and army service dogs with a Verbal for military dogs and a military dog tag.",
+      "Dog tax, search and rescue dogs: Exempt are active disaster and area search dogs with a valid certificate of operational fitness from the Schweizerischer Verein für Katastrophenhunde, and avalanche and terrain search dogs with a valid certificate from the Alpine Rettung Schweiz or one of the proofs of testing named in the ordinance.",
+      "Dog tax, other dogs: Exempt are blood-tracking dogs that have passed the test and are on the annual list of the hunting administration and are available to the hunting on-call service for tracking wounded game, livestock guardian dogs in training and trained ones, and working dogs of performance class III that have passed the test under SKG standards, provided that they pass the test every year and are available to the canton when needed.",
+      "Wildlife quiet zones: During the quiet period, the leash requirement does not apply to avalanche and rescue dogs, livestock guardian dogs, driving dogs, police dogs and blood-tracking dogs while at work.",
+      "Hunting dogs: You get the permission to lead a hunting dog during the hunt by paying the dog tax. Hunters from outside the canton pay, for every dog they bring that is not taxed in the canton of Glarus, an amount equal to the cantonal dog tax.",
+      "Dogs with increased hazard potential: Anyone who keeps a dog with increased hazard potential needs, for the permit, among other things, a recognised test of obedience and handling. Also recognised are hunting dogs that have passed the aptitude test, service and deployment dogs of the police, the military, REDOG, the SAC and customs, as well as operational guide dogs for the blind, therapy and assistance dogs and livestock guardian dogs."
+    ],
+    "quellen": [
+      "gl_vetv",
+      "gl_jagdv",
+      "gl_wrzv"
+    ]
+  },
+  "uebersetzt_aus": "de",
+  "original": "270987b15c80"
 }

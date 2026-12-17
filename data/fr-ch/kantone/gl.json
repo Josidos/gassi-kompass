@@ -1,8 +1,6 @@
 {
   "id": "gl",
   "kurz": "GL",
-  "uebersetzt_aus": "de",
-  "original": "79423bc38833",
   "wald": {
     "saison": false,
     "ganzjaehrig": true,
@@ -176,5 +174,23 @@
       "gl_wrzv",
       "gl_jagdbann"
     ]
-  }
+  },
+  "aufgabe": {
+    "text": "Dans le canton de Glaris, les chiens d'aveugle, les chiens de thérapie, les chiens de service de la police, de la garde-faune et de l'armée, les chiens de catastrophe, d'avalanche et de recherche, les chiens de rouge ayant réussi l'examen, certains chiens d'utilité ayant réussi l'examen et les chiens de protection des troupeaux sont exonérés de l'impôt sur les chiens et du supplément, s'ils remplissent les conditions de la Veterinärverordnung. Le vétérinaire cantonal ou la vétérinaire cantonale décide des demandes. Sont exceptés de l'obligation de laisse en forêt les chiens de chasse pendant la période de chasse, les chiens de conduite lors du déplacement du bétail et les chiens d'utilité reconnus, dans la mesure où cela est indispensable à leur formation ou à leur engagement.",
+    "punkte": [
+      "Impôt sur les chiens, chiens d'aveugle, de thérapie et de service : sont exonérés les chiens d'aveugle en formation et formés, avec une attestation d'un centre de formation reconnu, les chiens de thérapie régulièrement engagés et ayant une formation actuelle de l'association Therapiehunde Schweiz, les chiens de service de la police en formation et formés, avec une attestation du commandement de la police, les chiens de service de la garde-faune en formation et formés, avec une attestation de la division Jagd und Fischerei (chasse et pêche), et les chiens de service de l'armée avec un Verbal pour chiens militaires et une marque de chien militaire.",
+      "Impôt sur les chiens, chiens de recherche et de sauvetage : sont exonérés les chiens de catastrophe et de recherche de surface actifs avec une carte valable de la Schweizerischer Verein für Katastrophenhunde attestant leur aptitude à l'engagement, et les chiens d'avalanche et de recherche en terrain avec une attestation valable de l'Alpine Rettung Schweiz ou l'une des preuves d'examen que mentionne l'ordonnance.",
+      "Impôt sur les chiens, autres chiens : sont exonérés les chiens de rouge ayant réussi l'examen qui figurent sur la liste annuelle de l'administration de la chasse et sont à la disposition du service de piquet de chasse pour la recherche au sang, les chiens de protection des troupeaux en formation et formés et les chiens d'utilité de la classe de performance III ayant réussi l'examen selon les normes de la SKG, pour autant qu'ils réussissent l'examen chaque année et qu'ils soient à la disposition du canton en cas de besoin.",
+      "Zones de tranquillité pour la faune : pendant la période de repos, l'obligation de laisse ne s'applique pas aux chiens d'avalanche et de sauvetage, aux chiens de protection des troupeaux, aux chiens de conduite, aux chiens de police et aux chiens de rouge pendant leur engagement de travail.",
+      "Chiens de chasse : vous obtenez l'autorisation de conduire un chien de chasse pendant la chasse en payant l'impôt sur les chiens. Les chasseurs de l'extérieur du canton paient, pour chaque chien emmené qui n'est pas imposé dans le canton de Glaris, un montant égal à l'impôt cantonal sur les chiens.",
+      "Chiens à potentiel de danger accru : quiconque détient un chien à potentiel de danger accru a besoin, pour l'autorisation, notamment d'un examen reconnu d'obéissance et de maniabilité. Sont aussi reconnus les chiens de chasse ayant réussi l'examen d'aptitudes naturelles, les chiens de service et d'intervention de la police, de l'armée, de REDOG, du SAC et de la douane, ainsi que les chiens d'aveugle, les chiens de thérapie et d'assistance et les chiens de protection des troupeaux aptes à l'engagement."
+    ],
+    "quellen": [
+      "gl_vetv",
+      "gl_jagdv",
+      "gl_wrzv"
+    ]
+  },
+  "uebersetzt_aus": "de",
+  "original": "270987b15c80"
 }

@@ -1,7 +1,5 @@
 {
   "id": "nw",
-  "uebersetzt_aus": "de",
-  "original": "90deef9d8b90",
   "kurz": "NW",
   "wald": {
     "saison": false,
@@ -173,5 +171,22 @@
       "nw_jsv",
       "nw_wrg"
     ]
-  }
+  },
+  "aufgabe": {
+    "text": "In the canton of Nidwalden, it is forbidden to set dogs on people or animals, to provoke them on purpose or to let them run free unsupervised. The training and use of dogs in police and guard duty are not affected by this ban and remain permitted. Anyone who takes a blood-tracking dog along on the main hunt (Hochjagd) to track wounded game needs a permit from the office.",
+    "punkte": [
+      "Police and guard duty: Dogs must be trained so that they pose no danger to the public.",
+      "Blood-tracking dogs: Blood-tracking dogs are dogs that are led on a blood trail and have been tested on an overnight track under the rules for blood-tracking tests. For hoofed game that has been shot at, a search with a dog tested for blood tracking must be made within two hours of the shot at the latest. The blood-tracking dog handler leads the search and sends the office a report on the official form.",
+      "Main hunt: Dogs must not be taken along. Blood-tracking dog handlers may take the blood-tracking dog along on a leash to track wounded game, with a permit. The permit is personal and valid for one year at a time.",
+      "Conditions for the permit: the right to obtain the hunting licence in the canton or employment at the cantonal Fachstelle Jagd und Fischerei (hunting and fisheries unit), a blood-tracking dog tested on a track of at least 500 metres, readiness to track for third parties, liability insurance valid for hunting, and the canton's further training course for tracking teams, successfully attended in the current calendar year and before the start of the main hunt.",
+      "Hunting dogs: Only those with hunting rights may have dogs hunt. For hunting with hounds that give tongue, only hounds, short-legged hounds, flushing dogs and earth dogs are allowed, with a maximum of three hunting dogs released per drive and group. In a strip of 200 metres along the borders of federal no-hunting areas and wildlife protection areas, no hunting dogs may be released. The office can ban unsuitable hunting dogs at any time.",
+      "Waterfowl hunting: Those with hunting rights must take along a retrieving dog or another suitable aid to recover the game that has been shot."
+    ],
+    "quellen": [
+      "nw_hug",
+      "nw_jsv"
+    ]
+  },
+  "uebersetzt_aus": "de",
+  "original": "d06d3386008b"
 }

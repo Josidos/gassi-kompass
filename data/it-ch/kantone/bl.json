@@ -1,8 +1,6 @@
 {
   "id": "bl",
   "kurz": "BL",
-  "uebersetzt_aus": "de",
-  "original": "7102b084609b",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -191,5 +189,22 @@
       "bl_wjg",
       "bl_wjv"
     ]
-  }
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Basilea Campagna i Comuni non devono riscuotere alcuna tassa per i cani di servizio dell'esercito, della polizia e del Corpo delle guardie di confine, per i cani guida per ciechi, per i cani da soccorso e da catastrofe addestrati e per i cani da traccia che hanno superato l'esame, quando sono impiegati per la ricerca del selvatico ferito. L'obbligo di autorizzazione per i cani potenzialmente pericolosi non vale per i cani di servizio della polizia, per i cani militari e per quelli della protezione dei confini.",
+    "punkte": [
+      "Tassa per i cani: la Hundegesetz prescrive queste esenzioni a tutti i Comuni. I Comuni possono prevedere altri motivi di esenzione o di riduzione.",
+      "Ricerca del selvatico ferito: ogni società di caccia deve avere a disposizione un cane da caccia che ha superato l'esame per la ricerca del selvatico ferito. Per ogni animale selvatico colpito da un colpo o infortunato che non è morto a distanza di vista, va effettuata una ricerca a regola d'arte con un cane da traccia o da riporto che ha superato l'esame. Il servizio specializzato può richiedere per questi cani una prova di idoneità pratica.",
+      "I cani da caccia ammessi possono essere lasciati liberi: per la ricerca del selvatico ferito, nella caccia a voce, nella caccia in tana, che è permessa solo con l'autorizzazione del servizio specializzato, oppure al di fuori del periodo principale di cova e di parto (dal 1° aprile al 31 luglio).",
+      "In una zona di tranquillità per la selvaggina è permessa una battuta di caccia all'anno, durante la quale i cani da caccia possono essere condotti senza guinzaglio. Per il resto, in queste zone vale per tutti i cani l'obbligo di guinzaglio tutto l'anno. Il servizio specializzato può autorizzare eccezioni.",
+      "Alla caccia sono vietati i cani che inseguono o braccano la selvaggina in modo persistente. I cani impiegati devono cacciare da vicino e dare voce sulla traccia. I cani per le cacce a battuta lenta e per le battute brevi al di fuori della caccia a voce hanno bisogno di un'autorizzazione del servizio specializzato. La sorveglianza della caccia vieta alla caccia i cani che non soddisfano le condizioni."
+    ],
+    "quellen": [
+      "bl_hug",
+      "bl_wjg",
+      "bl_wjv"
+    ]
+  },
+  "uebersetzt_aus": "de",
+  "original": "963e12db1303"
 }

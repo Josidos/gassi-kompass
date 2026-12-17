@@ -1,8 +1,6 @@
 {
   "id": "nw",
   "kurz": "NW",
-  "uebersetzt_aus": "de",
-  "original": "90deef9d8b90",
   "wald": {
     "saison": false,
     "text": "Hundegesetz (legge sui cani), Jagdverordnung (ordinanza sulla caccia) e Waldgesetz (legge sulle foreste) del Cantone non prevedono un obbligo di guinzaglio nel bosco in date fisse. Non puoi però lasciar correre libero il tuo cane senza sorveglianza da nessuna parte. Nelle 14 zone di tranquillità per la selvaggina del Cantone vige l'obbligo di guinzaglio in inverno e in primavera, a seconda della zona fino al 30 aprile, al 15 maggio o al 15 giugno. In questo periodo puoi entrare nelle zone solo lungo i sentieri segnati in rosso nei piani dell'ordinanza. Sul posto ci sono pannelli informativi. La multa disciplinare per chi viola l'obbligo di guinzaglio è lì di CHF 150. I cani che si aggirano senza sorveglianza nelle zone di rifugio della selvaggina e ne seguono le tracce, oppure inseguono, braccano o sbranano la selvaggina, sono considerati cani che cacciano di frodo e possono essere abbattuti dai guardiacaccia. Per quanto possibile, la prima volta ricevi un ammonimento.",
@@ -173,5 +171,22 @@
       "nw_jsv",
       "nw_wrg"
     ]
-  }
+  },
+  "aufgabe": {
+    "text": "Nel Cantone di Nidvaldo è vietato aizzare i cani contro persone o animali, irritarli intenzionalmente o lasciarli correre liberi senza sorveglianza. Rimangono riservati l'addestramento e l'impiego di cani nel servizio di polizia e di sorveglianza. Chi porta con sé alla caccia alta (Hochjagd) un cane da traccia per la ricerca del selvatico ferito ha bisogno di un'autorizzazione dell'ufficio.",
+    "punkte": [
+      "Servizio di polizia e di sorveglianza: l'addestramento dei cani deve avvenire in modo che non rappresentino un pericolo per la collettività.",
+      "Cani da traccia: sono considerati cani da traccia i cani che sono condotti sulla traccia di sangue e che sono stati esaminati secondo il regolamento per le prove di traccia su una pista di una notte. Sul selvatico ungulato colpito da un colpo si deve effettuare la ricerca al più tardi entro due ore dallo sparo con un cane esaminato sulla traccia di sangue. Il conduttore o la conduttrice del cane da traccia dirige la ricerca e invia all'ufficio un verbale su modulo ufficiale.",
+      "Caccia alta: i cani non possono essere portati con sé. I conduttori e le conduttrici di cani da traccia possono portare con sé il cane da traccia al guinzaglio per la ricerca del selvatico ferito, con autorizzazione. L'autorizzazione è personale e vale ogni volta per un anno.",
+      "Requisiti dell'autorizzazione: diritto di ottenere la patente di caccia nel Cantone o impiego presso il servizio specializzato cantonale Jagd und Fischerei (caccia e pesca), un cane da traccia esaminato su una pista di almeno 500 m, la disponibilità per ricerche di terzi, un'assicurazione di responsabilità civile valida per la caccia e la formazione continua del Cantone per le coppie di ricerca frequentata con successo, nell'anno civile in corso e prima dell'inizio della caccia alta.",
+      "Cani da caccia: solo chi ha il diritto di cacciare può far cacciare cani. Per la caccia a voce sono ammessi solo cani da seguita, bassotti, cani da cerca e cani da tana, al massimo tre cani da caccia sciolti per battuta e per gruppo. In una fascia di 200 m lungo i confini delle bandite di caccia e delle zone di protezione della selvaggina non si possono sciogliere cani da caccia. L'ufficio può vietare in qualsiasi momento i cani da caccia non idonei.",
+      "Caccia agli acquatici: chi ha il diritto di cacciare deve portare con sé un cane da riporto o un altro mezzo ausiliario adatto per recuperare la selvaggina abbattuta."
+    ],
+    "quellen": [
+      "nw_hug",
+      "nw_jsv"
+    ]
+  },
+  "uebersetzt_aus": "de",
+  "original": "d06d3386008b"
 }

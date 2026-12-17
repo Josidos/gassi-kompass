@@ -1,8 +1,6 @@
 {
   "id": "bl",
   "kurz": "BL",
-  "uebersetzt_aus": "de",
-  "original": "7102b084609b",
   "wald": {
     "saison": true,
     "von": "04-01",
@@ -191,5 +189,22 @@
       "bl_wjg",
       "bl_wjv"
     ]
-  }
+  },
+  "aufgabe": {
+    "text": "Dans le canton de Bâle-Campagne, les communes ne doivent percevoir aucun émolument pour les chiens de service de l'armée, de la police et du Corps des gardes-frontière, pour les chiens d'aveugle, pour les chiens de sauvetage et de catastrophe formés et pour les chiens de recherche au sang ayant réussi l'examen, lorsqu'ils sont engagés pour la recherche au sang. L'obligation d'autorisation pour les chiens potentiellement dangereux ne s'applique pas aux chiens de service de la police, aux chiens militaires et à ceux de la protection des frontières.",
+    "punkte": [
+      "Émolument pour les chiens : le Hundegesetz prescrit ces exonérations à toutes les communes. Les communes peuvent prévoir d'autres motifs d'exonération ou de réduction.",
+      "Recherche au sang : chaque société de chasse doit avoir à disposition un chien de chasse ayant réussi l'examen de recherche au sang. Pour chaque animal sauvage touché par un tir ou accidenté qui n'est pas mort à portée de vue, une recherche au sang dans les règles de l'art doit être effectuée avec un chien de recherche au sang ou un chien rapporteur ayant réussi l'examen. Le service spécialisé peut exiger, pour ces chiens, une preuve d'aptitude à la pratique.",
+      "Les chiens de chasse admis peuvent être lâchés : pour la recherche au sang, à la chasse à voix, à la chasse sous terre, qui n'est permise qu'avec l'autorisation du service spécialisé, ou en dehors de la période principale de nidification et de mise bas (du 1er avril au 31 juillet).",
+      "Dans une zone de tranquillité pour la faune, une chasse en battue par an est permise, au cours de laquelle les chiens de chasse peuvent être conduits sans laisse. Sinon, la laisse est obligatoire dans la zone pour tous les chiens toute l'année. Le service spécialisé peut autoriser des exceptions.",
+      "À la chasse, les chiens qui poursuivent ou traquent le gibier de manière persistante sont interdits. Les chiens engagés doivent chasser de près et donner de la voix sur la trace. Les chiens pour les chasses de poussée et les courtes chasses en battue en dehors de la chasse à voix ont besoin d'une autorisation du service spécialisé. La surveillance de la chasse interdit à la chasse les chiens qui ne remplissent pas les conditions."
+    ],
+    "quellen": [
+      "bl_hug",
+      "bl_wjg",
+      "bl_wjv"
+    ]
+  },
+  "uebersetzt_aus": "de",
+  "original": "963e12db1303"
 }

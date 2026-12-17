@@ -1,7 +1,7 @@
 {
   "id": "sg",
   "uebersetzt_aus": "de",
-  "original": "fb23d126454c",
+  "original": "909f7b0cf3d9",
   "kurz": "SG",
   "wald": {
     "saison": false,
@@ -187,6 +187,22 @@
       "sg_jagdv",
       "sg_jagdg",
       "sg_hug"
+    ]
+  },
+  "aufgabe": {
+    "text": "Anyone who uses a livestock guardian dog in the canton of St Gallen reports this to the Amt für Verbraucherschutz und Veterinärwesen. Hunting dogs that are used for example for tracking wounded game, retrieving or pointing must have passed an exam recognised by the Arbeitsgemeinschaft für das Jagdhundewesen (working group for hunting dogs). No dog tax has to be paid for guide dogs for the blind and dogs for people with disabilities.",
+    "punkte": [
+      "Livestock guardian dogs: On the hiking trails that lead through the grazing area, the owner informs people in a suitable way about the presence of the livestock guardian dogs and the correct behaviour towards these dogs.",
+      "For auxiliary, companion, service, livestock guardian dogs and the like, the duties of care, the leash requirement, the access bans and the duty to remove dog mess apply, taking their special purpose of use into account.",
+      "Dog tax: No tax has to be paid for guide dogs for the blind and dogs for people with disabilities.",
+      "Blood-tracking dogs: The passed 500-metre test is valid for three years and can be repeated. The passed 1000-metre test is valid without time limit.",
+      "Anyone who uses a blood-tracking dog for tracking wounded game has successfully led a dog at at least one recognised blood-tracking dog test.",
+      "Drive hunts: Only scent hounds that give tongue on the trail, hounds, flushing dogs, dachshunds, terriers and crossbreeds of a similar type are admitted. The Amt für Natur, Jagd und Fischerei (Office for Nature, Hunting and Fisheries) can admit other dogs."
+    ],
+    "quellen": [
+      "sg_hug",
+      "sg_huv",
+      "sg_jagdvorschriften"
     ]
   }
 }
