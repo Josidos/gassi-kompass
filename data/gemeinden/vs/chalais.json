@@ -1,0 +1,55 @@
+{
+  "id": "chalais",
+  "kanton": "vs",
+  "bfs": 6232,
+  "uebersetzt_aus": "fr",
+  "original": "70cad12e3d7d",
+  "name": "Chalais",
+  "ort": "Chalais",
+  "in_ort": "in Chalais",
+  "einleitung": "In Chalais stehen die Regeln zu Hunden im kommunalen Polizeireglement und auf der Seite «Enregistrement d'un chien» (Registrierung eines Hundes). Die Einwohnerkontrolle (Contrôle des habitants) führt die Registrierung.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 170 pro Jahr",
+      "text": "Die jährliche Hundesteuer beträgt CHF 170. Erhältst du im Lauf des Jahres einen Hund, zahlst du die Taxe ohne Aufteilung, sobald das Tier 6 Monate alt ist. Zahlst du die Taxe nicht, musst du mit einer Nachsteuer oder einer Busse bis zum Dreifachen des Steuerbetrags rechnen.",
+      "quellen": [
+        "vs_chalais_enregistrement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeverwaltung",
+      "text": "Du musst deinen Hund bei der Gemeindeverwaltung registrieren. Dazu brauchst du die Bestätigung der Haushalt-Haftpflichtversicherung mit dem Vermerk Hundehalter, die Kopie des Impfausweises mit dem Eintrag des Mikrochips und die Bestätigung über den Besuch der obligatorischen Kurse für alle neuen Hundehaltenden. Adressänderungen, Halterwechsel und der Tod des Tieres müssen der Datenbank Amicus und der Gemeindeverwaltung gemeldet werden. Hunde über sechs Monate müssen die amtliche Hundemarke tragen, die von der Verwaltung ausgegeben wird. Einwohnerkontrolle: Tel. +41 27 459 11 11.",
+      "quellen": [
+        "vs_chalais_enregistrement",
+        "vs_chalais_police"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Hunde an der Leine",
+      "text": "Nach dem kommunalen Polizeireglement müssen Hunde an der Leine geführt werden. Es ist verboten, sie gegen Personen oder andere Tiere aufzuhetzen oder auf andere Weise in Wut zu versetzen. Jeder streunende Hund wird ins Tierheim gebracht.",
+      "quellen": [
+        "vs_chalais_police",
+        "vs_chalais_enregistrement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "öffentliche Veranstaltungen und öffentliche Einrichtungen",
+      "text": "Der Zutritt von Hunden, auch angeleint, zu Orten mit öffentlichen Veranstaltungen oder zu anderen öffentlichen Einrichtungen kann verboten werden, wenn ihre Anwesenheit geeignet ist, die Ordnung zu stören.",
+      "quellen": [
+        "vs_chalais_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentlichen Grund nicht verschmutzen",
+      "text": "Das Polizeireglement verbietet es, Hunde und andere Tiere die Trottoirs, Türschwellen und Hausfassaden oder andere Orte des öffentlichen Grundes und des fremden Eigentums verschmutzen zu lassen.",
+      "quellen": [
+        "vs_chalais_police"
+      ]
+    }
+  ]
+}

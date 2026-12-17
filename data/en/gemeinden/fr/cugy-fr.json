@@ -1,0 +1,66 @@
+{
+  "id": "cugy-fr",
+  "kanton": "fr",
+  "bfs": 2011,
+  "uebersetzt_aus": "fr",
+  "original": "8770e155ef93",
+  "name": "Cugy (FR)",
+  "ort": "Cugy",
+  "in_ort": "in Cugy",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 60 per dog",
+      "text": "According to the municipality, the tax is CHF 60 per dog. The municipality issues a dog tag (médaille pour chien) once payment is received. It issues the invoice on the basis of the AMICUS database. The municipal regulations, adopted on 17 December 2008, for their part set the tax at CHF 100 per dog per year and give the municipal council the power to set it.",
+      "quellen": [
+        "fr_cugy_chiens",
+        "fr_cugy_impots",
+        "fr_cugy_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "ID number at the municipal office",
+      "text": "If you become a dog owner, you first get an identification number (ID) from the municipal office. You then pass it on to your vet, who enters the animal in AMICUS. You report any change to your dog's entry to the contrôle des habitants (residents' registration office).",
+      "quellen": [
+        "fr_cugy_chiens",
+        "fr_cugy_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the forest from 1 April to 15 July",
+      "text": "From 1 April to 15 July you keep your dog on a leash (lead) in the forest. The provisions on nature reserves still apply. It is also forbidden to let your dog roam the municipal area.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "school playground, playground, sports grounds, cemetery",
+      "text": "Dogs are banned from the school playground, the playground, the sports grounds and the cemetery.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it",
+      "text": "Your dog must not soil public land or other people's private land. It is your job to pick up its dog mess and dispose of it. Bins and plastic bags are available throughout the municipal area.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 to 1'000",
+      "text": "Breaches of the rules on dogs roaming, banned places and soiling are punishable, depending on the seriousness of the case, with a fine of CHF 100 to 1'000, imposed by the municipal council (regulations of 17 December 2008). Evading the dog tax is punishable, in addition to the tax, with a fine of CHF 20 to 1'000.",
+      "quellen": [
+        "fr_cugy_reglement_chiens"
+      ]
+    }
+  ]
+}

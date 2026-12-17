@@ -1,0 +1,66 @@
+{
+  "id": "cugy-fr",
+  "kanton": "fr",
+  "bfs": 2011,
+  "uebersetzt_aus": "fr",
+  "original": "8770e155ef93",
+  "name": "Cugy (FR)",
+  "ort": "Cugy",
+  "in_ort": "in Cugy",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 60 pro Hund",
+      "text": "Laut Gemeinde beträgt die Taxe CHF 60 pro Hund. Die Gemeinde gibt nach Zahlungseingang eine Hundemarke ab. Sie stellt die Rechnung auf der Grundlage der Datenbank AMICUS aus. Das Gemeindereglement vom 17. Dezember 2008 setzt die Steuer seinerseits auf CHF 100 pro Hund und Jahr fest und gibt dem Gemeinderat die Kompetenz, sie festzulegen.",
+      "quellen": [
+        "fr_cugy_chiens",
+        "fr_cugy_impots",
+        "fr_cugy_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "ID-Nummer beim Gemeindebüro",
+      "text": "Wenn du Hundehalter wirst, erhältst du zuerst eine Identifikationsnummer (ID) beim Gemeindebüro. Du gibst sie danach deiner Tierärztin oder deinem Tierarzt weiter, der das Tier in AMICUS einträgt. Jede Änderung zur Eintragung deines Hundes meldest du der Einwohnerkontrolle.",
+      "quellen": [
+        "fr_cugy_chiens",
+        "fr_cugy_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "im Wald vom 1. April bis 15. Juli",
+      "text": "Vom 1. April bis 15. Juli führst du deinen Hund im Wald an der Leine. Die Vorschriften über die Naturschutzgebiete bleiben vorbehalten. Ausserdem ist es verboten, deinen Hund auf dem Gemeindegebiet streunen zu lassen.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Pausenplatz, Spielplatz, Sportplätze, Friedhof",
+      "text": "Hunde sind auf dem Pausenplatz, auf dem Spielplatz, auf den Sportplätzen und auf dem Friedhof verboten.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "aufnehmen und entsorgen",
+      "text": "Dein Hund darf den öffentlichen Grund und den privaten Grund anderer nicht verschmutzen. Du musst seinen Kot aufnehmen und entsorgen. Auf dem ganzen Gemeindegebiet stehen Abfalleimer und Plastiksäcke zur Verfügung.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 bis 1'000",
+      "text": "Verstösse gegen die Regeln über das Streunen von Hunden, die verbotenen Orte und die Verschmutzungen werden je nach Schwere des Falls mit einer Busse von CHF 100 bis 1'000 bestraft, die der Gemeinderat ausspricht (Reglement vom 17. Dezember 2008). Die Hinterziehung der Hundesteuer wird zusätzlich zur Steuer mit einer Busse von CHF 20 bis 1'000 bestraft.",
+      "quellen": [
+        "fr_cugy_reglement_chiens"
+      ]
+    }
+  ]
+}

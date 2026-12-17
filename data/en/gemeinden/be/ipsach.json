@@ -1,0 +1,49 @@
+{
+  "id": "ipsach",
+  "kanton": "be",
+  "bfs": 739,
+  "uebersetzt_aus": "de",
+  "original": "8d83cc2e9a44",
+  "name": "Ipsach",
+  "ort": "Ipsach",
+  "in_ort": "in Ipsach",
+  "einleitung": "Ipsach regulates the dog tax in its own Hundetaxereglement (dog tax regulations) and Hundetaxeverordnung (dog tax ordinance). The Polizeireglement (police regulations) contains a rule on keeping dogs on a leash (lead) and on dog bans.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, reference date 1 August",
+      "text": "You pay a dog tax of CHF 100 for every dog older than six months. The reference date is 1 August. People who receive supplementary benefits to the AHV/IV pension and people on social assistance pay CHF 70 per dog. The municipality invoices the tax in September, it is payable within 30 days. Dogs that were not yet 6 months old on 1 August remain exempt from tax. You must still register them with the municipal administration. Status of the Hundetaxeverordnung: valid from 1 January 2019.",
+      "quellen": [
+        "be_ipsach_hundesteuer",
+        "be_ipsach_hundetaxereglement",
+        "be_ipsach_hundetaxeverordnung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "form or counter, Einwohner und Finanzen department",
+      "text": "You register your dog with the municipality's registration form or in person at the counter of the Einwohner und Finanzen department (residents and finance). Bring the dog's vaccination booklet. You report a deregistration by e-mail with the owner's name, the dog's name, the chip number and the date of death. According to the regulations, you report the dog for entry in the register immediately after acquiring it; sold or deceased dogs you deregister without delay at the municipal administration. You keep the municipality informed of changes on an ongoing basis and enter them in AMICUS.",
+      "quellen": [
+        "be_ipsach_anmeldung",
+        "be_ipsach_hundetaxereglement",
+        "be_ipsach_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "places designated by the police authority",
+      "text": "The municipality's police authority can use a general order to designate places, squares and streets where dogs must be kept on a leash (leash requirement) or where dogs are banned. The regulations do not say which places these are. The Polizeireglement has been in force since August 2024.",
+      "quellen": [
+        "be_ipsach_polr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "evading the dog tax: up to CHF 5'000",
+      "text": "If the dog tax is evaded or an attempt is made to evade it, a fine of up to CHF 5'000 is imposed under the Hundetaxereglement. Status of the regulations: version 1.1, valid from 1 January 2019.",
+      "quellen": [
+        "be_ipsach_hundetaxereglement"
+      ]
+    }
+  ]
+}

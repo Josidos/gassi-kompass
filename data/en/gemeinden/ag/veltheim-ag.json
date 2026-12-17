@@ -1,0 +1,52 @@
+{
+  "id": "veltheim-ag",
+  "kanton": "ag",
+  "bfs": 4120,
+  "uebersetzt_aus": "de",
+  "original": "54234d2f26bc",
+  "name": "Veltheim (AG)",
+  "ort": "Veltheim",
+  "in_ort": "in Veltheim",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per year",
+      "text": "For every dog older than three months you pay an annual dog tax of CHF 120. The municipality invoices it at the beginning of May. You pay it by 31 May.",
+      "quellen": [
+        "ag_veltheim_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerdienste",
+      "text": "All dogs from the age of three months must be registered. If you keep a new dog, you register it at the Einwohnerdienste (residents' registration office). For this you submit the pet passport or vaccination certificate, plus any measures ordered by another canton for dogs with behavioural problems. If your dog dies or its owner changes, please report this to AMICUS.",
+      "quellen": [
+        "ag_veltheim_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "streets, squares, cemetery, playgrounds, sports and school grounds",
+      "text": "You must not let your dog run unsupervised. It must be on a leash (lead) on busy streets and squares, in the cemetery, on public playgrounds, in parks and on sports and school grounds and similar places. This is in the Polizeireglement (police regulations, § 17 para. 3), which applies from 1 April 2026.",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "not on public or other people's land",
+      "text": "Outside specially equipped areas you must make sure that your dog does not soil public land or other people's private land (Polizeireglement § 17 para. 4, from 1 April 2026).",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty, amount not legible",
+      "text": "For letting dogs run unsupervised and for ignoring the leash requirement at certain places, the fixed penalty catalogue of the Polizeireglement provides for a fixed penalty. We could not read the amount in the document.",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gryon",
+  "kanton": "vd",
+  "bfs": 5405,
+  "name": "Gryon",
+  "ort": "Gryon",
+  "in_ort": "à Gryon",
+  "geprueft": "2026-12-17",
+  "einleitung": "À Gryon, les règles sur les chiens figurent dans le règlement général de police de la commune. La commune tient aussi le recensement annuel des chiens.",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 100 par an et par chien",
+      "text": "Pour chaque chien, vous payez chaque année la taxe communale, fixée à CHF 100 par chien. Elle est due par tout propriétaire habitant la commune au 1er janvier de l'année d'imposition. Une demi-taxe est perçue pour les chiens arrivés après le 30 juin et pour les chiens décédés, vendus ou ayant quitté la commune avant le 30 juin. Les exonérations sont possibles pour les bénéficiaires de prestations complémentaires AVS-AI et pour les chiens d'avalanche ou d'utilité publique porteurs du certificat, sur présentation d'un justificatif. S'y ajoute un impôt cantonal sur les chiens, que la commune indique à CHF 100 par chien.",
+      "quellen": [
+        "vd_gryon_chiens",
+        "vd_gryon_taxes"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la commune, dans les deux semaines",
+      "text": "Tout détenteur d'un chien annonce à l'autorité communale compétente, dans les deux semaines, la naissance, l'acquisition, la cession ou la mort de l'animal, ainsi que tout changement d'adresse. Le chien doit être identifié par une puce électronique posée par un vétérinaire. Ensuite, vous vous annoncez à la commune avec le passeport du chien et la commune délivre un numéro d'identification issu de la plateforme fédérale AMICUS. Administration communale: tél. +41 24 498 00 30.",
+      "quellen": [
+        "vd_gryon_police",
+        "vd_gryon_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, préaux et terrains scolaires, commerces d'alimentation, marchés, plages",
+      "text": "Selon le règlement général de police, les détenteurs d'animaux prennent toutes les mesures utiles pour empêcher leurs animaux de pénétrer dans les cimetières, les préaux et terrains scolaires, les commerces d'alimentation, les marchés, les plages et les établissements de bains publics. Cela vaut aussi pour les installations de sport ou de loisirs désignées par la Municipalité. Les animaux ne doivent pas non plus errer sur le domaine public ni divaguer. Version: préavis municipal du 3 novembre 2017.",
+      "quellen": [
+        "vd_gryon_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ne pas salir la voie publique",
+      "text": "Les détenteurs d'animaux prennent toutes les mesures utiles pour empêcher leurs animaux de salir la voie publique, les trottoirs, les parcs et les promenades. Les détenteurs qui ramassent immédiatement les souillures ne sont pas punissables.",
+      "quellen": [
+        "vd_gryon_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 150 pour excréments, CHF 70 chien au cimetière",
+      "text": "Sur le domaine public ou ses abords, déposer, répandre ou déverser des excréments humains ou animaux, de manière immédiate ou médiate, coûte une amende d'ordre de CHF 150. Dans un cimetière ou un columbarium, introduire des chiens ou d'autres animaux coûte CHF 70. Les organes de police et les membres assermentés du personnel communal peuvent infliger ces amendes.",
+      "quellen": [
+        "vd_gryon_police"
+      ]
+    }
+  ]
+}

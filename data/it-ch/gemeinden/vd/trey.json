@@ -1,0 +1,62 @@
+{
+  "id": "trey",
+  "kanton": "vd",
+  "bfs": 5827,
+  "uebersetzt_aus": "fr",
+  "original": "aa80fbc23736",
+  "name": "Trey",
+  "ort": "Trey",
+  "in_ort": "a Trey",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 50 per il Comune, CHF 60 per il Cantone",
+      "text": "La tassa sui cani è dovuta al Comune di Trey (CHF 50 per cane) e al Cantone (CHF 60 per cane). Sulla sua pagina delle imposte il Comune indica un'imposta sui cani di CHF 50 all'anno.",
+      "quellen": [
+        "vd_trey_impots_chiens",
+        "vd_trey_impots"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "alla cancelleria comunale",
+      "text": "Annunci i tuoi cani alla cancelleria comunale (greffe communal). Il regolamento di polizia prevede che ogni detentore annunci all'autorità competente, entro due settimane, la nascita, l'acquisto, la cessione o la morte del cane nonché ogni cambiamento di indirizzo.",
+      "quellen": [
+        "vd_trey_impots_chiens",
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "luoghi definiti dal Municipio",
+      "text": "Il Municipio può definire luoghi pubblici in cui i cani devono essere tenuti al guinzaglio. Se impone il guinzaglio su tutto il suolo pubblico comunale, deve definire zone in cui i cani possono muoversi liberamente. I luoghi concreti non figurano nei documenti consultati. Regolamento adottato l'11 maggio 2021.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri, negozi di alimentari, luoghi definiti",
+      "text": "I detentori di animali sono tenuti a prendere tutte le misure utili per impedire ai loro animali di entrare nei cimiteri e nei negozi di alimentari. Il Municipio può inoltre definire luoghi pubblici il cui accesso è vietato ai cani.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "deiezioni raccolte subito",
+      "text": "I detentori di animali devono impedire che i loro animali sporchino la via pubblica, i marciapiedi, i parchi e le passeggiate. Chi raccoglie subito le deiezioni non è punibile.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 150 di multa disciplinare per escrementi",
+      "text": "Sul suolo pubblico comunale, deporre, spargere, abbandonare o versare volontariamente escrementi umani o animali è punibile con una multa disciplinare di CHF 150. Ciò non vale sui terreni sui quali l'autore ha un diritto di disposizione reale o personale. Ogni altra infrazione al regolamento è punibile con una multa nei limiti della legge sulle contravvenzioni del 19 maggio 2009.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    }
+  ]
+}

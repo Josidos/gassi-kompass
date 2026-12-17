@@ -1,0 +1,53 @@
+{
+  "id": "vich",
+  "kanton": "vd",
+  "bfs": 5732,
+  "uebersetzt_aus": "fr",
+  "original": "657b3d657935",
+  "name": "Vich",
+  "ort": "Vich",
+  "in_ort": "in Vich",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 100 per year",
+      "text": "The municipal dog tax is CHF 100 per year in Vich. For a dog sold or given away during the year within the canton of Vaud, the tax is owed in full by the person who owns it on 1 January. If your dog is already registered, you do not have to register it again at the start of each year.",
+      "quellen": [
+        "vd_vich_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 15 days, online form",
+      "text": "You register your dog with the Office de la population (population office) within 15 days of acquiring it. You submit the vaccination certificate and the completed registration form, available on the Guichet virtuel (virtual counter). A notification is also required if the dog is given away or dies. The form is also available at the greffe (municipal clerk's office). According to the municipality's guide, you attach in particular the liability insurance certificate.",
+      "quellen": [
+        "vd_vich_chiens",
+        "vd_vich_guide"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public roads and places open to the public",
+      "text": "You keep your dog on a leash (lead) on public roads (nos. 1-30 on the municipal plan) and in any place open to the public, unless the dog is trained well enough not to bother others. This exception does not apply in public gardens and parks, in the Bois de Chênes wildlife reserve, in all forest zones between 1 April and 15 July, or on public transport and at events. There, all dogs are kept on a leash at all times, even well-trained ones. In the zones where dogs may be let off the leash, you keep your dog under constant control. Guide of 25 November 2025.",
+      "quellen": [
+        "vd_vich_guide"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "crops, public buildings, cemetery, play areas",
+      "text": "Even on a leash, dogs are not admitted to crops, orchards and vineyards, public buildings, schools, the large hall, the church, the cemetery and the recycling centre, premises selling food, children's play areas, school playgrounds, fountains and sports grounds, lawns, flowerbeds, signposted public gardens and parks, nor to the strict and scientific reserve of the Bois de Chênes and the areas placed off limits.",
+      "quellen": [
+        "vd_vich_guide"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up dog mess",
+      "text": "You stop your dog from soiling the municipal area, pavements, doorsteps, house façades and public promenades. You must pick up dog mess yourself. Dispensers of dog mess bags are available. If the cleaning is not done immediately or within the set deadline, the municipal council may order it to be done at the expense of the person responsible.",
+      "quellen": [
+        "vd_vich_guide"
+      ]
+    }
+  ]
+}

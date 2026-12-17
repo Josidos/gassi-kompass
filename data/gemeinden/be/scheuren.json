@@ -1,0 +1,45 @@
+{
+  "id": "scheuren",
+  "kanton": "be",
+  "bfs": 747,
+  "name": "Scheuren",
+  "ort": "Scheuren",
+  "in_ort": "in Scheuren",
+  "geprueft": "2026-12-17",
+  "einleitung": "Scheuren regelt die Hundehaltung im Gemeindepolizeireglement. Hundetaxe und Meldungen laufen über die Finanzverwaltung.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 80 pro Hund",
+      "text": "Laut Gebührentarif beträgt die Hundetaxe CHF 80 pro Hund (gültig ab 1. Januar 2022). Junghunde, die am 1. August des Rechnungsjahres noch nicht 6 Monate alt sind, bleiben für dieses Jahr taxfrei. Sie müssen aber in der Amicus-Datenbank registriert werden.",
+      "quellen": [
+        "be_scheuren_abc"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Änderungen der Finanzverwaltung melden",
+      "text": "Änderungen kannst du der Finanzverwaltung Scheuren melden. Die Registrierung des Hundes in der Amicus-Datenbank nimmt die Tierärztin oder der Tierarzt vor.",
+      "quellen": [
+        "be_scheuren_abc"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Schulanlage und Spielplatz",
+      "text": "Auf der Schulanlage und auf dem Spielplatz musst du deinen Hund an der Leine führen (Leinenzwang). Auf öffentlichem Grund darfst du ihn nicht unbeaufsichtigt laufen lassen. Die Gemeinde kann mit einer Allgemeinverfügung weitere Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen oder verboten sind. Stand des Reglements: Änderungen vom 6. Dezember 2023.",
+      "quellen": [
+        "be_scheuren_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "unverzüglich beseitigen",
+      "text": "Hundekot beseitigst du als Halterin oder Halter unverzüglich. Robidog-Säcke bekommst du gratis auf der Verwaltung.",
+      "quellen": [
+        "be_scheuren_polr",
+        "be_scheuren_abc"
+      ]
+    }
+  ]
+}

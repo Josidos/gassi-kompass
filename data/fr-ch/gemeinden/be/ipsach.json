@@ -1,0 +1,49 @@
+{
+  "id": "ipsach",
+  "kanton": "be",
+  "bfs": 739,
+  "uebersetzt_aus": "de",
+  "original": "8d83cc2e9a44",
+  "name": "Ipsach",
+  "ort": "Ipsach",
+  "in_ort": "à Ipsach",
+  "einleitung": "Ipsach règle l'impôt sur les chiens dans un Hundetaxereglement (règlement sur l'impôt sur les chiens) et une Hundetaxeverordnung (ordonnance sur l'impôt sur les chiens) propres. Le Polizeireglement (règlement de police) contient une règle sur la laisse obligatoire et les interdictions de chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100, date de référence 1er août",
+      "text": "Pour chaque chien de plus de six mois, vous payez un impôt sur les chiens de CHF 100. La date de référence est le 1er août. Les bénéficiaires de prestations complémentaires à la rente AVS/AI ainsi que les bénéficiaires de l'aide sociale paient CHF 70 par chien. La commune facture l'impôt en septembre, il est payable dans les 30 jours. Les chiens qui n'avaient pas encore 6 mois le 1er août restent exonérés d'impôt. Vous devez toutefois les enregistrer auprès de l'administration communale. État de la Hundetaxeverordnung: valable dès le 1er janvier 2019.",
+      "quellen": [
+        "be_ipsach_hundesteuer",
+        "be_ipsach_hundetaxereglement",
+        "be_ipsach_hundetaxeverordnung"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "formulaire ou guichet, division Einwohner und Finanzen",
+      "text": "Vous annoncez votre chien avec le formulaire d'annonce de la commune ou en personne au guichet de la division Einwohner und Finanzen (habitants et finances). Apportez le carnet de vaccination du chien. Vous annoncez la désinscription par e-mail, avec le nom du propriétaire, le nom du chien, le numéro de puce et la date du décès. Selon le règlement, vous annoncez le chien immédiatement après son acquisition pour son inscription au registre; les chiens vendus ou décédés, vous les désinscrivez sans délai auprès de l'administration communale. Vous communiquez les mutations à la commune en continu et vous les saisissez dans AMICUS.",
+      "quellen": [
+        "be_ipsach_anmeldung",
+        "be_ipsach_hundetaxereglement",
+        "be_ipsach_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "lieux désignés par l'organe de police",
+      "text": "L'organe de police de la commune peut désigner, par une décision de portée générale, des lieux, places et tronçons de rue où les chiens doivent être tenus en laisse (laisse obligatoire) ou où les chiens sont interdits. Le règlement ne dit pas quels sont ces lieux. Le Polizeireglement est en vigueur depuis août 2024.",
+      "quellen": [
+        "be_ipsach_polr"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "soustraction de l'impôt sur les chiens jusqu'à CHF 5'000",
+      "text": "En cas de soustraction consommée ou tentée de l'impôt sur les chiens, une amende pouvant aller jusqu'à CHF 5'000 est prononcée selon le Hundetaxereglement. État du règlement: version 1.1, valable dès le 1er janvier 2019.",
+      "quellen": [
+        "be_ipsach_hundetaxereglement"
+      ]
+    }
+  ]
+}

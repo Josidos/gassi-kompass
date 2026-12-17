@@ -1,0 +1,62 @@
+{
+  "id": "schlossrued",
+  "kanton": "ag",
+  "bfs": 4142,
+  "uebersetzt_aus": "de",
+  "original": "f6f603dd16f0",
+  "name": "Schlossrued",
+  "ort": "Schlossrued",
+  "in_ort": "à Schlossrued",
+  "einleitung": "Schlossrued règle la détention de chiens dans le Polizeireglement (règlement de police). Le contrôle des chiens et l'impôt sur les chiens passent par les Einwohnerdienste (contrôle des habitants).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120, facturé en mai",
+      "text": "L'impôt sur les chiens s'élève à CHF 120. La commune le facture chaque année en mai aux détenteurs de chiens. Le 30 avril est déterminant: là où vous habitez ce jour-là en tant que détentrice ou détenteur de chien, l'impôt est perçu pour l'année. Les personnes qui arrivent d'autres cantons ou de l'étranger n'ont pas à payer d'impôt sur les chiens pour l'année d'imposition en cours.",
+      "quellen": [
+        "ag_schlossrued_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès des Einwohnerdienste",
+      "text": "Toute personne à Schlossrued qui a un chien de plus de trois mois doit l'enregistrer avec le passeport pour animaux de compagnie auprès des Einwohnerdienste. Les personnes qui détiennent un chien pour la première fois s'annoncent au préalable auprès des Einwohnerdienste, ceux-ci saisissent les données personnelles dans la banque de données sur les chiens Amicus. Vous communiquez directement les changements de nom et d'adresse aux Einwohnerdienste. Si vous détenez un chien présentant un potentiel de danger accru, vous envoyez à la commune une copie de l'autorisation de détention du service vétérinaire cantonal. Téléphone de l'administration communale: 062 721 13 63.",
+      "quellen": [
+        "ag_schlossrued_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, chemins, places, cimetière, installations",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Il doit être tenu en laisse sur les rues très fréquentées, sur les pistes cyclables et les trottoirs ainsi que sur les places, au cimetière et dans les installations publiques de jeu, de sport, scolaires et les parcs. En forêt, le droit de la chasse s'applique.",
+      "quellen": [
+        "ag_schlossrued_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser, boîtes Robidog",
+      "text": "En dehors des places spécialement aménagées, votre chien ne doit pas souiller le sol public ni le sol privé d'autrui. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée. Pour l'élimination des crottes de chien, vous utilisez les poubelles prévues à cet effet (Robidog). Vous ne devez pas jeter les petits déchets ordinaires dans ces poubelles (Abfallreglement, règlement sur les déchets).",
+      "quellen": [
+        "ag_schlossrued_polr",
+        "ag_schlossrued_abfall"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière",
+      "text": "Dans l'enceinte du cimetière, il est interdit d'emmener et de laisser courir des chiens et d'autres animaux (Friedhofsreglement, règlement du cimetière, adopté le 23 novembre 2007, modifications partielles du 11 juin 2010).",
+      "quellen": [
+        "ag_schlossrued_friedhof"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 pour absence de laisse",
+      "text": "Le catalogue d'amendes du Polizeireglement prévoit une amende de CHF 100 pour avoir mené un chien non tenu en laisse sur des rues très fréquentées, au cimetière et sur les installations de jeu, de sport et scolaires. Le montant du catalogue est aussi de CHF 100 pour une infraction aux prescriptions sur la détention d'animaux.",
+      "quellen": [
+        "ag_schlossrued_polr"
+      ]
+    }
+  ]
+}

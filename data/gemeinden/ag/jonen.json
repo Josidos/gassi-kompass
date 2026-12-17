@@ -1,0 +1,53 @@
+{
+  "id": "jonen",
+  "kanton": "ag",
+  "bfs": 4071,
+  "name": "Jonen",
+  "ort": "Jonen",
+  "in_ort": "in Jonen",
+  "geprueft": "2026-12-17",
+  "einleitung": "Jonen regelt die Hundehaltung im Polizeireglement der Gemeinde. Das Hunderegister führt der Kundendienst Einwohner.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Wege, Plätze, Wald, Schulareal, Friedhof",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. An die Leine gehört er auf verkehrsreichen Strassen, Wegen und Plätzen, im Wald und am Waldrand, auf dem gesamten Schulareal mit Sportanlagen und Kinderspielplätzen, auf dem Kirchen- und Friedhofsareal und in Naturschutzzonen. Vorschriften in übergeordneten Erlassen, insbesondere in der Jagd- und Naturschutzgesetzgebung, bleiben vorbehalten. Stand des Polizeireglements: gültig ab 1. Januar 2010.",
+      "quellen": [
+        "ag_jonen_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "aufnehmen und entsorgen",
+      "text": "Du sorgst dafür, dass öffentlicher und privater Grund Dritter nicht durch deinen Hund verunreinigt wird. Du bist verpflichtet, den Kot auf dem gesamten Gemeindegebiet aufzunehmen und sachgerecht zu entsorgen. Die Gemeinde sorgt dafür, dass ausreichend Entsorgungsmöglichkeiten für Hundekot zur Verfügung stehen.",
+      "quellen": [
+        "ag_jonen_polr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof, Schulgebäude",
+      "text": "Auf dem Friedhof ist das Mitführen von Hunden und anderen Tieren untersagt (Friedhofreglement, gültig ab 1. Januar 1992, Teilrevision vom 8. November 2004). Auf den Spiel- und Pausenplätzen und den übrigen Aussenanlagen der Schulanlagen darfst du Hunde nicht laufen lassen, es gilt Leinenpflicht. In die Gebäude darfst du sie nicht mitnehmen (Benützungsreglement, gültig ab 1. Januar 2017).",
+      "quellen": [
+        "ag_jonen_friedhof",
+        "ag_jonen_schulanlagen"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Hunderegister beim Kundendienst Einwohner",
+      "text": "Die Gemeinde führt das Hunderegister. Zuständig ist der Kundendienst Einwohner, Telefon 056 649 92 92.",
+      "quellen": [
+        "ag_jonen_kundendienst"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Leinenpflicht und Kot je CHF 50",
+      "text": "Missachtest du die Leinenpflicht für Hunde, beträgt die Ordnungsbusse im Katalog des Polizeireglements CHF 50. Ebenfalls CHF 50 beträgt die Busse, wenn du den Tierkot auf öffentlichem Grund nicht sachgerecht entsorgst.",
+      "quellen": [
+        "ag_jonen_polr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "chalais",
+  "kanton": "vs",
+  "bfs": 6232,
+  "uebersetzt_aus": "fr",
+  "original": "70cad12e3d7d",
+  "name": "Chalais",
+  "ort": "Chalais",
+  "in_ort": "a Chalais",
+  "einleitung": "A Chalais le norme sui cani si trovano nel regolamento comunale di polizia e nella pagina «Enregistrement d'un chien» (registrazione di un cane). Il Contrôle des habitants (controllo abitanti) tiene la registrazione.",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 170 all'anno",
+      "text": "L'imposta annuale sui cani ammonta a CHF 170. Se ricevi un cane nel corso dell'anno, paghi la tassa senza frazionamento, non appena l'animale ha raggiunto l'età di 6 mesi. Se non paghi la tassa, sei passibile di un'imposta suppletiva o di una multa fino al triplo dell'importo dell'imposta.",
+      "quellen": [
+        "vs_chalais_enregistrement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso l'amministrazione comunale",
+      "text": "Devi registrare il tuo cane presso l'amministrazione comunale. Occorre fornire l'attestato dell'assicurazione di responsabilità civile dell'economia domestica con la menzione detentore di cane, la copia del libretto delle vaccinazioni con l'iscrizione del microchip e l'attestato di frequenza dei corsi obbligatori per ogni nuovo detentore di cani. I cambiamenti di indirizzo, i cambiamenti di detentore e la morte dell'animale devono essere notificati alla banca dati Amicus e all'amministrazione comunale. I cani di più di sei mesi devono portare la medaglietta ufficiale rilasciata dall'Amministrazione. Controllo abitanti: tel. +41 27 459 11 11.",
+      "quellen": [
+        "vs_chalais_enregistrement",
+        "vs_chalais_police"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "cani tenuti al guinzaglio",
+      "text": "Secondo il regolamento comunale di polizia, i cani devono essere tenuti al guinzaglio. È vietato aizzarli contro le persone o contro altri animali o metterli in furia in qualsiasi altro modo. Ogni cane randagio viene portato al canile.",
+      "quellen": [
+        "vs_chalais_police",
+        "vs_chalais_enregistrement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "manifestazioni pubbliche e stabilimenti pubblici",
+      "text": "L'accesso dei cani, anche al guinzaglio, ai luoghi in cui si svolgono manifestazioni pubbliche o ad altri stabilimenti pubblici può essere vietato quando la loro presenza è tale da turbare l'ordine.",
+      "quellen": [
+        "vs_chalais_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "non sporcare il suolo pubblico",
+      "text": "Il regolamento di polizia vieta di lasciare che cani e altri animali sporchino i marciapiedi, le soglie e le facciate delle case o altri luoghi del suolo pubblico e della proprietà altrui.",
+      "quellen": [
+        "vs_chalais_police"
+      ]
+    }
+  ]
+}

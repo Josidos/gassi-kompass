@@ -1,0 +1,56 @@
+{
+  "id": "cortebert",
+  "kanton": "be",
+  "bfs": 433,
+  "name": "Cortébert",
+  "ort": "Cortébert",
+  "in_ort": "à Cortébert",
+  "geprueft": "2026-12-17",
+  "einleitung": "À Cortébert, les règles sur les chiens figurent dans le règlement de police municipale. L'administration municipale tient le contrôle des chiens.",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 50 par chien",
+      "text": "La commune perçoit une taxe annuelle pour chaque chien de plus de 6 mois. Elle se monte à CHF 50 par chien.",
+      "quellen": [
+        "be_cortebert_chiens",
+        "be_cortebert_impots"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration municipale, dès 3 mois",
+      "text": "Dans la commune, vous annoncez votre chien à l'administration municipale dès l'âge de 3 mois.",
+      "quellen": [
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "chiens tenus en laisse",
+      "text": "Selon le règlement de police municipale, les chiens sont tenus en laisse. Dans une décision à portée générale, le Conseil municipal peut désigner les lieux, places et rues où les chiens ne doivent pas être tenus en laisse. Le Conseil municipal rappelle aux propriétaires que leurs chiens doivent être tenus en laisse. Version du règlement: en vigueur le 1er juillet 2007.",
+      "quellen": [
+        "be_cortebert_reglement",
+        "be_cortebert_police",
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ne pas souiller les espaces publics",
+      "text": "Les déjections de votre chien ne doivent pas souiller les espaces publics. Les propriétaires prennent les mesures nécessaires à cet effet. Des robidogs sont installés à différents endroits du village. Les aboiements répétitifs doivent être évités.",
+      "quellen": [
+        "be_cortebert_reglement",
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5'000",
+      "text": "Selon le règlement de police municipale, quiconque enfreint l'obligation de tenir les chiens en laisse ou l'interdiction de laisser les déjections souiller les espaces publics est passible d'une amende d'un montant maximal de CHF 5'000. Les dispositions pénales cantonales et fédérales sont réservées.",
+      "quellen": [
+        "be_cortebert_reglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "boezberg",
+  "kanton": "ag",
+  "bfs": 4124,
+  "uebersetzt_aus": "de",
+  "original": "9358a66730d0",
+  "name": "Bözberg",
+  "ort": "Bözberg",
+  "in_ort": "a Bözberg",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 all'anno",
+      "text": "L'imposta sui cani è di CHF 120 all'anno. Il Comune invia la fattura ogni anno a fine maggio. Vale per il periodo dal 1° maggio al 30 aprile.",
+      "quellen": [
+        "ag_boezberg_hundewesen"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro il 30 aprile, Abteilung Finanzen",
+      "text": "Le nuove notifiche e i decessi di cani li comunichi entro il 30 aprile dell'anno in questione all'Abteilung Finanzen (servizio finanze) di Bözberg. Le modifiche come dati personali, indirizzi, cambio di detentore e morte del cane le comunichi inoltre ad AMICUS.",
+      "quellen": [
+        "ag_boezberg_hundewesen"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "in caso di incontri, negli impianti, nel bosco",
+      "text": "Non puoi lasciare il tuo cane libero senza sorveglianza. Quando si incontrano persone e animali, lo tieni al guinzaglio. Fanno eccezione i cani su aree private non accessibili al pubblico e gli accordi tra detentori di cani. Il guinzaglio vale nell'area di impianti scolastici, sportivi e cimiteriali, di aree giochi e spazi verdi pubblici nonché in altri luoghi designati dall'esecutivo comunale. Nel bosco e al margine del bosco tieni il cane al guinzaglio dal 1° aprile al 31 luglio. Nel resto dell'anno può correre senza guinzaglio sulle strade forestali sotto sorveglianza diretta. Stato del Polizeireglement (regolamento di polizia): in vigore dal 1° luglio 2025 (§ 30).",
+      "quellen": [
+        "ag_boezberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire",
+      "text": "Il tuo cane non deve sporcare lo spazio pubblico (strade, marciapiedi, piazze). Sei tenuto a raccogliere gli escrementi e altre sporcizie e a smaltirli in modo appropriato (Polizeireglement § 29 cpv. 3). Per gli escrementi dei cani usi i contenitori Robidog previsti, secondo l'Abfallreglement (regolamento sui rifiuti) del 1° gennaio 2013. Il Comune provvede, se necessario, alla messa a disposizione e allo svuotamento.",
+      "quellen": [
+        "ag_boezberg_polizeireglement",
+        "ag_boezberg_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 100",
+      "text": "Secondo il catalogo delle multe disciplinari del Polizeireglement, lasciare un cane libero senza sorveglianza costa CHF 100. Anche la violazione dell'obbligo di guinzaglio e di conduzione e l'inosservanza di un divieto per i cani costano CHF 100 ciascuna.",
+      "quellen": [
+        "ag_boezberg_polizeireglement"
+      ]
+    }
+  ]
+}

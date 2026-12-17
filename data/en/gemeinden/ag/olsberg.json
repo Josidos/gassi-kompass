@@ -1,0 +1,46 @@
+{
+  "id": "olsberg",
+  "kanton": "ag",
+  "bfs": 4257,
+  "uebersetzt_aus": "de",
+  "original": "2a24164c69e8",
+  "name": "Olsberg",
+  "ort": "Olsberg",
+  "in_ort": "in Olsberg",
+  "einleitung": "Olsberg is one of the contracting municipalities of the Regionalpolizei Unteres Fricktal (regional police of the lower Fricktal) and has a joint Polizeireglement (police regulations) with them. The Einwohnerdienst (residents' registration office) runs the dog register.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per year",
+      "text": "The municipality invoices dog owners the dog tax every year. The annual fee per dog is CHF 120.",
+      "quellen": [
+        "ag_olsberg_online_schalter"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerdienst",
+      "text": "The Einwohnerdienst runs the dog register. First-time owners register in advance with the Einwohnerdienste of their place of residence to obtain a personal ID. The Einwohnerdienst enters the personal details in the Amicus dog database. You report changes of name and address directly to the Einwohnerdienste.",
+      "quellen": [
+        "ag_olsberg_online_schalter"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "streets, paths, squares, cemetery, grounds, forest",
+      "text": "You must not let your dog run unsupervised. It must be on a leash (lead) on busy streets, on cycle paths and footpaths and on squares, in the cemetery and in public playgrounds, sports grounds, school grounds and parks, and in the forest. Hunting law still applies. This is set out in the joint Polizeireglement of the municipalities of the Regionalpolizei Unteres Fricktal (status of 1 September 2026).",
+      "quellen": [
+        "ag_olsberg_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up, Robidog",
+      "text": "Except in specially designated places, your dog must not soil public land or other people's private land. You are required to pick up the dog mess and dispose of it properly. In Olsberg there are several Robidog waste bin locations, where you dispose of the dog mess in the bags provided. It is prohibited to leave dog mess in Robidog bags at the roadside.",
+      "quellen": [
+        "ag_olsberg_polr",
+        "ag_olsberg_online_schalter"
+      ]
+    }
+  ]
+}

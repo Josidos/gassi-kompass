@@ -1,0 +1,61 @@
+{
+  "id": "airolo",
+  "kanton": "ti",
+  "bfs": 5061,
+  "uebersetzt_aus": "it",
+  "original": "51ef57a6f2fa",
+  "name": "Airolo",
+  "ort": "Airolo",
+  "in_ort": "in Airolo",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 90 per dog and year",
+      "text": "The dog tax is CHF 90 per dog and year. The amount includes CHF 40 for the canton and CHF 25 for the Fondo soccorso animali (animal relief fund). The municipality notifies the tax to dog owners, payable within 30 days. No pro rata taxes are charged. The Servizi finanziari (financial services) of the municipality issue and collect the dog tax. Status: ordinance of 27 January 2026.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani",
+        "ti_airolo_servizi_finanziari"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "immediately with the municipality",
+      "text": "If you move here with a dog from another canton or another country, you report it to the municipality immediately. Status: ordinance of 27 January 2026.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in places visited by the public",
+      "text": "You must not let your dog roam unsupervised on public roads, in squares, on school grounds, on sports grounds and in public parks and gardens. In places visited by the public or by other animals, you keep your dog on a leash (lead) at all times, whatever its breed. The municipality does not provide off-leash areas reserved for dogs. In open countryside and in the forest you supervise your dog at all times: if necessary, you use the leash. Status: ordinance of 27 January 2026.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "where there are signs",
+      "text": "The municipal council (Municipio) may ban dogs from entering certain zones, streets, public parks or gardens at any time, even if they are on a leash. It does so with appropriate signs.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up immediately",
+      "text": "You pick up your dog's mess immediately, using the most suitable means, on public ground or ground open to public traffic and in agricultural meadows or pastures. Always carry the necessary material with you. Where there are dispensers, you can use the bags provided by the municipality.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 20'000",
+      "text": "Breaches of the ordinance are punished with a fine of up to a maximum of CHF 20'000. The municipal council punishes in particular the breaches listed in the annex to the Regolamento sui cani (dog regulations) with fixed penalties. We could not read the amounts in the annex in the document.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "niederwil",
+  "kanton": "ag",
+  "bfs": 4072,
+  "uebersetzt_aus": "de",
+  "original": "565a194e7686",
+  "name": "Niederwil (AG)",
+  "ort": "Niederwil",
+  "in_ort": "à Niederwil",
+  "einleitung": "Niederwil règle la détention de chiens dans le Polizeireglement (règlement de police) et dans une notice (Merkblatt) de la Gemeindekanzlei (chancellerie communale). La Gemeindekanzlei tient le contrôle des chiens et l'impôt sur les chiens.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120, date de référence 30 avril",
+      "text": "Dès le 3e mois de vie, votre chien est soumis à l'impôt, même s'il provient de votre propre élevage. L'impôt sur les chiens s'élève à CHF 120 par chien. La Gemeindekanzlei le perçoit chaque année à la date de référence du 30 avril. Il est dû le 1er mai. Les demi-impôts ne sont ni facturés ni remboursés, les arrivées et départs en cours d'année ne sont plus pris en compte.",
+      "quellen": [
+        "ag_niederwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la Gemeindekanzlei",
+      "text": "Vous annoncez à la Gemeindekanzlei la détention d'un chien de plus de 3 mois. L'obligation d'annoncer vaut aussi pour un changement de détenteur, la mort du chien, un changement de nom ou d'adresse et les mesures ordonnées par un autre canton. Avec l'annonce, vous remettez à la commune une copie du passeport pour animaux de compagnie. Téléphone de l'administration communale: 056 619 10 10.",
+      "quellen": [
+        "ag_niederwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, places, cimetière, lac, places de jeux",
+      "text": "Selon la commune, vous tenez votre chien en laisse, conformément au Polizeireglement, sur les rues très fréquentées, les places, au cimetière, au bord du lac, sur les places de jeux publiques, dans les parcs ainsi que dans les installations sportives et scolaires et les lieux comparables. Vous ne devez pas le laisser courir sans surveillance. Le texte du règlement mentionne en plus les chemins, la forêt et la lisière de forêt et les zones de protection de la nature. Les prescriptions d'actes de rang supérieur, notamment dans la législation sur la chasse et la protection de la nature, sont réservées. État du Polizeireglement: mise en vigueur le 1er janvier 2010.",
+      "quellen": [
+        "ag_niederwil_merkblatt",
+        "ag_niederwil_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer",
+      "text": "Dans les zones habitées et agricoles ainsi que le long des rues et des chemins, vous devez ramasser les crottes de votre chien et les éliminer dans les poubelles. Qui ne le fait pas peut se voir infliger une amende d'ordre. Vous obtenez gratuitement des sachets pour crottes de chien à la Gemeindekanzlei.",
+      "quellen": [
+        "ag_niederwil_hundekontrolle",
+        "ag_niederwil_merkblatt"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière",
+      "text": "Il est interdit d'emmener des chiens au cimetière (règlement communal sur les inhumations et le cimetière, Bestattungs- und Friedhofreglement).",
+      "quellen": [
+        "ag_niederwil_friedhof"
+      ]
+    },
+    {
+      "titel": "Prés et champs",
+      "wert": "ne pas y entrer, ne pas laisser courir les chiens librement",
+      "text": "Il n'est en principe pas permis d'entrer dans les prés et les champs, ou seulement dans la mesure où cela n'entraîne ni gêne ni dommage pour la propriété foncière. La commune demande d'y renoncer, en particulier pendant la période de végétation du 15 mars au 30 novembre, par exemple à laisser courir les chiens librement.",
+      "quellen": [
+        "ag_niederwil_merkblatt"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "laisse obligatoire et crottes, CHF 50 chacune",
+      "text": "Si vous ne respectez pas la laisse obligatoire pour les chiens, l'amende s'élève à CHF 50 selon le catalogue du Polizeireglement. L'amende s'élève aussi à CHF 50 si vous n'éliminez pas correctement les déjections animales sur le domaine public.",
+      "quellen": [
+        "ag_niederwil_polr"
+      ]
+    }
+  ]
+}

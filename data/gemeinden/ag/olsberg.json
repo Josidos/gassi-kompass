@@ -1,0 +1,45 @@
+{
+  "id": "olsberg",
+  "kanton": "ag",
+  "bfs": 4257,
+  "name": "Olsberg",
+  "ort": "Olsberg",
+  "in_ort": "in Olsberg",
+  "geprueft": "2026-12-17",
+  "einleitung": "Olsberg gehört zu den Vertragsgemeinden der Regionalpolizei Unteres Fricktal und hat mit ihnen ein gemeinsames Polizeireglement. Die Hundekontrolle führt der Einwohnerdienst.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 120 pro Jahr",
+      "text": "Die Gemeinde stellt die Hundeabgabe den Hundehaltenden jährlich in Rechnung. Die Jahresgebühr pro Hund beträgt CHF 120.",
+      "quellen": [
+        "ag_olsberg_online_schalter"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim Einwohnerdienst",
+      "text": "Der Einwohnerdienst führt die Hundekontrolle. Ersthundehaltende melden sich vorgängig bei den Einwohnerdiensten des Wohnortes, um eine Personen-ID zu erhalten. Der Einwohnerdienst erfasst die Personalien in der Hundedatenbank Amicus. Namens- und Adressänderungen gibst du direkt den Einwohnerdiensten bekannt.",
+      "quellen": [
+        "ag_olsberg_online_schalter"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Wege, Plätze, Friedhof, Anlagen, Wald",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. An die Leine gehört er auf verkehrsreichen Strassen, auf Rad- und Gehwegen sowie Plätzen, auf dem Friedhof, in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen und im Wald. Vorbehalten bleibt das Jagdrecht. Das steht im gemeinsamen Polizeireglement der Gemeinden der Regionalpolizei Unteres Fricktal (Stand 1. September 2026).",
+      "quellen": [
+        "ag_olsberg_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln, Robidog",
+      "text": "Ausserhalb besonders eingerichteter Plätze darf dein Hund öffentlichen und fremden privaten Grund nicht verunreinigen. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu beseitigen. In Olsberg gibt es diverse Standorte von Robidog-Abfalleimern, dort entsorgst du den Kot in den dafür vorgesehenen Säckli. Es ist untersagt, den Hundekot in den Robidog-Säckli am Strassenrand abzulegen.",
+      "quellen": [
+        "ag_olsberg_polr",
+        "ag_olsberg_online_schalter"
+      ]
+    }
+  ]
+}

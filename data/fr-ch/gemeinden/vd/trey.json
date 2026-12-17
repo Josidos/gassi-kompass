@@ -1,0 +1,61 @@
+{
+  "id": "trey",
+  "kanton": "vd",
+  "bfs": 5827,
+  "name": "Trey",
+  "ort": "Trey",
+  "in_ort": "à Trey",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 50 pour la commune, CHF 60 pour l'Etat",
+      "text": "La taxe sur les chiens est due à la commune de Trey (CHF 50 par chien) et à l'Etat (CHF 60 par chien). Sur sa page des impôts, la commune indique un impôt sur les chiens de CHF 50 par an.",
+      "quellen": [
+        "vd_trey_impots_chiens",
+        "vd_trey_impots"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au greffe communal",
+      "text": "Vous annoncez vos chiens au greffe communal. Le règlement de police prévoit que tout détenteur annonce à l'autorité compétente, dans les deux semaines, la naissance, l'acquisition, la cession ou la mort du chien ainsi que tout changement d'adresse.",
+      "quellen": [
+        "vd_trey_impots_chiens",
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "lieux définis par la municipalité",
+      "text": "La municipalité peut définir des lieux publics dans lesquels les chiens doivent être tenus en laisse. Si elle impose la laisse sur tout le domaine public communal, elle doit définir des zones où les chiens peuvent s'ébattre librement. Les lieux concrets ne figurent pas dans les documents consultés. Règlement adopté le 11 mai 2021.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, commerces d'alimentation, lieux définis",
+      "text": "Les détenteurs d'animaux sont tenus de prendre toutes mesures utiles pour empêcher leurs animaux de pénétrer dans les cimetières et les commerces d'alimentation. La municipalité peut en plus définir des lieux publics dont l'accès est interdit aux chiens.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "souillures ramassées immédiatement",
+      "text": "Les détenteurs d'animaux doivent empêcher leurs animaux de salir la voie publique, les trottoirs, les parcs et les promenades. Ceux qui ramassent immédiatement les souillures ne sont pas punissables.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 150 d'amende d'ordre pour excréments",
+      "text": "Sur le domaine public communal, déposer, répandre, abandonner ou déverser volontairement des excréments humains ou animaux est passible d'une amende d'ordre de CHF 150. Cela ne vaut pas sur les terrains dont l'auteur a un droit de disposition réel ou personnel. Toute autre infraction au règlement est passible d'une amende dans les limites de la loi sur les contraventions du 19 mai 2009.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "cortebert",
+  "kanton": "be",
+  "bfs": 433,
+  "uebersetzt_aus": "fr",
+  "original": "70d6b63c685f",
+  "name": "Cortébert",
+  "ort": "Cortébert",
+  "in_ort": "in Cortébert",
+  "einleitung": "In Cortébert the rules on dogs are in the municipal police regulations. The municipal administration keeps the dog register.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 per dog",
+      "text": "The municipality collects an annual tax for every dog older than 6 months. It is CHF 50 per dog.",
+      "quellen": [
+        "be_cortebert_chiens",
+        "be_cortebert_impots"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipal administration, from 3 months",
+      "text": "In the municipality you register your dog with the municipal administration from the age of 3 months.",
+      "quellen": [
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "dogs kept on a leash",
+      "text": "According to the municipal police regulations, dogs are kept on a leash (lead). In a general order, the municipal council can designate the places, squares and streets where dogs do not have to be kept on a leash. The municipal council reminds owners that their dogs must be kept on a leash. Version of the regulations: in force from 1 July 2007.",
+      "quellen": [
+        "be_cortebert_reglement",
+        "be_cortebert_police",
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public spaces",
+      "text": "Your dog's mess must not soil public spaces. Owners take the measures needed for this. Robidog bins are installed at various places in the village. Repeated barking must be avoided.",
+      "quellen": [
+        "be_cortebert_reglement",
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5'000",
+      "text": "According to the municipal police regulations, anyone who breaks the requirement to keep dogs on a leash or the ban on letting dog mess soil public spaces can be fined up to CHF 5'000. Cantonal and federal criminal provisions still apply.",
+      "quellen": [
+        "be_cortebert_reglement"
+      ]
+    }
+  ]
+}

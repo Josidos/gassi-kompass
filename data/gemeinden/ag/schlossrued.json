@@ -1,0 +1,61 @@
+{
+  "id": "schlossrued",
+  "kanton": "ag",
+  "bfs": 4142,
+  "name": "Schlossrued",
+  "ort": "Schlossrued",
+  "in_ort": "in Schlossrued",
+  "geprueft": "2026-12-17",
+  "einleitung": "Schlossrued regelt die Hundehaltung im Polizeireglement. Hundekontrolle und Hundesteuer laufen über die Einwohnerdienste.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 120, im Mai in Rechnung",
+      "text": "Die Hundetaxe beläuft sich auf CHF 120. Die Gemeinde stellt sie den Hundehaltenden jährlich im Mai in Rechnung. Massgebend ist der 30. April: Dort, wo du als Hundehalterin oder Hundehalter an diesem Tag wohnst, wird die Steuer für das Jahr erhoben. Zuzüger aus anderen Kantonen oder aus dem Ausland müssen für das laufende Tax-Jahr keine Hundetaxe entrichten.",
+      "quellen": [
+        "ag_schlossrued_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei den Einwohnerdiensten",
+      "text": "Jede Person in Schlossrued, die einen Hund hat, der älter als drei Monate ist, muss ihn mit dem Heimtierausweis bei den Einwohnerdiensten registrieren. Ersthundehaltende melden sich vorgängig bei den Einwohnerdiensten, diese erfassen die Personalien in der Hundedatenbank Amicus. Namens- und Adressänderungen gibst du direkt den Einwohnerdiensten bekannt. Hältst du einen Hund mit erhöhtem Gefährdungspotential, schickst du der Gemeinde eine Kopie der Halteberechtigung des Kantonalen Veterinärdienstes. Telefon der Gemeindeverwaltung: 062 721 13 63.",
+      "quellen": [
+        "ag_schlossrued_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Wege, Plätze, Friedhof, Anlagen",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. An die Leine gehört er auf verkehrsreichen Strassen, auf Rad- und Gehwegen sowie Plätzen, auf dem Friedhof und in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen. Im Wald gilt das Jagdrecht.",
+      "quellen": [
+        "ag_schlossrued_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln, Robidog-Behälter",
+      "text": "Ausserhalb besonders eingerichteter Plätze darf dein Hund öffentlichen und fremden privaten Grund nicht verunreinigen. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu beseitigen. Für die Entsorgung von Hundekot benützt du die dafür vorgesehenen Abfallbehälter (Robidog). Normalen Kleinabfall darfst du in diese Behälter nicht werfen (Abfallreglement).",
+      "quellen": [
+        "ag_schlossrued_polr",
+        "ag_schlossrued_abfall"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Im Friedhofareal ist das Mitführen und Laufenlassen von Hunden und anderen Tieren untersagt (Friedhofsreglement, beschlossen am 23. November 2007, Teiländerungen vom 11. Juni 2010).",
+      "quellen": [
+        "ag_schlossrued_friedhof"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 bei fehlender Leine",
+      "text": "Der Bussenkatalog des Polizeireglements nennt für das Mitführen eines nicht an der Leine geführten Hundes auf verkehrsreichen Strassen, im Friedhof und auf Spiel-, Sport- und Schulanlagen eine Busse von CHF 100. Ebenfalls CHF 100 beträgt der Katalog-Betrag für die Widerhandlung gegen Vorschriften zur Tierhaltung.",
+      "quellen": [
+        "ag_schlossrued_polr"
+      ]
+    }
+  ]
+}

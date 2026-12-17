@@ -1,0 +1,61 @@
+{
+  "id": "les-ponts-de-martel",
+  "kanton": "ne",
+  "bfs": 6437,
+  "uebersetzt_aus": "fr",
+  "original": "bc001a1b4db1",
+  "name": "Les Ponts-de-Martel",
+  "ort": "Les Ponts-de-Martel",
+  "in_ort": "in Les Ponts-de-Martel",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 90 im Dorf, CHF 60 dann 90 in der Umgebung",
+      "text": "Im Dorf (Siedlungszone) beträgt die Grundtaxe CHF 90 pro Hund. Für die Umgebung ausserhalb der Siedlungszone beträgt sie CHF 60 für den 1. Hund, dann CHF 90 ab dem 2. Hund. Diese Beträge enthalten den Anteil des Kantons von CHF 30 pro Hund. Die Taxe ist jährlich und unteilbar. Sie wird um die Hälfte ermässigt, wenn der Hund im ersten Halbjahr stirbt. Es ist keine Taxe geschuldet, wenn die Voraussetzungen der Steuerpflicht im Lauf des zweiten Halbjahrs eintreten.",
+      "quellen": [
+        "ne_lesponts_taxe",
+        "ne_lesponts_reglement_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim Gemeindebüro",
+      "text": "Wenn du einen oder mehrere Hunde hältst und in der Gemeinde wohnst, meldest du sie beim Gemeindebüro unter Bezahlung der Taxe an.",
+      "quellen": [
+        "ne_lesponts_reglement_police"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "im Wald vom 15. April bis 30. Juni",
+      "text": "Es ist verboten, Hunde streunen, herumstöbern, Wildtiere verfolgen oder jagen zu lassen. Du musst deinen Hund jederzeit durch Stimme oder Geste beherrschen können. Andernfalls muss er an der Leine geführt werden. Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Die besonderen Bestimmungen über die Ausübung der Jagd bleiben vorbehalten. Polizeireglement vom 22. Juni 2009, am 5. Juni 2025 für die Hundepolizei geändert.",
+      "quellen": [
+        "ne_lesponts_reglement_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Es ist verboten, Hunde in den Friedhof mitzunehmen.",
+      "quellen": [
+        "ne_lesponts_reglement_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "nicht verschmutzen, aufnehmen",
+      "text": "Du sorgst dafür, dass dein Hund weder den öffentlichen Grund noch Wiesen und Weiden verschmutzt. Andernfalls ergreifst du alle zweckmässigen Massnahmen, um den Ort zu säubern. Die Gemeinde stellt die nötigen Mittel für das Aufnehmen des Kots zur Verfügung (Hundekotstationen, Robidog).",
+      "quellen": [
+        "ne_lesponts_reglement_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 10'000",
+      "text": "Verstösse gegen das Polizeireglement werden mit einer Busse bis CHF 10'000 bestraft. Hundehalter, die die Taxe nicht fristgerecht bezahlt haben, werden mit einer Busse in doppelter Höhe der geschuldeten Taxe bestraft. Wer die Regeln über die Verschmutzung nicht einhält, wird im vereinfachten Anzeigeverfahren angezeigt.",
+      "quellen": [
+        "ne_lesponts_reglement_police"
+      ]
+    }
+  ]
+}

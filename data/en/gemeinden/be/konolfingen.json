@@ -1,0 +1,38 @@
+{
+  "id": "konolfingen",
+  "kanton": "be",
+  "bfs": 612,
+  "uebersetzt_aus": "de",
+  "original": "6abb998b05ba",
+  "name": "Konolfingen",
+  "ort": "Konolfingen",
+  "in_ort": "in Konolfingen",
+  "einleitung": "Konolfingen regulates dog keeping in the municipality's Polizeireglement (police regulations). The municipality collects the dog tax on the reference date of 1 August.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, due in August",
+      "text": "You pay a dog tax every year for each dog aged six months or older. It is CHF 100 per animal. The municipality collects it on a reference date: anyone who lives in Konolfingen on 1 August and keeps a dog older than six months must pay the tax. It always falls due in August for the current year. Owners who are already registered receive an invoice automatically. Dogs listed in the Polizeireglement are exempt (proof required).",
+      "quellen": [
+        "be_konolfingen_hundewesen",
+        "be_konolfingen_polr"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "user account with the municipality",
+      "text": "New dog owners open a user account for Amicus with the municipality. You report a transfer, a takeover and a death in Amicus. You can also report a death to the Einwohnerdienste / Sicherheit department (residents' registration office / security). Telephone: 031 790 45 45.",
+      "quellen": [
+        "be_konolfingen_hundewesen"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "do not let dogs run free unsupervised",
+      "text": "On public land you must not let your dog run free unsupervised. The municipal council can designate places, squares and streets where dogs must be kept on a leash (lead) (leash requirement). The Polizeireglement does not say which places the municipal council has designated. Status of the Polizeireglement: 1 January 2013.",
+      "quellen": [
+        "be_konolfingen_polr"
+      ]
+    }
+  ]
+}

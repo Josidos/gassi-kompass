@@ -1,0 +1,55 @@
+{
+  "id": "gryon",
+  "kanton": "vd",
+  "bfs": 5405,
+  "uebersetzt_aus": "fr",
+  "original": "6bc8a3f3689b",
+  "name": "Gryon",
+  "ort": "Gryon",
+  "in_ort": "in Gryon",
+  "einleitung": "In Gryon the rules on dogs are in the municipality's general police regulations. The municipality also keeps the annual dog census.",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 100 per year per dog",
+      "text": "For each dog you pay the municipal tax every year, set at CHF 100 per dog. It is owed by every owner living in the municipality on 1 January of the tax year. Half the tax is charged for dogs that arrived after 30 June and for dogs that died, were sold or left the municipality before 30 June. Exemptions are possible for people receiving AVS-AI (old-age and disability insurance) supplementary benefits and for avalanche dogs or public-service dogs holding the certificate, on presentation of proof. In addition there is a cantonal dog tax, which the municipality states as CHF 100 per dog.",
+      "quellen": [
+        "vd_gryon_chiens",
+        "vd_gryon_taxes"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipality, within two weeks",
+      "text": "Every dog owner reports the birth, acquisition, transfer or death of the animal to the competent municipal authority within two weeks, as well as any change of address. The dog must be identified by a microchip implanted by a vet. After that, you register with the municipality with the dog's passport and the municipality issues an identification number from the federal AMICUS platform. Municipal administration: tel. +41 24 498 00 30.",
+      "quellen": [
+        "vd_gryon_police",
+        "vd_gryon_chiens"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, school playgrounds and grounds, food shops, markets, beaches",
+      "text": "According to the general police regulations, animal owners take all necessary measures to prevent their animals from entering cemeteries, school playgrounds and grounds, food shops, markets, beaches and public bathing facilities. This also applies to sports or leisure facilities designated by the Municipalité (municipal council). Animals must also not roam or wander on public land. Version: proposal of the municipal council (préavis municipal) of 3 November 2017.",
+      "quellen": [
+        "vd_gryon_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public roads",
+      "text": "Animal owners take all necessary measures to stop their animals soiling public roads, pavements, parks and promenades. Owners who pick up the mess immediately cannot be punished.",
+      "quellen": [
+        "vd_gryon_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 150 for excrement, CHF 70 dog in a cemetery",
+      "text": "On public land or its surroundings, depositing, spreading or pouring out human or animal excrement, directly or indirectly, costs a fixed penalty of CHF 150. In a cemetery or columbarium, bringing in dogs or other animals costs CHF 70. The police and sworn members of the municipal staff can impose these fines.",
+      "quellen": [
+        "vd_gryon_police"
+      ]
+    }
+  ]
+}
