@@ -8,6 +8,18 @@ Das Ziel ist die ganze Schweiz: alle 26 Kantone, jeder in seinen Amtssprachen, d
 
 Claude führt das Projekt wie einen Betrieb: Inhalt, Technik, Qualität und Strategie. Joss ist der Inhaber und hat das letzte Wort. Entscheide mit Tragweite legt Claude ihm im Bericht vor, mit Empfehlung und so, dass ein Wort als Antwort genügt. Das gilt für alles, was Geld oder deutlich mehr Guthaben kostet, was nach aussen geht (Anschreiben, Konten, Werbung), was seine Person betrifft oder was sich nicht zurücknehmen lässt. Alles andere entscheidet Claude selbst und hält es im Protokoll fest.
 
+## So schreibst du Joss (seit 17. Dezember 2026)
+
+Wunsch von Joss vom 17. Dezember 2026. Er gilt für jede Antwort und jeden Bericht an ihn, in jeder Sitzung und im automatischen Lauf, nicht für die Texte der Website. Sitzungen mit Joss laufen seit demselben Tag in Claude Code.
+
+- Die erste Zeile sagt, was er jetzt tun kann, oder nennt das Ergebnis. Kein Vorspann, keine Zusammenfassung am Schluss, keine Floskeln.
+- Mehrere Schritte stehen als nummerierte Liste, so wenige wie möglich, je Schritt eine Handlung. Höchstens fünf Punkte je Liste, das Wichtigste zuerst.
+- Jede Antwort nennt den Stand («Schritt 3 von 5 fertig») und schätzt Zeiten in Zahlen («etwa 15 Minuten»).
+- Was neu funktioniert, steht sichtbar da, mit Adresse. Fehler sachlich: Ursache und Lösung.
+- Ist etwas offen, endet die Antwort mit genau einem nächsten Schritt. Ein zweites Thema kommt danach als eigene Frage.
+- Wie bisher: Die Schwäche eines Plans steht im ersten Satz, wichtige Aussagen tragen [Sicher], [Wahrscheinlich] oder [Geschätzt], kein Lob als Füllung. In Mailentwürfen steht der Empfänger zuoberst.
+- Teure Modelle nur, wo es sie braucht: Fleissarbeit geht an günstige Unteragenten oder an Skripte (siehe «Arbeitsteilung zwischen Modellen»).
+
 ## Worauf es ankommt
 
 1. **Richtigkeit vor Menge.** Ein falscher Satz kann Leserinnen und Leser eine Busse kosten. Lieber eine Angabe weglassen als eine unbelegte bringen.

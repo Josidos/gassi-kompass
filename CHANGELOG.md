@@ -2,6 +2,15 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-17, Sitzung am späten Nachmittag: Staffel «Themenfelder» begonnen und an Claude Code übergeben
+
+- Entscheid von Joss (16:31 Uhr): Staffel von Unteragenten. Ziel: `wild` für die 20 offenen Kantone und `aufgabe` für alle 26, übersetzt und veröffentlicht.
+- Erledigt: Fünf `quellenleser` haben die amtlichen Adressen gesucht (je rund 45'000 Token, rund eine Minute). 165 Einträge in der Abholliste, der Abholdienst hat 125 Texte geholt. Bern (15 Einträge, `robots.txt` nicht lesbar) und Schwyz (7, gesperrt) fehlen ganz, bei Graubünden die sechs Erlasse von gr-lex.gr.ch.
+- Geschrieben, nicht abgenommen: `aufgabe` für AG, LU, SG und BL, GL, NW (zwei Agenten auf Opus, je 5 bis 6 Minuten, 133 Zitate). Liegt auf den Zweigen `staffel-tf-w1a` und `staffel-tf-w1b`, nicht auf `main`. Auf der Website ist davon nichts.
+- Neu: `tools/staffel/auftrag-themenfeld.md` (Auftrag der Schreib-Läufe) und `tools/staffel/abnahme_feld.py` (sucht jedes Zitat im Text und zeigt jedes Feld mit seinen Belegen).
+- Übergabe (Entscheid von 16:51 Uhr, Sitzungen laufen ab jetzt in Claude Code): `backlog/vorgabe-themenfelder.md` nennt Stand, Schritte und Aufträge, `backlog/staffel-themenfelder/` die zehn Aufgaben der Welle 2. Diese Sitzung arbeitet nicht weiter an der Staffel.
+- Handbuch: `CLAUDE.md`, neuer Abschnitt «So schreibst du Joss».
+
 ## 2026-12-17, Sitzung am Nachmittag: Mails an Ämter und Hundeschulen
 
 - Neue Regel: Claude verschickt die Mails wieder selbst, über das Webmail im Browser von Joss, jede Runde nach seinem Ja (Wortlaut in `handbuch/freigaben.md`, 02:48 und 13:58 Uhr). Handbuch nachgeführt: `CLAUDE.md` («Was nur Joss tun kann», «Verbreitung und Kontakt nach aussen»), `handbuch/kontakt.md` («Senden», «Versand im Webmail», «Zustellung», «Wer schreibt», «Zweite Runde»).
@@ -75,12 +84,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Abnahme: Bilder der Startseite und einer Kantons- und einer Gemeindeseite bei 390 Pixeln angesehen, Skripte durchsucht (Speicher nur in `try/catch`, Abrufe nur von eigenen `/assets/…`, Standort nur nach dem Druck). Abweichungen von der Vorgabe, übernommen: Der Knopf hängt als Lesezeichen über dem Titel statt daneben (daneben wären am Telefon 643 von 783 Titeln eine Zeile länger geworden), die Fehlerseite bekommt nichts davon.
 - Noch in Arbeit: das Gerüst für die Themen Reisen, Wild und Weide und Hunde mit besonderer Aufgabe.
 - Nicht gelungen: Die 15 zusammengeführten Arbeitszweige der Sitzung (`en-01` bis `en-13`, `umbau-vergleich`, `umbau-zonenliste`) lassen sich aus der Sitzung nicht löschen, GitHub lehnt es über den Zugang der Sitzung ab (403). Sie stören nicht: Veröffentlicht wird nur `main`. Löschen kann sie Joss auf GitHub unter «Branches».
-
-## 2026-12-16, Sitzung am Nachmittag: Kantonsvergleich und Liste der Hundezonen
-
-- Zwei der vier Umbauten aus der Nacht sind abgenommen und veröffentlicht. Gebaut hat sie je ein Unteragent auf Opus in einem eigenen Klon und Zweig nach seiner Vorgabe, die Sitzung hat die Zweige zusammengeführt (ein Konflikt in der Seitenliste von `tests/tippflaechen.js`, von Hand gelöst), neu gebaut und getestet. Beide Vorgaben sind gelöscht.
-- Neu: **Zwei Kantone vergleichen**, `/vergleich/` in vier Sprachen (`seite_vergleich()`, `assets/vergleich.js`). Zwei Kantone wählen, sieben Themen nebeneinander, nur aus `karten`, `vergleich` und `wald`. Der Vermerk «unterschiedlich geregelt» steht nur, wo der Generator den Unterschied sicher kennt (Ton bei Haftpflicht, Kurs und Rassen, Daten zum Wald), die Seite schreibt nie «gleich». `/vergleich/#zh-be` wählt beide Kantone vor. Jede Kantonsseite verlinkt die Seite mit ihrem Kanton, die Startseite führt sie unter den Themen.
-- Neu: **Liste der Hundezonen** auf `/zh/zuerich/karte/` und ihren Sprachfassungen (`zonenliste()`, `assets/zonenliste.js`): alle 728 Flächen nach Art gruppiert, mit Suchfeld und Wahl der Art, ohne Karte und ohne fremden Abruf benutzbar. Vorher waren 721 Flächen nur mit Zeiger oder Finger auf der Karte erreichbar. Mit geladener Karte zeigt jeder Eintrag «Auf der Karte zeigen». Die Seite ist jetzt 110 bis 135 kB gross (vorher rund 11 kB).
-- Abnahme: Bilder beider Umbauten bei 390 Pixeln angesehen (hell und dunkel), Skripte gelesen (kein Abruf, Text nur mit `textContent`). Nachgebessert auf Verlangen der Sitzung: Beim Filtern nennt die Zeile jeder Gruppe die Treffer («9 von 69 Flächen mit Leinenpflicht»).
-- Noch in Arbeit: das Gerüst für die Themen Reisen, Wild und Weide und Hunde mit besonderer Aufgabe sowie gemerkte Orte und «Standort verwenden». Beide Unteragenten wurden um 02:45 Uhr vom Nutzungslimit unterbrochen (15 Agenten gleichzeitig waren zu viel für das Fenster von fünf Stunden) und arbeiten seit 14:00 Uhr weiter.
 
