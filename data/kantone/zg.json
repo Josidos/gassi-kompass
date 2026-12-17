@@ -118,5 +118,35 @@
       "zg_leistungsvereinbarungen",
       "ch_chch_fund"
     ]
+  },
+  "wild": {
+    "text": "Im Kanton Zug ist es verboten, Hunde ausserhalb der ordentlichen Jagd jagen zu lassen. Ein Hund, der beim Wildern angetroffen wird, kann von der Wildhut erlegt werden. Im Wald und am Waldrand gilt vom 1. April bis 31. Juli eine Leinenpflicht.",
+    "punkte": [
+      "Wildert dein Hund, ersetzt du dem Kanton den Schaden am Wildbestand und vergütest die Aufwendungen.",
+      "Die Störung der Wildtiere ist verboten.",
+      "In Naturschutzgebieten gilt laut Veterinärdienst eine Leinenpflicht, teils sind Hunde dort gar nicht erlaubt.",
+      "Übersteigen Störungen in Wildeinstandsgebieten das erträgliche Mass, kann die Direktion des Innern den Zutritt zu diesen Gebieten zeitlich beschränken.",
+      "Wer vorsätzlich gegen das Jagdgesetz oder die Verordnungen dazu verstösst, wird mit Busse bis CHF 20 000 bestraft. Auch fahrlässiges Handeln wird mit Busse bestraft."
+    ],
+    "quellen": [
+      "zg_jagdv",
+      "zg_jagdg",
+      "zg_hunde_seite",
+      "zg_wald"
+    ]
+  },
+  "aufgabe": {
+    "text": "Die Jagdverordnung des Kantons Zug legt fest, welche Hunde auf der Jagd zugelassen sind. Für die Nachsuche braucht der Hund eine bestandene Prüfung, für das Vorstehen, das Apportieren und die Wasserarbeit eine geeignete Ausbildung.",
+    "punkte": [
+      "Nachsuche auf beschossenes Wild: nur erfolgreich geprüfte Hunde, Mindeststandard ist die TKJ 500-m-Übernachtfährte.",
+      "Vorstehen, Apportieren und Wasserarbeit: Jagdgebrauchshunde mit einer geeigneten Ausbildung. Welche Ausbildungen geeignet sind, bezeichnet die Direktion des Innern in den Jagdbetriebsvorschriften.",
+      "Niederwildjagd auf das Haarwild: spur- oder fährtenlaute Jagdgebrauchshunde.",
+      "Je Patentinhaberin oder Patentinhaber darf höchstens ein Jagdhund eingesetzt werden. Am Bau darf gleichzeitig nur ein Hund zum Einsatz kommen.",
+      "Die Direktion des Innern kann Jägerinnen und Jägern bewilligen, ihre Hunde zum Anlernen oder für eine Prüfung in den ersten drei Augustwochen im Jagdgebiet nach Wild suchen zu lassen.",
+      "Bei der Jagd auf Hirsche und anderes Hochwild dürfen Hunde an der Leine mitgeführt werden, sofern die Jagdbetriebsvorschriften für die Jagd auf Schwarzwild nichts anderes vorsehen."
+    ],
+    "quellen": [
+      "zg_jagdv"
+    ]
   }
 }
