@@ -197,5 +197,38 @@
       "tg_vet_pgh",
       "tg_formulare_pgh"
     ]
+  },
+  "wild": {
+    "text": "Im Kanton Thurgau führst du deinen Hund vom 1. April bis 31. Juli im Wald und am Waldrand an der Leine. Hunde, die beim Reissen eines Wildtieres angetroffen werden, können ohne Verwarnung sofort abgeschossen werden. Hunde, die wiederholt bei der Verfolgung von Wildtieren angetroffen werden, dürfen abgeschossen werden.",
+    "punkte": [
+      "Ist die Halterin oder der Halter ohne weiteres zu ermitteln oder ist der Hund als Jagd-, Blinden-, Sanitäts- oder Polizeihund erkennbar, darf er erst nach schriftlicher Verwarnung der Halterin oder des Halters abgeschossen werden.",
+      "Laut Jagdgesetz können Organe der Jagdpolizei oder Mitglieder der Jagdgesellschaft Hunde abschiessen, die bei der Verfolgung von Wild im Wald angetroffen werden.",
+      "Der Abschuss eines Hundes ist unverzüglich der Jagd- und Fischereiverwaltung und der Kantonspolizei zu melden.",
+      "Dein Hund darf in Wäldern und an Waldrändern nicht unbeaufsichtigt sein. Lässt du ihn dort unbeaufsichtigt herumstreunen, beträgt die Ordnungsbusse CHF 200.",
+      "Führst du deinen Hund vom 1. April bis 31. Juli im Wald oder am Waldrand ohne Leine mit, beträgt die Ordnungsbusse CHF 100."
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev",
+      "tg_jagdg",
+      "tg_jagdv"
+    ]
+  },
+  "aufgabe": {
+    "text": "Im Kanton Thurgau gilt die Leinenpflicht vom 1. April bis 31. Juli im Wald und am Waldrand nicht für Jagd- und Herdenschutzhunde sowie Diensthunde der Polizei und des Rettungswesens im Einsatz und bei der Ausbildung. Als Nutzhunde von der Hundesteuer befreit sind Dienst-, Blindenführ-, Behinderten-, Rettungs-, Herdenschutz-, Treib- und Jagdhunde, wenn du den Nachweis erbringst. Über die Befreiung entscheidet die Gemeinde.",
+    "punkte": [
+      "Diensthunde: Hunde, die die Schweizer Armee, das Bundesamt für Zoll- und Grenzsicherheit (BAZG) oder die Polizei für dienstliche Zwecke einsetzt, und Hunde für tierseuchen-, umwelt-, forst- oder jagdpolizeiliche Zwecke. Nachweis ist eine Bestätigung der zuständigen Stelle.",
+      "Blindenführ- und Behindertenhunde: Hunde, die eine sehbehinderte oder eine körperlich oder geistig eingeschränkte Person oder jemand aus ihrem Haushalt hält und auf die diese Person für ihren Alltag angewiesen ist, bei Behindertenhunden auch zur Milderung ihrer Gebrechen. Nachweis ist eine Bestätigung der zuständigen IV-Stelle oder des behandelnden Arztes.",
+      "Rettungshunde: Hunde, die als Sanitäts-, Katastrophen-, Suchhunde oder Ähnliches im Rettungswesen eingesetzt werden. Nachweis ist eine Bestätigung der Rettungsorganisation.",
+      "Herdenschutzhunde: Nachweis sind die bestandene Prüfung zur Eignung zum Herdenschutzhund und die Kennzeichnung als «anerkannter Herdenschutzhund» in der Datenbank nach dem Tierseuchengesetz. Treibhunde: Hunde, die gewerblich gehaltene Nutztiere treiben und einer von der FCI anerkannten Treibhunderasse oder einer Schweizer Sennenhunderasse angehören oder Mischlinge zwischen diesen Rassen sind. Nachweis sind eine Bestätigung des Landwirtschaftsamts und ein Abstammungsnachweis.",
+      "Jagdhunde: Hunde, die eine jagdberechtigte Person hält und die für die Jagd oder die Nachsuche zugelassen sind. Nachweis ist die gültige Jagdkarte.",
+      "Ein Hund, der einmal von der Steuer befreit ist, bleibt es bis zu seinem Tod.",
+      "Nachsuche: Hunde dürfen jederzeit zur Nachsuche auf beschossene oder verletzte Wildtiere eingesetzt werden. Sie brauchen dafür eine Zulassung der Jagd- und Fischereiverwaltung und müssen jährlich an mindestens einer in der Schweiz organisierten Schweisshundeübung teilnehmen."
+    ],
+    "quellen": [
+      "tg_hundeg",
+      "tg_hundev",
+      "tg_jagdv"
+    ]
   }
 }
