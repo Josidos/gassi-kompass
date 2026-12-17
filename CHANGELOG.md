@@ -2,6 +2,27 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-17, Nacht: Nachprüfung der fälligen Originalfassungen, Teil Gemeinden
+
+- Auftrag von Joss: alle 66 fälligen Originalfassungen nachprüfen. 53 davon sind Gemeinden. Jede Angabe wurde mit den heute abgerufenen Texten verglichen (Abholdienst, Browser, WebFetch), eingescannte Dokumente am Seitenbild. Verglichen haben Sonnet-Agenten mit wörtlichen Zitaten, ein Skript hat die Zitate im Text gesucht, jede Abweichung hat die Sitzung am Original geprüft.
+- Nachgeprüft, Datum auf heute gesetzt: 39 Gemeinden.
+- Geändert, in allen vier Sprachen:
+  - Thalwil: Gesuch um reduzierte Abgabe, alt bei der Sicherheitskommission, neu bei der Einwohnerkontrolle, jedes Jahr und mit Einsatzbescheinigung.
+  - Horw: Leine in der Villa Krämerstein, alt «bei Anlässen», neu bei Benutzung des Sockelgeschosses mit der Terrasse.
+  - Rheinfelden: Adresse Marktgasse 16 gestrichen (nicht belegt), Meldung von Abgabe und Tod alt als Pflicht, neu als Bitte der Stadt.
+  - Monthey und Collombey-Muraz: Fourrière nur, wenn die öffentliche Sicherheit oder der Tierschutz es rechtfertigt (Bedingung fehlte).
+  - Pully: Steuersätze gelten unverändert für 2026 und neu auch 2027.
+  - Gland: Leinenpflicht im Wald und auf den benachbarten Wiesen vom 1. April bis 15. Juli ergänzt.
+  - Thônex: Leine innerorts auf öffentlichem Grund ergänzt.
+  - Murten: Leinenpflicht im Wald vom 1. April bis 15. Juli ergänzt.
+  - Prilly: Verbot von Tieren im Friedhof ergänzt (Prescriptions, Art. 19).
+  - Ostermundigen: Verbot des freien Laufenlassens, alt «Park- und Grünanlagen», neu «Parkanlagen und Spielplätze».
+  - Oftringen: Leinenpflicht im Wald und am Waldrand vom 1. April bis 31. Juli und Stichtag 1. Mai ergänzt, nicht belegte Angaben zum Formular gestrichen. Prüfdatum bleibt alt (siehe unten).
+- Neue Adressen von Quellen: Winterthur (drei), Pully (eine), Wallisellen (Gebührentarifreglement in der Fassung vom 8. Dezember 2026, Beträge unverändert).
+- Nicht gelungen, Prüfdatum unverändert, weil mindestens eine Quelle gesperrt oder nicht abrufbar ist: Arbon, Volketswil, Nyon, Andermatt, Naters, Crans-Montana, Zofingen, Oftringen, Hochdorf, Kriens, Stäfa, Onex, Zürich (Vollzugsvorschriften). Yverdon-les-Bains: Das Datum des Beschlusses vom 30. Oktober 2025 steht in keinem abgerufenen Text, sonst stimmt alles.
+- Zu beobachten: Reinach BL, das Polizeireglement gilt laut Quelle nur bis 31.12.2026. Meilen nennt für die Meldung 14 Tage, der Kanton 10. Prilly: Art. 10 der Prescriptions (1999) erlaubt Freilauf im Wald Montolivet, kantonal gilt vom 1. April bis 15. Juli die Leine, darum nicht aufgenommen; im Friedhof büsst das Reglement von 2018 auch Hunde ohne kurze Leine, obwohl Art. 19 Tiere verbietet.
+- OmniRoute: Versuch mit Textvergleichen abgebrochen, das Gratis-Kontingent war nach wenigen Antworten aufgebraucht. Kein Ergebnis daraus verwendet.
+
 ## 2026-12-17, später Abend: Hundesteuer nach Gemeinde
 
 - Neu auf `/thema/hundesteuer/` in allen vier Sprachen: Abschnitt «Hundesteuer nach Gemeinde» mit 222 Gemeinden in 23 Kantonen, Wert wörtlich aus der Karte der Gemeinde, ohne Rang (Auftrag von Joss: Gassi-Kompass in dieser Sitzung weiter ausbauen). Keine neue Angabe. Zweck: eine Übersicht, die andere Websites verlinken können. Gebaut von einem Agenten nach Vorgabe, Code, Sätze und Telefonbild von der Sitzung abgenommen.
@@ -62,12 +83,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Geprüft: `build.py --check` in Ordnung (26 Kantone, 234 Gemeinden, 987 Quellen, keine Übersetzung offen). `node tests/seiten.js`: «In Ordnung: 1105 Seiten in 2 Breiten und die Suche geprüft». `node tests/tippflaechen.js`: 27 Seiten, 3191 Ziele, keines unter 40 Pixeln. 52 Seitenbilder vor und nach dem Umbau: geändert nur deutsche Seiten mit den zwei neuen Themennamen, drei davon bei 390 Pixeln angesehen. Kein Titel und keine Beschreibung doppelt.
 - Offen, klein: `/quellen/` verschiebt sich beim Laden stark (0,38 in der Labormessung), `backlog/spaeter.md`.
 - Nachtrag 02:31 Uhr, Auftrag von Joss: In der Search Console Indexierung beantragt für elf Seiten: `/be/`, `/zg/`, `/ju/`, `/ow/`, `/ai/`, `/thema/hundesteuer/`, `/thema/haftpflicht/`, `/fr-ch/`, `/fr-ch/thema/hundesteuer/`, `/sg/st-gallen/`, `/vs/sion/` (`/zg/`, `/ow/`, `/vs/sion/` und `/fr-ch/thema/hundesteuer/` kannte Google noch gar nicht). Showcase bei opendata.swiss eingereicht. Mails an die drei Ämter mit Durchsicht (Bern, beide Appenzell, Luzern) mit der Bitte um einen Link entworfen, Joss verschickt sie.
-
-## 2026-12-16, Sitzung am Nachmittag: Rasse nachschlagen
-
-- Neu: **Rasse nachschlagen** auf `/thema/rassen/` und ihren Fassungen in vier Sprachen (`rassensuche()`, `assets/rassen.js`). Name eintippen, die Seite zeigt je Kanton wörtlich die passenden Einträge der Rasseliste und die passenden Sätze der Karte «Rassen», mit Marke, Kurzangabe und Link auf die Kantonsseite. Durchsucht werden nur die 13 Kantone, deren Karte eine Liste mit Bewilligung oder Verbot hat. Darunter stehen immer die Kantone mit Liste ohne passenden Eintrag (mit ihrer Kurzangabe, zum Beispiel «Freiburg: Hunde des Typs Pitbull») und die 13 Kantone ohne Liste mit ihrer Kurzangabe.
-- Grundsatz: Die Suche bringt keine neue Angabe auf die Seite und sagt nie «erlaubt». Ohne Treffer heisst es «Kein Eintrag mit «…» in den durchsuchten Listen und Texten», dazu der Satz, dass mehrere Kantone auch Mischlinge, Kreuzungen und Rassetypen erfassen und die Seite des Kantons massgebend ist. Keine neuen Datenfelder, keine Datei unter `data/` geändert, kein Abruf: Alle Einträge stehen versteckt in der Seite, das Skript blendet nur ein und aus.
-- Gleichbedeutende Namen (`RASSEN_NAMEN`, 28 Gruppen): Schreibweisen derselben Rasse über die vier Sprachen, zum Beispiel Amstaff und American Staffordshire Terrier, Pitbull und Pit Bull Terrier, Dogo Argentino und Argentinische Dogge. Die Tabelle erweitert nur die Eingabe. Malinois, Groenendael, Tervueren und Laekenois finden den Eintrag «Belgischer Schäferhund». «Kangal» findet den Anatolischen Hirtenhund der Tessiner Liste: Die FCI führt den Standard Nr. 331 seit dem 1. August 2018 als Kangal-Hirtenhund (Nomenklatur der FCI, über die Websuche bestätigt). Bewusst nicht verbunden: American Bully mit Pitbull (verschiedene Rassen) und «Alano» (je nach Sprache eine andere Rasse).
-- Gebaut von einem Unteragenten auf Opus nach einer Vorgabe der Sitzung (rund 380'000 Token, 31 Minuten), die Vorgabe ist gelöscht. Abnahme der Sitzung: Skript gelesen (kein Abruf, nur `textContent`), feste Texte in vier Sprachen gelesen, Bilder bei 390 und 1280 Pixeln angesehen, sechs Eingaben in vier Sprachen ausprobiert (Kangal, American Bully, Malinois, Pitbull, Cane Corso, Dobermann). Von der Sitzung geändert: Die Sätze ohne Treffer nennen «Listen und Texte» statt nur «Listen», weil Freiburg und das Wallis ihre Rassen im Text nennen, und die Namen zum Kangal.
-- Abweichungen des Unteragenten von der Vorgabe, übernommen: In einem Satz des Texts müssen die Wörter der Eingabe direkt hintereinander stehen (sonst fand «Cane Corso» im Tessin den Satz mit «cane» und «corso riconosciuto»). Passen Punkte und Sätze, erscheinen beide. Nach einer Zahl wird nie in Sätze getrennt, es erscheint dann mehr Text, nie weniger.
 
