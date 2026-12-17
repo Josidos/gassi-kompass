@@ -43,7 +43,7 @@
     ]).then(function (x) {
       orte = x[0]; daten = x[1];
       bereite();
-      status.textContent = "";
+      if (status.textContent === T.lade) status.textContent = "";
     }, function () {
       laden = null;
       status.textContent = T.fehler || "";
@@ -108,13 +108,14 @@
   }
   function liesFrage(roh) {
     var woerter = norm(roh).split(" ").filter(Boolean);
-    var stop = {}, vor = {}, vork = {};
+    var stop = {}, vor = {}, vork = {}, art = {};
+    (daten.artikel || []).forEach(function (w) { art[w] = 1; });
     daten.stop.forEach(function (w) { stop[w] = 1; });
     daten.vor.forEach(function (w) { vor[w] = 1; });
     daten.vork.forEach(function (w) { vork[w] = 1; });
     /* Kürzel eines Kantons zählt nur in Grossbuchstaben («ZH»), sonst wäre «so» oder «ge» ein Kanton */
-    var kuerzel = -1;
-    (roh.match(/\b[A-Z]{2}\b/g) || []).forEach(function (c) {
+    var kuerzel = -1, alles = roh === roh.toUpperCase();  /* ganz in Grossbuchstaben: «SO TEUER» ist kein Kürzel */
+    if (!alles) (roh.match(/\b[A-Z]{2}\b/g) || []).forEach(function (c) {
       var i = codes.indexOf(c.toLowerCase());
       if (i >= 0) kuerzel = i;
     });
@@ -125,8 +126,14 @@
         if (!refs) continue;
         var davor = i > 0 ? woerter[i - 1] : "", nachVor = !!vor[davor], nachKt = !!vork[davor];
         if (n === 1 && !nachVor && !nachKt && (stop[phrase] || phrase.length < 3 || themaVon(phrase).length)) continue;
+        /* Nach einem Artikel («im Zug», «am See») ist ein einzelnes Wort kein Ort, ausser ein Kanton, der nicht auch
+           Gemeinde heisst («im Aargau», nicht «im Zug») */
+        if (n === 1 && art[davor]) refs = refs.some(function (r) { return r.g !== undefined; }) ? [] :
+          refs.filter(function (r) { return r.k !== undefined; });
+        if (!refs.length) continue;
         var mitSeite = refs.some(function (r) { return r.g !== undefined && seiteVon(r.g); });
-        var punkte = n * 10 + (mitSeite ? 3 : 0) + (nachVor || nachKt ? 2 : 0);
+        /* Eine Zahl («2025») ist nur ein Ort, wenn kein Name passt */
+        var punkte = n * 10 + (mitSeite ? 3 : 0) + (nachVor || nachKt ? 2 : 0) - (/^[0-9]+$/.test(phrase) ? 9 : 0);
         if (!bester || punkte > bester.punkte) bester = { punkte: punkte, i: i, n: n, refs: refs, kt: nachKt, name: phrase };
       }
     }
@@ -137,12 +144,12 @@
       themaVon(w).forEach(function (tid) { if (themen.indexOf(tid) < 0) themen.push(tid); });
     });
     themen.sort(function (a, b) { return daten.o.indexOf(a) - daten.o.indexOf(b); });
-    if (themen.indexOf("wald") >= 0) themen = themen.filter(function (x) { return x !== "leine"; });
     themen = themen.slice(0, 2);
     var ort = bester ? waehleOrt(bester, kuerzel) : (kuerzel >= 0 ? { art: "k", kid: codes[kuerzel] } : null);
+    /* Anschlussfrage nur mit «und» am Anfang oder ohne weiteres Wort: «Und in Bern?», «Bern?». Nicht «Wetter in Bern?» */
     var und = rest.length && daten.und.indexOf(rest[0]) >= 0;
-    var inhalt = rest.filter(function (w) { return !stop[w] && !vor[w] && daten.und.indexOf(w) < 0; });
-    return { ort: ort, themen: themen, kurz: und || inhalt.length <= 1 };
+    var inhalt = rest.filter(function (w) { return !stop[w] && !vor[w] && !vork[w] && daten.und.indexOf(w) < 0; });
+    return { ort: ort, themen: themen, kurz: und || !inhalt.length };
   }
   /* Aus den Treffern eines Namens den gemeinten Ort: nach «Kanton» der Kanton, sonst die Gemeinde mit Seite in
      dieser Sprache, dann mit Seite in einer anderen, dann irgendeine Gemeinde, zuletzt der Kanton. */
@@ -159,10 +166,10 @@
     ];
     for (var s = 0; s < stufen.length; s++) {
       if (!stufen[s].length) continue;
-      var r = stufen[s][0], gg = orte.g[r.g], kt = {};
-      stufen[s].forEach(function (x) { kt[orte.g[x.g][1]] = 1; });
+      var r = stufen[s][0], gg = orte.g[r.g];
+      /* mehr: Name oder Postleitzahl passt auf mehrere Gemeinden, die Antwort sagt, welche gemeint ist */
       var o = { art: seiteVon(r.g) ? "g" : "gk", gi: r.g, url: seiteVon(r.g), name: gg[0], kid: codes[gg[1]],
-        ort: r.ort || "", mehr: Object.keys(kt).length > 1 };
+        ort: r.ort || "", mehr: g.length > 1 };
       if (!o.url && gg[2]) for (var l in gg[2]) { o.fremd = gg[2][l]; break; }
       return o;
     }
@@ -267,7 +274,7 @@
       antwort.insertBefore(p, antwort.children[1] || null);
     });
   }
-  function antworte(f, ausKontext) {
+  function antworte(f, ausKontext, ausThema) {
     ersatzVon = [];
     var antwort = el("div", "fr-antwort"), links = el("p", "fr-links");
     antwort.setAttribute("tabindex", "-1");
@@ -300,6 +307,7 @@
       kopf.textContent = (o.ort && norm(o.ort) !== norm(G[0]) ? o.ort + ", " : "") + G[0] +
         (K ? " · " + K[0] : "") + (namen ? " · " + namen : "");
       if (o.mehr) antwort.appendChild(el("p", "", t("mehrdeutig", { ort: G[0], kt: K ? K[0] : "" })));
+      if (ausThema) antwort.appendChild(el("p", "", t("kontext_thema", { thema: namen })));
       uebersetzt(antwort, G[4]);
       if (!themen.length) {
         antwort.appendChild(el("p", "", t("ohne_thema", { in_ort: G[2] })));
@@ -310,25 +318,41 @@
         antwort.appendChild(links);
         return antwort;
       }
-      var gk = passend(G[3], themen), kk = K ? passend(K[3], themen) : [];
-      if (!gk.length && !kk.length) { gk = passend(G[3], themen, true); kk = K ? passend(K[3], themen, true) : []; }
-      gk = gk.slice(0, 3);
-      if (gk.length) {
+      /* Zuerst das erste Thema der Frage. Hat die Gemeinde dazu eine Karte, steht sie ganz da und der Kanton als
+         Zeile. Hat nur der Kanton eine (Leine im Wald), steht seine Karte ganz da, darunter, was die Gemeinde zu den
+         übrigen Themen sagt. Gilt das verwandte Thema (ersatz), stehen Gemeinde und Kanton ganz da. */
+      var gAlle = passend(G[3], themen), kAlle = K ? passend(K[3], themen) : [], ersatz = false;
+      if (!gAlle.length && !kAlle.length) {
+        gAlle = passend(G[3], themen, true); kAlle = K ? passend(K[3], themen, true) : []; ersatz = true;
+      }
+      var gErst = ersatz ? gAlle : passend(G[3], [themen[0]]);
+      var gk = gAlle.slice(0, 3), kk = kAlle.slice(0, 2), gekuerzt = gAlle.length > 3;
+      function kantonVoll() {
+        antwort.appendChild(el("p", "", t("im_kanton", { im: K[1] })));
+        uebersetzt(antwort, K[4]);
+        kk.forEach(function (c) { antwort.appendChild(karte(c, K[2])); });
+        if (kAlle.length > 2) gekuerzt = true;
+      }
+      if (gErst.length) {
         gk.forEach(function (c) { antwort.appendChild(karte(c, o.url)); });
-        if (kk.length) {
+        if (kk.length && ersatz) kantonVoll();
+        else if (kk.length) {
           antwort.appendChild(el("p", "", t("im_kanton", { im: K[1] })));
           var zu = el("ul", "fr-zusatz");
-          kk.slice(0, 2).forEach(function (c) { zu.appendChild(zeile(c, K[2])); });
+          kk.forEach(function (c) { zu.appendChild(zeile(c, K[2])); });
           antwort.appendChild(zu);
         }
+      } else if (kk.length) {
+        kantonVoll();
+        if (gk.length) {
+          antwort.appendChild(el("p", "", t("im_kanton", { im: G[2] })));
+          gk.forEach(function (c) { antwort.appendChild(karte(c, o.url)); });
+        } else antwort.appendChild(el("p", "", t("lokal_nichts", { ort: G[0] })));
       } else {
         antwort.appendChild(el("p", "", t("lokal_nichts", { ort: G[0] })));
-        if (kk.length) {
-          antwort.appendChild(el("p", "", t("im_kanton", { im: K[1] })));
-          uebersetzt(antwort, K[4]);
-          kk.slice(0, 2).forEach(function (c) { antwort.appendChild(karte(c, K[2])); });
-        } else if (!bundKarten(antwort, themen, true)) antwort.appendChild(el("p", "", T.keine_angabe));
+        if (!bundKarten(antwort, themen, true)) antwort.appendChild(el("p", "", T.keine_angabe));
       }
+      if (gekuerzt) antwort.appendChild(el("p", "", T.mehr_karten));
       ersatzSatz(antwort);
       links.appendChild(link(o.url + (gk.length ? "#" + gk[0][5] : ""), t("zur_seite", { name: G[0] })));
       if (K && kk.length) links.appendChild(link(K[2], t("zur_seite", { name: K[0] })));
@@ -340,6 +364,8 @@
     /* Kanton, oder Gemeinde ohne eigene Seite in dieser Sprache: die Regeln des Kantons */
     var name = o.art === "gk" ? o.name : (K ? K[0] : o.kid.toUpperCase());
     kopf.textContent = (o.art === "gk" && K ? name + " · " + K[0] : name) + (namen ? " · " + namen : "");
+    if (o.mehr) antwort.appendChild(el("p", "", t("mehrdeutig", { ort: o.name, kt: K ? K[0] : "" })));
+    if (ausThema) antwort.appendChild(el("p", "", t("kontext_thema", { thema: namen })));
     if (o.art === "gk") {
       if (o.fremd) {  /* Seite nur in einer anderen Sprache */
         links.appendChild(link(o.fremd, t("zur_seite", { name: o.name })));
@@ -351,6 +377,7 @@
       return antwort;
     }
     uebersetzt(antwort, K[4]);
+    var gekuerzt2 = false;
     if (!themen.length) {
       antwort.appendChild(el("p", "", t("ohne_thema", { in_ort: K[1] })));
       var liste = el("ul", "fr-zusatz");
@@ -359,10 +386,12 @@
     } else {
       var kk2 = passend(K[3], themen);
       if (!kk2.length) kk2 = passend(K[3], themen, true);
+      if (kk2.length > 2) gekuerzt2 = true;
       kk2 = kk2.slice(0, 2);
       if (kk2.length) kk2.forEach(function (c) { antwort.appendChild(karte(c, K[2])); });
       else if (!bundKarten(antwort, themen, true)) antwort.appendChild(el("p", "", T.keine_angabe));
     }
+    if (gekuerzt2) antwort.appendChild(el("p", "", T.mehr_karten));
     ersatzSatz(antwort);
     links.appendChild(link(K[2], t("zur_seite", { name: K[0] })));
     themaLinks(links, themen);
@@ -376,20 +405,23 @@
     text = String(text || "").trim().slice(0, 200);
     if (!text) return;
     lade().then(function () {
-      var f = liesFrage(text), ausKontext = false;
+      var f = liesFrage(text), ausKontext = false, ausThema = false;
       var nurBund = f.themen.length && f.themen.every(function (x) { return x === "reisen"; });
       if (!f.ort && f.themen.length && !nurBund && letzter.ort) { f.ort = letzter.ort; ausKontext = true; }
-      if (f.ort && !f.themen.length && f.kurz && letzter.themen.length && f.ort !== letzter.ort) f.themen = letzter.themen;
+      if (f.ort && !f.themen.length && f.kurz && letzter.themen.length && f.ort !== letzter.ort) {
+        f.themen = letzter.themen;
+        ausThema = true;
+      }
       if (f.ort) letzter.ort = f.ort;
       if (f.themen.length) letzter.themen = f.themen;
       var du = el("p", "fr-du");
-      du.textContent = text;
-      du.setAttribute("aria-label", (T.du || "") + ": " + text);
+      du.appendChild(el("span", "fr-vh", (T.du || "") + ": "));
+      du.appendChild(document.createTextNode(text));
       verlauf.appendChild(du);
-      var a = antworte(f, ausKontext);
+      var a = antworte(f, ausKontext, ausThema);
       verlauf.appendChild(a);
       a.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-    }, function () { /* Status nennt den Fehler */ });
+    }, function () { if (!feld.value) feld.value = text; /* Status nennt den Fehler */ });
   }
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
@@ -466,8 +498,10 @@
     mic.focus();
     starte();
   });
-  hinweis.querySelector("[data-frage-mic-nein]").addEventListener("click", function () {
+  function micNein() {
     hinweis.hidden = true;
     feld.focus();
-  });
+  }
+  hinweis.querySelector("[data-frage-mic-nein]").addEventListener("click", micNein);
+  hinweis.addEventListener("keydown", function (ev) { if (ev.key === "Escape") micNein(); });
 })();

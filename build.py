@@ -3142,7 +3142,7 @@ def seite(pfad, titel, beschr, inhalt, krumen, stand, benutzt, Q, index=True, al
 <p>{S["fuss_recht"]}</p>
 <p>{S["fuss_fehler"].format(mail=mail)}</p>
 {quellen}
-<nav aria-label="{S["fussnav"]}"><a href="{start}">{S["nav_suche"]}</a><a href="{bund_ziel()[1]}">{S["nav_schweiz"]}{in_sprache(bund_ziel()[0])}</a><a href="{start}#vergleich">{S["nav_vergleich"]}</a><a href="{start}quellen/">{S["nav_quellen"]}</a><a href="{start}ueber/">{S["nav_ueber"]}</a></nav>
+<nav aria-label="{S["fussnav"]}"><a href="{start}">{S["nav_suche"]}</a>{frage_fuss()}<a href="{bund_ziel()[1]}">{S["nav_schweiz"]}{in_sprache(bund_ziel()[0])}</a><a href="{start}#vergleich">{S["nav_vergleich"]}</a><a href="{start}quellen/">{S["nav_quellen"]}</a><a href="{start}ueber/">{S["nav_ueber"]}</a></nav>
 </footer>
 </div>
 <script src="/assets/heute.js" defer></script>
@@ -3170,6 +3170,7 @@ def seite_start(Q):
     inhalt = f"""<section class="hero">
 <h1>{S["start_h1"]}</h1>
 {suche(standort=True)}
+{frage_link()}
 {meine_orte()}
 <p class="lede">{S["start_lede"]}</p>
 {hinweis_seite()}
@@ -4199,8 +4200,7 @@ FR_WOERTER = {
         "wald": ["wald", "walde", "walder", "waldrand*", "brutzeit*", "setzzeit*"],
         "freilauf": ["freilauf*", "frei", "auslauf*", "hundezone*", "hundewiese*", "hundepark*", "rennen"],
         "zutritt": ["zutritt*", "verbot", "verboten", "spielplatz*", "friedhof*", "schulanlage*", "schulhaus*",
-                    "pausenplatz*", "badi", "badeanstalt*", "strandbad*", "schwimmbad*", "betreten", "mitnehmen",
-                    "restaurant*", "laden", "einkaufen"],
+                    "pausenplatz*", "badi", "badeanstalt*", "strandbad*", "schwimmbad*", "betreten"],
         "steuer": ["steuer*", "hundesteuer*", "taxe", "hundetaxe*", "abgabe*", "gebuhr*", "kostet", "kosten", "preis",
                    "zahlen", "bezahlen", "teuer", "hundemarke*"],
         "anmeldung": ["anmeld*", "registr*", "chip*", "mikrochip*", "amicus", "ummeld*", "abmeld*"],
@@ -4222,21 +4222,20 @@ FR_WOERTER = {
         "aufgabe": ["assistenzhund*", "blindenhund*", "fuhrhund*", "diensthund*", "rettungshund*", "therapiehund*",
                     "jagdhund*", "hundesport*", "agility"],
         "reisen": ["reise*", "ausland*", "ferien", "urlaub", "einreise*", "zoll", "tollwut*", "heimtierpass*", "grenze"],
-        "umzug": ["umzug*", "umzieh*", "zuzug*", "zuzieh*", "zugezogen", "ziehe", "ziehen"],
+        "umzug": ["umzug*", "umzieh*", "zuzug*", "zuzieh*", "zugezogen"],
     },
     "fr": {
         "leine": ["laisse*", "attache*", "tenu", "tenir"],
         "wald": ["foret*", "bois", "lisiere*", "nidification", "reproduction"],
         "freilauf": ["liberte", "libre*", "lacher", "detache*", "courir", "ebats", "caniparc*"],
-        "zutritt": ["acces", "interdit*", "interdiction*", "cimetiere*", "jeux", "piscine*", "plage*", "restaurant*",
-                    "magasin*", "entrer"],
+        "zutritt": ["acces", "interdit*", "interdiction*", "cimetiere*", "jeux", "piscine*", "plage*", "entrer"],
         "steuer": ["impot*", "taxe*", "coute", "cout*", "prix", "payer", "combien", "emolument*", "medaille*"],
         "anmeldung": ["annonce*", "annoncer", "inscri*", "enregistr*", "puce*", "amicus", "declarer", "declaration*",
                       "identification"],
         "kot": ["crotte*", "dejection*", "excrement*", "caca", "ramasser", "sachet*"],
         "bussen": ["amende*", "contravention*", "sanction*", "penalite*", "puni*"],
         "haft": ["assurance*", "rc", "responsabilite*", "assurer"],
-        "kurs": ["cours", "formation*", "education*", "educateur*", "ecole", "attestation*"],
+        "kurs": ["cours", "formation*", "education*", "educateur*", "attestation*"],
         "rassen": ["race*", "dangereux", "dangereuse*", "molosse*", "combat", "pitbull*", "rottweiler*"],
         "maulkorb": ["museliere*", "museler", "muselee*"],
         "vermisst": ["perdu*", "disparu*", "egare*", "fugue*", "trouve*", "echappe*", "errant*"],
@@ -4252,14 +4251,14 @@ FR_WOERTER = {
         "wald": ["bosco", "boschi", "foresta*", "nidificazione", "riproduzione"],
         "freilauf": ["svago", "sgambamento", "sgambatura", "liberta", "libero", "libera", "correre"],
         "zutritt": ["accesso", "vietato", "vietati", "divieto*", "cimitero*", "giochi", "piscina*", "spiaggia*", "lido",
-                    "ristorante*", "negozio*", "entrare"],
+                    "entrare"],
         "steuer": ["imposta*", "tassa*", "tasse", "costa", "costo*", "prezzo", "pagare", "quanto", "contrassegno",
                    "medaglietta"],
         "anmeldung": ["notifica*", "notificare", "registr*", "annunci*", "iscri*", "microchip", "chip", "amicus"],
         "kot": ["escrementi", "deiezion*", "feci", "bisogni", "cacca", "raccogliere", "sacchett*"],
         "bussen": ["multa", "multe", "contravvenzion*", "sanzion*"],
         "haft": ["assicurazion*", "rc", "responsabilita", "assicurare"],
-        "kurs": ["corso", "corsi", "formazione", "educazione", "attestato", "scuola"],
+        "kurs": ["corso", "corsi", "formazione", "educazione", "attestato"],
         "rassen": ["razza", "razze", "pericolos*", "pitbull*", "rottweiler*", "combattimento"],
         "maulkorb": ["museruola*"],
         "vermisst": ["smarrit*", "scomparso", "scomparsa", "fuggit*", "scappat*", "perso", "persa", "trovato", "trovata",
@@ -4278,7 +4277,7 @@ FR_WOERTER = {
         "wald": ["forest*", "woods", "woodland*", "nesting"],
         "freilauf": ["off", "offleash", "free", "run", "running", "loose"],
         "zutritt": ["allowed", "banned", "ban", "forbidden", "prohibited", "access", "cemetery", "playground*",
-                    "school*", "pool", "beach", "restaurant*", "shop*", "enter"],
+                    "pool", "beach", "enter"],
         "steuer": ["tax*", "fee", "fees", "cost*", "price", "pay", "much"],
         "anmeldung": ["regist*", "microchip*", "chip", "amicus"],
         "kot": ["poo*", "mess", "faeces", "feces", "droppings", "excrement", "bag", "bags", "pick"],
@@ -4300,6 +4299,10 @@ FR_WOERTER = {
 # Wörter vor einem Ort («in Wald») und vor einem Kanton («Kanton Bern»), normiert.
 FR_VOR_ORT = {"de": ["in", "nach", "bei", "aus", "fur"], "fr": ["a", "en", "pour", "dans"],
               "it": ["a", "in", "per"], "en": ["in", "at", "for"]}
+# Artikel: Danach ist ein einzelnes Wort keine Gemeinde («im Zug», «am See»), wohl aber ein Kanton («im Aargau»).
+FR_ARTIKEL = {"de": ["im", "am", "beim", "vom", "zum", "zur", "ins", "ans", "dem", "den", "der", "die", "das"],
+              "fr": ["le", "la", "les", "du", "au", "aux"], "it": ["il", "lo", "la", "nel", "al", "sul", "dal"],
+              "en": ["the"]}
 FR_VOR_KANTON = ["kanton", "kantons", "canton", "cantone", "cantons", "cantoni"]
 # Anschlussfragen: «Und in Bern?» übernimmt das Thema, «Und die Hundesteuer?» den Ort der letzten Frage.
 FR_UND = {"de": ["und"], "fr": ["et"], "it": ["e"], "en": ["and", "what", "about"]}
@@ -4315,6 +4318,9 @@ FR_STOPP = {"de": ["ins", "ans", "aufs", "beim", "brauche", "braucht", "habe", "
 FR_ERSATZ = {"maulkorb": "rassen", "freilauf": "leine", "wald": "leine"}
 
 TEXTE["de"]["frage"] = {
+    "kontext_thema": "Thema aus deiner letzten Frage: {thema}.",
+    "mehr_karten": "Weitere passende Angaben stehen auf der Seite.",
+    "start_link": "Lieber eine Frage stellen",
     "ersatz": "Zu «{thema}» gibt es keine eigene Angabe. Verwandt ist «{verwandt}».",
     "pfad": "Frage stellen",
     "h1": "Frag den Gassi-Kompass",
@@ -4343,7 +4349,7 @@ TEXTE["de"]["frage"] = {
     "zur_seite": "Zur Seite {name}",
     "quelle": "Quelle:",
     "kontext": "Ort aus deiner letzten Frage: {ort}.",
-    "mehrdeutig": "Mehrere Orte heissen so. Gemeint ist hier {ort}, {kt}.",
+    "mehrdeutig": "Mehrere Gemeinden passen dazu. Gemeint ist hier {ort}, {kt}. Nenne sonst den Kanton dazu, zum Beispiel «Wald ZH».",
     "mic": "Frage sprechen", "mic_stop": "Aufnahme beenden", "hoert": "Sprich jetzt. Die Aufnahme endet von selbst.",
     "mic_h": "Bevor du sprichst",
     "mic_text": "Die Spracheingabe nutzt die Spracherkennung deines Browsers. Dafür schickt der Browser die Aufnahme meist an einen Dienst seines Herstellers, in Chrome an Google. Gassi-Kompass selbst erhält und speichert nichts davon. Du kannst die Frage auch eintippen.",
@@ -4359,6 +4365,9 @@ TEXTE["de"]["frage"] = {
     "kachel": "Schreib oder sprich deine Frage, die Seite zeigt die passende Regel mit Quelle.",
 }
 TEXTE["fr"]["frage"] = {
+    "kontext_thema": "Thème repris de votre dernière question : {thema}.",
+    "mehr_karten": "D'autres indications sur ce thème figurent sur la page.",
+    "start_link": "Plutôt poser une question",
     "ersatz": "Il n'y a pas d'indication propre sur « {thema} ». Thème voisin : « {verwandt} ».",
     "pfad": "Poser une question",
     "h1": "Posez votre question",
@@ -4387,7 +4396,7 @@ TEXTE["fr"]["frage"] = {
     "zur_seite": "Vers la page {name}",
     "quelle": "Source :",
     "kontext": "Lieu repris de votre dernière question : {ort}.",
-    "mehrdeutig": "Plusieurs lieux portent ce nom. Il s'agit ici de {ort}, {kt}.",
+    "mehrdeutig": "Plusieurs communes correspondent. Il s'agit ici de {ort}, {kt}. Sinon, ajoutez le canton, par exemple « Corcelles BE ».",
     "mic": "Poser la question à voix haute", "mic_stop": "Arrêter l'enregistrement",
     "hoert": "Parlez maintenant. L'enregistrement s'arrête tout seul.",
     "mic_h": "Avant de parler",
@@ -4404,6 +4413,9 @@ TEXTE["fr"]["frage"] = {
     "kachel": "Écrivez ou dites votre question, le site affiche la règle correspondante avec sa source.",
 }
 TEXTE["it"]["frage"] = {
+    "kontext_thema": "Tema ripreso dalla tua ultima domanda: {thema}.",
+    "mehr_karten": "Altre indicazioni su questo tema sono sulla pagina.",
+    "start_link": "Preferisci fare una domanda",
     "ersatz": "Non c'è un'indicazione propria su «{thema}». Tema affine: «{verwandt}».",
     "pfad": "Fai una domanda",
     "h1": "Chiedi al Gassi-Kompass",
@@ -4432,7 +4444,7 @@ TEXTE["it"]["frage"] = {
     "zur_seite": "Alla pagina {name}",
     "quelle": "Fonte:",
     "kontext": "Luogo ripreso dalla tua ultima domanda: {ort}.",
-    "mehrdeutig": "Più luoghi hanno questo nome. Qui si intende {ort}, {kt}.",
+    "mehrdeutig": "Corrispondono più Comuni. Qui si intende {ort}, {kt}. Altrimenti aggiungi il Cantone, per esempio «Wald ZH».",
     "mic": "Fai la domanda a voce", "mic_stop": "Ferma la registrazione",
     "hoert": "Parla ora. La registrazione si ferma da sola.",
     "mic_h": "Prima di parlare",
@@ -4449,6 +4461,9 @@ TEXTE["it"]["frage"] = {
     "kachel": "Scrivi o di' la tua domanda, il sito mostra la regola corrispondente con la fonte.",
 }
 TEXTE["en"]["frage"] = {
+    "kontext_thema": "Topic taken from your last question: {thema}.",
+    "mehr_karten": "More matching information is on the page.",
+    "start_link": "Rather ask a question",
     "ersatz": "There is no separate information on “{thema}”. Related topic: “{verwandt}”.",
     "pfad": "Ask a question",
     "h1": "Ask Gassi-Kompass",
@@ -4477,7 +4492,7 @@ TEXTE["en"]["frage"] = {
     "zur_seite": "Go to the page {name}",
     "quelle": "Source:",
     "kontext": "Place taken from your last question: {ort}.",
-    "mehrdeutig": "Several places have this name. This answer is for {ort}, {kt}.",
+    "mehrdeutig": "Several municipalities match. This answer is for {ort}, {kt}. Otherwise add the canton, for example “Wald ZH”.",
     "mic": "Speak your question", "mic_stop": "Stop recording", "hoert": "Speak now. Recording stops by itself.",
     "mic_h": "Before you speak",
     "mic_text": "Voice input uses your browser's speech recognition. For this, the browser usually sends the recording to a service of its maker, to Google in Chrome. Gassi-Kompass itself receives and stores nothing. You can also type your question.",
@@ -4497,6 +4512,18 @@ TEXTE["en"]["frage"] = {
 def frage_da(lang=None):
     """Gibt es die Seite /frage/ in dieser Sprache? Wie der Vergleich: sobald es dort Kantone gibt."""
     return bool(W[lang or LANG]["k"])
+
+
+def frage_link():
+    """Startseite: Link auf «Frage stellen» direkt unter dem Suchfeld."""
+    if not frage_da():
+        return ""
+    return f'<p class="fr-start"><a class="text-link" href="{frage_pfad()}">{e(S["frage"]["start_link"])}</a></p>'
+
+
+def frage_fuss():
+    """Fuss jeder Seite: Link auf «Frage stellen» nach «Ort oder Stichwort suchen»."""
+    return f'<a href="{frage_pfad()}">{e(S["frage"]["pfad"])}</a>' if frage_da() else ""
 
 
 def frage_pfad():
@@ -4595,7 +4622,7 @@ def frage_verzeichnis(Q):
             link = [vergleich_pfad(), S["vergleich"]["h1"]]
         themen[tid] = [S["frage"]["themen"][tid], link]
     daten = {"q": quellen, "t": themen, "o": [tid for tid, _ in FR_THEMEN], "w": FR_WOERTER[LANG],
-             "stop": STOPPWOERTER[LANG] + FR_STOPP[LANG], "ersatz": FR_ERSATZ, "vor": FR_VOR_ORT[LANG], "vork": FR_VOR_KANTON, "und": FR_UND[LANG],
+             "stop": STOPPWOERTER[LANG] + FR_STOPP[LANG], "ersatz": FR_ERSATZ, "vor": FR_VOR_ORT[LANG], "artikel": FR_ARTIKEL[LANG], "vork": FR_VOR_KANTON, "und": FR_UND[LANG],
              "k": kantone, "g": gemeinden, "b": bund}
     return json.dumps(daten, ensure_ascii=False, separators=(",", ":"))
 
@@ -4608,7 +4635,7 @@ def seite_frage(Q):
     texte = {key: f[key] for key in ("lade", "fehler", "ort_fehlt", "je_ort", "thema_link", "nichts", "zur_suche",
                                      "ohne_thema", "keine_seite", "lokal_nichts", "im_kanton", "bund", "keine_angabe",
                                      "zur_seite", "quelle", "kontext", "mehrdeutig", "mic", "mic_stop", "hoert",
-                                     "mic_fehler", "mic_verboten", "du", "wir", "beispiel", "ersatz")}
+                                     "mic_fehler", "mic_verboten", "du", "wir", "beispiel", "ersatz", "kontext_thema", "mehr_karten")}
     texte["kt"] = S["suche"]["kt"]
     beispiele = "".join(f'<li><button type="button" class="fr-bsp" data-frage-bsp>{e(b)}</button></li>'
                         for b in f["beispiele"])

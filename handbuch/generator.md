@@ -248,7 +248,7 @@ Sonderlauf nach der Vorgabe `backlog/vorgabe-vergleich.md` (aus «Ideen für sp�
 - **Darstellung und Druck.** Siehe `DESIGN.md` unter «Zwei Kantone vergleichen». Englisch: Startseite und Themenseiten tragen den Hinweis `ueb_seite` (`hinweis_seite()`), die Vergleichsseite ebenso.
 - **Test.** `tests/seiten.js`, Abschnitt 5b: Es gibt die Seite in jeder Sprache mit Startseite und mindestens zwei Kantonen. Ohne Wahl kein Ergebnis. Für zwei Paare (`zh-be` und `ge-ti`, wo es sie gibt) sieben Zeilen mit je zwei Kurztexten, die Wort für Wort in den Daten stehen, und zwei Links auf Anker, die es auf den Kantonsseiten gibt. Der Vermerk steht genau dort, wo die Daten sich unterscheiden (im Test nachgerechnet). `#zh-zh` zeigt einen Hinweis, `#<kt>` wählt nur den ersten Kanton, eine Wahl schreibt die Adresse nach. Nichts Fremdes, kein Element ragt bei 390 Pixeln über den Rand (`html` hat `overflow-x:clip`, darum misst der Test die Elemente selbst: Der erste Entwurf lief am Telefon über, ohne dass `scrollWidth` es zeigte). Jede Kantonsseite verlinkt `/vergleich/#<kt>` genau dann, wenn es die Seite in ihrer Sprache gibt. Die Startseite zählt die Thementafeln ohne `.vg-start`. `tests/tippflaechen.js` misst `/vergleich/#zh-be`.
 
-## Frage stellen (Entwurf vom 17. Dezember 2026, Branch `claude/gassi-chatbot-95fe5a`, nicht freigegeben)
+## Frage stellen (gebaut am 17. Dezember 2026, Branch `claude/gassi-chatbot-95fe5a`)
 
 Chatbot Stufe 1 auf `/frage/` und den Fassungen `/fr-ch/frage/`, `/it-ch/frage/`, `/en/frage/`. Es antwortet kein Sprachmodell, nichts wird gesendet.
 
@@ -257,7 +257,7 @@ Chatbot Stufe 1 auf `/frage/` und den Fassungen `/fr-ch/frage/`, `/it-ch/frage/`
 - **Antworten.** Gemeinde mit Seite: ihre Karten zum Thema ganz, darunter die des Kantons als Zeile mit Link. Ohne lokale Karte: der Satz `lokal_nichts` und die Karten des Kantons ganz, sonst die des Bundes, sonst `keine_angabe`. Gemeinde ohne Seite: `keine_seite` und die Karten des Kantons. Ohne Thema: alle Karten als Zeilen. Ohne Ort: `je_ort`, die Karte des Bundes und die Bitte um einen Ort. Ohne Ort und Thema: `nichts` und Link zur Suche. Hat weder Gemeinde noch Kanton eine Karte zum Thema, gilt das verwandte (`FR_ERSATZ`: Maulkorb zu Rassen, Freilauf und Wald zu Leine), und der Satz `ersatz` sagt es. Übersetzte Karten tragen den Hinweis der Übersetzung.
 - **Spracheingabe.** Knopf nur, wenn der Browser `SpeechRecognition` kennt. Vor der ersten Aufnahme der Hinweis `mic_text` (Aufnahme geht meist an den Hersteller, in Chrome an Google), aufgenommen wird erst nach «Einverstanden». Die Zustimmung gilt nur bis zum Neuladen.
 - **Texte** in `TEXTE` unter `frage`. **Test:** `entwurf-chatbot/fragen.js` (41 Fragen in vier Sprachen), `tests/tippflaechen.js` misst `/frage/` auch mit Antwort.
-- **Nicht verlinkt.** Die Seite steht in der Sitemap, aber keine andere Seite verlinkt sie. Wo der Link hinkommt, entscheidet Joss.
+- **Links.** Auf jeder Startseite direkt unter dem Suchfeld (`frage_link()`, Text `start_link`) und im Fuss jeder Seite nach «Ort oder Stichwort suchen» (`frage_fuss()`, Text `pfad`). Umgesetzt am 17. Dezember 2026 nach dem Wort von Joss «das was am sinnvollsten ist» zu den drei Empfehlungen im Bericht.
 
 ## Rasse nachschlagen (gebaut am 16. Dezember 2026)
 

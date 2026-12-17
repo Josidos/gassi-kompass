@@ -10,7 +10,14 @@ const TYP = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 't
 
 const FRAGEN = [
   // [Sprache, Frage, erwartete Seite oder null, Wort in der Antwort]
+  ['de', 'WAS KOSTET DIE HUNDESTEUER? SO TEUER', null, 'Ort'],
   ['de', 'Muss mein Hund in Worben an die Leine?', '/be/worben/', 'Leine'],
+  ['de', 'Muss mein Hund in Worben im Wald an die Leine?', '/be/worben/', 'Leine im Wald'],
+  ['de', 'Hundesteuer 2025 Bern', '/be/bern/', 'Hundetaxe'],
+  ['de', 'Wetter in Bern?', '/be/bern/', 'Frag nach einem Thema'],
+  ['de', 'Hund im Zug mitnehmen', null, ''],
+  ['de', 'Darf mein Hund in Winterthur frei laufen?', '/zh/winterthur/', 'Immer an die Leine'],
+  ['de', 'Mein Hund zieht an der Leine', null, ''],
   ['de', 'Was kostet die Hundesteuer in Vezia?', '/ti/vezia/', 'CHF 100'],
   ['de', 'Hundekot Winterthur', '/zh/winterthur/', 'Kot'],
   ['de', 'Brauche ich im Kanton Zürich einen Hundekurs?', '/zh/', 'Kurs'],
@@ -37,6 +44,8 @@ const FRAGEN = [
   ['fr', 'Muselière obligatoire dans le canton du Valais ?', '/fr-ch/vs/', ''],
   ['fr', 'Amende Sion', '/fr-ch/vs/sion/', ''],
   ['fr', 'Chien perdu à Delémont', '/fr-ch/ju/delemont/', ''],
+  ['fr', "Chien à l'école", null, ''],
+  ['fr', 'Impôt sur les chiens 1216', null, 'Plusieurs communes'],
   ['it', 'Il mio cane deve stare al guinzaglio a Lugano?', '/it-ch/ti/lugano/', 'guinzaglio'],
   ['it', "Quanto costa l'imposta sui cani a Vezia?", '/it-ch/ti/vezia/', 'CHF 100'],
   ['it', 'Escrementi Bellinzona', '/it-ch/ti/bellinzona/', ''],
@@ -105,7 +114,7 @@ function datei(url) {
     if (passt) ok++;
     texte.push(`### ${nr}. ${frage}\n\n${info.text}\n`);
     zeilen.push(`| ${nr} | ${l} | ${frage.replace(/\|/g, '/')} | ${info.kopf} | ${info.karten.join('; ') || '–'} | ${ziel || '–'} | ${info.quellen} | ${passt ? 'ok' : 'PRÜFEN'} |`);
-    if ([1, 2, 7, 16, 18, 26, 33].includes(nr)) await a.screenshot({ path: path.join(bilder, `antwort-${String(nr).padStart(2, '0')}-${l}.png`) });
+    if ([2, 3, 9, 24, 26, 34, 42].includes(nr)) await a.screenshot({ path: path.join(bilder, `antwort-${String(nr).padStart(2, '0')}-${l}.png`) });
   }
   // Mikrofon: Hinweis vor dem ersten Einsatz (Chromium im Test kennt webkitSpeechRecognition)
   const p = await ctx.newPage();
