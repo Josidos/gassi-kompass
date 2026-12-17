@@ -60,6 +60,7 @@ Hier steht, was Joss ausdrücklich freigegeben hat.
 - 2026-12-17, 16:31 Uhr: «ich habe gerade geupgradet swarm it. aber mache es intelligent indem sinn nicht geld verschwenden, aber effizient und strategisch und schnell und qualitativ». Entscheid für eine Staffel von Unteragenten nach einem grösseren Abo. Daraus die Staffel «Themenfelder» (`wild` und `aufgabe` für alle Kantone): Recherche und Übersetzung auf Sonnet, Schreiben auf Opus, Abnahme durch die Sitzung.
 - 2026-12-17, 16:32 Uhr: Wunsch zur Form der Antworten an Joss (kurz, das Nächste zuerst, nummeriert). Die Regel steht in `CLAUDE.md` unter «So schreibst du Joss».
 - 2026-12-17, 16:51 Uhr: «alles soll auf claude code. nicht mehr hier». Sitzungen mit Joss laufen ab jetzt in Claude Code. Die begonnene Staffel ist übergeben: `backlog/vorgabe-themenfelder.md`. Um 16:56 Uhr dazu: «es wird bereits parallel gemacht btw»: Eine zweite Sitzung arbeitet schon, die erste hat darum sofort aufgehört.
+- 2026-12-17, 17:37 Uhr: «ja sende von hier». Antwort auf die Frage, ob Tag 2 der zweiten Runde an Hundeschulen (32 Mails) trotz des Wechsels zu Claude Code von der bisherigen Sitzung aus verschickt wird. Sie sendet am 18. Dezember 2026 ab 13:37 Uhr nach «Versand im Webmail» in `handbuch/kontakt.md`.
 
 ## Schon erledigt
 
