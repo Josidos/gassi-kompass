@@ -179,5 +179,19 @@
       "zh_ausbildner",
       "zh_vet"
     ]
+  },
+  "aufgabe": {
+    "text": "Im Kanton Zürich musst du es dem Veterinäramt melden, wenn du einen Hund hältst, der zu einem Schutzhund ausgebildet wird. Für bestimmte Dienst-, Rettungs-, Begleit-, Hilfs-, Therapie- und Blindenführhunde zahlst du keine Abgabe an die Gemeinde.",
+    "punkte": [
+      "Schutzhund: Das Veterinäramt veranlasst nach deiner Meldung den Eintrag in der Hundedatenbank AMICUS. Der Eintrag ist kostenlos.",
+      "Keine Abgabe zahlst du für Diensthunde von Polizei und Gefängnispersonal, für Militärhunde und für Diensthunde des Grenzwachtkorps.",
+      "Keine Abgabe zahlst du für ausgebildete Schweiss-, Sanitäts-, Lawinen- und Katastrophenhunde, soweit an ihrer Haltung ein öffentliches Interesse besteht.",
+      "Keine Abgabe zahlst du für Begleit- und Hilfshunde für motorisch Behinderte und für Therapiehunde, wenn eine angemessene Ausbildung und der regelmässige Einsatz nachgewiesen sind.",
+      "Keine Abgabe zahlst du für Blindenführhunde aus einer von der Invalidenversicherung anerkannten Blindenführhundeschule."
+    ],
+    "quellen": [
+      "zh_schutzhund",
+      "zh_hundeg"
+    ]
   }
 }
