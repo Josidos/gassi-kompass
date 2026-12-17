@@ -1,0 +1,57 @@
+{
+  "id": "cortebert",
+  "kanton": "be",
+  "bfs": 433,
+  "uebersetzt_aus": "fr",
+  "original": "70d6b63c685f",
+  "name": "Cortébert",
+  "ort": "Cortébert",
+  "in_ort": "a Cortébert",
+  "einleitung": "A Cortébert le norme sui cani si trovano nel regolamento di polizia municipale. L'amministrazione municipale tiene il controllo dei cani.",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 50 per cane",
+      "text": "Il comune riscuote una tassa annuale per ogni cane di più di 6 mesi. Ammonta a CHF 50 per cane.",
+      "quellen": [
+        "be_cortebert_chiens",
+        "be_cortebert_impots"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "all'amministrazione municipale, dai 3 mesi",
+      "text": "Nel comune notifichi il tuo cane all'amministrazione municipale a partire dai 3 mesi di età.",
+      "quellen": [
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "cani tenuti al guinzaglio",
+      "text": "Secondo il regolamento di polizia municipale, i cani sono tenuti al guinzaglio. Con una decisione di portata generale, l'esecutivo comunale può designare i luoghi, le piazze e le strade in cui i cani non devono essere tenuti al guinzaglio. L'esecutivo comunale ricorda ai proprietari che i loro cani devono essere tenuti al guinzaglio. Versione del regolamento: in vigore dal 1° luglio 2007.",
+      "quellen": [
+        "be_cortebert_reglement",
+        "be_cortebert_police",
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "non sporcare gli spazi pubblici",
+      "text": "Gli escrementi del tuo cane non devono sporcare gli spazi pubblici. I proprietari prendono le misure necessarie a tal fine. In vari punti del villaggio sono installati dei Robidog. Occorre evitare l'abbaiare ripetuto.",
+      "quellen": [
+        "be_cortebert_reglement",
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 5'000",
+      "text": "Secondo il regolamento di polizia municipale, chiunque violi l'obbligo di tenere i cani al guinzaglio o il divieto di lasciare che gli escrementi sporchino gli spazi pubblici è punibile con una multa di un importo massimo di CHF 5'000. Restano riservate le disposizioni penali cantonali e federali.",
+      "quellen": [
+        "be_cortebert_reglement"
+      ]
+    }
+  ]
+}

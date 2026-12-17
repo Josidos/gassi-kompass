@@ -1,0 +1,57 @@
+{
+  "id": "basse-vendline",
+  "kanton": "ju",
+  "bfs": 6812,
+  "uebersetzt_aus": "fr",
+  "original": "8b7d8227329a",
+  "name": "Basse-Vendline",
+  "ort": "Basse-Vendline",
+  "in_ort": "in Basse-Vendline",
+  "einleitung": "In Basse-Vendline stehen die Regeln zu Hunden auf der Seite «Animaux domestiques» (Haustiere) der Gemeinde und im Reglement über das Halten und die Taxe von Hunden.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 60 pro Hund (Budget 2026)",
+      "text": "Die Tabelle «Quotité et taxes» (Steuerfuss und Taxen) des Budgets 2026 nennt eine Hundetaxe von CHF 60 pro Hund. Nur wer einen Hund hält, der am 1. Mai älter als drei Monate ist, ist taxpflichtig. Für Assistenzhunde und für Hunde im öffentlichen Dienst wird keine Taxe erhoben. Wer seine Pflicht, Hunde anzumelden oder die Taxe zu bezahlen, nicht einhält, muss mit einer Strafsteuer von höchstens dem Doppelten der Jahrestaxe rechnen.",
+      "quellen": [
+        "ju_basse_vendline_taxes2026",
+        "ju_basse_vendline_animaux",
+        "ju_basse_vendline_reglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeverwaltung",
+      "text": "Wer einen Hund hält und in die Gemeinde zieht, meldet das Halten dieses Tieres bei der Registrierung bei der Einwohnerkontrolle, für den Eintrag im Gemeinderegister. Wenn du einen Hund erwirbst, meldest du dich bei der Gemeindeverwaltung. Du informierst die Gemeindeverwaltung auch, wenn du keinen Hund mehr hältst (Tod, Verkauf, Schenkung usw.).",
+      "quellen": [
+        "ju_basse_vendline_animaux"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen und öffentlich zugängliche Orte",
+      "text": "Es ist verboten, den Hund auf öffentlichem Grund herumstreunen zu lassen. Jeder Hund muss auf öffentlichen Strassen, an öffentlich zugänglichen Orten sowie auf privatem Grund, der für die Öffentlichkeit zugänglich ist, an der Leine geführt werden. Ausserhalb öffentlicher Strassen hältst du deinen Hund jederzeit unter Kontrolle, die Bestimmungen zur Jagd und zum Wildschutz bleiben vorbehalten.",
+      "quellen": [
+        "ju_basse_vendline_animaux",
+        "ju_basse_vendline_reglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze, Planschbecken, Friedhöfe, Schulen",
+      "text": "Hunde sind auf Kinderspielplätzen, in Planschbecken, auf Friedhöfen und in Schulanlagen verboten, ausgenommen angeleinte Hunde für Menschen mit Behinderungen. Hunde sind in Lebensmittelgeschäften, Labors, Küchen und Räumen mit öffentlicher Nutzung nicht erlaubt. In Bars, Cafés und Restaurants dürfen sie mit Zustimmung des Betreibers hinein.",
+      "quellen": [
+        "ju_basse_vendline_animaux",
+        "ju_basse_vendline_reglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot beseitigen",
+      "text": "Wer einen Hund hält oder wem er anvertraut wurde, trifft Massnahmen, damit sein Hund die öffentliche Strasse, insbesondere die Trottoirs und Grünstreifen, sowie private Grundstücke nicht verschmutzt. Die Halterin oder der Halter beseitigt den Kot, den sein Hund auf der öffentlichen Strasse hinterlässt.",
+      "quellen": [
+        "ju_basse_vendline_animaux"
+      ]
+    }
+  ]
+}

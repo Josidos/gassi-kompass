@@ -1,0 +1,62 @@
+{
+  "id": "trey",
+  "kanton": "vd",
+  "bfs": 5827,
+  "uebersetzt_aus": "fr",
+  "original": "aa80fbc23736",
+  "name": "Trey",
+  "ort": "Trey",
+  "in_ort": "in Trey",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 for the municipality, CHF 60 for the canton",
+      "text": "The dog tax is owed to the municipality of Trey (CHF 50 per dog) and to the canton (CHF 60 per dog). On its tax page the municipality gives a dog tax of CHF 50 per year.",
+      "quellen": [
+        "vd_trey_impots_chiens",
+        "vd_trey_impots"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal clerk's office",
+      "text": "You register your dogs at the greffe communal (municipal clerk's office). The police regulations provide that every owner reports to the competent authority, within two weeks, the birth, acquisition, transfer or death of the dog and any change of address.",
+      "quellen": [
+        "vd_trey_impots_chiens",
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "places defined by the municipal council",
+      "text": "The municipal council (Municipalité) may define public places where dogs must be kept on a leash (lead). If it requires the leash across all public municipal land, it must define zones where dogs may move freely. The specific places are not in the documents consulted. Regulations adopted on 11 May 2021.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, food shops, defined places",
+      "text": "Animal owners must take all necessary measures to stop their animals from entering cemeteries and food shops. The municipal council may also define public places where dogs are not allowed.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "mess picked up immediately",
+      "text": "Animal owners must stop their animals from soiling public roads, pavements, parks and promenades. Those who pick up the mess immediately are not punishable.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 150 fixed penalty for excrement",
+      "text": "On municipal public land, deliberately depositing, spreading, abandoning or pouring out human or animal excrement is punishable by a fixed penalty of CHF 150. This does not apply on land over which the offender has a real (in rem) or personal right of disposal. Any other breach of the regulations is punishable by a fine within the limits of the law on contraventions of 19 May 2009.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    }
+  ]
+}

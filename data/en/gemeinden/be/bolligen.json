@@ -1,0 +1,54 @@
+{
+  "id": "bolligen",
+  "kanton": "be",
+  "bfs": 352,
+  "uebersetzt_aus": "de",
+  "original": "18ee37c46300",
+  "name": "Bolligen",
+  "ort": "Bolligen",
+  "in_ort": "in Bolligen",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog",
+      "text": "The dog tax is CHF 100 per dog. All dogs that are more than six months old on 1 August are taxable. The Finanzverwaltung (finance department) invoices the tax in August. The municipality no longer issues dog tags (Hundemarken). The Gemeindeabgabenreglement (municipal charges regulations) of 18 June 2013 sets a range of CHF 80 to CHF 150. The municipal assembly sets the amount every year.",
+      "quellen": [
+        "be_bolligen_hunde_anmelden",
+        "be_bolligen_abgabenreglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "immediately, online form",
+      "text": "Register your new dog immediately. Also tell the municipality if your dog has died or is no longer in your possession. There is a registration and deregistration form for this. The Gemeindeabgabenreglement requires registration or deregistration with the municipality within one month.",
+      "quellen": [
+        "be_bolligen_hunde_anmelden",
+        "be_bolligen_abgabenreglement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "no unsupervised running free",
+      "text": "On public land you must not let your dog run free unsupervised (Art. 21 para. 1 of the public safety regulations, valid since 1.8.07). The municipal police authority can designate places, squares and streets where dogs must be kept on a leash (lead). The documents do not say which ones.",
+      "quellen": [
+        "be_bolligen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "not to be left anywhere",
+      "text": "Dog mess must not be left anywhere. The municipality provides Robi-Dog bags. You can put them in the nearest Robi-Dog bin or any other waste bin.",
+      "quellen": [
+        "be_bolligen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5'000 for evading the dog tax",
+      "text": "Anyone who evades or attempts to evade the dog tax is fined up to CHF 5'000 under Article 16 of the cantonal Hundegesetz (Dog Act). The fine is imposed by the municipal council (Gemeindeabgabenreglement of 18 June 2013).",
+      "quellen": [
+        "be_bolligen_abgabenreglement"
+      ]
+    }
+  ]
+}

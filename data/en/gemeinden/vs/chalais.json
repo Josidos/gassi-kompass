@@ -1,0 +1,55 @@
+{
+  "id": "chalais",
+  "kanton": "vs",
+  "bfs": 6232,
+  "uebersetzt_aus": "fr",
+  "original": "70cad12e3d7d",
+  "name": "Chalais",
+  "ort": "Chalais",
+  "in_ort": "in Chalais",
+  "einleitung": "In Chalais the rules on dogs are in the municipal police regulations and on the page «Enregistrement d'un chien» (registration of a dog). The Contrôle des habitants (residents' registration office) keeps the register.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 170 per year",
+      "text": "The annual dog tax is CHF 170. If you get a dog during the year, you pay the tax without it being split up, as soon as the animal has reached the age of 6 months. If you do not pay the tax, you are liable to a back tax or a fine of up to three times the amount of the tax.",
+      "quellen": [
+        "vs_chalais_enregistrement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipal administration",
+      "text": "You must register your dog with the municipal administration. You need to provide the household liability insurance certificate stating dog owner, a copy of the vaccination booklet with the microchip entry and the certificate of attendance at the compulsory courses for every new dog owner. Changes of address, changes of owner and the death of the animal must be reported to the Amicus database and to the municipal administration. Dogs older than six months must wear the official dog tag (médaille) issued by the Administration. Contrôle des habitants: tel. +41 27 459 11 11.",
+      "quellen": [
+        "vs_chalais_enregistrement",
+        "vs_chalais_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "dogs kept on a leash",
+      "text": "According to the municipal police regulations, dogs must be kept on a leash (lead). It is prohibited to incite them against people or other animals or to enrage them in any other way. Any stray dog is taken to the pound.",
+      "quellen": [
+        "vs_chalais_police",
+        "vs_chalais_enregistrement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "public events and public establishments",
+      "text": "Dogs, even on a leash, can be banned from places where public events take place, or from other public establishments, when their presence is likely to disturb public order.",
+      "quellen": [
+        "vs_chalais_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public land",
+      "text": "The police regulations prohibit letting dogs and other animals soil pavements, doorsteps and house fronts or other places on public land and other people's property.",
+      "quellen": [
+        "vs_chalais_police"
+      ]
+    }
+  ]
+}

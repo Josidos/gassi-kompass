@@ -1,0 +1,52 @@
+{
+  "id": "boezberg",
+  "kanton": "ag",
+  "bfs": 4124,
+  "name": "Bözberg",
+  "ort": "Bözberg",
+  "in_ort": "in Bözberg",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Jahr",
+      "text": "Die Hundetaxe beträgt jährlich CHF 120. Die Gemeinde verschickt die Rechnung jeweils Ende Mai. Sie gilt für die Zeit vom 1. Mai bis 30. April.",
+      "quellen": [
+        "ag_boezberg_hundewesen"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bis 30. April, Abteilung Finanzen",
+      "text": "Neuanmeldungen und Todesfälle von Hunden meldest du bis zum 30. April des jeweiligen Jahres der Abteilung Finanzen Bözberg. Änderungen wie Personalien, Adressen, Besitzerwechsel und Tod des Hundes meldest du ausserdem an AMICUS.",
+      "quellen": [
+        "ag_boezberg_hundewesen"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "bei Begegnungen, auf Anlagen, im Wald",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. Bei Begegnungen von Menschen und Tieren führst du ihn an der Leine. Ausgenommen sind Hunde auf privatem, nicht öffentlich zugänglichem Areal und Absprachen unter Hundehaltern. Im Bereich von Schul-, Sport- und Friedhofanlagen, öffentlichen Spiel- und Grünflächen sowie an weiteren vom Gemeinderat bezeichneten Orten gilt die Leine. Im Wald und am Waldrand führst du ihn vom 1. April bis 31. Juli an der Leine. In der übrigen Zeit darf er auf Waldstrassen unter direkter Aufsicht ohne Leine laufen. Stand: Polizeireglement, in Kraft ab 1. Juli 2025 (§ 30).",
+      "quellen": [
+        "ag_boezberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und beseitigen",
+      "text": "Dein Hund darf den öffentlichen Raum (Strassen, Gehwege, Plätze) nicht verunreinigen. Du bist verpflichtet, den Kot und andere Verunreinigungen einzusammeln und zweckmässig zu beseitigen (Polizeireglement § 29 Abs. 3). Für Hundekot verwendest du die dafür bestimmten Robidogbehälter, laut Abfallreglement vom 1. Januar 2013. Die Gemeinde sorgt bei Bedarf für Bereitstellung und Leerung.",
+      "quellen": [
+        "ag_boezberg_polizeireglement",
+        "ag_boezberg_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100",
+      "text": "Laut Ordnungsbussenkatalog des Polizeireglements kostet das unbeaufsichtigte Laufenlassen eines Hundes CHF 100. Auch die Verletzung der Leinen- und Führpflicht und die Missachtung eines Hundeverbots kosten je CHF 100.",
+      "quellen": [
+        "ag_boezberg_polizeireglement"
+      ]
+    }
+  ]
+}

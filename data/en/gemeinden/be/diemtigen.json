@@ -1,0 +1,46 @@
+{
+  "id": "diemtigen",
+  "kanton": "be",
+  "bfs": 762,
+  "uebersetzt_aus": "de",
+  "original": "32caf46e1bcd",
+  "name": "Diemtigen",
+  "ort": "Diemtigen",
+  "in_ort": "in Diemtigen",
+  "einleitung": "Diemtigen regulates dog keeping in the Gemeindepolizeireglement (municipal police regulations) of the mixed municipality. The Gemeindeschreiberei (municipal clerk's office) accepts deregistrations.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, reference date 1 July",
+      "text": "In Diemtigen the reference date for the dog tax is 1 July. A dog is subject to the tax if it is older than six months on the reference date. The dog tax is CHF 100 per dog.",
+      "quellen": [
+        "be_diemtigen_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerdienste",
+      "text": "First-time dog owners register in advance with the Einwohnerdienste (residents' registration office) of their place of residence. They enter the personal details in the Amicus dog database. You report changes of name and address directly to the Einwohnerdienste. If your dog has died or you have given it away, you deregister it at the Gemeindeschreiberei. Telephone: 033 681 80 20.",
+      "quellen": [
+        "be_diemtigen_hunde"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "do not let dogs run free unsupervised",
+      "text": "On public land you must not let your dog run free unsupervised. The municipal council can use a general order to designate places, squares and streets where dogs must be kept on a leash (lead) (leash requirement). The regulations do not say which places these are. Status: Gemeindepolizeireglement 2005.",
+      "quellen": [
+        "be_diemtigen_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "Robidog bins",
+      "text": "The municipality sets up containers for disposing of dog mess at suitable places (Robidog bins). The containers are looked after by the road workers or other responsible people. The municipality cannot provide Robidog bins at every location people would like, a map on the municipality's page shows the locations. Status of the Abfallreglement (waste regulations): 2012.",
+      "quellen": [
+        "be_diemtigen_robidog",
+        "be_diemtigen_abfall"
+      ]
+    }
+  ]
+}

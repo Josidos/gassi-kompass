@@ -1,0 +1,46 @@
+{
+  "id": "olsberg",
+  "kanton": "ag",
+  "bfs": 4257,
+  "uebersetzt_aus": "de",
+  "original": "2a24164c69e8",
+  "name": "Olsberg",
+  "ort": "Olsberg",
+  "in_ort": "à Olsberg",
+  "einleitung": "Olsberg fait partie des communes contractantes de la Regionalpolizei Unteres Fricktal (police régionale du Bas-Fricktal) et a avec elles un Polizeireglement (règlement de police) commun. Le contrôle des chiens est tenu par l'Einwohnerdienst (service des habitants).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par an",
+      "text": "La commune facture chaque année la redevance sur les chiens aux détenteurs de chiens. L'émolument annuel par chien s'élève à CHF 120.",
+      "quellen": [
+        "ag_olsberg_online_schalter"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès de l'Einwohnerdienst",
+      "text": "L'Einwohnerdienst tient le contrôle des chiens. Les personnes qui détiennent un chien pour la première fois s'annoncent au préalable auprès des Einwohnerdienste de leur lieu de domicile afin d'obtenir un ID personnel. L'Einwohnerdienst saisit les données personnelles dans la banque de données sur les chiens Amicus. Vous communiquez directement les changements de nom et d'adresse aux Einwohnerdienste.",
+      "quellen": [
+        "ag_olsberg_online_schalter"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, chemins, places, cimetière, installations, forêt",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Il doit être tenu en laisse sur les rues très fréquentées, sur les pistes cyclables et les trottoirs ainsi que sur les places, au cimetière et dans les installations publiques de jeu, de sport, scolaires et les parcs, ainsi qu'en forêt. Le droit de la chasse est réservé. Cela figure dans le Polizeireglement commun des communes de la Regionalpolizei Unteres Fricktal (état au 1er septembre 2026).",
+      "quellen": [
+        "ag_olsberg_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser, Robidog",
+      "text": "En dehors des places spécialement aménagées, votre chien ne doit pas souiller le sol public ni le sol privé d'autrui. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée. À Olsberg, il y a divers emplacements de poubelles Robidog, où vous éliminez les crottes dans les sachets prévus à cet effet. Il est interdit de déposer les crottes de chien dans les sachets Robidog au bord de la route.",
+      "quellen": [
+        "ag_olsberg_polr",
+        "ag_olsberg_online_schalter"
+      ]
+    }
+  ]
+}

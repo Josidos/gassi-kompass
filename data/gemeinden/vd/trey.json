@@ -1,0 +1,62 @@
+{
+  "id": "trey",
+  "kanton": "vd",
+  "bfs": 5827,
+  "uebersetzt_aus": "fr",
+  "original": "aa80fbc23736",
+  "name": "Trey",
+  "ort": "Trey",
+  "in_ort": "in Trey",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 für die Gemeinde, CHF 60 für den Kanton",
+      "text": "Die Hundetaxe ist der Gemeinde Trey (CHF 50 pro Hund) und dem Kanton (CHF 60 pro Hund) geschuldet. Auf ihrer Steuerseite nennt die Gemeinde eine Hundesteuer von CHF 50 pro Jahr.",
+      "quellen": [
+        "vd_trey_impots_chiens",
+        "vd_trey_impots"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeschreiberei",
+      "text": "Du meldest deine Hunde bei der Gemeindeschreiberei (greffe communal) an. Das Polizeireglement sieht vor, dass jeder Hundehalter der zuständigen Behörde innert zwei Wochen die Geburt, den Erwerb, die Abgabe oder den Tod des Hundes sowie jede Adressänderung meldet.",
+      "quellen": [
+        "vd_trey_impots_chiens",
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "von der Municipalité bestimmte Orte",
+      "text": "Der Gemeinderat (Municipalité) kann öffentliche Orte bestimmen, an denen Hunde an der Leine geführt werden müssen. Wenn er die Leine auf dem gesamten öffentlichen Gemeindegebiet vorschreibt, muss er Zonen bestimmen, in denen Hunde sich frei bewegen dürfen. Die konkreten Orte stehen nicht in den eingesehenen Unterlagen. Reglement angenommen am 11. Mai 2021.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe, Lebensmittelgeschäfte, bestimmte Orte",
+      "text": "Tierhalter müssen alle zweckmässigen Massnahmen treffen, um ihre Tiere am Betreten von Friedhöfen und Lebensmittelgeschäften zu hindern. Der Gemeinderat kann zusätzlich öffentliche Orte bestimmen, an denen Hunde nicht zugelassen sind.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Verunreinigungen sofort aufgenommen",
+      "text": "Tierhalter müssen verhindern, dass ihre Tiere öffentliche Strassen, Gehsteige, Parks und Promenaden verschmutzen. Wer die Verunreinigungen sofort aufnimmt, ist nicht strafbar.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 150 Ordnungsbusse für Kot",
+      "text": "Auf dem öffentlichen Grund der Gemeinde wird das vorsätzliche Ablegen, Verteilen, Zurücklassen oder Ausleeren von menschlichen oder tierischen Exkrementen mit einer Ordnungsbusse von CHF 150 bestraft. Das gilt nicht auf Grundstücken, an denen der Täter ein dingliches oder persönliches Verfügungsrecht hat. Jede andere Widerhandlung gegen das Reglement wird mit einer Busse im Rahmen des Gesetzes über die Übertretungen (loi sur les contraventions) vom 19. Mai 2009 bestraft.",
+      "quellen": [
+        "vd_trey_reglement_police"
+      ]
+    }
+  ]
+}

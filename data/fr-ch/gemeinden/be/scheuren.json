@@ -1,0 +1,46 @@
+{
+  "id": "scheuren",
+  "kanton": "be",
+  "bfs": 747,
+  "uebersetzt_aus": "de",
+  "original": "3a45b8c4602f",
+  "name": "Scheuren",
+  "ort": "Scheuren",
+  "in_ort": "à Scheuren",
+  "einleitung": "Scheuren règle la détention de chiens dans le Gemeindepolizeireglement (règlement de police communal). L'impôt sur les chiens et les annonces passent par la Finanzverwaltung (administration des finances).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80 par chien",
+      "text": "Selon le Gebührentarif (tarif des émoluments), l'impôt sur les chiens s'élève à CHF 80 par chien (valable dès le 1er janvier 2022). Les jeunes chiens qui n'ont pas encore 6 mois le 1er août de l'année de facturation restent exonérés d'impôt pour cette année. Ils doivent toutefois être enregistrés dans la banque de données Amicus.",
+      "quellen": [
+        "be_scheuren_abc"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "annoncer les changements à la Finanzverwaltung",
+      "text": "Vous pouvez annoncer les changements à la Finanzverwaltung de Scheuren. L'enregistrement du chien dans la banque de données Amicus est effectué par la vétérinaire ou le vétérinaire.",
+      "quellen": [
+        "be_scheuren_abc"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "installation scolaire et place de jeux",
+      "text": "Sur l'installation scolaire et sur la place de jeux, vous devez tenir votre chien en laisse (laisse obligatoire). Sur le domaine public, vous ne devez pas le laisser courir sans surveillance. La commune peut désigner, par une décision de portée générale, d'autres lieux, places et tronçons de rue où les chiens doivent être tenus en laisse ou sont interdits. État du règlement: modifications du 6 décembre 2023.",
+      "quellen": [
+        "be_scheuren_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "enlever sans délai",
+      "text": "En tant que détentrice ou détenteur, vous enlevez sans délai les crottes de votre chien. Vous obtenez gratuitement des sachets Robidog à l'administration.",
+      "quellen": [
+        "be_scheuren_polr",
+        "be_scheuren_abc"
+      ]
+    }
+  ]
+}

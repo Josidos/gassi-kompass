@@ -1,0 +1,61 @@
+{
+  "id": "airolo",
+  "kanton": "ti",
+  "bfs": 5061,
+  "uebersetzt_aus": "it",
+  "original": "51ef57a6f2fa",
+  "name": "Airolo",
+  "ort": "Airolo",
+  "in_ort": "in Airolo",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 90 pro Hund und Jahr",
+      "text": "Die Hundesteuer beträgt CHF 90 pro Hund und Jahr. Der Betrag enthält CHF 40 für den Kanton und CHF 25 für den Fondo soccorso animali (Tierhilfefonds). Die Gemeinde teilt den Hundehaltenden die Steuer mit, zahlbar innert 30 Tagen. Anteilsmässige Steuern (pro rata temporis) werden nicht erhoben. Die Servizi finanziari (Finanzdienste) der Gemeinde stellen die Hundesteuer aus und ziehen sie ein. Stand: Verordnung vom 27. Januar 2026.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani",
+        "ti_airolo_servizi_finanziari"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "sofort bei der Gemeinde",
+      "text": "Wenn du mit einem Hund aus einem anderen Kanton oder aus einem anderen Land zuziehst, meldest du ihn sofort der Gemeinde. Stand: Verordnung vom 27. Januar 2026.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "an Orten mit Publikum",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt auf öffentlichen Strassen, Plätzen, in Schularealen, auf Sportplätzen sowie in öffentlichen Parks und Gärten herumstreunen lassen. An Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, führst du den Hund ständig an der Leine, egal welcher Rasse. Die Gemeinde sieht keine für Hunde reservierten Freilaufzonen vor. In freier Landschaft und im Wald beaufsichtigst du den Hund ständig: Wenn nötig, benützt du die Leine. Stand: Verordnung vom 27. Januar 2026.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "wo Beschilderung steht",
+      "text": "Der Gemeinderat (Municipio) kann Hunden jederzeit den Zutritt zu bestimmten Zonen, Strassen, öffentlichen Parks oder Gärten verbieten, auch wenn sie an der Leine geführt werden. Er tut das mit einer entsprechenden Beschilderung.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort aufnehmen",
+      "text": "Du nimmst den Kot deines Hundes auf öffentlichem Boden oder auf Boden, der dem öffentlichen Verkehr offensteht, sowie auf landwirtschaftlichen Wiesen oder Weiden sofort und mit den geeignetsten Mitteln auf. Trage immer das nötige Material bei dir. Wo es Spender gibt, kannst du die von der Gemeinde zur Verfügung gestellten Säcke benützen.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 20'000",
+      "text": "Verstösse gegen die Verordnung werden mit einer Busse bis höchstens CHF 20'000 bestraft. Der Gemeinderat bestraft insbesondere die im Anhang zum Regolamento sui cani (Hundereglement) aufgeführten Verstösse mit Ordnungsbussen. Die Beträge des Anhangs konnten wir im Dokument nicht lesen.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    }
+  ]
+}

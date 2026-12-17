@@ -2,6 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18, Nacht: Alle Gemeinden, Stapel 5
+
+- Neu, in allen vier Sprachen, 26 Gemeinden: Konolfingen, Scheuren, Ipsach, Diemtigen, Cortébert, Bolligen, Lützelflüh (BE); Niederwil, Olsberg, Jonen, Schlossrued, Besenbüren, Oberwil-Lieli, Bözberg, Veltheim, Bünzen (AG); Chalais, Raron (VS); Gryon, Trey, Vich (VD); Courtepin, Cugy (FR); Basse-Vendline (JU); Les Ponts-de-Martel (NE); Airolo (TI). Damit 340 Gemeinden.
+- Zwei Beträge mit Beleg: Cugy (Website CHF 60, Reglement 2008 CHF 100), Oberwil-Lieli (Kot-Busse Website CHF 100, Polizeireglement 2010 CHF 50), Trey (Gemeinde CHF 50 und Kanton CHF 60).
+- Basse-Vendline: Bussen-Karte weggelassen, weil das Reglement der früheren Gemeinde Bonfol (2005) stammt und seine Geltung für die ganze Gemeinde unklar ist.
+- Zu wenig belegte lokale Angaben, keine Seite: Arbaz (VS, neues Polizeireglement erst Entwurf); Ermatingen, Steckborn, Lommis, Sommeri (TG); Erlenbach (ZH); Hemishofen (SH).
+- Versuch, die Übersetzungen über OmniRoute zu erstellen: 6 von 6 Aufträgen gescheitert (Anbieter mit 403 gesperrt oder Zeitüberschreitung). Übersetzt wie bisher mit Claude.
+
 ## 2026-12-17, Nacht: Alle Gemeinden, Stapel 4
 
 - Neu, in allen vier Sprachen, 21 Gemeinden: Fiesch, Leytron (VS); Bois-d'Amont, Treyvaux, Siviriez (FR); Corbeyrier, Ogens, Borex, Essertines-sur-Rolle (VD); Schwarzenburg, Wilderswil, Hilterfingen, Laupen, Rüti bei Büren, Bühl, Zweisimmen (BE); Lantsch/Lenz (GR); Waldenburg, Seltisberg (BL); Herznach-Ueken (AG); Vezia (TI). Damit 314 Gemeinden.
@@ -70,12 +78,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - Neu auf `/thema/hundesteuer/` in allen vier Sprachen: Abschnitt «Hundesteuer nach Gemeinde» mit 222 Gemeinden in 23 Kantonen, Wert wörtlich aus der Karte der Gemeinde, ohne Rang (Auftrag von Joss: Gassi-Kompass in dieser Sitzung weiter ausbauen). Keine neue Angabe. Zweck: eine Übersicht, die andere Websites verlinken können. Gebaut von einem Agenten nach Vorgabe, Code, Sätze und Telefonbild von der Sitzung abgenommen.
 - Es fehlen zwölf Gemeinden ohne eigene Steuerkarte: Baden, Bremgarten, Büttikon, Wettingen, Zofingen, Bonaduz, St. Margrethen, Chêne-Bougeries, Meyrin, Belmont-sur-Yverdon, Prilly, Martigny.
-
-## 2026-12-17, Nacht: Staffel «Themenfelder», Welle 2 veröffentlicht, Staffel abgeschlossen
-
-- Neu: `wild` für 17 weitere Kantone und `aufgabe` für 17 weitere, in allen Originalfassungen (BE, FR, VS deutsch und französisch, GR deutsch und italienisch, TI italienisch, VD, GE, NE, JU französisch) und übersetzt in alle vier Sprachen (51 Übersetzungen). Belegt sind jetzt `wild` für 23 und `aufgabe` für 23 von 26 Kantonen. Zurückgestellt: Bern und Schwyz (`robots.txt` sperrt den Abruf, keine Texte), Zürich `wild` (kein Erlasstext), Obwalden `aufgabe` (keine Regel in den Quellen).
-- Aufträge `tf-a` bis `tf-j`: je ein Schreib-Lauf auf Opus mit eigenem Zweig. Ein unabhängiger Prüfer auf Opus fand in 9 von 10 Aufträgen Mängel, alle am Wortlaut gegenüber dem Zitat: fehlende Bedingung (GR, Zitat bis zum Satzende), «ausgenommen» statt «kann erlassen werden» (BS Blindenführhunde), Busse beim falschen Tatbestand (ZG), überholte Entwürfe als geltende Regel (VD Wildruhezonen), veraltete Gemeindeliste (JU Doubs). Alle behoben und neu mit `abnahme_feld.py` geprüft: alle Zitate stehen im Text.
-- Übersetzungen: fünf Sonnet-Agenten, fünf Gegenleser auf Opus. Gefunden und berichtigt: vertauschte Rollen bei Führhunden (BS), falsche Hundeart (VS «Treibhunde», SH «braque»), «und» zu «oder», Hundesteuer als Gebühr (ZH), «Wildhüter» als «wardens» ausserhalb des Glossars und weitere Wortwahl. Nach der Anpassung des deutschen FR-Originals (Ausweis und jährliche Übungen) wurden FR it und en nachgeführt.
-- Offen, bewusst nicht behoben: TI aufgabe «famiglie adottive» steht wörtlich (gemeint vermutlich Pflegefamilien, am Erlass nicht geklärt). FR wild: die beiden Originale stützen sich auf verschiedene Mitteilungen (2022 und 2024). Quellen ohne Zitat: zh_vet, zh_broschuere, vd_rlfaune, vd_laisse, vd_impot, vd_ricc, ge_promenade, ju_milieux_2026 (Angaben aus bestehenden Karten wiederholt, mit Schlüssel KARTE belegt oder Quelle ungelesen). VS: `vs_reglement_impot` zeigt auf die Kopie der Gemeinde Savièse. GR stützt sich auf lexfind, nicht auf gr-lex.gr.ch. Die Jagdverordnung OW endet am 31.12.2026.
-- Aufgeräumt: Einträge der Abholliste mit `fuer: Kanton …` gestrichen (ausser Bern und Schwyz), Protokolle der Aufträge hier zusammengefasst und gelöscht, Vorgabe und Aufgaben der Staffel gelöscht, Backlog 9.6 und 9.7 nachgeführt.
 

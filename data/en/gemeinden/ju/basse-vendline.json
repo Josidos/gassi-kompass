@@ -1,0 +1,57 @@
+{
+  "id": "basse-vendline",
+  "kanton": "ju",
+  "bfs": 6812,
+  "uebersetzt_aus": "fr",
+  "original": "8b7d8227329a",
+  "name": "Basse-Vendline",
+  "ort": "Basse-Vendline",
+  "in_ort": "in Basse-Vendline",
+  "einleitung": "In Basse-Vendline the rules on dogs are on the municipality's page «Animaux domestiques» (domestic animals) and in the regulations on keeping and taxing dogs.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 60 per dog (2026 budget)",
+      "text": "The «Quotité et taxes» (tax rate and taxes) table in the 2026 budget gives a dog tax of CHF 60 per dog. Only owners of dogs older than three months on 1 May are subject to the tax. No tax is charged for assistance dogs and dogs assigned to a public service. If you do not meet your duty to report your dogs or to pay the tax, a punitive tax of up to twice the annual tax amount can be charged.",
+      "quellen": [
+        "ju_basse_vendline_taxes2026",
+        "ju_basse_vendline_animaux",
+        "ju_basse_vendline_reglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipal administration",
+      "text": "Every dog owner who takes up residence in the municipality reports that they keep this animal when registering with the residents' registration office, for entry in the municipal register. When you acquire a dog, you report to the municipal administration. You also inform the municipal administration when you stop keeping a dog (death, sale, gift, etc.).",
+      "quellen": [
+        "ju_basse_vendline_animaux"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public roads and spaces open to the public",
+      "text": "It is prohibited to let your dog roam on public land. Every dog must be kept on a leash (lead) on public roads, in spaces open to the public and on private land accessible to the public. Away from public roads, you keep your dog under control at all times, and the provisions on hunting and the protection of game still apply.",
+      "quellen": [
+        "ju_basse_vendline_animaux",
+        "ju_basse_vendline_reglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, paddling pools, cemeteries, schools",
+      "text": "Dogs are banned from children's playgrounds, paddling pools, cemeteries and school complexes, except for dogs for people with disabilities that are on a leash. Dogs are not permitted in food shops, laboratories, kitchens and premises for public use. They can enter bars, cafés and restaurants with the proprietor's consent.",
+      "quellen": [
+        "ju_basse_vendline_animaux",
+        "ju_basse_vendline_reglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove the mess",
+      "text": "The owner of a dog, or the person it has been entrusted to, takes measures so that the dog does not soil the public road, in particular pavements and grass verges, or private property. The owner removes the mess the dog leaves on the public road.",
+      "quellen": [
+        "ju_basse_vendline_animaux"
+      ]
+    }
+  ]
+}

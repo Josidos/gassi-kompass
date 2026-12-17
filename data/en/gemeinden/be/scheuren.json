@@ -1,0 +1,46 @@
+{
+  "id": "scheuren",
+  "kanton": "be",
+  "bfs": 747,
+  "uebersetzt_aus": "de",
+  "original": "3a45b8c4602f",
+  "name": "Scheuren",
+  "ort": "Scheuren",
+  "in_ort": "in Scheuren",
+  "einleitung": "Scheuren regulates dog keeping in the Gemeindepolizeireglement (municipal police regulations). Dog tax and notifications are handled by the Finanzverwaltung (finance office).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 per dog",
+      "text": "According to the Gebührentarif (fee schedule), the dog tax is CHF 80 per dog (valid from 1 January 2022). Young dogs that are not yet 6 months old on 1 August of the billing year remain exempt from tax for that year. They must still be registered in the Amicus database.",
+      "quellen": [
+        "be_scheuren_abc"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "report changes to the Finanzverwaltung",
+      "text": "You can report changes to the Finanzverwaltung in Scheuren. The vet registers the dog in the Amicus database.",
+      "quellen": [
+        "be_scheuren_abc"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "school grounds and playground",
+      "text": "On the school grounds and the playground you must keep your dog on a leash (lead) (leash requirement). On public land you must not let it run unsupervised. The municipality can use a general order to designate further places, squares and streets where dogs must be kept on a leash or are banned. Status of the regulations: amendments of 6 December 2023.",
+      "quellen": [
+        "be_scheuren_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove immediately",
+      "text": "As an owner you remove your dog's mess immediately. You can get Robidog bags free of charge at the administration office.",
+      "quellen": [
+        "be_scheuren_polr",
+        "be_scheuren_abc"
+      ]
+    }
+  ]
+}

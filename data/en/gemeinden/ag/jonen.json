@@ -1,0 +1,54 @@
+{
+  "id": "jonen",
+  "kanton": "ag",
+  "bfs": 4071,
+  "uebersetzt_aus": "de",
+  "original": "6b66a53d3390",
+  "name": "Jonen",
+  "ort": "Jonen",
+  "in_ort": "in Jonen",
+  "einleitung": "Jonen regulates dog keeping in the municipality's Polizeireglement (police regulations). The dog register is kept by the Kundendienst Einwohner (residents' customer service).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "streets, paths, squares, forest, school grounds, cemetery",
+      "text": "You must not let your dog run unsupervised. It must be on a leash (lead) on busy streets, paths and squares, in the forest and at the forest edge, on the whole of the school grounds including sports grounds and children's playgrounds, on the church and cemetery grounds and in nature protection zones. Provisions in higher-ranking legislation, in particular hunting and nature protection legislation, still apply. Status of the Polizeireglement: valid from 1 January 2010.",
+      "quellen": [
+        "ag_jonen_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it",
+      "text": "You make sure that public land and other people's private land are not soiled by your dog. You are required to pick up the dog mess throughout the municipal area and dispose of it properly. The municipality makes sure that enough places to dispose of dog mess are available.",
+      "quellen": [
+        "ag_jonen_polr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery, school buildings",
+      "text": "Bringing dogs and other animals into the cemetery is prohibited (Friedhofreglement, cemetery regulations, valid from 1 January 1992, partial revision of 8 November 2004). On the playgrounds, school yards and the other outdoor areas of the school grounds you must not let dogs run free, the leash requirement applies. You must not take them into the buildings (Benützungsreglement, usage regulations, valid from 1 January 2017).",
+      "quellen": [
+        "ag_jonen_friedhof",
+        "ag_jonen_schulanlagen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "dog register at the Kundendienst Einwohner",
+      "text": "The municipality keeps the dog register. The Kundendienst Einwohner is responsible, telephone 056 649 92 92.",
+      "quellen": [
+        "ag_jonen_kundendienst"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "leash requirement and dog mess, CHF 50 each",
+      "text": "If you do not keep your dog on a leash as required, the fixed penalty in the Polizeireglement's fine catalogue is CHF 50. The fine is also CHF 50 if you do not dispose of animal droppings on public land properly.",
+      "quellen": [
+        "ag_jonen_polr"
+      ]
+    }
+  ]
+}

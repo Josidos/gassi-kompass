@@ -1,0 +1,62 @@
+{
+  "id": "schlossrued",
+  "kanton": "ag",
+  "bfs": 4142,
+  "uebersetzt_aus": "de",
+  "original": "f6f603dd16f0",
+  "name": "Schlossrued",
+  "ort": "Schlossrued",
+  "in_ort": "a Schlossrued",
+  "einleitung": "Schlossrued disciplina la detenzione di cani nel Polizeireglement (regolamento di polizia). Il controllo dei cani e l'imposta sui cani passano attraverso gli Einwohnerdienste (servizi agli abitanti).",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120, fatturata a maggio",
+      "text": "L'imposta sui cani ammonta a CHF 120. Il comune la fattura ogni anno a maggio ai detentori di cani. È determinante il 30 aprile: dove abiti quel giorno come detentrice o detentore di un cane, l'imposta viene riscossa per l'anno. Chi si trasferisce da altri Cantoni o dall'estero non deve pagare l'imposta sui cani per l'anno d'imposta in corso.",
+      "quellen": [
+        "ag_schlossrued_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso gli Einwohnerdienste",
+      "text": "Chiunque a Schlossrued abbia un cane di più di tre mesi deve registrarlo con il passaporto per animali da compagnia presso gli Einwohnerdienste. Chi detiene un cane per la prima volta si notifica in anticipo presso gli Einwohnerdienste, questi registrano i dati personali nella banca dati dei cani Amicus. I cambiamenti di nome e di indirizzo li comunichi direttamente agli Einwohnerdienste. Se detieni un cane con un potenziale di pericolo elevato, invii al comune una copia dell'autorizzazione di detenzione del servizio veterinario cantonale. Telefono dell'amministrazione comunale: 062 721 13 63.",
+      "quellen": [
+        "ag_schlossrued_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, sentieri, piazze, cimitero, impianti",
+      "text": "Non puoi lasciare correre il tuo cane senza sorveglianza. Va tenuto al guinzaglio sulle strade molto trafficate, sulle piste ciclabili e sui marciapiedi nonché sulle piazze, nel cimitero e negli impianti pubblici di gioco, sportivi, scolastici e nei parchi. Nel bosco vale il diritto di caccia.",
+      "quellen": [
+        "ag_schlossrued_polr"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere, contenitori Robidog",
+      "text": "Al di fuori delle aree appositamente attrezzate, il tuo cane non deve sporcare il suolo pubblico né il suolo privato altrui. Sei tenuto a raccogliere gli escrementi e a smaltirli in modo appropriato. Per lo smaltimento degli escrementi dei cani usi i contenitori dei rifiuti appositi (Robidog). In questi contenitori non puoi gettare i normali piccoli rifiuti (Abfallreglement, regolamento sui rifiuti).",
+      "quellen": [
+        "ag_schlossrued_polr",
+        "ag_schlossrued_abfall"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero",
+      "text": "Nell'area del cimitero è vietato portare con sé e lasciare correre cani e altri animali (Friedhofsreglement, regolamento del cimitero, approvato il 23 novembre 2007, modifiche parziali dell'11 giugno 2010).",
+      "quellen": [
+        "ag_schlossrued_friedhof"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 100 se manca il guinzaglio",
+      "text": "Il catalogo delle multe del Polizeireglement prevede una multa di CHF 100 per chi porta un cane non tenuto al guinzaglio sulle strade molto trafficate, nel cimitero e negli impianti di gioco, sportivi e scolastici. Anche l'importo del catalogo per la violazione delle norme sulla detenzione di animali è di CHF 100.",
+      "quellen": [
+        "ag_schlossrued_polr"
+      ]
+    }
+  ]
+}

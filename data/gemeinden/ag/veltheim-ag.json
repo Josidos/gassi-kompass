@@ -1,0 +1,51 @@
+{
+  "id": "veltheim-ag",
+  "kanton": "ag",
+  "bfs": 4120,
+  "name": "Veltheim (AG)",
+  "ort": "Veltheim",
+  "in_ort": "in Veltheim",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Jahr",
+      "text": "Für jeden Hund, der älter als drei Monate ist, zahlst du eine jährliche Hundetaxe von CHF 120. Die Gemeinde stellt sie Anfangs Mai in Rechnung. Du bezahlst sie bis zum 31. Mai.",
+      "quellen": [
+        "ag_veltheim_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei den Einwohnerdiensten",
+      "text": "Alle Hunde ab einem Alter von drei Monaten sind meldepflichtig. Wenn du einen neuen Hund hältst, meldest du ihn bei den Einwohnerdiensten an. Du reichst dafür den Heimtierpass oder Impfausweis ein, dazu allfällige Massnahmen eines anderen Kantons bei verhaltensauffälligen Hunden. Stirbt dein Hund oder wechselt der Besitzer, meldest du das bitte AMICUS.",
+      "quellen": [
+        "ag_veltheim_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf Strassen, Plätzen, Friedhof, Spiel-, Sport- und Schulanlagen",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt laufen lassen. An die Leine gehört er auf verkehrsreichen Strassen und Plätzen, im Friedhof, auf öffentlichen Spielplätzen, in Parkanlagen sowie in Sport- und Schulanlagen und vergleichbaren Örtlichkeiten. Das steht im Polizeireglement (§ 17 Abs. 3), das ab 1. April 2026 gilt.",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "nicht auf öffentlichen oder fremden Grund",
+      "text": "Ausserhalb besonders eingerichteter Plätze musst du dafür sorgen, dass dein Hund den öffentlichen und den fremden privaten Grund nicht verunreinigt (Polizeireglement § 17 Abs. 4, ab 1. April 2026).",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbusse, Betrag nicht lesbar",
+      "text": "Für unbeaufsichtigtes Laufenlassen von Hunden und das Missachten der Leinenpflicht an bestimmten Orten sieht der Ordnungsbussenkatalog des Polizeireglements eine Ordnungsbusse vor. Den Betrag konnten wir im Dokument nicht lesen.",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    }
+  ]
+}
