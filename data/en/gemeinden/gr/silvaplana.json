@@ -1,0 +1,63 @@
+{
+  "id": "silvaplana",
+  "kanton": "gr",
+  "bfs": 3790,
+  "uebersetzt_aus": "de",
+  "original": "3eda0cb03453",
+  "name": "Silvaplana",
+  "ort": "Silvaplana",
+  "in_ort": "in Silvaplana",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 for the first dog",
+      "text": "Under the Taxreglement (fee regulations) of the municipal executive (Gemeindevorstand) of 4 December 2007, the dog tax is CHF 80 for the first dog in a household. For the second dog you pay CHF 200, for the third CHF 320. Administrative costs of CHF 10 are added. A minimum tax of CHF 30 applies to short-term residents. The Hundegesetz (Dog Act) sets a range of CHF 80 to CHF 100 for the first dog. The tax must be paid no later than 30 days after the invoice.",
+      "quellen": [
+        "gr_silvaplana_hundeg"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the Gemeindekanzlei (municipal clerk's office), within 14 days",
+      "text": "You register every dog kept in the municipality with the Gemeindekanzlei. Registration must be made within 3 months of the litter's birth, within 14 days of acquiring the dog and within 14 days of taking up residence in Silvaplana with your dog. First-time owners register beforehand with the Einwohnerdienste (residents' registration office). They record your personal details in the Amicus dog database.",
+      "quellen": [
+        "gr_silvaplana_hundeg",
+        "gr_silvaplana_einwohner"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "built-up area, forest, wildlife protection areas, parks",
+      "text": "You must not let your dog run free unsupervised anywhere in the municipality. In the built-up area you keep it on a leash (lead), except in your own private area (Polizeiordnung of 24 June 2020). In the forest, in wildlife protection areas and everywhere that game is to be expected, it must be kept on a leash. The same applies in parks and on campsites. In public restaurants you always keep it on a short leash (Hundegesetz, revised on 28 November 2008).",
+      "quellen": [
+        "gr_silvaplana_polo",
+        "gr_silvaplana_hundeg"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, schools, churches, cemeteries, food shops",
+      "text": "Taking dogs onto children's playgrounds, into schools, churches, cemeteries, museums, exhibitions, publicly accessible indoor swimming pools, food shops and government offices, and onto the «Mulets» sports facility is prohibited. The clubhouse is exempt. Guide dogs for the blind are exempt from the ban (Hundegesetz, revised on 28 November 2008).",
+      "quellen": [
+        "gr_silvaplana_hundeg"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove it and put it in the waste bins",
+      "text": "You make sure that your dog does not soil pavements, roads, other public and private areas or agricultural land. You remove any mess. Dog mess belongs in the public waste bins.",
+      "quellen": [
+        "gr_silvaplana_hundeg",
+        "gr_silvaplana_polo"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "reprimand or fine of CHF 20 to CHF 500",
+      "text": "Breaches of the Hundegesetz are punished with a reprimand or a fine of CHF 20 to CHF 500. The municipal executive sets the individual fine amounts in a regulation. Owners who fail to register or pay the tax are fined.",
+      "quellen": [
+        "gr_silvaplana_hundeg"
+      ]
+    }
+  ]
+}

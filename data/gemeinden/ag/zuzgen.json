@@ -1,0 +1,36 @@
+{
+  "id": "zuzgen",
+  "kanton": "ag",
+  "bfs": 4264,
+  "name": "Zuzgen",
+  "ort": "Zuzgen",
+  "in_ort": "in Zuzgen",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 120",
+      "text": "Laut Merkblatt der Gemeinde (Stand 1. Januar 2024) beträgt die Gebühr für die Hundesteuer CHF 120. Die Rechnungen werden jeweils im Frühjahr verschickt.",
+      "quellen": [
+        "ag_zuzgen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "an Strassen, Plätzen, Friedhof, Spiel-, Sport-, Schul- und Parkanlagen, im Wald",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt laufen lassen. Auf verkehrsreichen Strassen, auf Rad- und Gehwegen, auf Plätzen, auf dem Friedhof, in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen und im Wald musst du ihn an die Leine nehmen. Das Jagdrecht bleibt vorbehalten. Grundlage ist das Polizeireglement der Regionalpolizei Unteres Fricktal (Stand 1. September 2026).",
+      "quellen": [
+        "ag_zuzgen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und zweckmässig beseitigen",
+      "text": "Wer ein Tier hält, muss dafür sorgen, dass ausserhalb besonders eingerichteter Plätze weder öffentlicher noch fremder privater Grund verunreinigt wird. Du musst den Kot einsammeln und zweckmässig beseitigen. Die Gemeinde nennt dafür 23 Robidog-Kästen.",
+      "quellen": [
+        "ag_zuzgen_polizeireglement",
+        "ag_zuzgen_merkblatt"
+      ]
+    }
+  ]
+}

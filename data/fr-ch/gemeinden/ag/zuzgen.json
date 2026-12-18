@@ -1,0 +1,37 @@
+{
+  "id": "zuzgen",
+  "kanton": "ag",
+  "bfs": 4264,
+  "uebersetzt_aus": "de",
+  "original": "2e54727d0440",
+  "name": "Zuzgen",
+  "ort": "Zuzgen",
+  "in_ort": "à Zuzgen",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120",
+      "text": "Selon la notice de la commune (état au 1er janvier 2024), l'émolument pour l'impôt sur les chiens s'élève à CHF 120. Les factures sont envoyées chaque année au printemps.",
+      "quellen": [
+        "ag_zuzgen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, places, cimetière, installations de jeu, de sport et scolaires, parcs, forêt",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Vous devez le tenir en laisse sur les rues très fréquentées, sur les pistes cyclables et les chemins piétonniers, sur les places, au cimetière, dans les installations publiques de jeu, de sport et scolaires, dans les parcs publics et en forêt. Les dispositions du droit de la chasse restent réservées. Ces règles reposent sur le Polizeireglement (règlement de police) de la Regionalpolizei Unteres Fricktal (police régionale du Bas-Fricktal), dans sa version du 1er septembre 2026.",
+      "quellen": [
+        "ag_zuzgen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer de manière appropriée",
+      "text": "Toute personne qui détient un animal doit veiller à ce qu'en dehors des places spécialement aménagées, ni le sol public ni le sol privé d'autrui ne soient souillés. Vous devez ramasser les crottes et les éliminer de manière appropriée. La commune indique que 23 boîtes Robidog sont prévues à cet effet.",
+      "quellen": [
+        "ag_zuzgen_polizeireglement",
+        "ag_zuzgen_merkblatt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "vucherens",
+  "kanton": "vd",
+  "bfs": 5692,
+  "name": "Vucherens",
+  "ort": "Vucherens",
+  "in_ort": "à Vucherens",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 200 par an (CHF 100 canton, CHF 100 commune)",
+      "text": "L'impôt annuel sur les chiens est de CHF 200, dont CHF 100 pour le canton et CHF 100 pour la commune. Les personnes au bénéfice de prestations complémentaires peuvent en être exemptées.",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 15 jours dès l'acquisition",
+      "text": "Vous annoncez votre chien au bureau communal dans les 15 jours dès son acquisition ou dans les 90 jours dès sa naissance. Le formulaire d'annonce est en ligne sur la page de la commune. Le chien doit être identifié au moyen d'une puce électronique.",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et lieux accessibles au public",
+      "text": "Sur la voie publique ou dans un lieu accessible au public, vous tenez votre chien en laisse, à moins qu'il ne soit suffisamment dressé pour se conduire de manière à ne pas importuner autrui. Selon la page de la commune, cette règle figure dans l'article 68 du règlement de police.",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "à ramasser sur le territoire communal",
+      "text": "Vous devez empêcher votre chien de salir la voie publique, les champs, les parcs et les promenades (articles 66 et 67 du règlement de police). Dans son courrier du 9 février 2023, la Municipalité rappelle que les crottes de chiens doivent être ramassées et déposées dans les poubelles prévues à cet effet sur le territoire communal. Elle précise que des mesures seront prises en cas de non-respect.",
+      "quellen": [
+        "vd_vucherens_chien",
+        "vd_vucherens_courrier"
+      ]
+    }
+  ]
+}

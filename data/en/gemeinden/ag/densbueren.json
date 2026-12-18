@@ -1,0 +1,36 @@
+{
+  "id": "densbueren",
+  "kanton": "ag",
+  "bfs": 4004,
+  "uebersetzt_aus": "de",
+  "original": "a7020734ab07",
+  "name": "Densbüren",
+  "ort": "Densbüren",
+  "in_ort": "in Densbüren",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "at schools, sports facilities, cemeteries and play areas",
+      "text": "At schools, sports facilities and cemeteries and in public play areas and green spaces, you must keep your dog on a leash (lead). The legal basis is the Polizeireglement Oberes Fricktal (Upper Fricktal police regulations, as of 1 July 2023).",
+      "quellen": [
+        "ag_densbueren_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Barking dogs",
+      "wert": "keep indoors",
+      "text": "You must keep dogs that bark frequently indoors.",
+      "quellen": [
+        "ag_densbueren_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 each",
+      "text": "The schedule of fines in the Polizeireglement Oberes Fricktal specifies CHF 100 for each of the dog-related offences listed. These include breaching the duty to keep your dog on a leash and under control, breaching the duty to pick up and dispose of dog mess and letting a dog run unsupervised.",
+      "quellen": [
+        "ag_densbueren_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "cornol",
+  "kanton": "ju",
+  "bfs": 6782,
+  "uebersetzt_aus": "fr",
+  "original": "341ccced3a6b",
+  "name": "Cornol",
+  "ort": "Cornol",
+  "in_ort": "in Cornol",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Jahr (2026)",
+      "text": "Für 2026 beträgt die Hundetaxe CHF 100, davon CHF 20 für den Kanton. Für Hunde auf abgelegenen Bauernhöfen beträgt sie CHF 60, davon CHF 20 für den Kanton.",
+      "quellen": [
+        "ju_cornol_taxes"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 30 Tagen bei der Gemeindeverwaltung",
+      "text": "Wenn du in der Gemeinde wohnst und einen Hund hältst, musst du dich innert 30 Tagen ab dem Tag, an dem du den Hund übernommen hast, bei der Gemeindeverwaltung melden, damit er ins Gemeinderegister eingetragen wird. Du musst auch melden, wenn du einen Hund nicht mehr hältst (Tod, Verkauf, Schenkung). Contrôle des habitants (Einwohnerkontrolle): 032 462 25 88. Reglement vom 7. Juli 2003.",
+      "quellen": [
+        "ju_cornol_reglement",
+        "ju_cornol_annonce",
+        "ju_cornol_reglement_seite"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen und öffentlich zugängliche Flächen",
+      "text": "Auf öffentlichen Strassen, auf öffentlich zugänglichen Flächen sowie auf öffentlich zugänglichen Privatgrundstücken musst du deinen Hund an der Leine führen. Du darfst ihn auf öffentlichem Grund nicht streunen lassen. Abseits öffentlicher Strassen musst du ihn jederzeit unter Kontrolle halten. Reglement vom 7. Juli 2003.",
+      "quellen": [
+        "ju_cornol_reglement",
+        "ju_cornol_reglement_seite"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze, Planschbecken, Friedhöfe, Schulen, Lebensmittelgeschäfte",
+      "text": "Hunde sind auf Kinderspielplätzen, in Planschbecken, auf Friedhöfen und in Schulanlagen verboten. Ausgenommen sind nur Hunde für Menschen mit Behinderungen, die an der Leine geführt werden. Auch Lebensmittelgeschäfte, Laboratorien, Küchen und Räume, die der öffentlichen Nutzung dienen, sind für Hunde verboten. In Bars, Cafés und Restaurants sind Hunde mit Zustimmung der Betreiberin oder des Betreibers zugelassen.",
+      "quellen": [
+        "ju_cornol_reglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "auf öffentlichen Strassen zu beseitigen",
+      "text": "Du musst Massnahmen treffen, damit dein Hund öffentliche Strassen, insbesondere Trottoirs und grasbewachsene Bankette, sowie Privatgrundstücke nicht verschmutzt. Den Kot, den dein Hund auf öffentlichen Strassen hinterlässt, beseitigst du.",
+      "quellen": [
+        "ju_cornol_reglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 50 bis CHF 1'000",
+      "text": "Bei einem nachgewiesenen Verstoss gegen die Vorschriften über die öffentliche Ordnung kann der Gemeinderat gegen die fehlbare Hundehalterin oder den fehlbaren Hundehalter eine Busse von CHF 50 bis CHF 1'000 verhängen. Bei unterlassener Anmeldung oder Nichtbezahlung der Taxe kann er eine Straftaxe von höchstens dem Doppelten der jährlichen Taxe erheben.",
+      "quellen": [
+        "ju_cornol_reglement"
+      ]
+    }
+  ]
+}

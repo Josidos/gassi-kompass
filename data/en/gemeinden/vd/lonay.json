@@ -1,0 +1,52 @@
+{
+  "id": "lonay",
+  "kanton": "vd",
+  "bfs": 5638,
+  "uebersetzt_aus": "fr",
+  "original": "3f9870c00177",
+  "name": "Lonay",
+  "ort": "Lonay",
+  "in_ort": "in Lonay",
+  "karten": [
+    {
+      "titel": "Registration",
+      "wert": "at the Contrôle des habitants (residents' registration office), within 15 days",
+      "text": "You must register your dog just once with the Contrôle des habitants within 15 days of taking it in. Go in person with the completed, dated and signed municipal registration form, your dog's vaccination record and a valid identity document. Contrôle des habitants: 021 804 74 74.",
+      "quellen": [
+        "vd_lonay_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the presence of other people, cemeteries",
+      "text": "In the presence of other people, you must keep your dog on a leash (lead). The Municipalité (municipal council) can designate public places where dogs must be kept on a leash. If it imposes a leash requirement on all municipal public land, it must designate areas where dogs can run freely. Taking an animal into a cemetery without a leash is punishable by a fixed penalty of CHF 70. Regulations adopted by the Conseil communal (municipal parliament) on 25 March 2025.",
+      "quellen": [
+        "vd_lonay_reglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cultivated land, other places designated by the Municipalité",
+      "text": "Dogs are prohibited on cultivated land in general, even when kept on a leash. The Municipalité can also designate public places where dogs are not allowed. Regulations adopted by the Conseil communal on 25 March 2025.",
+      "quellen": [
+        "vd_lonay_reglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "public roads, pavements, parks, cultivated land",
+      "text": "Animal owners must take all appropriate measures to prevent their animals from soiling public roads, pavements, parks, promenades and cultivated land. Anyone who picks up the mess immediately is not liable to punishment.",
+      "quellen": [
+        "vd_lonay_reglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 150 for failing to pick up animal mess",
+      "text": "On public land or in its immediate vicinity, depositing, spreading or dumping animal excrement, or failing to pick up the excrement of an animal in your care, carries a fixed penalty of CHF 150. Taking an animal into a cemetery without a leash costs CHF 70. The police and sworn municipal staff can impose these fines.",
+      "quellen": [
+        "vd_lonay_reglement"
+      ]
+    }
+  ]
+}

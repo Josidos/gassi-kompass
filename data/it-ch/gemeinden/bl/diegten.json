@@ -1,0 +1,65 @@
+{
+  "id": "diegten",
+  "kanton": "bl",
+  "bfs": 2884,
+  "uebersetzt_aus": "de",
+  "original": "685cf6e31813",
+  "name": "Diegten",
+  "ort": "Diegten",
+  "in_ort": "a Diegten",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per il primo cane al villaggio",
+      "text": "Dal 2025 valgono queste tasse sui cani: per un cane al villaggio paghi CHF 100, per il secondo CHF 200. Nelle fattorie isolate il primo cane è gratuito, il secondo costa CHF 100. Per ogni cane in più (villaggio e fattoria isolata) paghi CHF 200. Si aggiunge una tassa di iscrizione una tantum di CHF 30. Secondo il regolamento le tasse vanno pagate all'amministrazione comunale entro la fine di febbraio dell'anno.",
+      "quellen": [
+        "bl_diegten_gebuehren",
+        "bl_diegten_hundereglement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "al Comune, entro 14 giorni",
+      "text": "Notifichi il tuo cane al Comune a partire dai quattro mesi di età, entro 14 giorni dal trasferimento o dall'acquisto. Entro lo stesso termine notifichi anche la cessione o la morte del cane. Per il controllo dei cani è competente la Gemeindekanzlei (cancelleria comunale).",
+      "quellen": [
+        "bl_diegten_hundereglement",
+        "bl_diegten_abteilungen"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade a traffico intenso, riserve naturali, manifestazioni, bosco (dal 1° aprile al 31 luglio)",
+      "text": "Il tuo cane va tenuto al guinzaglio sulle strade a traffico intenso, nelle riserve naturali, durante le manifestazioni e su ordine della veterinaria cantonale o del veterinario cantonale. I cani non devono correre liberi senza sorveglianza. Nel periodo principale di parto della selvaggina e di nidificazione, dal 1° aprile al 31 luglio, tieni al guinzaglio tutti i cani nel bosco e al margine del bosco. Nell'area scolastica vale l'obbligo di guinzaglio. Hundereglement (regolamento sui cani), in vigore dal 1° gennaio 2018.",
+      "quellen": [
+        "bl_diegten_hundereglement",
+        "bl_diegten_benuetzung"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "area del cimitero",
+      "text": "Nell'area del cimitero non è consentito portare cani. L'esecutivo comunale può designare altre piazze e altri luoghi a cui i cani non hanno accesso.",
+      "quellen": [
+        "bl_diegten_benuetzung",
+        "bl_diegten_hundereglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "eliminare gli escrementi",
+      "text": "Sei tenuto a eliminare gli escrementi del tuo cane su suolo pubblico o su suolo privato altrui. Nell'area scolastica smaltisci gli escrementi del cane in modo appropriato.",
+      "quellen": [
+        "bl_diegten_hundereglement",
+        "bl_diegten_benuetzung"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 1'000",
+      "text": "In caso di violazione dell'Hundereglement possono essere inflitte pene fino a CHF 1'000. È punibile anche la contravvenzione per negligenza.",
+      "quellen": [
+        "bl_diegten_hundereglement"
+      ]
+    }
+  ]
+}

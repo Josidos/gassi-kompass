@@ -1,0 +1,45 @@
+{
+  "id": "vucherens",
+  "kanton": "vd",
+  "bfs": 5692,
+  "uebersetzt_aus": "fr",
+  "original": "3f2eef1d24bc",
+  "name": "Vucherens",
+  "ort": "Vucherens",
+  "in_ort": "in Vucherens",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 200 per year (CHF 100 canton, CHF 100 municipality)",
+      "text": "The annual dog tax is CHF 200, of which CHF 100 goes to the canton and CHF 100 to the municipality. People who receive supplementary benefits can be exempted from it.",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 15 days of acquiring the dog",
+      "text": "You register your dog with the municipal office within 15 days of acquiring it or within 90 days of its birth. The registration form is online on the municipality's page. The dog must be identified with a microchip.",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public roads and places open to the public",
+      "text": "On a public road or in a place open to the public, you keep your dog on a leash (lead), unless it is sufficiently well trained to behave in a way that does not bother others. According to the municipality's page, this rule is in Article 68 of the règlement de police (police regulations).",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "to be picked up in the municipality",
+      "text": "You must prevent your dog from soiling public roads, fields, parks and promenades (Articles 66 and 67 of the police regulations). In its letter of 9 February 2023, the Municipalité (municipal council) reminds residents that dog mess must be picked up and put in the bins provided for this purpose in the municipality. It states that measures will be taken if the rules are not followed.",
+      "quellen": [
+        "vd_vucherens_chien",
+        "vd_vucherens_courrier"
+      ]
+    }
+  ]
+}

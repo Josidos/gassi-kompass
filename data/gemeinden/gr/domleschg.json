@@ -1,0 +1,61 @@
+{
+  "id": "domleschg",
+  "kanton": "gr",
+  "bfs": 3673,
+  "name": "Domleschg",
+  "ort": "Domleschg",
+  "in_ort": "in Domleschg",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100, jeder weitere Hund CHF 150",
+      "text": "Für jeden Hund, der älter als sechs Monate ist und auf dem Gemeindegebiet gehalten wird, zahlst du eine Hundesteuer. Sie beträgt für den ersten Hund CHF 100 und für jeden weiteren Hund im selben Haushalt CHF 150 im Jahr. Hältst du den Hund nicht das ganze Jahr in der Gemeinde, zahlst du die Steuer anteilig, mindestens für drei Monate. Hunde mit besonderen Ausbildungen und Leistungen können von der Steuer befreit werden. Stand des Steuergesetzes: 1. Januar 2021.",
+      "quellen": [
+        "gr_domleschg_steuerg"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde, innert 30 Tagen",
+      "text": "Jeden Hund, den du in der Gemeinde hältst, meldest du bei der Gemeinde an. Die Meldepflicht beginnt, sobald der Hund sechs Monate alt ist. Das Steuergesetz verlangt die Meldung innert 30 Tagen, bei einem Besitzerwechsel gilt dieselbe Frist für den neuen Halter. Bist du neu Hundehalter oder Hundehalterin, lässt du dich bei der Gemeinde in der nationalen Hundedatenbank AMICUS registrieren. Die Personen-ID bekommst du danach von der Gemeinde.",
+      "quellen": [
+        "gr_domleschg_polg",
+        "gr_domleschg_steuerg",
+        "gr_domleschg_hunde"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Verwaltungsgebäude, Schul-, Sport- und Parkanlagen, Spielplätze",
+      "text": "Du darfst deinen Hund nicht ohne Aufsicht laufen lassen. An die Leine gehört er in kommunalen Verwaltungsgebäuden, auf Schulhaus- und Kindergartenarealen, auf Kinderspielplätzen, auf Sportanlagen und in öffentlichen Parkanlagen. Der Gemeindevorstand kann weitere Gebiete bestimmen, wo Hunde an die Leine gehören. Polizeigesetz, Stand 1. Oktober 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Kirchen, Friedhöfe, Schulhäuser",
+      "text": "Hunde mitzunehmen ist in Kirchen, auf Friedhöfen und in Schulhäusern untersagt. Führhunde und Assistenzhunde sind von diesem Verbot ausgenommen. Polizeigesetz, Stand 1. Oktober 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "unverzüglich und ordnungsgemäss beseitigen",
+      "text": "Du sorgst dafür, dass der Kot deines Hundes auf öffentlichem Grund und auf privatem Grund Dritter unverzüglich und ordnungsgemäss beseitigt wird. Polizeigesetz, Stand 1. Oktober 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    },
+    {
+      "titel": "Kulturland",
+      "wert": "in der Vegetationszeit nicht betreten",
+      "text": "Während der Vegetationszeit darfst du fremdes Kulturland nicht betreten. Das gilt auch für mitgeführte Haustiere, insbesondere Hunde. Verstösse werden nur auf schriftlichen Antrag verfolgt. Polizeigesetz, Stand 1. Oktober 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    }
+  ]
+}

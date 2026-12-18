@@ -1,0 +1,63 @@
+{
+  "id": "cornol",
+  "kanton": "ju",
+  "bfs": 6782,
+  "uebersetzt_aus": "fr",
+  "original": "341ccced3a6b",
+  "name": "Cornol",
+  "ort": "Cornol",
+  "in_ort": "in Cornol",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per year (2026)",
+      "text": "For 2026, the dog tax is CHF 100, of which CHF 20 goes to the canton. For dogs on remote farms, it is CHF 60, of which CHF 20 goes to the canton.",
+      "quellen": [
+        "ju_cornol_taxes"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 30 days with the municipal administration",
+      "text": "Every dog owner who lives in the municipality must report to the municipal administration within 30 days of the day they took possession of the dog for entry in the municipal register. You must also report when you stop keeping a dog (death, sale, gift). Contrôle des habitants (residents' registration office): 032 462 25 88. Regulations of 7 July 2003.",
+      "quellen": [
+        "ju_cornol_reglement",
+        "ju_cornol_annonce",
+        "ju_cornol_reglement_seite"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public highways and areas open to the public",
+      "text": "Your dog must be kept on a leash (lead) on public highways, in areas open to the public and on private land accessible to the public. You must not let your dog roam on public land. Away from public highways, you must keep your dog under control at all times. Regulations of 7 July 2003.",
+      "quellen": [
+        "ju_cornol_reglement",
+        "ju_cornol_reglement_seite"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, paddling pools, cemeteries, schools, food shops",
+      "text": "Dogs are not allowed in children's play areas, paddling pools, cemeteries or school complexes. The only exception is for dogs for people with disabilities kept on a leash. Dogs are also banned from food shops, laboratories, kitchens and premises for public use. Dogs are allowed in bars, cafés and restaurants with the proprietor's consent.",
+      "quellen": [
+        "ju_cornol_reglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove it from public highways",
+      "text": "You must take steps to prevent your dog from soiling public highways, particularly pavements and grass verges, as well as private property. You remove any dog mess your dog leaves on public highways.",
+      "quellen": [
+        "ju_cornol_reglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50 to CHF 1'000",
+      "text": "If a breach of the rules on public order is established, the Conseil communal (municipal council) can impose a fine of CHF 50 to CHF 1'000 on the owner at fault. For failure to register or pay the tax, it can impose a penalty tax of up to twice the annual tax.",
+      "quellen": [
+        "ju_cornol_reglement"
+      ]
+    }
+  ]
+}

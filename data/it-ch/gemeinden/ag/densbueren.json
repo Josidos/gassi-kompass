@@ -1,0 +1,36 @@
+{
+  "id": "densbueren",
+  "kanton": "ag",
+  "bfs": 4004,
+  "uebersetzt_aus": "de",
+  "original": "a7020734ab07",
+  "name": "Densbüren",
+  "ort": "Densbüren",
+  "in_ort": "a Densbüren",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "presso scuole, impianti sportivi, cimiteri e aree di gioco",
+      "text": "Presso gli edifici scolastici, gli impianti sportivi e i cimiteri, nonché nelle aree di gioco e nelle aree verdi pubbliche, devi obbligatoriamente mettere il tuo cane al guinzaglio. La base è il Polizeireglement Oberes Fricktal (regolamento di polizia dell'Oberes Fricktal), stato al 1° luglio 2023.",
+      "quellen": [
+        "ag_densbueren_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Cani che abbaiano",
+      "wert": "da tenere all'interno degli edifici",
+      "text": "Devi tenere all'interno degli edifici i cani che abbaiano spesso.",
+      "quellen": [
+        "ag_densbueren_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 100 per ciascuna infrazione",
+      "text": "Il catalogo delle multe del Polizeireglement Oberes Fricktal indica CHF 100 per ciascuna delle infrazioni elencate riguardanti i cani. Tra queste rientrano la violazione dell'obbligo di tenere il cane al guinzaglio e di condurlo, la violazione dell'obbligo di raccogliere e smaltire gli escrementi del cane e il fatto di lasciar correre un cane senza sorveglianza.",
+      "quellen": [
+        "ag_densbueren_polizeireglement"
+      ]
+    }
+  ]
+}

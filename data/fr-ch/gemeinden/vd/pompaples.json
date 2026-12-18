@@ -1,0 +1,44 @@
+{
+  "id": "pompaples",
+  "kanton": "vd",
+  "bfs": 5497,
+  "name": "Pompaples",
+  "ort": "Pompaples",
+  "in_ort": "à Pompaples",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Annonce",
+      "wert": "dans les 2 semaines au contrôle des habitants",
+      "text": "Vous annoncez votre chien au contrôle des habitants dans un délai de 2 semaines dès son acquisition. Le carnet de vaccination du chien doit être présenté. Une annonce est aussi nécessaire en cas de donation ou de décès du chien. Le règlement général de police demande en plus d'annoncer la naissance, la cession et tout changement d'adresse dans les deux semaines.",
+      "quellen": [
+        "vd_pompaples_chiens",
+        "vd_pompaples_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "pas de déjections sur la voie publique",
+      "text": "Il est interdit de salir les chaussées, les trottoirs, les parcs et les promenades. Vous ne devez pas laisser d'excréments de votre chien sur le domaine public et vous devez les ramasser. Si vous ramassez immédiatement les souillures, vous n'êtes pas punissable. Règlement général de police, état au 8 juillet 2024.",
+      "quellen": [
+        "vd_pompaples_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, marchés, préaux et terrains scolaires",
+      "text": "Vous devez empêcher votre chien de pénétrer dans les cimetières et les marchés, et de s'arrêter dans les préaux et terrains scolaires. Règlement général de police, état au 8 juillet 2024.",
+      "quellen": [
+        "vd_pompaples_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 150 pour les excréments, CHF 70 au cimetière",
+      "text": "Ne pas ramasser les excréments d'un animal placé sous votre responsabilité sur le domaine public ou ses abords est passible d'une amende d'ordre de CHF 150. Introduire un chien dans un cimetière est passible d'une amende d'ordre de CHF 70. Le règlement précise que ces montants sont indicatifs.",
+      "quellen": [
+        "vd_pompaples_police"
+      ]
+    }
+  ]
+}

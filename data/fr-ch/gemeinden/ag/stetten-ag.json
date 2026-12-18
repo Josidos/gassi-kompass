@@ -1,0 +1,53 @@
+{
+  "id": "stetten-ag",
+  "kanton": "ag",
+  "bfs": 4041,
+  "uebersetzt_aus": "de",
+  "original": "9ff8cb684681",
+  "name": "Stetten (AG)",
+  "ort": "Stetten",
+  "in_ort": "à Stetten",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "routes à fort trafic, installations scolaires, sportives et de loisirs, places de jeux",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Il doit être tenu en laisse sur les routes et places à fort trafic, sur les installations scolaires, sportives et de loisirs, sur les places de jeux pour enfants et dans les zones de protection des eaux souterraines S1 et S2. En forêt et à la lisière s'applique le droit cantonal supérieur sur la chasse. Le règlement de police commun des communes (Polizeireglement) s'applique aussi à Stetten. Les modifications concernant les cimetières et la forêt sont en vigueur depuis le 1er novembre 2023.",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et bâtiments publics",
+      "text": "Il est interdit d'emmener des chiens dans les cimetières et les bâtiments publics. Sont exceptés les chiens d'aveugle, les chiens de police et les chiens d'assistance. Le Conseil communal peut autoriser des exceptions (Polizeireglement).",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ne pas souiller, emporter ou éliminer",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public ni le terrain privé d'autrui. Vous emportez les crottes de chien ou les éliminez dans les conteneurs prévus à cet effet (Polizeireglement).",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende ou amende d'ordre possible",
+      "text": "Les infractions au Polizeireglement sont punies d'une amende. Dans les cas légers, cela peut se limiter à un avertissement. Le catalogue des amendes d'ordre (Ordnungsbussenkatalog) mentionne aussi le fait de laisser courir un chien sans surveillance, les chiens sans laisse sur les installations scolaires, sportives et de loisirs, sur les places de jeux pour enfants et dans les zones de protection des eaux souterraines, ainsi que les chiens dans les cimetières et les bâtiments publics. La police régionale (Regionalpolizei) peut appliquer pour cela la procédure de l'amende d'ordre. Nous n'avons pas pu relever le montant dans le catalogue.",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au contrôle des habitants",
+      "text": "Le contrôle des habitants de la commune de Stetten est compétent pour le contrôle des chiens. Si vous détenez un chien pour la première fois, vous vous enregistrez sur le guichet en ligne de la commune comme personne qui détient un chien pour la première fois. Vous annoncez votre chien à la commune dans les 10 jours suivant son acquisition. Pour cela, vous avez besoin de l'accès AMICUS, que vous recevez avec l'enregistrement.",
+      "quellen": [
+        "ag_stetten_einwohnerkontrolle",
+        "ag_stetten_ag_registrieren"
+      ]
+    }
+  ]
+}

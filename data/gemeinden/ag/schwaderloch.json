@@ -1,0 +1,35 @@
+{
+  "id": "schwaderloch",
+  "kanton": "ag",
+  "bfs": 4176,
+  "name": "Schwaderloch",
+  "ort": "Schwaderloch",
+  "in_ort": "in Schwaderloch",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "bei Schulen, Sportanlagen, Friedhöfen und Spielflächen",
+      "text": "Bei Schul-, Sport- und Friedhofanlagen sowie auf öffentlichen Spiel- und Grünflächen musst du deinen Hund zwingend an die Leine nehmen. Grundlage ist das Polizeireglement Oberes Fricktal (Stand 1. Juli 2023).",
+      "quellen": [
+        "ag_schwaderloch_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bellende Hunde",
+      "wert": "im Gebäudeinnern halten",
+      "text": "Häufig bellende Hunde musst du im Gebäudeinnern halten.",
+      "quellen": [
+        "ag_schwaderloch_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "je CHF 100",
+      "text": "Der Bussenkatalog des Polizeireglements Oberes Fricktal nennt für die aufgeführten Hundetatbestände je CHF 100. Dazu gehören die Verletzung der Leinen- und Führpflicht, die Verletzung der Aufnahme- und Entsorgungspflicht von Hundekot und das unbeaufsichtigte Laufenlassen eines Hundes.",
+      "quellen": [
+        "ag_schwaderloch_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "stetten-ag",
+  "kanton": "ag",
+  "bfs": 4041,
+  "name": "Stetten (AG)",
+  "ort": "Stetten",
+  "in_ort": "in Stetten",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen, Schul-, Sport- und Freizeitanlagen, Spielplätze",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt laufen lassen. An die Leine gehört er auf verkehrsreichen Strassen und Plätzen, auf Schul-, Sport- und Freizeitanlagen, auf Kinderspielplätzen und in den Grundwasserschutzzonen S1 und S2. Im Wald und am Waldrand gilt das übergeordnete kantonale Jagdrecht. Das gemeinsame Polizeireglement der Gemeinden gilt auch für Stetten. Die Änderungen zu den Friedhöfen und zum Wald sind seit 1. November 2023 in Kraft.",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe und öffentliche Gebäude",
+      "text": "Hunde mitzunehmen ist auf Friedhöfen und in öffentlichen Gebäuden verboten. Ausgenommen sind Blindenhunde, Polizeihunde und Assistenzhunde. Der Gemeinderat kann Ausnahmen bewilligen (Polizeireglement).",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "nicht verunreinigen, mitnehmen oder entsorgen",
+      "text": "Du sorgst dafür, dass dein Hund den öffentlichen und fremden privaten Grund nicht verunreinigt. Den Hundekot nimmst du mit oder entsorgst ihn in den dafür vorgesehenen Behältern (Polizeireglement).",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Busse oder Ordnungsbusse möglich",
+      "text": "Verstösse gegen das Polizeireglement werden mit Busse bestraft. In leichten Fällen kann es bei einer Verwarnung bleiben. Im Ordnungsbussenkatalog stehen auch das unbeaufsichtigte Laufenlassen eines Hundes, Hunde ohne Leine auf Schul-, Sport- und Freizeitanlagen, Kinderspielplätzen und in Grundwasserschutzzonen sowie Hunde auf Friedhöfen und in öffentlichen Gebäuden. Die Regionalpolizei kann dafür das Ordnungsbussenverfahren anwenden. Den Betrag haben wir im Katalog nicht ablesen können.",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Einwohnerkontrolle",
+      "text": "Die Einwohnerkontrolle der Gemeinde Stetten ist für die Hundekontrolle zuständig. Wenn du das erste Mal einen Hund hältst, registrierst du dich im Online-Schalter der Gemeinde als Ersthundehalter oder Ersthundehalterin. Deinen Hund meldest du innert 10 Tagen nach der Anschaffung bei der Gemeinde an. Dafür brauchst du den AMICUS-Zugang, den du mit der Registrierung bekommst.",
+      "quellen": [
+        "ag_stetten_einwohnerkontrolle",
+        "ag_stetten_ag_registrieren"
+      ]
+    }
+  ]
+}

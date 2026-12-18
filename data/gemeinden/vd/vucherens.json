@@ -1,0 +1,45 @@
+{
+  "id": "vucherens",
+  "kanton": "vd",
+  "bfs": 5692,
+  "uebersetzt_aus": "fr",
+  "original": "3f2eef1d24bc",
+  "name": "Vucherens",
+  "ort": "Vucherens",
+  "in_ort": "in Vucherens",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 200 pro Jahr (CHF 100 Kanton, CHF 100 Gemeinde)",
+      "text": "Die jährliche Hundesteuer beträgt CHF 200, davon CHF 100 für den Kanton und CHF 100 für die Gemeinde. Wer Ergänzungsleistungen bezieht, kann davon befreit werden.",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 15 Tagen nach der Anschaffung",
+      "text": "Du meldest deinen Hund innert 15 Tagen nach der Anschaffung oder innert 90 Tagen nach der Geburt beim Gemeindebüro an. Das Anmeldeformular ist online auf der Seite der Gemeinde. Der Hund muss mit einem Mikrochip gekennzeichnet sein.",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentlicher Grund und öffentlich zugängliche Orte",
+      "text": "Auf öffentlichem Grund oder an einem öffentlich zugänglichen Ort führst du deinen Hund an der Leine, ausser er ist ausreichend erzogen, um sich so zu verhalten, dass er andere nicht belästigt. Laut der Seite der Gemeinde steht diese Regel in Artikel 68 des Polizeireglements.",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "auf dem Gemeindegebiet einzusammeln",
+      "text": "Du musst verhindern, dass dein Hund die öffentlichen Strassen, die Felder, die Parks und die Promenaden verschmutzt (Artikel 66 und 67 des Polizeireglements). In ihrem Schreiben vom 9. Februar 2023 erinnert der Gemeinderat (Municipalité) daran, dass Hundekot eingesammelt und in die dafür vorgesehenen Abfalleimer auf dem Gemeindegebiet geworfen werden muss. Er präzisiert, dass bei Nichtbeachtung Massnahmen ergriffen werden.",
+      "quellen": [
+        "vd_vucherens_chien",
+        "vd_vucherens_courrier"
+      ]
+    }
+  ]
+}

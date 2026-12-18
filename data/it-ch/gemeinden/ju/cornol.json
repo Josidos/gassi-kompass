@@ -1,0 +1,63 @@
+{
+  "id": "cornol",
+  "kanton": "ju",
+  "bfs": 6782,
+  "uebersetzt_aus": "fr",
+  "original": "341ccced3a6b",
+  "name": "Cornol",
+  "ort": "Cornol",
+  "in_ort": "a Cornol",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 100 all'anno (2026)",
+      "text": "Per il 2026 la tassa sui cani ammonta a CHF 100, di cui CHF 20 per il Cantone. Per i cani delle fattorie isolate ammonta a CHF 60, di cui CHF 20 per il Cantone.",
+      "quellen": [
+        "ju_cornol_taxes"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 30 giorni all'amministrazione comunale",
+      "text": "Ogni detentore di un cane domiciliato nel Comune deve annunciarsi all'amministrazione comunale entro 30 giorni dal giorno in cui è entrato in possesso del cane, per l'iscrizione nel registro comunale. Devi anche annunciare quando cessi di detenere un cane (morte, vendita, donazione). Contrôle des habitants (controllo abitanti): 032 462 25 88. Regolamento del 7 luglio 2003.",
+      "quellen": [
+        "ju_cornol_reglement",
+        "ju_cornol_annonce",
+        "ju_cornol_reglement_seite"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "vie pubbliche e spazi aperti al pubblico",
+      "text": "Il tuo cane va tenuto al guinzaglio sulle vie pubbliche, negli spazi aperti al pubblico e sulle proprietà private accessibili al pubblico. È vietato lasciarlo vagare sul suolo pubblico. Al di fuori delle vie pubbliche devi tenerlo costantemente sotto controllo. Regolamento del 7 luglio 2003.",
+      "quellen": [
+        "ju_cornol_reglement",
+        "ju_cornol_reglement_seite"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "parchi giochi, vasche per bambini, cimiteri, scuole, negozi di alimentari",
+      "text": "L'accesso ai cani è vietato nelle aree di gioco per bambini, nelle vasche per bambini, nei cimiteri e nei complessi scolastici. Fanno eccezione solo i cani per persone con disabilità tenuti al guinzaglio. L'accesso è vietato anche nei negozi di alimentari, nei laboratori, nelle cucine e nei locali ad uso pubblico. Puoi accedere ai bar, ai caffè e ai ristoranti con il consenso del gestore.",
+      "quellen": [
+        "ju_cornol_reglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da rimuovere dalle vie pubbliche",
+      "text": "Devi prendere provvedimenti affinché il tuo cane non sporchi le vie pubbliche, in particolare i marciapiedi e le banchine erbose, né le proprietà private. Rimuovi gli escrementi che il tuo cane lascia sulle vie pubbliche.",
+      "quellen": [
+        "ju_cornol_reglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 50 a CHF 1'000",
+      "text": "In caso di violazione accertata delle norme sull'ordine pubblico, il Conseil communal (esecutivo comunale) può infliggere al detentore responsabile una multa da CHF 50 a CHF 1'000. In caso di mancata notifica o di mancato pagamento della tassa, può infliggere una tassa punitiva pari al massimo al doppio della tassa annuale.",
+      "quellen": [
+        "ju_cornol_reglement"
+      ]
+    }
+  ]
+}

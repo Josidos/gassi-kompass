@@ -1,0 +1,54 @@
+{
+  "id": "froideville",
+  "kanton": "vd",
+  "bfs": 5523,
+  "uebersetzt_aus": "fr",
+  "original": "e1d06906dff7",
+  "name": "Froideville",
+  "ort": "Froideville",
+  "in_ort": "in Froideville",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 75 pro Jahr",
+      "text": "Die Hundesteuer wird vom Office d'impôt du Gros-de-Vaud (Steueramt des Gros-de-Vaud) erhoben. Der Gemeindeanteil beträgt CHF 75 pro Jahr.",
+      "quellen": [
+        "vd_froideville_impots"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim Greffe municipal (Gemeindekanzlei)",
+      "text": "Du musst deinen Hund innerhalb von 15 Tagen nach dem Erwerb oder innerhalb von 90 Tagen nach seiner Geburt beim Greffe municipal anmelden (règlement de police, Polizeireglement). Die Anmeldung ist mit dem Formular zum Herunterladen, online am virtuellen Schalter oder direkt bei der Gemeindekanzlei möglich. Greffe municipal: 021 881 22 27.",
+      "quellen": [
+        "vd_froideville_reglement",
+        "vd_froideville_chiens",
+        "vd_froideville_annonce"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Orte, Gärten, Parks, Sportplätze",
+      "text": "Auf öffentlichen Strassen oder an einem öffentlich zugänglichen Ort musst du deinen Hund an der Leine führen, ausser er ist so gut erzogen, dass er andere nicht belästigt. In Gärten, öffentlichen Parks und auf Sportplätzen gilt die Leinenpflicht für Hunde. Der Gemeinderat (Municipalité) bestimmt weitere Orte, an denen die Leinenpflicht gilt. Règlement de police, vom Gemeindeparlament am 20. Mai 2009 verabschiedet.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe und Lebensmittelgeschäfte",
+      "text": "Es ist verboten, Hunde auf Friedhöfe und in Lebensmittelgeschäfte mitzunehmen. Der Gemeinderat kann den Zutritt zu weiteren Orten und Räumlichkeiten verbieten.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Strassen, Trottoirs, Parks",
+      "text": "Tierhaltende müssen alle geeigneten Massnahmen treffen, um zu verhindern, dass ihr Tier öffentliche Strassen, insbesondere Trottoirs, öffentliche Parks und Promenaden verschmutzt.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    }
+  ]
+}

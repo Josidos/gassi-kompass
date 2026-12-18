@@ -1,0 +1,64 @@
+{
+  "id": "diegten",
+  "kanton": "bl",
+  "bfs": 2884,
+  "name": "Diegten",
+  "ort": "Diegten",
+  "in_ort": "in Diegten",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 für den ersten Hund im Dorf",
+      "text": "Seit 2025 gelten diese Hundegebühren: Für einen Hund im Dorf zahlst du CHF 100, für den zweiten CHF 200. Auf Nebenhöfen ist der erste Hund gratis, der zweite kostet CHF 100. Für jeden weiteren Hund (Dorf und Nebenhof) zahlst du CHF 200. Dazu kommt einmalig eine Einschreibegebühr von CHF 30. Die Gebühren sind laut Reglement bis Ende Februar des Jahres bei der Gemeindeverwaltung zu bezahlen.",
+      "quellen": [
+        "bl_diegten_gebuehren",
+        "bl_diegten_hundereglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde, innert 14 Tagen",
+      "text": "Du meldest deinen Hund ab einem Alter von vier Monaten bei der Gemeinde an, innert 14 Tagen nach dem Zuzug oder der Anschaffung. Innerhalb derselben Frist meldest du auch die Weitergabe oder den Tod des Hundes. Für die Hundekontrolle ist die Gemeindekanzlei zuständig.",
+      "quellen": [
+        "bl_diegten_hundereglement",
+        "bl_diegten_abteilungen"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen, Naturschutzgebiete, Veranstaltungen, Wald (1. April bis 31. Juli)",
+      "text": "An die Leine gehört dein Hund auf verkehrsreichen Strassen, in Naturschutzgebieten, bei Veranstaltungen und auf Anordnung der Kantonstierärztin oder des Kantonstierarztes. Hunde dürfen nicht unbeaufsichtigt frei laufen. In der Hauptsetz- und Brutzeit vom 1. April bis 31. Juli führst du alle Hunde im Wald und an Waldsäumen an der Leine. Auf dem Schulareal besteht Leinenpflicht. Hundereglement, in Kraft seit 1. Januar 2018.",
+      "quellen": [
+        "bl_diegten_hundereglement",
+        "bl_diegten_benuetzung"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhofsareal",
+      "text": "Auf dem Friedhofsareal ist das Mitführen von Hunden nicht erlaubt. Der Gemeinderat kann weitere Plätze und Orte bezeichnen, zu denen Hunde keinen Zutritt haben.",
+      "quellen": [
+        "bl_diegten_benuetzung",
+        "bl_diegten_hundereglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot beseitigen",
+      "text": "Du bist verpflichtet, den Kot deines Hundes auf öffentlichem oder fremdem privatem Areal zu beseitigen. Auf dem Schulareal entsorgst du Hundekot fachgerecht.",
+      "quellen": [
+        "bl_diegten_hundereglement",
+        "bl_diegten_benuetzung"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 1'000",
+      "text": "Bei Verletzung des Hundereglements können Strafen bis CHF 1'000 verhängt werden. Auch die fahrlässige Übertretung ist strafbar.",
+      "quellen": [
+        "bl_diegten_hundereglement"
+      ]
+    }
+  ]
+}

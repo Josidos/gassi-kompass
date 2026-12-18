@@ -1,0 +1,36 @@
+{
+  "id": "boeztal",
+  "kanton": "ag",
+  "bfs": 4185,
+  "uebersetzt_aus": "de",
+  "original": "dc7f8eb01659",
+  "name": "Böztal",
+  "ort": "Böztal",
+  "in_ort": "in Böztal",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "at schools, sports facilities, cemeteries and play areas",
+      "text": "You must keep your dog on a leash (lead) at schools, sports facilities and cemeteries and in public play areas and green spaces. This requirement is based on the Polizeireglement Oberes Fricktal (Upper Fricktal police regulations, as at 1 July 2023).",
+      "quellen": [
+        "ag_boeztal_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Barking dogs",
+      "wert": "keep indoors",
+      "text": "You must keep dogs that bark frequently indoors.",
+      "quellen": [
+        "ag_boeztal_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 each",
+      "text": "The schedule of fines in the Polizeireglement Oberes Fricktal specifies CHF 100 for each of the dog-related offences listed. These include failure to comply with the requirement to keep your dog on a leash and under control, failure to pick up and dispose of dog mess and letting a dog run unsupervised.",
+      "quellen": [
+        "ag_boeztal_polizeireglement"
+      ]
+    }
+  ]
+}

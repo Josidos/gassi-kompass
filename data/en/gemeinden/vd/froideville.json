@@ -1,0 +1,54 @@
+{
+  "id": "froideville",
+  "kanton": "vd",
+  "bfs": 5523,
+  "uebersetzt_aus": "fr",
+  "original": "e1d06906dff7",
+  "name": "Froideville",
+  "ort": "Froideville",
+  "in_ort": "in Froideville",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 75 per year",
+      "text": "Dog tax is collected by the Office d'impôt du Gros-de-Vaud (Gros-de-Vaud tax office). The municipal share is CHF 75 per year.",
+      "quellen": [
+        "vd_froideville_impots"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Greffe municipal (municipal clerk's office)",
+      "text": "You must register your dog with the Greffe municipal within 15 days of acquiring it or within 90 days of its birth (règlement de police (police regulations)). You can register using the downloadable form, online via the virtual counter or directly at the Greffe. Greffe municipal: 021 881 22 27.",
+      "quellen": [
+        "vd_froideville_reglement",
+        "vd_froideville_chiens",
+        "vd_froideville_annonce"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public places, gardens, parks, sports grounds",
+      "text": "On public roads or in a place open to the public, you must keep your dog on a leash (lead) unless it is sufficiently well trained not to bother others. Dogs must be kept on a leash in gardens, public parks and sports grounds. The Municipalité (municipal council) determines other places where dogs must be kept on a leash. Règlement de police, adopted by the Conseil communal (municipal parliament) on 20 May 2009.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries and food shops",
+      "text": "You must not take dogs into cemeteries or food shops. The Municipalité can ban dogs from other places and premises.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "public roads, pavements, parks",
+      "text": "Animal owners must take all appropriate measures to prevent their animals from soiling public roads, in particular pavements, public parks and public promenades.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    }
+  ]
+}

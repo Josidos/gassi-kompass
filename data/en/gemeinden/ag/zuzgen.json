@@ -1,0 +1,37 @@
+{
+  "id": "zuzgen",
+  "kanton": "ag",
+  "bfs": 4264,
+  "uebersetzt_aus": "de",
+  "original": "2e54727d0440",
+  "name": "Zuzgen",
+  "ort": "Zuzgen",
+  "in_ort": "in Zuzgen",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120",
+      "text": "According to the municipality's information sheet (as at 1 January 2024), the dog tax fee is CHF 120. Invoices are sent out each spring.",
+      "quellen": [
+        "ag_zuzgen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on streets and squares, in the cemetery, playgrounds, sports grounds, school grounds, parks and the forest",
+      "text": "You must not let your dog run unsupervised. You must keep your dog on a leash (lead) on busy streets, on cycle paths and footpaths, on squares, in the cemetery, in public playgrounds, sports grounds, school grounds and parks and in the forest. Hunting law still applies. The legal basis is the Polizeireglement (police regulations) of the Regionalpolizei Unteres Fricktal (regional police) (as at 1 September 2026).",
+      "quellen": [
+        "ag_zuzgen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it appropriately",
+      "text": "Anyone who keeps an animal must ensure that, except in specially provided areas, it does not soil public land or other people's private land. You must pick up the dog mess and dispose of it appropriately. The municipality lists 23 Robidog boxes for this purpose.",
+      "quellen": [
+        "ag_zuzgen_polizeireglement",
+        "ag_zuzgen_merkblatt"
+      ]
+    }
+  ]
+}

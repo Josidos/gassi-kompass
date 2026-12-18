@@ -1,0 +1,53 @@
+{
+  "id": "stetten-ag",
+  "kanton": "ag",
+  "bfs": 4041,
+  "uebersetzt_aus": "de",
+  "original": "9ff8cb684681",
+  "name": "Stetten (AG)",
+  "ort": "Stetten",
+  "in_ort": "in Stetten",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "busy roads, school, sports and leisure facilities, playgrounds",
+      "text": "You must not let your dog run around unsupervised. It must be kept on a leash (lead) on busy roads and squares, at school, sports and leisure facilities, on children's playgrounds and in the groundwater protection zones S1 and S2. In the forest and at the forest edge, the higher-ranking cantonal hunting law applies. The joint Polizeireglement (police regulations) of the municipalities also applies to Stetten. The changes concerning cemeteries and the forest have been in force since 1 November 2023.",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries and public buildings",
+      "text": "Taking dogs into cemeteries and public buildings is prohibited. Guide dogs, police dogs and assistance dogs are exempt. The municipal council can grant exceptions (Polizeireglement).",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil, take away or dispose of",
+      "text": "You make sure that your dog does not soil public land or other people's private land. You take the dog mess with you or dispose of it in the bins provided (Polizeireglement).",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fine or fixed penalty possible",
+      "text": "Breaches of the Polizeireglement are punished with a fine. In minor cases a warning may be all that is given. The catalogue of fixed penalties (Ordnungsbussenkatalog) also lists letting a dog run around unsupervised, dogs without a leash at school, sports and leisure facilities, on children's playgrounds and in groundwater protection zones, and dogs in cemeteries and public buildings. The regional police (Regionalpolizei) can use the fixed penalty procedure for these. We were unable to read the amount from the catalogue.",
+      "quellen": [
+        "ag_stetten_polr"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the Einwohnerkontrolle (residents' registration office)",
+      "text": "The Einwohnerkontrolle of the municipality of Stetten is responsible for dog registration. If you are keeping a dog for the first time, you register on the municipality's online counter as a first-time owner. You register your dog with the municipality within 10 days of acquiring it. For this you need the AMICUS access, which you receive when you register.",
+      "quellen": [
+        "ag_stetten_einwohnerkontrolle",
+        "ag_stetten_ag_registrieren"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "eiken",
+  "kanton": "ag",
+  "bfs": 4161,
+  "uebersetzt_aus": "de",
+  "original": "ddea6a561cd1",
+  "name": "Eiken",
+  "ort": "Eiken",
+  "in_ort": "a Eiken",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "presso scuole, impianti sportivi, cimiteri e aree di gioco",
+      "text": "Presso gli impianti scolastici e sportivi e i cimiteri, come pure nelle aree di gioco e nelle aree verdi pubbliche, devi obbligatoriamente tenere il tuo cane al guinzaglio. La base legale è il Polizeireglement Oberes Fricktal (regolamento di polizia dell'Oberes Fricktal), stato al 1° luglio 2023.",
+      "quellen": [
+        "ag_eiken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Cani che abbaiano",
+      "wert": "tenere all'interno dell'edificio",
+      "text": "Devi tenere all'interno dell'edificio i cani che abbaiano spesso.",
+      "quellen": [
+        "ag_eiken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 100 per infrazione",
+      "text": "Il catalogo delle multe del Polizeireglement Oberes Fricktal indica CHF 100 per ciascuna delle infrazioni elencate riguardanti i cani. Tra queste figurano la violazione dell'obbligo di tenere il cane al guinzaglio e di condurlo, la violazione dell'obbligo di raccogliere e smaltire gli escrementi del cane e il fatto di lasciare correre un cane senza sorveglianza.",
+      "quellen": [
+        "ag_eiken_polizeireglement"
+      ]
+    }
+  ]
+}

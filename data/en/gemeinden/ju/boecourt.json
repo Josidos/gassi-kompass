@@ -1,0 +1,52 @@
+{
+  "id": "boecourt",
+  "kanton": "ju",
+  "bfs": 6702,
+  "uebersetzt_aus": "fr",
+  "original": "94feb447c41a",
+  "name": "Boécourt",
+  "ort": "Boécourt",
+  "in_ort": "in Boécourt",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 per dog",
+      "text": "The dog tax is CHF 50 per dog. For a breeding dog, it is CHF 120. These taxes were approved by the municipal assembly on 18 December 2023.",
+      "quellen": [
+        "ju_boecourt_taxes"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days with the municipal administration",
+      "text": "You must report to the municipal administration within 10 days of the day you take possession of a dog. If you take up residence in the municipality, report your dog to the residents' registration office (contrôle des habitants) so that it is entered in the municipal register. Also inform the municipality when you stop keeping a dog (death, sale, gift).",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public highways and areas open to the public",
+      "text": "Your dog must be kept on a leash (lead) on public highways, in areas open to the public and on private land accessible to the public. You must not let your dog roam on public land. Away from public highways, you must keep your dog under control at all times.",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, paddling pools, cemeteries, schools",
+      "text": "Dogs are not allowed in children's play areas, paddling pools, cemeteries or school complexes. The only exception is for dogs for people with disabilities kept on a leash.",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove it from public highways",
+      "text": "You must take steps to prevent your dog from soiling public highways, particularly pavements and grass verges, as well as private property. You remove any dog mess your dog leaves on public highways.",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    }
+  ]
+}

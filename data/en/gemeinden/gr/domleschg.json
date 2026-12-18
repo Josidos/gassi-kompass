@@ -1,0 +1,62 @@
+{
+  "id": "domleschg",
+  "kanton": "gr",
+  "bfs": 3673,
+  "uebersetzt_aus": "de",
+  "original": "c92c23174e57",
+  "name": "Domleschg",
+  "ort": "Domleschg",
+  "in_ort": "in Domleschg",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, each additional dog CHF 150",
+      "text": "You pay a dog tax for every dog that is older than six months and kept in the municipality. It is CHF 100 for the first dog and CHF 150 per year for each additional dog in the same household. If you do not keep the dog in the municipality for the whole year, you pay the tax proportionally, for at least three months. Dogs with special training and achievements can be exempted from the tax. The tax law as at 1 January 2021.",
+      "quellen": [
+        "gr_domleschg_steuerg"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipality, within 30 days",
+      "text": "You register every dog you keep in the municipality with the municipality. The duty to register starts as soon as the dog is six months old. The tax law requires registration within 30 days; if the owner changes, the same deadline applies to the new owner. If you are a first-time owner, you register with the municipality in the national dog database AMICUS. You then receive the person ID from the municipality.",
+      "quellen": [
+        "gr_domleschg_polg",
+        "gr_domleschg_steuerg",
+        "gr_domleschg_hunde"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "administrative buildings, school, sports and park facilities, playgrounds",
+      "text": "You must not let your dog run around unsupervised. It must be kept on a leash (lead) in municipal administrative buildings, on school and kindergarten grounds, on children's playgrounds, at sports facilities and in public parks. The municipal executive (Gemeindevorstand) can designate further areas where dogs must be kept on a leash. Polizeigesetz (Police Act), as at 1 October 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "churches, cemeteries, school buildings",
+      "text": "Taking dogs into churches, cemeteries and school buildings is prohibited. Guide dogs and assistance dogs are exempt from this ban. Polizeigesetz, as at 1 October 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove immediately and properly",
+      "text": "You make sure that your dog's mess is removed immediately and properly on public land and on other people's private land. Polizeigesetz, as at 1 October 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    },
+    {
+      "titel": "Farmland",
+      "wert": "do not enter during the growing season",
+      "text": "During the growing season you must not enter other people's farmland. This also applies to pets you take with you, in particular dogs. Offences are prosecuted only on written request. Polizeigesetz, as at 1 October 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "pompaples",
+  "kanton": "vd",
+  "bfs": 5497,
+  "uebersetzt_aus": "fr",
+  "original": "5d3d680f768b",
+  "name": "Pompaples",
+  "ort": "Pompaples",
+  "in_ort": "a Pompaples",
+  "karten": [
+    {
+      "titel": "Notifica",
+      "wert": "entro 2 settimane al Contrôle des habitants (controllo abitanti)",
+      "text": "Notifichi il tuo cane al Contrôle des habitants entro 2 settimane dall'acquisto. Il libretto delle vaccinazioni del cane deve essere presentato. La notifica è necessaria anche in caso di donazione o di morte del cane. Il règlement général de police (regolamento generale di polizia) richiede inoltre di notificare la nascita, la cessione e ogni cambio di indirizzo entro due settimane.",
+      "quellen": [
+        "vd_pompaples_chiens",
+        "vd_pompaples_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "nessun escremento sulla pubblica via",
+      "text": "È vietato sporcare le carreggiate, i marciapiedi, i parchi e le passeggiate. Non devi lasciare gli escrementi del tuo cane sul suolo pubblico e devi raccoglierli. Se raccogli subito le deiezioni, non sei punibile. Règlement général de police, stato all'8 luglio 2024.",
+      "quellen": [
+        "vd_pompaples_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri, mercati, cortili scolastici e aree scolastiche",
+      "text": "Devi impedire che il tuo cane entri nei cimiteri e nei mercati e si fermi nei cortili scolastici e nelle aree scolastiche. Règlement général de police, stato all'8 luglio 2024.",
+      "quellen": [
+        "vd_pompaples_police"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 150 per gli escrementi, CHF 70 al cimitero",
+      "text": "Chi non raccoglie gli escrementi di un animale posto sotto la propria responsabilità sul suolo pubblico o nelle sue vicinanze rischia una multa disciplinare di CHF 150. Chi introduce un cane in un cimitero rischia una multa disciplinare di CHF 70. Il regolamento precisa che questi importi sono indicativi.",
+      "quellen": [
+        "vd_pompaples_police"
+      ]
+    }
+  ]
+}

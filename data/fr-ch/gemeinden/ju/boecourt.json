@@ -1,0 +1,51 @@
+{
+  "id": "boecourt",
+  "kanton": "ju",
+  "bfs": 6702,
+  "name": "Boécourt",
+  "ort": "Boécourt",
+  "in_ort": "à Boécourt",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 50 par chien",
+      "text": "La taxe des chiens est de CHF 50 par chien. Pour un chien d'élevage, elle est de CHF 120. Ces taxes ont été acceptées par l'assemblée communale le 18 décembre 2023.",
+      "quellen": [
+        "ju_boecourt_taxes"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 10 jours à l'administration communale",
+      "text": "Vous devez vous annoncer à l'administration communale dans les 10 jours à compter du jour où vous entrez en possession d'un chien. Si vous prenez domicile dans la commune, signalez votre chien au contrôle des habitants pour l'inscription au registre communal. Informez aussi la commune quand vous cessez de détenir un chien (décès, vente, donation).",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et espaces ouverts au public",
+      "text": "Votre chien doit être tenu en laisse sur la voie publique, dans les espaces ouverts au public ainsi que sur les domaines privés accessibles au public. Il est interdit de le laisser vagabonder sur le domaine public. Hors voie publique, vous devez le tenir en permanence sous contrôle.",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux, pataugeoires, cimetières, écoles",
+      "text": "Les chiens sont interdits dans les emplacements de jeux pour enfants, dans les pataugeoires, dans les cimetières et dans les complexes scolaires. Seuls les chiens pour personnes handicapées tenus en laisse font exception.",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "à éliminer sur la voie publique",
+      "text": "Vous prenez des mesures pour que votre chien ne souille pas la voie publique, notamment les trottoirs et les banquettes herbeuses, ni les propriétés privées. Vous éliminez les excréments que votre chien laisse sur la voie publique.",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    }
+  ]
+}

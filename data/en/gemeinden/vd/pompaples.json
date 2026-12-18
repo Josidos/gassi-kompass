@@ -1,0 +1,45 @@
+{
+  "id": "pompaples",
+  "kanton": "vd",
+  "bfs": 5497,
+  "uebersetzt_aus": "fr",
+  "original": "5d3d680f768b",
+  "name": "Pompaples",
+  "ort": "Pompaples",
+  "in_ort": "in Pompaples",
+  "karten": [
+    {
+      "titel": "Registration",
+      "wert": "within 2 weeks with the Contrôle des habitants (residents' registration office)",
+      "text": "You register your dog with the Contrôle des habitants within 2 weeks of acquiring it. The dog's vaccination certificate must be presented. Registration is also required if the dog is given away as a gift or dies. The règlement général de police (general police regulations) also requires you to report a birth, a transfer and any change of address within two weeks.",
+      "quellen": [
+        "vd_pompaples_chiens",
+        "vd_pompaples_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "no dog mess on public land",
+      "text": "It is prohibited to soil roadways, pavements, parks and promenades. You must not leave your dog's mess on public land and you must pick it up. If you pick up the mess immediately, you are not liable to punishment. Règlement général de police, as at 8 July 2024.",
+      "quellen": [
+        "vd_pompaples_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, markets, school playgrounds and school grounds",
+      "text": "You must prevent your dog from entering cemeteries and markets and from stopping in school playgrounds and school grounds. Règlement général de police, as at 8 July 2024.",
+      "quellen": [
+        "vd_pompaples_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 150 for dog mess, CHF 70 in a cemetery",
+      "text": "Failing to pick up the mess of an animal in your care on public land or in the surrounding area is punishable by a fixed penalty of CHF 150. Taking a dog into a cemetery is punishable by a fixed penalty of CHF 70. The regulations state that these amounts are indicative.",
+      "quellen": [
+        "vd_pompaples_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "eiken",
+  "kanton": "ag",
+  "bfs": 4161,
+  "uebersetzt_aus": "de",
+  "original": "ddea6a561cd1",
+  "name": "Eiken",
+  "ort": "Eiken",
+  "in_ort": "in Eiken",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "at schools, sports facilities, cemeteries and play areas",
+      "text": "You must keep your dog on a leash (lead) at schools, sports facilities and cemeteries and in public play areas and green spaces. The legal basis is the Polizeireglement Oberes Fricktal (Oberes Fricktal police regulations, as at 1 July 2023).",
+      "quellen": [
+        "ag_eiken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Barking dogs",
+      "wert": "keep indoors",
+      "text": "You must keep dogs that bark frequently indoors.",
+      "quellen": [
+        "ag_eiken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 each",
+      "text": "The schedule of fines in the Polizeireglement Oberes Fricktal specifies CHF 100 for each of the dog-related offences listed. These include breaching the duty to keep your dog on a leash and under control, breaching the duty to pick up and dispose of dog mess and letting a dog run unsupervised.",
+      "quellen": [
+        "ag_eiken_polizeireglement"
+      ]
+    }
+  ]
+}

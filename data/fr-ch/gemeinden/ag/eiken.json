@@ -1,0 +1,36 @@
+{
+  "id": "eiken",
+  "kanton": "ag",
+  "bfs": 4161,
+  "uebersetzt_aus": "de",
+  "original": "ddea6a561cd1",
+  "name": "Eiken",
+  "ort": "Eiken",
+  "in_ort": "à Eiken",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "aux abords des écoles, des installations sportives et des cimetières et sur les aires de jeu",
+      "text": "Aux abords des installations scolaires et sportives et des cimetières ainsi que sur les aires de jeu et les espaces verts publics, vous devez impérativement tenir votre chien en laisse. Cette obligation se fonde sur le Polizeireglement Oberes Fricktal (règlement de police du Haut-Fricktal, état au 1er juillet 2023).",
+      "quellen": [
+        "ag_eiken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Chiens qui aboient",
+      "wert": "les garder à l'intérieur des bâtiments",
+      "text": "Vous devez garder les chiens qui aboient fréquemment à l'intérieur des bâtiments.",
+      "quellen": [
+        "ag_eiken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 par infraction",
+      "text": "Le catalogue des amendes du Polizeireglement Oberes Fricktal prévoit CHF 100 pour chacune des infractions énumérées concernant les chiens. En font partie le non-respect de l'obligation de tenir le chien en laisse et de le conduire, le non-respect de l'obligation de ramasser et d'éliminer les crottes de chien et le fait de laisser courir un chien sans surveillance.",
+      "quellen": [
+        "ag_eiken_polizeireglement"
+      ]
+    }
+  ]
+}

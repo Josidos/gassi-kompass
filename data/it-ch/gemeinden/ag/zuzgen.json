@@ -1,0 +1,37 @@
+{
+  "id": "zuzgen",
+  "kanton": "ag",
+  "bfs": 4264,
+  "uebersetzt_aus": "de",
+  "original": "2e54727d0440",
+  "name": "Zuzgen",
+  "ort": "Zuzgen",
+  "in_ort": "a Zuzgen",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120",
+      "text": "Secondo il promemoria del Comune (stato al 1° gennaio 2024), la tassa per l'imposta sui cani ammonta a CHF 120. Le fatture vengono inviate ogni anno in primavera.",
+      "quellen": [
+        "ag_zuzgen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, piazze, cimitero, impianti di gioco, sportivi e scolastici, parchi, bosco",
+      "text": "Non puoi lasciare correre il tuo cane senza sorveglianza. Sulle strade molto trafficate, sulle piste ciclabili e sui marciapiedi, sulle piazze, nel cimitero, negli impianti pubblici di gioco, sportivi e scolastici, nei parchi pubblici e nel bosco devi tenerlo al guinzaglio. È fatto salvo il diritto di caccia. La base è il Polizeireglement (regolamento di polizia) della Regionalpolizei Unteres Fricktal (polizia regionale del Fricktal inferiore), stato al 1° settembre 2026.",
+      "quellen": [
+        "ag_zuzgen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire in modo appropriato",
+      "text": "Chi detiene un animale deve provvedere affinché, al di fuori delle aree appositamente attrezzate, non venga sporcato né il suolo pubblico né il suolo privato altrui. Devi raccogliere gli escrementi e smaltirli in modo appropriato. A questo scopo il Comune indica 23 contenitori Robidog.",
+      "quellen": [
+        "ag_zuzgen_polizeireglement",
+        "ag_zuzgen_merkblatt"
+      ]
+    }
+  ]
+}

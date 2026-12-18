@@ -1,0 +1,54 @@
+{
+  "id": "froideville",
+  "kanton": "vd",
+  "bfs": 5523,
+  "uebersetzt_aus": "fr",
+  "original": "e1d06906dff7",
+  "name": "Froideville",
+  "ort": "Froideville",
+  "in_ort": "a Froideville",
+  "karten": [
+    {
+      "titel": "Imposta comunale",
+      "wert": "CHF 75 all'anno",
+      "text": "L'imposta sui cani è riscossa dall'Office d'impôt du Gros-de-Vaud (ufficio delle imposte del Gros-de-Vaud). La quota comunale è di CHF 75 all'anno.",
+      "quellen": [
+        "vd_froideville_impots"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso il Greffe municipal (cancelleria comunale)",
+      "text": "Devi annunciare il tuo cane al Greffe municipal entro 15 giorni dall'acquisizione o entro 90 giorni dalla nascita (règlement de police, regolamento di polizia). Puoi fare la notifica con il modulo da scaricare, online allo sportello virtuale o direttamente al Greffe. Greffe municipal: 021 881 22 27.",
+      "quellen": [
+        "vd_froideville_reglement",
+        "vd_froideville_chiens",
+        "vd_froideville_annonce"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "luoghi pubblici, giardini, parchi, campi sportivi",
+      "text": "Sulla pubblica via o in un luogo accessibile al pubblico devi tenere il tuo cane al guinzaglio, a meno che non sia sufficientemente addestrato da non arrecare disturbo agli altri. Nei giardini, nei parchi pubblici e sui campi sportivi i cani devono essere tenuti al guinzaglio. La Municipalité (Municipio) stabilisce altri luoghi in cui devono essere tenuti al guinzaglio. Règlement de police, adottato dal Conseil communal (parlamento comunale) il 20 maggio 2009.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri e negozi di alimentari",
+      "text": "È vietato introdurre cani nei cimiteri e nei negozi di alimentari. Il Municipio può vietare l'accesso ad altri luoghi e locali.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "pubblica via, marciapiedi, parchi",
+      "text": "I detentori di animali devono prendere tutte le misure utili per impedire che il loro animale sporchi la pubblica via, in particolare i marciapiedi, i parchi e le passeggiate pubbliche.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "froideville",
+  "kanton": "vd",
+  "bfs": 5523,
+  "name": "Froideville",
+  "ort": "Froideville",
+  "in_ort": "à Froideville",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 75 par année",
+      "text": "L'impôt sur les chiens est perçu par l'Office d'impôt du Gros-de-Vaud. Pour la commune, il est de CHF 75 par année.",
+      "quellen": [
+        "vd_froideville_impots"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au Greffe municipal",
+      "text": "Vous devez annoncer votre chien au Greffe municipal dans les 15 jours dès son acquisition ou dans les 90 jours dès sa naissance (règlement de police). La déclaration peut se faire avec le formulaire à télécharger, en ligne sur le guichet virtuel ou directement au Greffe. Greffe municipal: 021 881 22 27.",
+      "quellen": [
+        "vd_froideville_reglement",
+        "vd_froideville_chiens",
+        "vd_froideville_annonce"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "lieux publics, jardins, parcs, terrains de sport",
+      "text": "Sur la voie publique ou dans un lieu accessible au public, vous devez tenir votre chien en laisse, à moins qu'il ne soit suffisamment dressé pour ne pas importuner autrui. Dans les jardins, parcs publics et terrains de sport, les chiens doivent être tenus en laisse. La Municipalité détermine d'autres lieux où ils doivent l'être. Règlement de police, adopté par le Conseil communal le 20 mai 2009.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et magasins d'alimentation",
+      "text": "Il est interdit d'introduire des chiens dans les cimetières et dans les magasins d'alimentation. La Municipalité peut interdire l'accès à d'autres lieux et locaux.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "voie publique, trottoirs, parcs",
+      "text": "Les détenteurs d'animaux doivent prendre toutes les mesures utiles pour empêcher que leur animal salisse la voie publique, notamment les trottoirs, les parcs et les promenades publics.",
+      "quellen": [
+        "vd_froideville_reglement"
+      ]
+    }
+  ]
+}

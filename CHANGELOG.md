@@ -2,6 +2,11 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, Stapel 10 und 11
+
+- 17 weitere Gemeinden in vier Sprachen, jetzt 409: Schwaderloch, Densbüren, Böztal, Eiken, Zuzgen, Cornol, Froideville, Lonay, Riaz, Boécourt, Pfeffingen, Diegten, Domleschg, Silvaplana, Stetten (AG), Pompaples, Vucherens.
+- Zu wenig lokale Angaben: Bougy-Villars, Bätterkinden, Hefenhofen, Hasle bei Burgdorf, Gebenstorf, Wileroltigen, Walliswil bei Niederbipp, Nidau, Randa, Vernayaz, Montagny (FR), Confignon, Dizy und Allaman (Reglement ohne lesbaren Genehmigungsvermerk), Champéry.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 9
 
 - 5 weitere Gemeinden in vier Sprachen, jetzt 392: Mandach, Tannay, Lausen, Dompierre (VD), Mervelier. Entwürfe teils von Codex, teils von Claude, Übersetzung von Codex, alles von Claude gelesen.
@@ -46,20 +51,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Bühl, Siviriez und Waldenburg: heutiger Betrag der Hundetaxe nicht lesbar oder nicht veröffentlicht, nur der Rahmen aus dem Reglement steht in der Karte.
 - Herznach-Ueken: Polizeireglement Oberes Fricktal nach der Fassung auf der Website Kaisten (Stand 1. Juli 2023).
 - Zu wenig belegte lokale Angaben, keine Seite: Mont-Tramelan, Lütschental, Wangen an der Aare, Bönigen (BE); Gletterens (FR); Lignières (NE); Céligny, Vandoeuvres, Collex-Bossy (GE); Hohentannen (TG); Ottenbach (ZH). In Genf wiederholen die Gemeindeseiten meist das Kantonsrecht.
-
-## 2026-12-17, Nacht: Alle Gemeinden, Stapel 3
-
-- Neu, in allen vier Sprachen, 26 Gemeinden: Bitsch, Ernen, Termen, Isérables, Vétroz (VS); Corminboeuf, Vuadens, Belmont-Broye, Tentlingen (FR); Villars-le-Terroir (VD); Leissigen, Münchenbuchsee, Perrefitte, Corcelles (BE); Eichberg (SG); Seelisberg (UR); Klingnau, Siglistorf, Schneisingen, Rüfenach, Riniken, Kaisten, Wölflinswil (AG); Braunau (TG); Langenbruck (BL); Büttenhardt (SH). Damit 293 Gemeinden.
-- Münchenbuchsee: Der Gemeinderat hat am 14. Dezember 2026 die Hundetaxe ab 1. Januar 2027 auf CHF 175 erhöht (bisher CHF 125). Beides steht in der Karte, im Januar auf CHF 175 umstellen.
-- Siglistorf und Schneisingen zeigen noch die Fassung 2025 des Polizeireglements im Zurzibiet. Massgebend ist die Fassung ab 28. Mai 2026 (Website Klingnau), die Hunderegeln sind unverändert.
-- Braunau (Merkblatt CHF 150, Gemeindeseite CHF 120) und Langenbruck (Gebührenseite CHF 120, Reglement 2004 CHF 100): beide Beträge mit Quelle in der Karte.
-- Zu wenig belegte lokale Angaben, keine Seite: Gossau (ZH), Pfäffikon (ZH), Schwarzhäusern (BE), Subingen (SO), Stalden (VS).
-
-## 2026-12-17, Nacht: Alle Gemeinden, Stapel 2
-
-- Neu, in allen vier Sprachen, 25 Gemeinden: Lengnau, Worben, Rüschegg, Lauterbrunnen, Unterseen, Zäziwil, Moosseedorf, Riggisberg (BE); Gränichen, Oeschgen, Untersiggenthal, Villigen, Staffelbach (AG); Buus, Tenniken (BL); Seuzach (ZH); Seedorf (UR); La Brévine (NE); Bretigny-sur-Morrens, Treycovagnes (VD); Cademario, Bissone, Neggio, Sant'Antonino, Lumino (TI). Damit 267 Gemeinden.
-- Untersiggenthal: Die Gemeinde hat noch die Fassung 2016 des gemeinsamen Polizeireglements auf der Website. Massgebend ist die Fassung mit den Änderungen ab 1. Juli 2025 (Website Würenlingen), die Busse für eine nicht bezahlte Hundesteuer ist dort gestrichen.
-- Buus: Das Hundereglement ist von 1996, der Stand steht in den Karten. Beträge bei Gelegenheit bei der Gemeinde bestätigen lassen.
-- Zu wenig belegte lokale Angaben, keine Seite: Saules (BE), Mumpf (AG), Jorat-Menthue (VD), Bioggio (TI).
-- Suchprogramm: Bremse je Anbieter. Viele Gemeinden liegen auf denselben Servern, ab 22:26 Uhr antwortete ein Anbieter mit Fehler 500. Der Lauf wurde gestoppt; jetzt mindestens 1,2 Sekunden zwischen zwei Abrufen je Server-Netz und zehn Minuten Ruhe nach vier Serverfehlern in Folge.
 

@@ -1,0 +1,52 @@
+{
+  "id": "boecourt",
+  "kanton": "ju",
+  "bfs": 6702,
+  "uebersetzt_aus": "fr",
+  "original": "94feb447c41a",
+  "name": "Boécourt",
+  "ort": "Boécourt",
+  "in_ort": "a Boécourt",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 50 per cane",
+      "text": "La tassa sui cani ammonta a CHF 50 per cane. Per un cane da allevamento ammonta a CHF 120. Queste tasse sono state approvate dall'assemblea comunale il 18 dicembre 2023.",
+      "quellen": [
+        "ju_boecourt_taxes"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 10 giorni all'amministrazione comunale",
+      "text": "Devi annunciarti all'amministrazione comunale entro 10 giorni dal giorno in cui entri in possesso di un cane. Se prendi domicilio nel Comune, segnala il tuo cane al controllo abitanti per l'iscrizione nel registro comunale. Informa il Comune anche quando cessi di detenere un cane (morte, vendita, donazione).",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "vie pubbliche e spazi aperti al pubblico",
+      "text": "Il tuo cane va tenuto al guinzaglio sulle vie pubbliche, negli spazi aperti al pubblico e sulle proprietà private accessibili al pubblico. È vietato lasciarlo vagare sul suolo pubblico. Al di fuori delle vie pubbliche devi tenerlo costantemente sotto controllo.",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "parchi giochi, vasche per bambini, cimiteri, scuole",
+      "text": "L'accesso ai cani è vietato nelle aree di gioco per bambini, nelle vasche per bambini, nei cimiteri e nei complessi scolastici. Fanno eccezione solo i cani per persone con disabilità tenuti al guinzaglio.",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da rimuovere dalle vie pubbliche",
+      "text": "Devi prendere provvedimenti affinché il tuo cane non sporchi le vie pubbliche, in particolare i marciapiedi e le banchine erbose, né le proprietà private. Rimuovi gli escrementi che il tuo cane lascia sulle vie pubbliche.",
+      "quellen": [
+        "ju_boecourt_chiens"
+      ]
+    }
+  ]
+}

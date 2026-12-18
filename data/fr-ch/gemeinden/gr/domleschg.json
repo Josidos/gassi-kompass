@@ -1,0 +1,62 @@
+{
+  "id": "domleschg",
+  "kanton": "gr",
+  "bfs": 3673,
+  "uebersetzt_aus": "de",
+  "original": "c92c23174e57",
+  "name": "Domleschg",
+  "ort": "Domleschg",
+  "in_ort": "à Domleschg",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100, chaque chien supplémentaire CHF 150",
+      "text": "Vous payez un impôt sur les chiens pour chaque chien âgé de plus de six mois et détenu sur le territoire communal. Il s'élève à CHF 100 pour le premier chien et à CHF 150 par an pour chaque chien supplémentaire du même ménage. Si vous ne détenez pas le chien toute l'année dans la commune, vous payez l'impôt au prorata, pour trois mois au minimum. Les chiens ayant des formations et des prestations particulières peuvent être exemptés de l'impôt. État de la loi sur les impôts: 1er janvier 2021.",
+      "quellen": [
+        "gr_domleschg_steuerg"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la commune, dans un délai de 30 jours",
+      "text": "Vous annoncez à la commune chaque chien que vous détenez dans la commune. L'obligation d'annoncer commence dès que le chien a six mois. La loi sur les impôts exige l'annonce dans un délai de 30 jours; en cas de changement de propriétaire, le même délai s'applique au nouveau détenteur. Si vous détenez un chien pour la première fois, vous vous faites enregistrer auprès de la commune dans la banque de données nationale sur les chiens AMICUS. Vous recevez ensuite l'ID de personne de la commune.",
+      "quellen": [
+        "gr_domleschg_polg",
+        "gr_domleschg_steuerg",
+        "gr_domleschg_hunde"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "bâtiments administratifs, installations scolaires, sportives et parcs, places de jeux",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Il doit être tenu en laisse dans les bâtiments administratifs communaux, dans les enceintes des écoles et des jardins d'enfants, sur les places de jeux pour enfants, sur les installations sportives et dans les parcs publics. L'exécutif communal (Gemeindevorstand) peut désigner d'autres zones où les chiens doivent être tenus en laisse. Polizeigesetz (loi de police), état au 1er octobre 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "églises, cimetières, bâtiments scolaires",
+      "text": "Il est interdit d'emmener des chiens dans les églises, les cimetières et les bâtiments scolaires. Les chiens guides et les chiens d'assistance sont exemptés de cette interdiction. Polizeigesetz, état au 1er octobre 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "éliminer immédiatement et correctement",
+      "text": "Vous veillez à ce que les crottes de votre chien soient éliminées immédiatement et correctement sur le domaine public et sur le terrain privé de tiers. Polizeigesetz, état au 1er octobre 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    },
+    {
+      "titel": "Terres cultivées",
+      "wert": "ne pas y entrer pendant la période de végétation",
+      "text": "Pendant la période de végétation, vous ne devez pas pénétrer dans les terres cultivées d'autrui. Cela vaut aussi pour les animaux domestiques emmenés avec vous, en particulier les chiens. Les infractions ne sont poursuivies que sur demande écrite. Polizeigesetz, état au 1er octobre 2023.",
+      "quellen": [
+        "gr_domleschg_polg"
+      ]
+    }
+  ]
+}

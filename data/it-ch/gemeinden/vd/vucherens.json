@@ -1,0 +1,45 @@
+{
+  "id": "vucherens",
+  "kanton": "vd",
+  "bfs": 5692,
+  "uebersetzt_aus": "fr",
+  "original": "3f2eef1d24bc",
+  "name": "Vucherens",
+  "ort": "Vucherens",
+  "in_ort": "a Vucherens",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 200 all'anno (CHF 100 Cantone, CHF 100 Comune)",
+      "text": "L'imposta annuale sui cani è di CHF 200, di cui CHF 100 per il Cantone e CHF 100 per il Comune. Le persone che beneficiano di prestazioni complementari possono esserne esentate.",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 15 giorni dall'acquisto",
+      "text": "Notifichi il tuo cane all'ufficio comunale entro 15 giorni dall'acquisto o entro 90 giorni dalla nascita. Il modulo di notifica è online sulla pagina del Comune. Il cane deve essere identificato mediante un microchip.",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "suolo pubblico e luoghi accessibili al pubblico",
+      "text": "Sulla pubblica via o in un luogo accessibile al pubblico tieni il tuo cane al guinzaglio, a meno che non sia addestrato a sufficienza da comportarsi in modo da non disturbare gli altri. Secondo la pagina del Comune, questa regola figura nell'articolo 68 del règlement de police (regolamento di polizia).",
+      "quellen": [
+        "vd_vucherens_chien"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere sul territorio comunale",
+      "text": "Devi impedire che il tuo cane sporchi la pubblica via, i campi, i parchi e le passeggiate (articoli 66 e 67 del regolamento di polizia). Nella sua lettera del 9 febbraio 2023 la Municipalité (Municipio) ricorda che gli escrementi dei cani devono essere raccolti e gettati negli appositi cestini sul territorio comunale. Precisa che in caso di inosservanza saranno adottate misure.",
+      "quellen": [
+        "vd_vucherens_chien",
+        "vd_vucherens_courrier"
+      ]
+    }
+  ]
+}
