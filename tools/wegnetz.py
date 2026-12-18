@@ -31,11 +31,11 @@ from pathlib import Path
 KACHEL = 5000
 # Was nicht zu Fuss geht. Die Namen prüft --erkunden, bevor gebaut wird.
 OHNE = {"autobahn", "autostrasse", "ausfahrt", "einfahrt", "autozug", "faehre", "fähre", "raststaette", "raststätte",
-        "dienstzufahrt", "verbindung"}
+        "dienstzufahrt", "verbindung", "klettersteig"}
 GROSS = {"10m strasse", "8m strasse", "6m strasse"}
 KLEIN = {"4m strasse", "3m strasse"}
 WALD = {"wald", "wald offen", "gebueschwald", "gebüschwald"}
-PARK = {"parkanlage", "park", "golfplatz"}
+PARK = {"oeffentliches parkareal"}  # aus tlm_areale_nutzungsareal
 WASSER_ABSTAND = 60  # Meter: so nah am Ufer zählt ein Weg als «am Wasser»
 
 
@@ -101,7 +101,7 @@ def bauen(pfad, ziel, gebiet=None):
     con = sqlite3.connect(f"file:{pfad}?mode=ro", uri=True)
     t_str = ebene(con, "strasse")
     t_bb = ebene(con, "bodenbedeckung")
-    t_fz = ebene(con, "freizeitareal")
+    t_fz = ebene(con, "nutzungsareal")
     t_see = ebene(con, "stehendes")
     sp = {s.lower(): s for s in spalten(con, t_str)}
     felder = [sp["objektart"]] + [sp[s] for s in ("wanderwege", "belagsart") if s in sp]
@@ -125,8 +125,10 @@ def bauen(pfad, ziel, gebiet=None):
         t_fl = ebene(con, "fliessgewaesser")
     except SystemExit:
         pass
-    if t_fl:
-        wasser += [force_2d(from_wkb(b)) for _, b in lies(con, t_fl, gebiet=wgebiet) if b]
+    if t_fl:  # nur Flüsse und Bäche mit Namen, keine Trockenrinnen und Leitungen
+        sfl = {x.lower(): x for x in spalten(con, t_fl)}
+        wasser += [force_2d(from_wkb(b)) for _, b in lies(con, t_fl, gebiet=wgebiet,
+                   wo=f'"{sfl["objektart"]}" = \'Fliessgewaesser\' AND "{sfl["name"]}" IS NOT NULL') if b]
     print(f"Wald {len(wald)}, Park {len(park)}, Wasser {len(wasser)} Objekte")
     baum = {k: (STRtree(v) if v else None, v) for k, v in (("wald", wald), ("park", park), ("wasser", wasser))}
 
@@ -154,6 +156,8 @@ def bauen(pfad, ziel, gebiet=None):
         arten[art] += 1
         if art in OHNE:
             continue
+        if str(dict(zip((f.lower() for f in felder), werte)).get("wanderwege") or "").lower() == "alpinwanderweg":
+            continue  # Alpinwanderwege sind keine Gassiwege
         g = from_wkb(b)
         teile = list(g.geoms) if g.geom_type.startswith("Multi") else [g]
         for teil in teile:
