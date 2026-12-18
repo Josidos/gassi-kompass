@@ -1,6 +1,6 @@
 # Bericht an Joss: Chatbot «Frage stellen», Stufe 1
 
-Live geht «Frage stellen», sobald du den Pull Request zusammenführst. Bis dahin ist nichts veröffentlicht.
+Live geht «Frage stellen», sobald du den Pull Request öffnest und zusammenführst: https://github.com/Josidos/gassi-kompass/pull/new/claude/gassi-chatbot-95fe5a . Bis dahin ist nichts veröffentlicht. Den Text für den Pull Request findest du unten.
 
 **Schwäche zuerst:** Der Bot versteht nur Fragen mit einem Ort und einem Stichwort aus seiner Liste. Quartiere wie «Oerlikon» kennt er nicht, und zu Themen ohne geprüfte Angabe sagt er «keine Angabe». Er erfindet nichts, er kann aber auch nichts, was nicht auf den Seiten steht. [Sicher]
 
@@ -28,6 +28,6 @@ Die Anweisung, Textarbeit an OmniRoute zu geben, kam erst, als alle Texte schon 
 
 ## Stand
 
-Schritt 5 von 5 fertig: gebaut, getestet, geprüft, Handbuch nachgeführt, Pull Request offen.
+Schritt 5 von 5 fertig: gebaut, getestet, geprüft, Handbuch nachgeführt, Branch gepusht. Den Pull Request konnte Claude nicht selbst öffnen, weil das Werkzeug `gh` hier fehlt.
 
-Nächster Schritt (2 Minuten): Pull Request ansehen und zusammenführen.
+Nächster Schritt (2 Minuten): Link oben öffnen, «Create pull request», dann «Merge».
