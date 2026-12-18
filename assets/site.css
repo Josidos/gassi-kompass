@@ -84,7 +84,7 @@ th,.index dt,.index li,.topic-name,.foot nav,.lang,.sub,.group h3,.more summary,
 .top-r{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
 .stamp{font-size:.8rem;color:var(--on-binding-2)}
 .lang{display:flex;gap:4px;font-size:.85rem;font-weight:650}
-.lang a{padding:4px 9px;border-radius:2px;border:1px solid var(--binding-3);text-decoration:none;color:var(--on-binding)}
+.lang a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:4px 9px;border-radius:2px;border:1px solid var(--binding-3);text-decoration:none;color:var(--on-binding)}
 @media (hover:hover) and (pointer:fine){.lang a:hover{background:var(--binding-2)}}
 .lang a:active{background:var(--binding-2)}
 .lang a:focus-visible{outline:2px solid var(--on-binding);outline-offset:2px}
@@ -771,7 +771,7 @@ thead th a{text-underline-offset:2px}
 .gm-gruppe h2{font-size:1.5rem;padding:12px 0 4px;border-bottom:2px solid var(--ink)}
 .gm-gruppe ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 4px}
 .gm-gruppe li{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px 0 0;font-size:.97rem}
-.gm-gruppe li a{display:inline-flex;align-items:center;min-height:44px}
+.gm-gruppe li a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
 .gm-gruppe .kz{font-family:var(--sans);font-weight:700;font-size:.72rem;color:var(--ink-2);letter-spacing:.03em}
 .gm-gruppe .lg{color:var(--ink-2);font-size:.8rem}
 @media (min-width:860px){.gm-gruppe ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}.gm-gruppe li{min-height:38px;padding:0}.gm-gruppe li a{min-height:38px}}
