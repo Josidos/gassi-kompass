@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Punktkarte der Schweiz (Sitzung, Auftrag «Seite wirkt fad»)
+
+- Neu: Startseiten mit einer Punktkarte der Schweiz aus dem Ortschaftenverzeichnis (swisstopo), jeder Kanton nach der Leine im Wald von heute eingefärbt; Kennzahlen gross. Kantons- und Gemeindeseiten am Bildschirm mit Lagekarte neben dem Titel. Neue Dateien `tools/punktkarte.py`, `assets/schweiz.js`, erzeugt `assets/schweiz.svg`.
+- Zwei Varianten gebaut, Joss wählte die ruhige ohne 3D («b»). Die Variante mit 3D beim Scrollen war gekippt schlechter lesbar.
+- Unabhängige Prüfung: freigeben mit Korrekturen, 8 Befunde behoben (unter anderem Obwalden als «je nach Gemeinde», Rost und Grün auch in der Punktgrösse verschieden, Dunkelmodus).
+- `<lastmod>` neu nur für die vier Startseiten. Bau, `tests/seiten.js` und `tests/tippflaechen.js` fehlerfrei.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 6
 
 - Neu, in allen vier Sprachen, 23 Gemeinden: Uebeschi, Aarberg, Court, Grandval (BE); Bubendorf (BL); Kölliken, Kallern, Böttstein, Neuenhof (AG); Churwalden (GR); Buchs (SG); Bovernier, Mont-Noble, Val-d'Illiez (VS); Cuarnens, Ropraz, Saint-Sulpice, Hermenches (VD); Grandvillard, Saint-Aubin, Hauteville, Givisiez, Sâles (FR). Damit 363 Gemeinden.

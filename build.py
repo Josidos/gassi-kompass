@@ -3152,6 +3152,104 @@ def seite(pfad, titel, beschr, inhalt, krumen, stand, benutzt, Q, index=True, al
 """
 
 
+# --------------------------------------------------------------------- Punktkarte der Schweiz
+# Eine Datei assets/schweiz.svg mit je einem Pfad pro Kanton (tools/punktkarte.py, aus data/orte.json). Die Seiten
+# zeigen sie mit <use href="/assets/schweiz.svg#zh">: einmal geladen, dann aus dem Zwischenspeicher. Startseite: die
+# Kantone nach der Leine im Wald von heute (assets/schweiz.js), Kantons- und Gemeindeseite: Lage neben dem Titel.
+# Die Karte ist Schmuck und Wegweiser, nie eine Angabe: aria-hidden, die Kantone stehen als Liste darunter.
+
+CH = {}  # {"masse": (breite, hoehe), "lage": {bfs: (x, y)}}, gesetzt in baue()
+CH_SVG = "/assets/schweiz.svg"
+CH_SKRIPT = '<script src="/assets/schweiz.js" defer></script>\n'
+TEXTE["de"]["chkarte"] = {
+    "kopf": "Leine im Wald heute", "in": "Leinenpflicht im Wald", "aus": "Ausserhalb der Leinenzeit",
+    "ohne": "Keine feste Leinenzeit", "p": "Regeln der Kantone. Gemeinden können strenger sein, Schilder vor Ort gehen vor.", "ort": "Je nach Gemeinde",
+    "quelle": "Umriss vereinfacht nach dem Ortschaftenverzeichnis von swisstopo.",
+}
+TEXTE["fr"]["chkarte"] = {
+    "kopf": "Laisse en forêt aujourd'hui", "in": "Laisse obligatoire en forêt", "aus": "Hors période de laisse",
+    "ohne": "Pas de période fixe", "p": "Règles des cantons. Les communes peuvent être plus strictes, la signalisation sur place prime.", "ort": "Selon la commune",
+    "quelle": "Contours simplifiés d'après le répertoire des localités de swisstopo.",
+}
+TEXTE["it"]["chkarte"] = {
+    "kopf": "Guinzaglio nel bosco oggi", "in": "Obbligo di guinzaglio nel bosco", "aus": "Fuori dal periodo di guinzaglio",
+    "ohne": "Nessun periodo fisso", "p": "Regole dei Cantoni. I Comuni possono essere più severi, la segnaletica sul posto prevale.", "ort": "Secondo il Comune",
+    "quelle": "Contorni semplificati secondo l'elenco delle località di swisstopo.",
+}
+TEXTE["en"]["chkarte"] = {
+    "kopf": "Leash in the forest today", "in": "Leash required in the forest", "aus": "Outside the leash period",
+    "ohne": "No fixed period", "p": "Cantonal rules. Municipalities may be stricter, signs on site take precedence.", "ort": "Depending on the municipality",
+    "quelle": "Outline simplified from the swisstopo register of localities.",
+}
+
+
+def ch_vorbereiten(orte):
+    """Raster einmal je Bau rechnen. Liefert den Text von assets/schweiz.svg."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import punktkarte
+    CH["masse"] = punktkarte.masse(orte)
+    CH["lage"] = punktkarte.lagen(orte)
+    return punktkarte.svg_datei(orte)
+
+
+def ch_box():
+    b, h = CH["masse"]
+    return f'viewBox="0 0 {b} {h}"'
+
+
+def ch_wald(kid):
+    """Leine im Wald eines Kantons für das Skript: [von, bis], "j" (das ganze Jahr), "g" (eigener Titel, zum Beispiel
+    «je nach Gemeinde» in Obwalden: Die Karte darf nie weniger streng wirken als die Tafel) oder 0 (keine feste Zeit)."""
+    for l in [LANG] + SPRACHEN:
+        for k in W[l]["k"]:
+            if k["id"] == kid:
+                w = k["wald"]
+                if w.get("saison"):
+                    return [w["von"], w["bis"]]
+                return "j" if w.get("ganzjaehrig") else ("g" if w.get("titel") else 0)
+    return None
+
+
+def ch_karte_start():
+    """Startseite: alle Kantone als Punktkarte. Ohne Skript neutral, mit Skript nach der Leine im Wald von heute."""
+    t = S["chkarte"]
+    ziele, wald, teile = {}, {}, []
+    for kid, _ in KANTONE_ALLE:
+        ziel = k_ziel(kid)
+        if ziel:
+            ziele[kid] = ziel[1]
+        w = ch_wald(kid)
+        if w is not None:
+            wald[kid] = w
+        teile.append(f'<use href="{CH_SVG}#{kid}" class="ch-kt" data-kt="{kid}"/>')
+    js = {key: S["heute"][key] for key in ("datum", "punkt", "erster")}
+    js["mon"], js["wt"] = S["monate"], S["wochentage"]
+    namen = {kid: KANTONSNAMEN[LANG][kid] for kid, _ in KANTONE_ALLE}
+    daten = json.dumps({"ziele": ziele, "wald": wald, "namen": namen, "t": js}, ensure_ascii=False, separators=(",", ":"))
+    legende = "".join(f'<li><span class="ch-m {c}"></span>{e(t[k])}</li>'
+                      for k, c in (("in", "must"), ("ort", "note"), ("ohne", "none"), ("aus", "free")))
+    # Die ganze Karte ist aria-hidden: Ohne Zuordnung zu Kantonen sagt die Legende nichts. Wer nicht sieht, wählt den
+    # Kanton in der Liste darunter, der Stand von heute steht auf der Kantonsseite. Kopf und Legende erst mit Skript.
+    return (f'<figure class="ch-karte" data-ch-karte data-daten="{e(daten)}" aria-hidden="true">'
+            f'<figcaption class="ch-kopf" data-nosnippet hidden><span class="eyebrow">{e(t["kopf"])}</span>'
+            '<span class="today-date" data-ch-datum></span></figcaption>'
+            f'<div class="ch-feld"><svg class="ch-svg" {ch_box()} aria-hidden="true" focusable="false">{"".join(teile)}</svg>'
+            '<span class="ch-name" aria-hidden="true" hidden></span></div>'
+            f'<ul class="ch-legende" data-nosnippet hidden>{legende}</ul>'
+            f'<p class="ch-p">{e(t["p"])} <span class="ch-quelle">{e(t["quelle"])}</span></p></figure>')
+
+
+def ch_lage(kid, bfs=None):
+    """Kantons- und Gemeindeseite: kleine Karte neben dem Titel, der Kanton in Einbandgrün, die Gemeinde als Punkt."""
+    ort = ""
+    if bfs is not None and CH["lage"].get(bfs):
+        x, y = CH["lage"][bfs]
+        ort = f'<circle class="ch-ort" cx="{x}" cy="{y}" r="1.7"/>'
+    return (f'<svg class="ch-lage" {ch_box()} aria-hidden="true" focusable="false">'
+            f'<use href="{CH_SVG}#alle" class="ch-rest"/><use href="{CH_SVG}#{kid}" class="ch-hier"/>{ort}</svg>')
+
+
+
 # --------------------------------------------------------------------- Seiten
 
 def startseiten():
@@ -3167,11 +3265,12 @@ def seite_start(Q):
     zahlen = (len(erfasste()), gemeinden, ZAHLEN.get("quellen", len(Q)))
     fakten = "".join(f"<li><strong>{n}</strong> {e(text)}</li>" for n, text in zip(zahlen, S["fakten"]))
     stand = min([k["geprueft"] for k in kantone] + ([W[LANG]["b"]["geprueft"]] if W[LANG].get("b") else []))
-    inhalt = f"""<section class="hero">
+    inhalt = f"""<section class="hero start-hero">
 <h1>{S["start_h1"]}</h1>
 {suche(standort=True)}
 {frage_link()}
 {meine_orte()}
+{ch_karte_start()}
 <p class="lede">{S["start_lede"]}</p>
 {hinweis_seite()}
 <ul class="facts">{fakten}</ul>
@@ -3190,7 +3289,7 @@ def seite_start(Q):
 {vergleich_kachel()}
 </section>"""
     return seite(start, S["start_titel"], S["start_beschr"], inhalt, None, stand, [], Q, alt=startseiten(),
-                 skripte=MERKEN)
+                 skripte=MERKEN + CH_SKRIPT)
 
 
 def seite_schweiz(Q):
@@ -3239,7 +3338,8 @@ def seite_kanton(k, Q):
     f = {"im": k["im"], "des": k["des"], "name": k["name"]}
     ziele = ["leine", "pflichten", "neuer-hund"] + [f for f in FELDER if k.get(f)] + \
         ["gemeinden", "themen", "quellen"]
-    inhalt = f"""<section class="hero"><!--KRUMEN-->
+    inhalt = f"""<section class="hero mit-lage"><!--KRUMEN-->
+{ch_lage(k["id"])}
 {titel_merken(e(S["kt_h1"].format(**f)), k["id"])}
 <p class="lede">{e(S["kt_lede"].format(**f))}</p>
 {hinweis_uebersetzung(k, "k")}{hinweis_durchsicht(k)}
@@ -3280,7 +3380,8 @@ def seite_gemeinde(g, k, Q):
     stand = min(g["geprueft"], k["geprueft"])
     f = {"in_ort": g["in_ort"], "im": k["im"], "des": k["des"]}
     weiter = S["gm_weitere"].format(**f) if andere else S["gm_weiter_h2"]
-    inhalt = f"""<section class="hero"><!--KRUMEN-->
+    inhalt = f"""<section class="hero mit-lage"><!--KRUMEN-->
+{ch_lage(k["id"], g["bfs"])}
 {titel_merken(e(S["gm_h1"].format(**f)), f'{k["id"]}/{g["id"]}')}
 {blick_gemeinde(g)}
 {hinweis_uebersetzung(g, "g")}
@@ -4697,6 +4798,7 @@ def inhalt_summe(titel, beschr, inhalt, benutzt, Q):
     """Prüfsumme über das, was an einer Seite zählt: Titel, Beschreibung, Text und Linkziele des Inhalts und die
     Quellen im Fuss. Kopf, Fuss, Navigation und Auszeichnung zählen nicht: Eine neue Klasse oder ein neuer Link im
     Fuss aller Seiten ist keine Änderung der Seite. Daraus entsteht <lastmod> in der Sitemap."""
+    inhalt = re.sub(r"<use [^>]*>", "", inhalt)  # Punktkarte: Schmuck, keine Änderung der Seite
     text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", inhalt))).strip()
     ziele = " ".join(re.findall(r'href="([^"]*)"', inhalt))
     quellen = " ".join(Q[key]["url"] + " " + Q[key]["lang"] for key in benutzt)
@@ -4742,6 +4844,7 @@ def baue(Q, orte):
     for ordner in ROOT.iterdir():
         if ordner.is_dir() and (ordner / MARKE).exists():
             shutil.rmtree(ordner)
+    ch_svg = ch_vorbereiten(orte)
     ZITIERT.clear()
     SUMMEN.clear()
     urls = []
@@ -4810,6 +4913,7 @@ def baue(Q, orte):
     index, koord = ortsindex(orte)
     schreibe("assets/orte.json", index)
     schreibe("assets/orte-koord.json", koord)
+    schreibe("assets/schweiz.svg", ch_svg)
     geaendert = lastmod_stand([pfad for pfad, _ in urls])
     eintraege = "".join(f"  <url><loc>{SITE}{pfad}</loc><lastmod>{geaendert[pfad]}</lastmod></url>\n" for pfad, _ in urls)
     schreibe("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
