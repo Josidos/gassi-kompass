@@ -1,0 +1,62 @@
+{
+  "id": "cressier-fr",
+  "kanton": "fr",
+  "bfs": 2257,
+  "name": "Cressier (FR)",
+  "ort": "Cressier",
+  "in_ort": "à Cressier",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 60 par chien et par année",
+      "text": "Selon la commune, la taxe sur les chiens est de CHF 60 par année et par chien. Le règlement communal sur la détention et l'imposition des chiens (approuvé le 21 février 2020) fixe le même montant. La commune prélève l'impôt auprès de tout détenteur de chiens domicilié dans la commune.",
+      "quellen": [
+        "fr_cressier_taxes",
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la commune, pour obtenir l'ID AMICUS",
+      "text": "Selon la commune, tous les chiens doivent être annoncés auprès d'elle. Pour un nouveau chien, vous vous rendez d'abord à la commune afin d'obtenir un numéro d'identifiant (ID) AMICUS, puis chez votre vétérinaire praticien avec votre ID et votre chien. Vous informez la commune de tout changement (nouvelle acquisition, transfert ou décès du chien). Selon le règlement communal, l'annonce au contrôle des habitants se fait sans attendre et donne lieu à un émolument de chancellerie.",
+      "quellen": [
+        "fr_cressier_controle",
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "abords de l'école et de la halle de gymnastique, bâtiments publics",
+      "text": "Selon le règlement communal, votre chien doit obligatoirement être tenu en laisse aux abords de l'école et de la halle de gymnastique et dans les bâtiments publics. Cette règle ne s'applique pas aux chiens d'aide ni aux chiens utilisés lors des interventions prévues par la loi cantonale. Du 1er avril au 15 juillet, le règlement prévoit aussi la laisse en forêt.",
+      "quellen": [
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cours d'école, places de jeux, cimetière",
+      "text": "Selon le règlement communal, les chiens sont interdits dans les cours d'école, sur les places de jeux et dans le cimetière. Cette interdiction ne s'applique pas aux chiens d'aide ni aux chiens utilisés lors des interventions prévues par la loi cantonale.",
+      "quellen": [
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser et évacuer",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public ni le domaine privé d'autrui. Il vous incombe de ramasser ses déjections et de les évacuer dans les installations communales prévues à cet effet. Le village dispose d'installations Robidog réparties sur le territoire communal.",
+      "quellen": [
+        "fr_cressier_reglement_chiens",
+        "fr_cressier_technique"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à 1'000",
+      "text": "Selon le règlement communal, les infractions à l'interdiction de laisser errer son chien, aux règles sur les espaces interdits et la laisse et à celles sur les souillures sont passibles, selon la gravité du cas, d'une amende de CHF 20 à 1'000, prononcée par le conseil communal. Soustraire l'impôt communal sur les chiens est passible, en plus de l'impôt, d'une amende de CHF 20 à 1'000.",
+      "quellen": [
+        "fr_cressier_reglement_chiens"
+      ]
+    }
+  ]
+}

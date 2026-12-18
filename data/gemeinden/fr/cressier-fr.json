@@ -1,0 +1,63 @@
+{
+  "id": "cressier-fr",
+  "kanton": "fr",
+  "bfs": 2257,
+  "uebersetzt_aus": "fr",
+  "original": "a3e8c7130866",
+  "name": "Cressier (FR)",
+  "ort": "Cressier",
+  "in_ort": "in Cressier",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 60 pro Hund und Jahr",
+      "text": "Laut Gemeinde beträgt die Hundetaxe CHF 60 pro Jahr und Hund. Das règlement communal sur la détention et l'imposition des chiens (Gemeindereglement über die Hundehaltung und die Hundesteuer), genehmigt am 21. Februar 2020, legt denselben Betrag fest. Die Gemeinde erhebt die Steuer bei allen Hundehaltenden mit Wohnsitz in der Gemeinde.",
+      "quellen": [
+        "fr_cressier_taxes",
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde, um die AMICUS-ID zu erhalten",
+      "text": "Laut Gemeinde müssen alle Hunde bei ihr angemeldet werden. Für einen neuen Hund gehst du zuerst zur Gemeinde, um eine AMICUS-Identifikationsnummer (ID) zu erhalten, dann mit deiner ID und deinem Hund zu deiner Tierärztin oder deinem Tierarzt. Du meldest der Gemeinde jede Änderung (Neuanschaffung, Weitergabe oder Tod des Hundes). Laut Gemeindereglement musst du deinen Hund unverzüglich beim contrôle des habitants (Einwohnerkontrolle) anmelden. Dafür fällt eine Kanzleigebühr an.",
+      "quellen": [
+        "fr_cressier_controle",
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Umgebung der Schule und der Turnhalle, öffentliche Gebäude",
+      "text": "Laut Gemeindereglement musst du deinen Hund in der Umgebung der Schule und der Turnhalle sowie in öffentlichen Gebäuden an der Leine führen. Diese Regel gilt weder für Assistenzhunde noch für Hunde, die bei den im kantonalen Gesetz vorgesehenen Einsätzen eingesetzt werden. Vom 1. April bis 15. Juli schreibt das Reglement die Leine auch im Wald vor.",
+      "quellen": [
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Schulhöfe, Spielplätze, Friedhof",
+      "text": "Laut Gemeindereglement sind Hunde auf Schulhöfen, auf Spielplätzen und auf dem Friedhof verboten. Dieses Verbot gilt weder für Assistenzhunde noch für Hunde, die bei den im kantonalen Gesetz vorgesehenen Einsätzen eingesetzt werden.",
+      "quellen": [
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und entsorgen",
+      "text": "Du sorgst dafür, dass dein Hund weder öffentlichen Grund noch fremden Privatgrund verschmutzt. Du musst seinen Kot einsammeln und in den dafür vorgesehenen Einrichtungen der Gemeinde entsorgen. Im Dorf gibt es Robidog-Anlagen, die über das Gemeindegebiet verteilt sind.",
+      "quellen": [
+        "fr_cressier_reglement_chiens",
+        "fr_cressier_technique"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 20 bis 1'000",
+      "text": "Laut Gemeindereglement kann der Gemeinderat je nach Schwere des Falls eine Busse von CHF 20 bis 1'000 verhängen, wenn du gegen das Verbot, deinen Hund streunen zu lassen, gegen die Regeln zu den Zutrittsverboten und zur Leinenpflicht oder gegen die Regeln zu Verschmutzungen verstösst. Wer die Gemeindesteuer auf Hunde hinterzieht, kann zusätzlich zur Steuer mit einer Busse von CHF 20 bis 1'000 bestraft werden.",
+      "quellen": [
+        "fr_cressier_reglement_chiens"
+      ]
+    }
+  ]
+}

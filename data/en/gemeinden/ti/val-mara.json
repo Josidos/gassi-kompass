@@ -1,0 +1,37 @@
+{
+  "id": "val-mara",
+  "kanton": "ti",
+  "bfs": 5240,
+  "uebersetzt_aus": "it",
+  "original": "2224b92e73ef",
+  "name": "Val Mara",
+  "ort": "Val Mara",
+  "in_ort": "in Val Mara",
+  "einleitung": "In Val Mara, the local rules for dogs are set out in the Regolamento comunale (municipal regulations), in force since 26 September 2022. The dog tax is governed by a municipal ordinance in force since 1 January 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 115 per dog per year",
+      "text": "In Val Mara, the annual tax is CHF 115 for each dog you keep. This amount includes CHF 40 for the canton and CHF 25 for the Fondo soccorso animali (animal relief fund). Dogs that arrive in the municipality during the year are taxed for the full year. You are exempt, among other things, if your dog is less than 3 months old (in this case you can request a refund of the tax paid), if your dog died before 1 April of the assessment year or if you took possession of your dog after 30 September of the assessment year. If you change your place of residence or the dog changes owner, you pay the annual tax only once. Status of the ordinance: 1 January 2026.",
+      "quellen": [
+        "ti_valmara_tassa"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on public land",
+      "text": "On public land, you must keep your dog on a leash (lead). On your own property, you must take all measures to prevent your dog from escaping. You are responsible for the safety of passers-by. Status of the regulations: 26 September 2022.",
+      "quellen": [
+        "ti_valmara_regolamento"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "clean up public land",
+      "text": "If your animal has soiled public land, you must clean it up. Status of the regulations: 26 September 2022.",
+      "quellen": [
+        "ti_valmara_regolamento"
+      ]
+    }
+  ]
+}

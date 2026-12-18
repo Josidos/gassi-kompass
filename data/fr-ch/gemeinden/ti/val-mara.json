@@ -1,0 +1,37 @@
+{
+  "id": "val-mara",
+  "kanton": "ti",
+  "bfs": 5240,
+  "uebersetzt_aus": "it",
+  "original": "2224b92e73ef",
+  "name": "Val Mara",
+  "ort": "Val Mara",
+  "in_ort": "à Val Mara",
+  "einleitung": "À Val Mara, les règles locales concernant les chiens figurent dans le Regolamento comunale (règlement communal), en vigueur depuis le 26 septembre 2022. La taxe des chiens est régie par une ordonnance municipale en vigueur depuis le 1er janvier 2026.",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 115 par chien et par an",
+      "text": "À Val Mara, la taxe annuelle s'élève à CHF 115 pour chaque chien détenu. Ce montant comprend CHF 40 pour le canton et CHF 25 pour le Fondo soccorso animali (fonds de secours aux animaux). Les chiens arrivés sur le territoire communal en cours d'année sont taxés pour l'année entière. Vous êtes exonéré, entre autres, si votre chien a moins de 3 mois (dans ce cas, vous pouvez demander le remboursement de la taxe payée), si le chien est mort avant le 1er avril de l'année de calcul ou si vous êtes entré en possession du chien après le 30 septembre de l'année de calcul. Si vous changez de domicile ou si le chien change de propriétaire, vous ne payez la taxe annuelle qu'une seule fois. État de l'ordonnance: 1er janvier 2026.",
+      "quellen": [
+        "ti_valmara_tassa"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "sur le domaine public",
+      "text": "Sur le domaine public, vous devez tenir votre chien en laisse. Sur votre propriété, vous devez prendre toutes les mesures pour empêcher votre chien de s'échapper. Vous êtes responsable de la sécurité des passants. État du règlement: 26 septembre 2022.",
+      "quellen": [
+        "ti_valmara_regolamento"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "nettoyer le sol public",
+      "text": "Si votre animal a souillé le sol public, vous devez le nettoyer. État du règlement: 26 septembre 2022.",
+      "quellen": [
+        "ti_valmara_regolamento"
+      ]
+    }
+  ]
+}

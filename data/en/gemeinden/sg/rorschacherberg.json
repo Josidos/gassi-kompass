@@ -1,0 +1,52 @@
+{
+  "id": "rorschacherberg",
+  "kanton": "sg",
+  "bfs": 3216,
+  "uebersetzt_aus": "de",
+  "original": "75c0f53bf623",
+  "name": "Rorschacherberg",
+  "ort": "Rorschacherberg",
+  "in_ort": "in Rorschacherberg",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog per year",
+      "text": "According to the municipality, the annual dog tax is CHF 120 per dog. The invoice arrives in the first quarter of each year. If your tax liability arises during the year, the tax is due in full at the end of the calendar month in which the liability arose. No tax is payable for dogs under three months old, guide dogs and assistance dogs for people with disabilities, dogs for which dog tax has already been paid elsewhere in the same year, or replacement dogs in the current year.",
+      "quellen": [
+        "sg_rorschacherberg_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days at the Front Office",
+      "text": "According to the municipality, you register your dog with the Front Office of the municipal administration within 10 days if your dog is older than three months. Bring the vaccination record, microchip number and proof of liability insurance. You also notify the Front Office in writing within 10 days of changes such as a change of owner or the death of your dog.",
+      "quellen": [
+        "sg_rorschacherberg_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "Landschaftspark Wartegg, lakeside paths, lakeshore, forest (1 May to 15 July)",
+      "text": "According to the Hundereglement (dog regulations, in force from 1 January 2020), you always keep your dog on a leash (lead) in the Landschaftspark Wartegg, on public lakeside paths and along the public lakeshore. In forests and at forest edges, this applies during the breeding and nesting season from 1 May to 15 July. It also applies in the places specified by cantonal law.",
+      "quellen": [
+        "sg_rorschacherberg_hundereglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Badeplatz Hörnlibuck",
+      "text": "According to the Hundereglement (in force from 1 January 2020), dogs are not allowed at the Badeplatz Hörnlibuck bathing area.",
+      "quellen": [
+        "sg_rorschacherberg_hundereglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "municipal Robidog bins, free bags",
+      "text": "According to the municipality, you must pick up dog mess. You use the municipality's Robidog bins to dispose of it. Dog waste bags are available free of charge from the Front Office.",
+      "quellen": [
+        "sg_rorschacherberg_hundehaltung"
+      ]
+    }
+  ]
+}

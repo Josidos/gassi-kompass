@@ -1,0 +1,55 @@
+{
+  "id": "bogis-bossey",
+  "kanton": "vd",
+  "bfs": 5705,
+  "uebersetzt_aus": "fr",
+  "original": "2c02dc8f11b8",
+  "name": "Bogis-Bossey (VD)",
+  "ort": "Bogis-Bossey",
+  "in_ort": "in Bogis-Bossey",
+  "einleitung": "In Bogis-Bossey, the rules on dogs are set out in the municipality's règlement de police (police regulations), adopted in 1997 and approved by the Conseil d'Etat (cantonal government) on 24 December 1997, and on the «Chiens» page of the municipality's website.",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 30",
+      "text": "According to the municipality's «Chiens» page, the municipal dog tax is CHF 30. Cantonal fees of CHF 100 are added to this. Status: municipality's page, undated.",
+      "quellen": [
+        "vd_bogisbossey_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "15 days from acquisition",
+      "text": "You must register your dog within 15 days of acquiring it. Under the règlement de police of 1997, you register your dog at the greffe municipal (municipal clerk's office), and your dog must also wear a collar showing the owner's name and place of residence. The municipality's page asks you to present the vaccination record and offers an online registration form. Status of the regulations: approved on 24 December 1997.",
+      "quellen": [
+        "vd_bogisbossey_police",
+        "vd_bogisbossey_chiens",
+        "vd_bogisbossey_annonce"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public roads, gardens, parks, sports grounds",
+      "text": "On public roads or in places accessible to the public, your dog must be kept on a leash (lead) unless it is sufficiently well trained not to bother others. In gardens, public parks and sports grounds, a leash is compulsory. The Municipalité (municipal council) can designate other places where your dog must be on a leash. Status of the regulations: approved on 24 December 1997.",
+      "quellen": [
+        "vd_bogisbossey_police"
+      ]
+    },
+    {
+      "titel": "Leash in the forest and vineyards",
+      "wert": "forest from 1 May to 15 July, vineyards at all times",
+      "text": "According to the municipality, dogs must be kept on a leash on walks in the forest from 1 May to 15 July and at all times in vineyards. Status: municipality's page, undated.",
+      "quellen": [
+        "vd_bogisbossey_chiens"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "You must not take dogs into the cemetery. The municipal council can designate other places and premises where dogs are not allowed. Status of the regulations: approved on 24 December 1997.",
+      "quellen": [
+        "vd_bogisbossey_police"
+      ]
+    }
+  ]
+}

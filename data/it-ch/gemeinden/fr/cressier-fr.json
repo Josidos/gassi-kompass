@@ -1,0 +1,63 @@
+{
+  "id": "cressier-fr",
+  "kanton": "fr",
+  "bfs": 2257,
+  "uebersetzt_aus": "fr",
+  "original": "a3e8c7130866",
+  "name": "Cressier (FR)",
+  "ort": "Cressier",
+  "in_ort": "a Cressier",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 60 per cane all'anno",
+      "text": "Secondo il Comune, la tassa sui cani ammonta a CHF 60 all'anno per cane. Il règlement communal sur la détention et l'imposition des chiens (regolamento comunale sulla detenzione e sull'imposizione dei cani), approvato il 21 febbraio 2020, fissa lo stesso importo. Il Comune riscuote l'imposta da ogni detentore di cani domiciliato nel Comune.",
+      "quellen": [
+        "fr_cressier_taxes",
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso il Comune, per ottenere l'ID AMICUS",
+      "text": "Secondo il Comune, tutti i cani devono essere annunciati al Comune. Per un nuovo cane, ti rechi prima in Comune per ottenere un numero di identificazione (ID) AMICUS, poi dal tuo veterinario con il tuo ID e il tuo cane. Informi il Comune di ogni cambiamento (nuova acquisizione, trasferimento o morte del cane). Secondo il regolamento comunale, la notifica al contrôle des habitants (ufficio controllo abitanti) va fatta senza indugio e comporta una tassa di cancelleria.",
+      "quellen": [
+        "fr_cressier_controle",
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nei pressi della scuola e della palestra, negli edifici pubblici",
+      "text": "Secondo il regolamento comunale, devi tenere il tuo cane al guinzaglio nei pressi della scuola e della palestra e negli edifici pubblici. Questa regola non si applica ai cani d'assistenza né ai cani impiegati negli interventi previsti dalla legge cantonale. Dal 1° aprile al 15 luglio il regolamento prevede l'obbligo di guinzaglio anche nel bosco.",
+      "quellen": [
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cortili scolastici, parchi giochi, cimitero",
+      "text": "Secondo il regolamento comunale, l'accesso ai cani è vietato nei cortili scolastici, nei parchi giochi e nel cimitero. Questo divieto non si applica ai cani d'assistenza né ai cani impiegati negli interventi previsti dalla legge cantonale.",
+      "quellen": [
+        "fr_cressier_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire",
+      "text": "Provvedi affinché il tuo cane non sporchi il suolo pubblico né il suolo privato altrui. Spetta a te raccogliere i suoi escrementi e smaltirli negli appositi impianti comunali. Il villaggio dispone di impianti Robidog distribuiti sul territorio comunale.",
+      "quellen": [
+        "fr_cressier_reglement_chiens",
+        "fr_cressier_technique"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 20 a 1'000",
+      "text": "Secondo il regolamento comunale, le violazioni del divieto di lasciare vagare il proprio cane, delle norme sulle aree vietate e sul guinzaglio e di quelle sull'imbrattamento sono passibili, a seconda della gravità del caso, di una multa da CHF 20 a 1'000, inflitta dal Conseil communal (esecutivo comunale). La sottrazione dell'imposta comunale sui cani è passibile, oltre al pagamento dell'imposta, di una multa da CHF 20 a 1'000.",
+      "quellen": [
+        "fr_cressier_reglement_chiens"
+      ]
+    }
+  ]
+}

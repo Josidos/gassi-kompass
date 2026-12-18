@@ -1,0 +1,37 @@
+{
+  "id": "val-mara",
+  "kanton": "ti",
+  "bfs": 5240,
+  "uebersetzt_aus": "it",
+  "original": "2224b92e73ef",
+  "name": "Val Mara",
+  "ort": "Val Mara",
+  "in_ort": "in Val Mara",
+  "einleitung": "In Val Mara stehen die lokalen Regeln für Hunde im Regolamento comunale (Gemeindereglement), das seit dem 26. September 2022 gilt. Die Hundetaxe ist in einer Verordnung des Gemeinderats (Municipio) geregelt, die seit dem 1. Januar 2026 gilt.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 115 pro Hund und Jahr",
+      "text": "In Val Mara beträgt die jährliche Taxe CHF 115 für jeden gehaltenen Hund. In diesem Betrag sind CHF 40 für den Kanton und CHF 25 für den Tierhilfefonds enthalten. Für Hunde, die im Laufe des Jahres ins Gemeindegebiet kommen, wird die Taxe für das ganze Jahr erhoben. Du bist unter anderem von der Taxe befreit, wenn dein Hund weniger als 3 Monate alt ist (in diesem Fall kannst du die Rückerstattung der bezahlten Taxe beantragen), wenn der Hund vor dem 1. April des Bemessungsjahres gestorben ist oder wenn du den Hund nach dem 30. September des Bemessungsjahres übernommen hast. Bei einem Wohnsitzwechsel oder einem Eigentümerwechsel des Hundes zahlst du die jährliche Taxe nur einmal. Stand der Verordnung: 1. Januar 2026.",
+      "quellen": [
+        "ti_valmara_tassa"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf öffentlichem Grund",
+      "text": "Auf öffentlichem Grund musst du deinen Hund an der Leine führen. Auf deinem Grundstück musst du alle Massnahmen treffen, damit dein Hund nicht entläuft. Du bist für die Sicherheit der Passanten verantwortlich. Stand des Reglements: 26. September 2022.",
+      "quellen": [
+        "ti_valmara_regolamento"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentlichen Grund reinigen",
+      "text": "Wenn dein Tier den öffentlichen Grund verschmutzt hat, musst du ihn reinigen. Stand des Reglements: 26. September 2022.",
+      "quellen": [
+        "ti_valmara_regolamento"
+      ]
+    }
+  ]
+}

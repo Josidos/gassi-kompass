@@ -2,6 +2,12 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, Texterkennung (OCR)
+
+- Neu: gescannte Reglemente ohne Text werden mit Tesseract (deu, fra, ita) gelesen, Werkzeug `alle-gemeinden/ocr.py` im Arbeitsordner, robots.txt wie beim Abholdienst. 200 Gemeinden mit «zu wenig» und Scans geprüft, bei 70 brauchbarer Hundetext.
+- 15 weitere Gemeinden in vier Sprachen, jetzt 515: Montagny (FR), Cheyres-Châbles, Vuisternens-devant-Romont, Cressier (FR), Dotzigen, Bottmingen, Roggenburg, Rorschacherberg, Cugnasco-Gerra, Vernate, Val Mara, Arnex-sur-Nyon, Saint-Cergue, Bogis-Bossey, Soyhières. Zitate wörtlich aus dem OCR-Text. Übersetzungen durch Codex, Zahlen in 32 von 45 Dateien gegen eine zweite Fassung von OmniRoute abgeglichen, ohne Abweichung (13 Aufträge abgewiesen, Anbieter Groq antwortete 403).
+- Strenge Regel für VD, FR, JU: Genehmigungsvermerk nur mit Tag, Monat und Jahr. Deshalb weiter zu wenig: Billens-Hennens, Echarlens, Chénens, Matran, Mont-Vully, Pont-la-Ville (Jahr als «2097» gelesen), Forel (Lavaux), Vufflens-le-Château, Vaulion, Corcelles-le-Jorat, Bourrignon, Ederswiler. Rivaz: spätere Änderungen unlesbar. Ardon: Médaille hängt an der Steuer.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 24 bis 29
 
 - 22 weitere Gemeinden in vier Sprachen, jetzt 500: Känerkinden, Reigoldswil, Wintersingen, Rothenfluh, Cheseaux-Noréaz, Buttwil, Sils im Engadin/Segl, Bennwil, Zunzgen, Wallbach, Ammerswil, Holziken, Hölstein, Sorengo, Hemmiken, Gurtnellen, Les Verrières, Aarburg, Uerkheim, Remigen, Hausen (AG), Würenlos. Übersetzungen durch Codex, gelesen.
@@ -36,9 +42,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - 6 weitere Gemeinden in vier Sprachen, jetzt 429: Schöftland, Dintikon, Reitnau, Sils im Domleschg, Magliaso, Aranno.
 - Zu wenig lokale Angaben: Lengnau (AG), Endingen, Kradolf-Schönenberg, Romont (BE), Echarlens, Meggen, Martigny-Combe, Egg, Oberhofen am Thunersee, Wil (SG), Curtilles, Sévaz, Montricher, Belmont-sur-Lausanne, Ried bei Kerzers, Courchavon, Oberrieden, Cugnasco-Gerra, Servion, Roggenburg, Oberhünigen, Saint-Léonard, Vuisternens-devant-Romont, Saint-Cergue, Cheyres-Châbles, Wald (BE), Arnex-sur-Nyon, Etoy, Rueyres, Crassier. Bei mehreren liegt das Reglement nur als Scan ohne Text vor.
-
-## 2026-12-18: Alle Gemeinden, Stapel 13 und 14
-
-- 10 weitere Gemeinden in vier Sprachen, jetzt 423: Dittingen, Luzein, Laténa, L'Isle, Fislisbach, Liedertswil, Thürnen, Rechthalten, Fräschels, Lungern.
-- Zu wenig lokale Angaben: Buch (SH), Homburg, Cugy (VD), Obergerlafingen, Neuendorf, Elsau, Ergisch, Bowil, Oberembrach, Bofflens, Vuarrens und Boussens (Reglement ohne lesbaren Genehmigungsvermerk), Suchy, Bercher, Saint-Gingolph, Rochefort, La Chaux-du-Milieu, Rubigen, Münchenwiler, Widnau, Balgach, Noble-Contrée.
 

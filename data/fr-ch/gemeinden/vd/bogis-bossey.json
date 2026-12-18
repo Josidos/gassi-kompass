@@ -1,0 +1,54 @@
+{
+  "id": "bogis-bossey",
+  "kanton": "vd",
+  "bfs": 5705,
+  "name": "Bogis-Bossey (VD)",
+  "ort": "Bogis-Bossey",
+  "in_ort": "à Bogis-Bossey",
+  "geprueft": "2026-12-17",
+  "einleitung": "À Bogis-Bossey, les règles sur les chiens figurent dans le règlement de police de la commune, adopté en 1997 et approuvé par le Conseil d'Etat le 24 décembre 1997, et sur la page «Chiens» du site de la commune.",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 30",
+      "text": "D'après la page «Chiens» de la commune, la taxe communale est de CHF 30. S'y ajoutent des émoluments cantonaux de CHF 100. Stand: page de la commune, sans date.",
+      "quellen": [
+        "vd_bogisbossey_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "15 jours dès l'acquisition",
+      "text": "Vous devez annoncer votre chien dans les 15 jours dès son acquisition. Selon le règlement de police de 1997, l'annonce se fait au greffe municipal; le chien doit aussi porter un collier indiquant le nom et le domicile du propriétaire. La page de la commune demande de présenter le carnet de vaccination et propose un formulaire d'annonce en ligne. Stand du règlement: approuvé le 24 décembre 1997.",
+      "quellen": [
+        "vd_bogisbossey_police",
+        "vd_bogisbossey_chiens",
+        "vd_bogisbossey_annonce"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique, jardins, parcs, terrains de sport",
+      "text": "Sur la voie publique ou dans un lieu accessible au public, votre chien doit être tenu en laisse, sauf s'il est suffisamment dressé pour ne pas importuner autrui. Dans les jardins, les parcs publics et les terrains de sport, la laisse est obligatoire. La Municipalité peut désigner d'autres lieux où il doit être en laisse. Stand du règlement: approuvé le 24 décembre 1997.",
+      "quellen": [
+        "vd_bogisbossey_police"
+      ]
+    },
+    {
+      "titel": "Laisse en forêt et dans les vignes",
+      "wert": "forêt du 1er mai au 15 juillet, vignes en tout temps",
+      "text": "D'après la commune, lors de promenades en forêt, les chiens doivent être tenus en laisse du 1er mai au 15 juillet et en tout temps dans les vignes. Stand: page de la commune, sans date.",
+      "quellen": [
+        "vd_bogisbossey_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière",
+      "text": "Il est interdit d'introduire des chiens dans le cimetière. La Municipalité peut déterminer d'autres lieux et locaux interdits aux chiens. Stand du règlement: approuvé le 24 décembre 1997.",
+      "quellen": [
+        "vd_bogisbossey_police"
+      ]
+    }
+  ]
+}

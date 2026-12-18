@@ -1,0 +1,55 @@
+{
+  "id": "bogis-bossey",
+  "kanton": "vd",
+  "bfs": 5705,
+  "uebersetzt_aus": "fr",
+  "original": "2c02dc8f11b8",
+  "name": "Bogis-Bossey (VD)",
+  "ort": "Bogis-Bossey",
+  "in_ort": "in Bogis-Bossey",
+  "einleitung": "In Bogis-Bossey stehen die Regeln für Hunde im règlement de police (Polizeireglement) der Gemeinde, das 1997 verabschiedet und am 24. Dezember 1997 vom Conseil d'Etat (Staatsrat) genehmigt wurde, und auf der Seite «Chiens» der Gemeindewebsite.",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 30",
+      "text": "Laut der Seite «Chiens» der Gemeinde beträgt die Gemeindesteuer CHF 30. Dazu kommen kantonale Gebühren von CHF 100. Stand: Seite der Gemeinde, ohne Datum.",
+      "quellen": [
+        "vd_bogisbossey_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "15 Tage ab Erwerb",
+      "text": "Du musst deinen Hund innerhalb von 15 Tagen ab dem Erwerb anmelden. Nach dem règlement de police von 1997 meldest du ihn beim greffe municipal (Gemeindekanzlei) an. Der Hund muss auch ein Halsband tragen, auf dem Name und Wohnort des Eigentümers stehen. Auf ihrer Website verlangt die Gemeinde, dass du den Impfausweis vorlegst, und bietet ein Onlineformular für die Anmeldung an. Stand des Reglements: genehmigt am 24. Dezember 1997.",
+      "quellen": [
+        "vd_bogisbossey_police",
+        "vd_bogisbossey_chiens",
+        "vd_bogisbossey_annonce"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen, Gärten, Parks, Sportplätze",
+      "text": "Auf öffentlichen Strassen oder an öffentlich zugänglichen Orten musst du deinen Hund an der Leine führen, ausser er ist so gut erzogen, dass er andere nicht belästigt. In Gärten, in öffentlichen Parks und auf Sportplätzen gilt die Leinenpflicht. Der Gemeinderat (Municipalité) kann weitere Orte bestimmen, an denen dein Hund an der Leine sein muss. Stand des Reglements: genehmigt am 24. Dezember 1997.",
+      "quellen": [
+        "vd_bogisbossey_police"
+      ]
+    },
+    {
+      "titel": "Leine im Wald und in den Rebbergen",
+      "wert": "im Wald vom 1. Mai bis 15. Juli, in den Rebbergen jederzeit",
+      "text": "Laut Gemeinde musst du deinen Hund bei Spaziergängen im Wald vom 1. Mai bis 15. Juli und in den Rebbergen jederzeit an der Leine führen. Stand: Seite der Gemeinde, ohne Datum.",
+      "quellen": [
+        "vd_bogisbossey_chiens"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Es ist verboten, Hunde auf den Friedhof mitzunehmen. Der Gemeinderat kann weitere Orte und Räume bestimmen, zu denen Hunde keinen Zutritt haben. Stand des Reglements: genehmigt am 24. Dezember 1997.",
+      "quellen": [
+        "vd_bogisbossey_police"
+      ]
+    }
+  ]
+}

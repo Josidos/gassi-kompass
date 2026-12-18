@@ -1,0 +1,51 @@
+{
+  "id": "rorschacherberg",
+  "kanton": "sg",
+  "bfs": 3216,
+  "name": "Rorschacherberg",
+  "ort": "Rorschacherberg",
+  "in_ort": "in Rorschacherberg",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Laut Gemeinde beträgt die jährliche Hundetaxe pro Hund CHF 120. Die Rechnung kommt jeweils im ersten Quartal. Entsteht die Steuerpflicht im Verlauf des Jahres, wird die Steuer in vollem Umfang am Ende des Kalendermonats fällig, in dem sie entstanden ist. Keine Taxe fällt an für Hunde unter drei Monaten, für Blindenführ- und Behindertenhunde, für Hunde, für die im gleichen Jahr bereits anderswo Hundesteuer bezahlt wurde, und für Ersatzhunde im laufenden Jahr.",
+      "quellen": [
+        "sg_rorschacherberg_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen beim Front Office",
+      "text": "Laut Gemeinde meldest Du Deinen Hund innerhalb von 10 Tagen beim Front Office der Gemeindeverwaltung an, wenn er älter als drei Monate ist. Bring den Impfausweis, die Chip-Nummer und den Nachweis der Haftpflichtversicherung mit. Auch Änderungen wie Halterwechsel oder Tod des Hundes teilst Du dem Front Office innert 10 Tagen schriftlich mit.",
+      "quellen": [
+        "sg_rorschacherberg_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Landschaftspark Wartegg, Seeuferwege, Seeufer, Wald (1. Mai bis 15. Juli)",
+      "text": "Laut Hundereglement (in Kraft ab 1. Januar 2020) hältst Du Deinen Hund stets an der Leine im Landschaftspark Wartegg, auf öffentlichen Seeuferwegen und entlang dem öffentlichen Seeufer. In den Wäldern und an Waldrändern gilt das während der Brut- und Setzzeit vom 1. Mai bis 15. Juli. Dazu kommen die Orte, die das kantonale Gesetz bestimmt.",
+      "quellen": [
+        "sg_rorschacherberg_hundereglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Badeplatz Hörnlibuck",
+      "text": "Laut Hundereglement (in Kraft ab 1. Januar 2020) haben Hunde zum Badeplatz Hörnlibuck keinen Zutritt.",
+      "quellen": [
+        "sg_rorschacherberg_hundereglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Robidogs der Gemeinde, Säckli gratis",
+      "text": "Laut Gemeinde besteht eine Kotaufnahmepflicht. Für die Entsorgung nutzt Du die Robidogs der Gemeinde. Hundesäckli gibt es kostenlos beim Front Office.",
+      "quellen": [
+        "sg_rorschacherberg_hundehaltung"
+      ]
+    }
+  ]
+}
