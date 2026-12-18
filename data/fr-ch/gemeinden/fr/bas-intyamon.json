@@ -1,0 +1,61 @@
+{
+  "id": "bas-intyamon",
+  "kanton": "fr",
+  "bfs": 2162,
+  "name": "Bas-Intyamon",
+  "ort": "Bas-Intyamon",
+  "in_ort": "à Bas-Intyamon",
+  "geprueft": "2026-12-18",
+  "einleitung": "À Bas-Intyamon, les chiens sont régis par le règlement communal sur la détention et l'imposition des chiens, du 20 avril 2010, en vigueur depuis le 26 mai 2010.",
+  "karten": [
+    {
+      "titel": "Impôt",
+      "wert": "CHF 40 par chien et par année",
+      "text": "La commune prélève un impôt sur les chiens auprès de chaque détenteur domicilié dans la commune. Il s'élève à CHF 40 par chien et par année. Si vous recevez ou acquérez un chien en cours d'année, l'impôt annuel complet est dû. Il est facturé dans les trois mois qui suivent la naissance ou l'acquisition. Les chiens d'aide, de l'armée, de la police, des gardes-faune, d'avalanche et de recherche d'animaux blessés ou morts sont exonérés. Version du règlement : 20 avril 2010, en vigueur le 26 mai 2010.",
+      "quellen": [
+        "fr_bas_intyamon_reglement_chiens",
+        "fr_bas_intyamon_impots"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en forêt du 1er avril au 15 juillet",
+      "text": "Du 1er avril au 15 juillet, vous tenez votre chien en laisse en forêt. Les prescriptions sur les réserves naturelles restent réservées. Version du règlement : 20 avril 2010, en vigueur le 26 mai 2010.",
+      "quellen": [
+        "fr_bas_intyamon_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Déjections",
+      "wert": "ramasser et évacuer",
+      "text": "Votre chien ne doit pas souiller le domaine public ni le domaine privé d'autrui. Vous ramassez ses déjections et vous les évacuez dans les installations communales prévues à cet effet.",
+      "quellen": [
+        "fr_bas_intyamon_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Chiens errants",
+      "wert": "interdit de laisser errer",
+      "text": "Il est interdit de laisser votre chien errer sur le territoire communal. Est errant le chien qui échappe durablement à la maîtrise de la [...] qui le détient.",
+      "quellen": [
+        "fr_bas_intyamon_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "de CHF 20 à CHF 1'000",
+      "text": "Si vous laissez errer votre chien ou si vous ne ramassez pas ses déjections, le conseil communal peut vous infliger, selon la gravité du cas, une amende de CHF 20 à CHF 1'000 par ordonnance pénale.",
+      "quellen": [
+        "fr_bas_intyamon_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au contrôle des habitants",
+      "text": "Vous annoncez au contrôle des habitants de la commune toute modification concernant l'inscription de votre chien dans la banque de données ANIS.",
+      "quellen": [
+        "fr_bas_intyamon_reglement_chiens"
+      ]
+    }
+  ]
+}

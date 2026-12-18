@@ -1,0 +1,62 @@
+{
+  "id": "nuvilly",
+  "kanton": "fr",
+  "bfs": 2035,
+  "uebersetzt_aus": "fr",
+  "original": "b8d65139ec26",
+  "name": "Nuvilly",
+  "ort": "Nuvilly",
+  "in_ort": "in Nuvilly",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog per year",
+      "text": "The municipal dog tax is CHF 100 per dog per year. The full annual tax is due for a dog born or acquired during the year. The regulations were approved and have been in force since 16 March 2020.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens",
+        "fr_nuvilly_taxes"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Contrôle des habitants (residents' registration office)",
+      "text": "You notify the municipality's Contrôle des habitants without delay that you are a dog owner and of any changes concerning your dog's registration in the AMICUS database. According to the municipality, the administrative fee is CHF 20 for the arrival, departure or acquisition of a dog.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens",
+        "fr_nuvilly_taxes"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "church grounds, cemetery",
+      "text": "Dogs are not allowed in the church grounds or in the cemetery.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "village, residential areas, schools, playgrounds and sports grounds",
+      "text": "You keep your dog on a leash (lead) in the village centre, in residential areas, near schools and school playgrounds, and in and around playgrounds and sports grounds.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up dog mess",
+      "text": "Your dog must not soil public land or other people's private land. You pick up your dog's mess. You must not discard the bag in the countryside.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 20 to 1'000",
+      "text": "Breaches of the ban on letting a dog roam, the rules on prohibited places and leashes (Art. 7) and the rules on fouling are punishable, depending on the seriousness of the case, by a fine of CHF 20 to 1'000 imposed by the Conseil communal (municipal council). Tax evasion is punishable by a fine of CHF 20 to 1'000 in addition to the tax.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens"
+      ]
+    }
+  ]
+}

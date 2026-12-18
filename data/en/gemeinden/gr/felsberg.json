@@ -1,0 +1,36 @@
+{
+  "id": "felsberg",
+  "kanton": "gr",
+  "bfs": 3731,
+  "uebersetzt_aus": "de",
+  "original": "4b415e89fcab",
+  "name": "Felsberg",
+  "ort": "Felsberg",
+  "in_ort": "in Felsberg",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "first dog up to CHF 500, double for each additional dog",
+      "text": "You pay a tax for every dog older than three months that is kept in the municipality. The Gemeindevorstand (municipal council) sets the amount each year. For the first dog, the tax must not exceed CHF 500. If you keep several dogs in your household, you pay double the tax for each additional dog. If you do not keep the dog in the municipality for the whole year, you pay a proportionate amount, but for at least three months. You receive an invoice each year and must pay within 30 days. You register your dog with the municipality within 30 days. Service dogs of the police, the Grenzwachtkorps (Swiss Border Guard) and the Schweizer Armee (Swiss Armed Forces), avalanche rescue dogs, guide dogs, hearing dogs and livestock guardian dogs are exempt. You provide proof to the Gemeindesteueramt (municipal tax office). Status of the Steuergesetz (Tax Act): revised, in force since 1 January 2021.",
+      "quellen": [
+        "gr_felsberg_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "built-up areas, wildlife quiet zones (Wildruhezonen), playgrounds and barbecue areas",
+      "text": "Outside secure areas, you keep your dog on a leash (lead) throughout the built-up area, except on your own private property, in wildlife quiet zones and at playgrounds and barbecue areas. Even outside these areas, you must ensure that your dog does not endanger or disturb people or animals in any way. Status of the Polizeigesetz (Police Act): June 2023.",
+      "quellen": [
+        "gr_felsberg_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "clean it up immediately",
+      "text": "You ensure that your dog does not soil pavements, roads, other public facilities or agricultural land. You clean up any mess immediately. Status of the Polizeigesetz: June 2023.",
+      "quellen": [
+        "gr_felsberg_polizeigesetz"
+      ]
+    }
+  ]
+}

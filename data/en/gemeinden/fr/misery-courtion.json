@@ -1,0 +1,63 @@
+{
+  "id": "misery-courtion",
+  "kanton": "fr",
+  "bfs": 2272,
+  "uebersetzt_aus": "fr",
+  "original": "2c53682bdd36",
+  "name": "Misery-Courtion",
+  "ort": "Misery-Courtion",
+  "in_ort": "in Misery-Courtion",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 50 per dog per year",
+      "text": "The municipal dog tax is CHF 50 per dog per year. Every dog owner resident in the municipality must pay it. For a dog born or acquired during the year, the full annual tax is due. Version: regulations of 2020.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens",
+        "fr_miserycourtion_reglements"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "municipal residents' services",
+      "text": "You inform the municipality's contrôle des habitants (residents' registration office) without delay that you keep a dog and report any changes to your dog's registration in the AMICUS database. The municipality charges an administrative fee for this notification.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens",
+        "fr_miserycourtion_amicus"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "residential areas, playgrounds, sports grounds, forest",
+      "text": "You keep your dog on a leash (lead) in residential areas and on playgrounds and sports grounds. From 1 April to 15 July, you also keep it on a leash in the forest. The rules on nature reserves still apply. You must not let your dog roam within the municipality. In the places covered by the municipal rules, the leash requirement does not apply to assistance dogs or dogs used in the operations listed in Art. 30 para. 2 LDCh (Dog Ownership Act).",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens",
+        "fr_miserycourtion_forets"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "municipal buildings, places of worship, cemetery, school playgrounds",
+      "text": "Dogs are banned from municipal buildings, places of worship, the cemetery and school playgrounds. This does not apply to assistance dogs or dogs used in the operations listed in Art. 30 para. 2 LDCh.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it (robidog)",
+      "text": "Your dog must not soil public land or other people's private land. You pick up your dog's mess and dispose of it in the municipal facilities provided for this purpose (robidog). These facilities are only for collecting bags containing dog mess produced during walks. You must not use them to dispose of dog mess produced at your home or on your property.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "20 to 1'000 francs",
+      "text": "Depending on the seriousness of the case, breaches of the ban on letting your dog roam (Art. 4 para. 2), the rules on prohibited places and leashes (Art. 7) and the rule on soiling (Art. 9) are punishable by a fine of 20 to 1'000 francs imposed by the conseil communal (municipal council). Dog tax evasion is punishable by a fine of 20 to 1'000 francs in addition to the tax.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens"
+      ]
+    }
+  ]
+}

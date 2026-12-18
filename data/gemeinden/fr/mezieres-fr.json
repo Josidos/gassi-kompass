@@ -1,0 +1,45 @@
+{
+  "id": "mezieres-fr",
+  "kanton": "fr",
+  "bfs": 2087,
+  "uebersetzt_aus": "fr",
+  "original": "bf5feafb1605",
+  "name": "Mézières (FR)",
+  "ort": "Mézières",
+  "in_ort": "in Mézières",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer für Hunde",
+      "wert": "CHF 80 pro Hund und Jahr",
+      "text": "Die Gemeindesteuer für Hunde beträgt CHF 80 pro Hund und Jahr. Laut Gemeinde zieht der service financier de la Glâne (Finanzdienst des Glanebezirks) die Steuer ein. Das Reglement ist seit dem 17. März 2015 genehmigt und in Kraft.",
+      "quellen": [
+        "fr_mezieres_reglement_chiens",
+        "fr_mezieres_vivre"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Wohnquartiere, Dorf, Friedhöfe, Schulen und Spielplätze",
+      "text": "Du führst deinen Hund in den Wohnquartieren und im Dorf, auf Friedhöfen, auf Schulhöfen und auf öffentlichen Spielplätzen an der Leine.",
+      "quellen": [
+        "fr_mezieres_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und entsorgen",
+      "text": "Dein Hund darf öffentlichen Grund und fremden Privatgrund nicht verschmutzen. Du sammelst seinen Kot ein und entsorgst ihn in den dafür vorgesehenen Einrichtungen der Gemeinde.",
+      "quellen": [
+        "fr_mezieres_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 20 bis 1'000",
+      "text": "Bei Verstössen gegen das Verbot, einen Hund streunen zu lassen, gegen die Leinenpflicht und gegen die Vorschriften zur Vermeidung von Verschmutzungen kann der Gemeinderat je nach Schwere des Falls eine Busse von CHF 20 bis 1'000 verhängen. Wer die Steuer hinterzieht, kann zusätzlich zur Steuer mit einer Busse von CHF 20 bis 1'000 bestraft werden.",
+      "quellen": [
+        "fr_mezieres_reglement_chiens"
+      ]
+    }
+  ]
+}

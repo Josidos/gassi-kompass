@@ -1,0 +1,36 @@
+{
+  "id": "albula-alvra",
+  "kanton": "gr",
+  "bfs": 3542,
+  "uebersetzt_aus": "de",
+  "original": "62c56ce33dba",
+  "name": "Albula/Alvra",
+  "ort": "Albula/Alvra",
+  "in_ort": "in Albula/Alvra",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "administrative buildings, school grounds, playgrounds, sports facilities, parks, wildlife quiet zones (Wildruhezonen)",
+      "text": "You must not let dogs run unsupervised. You must keep your dog on a leash (lead) in municipal administrative buildings, on school and kindergarten grounds, in children's playgrounds, at sports facilities, in wildlife quiet zones and in public parks. The Gemeindevorstand (municipal council) can designate further areas where dogs must be kept on a leash. Even outside these areas, you must ensure that your dog does not endanger or disturb anyone. Status of the Polizeigesetz (Police Act): in force since 1 July 2017.",
+      "quellen": [
+        "gr_albula_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "swimming facilities, churches, cemeteries",
+      "text": "You must not take your dog into public swimming facilities, churches or cemeteries. Guide dogs and assistance dogs are exempt. Status of the Polizeigesetz: in force since 1 July 2017.",
+      "quellen": [
+        "gr_albula_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove immediately",
+      "text": "You ensure that your dog's mess is removed immediately and properly from public land and other people's private land. Status of the Polizeigesetz: in force since 1 July 2017.",
+      "quellen": [
+        "gr_albula_polizeigesetz"
+      ]
+    }
+  ]
+}

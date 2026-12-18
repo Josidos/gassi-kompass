@@ -1,0 +1,35 @@
+{
+  "id": "ferrera",
+  "kanton": "gr",
+  "bfs": 3713,
+  "name": "Ferrera",
+  "ort": "Ferrera",
+  "in_ort": "in Ferrera",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "im Dorfbereich",
+      "text": "Im Dorfbereich führst du deinen Hund an der Leine. Treib- und Hirtenhunde sind davon ausgenommen. Ausserhalb des Dorfbereiches gelten sinngemäss die Ausführungen des kantonalen Jagdgesetzes. Stand der Polizeiverordnung: von der Gemeindeversammlung am 28. März 2008 angenommen.",
+      "quellen": [
+        "gr_ferrera_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Auf den Friedhof darfst du keinen Hund mitnehmen. Stand der Polizeiverordnung: von der Gemeindeversammlung am 28. März 2008 angenommen.",
+      "quellen": [
+        "gr_ferrera_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "in die Hundekot-Behälter",
+      "text": "Die Gemeinde stellt fest installierte Hundekot-Behälter auf. Als Hundehalterin oder Hundehalter bist du verpflichtet, den Hundekot mit den zur Verfügung gestellten Säcken in diese Behälter zu entsorgen. In die Behälter darf ausschliesslich Hundekot. Stand des Abfallgesetzes: von der Gemeindeversammlung am 24. Juni 2020 genehmigt.",
+      "quellen": [
+        "gr_ferrera_abfallgesetz"
+      ]
+    }
+  ]
+}

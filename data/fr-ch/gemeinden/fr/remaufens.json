@@ -1,0 +1,61 @@
+{
+  "id": "remaufens",
+  "kanton": "fr",
+  "bfs": 2333,
+  "name": "Remaufens",
+  "ort": "Remaufens",
+  "in_ort": "à Remaufens",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 75 par chien et par année",
+      "text": "Le montant de l'impôt est de CHF 75 par chien et par année. La commune prélève l'impôt auprès de tout détenteur de chien domicilié dans la commune. Pour un chien né ou acquis durant l'année, l'impôt annuel complet est perçu. L'impôt est facturé dans le délai de six mois à dater de la naissance ou de l'acquisition du chien. Selon la commune, l'impôt est encaissé par la Préfecture. Version du règlement: adopté le 25 mai 2023, approuvé en août 2023.",
+      "quellen": [
+        "fr_remaufens_chiens",
+        "fr_remaufens_taxes"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "centre du village, quartiers d'habitation, périmètre scolaire, aires de jeux",
+      "text": "Votre chien doit obligatoirement être tenu en laisse au centre du village, dans les quartiers d'habitation, dans le périmètre scolaire et sur les aires de jeux. Cette règle ne s'applique pas aux chiens d'aide ni aux chiens utilisés lors d'interventions listées à l'art. 30 al. 2 LDCh. Version du règlement: adopté le 25 mai 2023, approuvé en août 2023.",
+      "quellen": [
+        "fr_remaufens_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "aires de sport",
+      "text": "Les chiens sont interdits sur les aires de sport. Cette règle ne s'applique pas aux chiens d'aide ni aux chiens utilisés lors d'interventions listées à l'art. 30 al. 2 LDCh. Version du règlement: adopté le 25 mai 2023, approuvé en août 2023.",
+      "quellen": [
+        "fr_remaufens_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser les déjections",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public ni le domaine privé d'autrui. Il vous incombe de ramasser les déjections de votre chien et de les évacuer dans les installations communales prévues à cet effet. Le Conseil communal peut faire valoir le coût du nettoyage des souillures jusqu'à un montant de CHF 150 par intervention.",
+      "quellen": [
+        "fr_remaufens_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à CHF 1'000",
+      "text": "Si votre chien erre sur le territoire communal, si vous ne respectez pas les règles sur les espaces interdits et la laisse ou si vous ne ramassez pas les déjections, le Conseil communal peut vous infliger, selon la gravité du cas, une amende de CHF 20 à CHF 1'000 par ordonnance pénale. Version du règlement: adopté le 25 mai 2023, approuvé en août 2023.",
+      "quellen": [
+        "fr_remaufens_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au contrôle des habitants",
+      "text": "Vous annoncez sans attendre au contrôle des habitants de la commune votre qualité de détenteur de chien, ainsi que toute modification concernant l'inscription de votre chien dans la banque de données AMICUS. Toute annonce peut donner lieu à la perception d'un émolument de chancellerie.",
+      "quellen": [
+        "fr_remaufens_chiens",
+        "fr_remaufens_controle"
+      ]
+    }
+  ]
+}

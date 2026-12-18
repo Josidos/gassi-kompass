@@ -1,0 +1,61 @@
+{
+  "id": "zwingen",
+  "kanton": "bl",
+  "bfs": 2793,
+  "uebersetzt_aus": "de",
+  "original": "35cbadf2e8b8",
+  "name": "Zwingen",
+  "ort": "Zwingen",
+  "in_ort": "in Zwingen",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 130 for the first dog (as of 2021)",
+      "text": "You pay CHF 130 for the first dog and CHF 180 for each additional dog. The tax covers one calendar year and is invoiced annually. The amounts come from the decision of the Gemeindeversammlung (municipal assembly) of 20 March 2021. The reference date is 31 March. Exemptions include dogs under 3 months of age, guide dogs and service dogs of the armed forces, the police and the Grenzwachkorps (border guard corps).",
+      "quellen": [
+        "bl_zwingen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days, Einwohnerdienste",
+      "text": "You register new dogs within 14 days with the Einwohnerdienste (residents' registration office) of the Gemeindeverwaltung (municipal administration). You must bring a copy of the proof of purchase, the liability insurance policy and the vaccination booklet, as well as proof that the dog fee has already been paid in your previous municipality. For potentially dangerous dogs, you also need the cantonal permit. You register for the first time in person. When you register, the municipality issues a numbered dog tag (Hundemarke). You must make sure the tag is clearly visible on your dog's collar at all times. You can contact the Einwohnerdienste on 061 766 96 36.",
+      "quellen": [
+        "bl_zwingen_hundekontrolle",
+        "bl_zwingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "roads, schools, forest April to July",
+      "text": "Your dog must be on a leash (lead) along busy roads, in nature reserves and in the vicinity of public facilities such as schools and sports grounds. During the main breeding and nesting season (April to July), all dogs must be kept on a leash in the forest and at forest edges. The Gemeinderat (municipal council) can impose further restrictions. Status of the regulations: 20 October 2009.",
+      "quellen": [
+        "bl_zwingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Off-leash exercise",
+      "wert": "not unsupervised",
+      "text": "You must not let dogs run free unsupervised. You make sure that your dog neither damages cultivated land nor interferes with forest protection or hunting interests.",
+      "quellen": [
+        "bl_zwingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up",
+      "text": "You must pick up your dog's mess on public land and on other people's private land. You must not leave dog mess bags lying around.",
+      "quellen": [
+        "bl_zwingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50 for leash, access and dog mess offences",
+      "text": "The fine is CHF 50 for breaching the leash requirement, ignoring bans on dogs entering certain areas or breaching the rules on disposing of dog mess. For repeated offences, the Gemeinderat sets the amount on a case-by-case basis.",
+      "quellen": [
+        "bl_zwingen_hundereglement"
+      ]
+    }
+  ]
+}

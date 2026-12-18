@@ -1,0 +1,45 @@
+{
+  "id": "botterens",
+  "kanton": "fr",
+  "bfs": 2123,
+  "uebersetzt_aus": "fr",
+  "original": "1cfe4bdea5e9",
+  "name": "Botterens",
+  "ort": "Botterens",
+  "in_ort": "a Botterens",
+  "karten": [
+    {
+      "titel": "Imposta comunale",
+      "wert": "CHF 35 per cane all'anno",
+      "text": "L'imposta comunale sui cani è di CHF 35 per cane all'anno. È richiesta a ogni detentore di cani domiciliato nel Comune. Per un cane nato o acquisito nel corso dell'anno è dovuta l'intera imposta annuale. Versione: regolamento adottato dall'assemblea comunale il 30 aprile 2013.",
+      "quellen": [
+        "fr_botterens_reglement_chiens",
+        "fr_botterens_taxes"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "centro del villaggio, sentiero del Lac de la Gruyère, bosco",
+      "text": "Tieni il tuo cane al guinzaglio nel centro del villaggio e sul sentiero del Lac de la Gruyère. Dal 1° aprile al 15 luglio lo tieni al guinzaglio anche nel bosco. Restano salve le prescrizioni relative alle riserve naturali. È vietato lasciare vagare il tuo cane sul territorio comunale.",
+      "quellen": [
+        "fr_botterens_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire",
+      "text": "Il tuo cane non deve sporcare il suolo pubblico né il suolo privato altrui. Raccogli i suoi escrementi e li smaltisci negli appositi impianti comunali.",
+      "quellen": [
+        "fr_botterens_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da 20 a 1'000 franchi",
+      "text": "Le violazioni del divieto di lasciare vagare il proprio cane (art. 4 cpv. 2), dell'obbligo di guinzaglio (art. 7) e della norma sull'imbrattamento (art. 9) sono passibili, a seconda della gravità del caso, di una multa da 20 a 1'000 franchi, inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta sui cani è passibile, oltre all'imposta, di una multa da 20 a 1'000 franchi.",
+      "quellen": [
+        "fr_botterens_reglement_chiens"
+      ]
+    }
+  ]
+}

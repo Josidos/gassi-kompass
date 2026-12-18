@@ -1,0 +1,51 @@
+{
+  "id": "isenthal",
+  "kanton": "ur",
+  "bfs": 1211,
+  "name": "Isenthal",
+  "ort": "Isenthal",
+  "in_ort": "in Isenthal",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 50 pro Jahr",
+      "text": "Die Hundesteuer beträgt für jeden Hund CHF 50 pro Kalenderjahr. Sie ist eine Jahressteuer und wird nicht anteilsmässig erhoben. Stand der Verordnung: in Kraft seit 1. Januar 2018.",
+      "quellen": [
+        "ur_isenthal_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindekanzlei, innert 30 Tagen",
+      "text": "Wer einen oder mehrere Hunde im Alter über drei Monate hält, meldet das der Gemeindekanzlei innert 30 Tagen. Auch die Weitergabe oder den Tod eines Hundes meldest du der Gemeindekanzlei.",
+      "quellen": [
+        "ur_isenthal_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "im Wald, am Waldrand und nachts im Freien",
+      "text": "Im Wald und am Waldrand sowie zur Nachtzeit im Freien darfst du deinen Hund nicht unbeaufsichtigt lassen. Du führst ihn dort an der Leine. Der Gemeinderat kann zusätzlich Auflagen wie Leinenpflicht oder Maulkorbzwang erlassen.",
+      "quellen": [
+        "ur_isenthal_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "unverzüglich aufnehmen",
+      "text": "Verrichtet dein Hund sein Bedürfnis auf öffentlichem oder fremdem Grund, nimmst du den Kot unverzüglich auf und entsorgst ihn im dafür vorgesehenen Hundekotbeutel. Dein Hund darf ausserdem Anlagen wie Strassen, Trottoirs, Geh- und Wanderwege, Gärten, Friedhof, Parkanlagen, Kinderspielplätze und landwirtschaftlich genutztes Land nicht verunreinigen.",
+      "quellen": [
+        "ur_isenthal_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 1'000",
+      "text": "Wer vorsätzlich oder fahrlässig gegen die Hundehalteverordnung verstösst, kann mit einer Busse von bis zu CHF 1'000 bestraft werden. In leichten Fällen kann erstmals eine Verwarnung ausgesprochen werden.",
+      "quellen": [
+        "ur_isenthal_hundeverordnung"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ferrera",
+  "kanton": "gr",
+  "bfs": 3713,
+  "uebersetzt_aus": "de",
+  "original": "01abdc980005",
+  "name": "Ferrera",
+  "ort": "Ferrera",
+  "in_ort": "à Ferrera",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "dans le périmètre du village",
+      "text": "Dans le périmètre du village, vous tenez votre chien en laisse. Les chiens de conduite et les chiens de berger sont exemptés de cette obligation. En dehors du périmètre du village, les dispositions du Jagdgesetz (loi sur la chasse) cantonal s'appliquent par analogie. État de la Polizeiverordnung (ordonnance de police): adoptée par l'assemblée communale le 28 mars 2008.",
+      "quellen": [
+        "gr_ferrera_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière",
+      "text": "Vous ne devez pas emmener de chien au cimetière. État de la Polizeiverordnung: adoptée par l'assemblée communale le 28 mars 2008.",
+      "quellen": [
+        "gr_ferrera_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "dans les poubelles pour crottes de chien",
+      "text": "La commune installe des poubelles fixes pour les crottes de chien. En tant que détentrice ou détenteur de chien, vous avez l'obligation de jeter les crottes de chien dans ces poubelles en utilisant les sachets mis à disposition. Seules les crottes de chien peuvent être déposées dans ces poubelles. État de l'Abfallgesetz (loi sur les déchets): approuvé par l'assemblée communale le 24 juin 2020.",
+      "quellen": [
+        "gr_ferrera_abfallgesetz"
+      ]
+    }
+  ]
+}

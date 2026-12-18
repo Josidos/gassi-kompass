@@ -1,0 +1,63 @@
+{
+  "id": "misery-courtion",
+  "kanton": "fr",
+  "bfs": 2272,
+  "uebersetzt_aus": "fr",
+  "original": "2c53682bdd36",
+  "name": "Misery-Courtion",
+  "ort": "Misery-Courtion",
+  "in_ort": "a Misery-Courtion",
+  "karten": [
+    {
+      "titel": "Imposta comunale",
+      "wert": "CHF 50 per cane all'anno",
+      "text": "L'imposta comunale sui cani è di CHF 50 per cane all'anno. È riscossa presso tutti i detentori di cani domiciliati nel Comune. Per un cane nato o acquisito nel corso dell'anno è dovuta l'intera imposta annuale. Versione: regolamento del 2020.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens",
+        "fr_miserycourtion_reglements"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "services des habitants (servizi agli abitanti) del Comune",
+      "text": "Annunci senza indugio al contrôle des habitants (ufficio controllo abitanti) del Comune che detieni un cane e qualsiasi modifica relativa all'iscrizione del tuo cane nella banca dati AMICUS. Per questa notifica il Comune riscuote una tassa di cancelleria.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens",
+        "fr_miserycourtion_amicus"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "quartieri residenziali, aree di gioco e campi sportivi, bosco",
+      "text": "Tieni il tuo cane al guinzaglio nei quartieri residenziali, nelle aree di gioco e sui campi sportivi. Dal 1° aprile al 15 luglio lo tieni al guinzaglio anche nel bosco, fatte salve le prescrizioni relative alle riserve naturali. È vietato lasciare vagare il tuo cane sul territorio comunale. Nei luoghi del Comune, l'obbligo di guinzaglio non si applica ai cani d'assistenza né ai cani impiegati negli interventi elencati all'art. 30 cpv. 2 LDCh.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens",
+        "fr_miserycourtion_forets"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "edifici comunali, luoghi di culto, cimitero, cortili scolastici",
+      "text": "L'accesso ai cani è vietato negli edifici comunali, nei luoghi di culto, nel cimitero e nei cortili scolastici. Il divieto non si applica ai cani d'assistenza né ai cani impiegati negli interventi elencati all'art. 30 cpv. 2 LDCh.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire (robidog)",
+      "text": "Il tuo cane non deve sporcare il suolo pubblico né il suolo privato altrui. Raccogli i suoi escrementi e li smaltisci negli appositi contenitori comunali (robidog). Questi contenitori servono esclusivamente a raccogliere i sacchetti con gli escrementi prodotti durante le passeggiate. Non puoi smaltirvi gli escrementi prodotti a casa tua o sulla tua proprietà.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da 20 a 1'000 franchi",
+      "text": "Le violazioni del divieto di lasciare vagare il proprio cane (art. 4 cpv. 2), delle norme sui luoghi vietati e sul guinzaglio (art. 7) e della norma sull'imbrattamento (art. 9) sono passibili, a seconda della gravità del caso, di una multa da 20 a 1'000 franchi, inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta sui cani è passibile, oltre all'imposta, di una multa da 20 a 1'000 franchi.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens"
+      ]
+    }
+  ]
+}

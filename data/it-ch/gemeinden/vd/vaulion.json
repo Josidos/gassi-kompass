@@ -1,0 +1,44 @@
+{
+  "id": "vaulion",
+  "kanton": "vd",
+  "bfs": 5765,
+  "uebersetzt_aus": "fr",
+  "original": "3bd13e9be637",
+  "name": "Vaulion",
+  "ort": "Vaulion",
+  "in_ort": "a Vaulion",
+  "karten": [
+    {
+      "titel": "Imposta comunale",
+      "wert": "CHF 60, quota comunale",
+      "text": "La quota comunale dell'imposta sui cani è di CHF 60. La quota cantonale è di CHF 100.",
+      "quellen": [
+        "vd_vaulion_chiens"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 14 giorni, all'amministrazione comunale",
+      "text": "Entro 14 giorni annunci all'amministrazione comunale l'acquisizione di un cane, la sua cessione, ogni cambiamento di indirizzo e la morte dell'animale. Utilizzi il modulo del Comune e alleghi una copia del libretto di vaccinazione del cane.",
+      "quellen": [
+        "vd_vaulion_chiens"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "vie pubbliche, luoghi pubblici, giardini, parchi, campi sportivi",
+      "text": "Tieni il tuo cane al guinzaglio sulle vie pubbliche e nei luoghi accessibili al pubblico, a meno che non sia sufficientemente addestrato da comportarsi in modo da non disturbare gli altri. Nei giardini, nei parchi pubblici e sui campi sportivi il guinzaglio è obbligatorio. La Municipalité (Municipio) può designare altri luoghi in cui il guinzaglio è obbligatorio. Versione: règlement de police (regolamento di polizia) adottato dal Conseil communal (parlamento comunale) il 24 novembre 2006.",
+      "quellen": [
+        "vd_vaulion_reglement_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri, negozi di alimentari",
+      "text": "È vietato introdurre cani nei cimiteri e nei negozi di alimentari. Il Municipio può vietare l'accesso ai cani in altri luoghi e locali. Versione: règlement de police adottato dal Conseil communal il 24 novembre 2006.",
+      "quellen": [
+        "vd_vaulion_reglement_police"
+      ]
+    }
+  ]
+}

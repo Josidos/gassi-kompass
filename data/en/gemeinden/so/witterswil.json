@@ -1,0 +1,47 @@
+{
+  "id": "witterswil",
+  "kanton": "so",
+  "bfs": 2481,
+  "uebersetzt_aus": "de",
+  "original": "865141c1e8f6",
+  "name": "Witterswil",
+  "ort": "Witterswil",
+  "in_ort": "in Witterswil",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 105 per dog",
+      "text": "The dog tax is CHF 105 per dog. This includes the cantonal charges. The tax is levied during April, and the reference date is 1 April. No tax is levied on dogs that are not yet three months old on the reference date. Anyone who does not pay receives a reminder and pays an additional reminder fee of CHF 50. Status of the information sheet: December 2025.",
+      "quellen": [
+        "so_witterswil_hundewesen",
+        "so_witterswil_mutationsblatt"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "free of charge, at the Gemeindeverwaltung (municipal administration)",
+      "text": "Registering a dog is free of charge. You register your dog in person at the Gemeindeverwaltung. You need the vaccination booklet and proof of liability insurance. The municipality first enters your details in the AMICUS database, then the vet registers your dog. You can contact the Gemeindeverwaltung on 061 725 10 10.",
+      "quellen": [
+        "so_witterswil_hundewesen",
+        "so_witterswil_mutationsblatt"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "streets, cemetery, playgrounds, grounds",
+      "text": "According to the municipality, your dog must be on a leash (lead) on busy streets, in squares, in the cemetery, by the lake, in public playgrounds, in parks, on sports grounds and school grounds and in similar places. Under the Polizeireglement (police regulations), this also applies in public buildings, on public transport and in nature reserves. You must not let your dog run unsupervised. The Polizeireglement has been in force since 1 January 2016.",
+      "quellen": [
+        "so_witterswil_hundewesen",
+        "so_witterswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds, cemeteries, other people's gardens",
+      "text": "Your dog must not enter play areas, sports grounds, children's playgrounds, cemeteries, other people's gardens or cultivated land when crops are at an advanced stage of growth without the consent of the person entitled to give it. This is the owner's responsibility. Dogs guiding a visually impaired person are exempt.",
+      "quellen": [
+        "so_witterswil_polizeireglement"
+      ]
+    }
+  ]
+}

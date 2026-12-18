@@ -1,0 +1,44 @@
+{
+  "id": "vaulion",
+  "kanton": "vd",
+  "bfs": 5765,
+  "uebersetzt_aus": "fr",
+  "original": "3bd13e9be637",
+  "name": "Vaulion",
+  "ort": "Vaulion",
+  "in_ort": "in Vaulion",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 60, Gemeindeanteil",
+      "text": "Der Gemeindeanteil der Hundesteuer beträgt CHF 60. Der Kantonsanteil beträgt CHF 100.",
+      "quellen": [
+        "vd_vaulion_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 14 Tagen bei der Gemeindeverwaltung",
+      "text": "Du meldest der Gemeindeverwaltung innert 14 Tagen den Erwerb eines Hundes, seine Abgabe, jede Adressänderung und den Tod des Tieres. Du verwendest das Formular der Gemeinde und legst eine Kopie des Impfausweises des Hundes bei.",
+      "quellen": [
+        "vd_vaulion_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen, öffentliche Orte, Gärten, Parks, Sportplätze",
+      "text": "Auf öffentlichen Strassen und an öffentlich zugänglichen Orten führst du deinen Hund an der Leine, ausser er ist so gut erzogen, dass er andere nicht belästigt. In Gärten, öffentlichen Parks und auf Sportplätzen gilt Leinenpflicht. Der Gemeinderat (Municipalité) kann weitere Orte bezeichnen, an denen Leinenpflicht gilt. Stand: règlement de police (Polizeireglement), vom Gemeindeparlament am 24. November 2006 verabschiedet.",
+      "quellen": [
+        "vd_vaulion_reglement_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe, Lebensmittelgeschäfte",
+      "text": "Es ist verboten, Hunde auf Friedhöfe und in Lebensmittelgeschäfte mitzunehmen. Der Gemeinderat kann Hunden den Zutritt zu weiteren Orten und Räumlichkeiten verbieten. Stand: règlement de police, vom Gemeindeparlament am 24. November 2006 verabschiedet.",
+      "quellen": [
+        "vd_vaulion_reglement_police"
+      ]
+    }
+  ]
+}

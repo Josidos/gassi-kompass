@@ -1,0 +1,36 @@
+{
+  "id": "felsberg",
+  "kanton": "gr",
+  "bfs": 3731,
+  "uebersetzt_aus": "de",
+  "original": "4b415e89fcab",
+  "name": "Felsberg",
+  "ort": "Felsberg",
+  "in_ort": "à Felsberg",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "premier chien au maximum CHF 500, double pour les chiens suivants",
+      "text": "Vous payez un impôt pour chaque chien de plus de trois mois détenu sur le territoire communal. Le Gemeindevorstand (Conseil communal) en fixe le montant chaque année. Pour le premier chien, il ne doit pas dépasser CHF 500. Si vous détenez plusieurs chiens dans votre ménage, vous payez le double de l'impôt pour chaque chien supplémentaire. Si vous ne détenez pas le chien toute l'année sur le territoire communal, vous payez l'impôt au prorata, mais au moins pour trois mois. Vous recevez la facture chaque année et devez la payer dans les 30 jours. Vous annoncez le chien à la commune dans les 30 jours. Sont exonérés les chiens de service de la police, du Corps des gardes-frontière et de l'Armée suisse, les chiens d'avalanche, les chiens guides d'aveugles, les chiens pour personnes sourdes ainsi que les chiens de protection des troupeaux. Vous fournissez le justificatif au Gemeindesteueramt (service communal des impôts). État du Steuergesetz (loi fiscale) : révisé, en vigueur depuis le 1er janvier 2021.",
+      "quellen": [
+        "gr_felsberg_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "zone habitée, zones de tranquillité pour la faune, places de jeux et de grillades",
+      "text": "En dehors des espaces sécurisés, vous tenez votre chien en laisse dans toute la zone habitée, à l'exception de votre propre espace privé, dans les zones de tranquillité pour la faune ainsi que sur les places de jeux et de grillades. Même en dehors de ces zones, vous devez veiller à ce que votre chien ne mette en danger ni ne dérange de quelque manière que ce soit les personnes et les animaux. État du Polizeigesetz (loi sur la police) : juin 2023.",
+      "quellen": [
+        "gr_felsberg_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "éliminer immédiatement",
+      "text": "Vous veillez à ce que votre chien ne souille pas les trottoirs, les routes, les autres installations publiques et les surfaces agricoles utiles. Vous éliminez immédiatement les éventuelles souillures. État du Polizeigesetz : juin 2023.",
+      "quellen": [
+        "gr_felsberg_polizeigesetz"
+      ]
+    }
+  ]
+}

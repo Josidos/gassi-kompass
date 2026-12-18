@@ -1,0 +1,62 @@
+{
+  "id": "misery-courtion",
+  "kanton": "fr",
+  "bfs": 2272,
+  "name": "Misery-Courtion",
+  "ort": "Misery-Courtion",
+  "in_ort": "à Misery-Courtion",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 50 par chien et par année",
+      "text": "L'impôt communal sur les chiens est de CHF 50 par chien et par année. Il est exigé de tout détenteur de chiens domicilié dans la commune. Pour un chien né ou acquis durant l'année, l'impôt annuel complet est dû. Version: règlement de 2020.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens",
+        "fr_miserycourtion_reglements"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "services des habitants de la commune",
+      "text": "Vous annoncez sans attendre au contrôle des habitants de la commune que vous détenez un chien, ainsi que toute modification concernant l'inscription de votre chien dans la banque de données AMICUS. Cette annonce donne lieu à un émolument de chancellerie perçu par la commune.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens",
+        "fr_miserycourtion_amicus"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "quartiers d'habitation, places de jeux et de sport, forêt",
+      "text": "Vous tenez votre chien en laisse dans les quartiers d'habitation et sur les places de jeux et de sport. Du 1er avril au 15 juillet, vous le tenez aussi en laisse en forêt; les prescriptions relatives aux réserves naturelles sont réservées. Il est interdit de laisser votre chien errer sur le territoire communal. Pour les lieux de la commune, la règle de la laisse ne s'applique pas aux chiens d'aide ni aux chiens utilisés lors d'interventions listées à l'art. 30 al. 2 LDCh.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens",
+        "fr_miserycourtion_forets"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "bâtiments communaux, lieux de culte, cimetière, cours d'école",
+      "text": "Les chiens sont interdits dans les bâtiments communaux, dans les lieux de culte et le cimetière et dans les cours d'école. Cela ne s'applique pas aux chiens d'aide ni aux chiens utilisés lors d'interventions listées à l'art. 30 al. 2 LDCh.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser et évacuer (robidog)",
+      "text": "Votre chien ne doit pas souiller le domaine public ni le domaine privé d'autrui. Vous ramassez ses déjections et vous les évacuez dans les installations communales prévues à cet effet (robidog). Ces installations servent uniquement à récolter les sachets pour les excréments produits lors des promenades. Vous ne pouvez pas y évacuer les excréments produits à votre domicile ou sur votre propriété.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "20 à 1'000 francs",
+      "text": "Les infractions à l'interdiction de laisser errer son chien (art. 4 al. 2), aux règles sur les lieux interdits et la laisse (art. 7) et à la règle sur les souillures (art. 9) sont passibles, selon la gravité du cas, d'une amende de 20 à 1'000 francs, prononcée par le conseil communal. Soustraire l'impôt sur les chiens est passible, en plus de l'impôt, d'une amende de 20 à 1'000 francs.",
+      "quellen": [
+        "fr_miserycourtion_reglement_chiens"
+      ]
+    }
+  ]
+}

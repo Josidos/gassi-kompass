@@ -1,0 +1,61 @@
+{
+  "id": "matran",
+  "kanton": "fr",
+  "bfs": 2208,
+  "uebersetzt_aus": "fr",
+  "original": "b9b877e1438e",
+  "name": "Matran",
+  "ort": "Matran",
+  "in_ort": "in Matran",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 40 pro Hund und Jahr",
+      "text": "Laut Gemeinde beträgt die Steuer CHF 40 pro Hund und Jahr. Das règlement communal sur la détention et l'imposition des chiens (Gemeindereglement über die Haltung und Besteuerung von Hunden, genehmigt im Juli 2009) sieht denselben Betrag vor. Die Gemeinde erhebt diese Steuer bei allen Hundehaltenden mit Wohnsitz in der Gemeinde.",
+      "quellen": [
+        "fr_matran_impots",
+        "fr_matran_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Einwohnerkontrolle der Gemeinde",
+      "text": "Laut Gemeindereglement meldest du dem contrôle des habitants (Einwohnerkontrolle) der Gemeinde jede Änderung, die den Eintrag deines Hundes in der Datenbank betrifft.",
+      "quellen": [
+        "fr_matran_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Wohnquartiere, Umgebung der Gemeindegebäude, Sportplätze, Spielplätze",
+      "text": "Laut Gemeindereglement musst du deinen Hund in Wohnquartieren, in der Umgebung der Gemeindegebäude, in den Zuschauerbereichen der Sportplätze und in der Nähe von Kinderspielplätzen an der Leine führen. Vom 1. April bis zum 15. Juli sieht das Reglement auch im Wald eine Leinenpflicht vor.",
+      "quellen": [
+        "fr_matran_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Gemeindegebäude, Friedhof, Sportplätze, Spielplätze",
+      "text": "Laut Gemeindereglement sind Hunde in den Gemeindegebäuden, auf dem Friedhof, auf Sportplätzen und auf Kinderspielplätzen verboten.",
+      "quellen": [
+        "fr_matran_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und entsorgen",
+      "text": "Du achtest darauf, dass dein Hund weder öffentlichen Grund noch fremden Privatgrund verschmutzt. Du musst seinen Kot einsammeln und in den dafür vorgesehenen Einrichtungen der Gemeinde entsorgen.",
+      "quellen": [
+        "fr_matran_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 20 bis 1'000",
+      "text": "Laut Gemeindereglement kann der Gemeinderat Verstösse gegen das Verbot, den Hund streunen zu lassen, gegen die Zutrittsverbote und die Leinenpflicht sowie gegen die Vorschriften über Verschmutzungen je nach Schwere des Falls mit einer Busse von CHF 20 bis 1'000 ahnden. Wer die Gemeindesteuer für Hunde hinterzieht, kann zusätzlich zur Steuer mit einer Busse von CHF 20 bis 1'000 belegt werden.",
+      "quellen": [
+        "fr_matran_reglement_chiens"
+      ]
+    }
+  ]
+}

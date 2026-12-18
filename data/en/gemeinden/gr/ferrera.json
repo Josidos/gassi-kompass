@@ -1,0 +1,36 @@
+{
+  "id": "ferrera",
+  "kanton": "gr",
+  "bfs": 3713,
+  "uebersetzt_aus": "de",
+  "original": "01abdc980005",
+  "name": "Ferrera",
+  "ort": "Ferrera",
+  "in_ort": "in Ferrera",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "within the village",
+      "text": "Within the village, you keep your dog on a leash (lead). Droving and herding dogs are exempt. Outside the village, the provisions of the cantonal Jagdgesetz (Hunting Act) apply by analogy. Status of the Polizeiverordnung (police ordinance): adopted by the Gemeindeversammlung (municipal assembly) on 28 March 2008.",
+      "quellen": [
+        "gr_ferrera_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "You must not take a dog into the cemetery. Status of the Polizeiverordnung: adopted by the Gemeindeversammlung on 28 March 2008.",
+      "quellen": [
+        "gr_ferrera_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "in the dog waste bins",
+      "text": "The municipality installs permanent dog waste bins. As a dog owner, you must use the bags provided to dispose of dog mess in these bins. Only dog mess is allowed in the bins. Status of the Abfallgesetz (Waste Act): approved by the Gemeindeversammlung on 24 June 2020.",
+      "quellen": [
+        "gr_ferrera_abfallgesetz"
+      ]
+    }
+  ]
+}

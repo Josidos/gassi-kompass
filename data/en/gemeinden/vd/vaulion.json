@@ -1,0 +1,44 @@
+{
+  "id": "vaulion",
+  "kanton": "vd",
+  "bfs": 5765,
+  "uebersetzt_aus": "fr",
+  "original": "3bd13e9be637",
+  "name": "Vaulion",
+  "ort": "Vaulion",
+  "in_ort": "in Vaulion",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 60, municipal share",
+      "text": "The municipal share of the dog tax is CHF 60. The cantonal share is CHF 100.",
+      "quellen": [
+        "vd_vaulion_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days, at the municipal administration",
+      "text": "You report the acquisition or transfer of a dog, any change of address and the death of the dog to the municipal administration within 14 days. You use the municipality's form and attach a copy of the dog's vaccination record.",
+      "quellen": [
+        "vd_vaulion_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public roads, public places, gardens, parks, sports grounds",
+      "text": "You keep your dog on a leash (lead) on public roads and in places accessible to the public unless it is sufficiently well trained to behave in a way that does not bother others. In gardens, public parks and sports grounds, a leash is compulsory. The Municipalité (municipal council) can designate other places where a leash is compulsory. Version: règlement de police (police regulations) adopted by the Conseil communal (municipal parliament) on 24 November 2006.",
+      "quellen": [
+        "vd_vaulion_reglement_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, food shops",
+      "text": "You must not take dogs into cemeteries or food shops. The Municipalité can ban dogs from other places and premises. Version: règlement de police adopted by the Conseil communal on 24 November 2006.",
+      "quellen": [
+        "vd_vaulion_reglement_police"
+      ]
+    }
+  ]
+}

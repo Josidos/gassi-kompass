@@ -1,0 +1,60 @@
+{
+  "id": "chenens",
+  "kanton": "fr",
+  "bfs": 2177,
+  "name": "Chénens",
+  "ort": "Chénens",
+  "in_ort": "à Chénens",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 60 par chien et par année",
+      "text": "Selon le règlement communal sur la détention et l'imposition des chiens (approuvé en février 2018), la commune prélève un impôt sur les chiens auprès de tout détenteur domicilié dans la commune. Le montant est de CHF 60 par chien et par année.",
+      "quellen": [
+        "fr_chenens_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au contrôle des habitants de la commune",
+      "text": "Selon le règlement communal, vous annoncez sans attendre au contrôle des habitants de la commune que vous détenez un chien, de même que toute modification concernant l'inscription de votre chien dans la banque de données AMICUS. Cette annonce donne lieu à un émolument de chancellerie.",
+      "quellen": [
+        "fr_chenens_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voies publiques des quartiers d'habitation, places de sport",
+      "text": "Selon le règlement communal, votre chien doit obligatoirement être tenu en laisse sur toutes les voies publiques situées dans les quartiers d'habitation et sur les places de sport. Cette règle ne s'applique pas aux chiens d'aide ni aux chiens utilisés lors des interventions prévues par la loi cantonale. Du 1er avril au 15 juillet, le règlement prévoit aussi la laisse en forêt.",
+      "quellen": [
+        "fr_chenens_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cour d'école",
+      "text": "Selon le règlement communal, les chiens sont interdits dans la cour d'école. Cette interdiction ne s'applique pas aux chiens d'aide ni aux chiens utilisés lors des interventions prévues par la loi cantonale.",
+      "quellen": [
+        "fr_chenens_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser et évacuer",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public ni le domaine privé d'autrui. Il vous incombe de ramasser ses déjections et de les évacuer dans les installations communales prévues à cet effet. La commune met des distributeurs de sachets à crottes à divers endroits de son territoire.",
+      "quellen": [
+        "fr_chenens_reglement_chiens",
+        "fr_chenens_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à 1'000",
+      "text": "Selon le règlement communal, les infractions à l'interdiction de laisser errer son chien, aux règles sur les espaces interdits et la laisse et à celles sur les souillures sont passibles, selon la gravité du cas, d'une amende de CHF 20 à 1'000, prononcée par le conseil communal. Soustraire l'impôt communal sur les chiens est passible, en plus de l'impôt, d'une amende de CHF 20 à 1'000.",
+      "quellen": [
+        "fr_chenens_reglement_chiens"
+      ]
+    }
+  ]
+}

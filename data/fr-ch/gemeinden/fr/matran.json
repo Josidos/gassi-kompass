@@ -1,0 +1,60 @@
+{
+  "id": "matran",
+  "kanton": "fr",
+  "bfs": 2208,
+  "name": "Matran",
+  "ort": "Matran",
+  "in_ort": "à Matran",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 40 par chien et par année",
+      "text": "Selon la commune, l'impôt est de CHF 40 par chien et par année. Le règlement communal sur la détention et l'imposition des chiens (approuvé en juillet 2009) prévoit le même montant. La commune prélève cet impôt auprès de tout détenteur de chiens domicilié dans la commune.",
+      "quellen": [
+        "fr_matran_impots",
+        "fr_matran_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au contrôle des habitants de la commune",
+      "text": "Selon le règlement communal, vous annoncez au contrôle des habitants de la commune toute modification concernant l'inscription de votre chien dans la banque de données.",
+      "quellen": [
+        "fr_matran_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "quartiers d'habitation, alentours des bâtiments communaux, places de sport, places de jeux",
+      "text": "Selon le règlement communal, votre chien doit obligatoirement être tenu en laisse dans les quartiers d'habitation, aux alentours des bâtiments communaux, sur les aires de spectateurs des places de sport et aux abords des places de jeux pour enfants. Du 1er avril au 15 juillet, le règlement prévoit aussi la laisse en forêt.",
+      "quellen": [
+        "fr_matran_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "bâtiments communaux, cimetière, terrains de sport, places de jeux",
+      "text": "Selon le règlement communal, les chiens sont interdits dans les bâtiments communaux, au cimetière, sur les terrains de sport et sur les places de jeux pour enfants.",
+      "quellen": [
+        "fr_matran_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser et évacuer",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public ni le domaine privé d'autrui. Il vous incombe de ramasser ses déjections et de les évacuer dans les installations communales prévues à cet effet.",
+      "quellen": [
+        "fr_matran_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à 1'000",
+      "text": "Selon le règlement communal, les infractions à l'interdiction de laisser errer son chien, aux règles sur les espaces interdits et la laisse et à celles sur les souillures sont passibles, selon la gravité du cas, d'une amende de CHF 20 à 1'000, prononcée par le conseil communal. Soustraire l'impôt communal sur les chiens est passible, en plus de l'impôt, d'une amende de CHF 20 à 1'000.",
+      "quellen": [
+        "fr_matran_reglement_chiens"
+      ]
+    }
+  ]
+}

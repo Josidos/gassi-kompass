@@ -1,0 +1,62 @@
+{
+  "id": "nuvilly",
+  "kanton": "fr",
+  "bfs": 2035,
+  "uebersetzt_aus": "fr",
+  "original": "b8d65139ec26",
+  "name": "Nuvilly",
+  "ort": "Nuvilly",
+  "in_ort": "in Nuvilly",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Die Gemeindesteuer für Hunde beträgt CHF 100 pro Hund und Jahr. Für einen Hund, der im Laufe des Jahres geboren oder erworben wird, ist die volle Jahressteuer geschuldet. Das Reglement ist seit dem 16. März 2020 genehmigt und in Kraft.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens",
+        "fr_nuvilly_taxes"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim contrôle des habitants (Einwohnerkontrolle)",
+      "text": "Du meldest dem contrôle des habitants der Gemeinde unverzüglich, dass du einen Hund hältst, sowie jede Änderung, die den Eintrag deines Hundes in der Datenbank AMICUS betrifft. Laut Gemeinde beträgt die Verwaltungsgebühr für den Zuzug, den Wegzug oder den Erwerb eines Hundes CHF 20.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens",
+        "fr_nuvilly_taxes"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Kirchenareal, Friedhof",
+      "text": "Auf dem Kirchenareal und auf dem Friedhof sind Hunde verboten.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Dorf, Quartiere, Schulen, Spiel- und Sportplätze",
+      "text": "Du führst deinen Hund im Dorfzentrum, in den Wohnquartieren, in der Umgebung von Schulen und Schulhöfen sowie in der Umgebung von Spiel- und Sportplätzen und auf diesen Plätzen an der Leine.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot einsammeln",
+      "text": "Dein Hund darf öffentlichen Grund und fremden Privatgrund nicht verschmutzen. Du sammelst den Kot deines Hundes ein. Es ist verboten, den Beutel in die Natur zu werfen.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 20 bis 1'000",
+      "text": "Bei Verstössen gegen das Verbot, einen Hund streunen zu lassen, gegen die Zutrittsverbote und die Leinenpflicht (Art. 7) sowie gegen die Vorschriften zu Verschmutzungen kann der Gemeinderat je nach Schwere des Falls eine Busse von CHF 20 bis 1'000 verhängen. Bei Steuerhinterziehung kann zusätzlich zur Steuer eine Busse von CHF 20 bis 1'000 verhängt werden.",
+      "quellen": [
+        "fr_nuvilly_reglement_chiens"
+      ]
+    }
+  ]
+}

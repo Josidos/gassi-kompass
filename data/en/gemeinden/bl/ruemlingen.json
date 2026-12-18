@@ -1,0 +1,53 @@
+{
+  "id": "ruemlingen",
+  "kanton": "bl",
+  "bfs": 2859,
+  "uebersetzt_aus": "de",
+  "original": "b63253792274",
+  "name": "Rümlingen",
+  "ort": "Rümlingen",
+  "in_ort": "in Rümlingen",
+  "karten": [
+    {
+      "titel": "Dog fee",
+      "wert": "CHF 75 per dog, CHF 100 for each additional dog",
+      "text": "For your first dog, you pay CHF 75 per year. For each additional dog, you pay CHF 100. The fee for a second dog on a subsidiary farm used for agricultural purposes is also CHF 75 (for those entitled to direct payments). In addition, there is a one-off registration fee of CHF 10 per dog. The amounts are listed in the annex to the Hundereglement (dog regulations) and on the municipality's fees page. The regulations date from 4 December 2014 and were approved on 13 January 2015.",
+      "quellen": [
+        "bl_ruemlingen_hundereglement",
+        "bl_ruemlingen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "in person, with a microchip",
+      "text": "You register your dog in person with the municipality and present the required documents. The municipality keeps a register of all dogs living in the municipality and their owners. All dogs need a microchip.",
+      "quellen": [
+        "bl_ruemlingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "roads, forest from April to July",
+      "text": "You must keep your dog on a leash (lead) along busy roads and in other squares or places designated by the Gemeinderat (municipal council). During the main breeding and nesting season (April to July), all dogs must be kept on a leash in the forest and at forest edges. The municipal council and, when instructed to do so, the cantonal vet can impose further restrictions.",
+      "quellen": [
+        "bl_ruemlingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Off-leash exercise",
+      "wert": "not unsupervised",
+      "text": "You must not let dogs run free unsupervised. You make sure that your dog does not bother people on public paths and squares, damage cultivated land or interfere with forest protection or hunting interests.",
+      "quellen": [
+        "bl_ruemlingen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up, do not leave dog mess bags lying around",
+      "text": "You must pick up your dog's mess on public land or other people's private land. You must not leave dog mess bags lying around.",
+      "quellen": [
+        "bl_ruemlingen_hundereglement"
+      ]
+    }
+  ]
+}

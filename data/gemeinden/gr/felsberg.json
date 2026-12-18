@@ -1,0 +1,35 @@
+{
+  "id": "felsberg",
+  "kanton": "gr",
+  "bfs": 3731,
+  "name": "Felsberg",
+  "ort": "Felsberg",
+  "in_ort": "in Felsberg",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "erster Hund höchstens CHF 500, weitere Hunde doppelt",
+      "text": "Für jeden Hund, der älter als drei Monate ist und auf Gemeindegebiet gehalten wird, zahlst du eine Steuer. Der Gemeindevorstand legt die Höhe jährlich fest. Für den ersten Hund darf sie höchstens CHF 500 betragen. Hältst du mehrere Hunde im Haushalt, gilt für jeden weiteren Hund die doppelte Taxe. Hältst du den Hund nicht das ganze Jahr auf Gemeindegebiet, zahlst du anteilsmässig, mindestens aber für drei Monate. Die Rechnung kommt jährlich, bezahlen musst du innert 30 Tagen. Den Hund meldest du der Gemeinde innert 30 Tagen. Befreit sind Diensthunde der Polizei, des Grenzwachtkorps und der Schweizer Armee, Lawinenhunde, Blindenführ- und Gehörlosenhunde sowie Herdenschutzhunde. Den Nachweis erbringst du beim Gemeindesteueramt. Stand des Steuergesetzes: revidiert, in Kraft seit 1. Januar 2021.",
+      "quellen": [
+        "gr_felsberg_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Siedlungsgebiet, Wildruhezonen, Spiel- und Grillplätze",
+      "text": "Ausserhalb gesicherter Bereiche führst du deinen Hund an der Leine im gesamten Siedlungsgebiet, ausgenommen im eigenen privaten Bereich, in Wildruhezonen sowie auf Spiel- und Grillplätzen. Auch ausserhalb dieser Gebiete musst du dafür sorgen, dass dein Hund Mensch und Tier in keiner Art und Weise gefährdet oder belästigt. Stand des Polizeigesetzes: Juni 2023.",
+      "quellen": [
+        "gr_felsberg_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "umgehend beseitigen",
+      "text": "Du sorgst dafür, dass dein Hund Trottoirs, Strassen, andere öffentliche Anlagen und landwirtschaftliches Nutzland nicht verunreinigt. Allfällige Verunreinigungen beseitigst du umgehend. Stand des Polizeigesetzes: Juni 2023.",
+      "quellen": [
+        "gr_felsberg_polizeigesetz"
+      ]
+    }
+  ]
+}

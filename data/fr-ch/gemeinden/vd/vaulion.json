@@ -1,0 +1,43 @@
+{
+  "id": "vaulion",
+  "kanton": "vd",
+  "bfs": 5765,
+  "name": "Vaulion",
+  "ort": "Vaulion",
+  "in_ort": "à Vaulion",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 60, part communale",
+      "text": "La part communale de l'impôt sur les chiens est de CHF 60. La part cantonale est de CHF 100.",
+      "quellen": [
+        "vd_vaulion_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 14 jours, à l'administration communale",
+      "text": "Vous annoncez dans les 14 jours à l'administration communale l'acquisition d'un chien, sa cession, tout changement d'adresse et la mort de l'animal. Vous utilisez le formulaire de la commune et joignez une copie du carnet de vaccination du chien.",
+      "quellen": [
+        "vd_vaulion_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique, lieux publics, jardins, parcs, terrains de sport",
+      "text": "Vous tenez votre chien en laisse sur la voie publique et dans les lieux accessibles au public, à moins qu'il ne soit suffisamment dressé pour se conduire de manière à ne pas importuner autrui. Dans les jardins, les parcs publics et les terrains de sport, la laisse est obligatoire. La Municipalité peut désigner d'autres lieux où la laisse est obligatoire. Version: règlement de police adopté par le Conseil communal le 24 novembre 2006.",
+      "quellen": [
+        "vd_vaulion_reglement_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, magasins d'alimentation",
+      "text": "Il est interdit d'introduire des chiens dans les cimetières et dans les magasins d'alimentation. La Municipalité peut interdire l'accès des chiens à d'autres lieux et locaux. Version: règlement de police adopté par le Conseil communal le 24 novembre 2006.",
+      "quellen": [
+        "vd_vaulion_reglement_police"
+      ]
+    }
+  ]
+}

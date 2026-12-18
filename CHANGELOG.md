@@ -2,6 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, OCR und Stempel am Bild
+
+- 38 weitere Gemeinden in vier Sprachen, jetzt 553. Neu dank Texterkennung: Isenthal, Nuvilly, Mézières (FR), Haut-Intyamon, Vaulruz, Bas-Intyamon, Autigny, Belfaux, Prez, Grolley-Ponthaux, Courgevaux, Remaufens, Witterswil, Zwingen, Läufelfingen, Rümlingen, Albula/Alvra, Zillis-Reischen, Ferrera, Felsberg, Bever, Rossa, Soazza, Bossonnens.
+- Neu: `stempel.py` legt die Seite mit dem Genehmigungsvermerk als Bild ab, das Datum wird am Bild gelesen (`stempel/daten.json`). Damit zählen Reglemente, deren Stempel die OCR zerreisst: Les Montets, Romont, Crésuz, Pont-la-Ville, La Roche, Val-de-Charmey, Villaz, Botterens, Corbières, Misery-Courtion, Chénens, Matran, Surpierre, Vaulion. Jedes verwendete Datum ist von der Sitzung oder vom Prüfer selbst am Bild bestätigt; ein vom Lese-Agenten erfundenes Datum (Sullens) wurde dabei gefunden und verworfen.
+- Prüfer-Stichprobe vor dem Einbau: La Punt Chamues-ch auf zu wenig, Felsberg ohne Freilauf-Karte (strenger als die Quelle), Zwingen Steuer mit «Stand 2021», Soazza Busse wörtlicher. FR-Waldleine (1. April bis 15. Juli) ist Kantonsrecht und hat keine Karte.
+- Übersetzungen durch Codex (Wochenlimit am 18.12. um 17:40 erreicht, gesperrt bis 23.12.), 5 Dateien durch einen Sonnet-Agenten. Zahlen in 47 Dateien gegen OmniRoute abgeglichen, ohne Abweichung.
+- Offen: Zwei ältere FR-Seiten (u. a. Montagny) schreiben «Stand:» statt «Version du règlement:».
+
 ## 2026-12-18: Alle Gemeinden, Texterkennung (OCR)
 
 - Neu: gescannte Reglemente ohne Text werden mit Tesseract (deu, fra, ita) gelesen, Werkzeug `alle-gemeinden/ocr.py` im Arbeitsordner, robots.txt wie beim Abholdienst. 200 Gemeinden mit «zu wenig» und Scans geprüft, bei 70 brauchbarer Hundetext.
@@ -37,9 +45,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - 8 weitere Gemeinden in vier Sprachen, jetzt 437: Ormalingen, Blauen, Coldrerio, Comano, Pollegio, Terre di Pedemonte, Clos du Doubs, Jouxtens-Mézery.
 - Zu wenig lokale Angaben: Dully, Aclens, Savigny, Val Mara (Erlasse aus der Zeit vor der Fusion), Erlach, Rebstein, Châtillon (JU), Grône, Grosshöchstetten, Pomy, Croy, Fiez.
-
-## 2026-12-18: Alle Gemeinden, Stapel 15 und 16
-
-- 6 weitere Gemeinden in vier Sprachen, jetzt 429: Schöftland, Dintikon, Reitnau, Sils im Domleschg, Magliaso, Aranno.
-- Zu wenig lokale Angaben: Lengnau (AG), Endingen, Kradolf-Schönenberg, Romont (BE), Echarlens, Meggen, Martigny-Combe, Egg, Oberhofen am Thunersee, Wil (SG), Curtilles, Sévaz, Montricher, Belmont-sur-Lausanne, Ried bei Kerzers, Courchavon, Oberrieden, Cugnasco-Gerra, Servion, Roggenburg, Oberhünigen, Saint-Léonard, Vuisternens-devant-Romont, Saint-Cergue, Cheyres-Châbles, Wald (BE), Arnex-sur-Nyon, Etoy, Rueyres, Crassier. Bei mehreren liegt das Reglement nur als Scan ohne Text vor.
 

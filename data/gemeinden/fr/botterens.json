@@ -1,0 +1,45 @@
+{
+  "id": "botterens",
+  "kanton": "fr",
+  "bfs": 2123,
+  "uebersetzt_aus": "fr",
+  "original": "1cfe4bdea5e9",
+  "name": "Botterens",
+  "ort": "Botterens",
+  "in_ort": "in Botterens",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 35 pro Hund und Jahr",
+      "text": "Die Gemeindesteuer für Hunde beträgt CHF 35 pro Hund und Jahr. Sie wird von allen Hundehaltenden mit Wohnsitz in der Gemeinde erhoben. Für einen Hund, der im Laufe des Jahres geboren oder erworben wird, ist die volle Jahressteuer geschuldet. Stand des Reglements: von der Gemeindeversammlung am 30. April 2013 beschlossen.",
+      "quellen": [
+        "fr_botterens_reglement_chiens",
+        "fr_botterens_taxes"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Dorfzentrum, Wanderweg am Greyerzersee, Wald",
+      "text": "Im Dorfzentrum und auf dem Wanderweg am Greyerzersee führst du deinen Hund an der Leine. Vom 1. April bis 15. Juli führst du ihn auch im Wald an der Leine. Die Vorschriften für Naturschutzgebiete bleiben vorbehalten. Du darfst deinen Hund auf dem Gemeindegebiet nicht streunen lassen.",
+      "quellen": [
+        "fr_botterens_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und entsorgen",
+      "text": "Dein Hund darf weder öffentlichen Grund noch fremden Privatgrund verschmutzen. Du sammelst seinen Kot ein und entsorgst ihn in den dafür vorgesehenen Einrichtungen der Gemeinde.",
+      "quellen": [
+        "fr_botterens_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "20 bis 1'000 Franken",
+      "text": "Bei Verstössen gegen das Verbot, den Hund streunen zu lassen (Art. 4 Abs. 2), gegen die Leinenpflicht (Art. 7) und gegen die Vorschrift zu Verunreinigungen (Art. 9) kann der Gemeinderat je nach Schwere des Falls eine Busse von 20 bis 1'000 Franken verhängen. Wer die Hundesteuer hinterzieht, kann zusätzlich zur Steuer mit einer Busse von 20 bis 1'000 Franken bestraft werden.",
+      "quellen": [
+        "fr_botterens_reglement_chiens"
+      ]
+    }
+  ]
+}

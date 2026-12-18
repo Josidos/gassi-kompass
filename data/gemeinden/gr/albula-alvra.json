@@ -1,0 +1,35 @@
+{
+  "id": "albula-alvra",
+  "kanton": "gr",
+  "bfs": 3542,
+  "name": "Albula/Alvra",
+  "ort": "Albula/Alvra",
+  "in_ort": "in Albula/Alvra",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Verwaltungsgebäude, Schulareale, Spielplätze, Sportanlagen, Parks, Wildruhezonen",
+      "text": "Hunde darfst du nicht ohne Aufsicht laufen lassen. An die Leine gehört dein Hund in kommunalen Verwaltungsgebäuden, auf Schulhaus- und Kindergartenarealen, auf Kinderspielplätzen, auf Sportanlagen, in Wildruhezonen und in öffentlichen Parkanlagen. Der Gemeindevorstand kann weitere Gebiete bezeichnen, in denen Hunde an der Leine zu führen sind. Auch ausserhalb dieser Gebiete musst du dafür sorgen, dass dein Hund niemanden gefährdet oder belästigt. Stand des Polizeigesetzes: in Kraft seit 1. Juli 2017.",
+      "quellen": [
+        "gr_albula_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Schwimmanlagen, Kirchen, Friedhöfe",
+      "text": "In öffentliche Schwimmanlagen, Kirchen und Friedhöfe darfst du deinen Hund nicht mitnehmen. Ausgenommen sind Führ- und Assistenzhunde. Stand des Polizeigesetzes: in Kraft seit 1. Juli 2017.",
+      "quellen": [
+        "gr_albula_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "unverzüglich beseitigen",
+      "text": "Du sorgst dafür, dass der Kot deines Hundes auf öffentlichem und privatem Grund Dritter unverzüglich und ordnungsgemäss beseitigt wird. Stand des Polizeigesetzes: in Kraft seit 1. Juli 2017.",
+      "quellen": [
+        "gr_albula_polizeigesetz"
+      ]
+    }
+  ]
+}

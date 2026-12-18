@@ -1,0 +1,45 @@
+{
+  "id": "botterens",
+  "kanton": "fr",
+  "bfs": 2123,
+  "uebersetzt_aus": "fr",
+  "original": "1cfe4bdea5e9",
+  "name": "Botterens",
+  "ort": "Botterens",
+  "in_ort": "in Botterens",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 35 per dog per year",
+      "text": "The municipal dog tax is CHF 35 per dog per year. Every dog owner resident in the municipality must pay it. For a dog born or acquired during the year, the full annual tax is due. Version: regulations adopted by the municipal assembly on 30 April 2013.",
+      "quellen": [
+        "fr_botterens_reglement_chiens",
+        "fr_botterens_taxes"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "village centre, Lac de la Gruyère trail, forest",
+      "text": "You keep your dog on a leash (lead) in the village centre and on the Lac de la Gruyère trail. From 1 April to 15 July, you also keep your dog on a leash in the forest. The rules on nature reserves still apply. You must not let your dog roam within the municipality.",
+      "quellen": [
+        "fr_botterens_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it",
+      "text": "Your dog must not soil public land or other people's private land. You pick up your dog's mess and dispose of it in the municipal facilities provided for this purpose.",
+      "quellen": [
+        "fr_botterens_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "20 to 1'000 francs",
+      "text": "Breaches of the ban on letting your dog roam (art. 4 para. 2), the leash requirement (art. 7) and the rule on fouling (art. 9) are punishable, depending on the seriousness of the case, by a fine of 20 to 1'000 francs imposed by the Conseil communal (municipal council). Evading dog tax is punishable by a fine of 20 to 1'000 francs in addition to the tax.",
+      "quellen": [
+        "fr_botterens_reglement_chiens"
+      ]
+    }
+  ]
+}

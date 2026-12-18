@@ -1,0 +1,36 @@
+{
+  "id": "ferrera",
+  "kanton": "gr",
+  "bfs": 3713,
+  "uebersetzt_aus": "de",
+  "original": "01abdc980005",
+  "name": "Ferrera",
+  "ort": "Ferrera",
+  "in_ort": "a Ferrera",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "nell'area del villaggio",
+      "text": "Nell'area del villaggio tieni il tuo cane al guinzaglio. Sono esclusi da questo obbligo i cani da conduzione del bestiame e i cani da pastore. Al di fuori dell'area del villaggio si applicano per analogia le disposizioni del kantonales Jagdgesetz (legge cantonale sulla caccia). Stato della Polizeiverordnung (ordinanza di polizia): adottata dall'assemblea comunale il 28 marzo 2008.",
+      "quellen": [
+        "gr_ferrera_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero",
+      "text": "Non puoi portare cani nel cimitero. Stato della Polizeiverordnung: adottata dall'assemblea comunale il 28 marzo 2008.",
+      "quellen": [
+        "gr_ferrera_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "negli appositi contenitori per gli escrementi dei cani",
+      "text": "Il Comune installa contenitori fissi per gli escrementi dei cani. In quanto detentore di un cane, hai l'obbligo di smaltire gli escrementi del cane in questi contenitori utilizzando i sacchetti messi a disposizione. Nei contenitori puoi gettare esclusivamente escrementi di cane. Stato dell'Abfallgesetz (legge sui rifiuti): approvata dall'assemblea comunale il 24 giugno 2020.",
+      "quellen": [
+        "gr_ferrera_abfallgesetz"
+      ]
+    }
+  ]
+}
