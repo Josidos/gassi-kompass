@@ -2,6 +2,12 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18 (nachts, 2): Grundsatz Inkrafttreten
+
+- 6 weitere Gemeinden, jetzt 607: Cudrefin, Ferreyres, Rances, Grandfontaine, Les Bois, Montfaucon.
+- Entscheid Joss: Ein Reglement mit lesbar datierter kantonaler Genehmigung zählt, auch wenn die Gemeinde das Inkrafttreten festlegt und das Datum fehlt; die Lücke steht in den offenen Punkten (festgehalten in auftrag.md).
+- Übersetzungen durch Sonnet, Zahlen gegen OmniRoute abgeglichen, ohne Abweichung.
+
 ## 2026-12-18 (nachts): Stempel doppelt gelesen
 
 - 10 weitere Gemeinden, jetzt 601: Ueberstorf, Mex, Morrens, Vaux-sur-Morges, Montanaire, Grens, L'Abergement, Sergey, Maracon, Mathod.
@@ -42,9 +48,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - 8 weitere Gemeinden in vier Sprachen, jetzt 461: Kaiseraugst, Hägglingen, Birmenstorf (AG), Fläsch, Roveredo (GR), Lauwil, Rickenbach (BL), Delley-Portalban.
 - Zu wenig lokale Angaben: Holderbank (AG), Vaz/Obervaz, Langnau am Albis, Russin, Rossinière, Vullierens, Villars-Sainte-Croix, Moudon und Faoug (Reglement ohne Genehmigungsvermerk), Rivaz, Sullens, Damphreux-Lugnez (Genehmigungsvermerk leer).
-
-## 2026-12-18: Alle Gemeinden, Stapel 19
-
-- 8 weitere Gemeinden in vier Sprachen, jetzt 453: Soubey, Rossemaison, Novazzano, Gravesano, Cadempino, Ronco sopra Ascona, Vordemwald, Brittnau.
-- Zu wenig lokale Angaben: Fétigny-Ménières (Reglement nur für die frühere Gemeinde Ménières, Genehmigung unlesbar), Guggisberg, Massongex, Mörel-Filet, Troistorrents, Oppens, Vaulion, La Praz, Premier und Founex (Reglement ohne Genehmigungsvermerk), Echichens, Rennaz.
 

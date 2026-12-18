@@ -1,0 +1,44 @@
+{
+  "id": "rances",
+  "kanton": "vd",
+  "bfs": 5760,
+  "uebersetzt_aus": "fr",
+  "original": "3ada33a00205",
+  "name": "Rances",
+  "ort": "Rances",
+  "in_ort": "a Rances",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "strada pubblica e luoghi accessibili al pubblico",
+      "text": "Sulla strada pubblica e in un luogo accessibile al pubblico tieni il cane al guinzaglio. In occasione di manifestazioni sportive, spettacoli, cortei e altre manifestazioni, i cani sono tenuti al guinzaglio. Il Municipio stabilisce i luoghi e le manifestazioni il cui accesso è vietato ai cani. Versione del regolamento: regolamento di polizia adottato dal Consiglio generale il 20 dicembre 2001.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "negozi alimentari, posta, scuole, cimitero",
+      "text": "È vietato introdurre cani nei negozi alimentari, negli uffici postali, nei cortili e nei terreni scolastici e nel cimitero.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Pulizia",
+      "wert": "marciapiedi, passeggiate, aiuole",
+      "text": "È vietato lasciare che il tuo cane sporchi i marciapiedi, le soglie e le facciate delle case, le passeggiate pubbliche, le aiuole e le bordure fiorite che fanno parte del demanio pubblico.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "controllo abitanti, entro 15 giorni",
+      "text": "Annunci il tuo cane al controllo abitanti entro 15 giorni dall'acquisizione. Il libretto delle vaccinazioni del cane deve essere presentato. Una notifica è necessaria anche in caso di donazione o di morte del cane.",
+      "quellen": [
+        "vd_rances_inscription"
+      ]
+    }
+  ]
+}

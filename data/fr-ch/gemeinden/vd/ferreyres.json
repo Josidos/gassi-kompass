@@ -1,0 +1,52 @@
+{
+  "id": "ferreyres",
+  "kanton": "vd",
+  "name": "Ferreyres (VD)",
+  "ort": "Ferreyres",
+  "in_ort": "à Ferreyres",
+  "bfs": 5483,
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "laisse courte au village et lors de manifestations publiques",
+      "text": "Au village et lors de manifestations publiques, votre chien doit être tenu en laisse courte. La municipalité peut en plus définir des lieux publics où les chiens doivent être tenus en laisse. Stand: règlement général de police adopté par la municipalité le 19 août 2024.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière et place de jeux",
+      "text": "Vous devez prendre toutes les mesures utiles pour que votre animal ne pénètre pas dans le cimetière et la place de jeux. La municipalité peut aussi définir des lieux publics dont l'accès est interdit aux chiens.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Déjections",
+      "wert": "voie publique, trottoirs, parcs et promenades",
+      "text": "Vous devez empêcher votre animal de salir la voie publique, les trottoirs, les parcs et les promenades. Les détenteurs d'animaux qui ramassent immédiatement les souillures ne sont pas punissables.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 au cimetière, CHF 150 pour les excréments",
+      "text": "Introduire des chiens ou d'autres animaux dans un cimetière ou un columbarium est passible d'une amende d'ordre de CHF 100. Sur le domaine public ou ses abords, ne pas ramasser les excréments d'animaux placés sous votre responsabilité est passible d'une amende d'ordre de CHF 150.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'autorité communale dans les deux semaines",
+      "text": "Vous annoncez à l'autorité communale compétente, dans les deux semaines, la naissance, l'acquisition, la cession ou la mort de votre chien, ainsi que tout changement d'adresse. Selon la page du contrôle des habitants, les propriétaires annoncent au greffe les chiens achetés ou reçus.",
+      "quellen": [
+        "vd_ferreyres_police",
+        "vd_ferreyres_habitants"
+      ]
+    }
+  ]
+}

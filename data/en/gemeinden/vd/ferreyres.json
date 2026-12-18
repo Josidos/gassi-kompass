@@ -1,0 +1,53 @@
+{
+  "id": "ferreyres",
+  "kanton": "vd",
+  "bfs": 5483,
+  "uebersetzt_aus": "fr",
+  "original": "726df0c1f68f",
+  "name": "Ferreyres (VD)",
+  "ort": "Ferreyres",
+  "in_ort": "in Ferreyres",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "short leash in the village and at public events",
+      "text": "In the village and at public events, your dog must be kept on a short leash (lead). The municipal council can also define public places where dogs must be kept on a leash. Version of the regulation: general police regulation adopted by the municipal council on 19 August 2024.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery and playground",
+      "text": "You must take all appropriate measures to prevent your animal from entering the cemetery and the playground. The municipal council can also define public places where dogs are not allowed.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "public road, pavements, parks and promenades",
+      "text": "You must prevent your animal from soiling the public road, the pavements, the parks and the promenades. Animal owners who pick up the mess straight away cannot be punished.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 in the cemetery, CHF 150 for excrement",
+      "text": "Bringing dogs or other animals into a cemetery or columbarium is punishable by a fixed penalty of CHF 100. Failing to pick up the excrement of animals under your responsibility on public land or its surroundings is punishable by a fixed penalty of CHF 150.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "to the municipal authority within two weeks",
+      "text": "You report to the competent municipal authority, within two weeks, the birth, acquisition, transfer or death of your dog, as well as any change of address. According to the residents' registration office page, owners report dogs bought or received to the municipal clerk's office (greffe).",
+      "quellen": [
+        "vd_ferreyres_police",
+        "vd_ferreyres_habitants"
+      ]
+    }
+  ]
+}

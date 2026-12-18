@@ -1,0 +1,43 @@
+{
+  "id": "rances",
+  "kanton": "vd",
+  "bfs": 5760,
+  "name": "Rances",
+  "ort": "Rances",
+  "in_ort": "à Rances",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et lieux accessibles au public",
+      "text": "Sur la voie publique et dans un lieu accessible au public, vous tenez votre chien en laisse. Lors de manifestations sportives, de spectacles, de cortèges et d'autres manifestations, les chiens sont tenus en laisse. La Municipalité détermine les lieux et les manifestations dont l'accès est interdit aux chiens. Stand: règlement de police adopté par le Conseil général le 20 décembre 2001.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "magasins alimentaires, poste, écoles, cimetière",
+      "text": "Il est interdit d'introduire des chiens dans les magasins alimentaires, les bureaux de poste, les cours et terrains scolaires et le cimetière.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Propreté",
+      "wert": "trottoirs, promenades, plates-bandes",
+      "text": "Il est interdit de laisser votre chien souiller les trottoirs, les seuils et les façades des maisons, les promenades publiques, les plates-bandes et les massifs fleuris faisant partie du domaine public.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "contrôle des habitants, dans les 15 jours",
+      "text": "Vous déclarez votre chien au contrôle des habitants dans un délai de 15 jours dès son acquisition. Le carnet de vaccination du chien doit être présenté. Une annonce est aussi nécessaire en cas de donation ou de décès du chien.",
+      "quellen": [
+        "vd_rances_inscription"
+      ]
+    }
+  ]
+}

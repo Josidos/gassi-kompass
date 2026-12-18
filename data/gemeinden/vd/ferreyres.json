@@ -1,0 +1,53 @@
+{
+  "id": "ferreyres",
+  "kanton": "vd",
+  "bfs": 5483,
+  "uebersetzt_aus": "fr",
+  "original": "726df0c1f68f",
+  "name": "Ferreyres (VD)",
+  "ort": "Ferreyres",
+  "in_ort": "in Ferreyres",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "kurze Leine im Dorf und bei öffentlichen Veranstaltungen",
+      "text": "Im Dorf und bei öffentlichen Veranstaltungen muss dein Hund an der kurzen Leine geführt werden. Der Gemeinderat kann zusätzlich öffentliche Orte festlegen, an denen Hunde an der Leine geführt werden müssen. Stand: allgemeines Polizeireglement, vom Gemeinderat am 19. August 2024 angenommen.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof und Spielplatz",
+      "text": "Du musst alle zweckmässigen Massnahmen treffen, damit dein Tier nicht auf den Friedhof und den Spielplatz gelangt. Der Gemeinderat kann auch öffentliche Orte festlegen, zu denen Hunde keinen Zutritt haben.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Strasse, Gehwege, Parks und Spazierwege",
+      "text": "Du musst verhindern, dass dein Tier die öffentliche Strasse, die Gehwege, die Parks und die Spazierwege verschmutzt. Tierhaltende, die Verschmutzungen sofort aufsammeln, werden nicht bestraft.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 auf dem Friedhof, CHF 150 für Kot",
+      "text": "Hunde oder andere Tiere in einen Friedhof oder ein Kolumbarium mitzubringen, wird mit einer Ordnungsbusse von CHF 100 bestraft. Auf öffentlichem Grund oder in dessen Umgebung den Kot von Tieren, für die du verantwortlich bist, nicht aufzusammeln, wird mit einer Ordnungsbusse von CHF 150 bestraft.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindebehörde innerhalb von zwei Wochen",
+      "text": "Du meldest der zuständigen Gemeindebehörde innerhalb von zwei Wochen die Geburt, den Erwerb, die Abgabe oder den Tod deines Hundes sowie jede Adressänderung. Laut der Seite der Einwohnerkontrolle melden Hundebesitzende der Gemeindeschreiberei die gekauften oder erhaltenen Hunde.",
+      "quellen": [
+        "vd_ferreyres_police",
+        "vd_ferreyres_habitants"
+      ]
+    }
+  ]
+}

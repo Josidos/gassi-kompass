@@ -1,0 +1,59 @@
+{
+  "id": "grandfontaine",
+  "kanton": "ju",
+  "bfs": 6792,
+  "name": "Grandfontaine",
+  "ort": "Grandfontaine",
+  "in_ort": "à Grandfontaine",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 70 par chien",
+      "text": "Selon la page «Taxes communales» de la commune, la taxe des chiens est de CHF 70 par chien.",
+      "quellen": [
+        "ju_grandfontaine_taxes"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et espaces ouverts au public",
+      "text": "Tout chien doit être tenu en laisse sur la voie publique, dans les espaces ouverts au public ainsi que sur les domaines privés accessibles au public. Vous ne laissez pas votre chien vagabonder sur le domaine public. Hors de la voie publique, vous gardez votre chien en permanence sous contrôle; les règles sur la chasse et la protection du gibier restent réservées. Stand: règlement de 2005.",
+      "quellen": [
+        "ju_grandfontaine_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "jeux pour enfants, pataugeoires, cimetières, écoles",
+      "text": "Les chiens sont interdits dans les emplacements de jeux pour enfants, les pataugeoires, les cimetières et les complexes scolaires. Font exception les chiens pour personnes handicapées, tenus en laisse. Les chiens ne sont pas autorisés dans les commerces de denrées alimentaires, les laboratoires, cuisines et locaux à usage public. Ils peuvent aller dans les bars, cafés et restaurants avec l'accord du tenancier.",
+      "quellen": [
+        "ju_grandfontaine_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "excréments sur la voie publique",
+      "text": "Vous prenez des mesures pour que votre chien ne souille pas la voie publique, notamment les trottoirs et les banquettes herbeuses, ainsi que les propriétés privées. Vous éliminez les excréments que votre chien laisse sur la voie publique.",
+      "quellen": [
+        "ju_grandfontaine_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "administration communale, dans les 30 jours",
+      "text": "Vous vous annoncez à l'administration communale dans les 30 jours à compter du jour où vous avez le chien, pour l'inscrire au registre communal. Vous informez aussi l'administration communale lorsque vous cessez de détenir un chien (mort, vente, donation, etc.).",
+      "quellen": [
+        "ju_grandfontaine_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 50 à CHF 1'000",
+      "text": "En cas de violation avérée des règles de ce chapitre, le conseil communal peut prononcer une amende de CHF 50 à CHF 1'000 contre le détenteur fautif.",
+      "quellen": [
+        "ju_grandfontaine_chiens"
+      ]
+    }
+  ]
+}

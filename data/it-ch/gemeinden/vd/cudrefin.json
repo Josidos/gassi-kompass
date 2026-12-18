@@ -1,0 +1,36 @@
+{
+  "id": "cudrefin",
+  "kanton": "vd",
+  "bfs": 5456,
+  "uebersetzt_aus": "fr",
+  "original": "dc78ea36840a",
+  "name": "Cudrefin (VD)",
+  "ort": "Cudrefin",
+  "in_ort": "a Cudrefin",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "strada pubblica e luoghi accessibili al pubblico",
+      "text": "Sulla strada pubblica e nei luoghi accessibili al pubblico tieni il tuo cane al guinzaglio, a meno che non sia sufficientemente addestrato da comportarsi in modo da non disturbare gli altri. Versione del regolamento: regolamento di polizia adottato dal Municipio l'8 gennaio 2001.",
+      "quellen": [
+        "vd_cudrefin_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero",
+      "text": "È vietato introdurre animali nel cimitero. Il Municipio stabilisce inoltre i luoghi e le manifestazioni il cui accesso è vietato ai cani.",
+      "quellen": [
+        "vd_cudrefin_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "marciapiedi, soglie, facciate e passeggiate pubbliche",
+      "text": "Sulla strada pubblica è vietato in particolare lasciare che il tuo cane sporchi i marciapiedi, le soglie, le facciate delle case e le passeggiate pubbliche. Chiunque sporca la strada pubblica è tenuto a ripristinarne la pulizia.",
+      "quellen": [
+        "vd_cudrefin_police"
+      ]
+    }
+  ]
+}

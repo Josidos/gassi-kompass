@@ -1,0 +1,53 @@
+{
+  "id": "ferreyres",
+  "kanton": "vd",
+  "bfs": 5483,
+  "uebersetzt_aus": "fr",
+  "original": "726df0c1f68f",
+  "name": "Ferreyres (VD)",
+  "ort": "Ferreyres",
+  "in_ort": "a Ferreyres",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "guinzaglio corto in paese e durante le manifestazioni pubbliche",
+      "text": "In paese e durante le manifestazioni pubbliche il tuo cane deve essere tenuto al guinzaglio corto. Il Municipio può inoltre definire luoghi pubblici in cui i cani devono essere tenuti al guinzaglio. Versione del regolamento: regolamento generale di polizia adottato dal Municipio il 19 agosto 2024.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero e parco giochi",
+      "text": "Devi adottare tutte le misure utili affinché il tuo animale non entri nel cimitero e nel parco giochi. Il Municipio può anche definire luoghi pubblici il cui accesso è vietato ai cani.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "strada pubblica, marciapiedi, parchi e passeggiate",
+      "text": "Devi impedire che il tuo animale sporchi la strada pubblica, i marciapiedi, i parchi e le passeggiate. Chi detiene animali e raccoglie subito ciò che hanno sporcato non è punibile.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 100 al cimitero, CHF 150 per gli escrementi",
+      "text": "Introdurre cani o altri animali in un cimitero o in un colombario è punibile con una multa disciplinare di CHF 100. Non raccogliere, sul demanio pubblico o nelle sue vicinanze, gli escrementi di animali posti sotto la tua responsabilità è punibile con una multa disciplinare di CHF 150.",
+      "quellen": [
+        "vd_ferreyres_police"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "all'autorità comunale entro due settimane",
+      "text": "Annunci all'autorità comunale competente, entro due settimane, la nascita, l'acquisizione, la cessione o la morte del tuo cane, nonché ogni cambiamento di indirizzo. Secondo la pagina del controllo abitanti, i proprietari annunciano alla cancelleria comunale i cani acquistati o ricevuti.",
+      "quellen": [
+        "vd_ferreyres_police",
+        "vd_ferreyres_habitants"
+      ]
+    }
+  ]
+}

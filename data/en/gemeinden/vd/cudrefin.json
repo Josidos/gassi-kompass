@@ -1,0 +1,36 @@
+{
+  "id": "cudrefin",
+  "kanton": "vd",
+  "bfs": 5456,
+  "uebersetzt_aus": "fr",
+  "original": "dc78ea36840a",
+  "name": "Cudrefin (VD)",
+  "ort": "Cudrefin",
+  "in_ort": "in Cudrefin",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "public road and places open to the public",
+      "text": "On the public road and in places open to the public, you keep your dog on a leash (lead), unless it is trained well enough to behave in a way that does not bother others. Version of the regulation: police regulation adopted by the municipal council on 8 January 2001.",
+      "quellen": [
+        "vd_cudrefin_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "Animals must not be brought into the cemetery. The municipal council also decides which places and events dogs are not allowed to enter.",
+      "quellen": [
+        "vd_cudrefin_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pavements, doorsteps, house façades and public promenades",
+      "text": "On the public road, it is in particular forbidden to let your dog soil the pavements, doorsteps, house façades and public promenades. Anyone who soils the public road must restore it to a clean state.",
+      "quellen": [
+        "vd_cudrefin_police"
+      ]
+    }
+  ]
+}
