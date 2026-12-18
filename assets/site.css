@@ -709,3 +709,44 @@ thead th a{text-underline-offset:2px}
   .today,.card{box-shadow:none}
 }
 @media print{details::details-content{content-visibility:visible;block-size:auto}}
+
+/* Frage stellen (/frage/, Entwurf Chatbot): Feld wie die Suche, Antworten als Karten aus den Seiten */
+.fr{display:grid;gap:18px;max-width:680px;min-width:0}
+.fr-form{display:grid;gap:8px;min-width:0}
+.fr-form label{font-family:var(--sans);font-size:.95rem;font-weight:700}
+.fr-zeile{display:flex;gap:8px;min-width:0}
+.fr-zeile input{flex:1 1 auto;min-width:0;font:inherit;font-family:var(--sans);font-size:1.12rem;padding:12px 14px;min-height:48px;border-radius:var(--r);border:2px solid var(--ink);background:var(--sheet);color:var(--ink)}
+.fr-zeile input::placeholder{color:var(--ink-2);opacity:.85}
+.fr-zeile input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.fr-senden,.fr-mic,.fr-text,.fr-bsp{appearance:none;font:inherit;font-family:var(--sans);cursor:pointer;min-height:48px;border-radius:var(--r);-webkit-user-select:none;user-select:none;touch-action:manipulation}
+.fr-senden{flex:none;padding:0 18px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);font-weight:700;font-size:1rem}
+.fr-mic{flex:none;width:48px;display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--ink);background:var(--sheet);color:var(--ink)}
+.fr-mic[aria-pressed="true"]{background:var(--must);border-color:var(--must);color:var(--sheet)}
+.fr-text{padding:0 14px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font-size:.95rem}
+.fr-senden:focus-visible,.fr-mic:focus-visible,.fr-text:focus-visible,.fr-bsp:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media (hover:hover) and (pointer:fine){.fr-mic:hover,.fr-text:hover,.fr-bsp:hover{background:var(--sunk)}.fr-senden:hover{background:var(--binding);border-color:var(--binding)}}
+.fr-mic-hinweis{padding:14px 16px;border:1px solid var(--rule);border-radius:var(--r);background:var(--sheet);display:grid;gap:8px}
+.fr-mic-hinweis p{margin:0;font-size:.95rem}
+.fr-knoepfe{display:flex;flex-wrap:wrap;gap:8px}
+.fr-bsp-box{display:grid;gap:8px}
+.fr-bsp-liste{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.fr-bsp{padding:8px 14px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font-size:.95rem;text-align:left}
+.fr-verlauf{display:grid;gap:16px;min-width:0}
+.fr-verlauf:empty{display:none}
+.fr-du{justify-self:end;max-width:85%;margin:0;padding:8px 14px;border-radius:var(--r);background:var(--binding);color:var(--on-binding);font-family:var(--sans);overflow-wrap:anywhere}
+.fr-antwort{display:grid;gap:10px;padding:14px 16px 16px;border:1px solid var(--rule);border-radius:var(--r);background:var(--sheet);min-width:0;overflow-wrap:break-word}
+.fr-antwort:focus{outline:none}
+.fr-antwort:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.fr-antwort>p{margin:0}
+.fr-kopf{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.fr-antwort .card{padding:10px 0 4px}
+.fr-zusatz{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:.95rem}
+.fr-zusatz strong{font-family:var(--sans)}
+.fr-links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (pointer:coarse){.fr-zusatz{gap:16px}.fr-zusatz a{display:inline-block;padding-block:11px;margin-block:-11px}}
+.fr-hinweis{margin:0;color:var(--ink-2);font-size:.9rem;max-width:64ch}
+@media (max-width:480px){.fr-senden{padding:0 14px}.fr-du{max-width:100%}}
+@media print{.fr-form,.fr-mic-hinweis,.fr-bsp-box{display:none!important}}
+.fr-start{margin:0;font-family:var(--sans);font-size:.95rem}
+@media print{.fr-start{display:none!important}}
+.fr-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
