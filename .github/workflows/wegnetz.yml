@@ -1,0 +1,9 @@
+# Wegnetz für den Gassi-Planer (Entwurf vom 18. Dezember 2026). Holt swissTLM3D von swisstopo (frei, Quellenangabe
+# «© swisstopo», rund 4,8 GB), baut mit tools/wegnetz.py Kacheln des Wegnetzes und legt sie auf den Zweig `wegnetz`.
+# Der Zweig `main` und die Website bleiben unberührt. Ganze Schweiz (Entscheid von Joss vom 18.12.2026: Wegnetz im
+# Repository der Website). Für eine Probe GEBIET setzen, zum Beispiel "2580000,1190000,2610000,1225000" (Bern, Lyss, Biel).
+# Start: Push auf den Zweig des Entwurfs mit Änderung an Skript oder Action, oder von Hand (workflow_dispatch).
+name: Wegnetz bauen
+
+on:
+  workflow_dispatch:

@@ -66,6 +66,7 @@ Hier steht, was Joss ausdrücklich freigegeben hat.
 - 2026-12-18, nachts (ca. 02:15 Uhr): Auf die Frage im Chat von Claude «Die Live-Gassi-Karte mit Routenplaner ist bald fertig (ganze Schweiz, Wegdaten ca. 132 MB). Darf sie heute Nacht live gehen, wenn Tests und ein unabhängiger Prüfer ohne Fehler durch sind?» wählte Joss «Ja, live wenn geprüft». Claude führt den Zweig der Karten-Sitzung nach main zusammen.
 - 2026-12-18, nachts: Gestaltung Variante B auf main und live («ja» auf die Frage im Chat). Danach Karte und Chatbot an die neue Gestaltung angleichen, nur Farben, Abstände und Schrift («Ja, angleichen»).
 - 2026-12-18, nachts: Anfragen an Gemeinden mit zu wenig Angaben nach `handbuch/anfrage-gemeinden.md`: «vorbereiten und versenden sollte bereits angemeldet sein». Claude verschickt sie über das Postfach im Browser von Joss, einzeln, nach den Regeln in `handbuch/kontakt.md`.
+- 2026-12-18: Gassi-Karte der Schweiz, Entwurf auf dem Zweig `claude/gassi-karte-4d30c3`: Kartenhintergrund wählbar, Luftbild als Vorgabe (Wortlaut: «luftbild als erstes»). Gassi-Planer mit eigenem Wegnetz aus swissTLM3D von swisstopo (Wortlaut zur Wahl: «1. Own planner from swisstopo data»), das Wegnetz liegt im Repository der Website, rund 131 MB je Erneuerung (Wortlaut zur Wahl: «1. In the website repository»). Veröffentlichen und das Laden von Kartenbildern von geo.admin.ch auf der ganzen Schweizer Karte (Qualitätsregel 8) sind damit noch nicht freigegeben.
 
 ## Schon erledigt
 

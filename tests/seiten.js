@@ -343,7 +343,8 @@ function datei(url) {
   // Karte der Hundezonen
   const LEER = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP48OHDfwAJMQPcbdP1VQAAAABJRU5ErkJggg==', 'base64');
   const KACHELN = 'https://wmts.geo.admin.ch/';
-  for (const s of seiten.filter(x => x.endsWith('/karte/'))) {
+  const GASSIKARTE = /^(\/(fr-ch|it-ch|en))?\/karte\/$/;  // Gassi-Karte der Schweiz: eigene Prüfung weiter unten
+  for (const s of seiten.filter(x => x.endsWith('/karte/') && !GASSIKARTE.test(x))) {
     const p = await ctx.newPage();
     const fremd = [];
     p.on('pageerror', err => fehler.push(`${s}: Skriptfehler in der Karte: ` + err.message));
@@ -453,6 +454,54 @@ function datei(url) {
       }
     }
     await p.close();
+  }
+  // Gassi-Karte der Schweiz (/karte/ je Sprache): vor dem Klick nichts Fremdes, danach nur wmts.geo.admin.ch.
+  // Die Suche nach Lyss setzt das Kreuz dorthin, und die Regeln darunter nennen Lyss und führen auf die Seite der Gemeinde.
+  // «Meinen Standort zeigen» mit Standort in Lyss nennt «An deinem Standort».
+  for (const s of seiten.filter(x => GASSIKARTE.test(x))) {
+    const pre = s.replace(/\/karte\/$/, '');
+    const gctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, geolocation: { latitude: 47.074, longitude: 7.306 }, permissions: ['geolocation'] });
+    const p = await gctx.newPage();
+    const fremd = [];
+    p.on('pageerror', err => fehler.push(`${s}: Skriptfehler in der Gassi-Karte: ` + err.message));
+    p.on('request', r => { if (!r.url().startsWith(basis) && !r.url().startsWith('data:')) fremd.push(r.url()); });
+    await p.route(KACHELN + '**', r => r.fulfill({ status: 200, contentType: 'image/png', body: LEER }));
+    await p.goto(basis + s, { waitUntil: 'load' });
+    if (fremd.length) fehler.push(`${s}: ruft vor dem Klick auf «Karte laden» fremde Adressen ab: ${fremd[0]}`);
+    if (!(await p.$('[data-gk-panel]')) || await p.isHidden('[data-gk-laden]')) { fehler.push(`${s}: Gassi-Karte oder Knopf «Karte laden» fehlt`); await gctx.close(); continue; }
+    await p.click('[data-gk-laden]');
+    await p.waitForSelector('[data-gk][data-stand="bereit"]', { timeout: 15000 }).catch(() => {});
+    const st = await p.evaluate(() => ({ stand: document.querySelector('[data-gk]').getAttribute('data-stand'), panel: !document.querySelector('[data-gk-panel]').hidden,
+                                         ueberlauf: document.documentElement.scrollWidth - window.innerWidth }));
+    if (st.stand !== 'bereit' || !st.panel) fehler.push(`${s}: Die Gassi-Karte wird nach dem Klick nicht fertig (Stand ${st.stand})`);
+    if (st.ueberlauf > 0) fehler.push(`${s}: läuft mit geladener Karte seitlich über (${st.ueberlauf}px)`);
+    await p.fill('#gk-ort', 'Lyss');
+    await p.click('.gk-treffer-k');
+    await p.waitForFunction(() => (document.querySelector('.gk-kopf h3') || {}).textContent === 'Lyss (BE)', null, { timeout: 8000 }).catch(() => {});
+    const ly = await p.evaluate(() => ({ h: (document.querySelector('.gk-kopf h3') || {}).textContent, links: [...document.querySelectorAll('[data-gk-panel] a')].map(a => a.getAttribute('href')) }));
+    if (ly.h !== 'Lyss (BE)') fehler.push(`${s}: Die Suche nach Lyss zeigt «${ly.h}»`);
+    if (!ly.links.includes(`${pre}/be/lyss/`) || !ly.links.includes(`${pre}/be/`)) fehler.push(`${s}: Die Regeln bei Lyss führen nicht auf ${pre}/be/lyss/ und ${pre}/be/: ${ly.links.join(' ')}`);
+    await p.click('[data-gk-ort]');
+    await p.waitForFunction(() => /./.test((document.querySelector('.gk-wo') || {}).textContent) && document.querySelector('[data-gk-ort]').getAttribute('aria-pressed') === 'true', null, { timeout: 8000 }).catch(() => {});
+    await p.waitForTimeout(800);
+    const amOrt = await p.evaluate(() => [document.querySelector('.gk-wo').textContent, JSON.parse(document.querySelector('[data-gk]').getAttribute('data-texte')).hier_ort]);
+    if (amOrt[0] !== amOrt[1]) fehler.push(`${s}: Mit Standort in Lyss steht «${amOrt[0]}» statt «${amOrt[1]}»`);
+    // Gassi-Planer (nur mit wegnetz/index.json): Rundgang von 3 km bei Lyss, Ergebnis zwischen 2 und 5 km
+    if (fs.existsSync(path.join(ROOT, 'wegnetz', 'index.json'))) {
+      if (await p.isHidden('[data-gp]')) fehler.push(`${s}: Der Gassi-Planer erscheint nach dem Laden der Karte nicht`);
+      else {
+        await p.evaluate(() => document.querySelector('[data-gk]')._karte.setView([47.074, 7.306], 15, { animate: false }));
+        await p.fill('#gp-distanz', '3');
+        await p.click('[data-gp-planen]');
+        await p.waitForFunction(() => document.querySelector('[data-gp]').hasAttribute('data-gp-km'), null, { timeout: 20000 }).catch(() => {});
+        const m = Number(await p.getAttribute('[data-gp]', 'data-gp-km'));
+        if (!(m >= 2000 && m <= 5000)) fehler.push(`${s}: Der Gassi-Planer plant bei Lyss für 3 km eine Route von ${m} m`);
+      }
+    }
+    const andere = fremd.filter(u => !u.startsWith(KACHELN));
+    if (andere.length) fehler.push(`${s}: Die Gassi-Karte ruft ausser wmts.geo.admin.ch noch ab: ${andere[0]}`);
+    if (!fremd.some(u => u.startsWith(KACHELN))) fehler.push(`${s}: Die Gassi-Karte hat keine Kartenbilder angefordert`);
+    await gctx.close();
   }
   const orte = lies('data', 'orte.json');
   // Kantone und Gemeinden aller Sprachen. Die deutsche Startseite führt auf die deutsche Fassung, sonst auf die nächste.
