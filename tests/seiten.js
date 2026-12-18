@@ -343,6 +343,7 @@ function datei(url) {
   // Karte der Hundezonen
   const LEER = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP48OHDfwAJMQPcbdP1VQAAAABJRU5ErkJggg==', 'base64');
   const KACHELN = 'https://wmts.geo.admin.ch/';
+  const ADRESSSUCHE = 'https://api3.geo.admin.ch/rest/services/api/SearchServer';
   const GASSIKARTE = /^(\/(fr-ch|it-ch|en))?\/karte\/$/;  // Gassi-Karte der Schweiz: eigene Prüfung weiter unten
   for (const s of seiten.filter(x => x.endsWith('/karte/') && !GASSIKARTE.test(x))) {
     const p = await ctx.newPage();
@@ -513,6 +514,27 @@ function datei(url) {
         await p.waitForFunction(() => document.querySelector('[data-gp]').hasAttribute('data-gp-km'), null, { timeout: 20000 }).catch(() => {});
         const m = Number(await p.getAttribute('[data-gp]', 'data-gp-km'));
         if (!(m >= 2000 && m <= 5000)) fehler.push(`${s}: Der Gassi-Planer plant bei Lyss für 3 km eine Route von ${m} m`);
+        // Startadresse und gemerkter Start: Die Adresssuche von geo.admin.ch ist hier nachgestellt (eine Adresse in Lyss)
+        await p.route(ADRESSSUCHE + '**', r => r.fulfill({ status: 200, contentType: 'application/json',
+          body: JSON.stringify({ results: [{ attrs: { label: 'Bahnhofstrasse 1 <b>3250 Lyss</b>', lat: 47.0748, lon: 7.30628 } }] }) }));
+        await p.evaluate(() => { document.querySelector('[data-gk]')._karte.setView([46.95, 7.44], 13, { animate: false }); });
+        await p.fill('#gp-adresse', 'Bahnhofstrasse 1 Lyss');
+        await p.click('[data-gp-adresse-form] button[type=submit]');
+        await p.waitForSelector('[data-gp-adressen] button', { timeout: 5000 }).catch(() => {});
+        const adr = await p.$$eval('[data-gp-adressen] button', xs => xs.map(x => x.textContent));
+        if (adr[0] !== 'Bahnhofstrasse 1 3250 Lyss') fehler.push(`${s}: Die Adresssuche zeigt «${adr.join(' / ')}» statt «Bahnhofstrasse 1 3250 Lyss»`);
+        else {
+          await p.click('[data-gp-adressen] button');
+          const mitte = await p.evaluate(() => { const c = document.querySelector('[data-gk]')._karte.getCenter(); return [c.lat, c.lng]; });
+          if (Math.abs(mitte[0] - 47.0748) > 0.001 || Math.abs(mitte[1] - 7.30628) > 0.001) fehler.push(`${s}: Die gewählte Adresse setzt die Karte nicht auf die Adresse (${mitte})`);
+          if (await p.isHidden('[data-gp-merken]')) fehler.push(`${s}: Nach der Adresse fehlt der Knopf «Start merken»`);
+          else {
+            await p.click('[data-gp-merken]');
+            const fav = await p.evaluate(() => [JSON.parse(localStorage.getItem('gk-start') || '[]'), [...document.querySelectorAll('[data-gp-fav-liste] button')].map(x => x.textContent)]);
+            if (!fav[0].length || fav[0][0].n !== 'Bahnhofstrasse 1 3250 Lyss' || fav[1][0] !== 'Bahnhofstrasse 1 3250 Lyss') fehler.push(`${s}: Der gemerkte Start fehlt im Browser oder in der Liste: ${JSON.stringify(fav)}`);
+            await p.evaluate(() => localStorage.removeItem('gk-start'));
+          }
+        }
       }
     }
     // Hundezonen der Stadt Zürich: Liegt das Kreuz in zwei Flächen, nennt die Karte die strengste. An beiden Punkten
@@ -529,7 +551,7 @@ function datei(url) {
         if (!z || z[0] !== name || z[1] !== T.zone['1']) fehler.push(`${s}: Bei ${lat}, ${lng} nennt die Karte «${z ? z.join(': ') : 'keine Zone'}» statt «${name}: ${T.zone['1']}»`);
       }
     } else fehler.push(`${s}: Die Ebene «Hundezonen der Stadt Zürich» fehlt`);
-    const andere = fremd.filter(u => !u.startsWith(KACHELN));
+    const andere = fremd.filter(u => !u.startsWith(KACHELN) && !u.startsWith(ADRESSSUCHE));  // Adresssuche nur nach «Suchen», hier nachgestellt
     if (andere.length) fehler.push(`${s}: Die Gassi-Karte ruft ausser wmts.geo.admin.ch noch ab: ${andere[0]}`);
     if (!fremd.some(u => u.startsWith(KACHELN))) fehler.push(`${s}: Die Gassi-Karte hat keine Kartenbilder angefordert`);
     await gctx.close();

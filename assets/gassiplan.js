@@ -1,7 +1,9 @@
 /* Gassi-Planer der Gassi-Karte (Entwurf vom 18. Dezember 2026). Plant im Browser eine Route auf dem Wegnetz von
    swissTLM3D (swisstopo): Rundgang mit gewünschter Länge oder Weg zu einem Ziel, auf Wunsch flach, durch Wald, Park
    oder am Wasser. Die Kacheln des Wegnetzes (/wegnetz/<e>_<n>.json, gebaut von tools/wegnetz.py) lädt das Skript erst
-   nach dem Druck auf «Route planen». Start und Ziel bleiben im Browser. Das Skript kennt keine Sprache. */
+   nach dem Druck auf «Route planen». Start und Ziel bleiben im Browser. Das Skript kennt keine Sprache.
+   Startadresse (seit 18. Dezember 2026): Erst nach dem Druck auf «Suchen» geht der eingegebene Text an die Adresssuche
+   von geo.admin.ch (swisstopo). Gemerkte Startpunkte bleiben im Browser (localStorage, Schlüssel «gk-start»). */
 (function () {
   'use strict';
   var wurzel = document.querySelector('[data-gk]');
@@ -20,7 +22,16 @@
   var zielZeile = box.querySelector('[data-gp-ziel]');
   var distanz = box.querySelector('#gp-distanz');
   var distanzWert = box.querySelector('[data-gp-distanz-wert]');
+  var adrForm = box.querySelector('[data-gp-adresse-form]');
+  var adresse = box.querySelector('#gp-adresse');
+  var adrListe = box.querySelector('[data-gp-adressen]');
+  var merkKnopf = box.querySelector('[data-gp-merken]');
+  var favBox = box.querySelector('[data-gp-favoriten]');
+  var favListe = box.querySelector('[data-gp-fav-liste]');
+  var SUCHE = box.getAttribute('data-adresssuche');
+  var FAV = 'gk-start', FAV_MAX = 8;
   var index = null, kacheln = {}, linie = null, marken = [], ziel = null, start = null, setzMarken = {}, varianten = [], variante = 0;
+  var startName = '', startFest = false;
 
   function melde(t) { status.textContent = t; }
   function art() { return box.querySelector('[name="gp-art"]:checked').value; }
@@ -190,8 +201,9 @@
     if (linie) karte.removeLayer(linie);
     marken.forEach(function (m) { karte.removeLayer(m); }); marken = [];
     Object.keys(setzMarken).forEach(function (k) { karte.removeLayer(setzMarken[k]); }); setzMarken = {};
-    start = ziel = null;  // nach der Route beginnt die nächste wieder am Kreuz
-    [startKnopf, zielKnopf].forEach(function (k) { k.setAttribute('aria-pressed', 'false'); });
+    // Nach der Route beginnt die nächste wieder am Kreuz, ausser der Start kommt von einer Adresse oder ist gemerkt
+    ziel = null; zielKnopf.setAttribute('aria-pressed', 'false');
+    if (!startFest) { start = null; startKnopf.setAttribute('aria-pressed', 'false'); merkKnopf.hidden = true; }
     var ll = [];
     for (var i = 0; i < r.pkt.length; i += 2) ll.push(nachWGS(r.pkt[i], r.pkt[i + 1]));
     linie = L.polyline(ll, { color: getComputedStyle(document.documentElement).getPropertyValue('--k-ort').trim() || '#2D5476', weight: 5, opacity: 0.9 }).addTo(karte);
@@ -265,7 +277,9 @@
   function setze(welcher, knopf, farbe, text) {
     var karte = wurzel._karte, L = window.L, wo = karte.getCenter();
     if (setzMarken[welcher]) { karte.removeLayer(setzMarken[welcher]); delete setzMarken[welcher]; }
+    if (welcher === 'start') { startFest = false; startName = ''; merkKnopf.hidden = true; }
     if (knopf.getAttribute('aria-pressed') === 'true') { knopf.setAttribute('aria-pressed', 'false'); melde(''); return null; }
+    if (welcher === 'start') merkKnopf.hidden = false;
     setzMarken[welcher] = L.circleMarker(wo, { radius: 8, color: '#fff', weight: 2, fillColor: farbe, fillOpacity: 1, interactive: false }).addTo(karte);
     knopf.setAttribute('aria-pressed', 'true');
     melde(text);
@@ -274,6 +288,86 @@
   startKnopf.addEventListener('click', function () { start = setze('start', startKnopf, '#2B6537', T.start_ok); });
   zielKnopf.addEventListener('click', function () { ziel = setze('ziel', zielKnopf, '#A3381C', T.ziel_ok); });
   planKnopf.addEventListener('click', planen);
+
+  // Start an einer Adresse oder an einem gemerkten Punkt: bleibt gesetzt, bis «Start hier setzen» ihn aufhebt
+  function setzeStart(lat, lng, name) {
+    var karte = wurzel._karte, L = window.L, wo = L.latLng(lat, lng);
+    if (!karte) { melde(T.erst_karte); return; }
+    if (setzMarken.start) karte.removeLayer(setzMarken.start);
+    setzMarken.start = L.circleMarker(wo, { radius: 8, color: '#fff', weight: 2, fillColor: '#2B6537', fillOpacity: 1, interactive: false }).addTo(karte);
+    start = wo; startName = name; startFest = true;
+    startKnopf.setAttribute('aria-pressed', 'true');
+    merkKnopf.hidden = false;
+    karte.setView(wo, Math.max(karte.getZoom(), 16));
+    melde(T.start_von.replace('{name}', name));
+  }
+  function knopfZeile(text, aktion) {
+    var li = document.createElement('li'), k = document.createElement('button');
+    k.type = 'button'; k.className = 'dest'; k.textContent = text;
+    k.addEventListener('click', aktion);
+    li.appendChild(k);
+    return li;
+  }
+  adrForm.addEventListener('submit', function (ereignis) {
+    ereignis.preventDefault();
+    var text = adresse.value.trim();
+    adrListe.textContent = '';
+    if (text.length < 4) { melde(T.adresse_kurz); return; }
+    melde(T.adresse_sucht);
+    fetch(SUCHE + '?type=locations&origins=address&sr=4326&limit=5&searchText=' + encodeURIComponent(text))
+      .then(function (a) { if (!a.ok) throw new Error('suche'); return a.json(); })
+      .then(function (d) {
+        var treffer = (d.results || []).filter(function (r) { return r.attrs && isFinite(r.attrs.lat) && isFinite(r.attrs.lon) && r.attrs.label; });
+        if (!treffer.length) { melde(T.adresse_keine); return; }
+        treffer.forEach(function (r) {
+          var name = String(r.attrs.label)  // nur als Text, nie als HTML
+            .replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+          adrListe.appendChild(knopfZeile(name, function () { adrListe.textContent = ''; setzeStart(r.attrs.lat, r.attrs.lon, name); }));
+        });
+        melde(T.adresse_waehlen);
+      })
+      .catch(function () { melde(T.adresse_fehler); });
+  });
+
+  // Gemerkte Startpunkte: nur im Browser, je Eintrag Name, Breite und Länge
+  function favLesen() {
+    try {
+      var x = JSON.parse(window.localStorage.getItem(FAV) || '[]');
+      return Array.isArray(x) ? x.filter(function (f) { return f && typeof f.n === 'string' && isFinite(f.a) && isFinite(f.o); }) : [];
+    } catch (f) { return []; }
+  }
+  function favSchreiben(liste) {
+    try { window.localStorage.setItem(FAV, JSON.stringify(liste.slice(0, FAV_MAX))); return true; } catch (f) { return false; }
+  }
+  function favZeigen() {
+    var liste = favLesen();
+    favListe.textContent = '';
+    liste.forEach(function (f) {
+      var li = knopfZeile(f.n, function () { setzeStart(f.a, f.o, f.n); });
+      var weg = document.createElement('button');
+      weg.type = 'button'; weg.className = 'dest gp-weg'; weg.textContent = '×';
+      weg.setAttribute('aria-label', T.entfernen.replace('{name}', f.n));
+      weg.addEventListener('click', function () {
+        favSchreiben(favLesen().filter(function (x) { return !(x.a === f.a && x.o === f.o); }));
+        favZeigen();
+        melde(T.entfernt.replace('{name}', f.n));
+      });
+      li.appendChild(weg);
+      favListe.appendChild(li);
+    });
+    favBox.hidden = !liste.length;
+  }
+  merkKnopf.addEventListener('click', function () {
+    if (!start) return;
+    var a = Math.round(start.lat * 1e5) / 1e5, o = Math.round(start.lng * 1e5) / 1e5;
+    var name = startName || T.punkt.replace('{lat}', a.toFixed(4)).replace('{lng}', o.toFixed(4));
+    var liste = favLesen().filter(function (x) { return !(x.a === a && x.o === o); });
+    liste.unshift({ n: name, a: a, o: o });
+    if (!favSchreiben(liste)) { melde(T.nicht_gemerkt); return; }
+    favZeigen();
+    melde(T.gemerkt);
+  });
+  favZeigen();
   andereKnopf.addEventListener('click', function () { if (varianten.length) { variante = (variante + 1) % varianten.length; zeichne(varianten[variante]); } });
   // Erst mit geladener Karte: assets/gassikarte.js meldet «gk-bereit»
   document.addEventListener('gk-bereit', function () { box.hidden = false; zeigeArt(); });

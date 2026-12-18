@@ -3758,7 +3758,24 @@ TEXTE["de"]["gp"] = {
     "start_setzen": "Start hier setzen", "ziel_setzen": "Ziel hier setzen",
     "ziel_p": "Verschiebe die Karte zum Ziel und tippe auf «Ziel hier setzen».",
     "planen": "Route planen", "andere": "Andere Route",
+    "start_h": "Start an einer Adresse",
+    "platz": "Strasse Nummer, Ort",
+    "suchen": "Suchen",
+    "adresse_p": "Die Adresse geht erst nach «Suchen» an die Adresssuche von swisstopo (geo.admin.ch). Gemerkte Startpunkte bleiben in deinem Browser.",
+    "merken": "Start merken",
+    "favoriten": "Gemerkte Startpunkte",
     "js": {
+        "adresse_kurz": "Gib eine Adresse mit Strasse und Ort ein.",
+        "adresse_sucht": "Die Adresse wird gesucht.",
+        "adresse_keine": "Diese Adresse fand sich nicht. Prüfe Strasse, Nummer und Ort.",
+        "adresse_waehlen": "Wähle die passende Adresse.",
+        "adresse_fehler": "Die Adresssuche antwortet gerade nicht. Versuch es später noch einmal.",
+        "start_von": "Start: {name}.",
+        "punkt": "Punkt {lat}, {lng}",
+        "gemerkt": "Startpunkt gemerkt. Er bleibt in diesem Browser.",
+        "nicht_gemerkt": "Dein Browser erlaubt das Merken nicht.",
+        "entfernen": "{name} entfernen",
+        "entfernt": "{name} entfernt.",
         "komma": ",", "rechnet": "Die Route wird berechnet.", "fertig": "Route geplant.",
         "fehler": "Die Route liess sich nicht berechnen. Versuch es später noch einmal.",
         "kein_netz": "Hier gibt es keine Wege in der Nähe des Starts.",
@@ -3782,7 +3799,24 @@ TEXTE["fr"]["gp"] = {
     "start_setzen": "Départ ici", "ziel_setzen": "But ici",
     "ziel_p": "Déplace la carte jusqu'au but et touche « But ici ».",
     "planen": "Planifier l'itinéraire", "andere": "Autre itinéraire",
+    "start_h": "Départ à une adresse",
+    "platz": "Rue numéro, localité",
+    "suchen": "Chercher",
+    "adresse_p": "L'adresse n'est envoyée à la recherche d'adresses de swisstopo (geo.admin.ch) qu'après « Chercher ». Les points de départ enregistrés restent dans votre navigateur.",
+    "merken": "Enregistrer le départ",
+    "favoriten": "Points de départ enregistrés",
     "js": {
+        "adresse_kurz": "Saisissez une adresse avec la rue et la localité.",
+        "adresse_sucht": "Recherche de l'adresse en cours.",
+        "adresse_keine": "Cette adresse est introuvable. Vérifiez la rue, le numéro et la localité.",
+        "adresse_waehlen": "Choisissez la bonne adresse.",
+        "adresse_fehler": "La recherche d'adresses ne répond pas pour le moment. Réessayez plus tard.",
+        "start_von": "Départ : {name}.",
+        "punkt": "Point {lat}, {lng}",
+        "gemerkt": "Point de départ enregistré. Il reste dans ce navigateur.",
+        "nicht_gemerkt": "Votre navigateur ne permet pas l'enregistrement.",
+        "entfernen": "Supprimer {name}",
+        "entfernt": "{name} supprimé.",
         "komma": ",", "rechnet": "Calcul de l'itinéraire.", "fertig": "Itinéraire planifié.",
         "fehler": "L'itinéraire n'a pas pu être calculé. Réessaie plus tard.",
         "kein_netz": "Il n'y a pas de chemin près du départ.",
@@ -3806,7 +3840,24 @@ TEXTE["it"]["gp"] = {
     "start_setzen": "Partenza qui", "ziel_setzen": "Meta qui",
     "ziel_p": "Sposta la mappa fino alla meta e tocca «Meta qui».",
     "planen": "Pianifica il percorso", "andere": "Altro percorso",
+    "start_h": "Partenza da un indirizzo",
+    "platz": "Via numero, località",
+    "suchen": "Cerca",
+    "adresse_p": "L'indirizzo viene inviato alla ricerca di indirizzi di swisstopo (geo.admin.ch) solo dopo «Cerca». I punti di partenza salvati restano nel tuo browser.",
+    "merken": "Salva la partenza",
+    "favoriten": "Punti di partenza salvati",
     "js": {
+        "adresse_kurz": "Inserisci un indirizzo con via e località.",
+        "adresse_sucht": "Ricerca dell'indirizzo in corso.",
+        "adresse_keine": "Indirizzo non trovato. Controlla via, numero e località.",
+        "adresse_waehlen": "Scegli l'indirizzo giusto.",
+        "adresse_fehler": "La ricerca di indirizzi al momento non risponde. Riprova più tardi.",
+        "start_von": "Partenza: {name}.",
+        "punkt": "Punto {lat}, {lng}",
+        "gemerkt": "Punto di partenza salvato. Resta in questo browser.",
+        "nicht_gemerkt": "Il tuo browser non permette di salvare.",
+        "entfernen": "Rimuovi {name}",
+        "entfernt": "{name} rimosso.",
         "komma": ",", "rechnet": "Calcolo del percorso.", "fertig": "Percorso pianificato.",
         "fehler": "Non è stato possibile calcolare il percorso. Riprova più tardi.",
         "kein_netz": "Non ci sono sentieri vicino alla partenza.",
@@ -3830,7 +3881,24 @@ TEXTE["en"]["gp"] = {
     "start_setzen": "Set start here", "ziel_setzen": "Set destination here",
     "ziel_p": "Move the map to the destination and tap “Set destination here”.",
     "planen": "Plan route", "andere": "Another route",
+    "start_h": "Start at an address",
+    "platz": "Street number, town",
+    "suchen": "Search",
+    "adresse_p": "The address is sent to the swisstopo address search (geo.admin.ch) only after you press “Search”. Saved starting points stay in your browser.",
+    "merken": "Save start",
+    "favoriten": "Saved starting points",
     "js": {
+        "adresse_kurz": "Enter an address with street and town.",
+        "adresse_sucht": "Searching for the address.",
+        "adresse_keine": "This address was not found. Check the street, number and town.",
+        "adresse_waehlen": "Choose the right address.",
+        "adresse_fehler": "The address search is not responding right now. Please try again later.",
+        "start_von": "Start: {name}.",
+        "punkt": "Point {lat}, {lng}",
+        "gemerkt": "Starting point saved. It stays in this browser.",
+        "nicht_gemerkt": "Your browser does not allow saving.",
+        "entfernen": "Remove {name}",
+        "entfernt": "{name} removed.",
         "komma": ".", "rechnet": "Calculating the route.", "fertig": "Route planned.",
         "fehler": "The route could not be calculated. Please try again later.",
         "kein_netz": "There are no paths near the start.",
@@ -3846,6 +3914,10 @@ TEXTE["en"]["gp"] = {
 }
 
 
+# Adresssuche von geo.admin.ch (swisstopo, amtliches Gebäudeadressverzeichnis), erst nach dem Druck auf «Suchen»
+GP_ADRESSSUCHE = "https://api3.geo.admin.ch/rest/services/api/SearchServer"
+
+
 def gp_da():
     return (ROOT / "wegnetz" / "index.json").exists()
 
@@ -3857,7 +3929,7 @@ def gassiplan():
     P = S["gp"]
     wunsch = "".join(f'<label><input type="checkbox" data-gp-wunsch value="{w}">{e(t)}</label>'
                      for w, t in P["wuensche"].items())
-    return f"""<div class="gp" data-gp data-netz="{GP_NETZ}" data-texte="{e(json.dumps(P["js"], ensure_ascii=False))}" hidden>
+    return f"""<div class="gp" data-gp data-netz="{GP_NETZ}" data-adresssuche="{GP_ADRESSSUCHE}" data-texte="{e(json.dumps(P["js"], ensure_ascii=False))}" hidden>
 <h3>{e(P["h3"])}</h3>
 <p class="gp-p">{e(P["p"])}</p>
 <fieldset class="karte-wahl gk-ebenen"><legend class="gk-legende-t">{e(P["art"])}</legend>
@@ -3868,8 +3940,15 @@ def gassiplan():
 <input id="gp-distanz" type="range" min="1" max="15" step="0.5" value="4"></div>
 <fieldset class="karte-wahl gk-ebenen"><legend class="gk-legende-t">{e(P["wunsch"])}</legend>{wunsch}
 <label><input type="checkbox" id="gp-flach">{e(P["flach"])}</label></fieldset>
+<form class="gp-adresse" data-gp-adresse-form><label for="gp-adresse">{e(P["start_h"])}</label>
+<div class="gp-such"><input id="gp-adresse" type="text" autocomplete="street-address" spellcheck="false" maxlength="120" placeholder="{e(P["platz"])}">
+<button type="submit" class="dest">{e(P["suchen"])}</button></div>
+<p class="gp-klein">{e(P["adresse_p"])}</p>
+<ul class="gp-liste" data-gp-adressen></ul></form>
+<div class="gp-fav" data-gp-favoriten hidden><p class="gp-fav-t">{e(P["favoriten"])}</p><ul class="gp-liste" data-gp-fav-liste></ul></div>
 <div class="gp-knoepfe">
 <button type="button" class="dest" data-gp-start-setzen aria-pressed="false">{e(P["start_setzen"])}</button>
+<button type="button" class="dest" data-gp-merken hidden>{e(P["merken"])}</button>
 <div class="gp-ziel" data-gp-ziel hidden><button type="button" class="dest" data-gp-ziel-setzen aria-pressed="false">{e(P["ziel_setzen"])}</button><p>{e(P["ziel_p"])}</p></div>
 </div>
 <div class="gp-knoepfe">
