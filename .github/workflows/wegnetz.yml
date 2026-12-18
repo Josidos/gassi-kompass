@@ -35,12 +35,14 @@ jobs:
           unzip -q tlm.zip '*.gpkg'
           rm tlm.zip
           ls -la; find . -name '*.gpkg' -exec ls -la {} \;
-      - name: Schema ansehen
+      - name: Schema ansehen und Kacheln bauen (Protokoll kommt mit auf den Zweig)
         run: |
           pip install -q shapely
-          python3 tools/wegnetz.py --erkunden "$(find /tmp/tlm -name '*.gpkg' | head -1)"
-      - name: Kacheln bauen
-        run: python3 tools/wegnetz.py --bauen "$(find /tmp/tlm -name '*.gpkg' | head -1)" ausgabe/wegnetz --gebiet "$GEBIET"
+          mkdir -p ausgabe/wegnetz
+          GPKG="$(find /tmp/tlm -name '*.gpkg' | head -1)"
+          python3 tools/wegnetz.py --erkunden "$GPKG" > ausgabe/schema.txt 2>&1 || true
+          python3 tools/wegnetz.py --bauen "$GPKG" ausgabe/wegnetz --gebiet "$GEBIET" > ausgabe/bau.txt 2>&1 || echo "FEHLGESCHLAGEN" >> ausgabe/bau.txt
+          tail -40 ausgabe/bau.txt
       - name: Auf den Zweig wegnetz legen
         run: |
           du -sh ausgabe/wegnetz; ls ausgabe/wegnetz | wc -l
@@ -48,6 +50,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -q --orphan wegnetz-neu
           git rm -rqf --cached .
-          git add -f ausgabe/wegnetz
+          git add -f ausgabe/
           git commit -qm "Wegnetz aus swissTLM3D (Probe ${GEBIET}), gebaut am $(date -u +%F)"
           git push -f origin HEAD:wegnetz

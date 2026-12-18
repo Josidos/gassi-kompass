@@ -44,36 +44,40 @@
   function json(url) { return fetch(url).then(function (a) { if (!a.ok) throw new Error(url); return a.json(); }); }
 
   function ladeKacheln(e1, n1, e2, n2) {
-    var holen = [];
+    var holen = [], aktiv = [];
     return (index ? Promise.resolve(index) : json(QUELLE + 'index.json').then(function (x) { index = x; index.menge = {}; x.da.forEach(function (k) { index.menge[k] = 1; }); return x; }))
       .then(function () {
         for (var a = Math.floor(e1 / KACHEL); a <= Math.floor(e2 / KACHEL); a++) {
           for (var b = Math.floor(n1 / KACHEL); b <= Math.floor(n2 / KACHEL); b++) {
             var k = a + '_' + b;
-            if (index.menge[k] && !kacheln[k]) holen.push(k);
+            if (index.menge[k]) { aktiv.push(k); if (!kacheln[k]) holen.push(k); }
           }
         }
-        return Promise.all(holen.map(function (k) { return json(QUELLE + k + '.json').then(function (x) { kacheln[k] = x.k; }); }));
+        return Promise.all(holen.map(function (k) { return json(QUELLE + k + '.json').then(function (x) { kacheln[k] = x.k; }); }))
+          .then(function () { return aktiv; });
       });
   }
 
   // Netz aus den geladenen Kacheln: Knoten sind die Endpunkte, Schlüssel E*1e7+N
-  function netz() {
-    var knoten = new Map(), kanten = [];
+  // Nur die Kacheln dieser Planung; eine Kante steht in jeder Kachel, die sie berührt, und zählt einmal (id)
+  function netz(aktiv) {
+    var knoten = new Map(), kanten = [], gesehen = new Set();
     function id(e, n) {
       var s = e * 1e7 + n, i = knoten.get(s);
       if (i === undefined) { i = knoten.size; knoten.set(s, i); kn.push(e, n); nb.push([]); }
       return i;
     }
     var kn = [], nb = [];
-    Object.keys(kacheln).forEach(function (k) {
+    aktiv.forEach(function (k) {
       kacheln[k].forEach(function (z) {
-        var e = z[4], n = z[5], pkt = [e, n];
-        for (var i = 6; i < z.length; i += 2) { e += z[i]; n += z[i + 1]; pkt.push(e, n); }
+        if (gesehen.has(z[0])) return;
+        gesehen.add(z[0]);
+        var e = z[5], n = z[6], pkt = [e, n];
+        for (var i = 7; i < z.length; i += 2) { e += z[i]; n += z[i + 1]; pkt.push(e, n); }
         var a = id(pkt[0], pkt[1]), b = id(pkt[pkt.length - 2], pkt[pkt.length - 1]);
         if (a === b) return;
         var j = kanten.length;
-        kanten.push({ f: z[0], l: Math.max(1, z[1]), auf: z[2], ab: z[3], a: a, b: b, p: pkt });
+        kanten.push({ f: z[1], l: Math.max(1, z[2]), auf: z[3] / 10, ab: z[4] / 10, a: a, b: b, p: pkt });
         nb[a].push(j); nb[b].push(j);
       });
     });
@@ -202,15 +206,18 @@
     var n1 = Math.min(s[1], z ? z[1] : s[1]) - rand, n2 = Math.max(s[1], z ? z[1] : s[1]) + rand;
     if ((e2 - e1) * (n2 - n1) > 900e6) { melde(T.zu_weit); return; }
     melde(T.rechnet);
-    planKnopf.disabled = true;
-    ladeKacheln(e1, n1, e2, n2).then(function () {
-      var N = netz(), a = naechsterKnoten(N, s[0], s[1]);
+    // Während der Planung keine Eingaben: sonst passten Start, Ziel und Art nicht mehr zur Rechnung
+    var gesperrt = Array.prototype.filter.call(box.querySelectorAll('input, button'), function (x) { return !x.disabled; });
+    gesperrt.forEach(function (x) { x.disabled = true; });
+    ladeKacheln(e1, n1, e2, n2).then(function (aktiv) {
+      var N = netz(aktiv), a = naechsterKnoten(N, s[0], s[1]);
       if (a.i < 0 || a.m > 400) throw new Error('kein-netz');
       if (z) {
         var b = naechsterKnoten(N, z[0], z[1]);
         if (b.i < 0 || b.m > 400) throw new Error('kein-netz');
+        if (a.i === b.i) throw new Error('keine-route');
         var t = weg(N, a.i, b.i, W, platt, null);
-        if (!t) throw new Error('keine-route');
+        if (!t || !t.length) throw new Error('keine-route');
         varianten = [auswerten(N, a.i, t)];
       } else {
         varianten = rundgaenge(N, a.i, D, W, platt);
@@ -221,7 +228,7 @@
       melde(T.fertig);
     }).catch(function (f) {
       melde(f && f.message === 'kein-netz' ? T.kein_netz : f && f.message === 'keine-route' ? T.keine_route : T.fehler);
-    }).then(function () { planKnopf.disabled = false; });
+    }).then(function () { gesperrt.forEach(function (x) { x.disabled = false; }); });
   }
 
   function zeigeArt() {

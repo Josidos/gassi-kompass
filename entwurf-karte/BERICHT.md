@@ -50,3 +50,15 @@ Nicht verwendet: OpenStreetMap-Kacheln (Policy), Pro-Natura-Ebene auf geo.admin.
 ## Hinweis zur Arbeitsteilung
 
 Die Texte in Französisch, Italienisch und Englisch hat Claude selbst geschrieben. Die Anweisung, Textarbeit an OmniRoute zu geben, kam erst danach. Die Texte wurden darum nicht nochmals an OmniRoute gegeben.
+
+## Amtliche Hunde-Spazierwege (Suche vom 18. Dezember 2026, Unteragent, noch nicht selbst geprüft)
+
+Ergebnis: Grosse Städte veröffentlichen keine Hunderouten, nur Regeln und Freilaufzonen. Belegbare Treffer, vor dem Verlinken selbst abzurufen:
+
+1. Allschwil (BL): Seite «Hundespazierwege» mit Karte (PDF), Wege im Wald mit roten Ringen markiert. https://www.allschwil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=268
+2. Stadt Genf: Hundefreilauf entlang Arve und Rhône, sentier des Falaises (Seiten von 2022). https://www.geneve.ch/espace-liberte-chiens-sentier-falaises-non-cloture
+3. Onex (GE): «Promener son chien», Wald am Rhône ohne Leine ausser 1. April bis 15. Juli. https://www.onex.ch/mes-loisirs/nature/promenades-parcours-didactiques/promener-son-chien-646
+4. Arlesheim (BL): Hundekarte 2025 (PDF, Legende noch zu lesen).
+5. Binningen und Allschwil: Waldkarte mit Hundefreilaufwegen, Stand 2009 (zu alt ohne Nachprüfung).
+
+Gesucht und nichts gefunden: Zürich, Bern, Basel, Winterthur, St. Gallen, Luzern, Lausanne, Lugano und 20 weitere Städte.

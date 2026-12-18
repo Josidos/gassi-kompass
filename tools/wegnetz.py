@@ -11,7 +11,9 @@ holt die Datei, ruft dieses Skript auf und legt das Ergebnis auf den Zweig `wegn
       schreibt je Kachel von 5 km (LV95) eine Datei <ausgabe>/<e>_<n>.json und <ausgabe>/index.json
 
 Kachelformat (ganze Meter in LV95, Kachel = Lage des ersten Punkts einer Kante):
-  {"v": 1, "k": [[flags, laenge, auf, ab, E0, N0, dE1, dN1, dE2, dN2, ...], ...]}
+  {"v": 2, "k": [[id, flags, laenge, auf, ab, E0, N0, dE1, dN1, dE2, dN2, ...], ...]}
+  id: Nummer der Kante. Eine Kante steht in jeder Kachel, die sie berührt; der Planer nimmt sie nur einmal.
+  laenge: Länge der Linie vor dem Vereinfachen. auf/ab in Dezimetern.
   flags: 1 Wald, 2 am Wasser, 4 Park oder Grünanlage, 8 Wanderweg, 16 Naturbelag, 32 kleine Strasse, 64 grosse Strasse
   auf/ab: Höhenmeter bergauf und bergab in Richtung der Punkte, aus den Höhen von swissTLM3D.
 Die Knoten des Netzes sind die Endpunkte der Kanten, auf den Meter gerundet. So passen die Kacheln am Rand zusammen.
@@ -71,7 +73,8 @@ def lies(con, tabelle, wo="", gebiet=None, extra=()):
     bed = [wo] if wo else []
     if gebiet:
         rtree = f"rtree_{tabelle}_{g}"
-        sql += f' JOIN "{rtree}" AS r ON r.id = t.fid'
+        pk = next(r[1] for r in con.execute(f'PRAGMA table_info("{tabelle}")') if r[5] == 1)
+        sql += f' JOIN "{rtree}" AS r ON r.id = t."{pk}"'
         bed.append(f"r.maxx >= {gebiet[0]} AND r.minx <= {gebiet[2]} AND r.maxy >= {gebiet[1]} AND r.miny <= {gebiet[3]}")
     if bed:
         sql += " WHERE " + " AND ".join(bed)
@@ -92,7 +95,7 @@ def erkunden(pfad):
 
 
 def bauen(pfad, ziel, gebiet=None):
-    from shapely import STRtree, from_wkb, force_2d, line_interpolate_point, intersection
+    from shapely import STRtree, from_wkb, force_2d, intersection, union_all
     from shapely.geometry import LineString
 
     con = sqlite3.connect(f"file:{pfad}?mode=ro", uri=True)
@@ -113,14 +116,17 @@ def bauen(pfad, ziel, gebiet=None):
 
     wald = flaechen(t_bb, WALD)
     park = flaechen(t_fz, PARK)
-    wasser = [force_2d(from_wkb(b)).boundary for _, b in lies(con, t_see, gebiet=gebiet) if b]
+    # Wasser auch knapp ausserhalb des Gebiets, sonst fehlt «am Wasser» am Rand
+    wgebiet = None if gebiet is None else [gebiet[0] - WASSER_ABSTAND, gebiet[1] - WASSER_ABSTAND,
+                                           gebiet[2] + WASSER_ABSTAND, gebiet[3] + WASSER_ABSTAND]
+    wasser = [force_2d(from_wkb(b)).boundary for _, b in lies(con, t_see, gebiet=wgebiet) if b]
     t_fl = None
     try:
         t_fl = ebene(con, "fliessgewaesser")
     except SystemExit:
         pass
     if t_fl:
-        wasser += [force_2d(from_wkb(b)) for _, b in lies(con, t_fl, gebiet=gebiet) if b]
+        wasser += [force_2d(from_wkb(b)) for _, b in lies(con, t_fl, gebiet=wgebiet) if b]
     print(f"Wald {len(wald)}, Park {len(park)}, Wasser {len(wasser)} Objekte")
     baum = {k: (STRtree(v) if v else None, v) for k, v in (("wald", wald), ("park", park), ("wasser", wasser))}
 
@@ -131,13 +137,16 @@ def bauen(pfad, ziel, gebiet=None):
         laenge = linie.length or 1
         if k == "wasser":
             return 1 if len(tr.query(linie, predicate="dwithin", distance=WASSER_ABSTAND)) else 0
-        drin = 0.0
-        for i in tr.query(linie, predicate="intersects"):
-            drin += intersection(linie, liste[i]).length
-        return drin / laenge
+        ids = tr.query(linie, predicate="intersects")
+        if not len(ids):
+            return 0
+        # Vereinigung, damit überlappende Flächen nicht doppelt zählen
+        flaeche = liste[ids[0]] if len(ids) == 1 else union_all([liste[i] for i in ids])
+        return intersection(linie, flaeche).length / laenge
 
     kacheln = defaultdict(list)
     arten = Counter()
+    nummer = 0
     for werte, b in lies(con, t_str, gebiet=gebiet, extra=felder):
         if not b:
             continue
@@ -159,7 +168,8 @@ def bauen(pfad, ziel, gebiet=None):
                         auf += d
                     else:
                         ab -= d
-            flach = LineString([(p[0], p[1]) for p in pkt]).simplify(1.5)
+            original = LineString([(p[0], p[1]) for p in pkt])
+            flach = original.simplify(1.5)
             flags = 0
             if anteil(flach, "wald") > 0.5:
                 flags |= 1
@@ -167,30 +177,36 @@ def bauen(pfad, ziel, gebiet=None):
                 flags |= 2
             if anteil(flach, "park") > 0.5:
                 flags |= 4
-            if len(werte) > 1 and werte[1] and str(werte[1]).lower() not in ("keine", "k_w", "none", "0"):
+            daten = dict(zip((f.lower() for f in felder), werte))
+            ww, belag = daten.get("wanderwege"), daten.get("belagsart")
+            if ww and str(ww).lower() not in ("keine", "k_w", "none", "0"):
                 flags |= 8
-            if len(werte) > 2 and werte[2] and str(werte[2]).lower().startswith("natur"):
+            if belag and str(belag).lower().startswith("natur"):
                 flags |= 16
             if art in KLEIN:
                 flags |= 32
             if art in GROSS:
                 flags |= 64
             xy = [(round(x), round(y)) for x, y in flach.coords]
-            zeile = [flags, round(flach.length), round(auf), round(ab), xy[0][0], xy[0][1]]
+            nummer += 1
+            zeile = [nummer, flags, round(original.length), round(auf * 10), round(ab * 10), xy[0][0], xy[0][1]]
             for (x0, y0), (x1, y1) in zip(xy, xy[1:]):
                 zeile += [x1 - x0, y1 - y0]
-            kacheln[(xy[0][0] // KACHEL, xy[0][1] // KACHEL)].append(zeile)
+            e1, n1, e2, n2 = flach.bounds
+            for e in range(int(e1 // KACHEL), int(e2 // KACHEL) + 1):
+                for n in range(int(n1 // KACHEL), int(n2 // KACHEL) + 1):
+                    kacheln[(e, n)].append(zeile)
     ziel = Path(ziel)
     ziel.mkdir(parents=True, exist_ok=True)
     groesse = 0
     for (e, n), kanten in kacheln.items():
-        text = json.dumps({"v": 1, "k": kanten}, separators=(",", ":"))
+        text = json.dumps({"v": 2, "k": kanten}, separators=(",", ":"))
         (ziel / f"{e}_{n}.json").write_text(text, "utf-8")
         groesse += len(text)
-    (ziel / "index.json").write_text(json.dumps({"v": 1, "kachel": KACHEL, "da": sorted(f"{e}_{n}" for e, n in kacheln)},
+    (ziel / "index.json").write_text(json.dumps({"v": 2, "kachel": KACHEL, "da": sorted(f"{e}_{n}" for e, n in kacheln)},
                                                 separators=(",", ":")), "utf-8")
     print("Arten:", "; ".join(f"{a}={c}" for a, c in arten.most_common()))
-    print(f"{len(kacheln)} Kacheln, {sum(len(v) for v in kacheln.values())} Kanten, {groesse / 1e6:.1f} MB")
+    print(f"{len(kacheln)} Kacheln, {nummer} Kanten, {groesse / 1e6:.1f} MB")
 
 
 def main():

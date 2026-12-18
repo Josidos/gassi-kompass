@@ -44,8 +44,8 @@
     return new Promise(function (ok, nein) {
       var x = document.createElement(tag);
       Object.keys(attribute).forEach(function (k) { x.setAttribute(k, attribute[k]); });
-      x.onload = ok;
-      x.onerror = function () { nein(new Error(attribute.src || attribute.href)); };
+      x.onload = function () { x.onload = x.onerror = null; ok(); };
+      x.onerror = function () { x.onload = x.onerror = null; x.remove(); nein(new Error(attribute.src || attribute.href)); };
       document.head.appendChild(x);
     });
   }
@@ -105,7 +105,8 @@
     var mitte = karte.getCenter();
     var amOrt = ort && karte.distance(mitte, ort.ll) <= Math.max(60, Math.min(ort.genau, 400));
     var n = naechster(mitte.lat, mitte.lng);
-    var schluessel = n.i + '|' + amOrt;
+    // Neu zeichnen, wenn Ort, Standort, Entfernung oder Tag wechseln
+    var schluessel = n.i + '|' + amOrt + '|' + (n.km > 15 ? 'weit' : km(n.km)) + '|' + new Date().toDateString();
     if (schluessel === letzter) return;
     letzter = schluessel;
     panel.textContent = '';
@@ -220,7 +221,7 @@
       json('/assets/orte.json'), json('/assets/orte-koord.json'), json(wurzel.getAttribute('data-daten'))
     ]).then(function (teile) {
       O = teile[2]; C = teile[3]; D = teile[4];
-      if (O.v !== C.v) throw new Error('stand');
+      if (O.v !== C.v || !C.c || C.c.length !== O.o.length * 2) throw new Error('stand');
       baue();
     }).catch(function () {
       ladung = null;
@@ -258,6 +259,7 @@
         if (L.latLngBounds(SCHWEIZ).contains(wo)) { letzter = ''; karte.setView(wo, Math.max(karte.getZoom(), 15), { animate: !ruhig }); melde(T.standort_da); }
         else melde(T.standort_aussen);
       }
+      zeige();  // auch ohne Bewegung der Karte: «An deinem Standort» oder nicht
     }, function () { ortAus(); melde(T.standort_fehlt); }, { enableHighAccuracy: true, maximumAge: 10000, timeout: 20000 });
   }
 
@@ -282,6 +284,8 @@
       b.addEventListener('click', function () {
         trefferListe.textContent = '';
         eingabe.value = ortName(i);
+        eingabe.focus({ preventScroll: true });
+        if (wache !== null && !ortGezeigt) { ortGezeigt = true; melde(T.bereit); }  // die Wahl geht dem Standort vor
         karte.setView([C.c[2 * i] / 1e4, C.c[2 * i + 1] / 1e4], 14, { animate: !ruhig });
         feld.scrollIntoView({ block: 'nearest', behavior: ruhig ? 'auto' : 'smooth' });
       });
