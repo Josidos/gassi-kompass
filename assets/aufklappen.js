@@ -1,4 +1,4 @@
-// Steht in der Adresse die id eines details (Zeile einer Themenseite wie #kt-ag, Quellenliste im Fuss #quellen), wird es aufgeklappt, beim Laden und bei
+// Steht in der Adresse die id eines details (Zeile einer Themenseite wie #kt-ag, Pflicht oder lokale Regel wie #haftpflicht, Quellenliste im Fuss #quellen), wird es aufgeklappt, beim Laden und bei
 // jedem Wechsel des Ankers. Ohne Skript bleiben die Zeilen zu und lassen sich von Hand öffnen. Kennt keine Sprache.
 (function () {
   function auf() {
@@ -6,9 +6,13 @@
     if (!id) return;
     try { id = decodeURIComponent(id); } catch (x) { return; }
     var d = document.getElementById(id);
-    if (!d || d.tagName !== 'DETAILS') return;
-    d.open = true;
-    d.scrollIntoView();
+    if (!d) return;
+    // Das Ziel selbst (Zeile einer Kantons- oder Gemeindeseite wie #haftpflicht, #lokal-1) und alle details darum aufklappen.
+    var geoeffnet = false;
+    for (var n = d; n; n = n.parentElement) {
+      if (n.tagName === 'DETAILS' && !n.open) { n.open = true; geoeffnet = true; }
+    }
+    if (d.tagName === 'DETAILS' || geoeffnet) d.scrollIntoView();
   }
   // Lange Quellenliste im Fuss: am Telefon zu, am breiten Bildschirm von Anfang an offen.
   if (window.matchMedia && window.matchMedia('(min-width: 860px)').matches) {

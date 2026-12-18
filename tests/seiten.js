@@ -14,7 +14,7 @@
 // schweiz.json sie hat. Ein Thema nur des Bundes zeigt so viele Karten wie sein Block, jede mit Quelle, und /schweiz/ verlinkt es.
 // Jede Kantonsseite hat genau einen Abschnitt #neuer-hund mit sechs Schritten, deren Links auf eine id derselben
 // Seite führen, die es genau einmal gibt. Keine id kommt auf einer Seite doppelt vor. Jede Seite beginnt mit dem
-// Sprunglink «Zum Inhalt», und sein Ziel gibt es. Jede Gemeindeseite hat «Auf einen Blick» mit einer Zeile je lokaler
+// Sprunglink «Zum Inhalt», und sein Ziel gibt es. Jede Gemeindeseite hat die lokalen Regeln als Zeilen zum Aufklappen (zu beim Laden), eine Zeile je lokaler
 // Karte (plus Freilaufzonen), die sechs Karten des Kantons in einem details und sechs Kurzzeilen auf Anker der Kantonsseite.
 // Kantonsseiten und Seiten des Bundes haben genau eine Sprungleiste (nav.sprung) mit mindestens drei Links auf Ziele,
 // die es genau einmal gibt, und eine Übersicht vor den Karten. Jede Karte hat ein h3.
@@ -253,9 +253,14 @@ function datei(url) {
           for (const feld of FELDER) {
             const soll = lies(...dir, 'kantone', kt[2] + '.json')[feld] ? 1 : 0;
             const ist = await page.evaluate(f => document.querySelectorAll(`[data-${f}]`).length, feld);
-            const abschnitt = await page.evaluate(f => !!document.querySelector(`section#${f}`), feld);
-            const sprung = await page.evaluate(f => !!document.querySelector(`nav.sprung a[href="#${f}"]`), feld);
-            if (ist !== soll || abschnitt !== !!soll || sprung !== !!soll) fehler.push(`${wo}: ${ist} Abschnitte «${feld}» (Sprungleiste: ${sprung}), die Datei verlangt ${soll}`);
+            // Nebenthema: eine Zeile zum Aufklappen (details#<feld>) im Abschnitt #mehr, zu beim Laden
+            const abschnitt = await page.evaluate(f => { const d = document.querySelectorAll(`section#mehr details.fold#${f}`); return d.length === 1 && !d[0].open && !!d[0].querySelector('summary .fold-k') && !!d[0].querySelector('.src a'); }, feld);
+            if (ist !== soll || abschnitt !== !!soll) fehler.push(`${wo}: ${ist} Abschnitte «${feld}» (als Zeile in #mehr: ${abschnitt}), die Datei verlangt ${soll}`);
+          }
+          {
+            const hatFeld = FELDER.some(f => lies(...dir, 'kantone', kt[2] + '.json')[f]);
+            const m = await page.evaluate(() => ({ abschnitt: document.querySelectorAll('section#mehr').length, sprung: !!document.querySelector('nav.sprung a[href="#mehr"]') }));
+            if (m.abschnitt !== (hatFeld ? 1 : 0) || m.sprung !== hatFeld) fehler.push(`${wo}: Abschnitt #mehr (${m.abschnitt}) oder sein Eintrag in der Sprungleiste (${m.sprung}) stimmt nicht, Felder: ${hatFeld}`);
           }
           // Zwei Kantone vergleichen: genau ein Link auf /vergleich/#<kt> in derselben Sprache, wenn es die Seite gibt
           const vgSoll = seiten.includes(`${kt[1] || ''}/vergleich/`) ? 1 : 0;
@@ -286,22 +291,85 @@ function datei(url) {
         const sec = document.getElementById('pflichten');
         const blick = sec ? sec.querySelector(':scope > [data-blick]') : null;
         const karten = sec ? sec.querySelector(':scope > .cards') : null;
+        const folds = sec ? sec.querySelector(':scope > [data-folds]') : null;
         return { navs: n.length, links: links.length,
                  ohneZiel: links.filter(h => !h.startsWith('#') || document.querySelectorAll('[id="' + h.slice(1) + '"]').length !== 1),
                  zeilen: blick ? blick.querySelectorAll('li').length : 0,
-                 zuerst: !!(blick && karten && (blick.compareDocumentPosition(karten) & Node.DOCUMENT_POSITION_FOLLOWING)),
+                 karten: !!karten, zuerst: !!(blick && karten && (blick.compareDocumentPosition(karten) & Node.DOCUMENT_POSITION_FOLLOWING)),
                  kartenZahl: karten ? karten.querySelectorAll('.card').length : 0,
-                 zeilenOhneZiel: blick ? [...blick.querySelectorAll('a')].map(x => x.getAttribute('href')).filter(h => document.querySelectorAll('[id="' + h.slice(1) + '"]').length !== 1) : [] };
+                 zeilenOhneZiel: blick ? [...blick.querySelectorAll('a')].map(x => x.getAttribute('href')).filter(h => document.querySelectorAll('[id="' + h.slice(1) + '"]').length !== 1) : [],
+                 pflichten: folds ? [...folds.querySelectorAll(':scope > details.fold:not(.fold-umzug)')].map(d => ({ id: d.id, offen: d.open, kurz: !!d.querySelector(':scope > summary .fold-t'), quelle: !!d.querySelector('.src a') })) : [],
+                 sticky: (() => { const n = document.querySelector('nav.sprung'); return n ? { fest: n.classList.contains('sprung-fest'), pos: getComputedStyle(n).position } : null; })() };
       });
       if (istKt || istBund) {
         if (sp.navs !== 1 || sp.links < 3) fehler.push(`${wo}: Sprungleiste ${sp.navs}-mal mit ${sp.links} Links (soll: 1, mindestens 3)`);
         for (const h of sp.ohneZiel) fehler.push(`${wo}: Die Sprungleiste verlinkt ${h}, das es nicht genau einmal gibt`);
-        const sollZ = istKt ? 6 : sp.kartenZahl;
-        if (!sp.zuerst || sp.zeilen !== sollZ || !sollZ) fehler.push(`${wo}: Übersicht vor den Karten mit ${sp.zeilen} Zeilen (soll: ${sollZ}, vor den Karten)`);
-        for (const h of sp.zeilenOhneZiel) fehler.push(`${wo}: Die Übersicht verlinkt ${h}, das es nicht genau einmal gibt`);
+        if (istBund) {
+          const sollZ = sp.kartenZahl;
+          if (!sp.zuerst || sp.zeilen !== sollZ || !sollZ) fehler.push(`${wo}: Übersicht vor den Karten mit ${sp.zeilen} Zeilen (soll: ${sollZ}, vor den Karten)`);
+          for (const h of sp.zeilenOhneZiel) fehler.push(`${wo}: Die Übersicht verlinkt ${h}, das es nicht genau einmal gibt`);
+        } else {
+          // Kantonsseite: die sechs Pflichten sind Zeilen zum Aufklappen (zu beim Laden) mit Anker der Karte, Kurztext und Quelle;
+          // die Sprungleiste ist fest (sticky), die ausführliche Kartenliste gibt es nicht mehr
+          const soll6 = ['haftpflicht', 'kurs', 'anmeldung', 'hundesteuer', 'rassen', 'unterwegs'];
+          if (sp.pflichten.map(x => x.id).join() !== soll6.join()) fehler.push(`${wo}: Pflichten als Zeilen: ${sp.pflichten.map(x => x.id).join()} statt ${soll6.join()}`);
+          if (sp.pflichten.some(x => x.offen || !x.kurz || !x.quelle)) fehler.push(`${wo}: Eine Pflicht ist beim Laden offen, ohne Kurztext oder ohne Quelle`);
+          if (sp.karten || sp.kartenZahl) fehler.push(`${wo}: Die ausführliche Kartenliste unter den Pflichten gibt es noch (${sp.kartenZahl} Karten)`);
+          if (!sp.sticky || !sp.sticky.fest || sp.sticky.pos !== 'sticky') fehler.push(`${wo}: Die Sprungleiste der Kantonsseite ist nicht fest (position: ${sp.sticky && sp.sticky.pos})`);
+        }
       } else if (sp.navs) fehler.push(`${wo}: Sprungleiste auf einer Seite, die keine haben soll`);
       const ohneH3 = await page.evaluate(() => [...document.querySelectorAll('.card')].filter(c => !c.querySelector(':scope > .card-top > h3.card-k')).length);
       if (ohneH3) fehler.push(`${wo}: ${ohneH3} Karten ohne Überschrift h3`);
+      // Kantonsseite, nur schmal: Anker öffnen die Pflicht, alle Gemeindelinks stehen im HTML, ab 13 Gemeinden zeigt die Seite
+      // zwölf und den Rest hinter «Alle N anzeigen», das Filterfeld erscheint mit Skript und blendet Tafeln aus, ohne Links zu entfernen.
+      if (istKt && breite === 390) {
+        const dirK = SPRACHEN.find(x => x[1] === (kt[1] || ''))[2];
+        const bfsAlle = new Set();
+        for (const [, , d2] of SPRACHEN) for (const f of ordner(...d2, 'gemeinden', kt[2])) if (f.endsWith('.json')) bfsAlle.add(lies(...d2, 'gemeinden', kt[2], f).bfs);
+        const gm = await page.evaluate(() => {
+          const sec = document.getElementById('gemeinden'), box = sec && sec.querySelector('[data-filter]');
+          const gruppen = sec ? [...sec.querySelectorAll('[data-filter-gruppe]')] : [];
+          const nach = document.getElementById('leine') && sec ? !!(document.getElementById('leine').compareDocumentPosition(sec) & Node.DOCUMENT_POSITION_FOLLOWING) : false;
+          const vorPflichten = sec && document.getElementById('pflichten') ? !!(sec.compareDocumentPosition(document.getElementById('pflichten')) & Node.DOCUMENT_POSITION_FOLLOWING) : false;
+          return { links: sec ? sec.querySelectorAll('a.dest').length : 0, filter: !!box, erste: gruppen.length ? gruppen[0].querySelectorAll('a.dest').length : 0,
+                   rest: !!(box && box.querySelector('details[data-filter-rest]')), restOffen: !!(box && box.querySelector('details[data-filter-rest]').open),
+                   feld: !!(box && box.querySelector('input[data-filter-feld]') && !box.querySelector('[data-filter-kopf]').hidden), nach, vorPflichten };
+        });
+        if (gm.links !== bfsAlle.size) fehler.push(`${wo}: ${gm.links} Gemeindelinks im HTML, die Daten haben ${bfsAlle.size} Gemeinden`);
+        if (!gm.nach || !gm.vorPflichten) fehler.push(`${wo}: «Gemeinden im Kanton» steht nicht zwischen Leine und Pflichten`);
+        if (bfsAlle.size > 12) {
+          if (!gm.filter || gm.erste !== 12 || !gm.rest || gm.restOffen || !gm.feld) fehler.push(`${wo}: Gemeindeliste mit Filter: Filter ${gm.filter}, erste Gruppe ${gm.erste} (soll 12), Rest ${gm.rest}, Rest offen ${gm.restOffen}, Feld sichtbar ${gm.feld}`);
+          else {
+            const name = await page.evaluate(() => document.querySelector('#gemeinden [data-filter-rest] a.dest .dest-name').textContent);
+            await page.fill('#gemeinden input[data-filter-feld]', name);
+            const f1 = await page.evaluate(() => ({ sichtbar: [...document.querySelectorAll('#gemeinden a.dest')].filter(a => !a.hidden).length, offen: document.querySelector('#gemeinden [data-filter-rest]').open, alle: document.querySelectorAll('#gemeinden a.dest').length }));
+            if (f1.sichtbar < 1 || f1.sichtbar >= f1.alle || !f1.offen || f1.alle !== gm.links) fehler.push(`${wo}: Filter «${name}»: ${f1.sichtbar} von ${f1.alle} sichtbar, Rest offen ${f1.offen}`);
+            await page.fill('#gemeinden input[data-filter-feld]', 'qqqqzzzz');
+            const f2 = await page.evaluate(() => ({ n: [...document.querySelectorAll('#gemeinden a.dest')].filter(a => !a.hidden).length, leer: document.querySelector('#gemeinden [data-filter-leer]').textContent.length > 0 }));
+            if (f2.n !== 0 || !f2.leer) fehler.push(`${wo}: Filter ohne Treffer zeigt ${f2.n} Tafeln und ${f2.leer ? 'eine' : 'keine'} Meldung`);
+            await page.fill('#gemeinden input[data-filter-feld]', '');
+            const f3 = await page.evaluate(() => ({ n: [...document.querySelectorAll('#gemeinden a.dest')].filter(a => !a.hidden).length, offen: document.querySelector('#gemeinden [data-filter-rest]').open }));
+            if (f3.n !== gm.links || f3.offen) fehler.push(`${wo}: Filter geleert: ${f3.n} von ${gm.links} sichtbar, Rest offen ${f3.offen} (soll zu)`);
+          }
+        }
+        for (const id of ['haftpflicht', 'hundesteuer', 'unterwegs']) {
+          await page.evaluate(i => { location.hash = '#' + i; }, id);
+          await page.waitForTimeout(30);
+          const o = await page.evaluate(i => { const d = document.getElementById(i); return !!d && d.tagName === 'DETAILS' && d.open; }, id);
+          if (!o) fehler.push(`${wo}: Der Anker #${id} öffnet die Pflicht nicht`);
+        }
+      }
+      // Gemeindeseite, nur schmal: der Anker #lokal-1 öffnet die Zeile, «Weitere Orte» sind zu und führen alle Links
+      if (/^(\/fr-ch|\/it-ch|\/en)?\/[a-z]{2}\/[a-z0-9-]+\/$/.test(s) && breite === 390 && !istKt) {
+        const o = await page.evaluate(() => { const d = document.getElementById('lokal-1'); if (!d) return null; return d.open; });
+        if (o === false) {
+          await page.evaluate(() => { location.hash = '#lokal-1'; });
+          await page.waitForTimeout(30);
+          if (!await page.evaluate(() => document.getElementById('lokal-1').open)) fehler.push(`${wo}: Der Anker #lokal-1 öffnet die lokale Regel nicht`);
+        } else if (o === true) fehler.push(`${wo}: #lokal-1 ist beim Laden offen`);
+        const w = await page.evaluate(() => { const d = document.querySelector('details[data-filter-rest]'); return d ? { offen: d.open, links: d.querySelectorAll('a.dest').length } : null; });
+        if (w && (w.offen || !w.links)) fehler.push(`${wo}: «Weitere Orte» offen beim Laden (${w.offen}) oder ohne Links (${w.links})`);
+      }
       // Gemeindeseite: «Auf einen Blick» mit einer Zeile je lokaler Karte (plus Freilaufzonen), jedes Ziel genau einmal.
       // Die sechs Karten des Kantons stehen in einem details, die sechs Kurzzeilen führen auf Anker der Kantonsseite.
       const gm = s.match(/^(\/fr-ch|\/it-ch|\/en)?\/([a-z]{2})\/([a-z0-9-]+)\/$/);
@@ -312,16 +380,22 @@ function datei(url) {
           const g = lies(...dir, 'gemeinden', gm[2], gm[3] + '.json');
           const soll = g.karten.length + (g.freilaufzonen && g.freilaufzonen.length ? 1 : 0);
           const b = await page.evaluate(() => {
-            const l = document.querySelectorAll('.hero [data-blick]');
-            const links = l.length ? [...l[0].querySelectorAll('li a')].map(x => x.getAttribute('href')) : [];
+            // Lokale Regeln: Zeilen zum Aufklappen (zu beim Laden), die Anker #lokal-N und #freilauf gibt es genau einmal und tragen die Zeile
+            const l = document.querySelectorAll('[data-lokal] [data-folds]');
+            const z = l.length ? [...l[0].querySelectorAll(':scope > details.fold')] : [];
             const kk = document.querySelectorAll('details[data-kanton-karten]');
             const kurz = kk.length ? [...kk[0].closest('section').querySelectorAll('[data-blick] li a')].map(x => x.getAttribute('href')) : [];
-            return { listen: l.length, zeilen: l.length ? l[0].querySelectorAll('li').length : 0,
-                     ohneZiel: links.filter(h => !h.startsWith('#') || document.querySelectorAll('[id="' + h.slice(1) + '"]').length !== 1),
+            return { listen: l.length, zeilen: z.length, offen: z.filter(d => d.open).length,
+                     ohneZiel: z.map(d => d.id).filter(i => !i || document.querySelectorAll('[id="' + i + '"]').length !== 1),
+                     ohneQuelle: z.filter(d => !d.querySelector('.src a')).length,
+                     alteListe: document.querySelectorAll('.hero [data-blick]').length,
                      kk: kk.length, karten: kk.length ? kk[0].querySelectorAll('.card').length : 0, kurz };
           });
-          if (b.listen !== 1 || b.zeilen !== soll) fehler.push(`${wo}: «Auf einen Blick» mit ${b.listen} Listen und ${b.zeilen} Zeilen (soll: 1, ${soll})`);
-          for (const h of b.ohneZiel) fehler.push(`${wo}: «Auf einen Blick» verlinkt ${h}, das es auf der Seite nicht genau einmal gibt`);
+          if (b.listen !== 1 || b.zeilen !== soll) fehler.push(`${wo}: Lokale Regeln mit ${b.listen} Listen und ${b.zeilen} Zeilen (soll: 1, ${soll})`);
+          if (b.offen) fehler.push(`${wo}: ${b.offen} lokale Regeln sind beim Laden offen`);
+          if (b.alteListe) fehler.push(`${wo}: Die Kopfliste «Auf einen Blick» gibt es noch, sie ist mit den lokalen Regeln verschmolzen`);
+          if (b.ohneQuelle) fehler.push(`${wo}: ${b.ohneQuelle} lokale Regeln ohne Quelle`);
+          for (const h of b.ohneZiel) fehler.push(`${wo}: Lokale Regel ohne Anker oder Anker ${h} nicht genau einmal`);
           if (b.kk !== 1 || b.karten !== 6) fehler.push(`${wo}: Karten des Kantons: ${b.kk} details mit ${b.karten} Karten (soll: 1, 6)`);
           if (b.kurz.length !== 6) fehler.push(`${wo}: ${b.kurz.length} Kurzzeilen zum Kanton statt 6`);
           for (const h of b.kurz) {

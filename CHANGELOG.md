@@ -2,6 +2,14 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-19: Kantons- und Gemeindeseiten kürzer (Branch ux-kanton-gemeinde)
+
+- Kantonsseite (alle Sprachen): feste, waagrecht wischbare Sprungleiste unter dem Titel (Leine, Gemeinden, Pflichten, Neu einen Hund, Mehr). Die sechs Pflichten sind Zeilen zum Aufklappen mit dem bisherigen ausführlichen Text und den Quellen; die zweite, ausführliche Kartenliste entfällt. «Neu einen Hund» ist eine Checkliste mit Link auf die Pflicht (der Anker öffnet sie, `assets/aufklappen.js`). Vermisst, Beruf, Wild und Weide, Besondere Aufgabe stehen zugeklappt unter «Weiteres» mit Titel und erstem Satz, der Umzugshinweis als Zeile bei den Pflichten, die Themenliste zugeklappt. Leine und Verbot zeigen zwei Punkte, der Rest steht hinter «Weitere N Punkte anzeigen».
+- «Gemeinden im Kanton» steht nach der Leine, mit Filterfeld (`assets/filter.js`); ab 13 Gemeinden zwölf sichtbar, der Rest hinter «Alle N anzeigen». Alle Links stehen im HTML.
+- Gemeindeseite: Die lokalen Regeln sind Zeilen zum Aufklappen direkt unter dem Titel (die Kopfliste «Auf einen Blick» ist damit verschmolzen, die Anker `#lokal-N` und `#freilauf` öffnen die Zeile). «Leine und Zutritt im Kanton» kurz, «Kein Zutritt» zugeklappt. «Weitere Orte im Kanton» zugeklappt mit Filterfeld.
+- Höhe auf dem Telefon (375 px): /vd/ 14'953 auf rund 5'050 Pixel, /zh/ 11'134 auf 4'520, Corbières 7'274 auf 3'390, Meilen 5'809 auf 3'270.
+- Neue Beschriftungen (`ux3`, `sprung.mehr`) in vier Sprachen, keine Übersetzungsdatei geändert. Tests angepasst (`tests/seiten.js`: Pflichten als Zeilen, Sprungleiste fest, Gemeindelinks und Filter, Anker öffnen Zeilen, lokale Regeln).
+
 ## 2026-12-18 (nachts, 2): Grundsatz Inkrafttreten
 
 - 6 weitere Gemeinden, jetzt 607: Cudrefin, Ferreyres, Rances, Grandfontaine, Les Bois, Montfaucon.

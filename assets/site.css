@@ -243,6 +243,80 @@ h2{margin:0;font-size:clamp(1.5rem,1.2rem + 1.1vw,1.9rem);line-height:1.1;font-w
   .blick-z{grid-template-columns:minmax(0,1fr) auto;column-gap:14px}
   .blick-t{grid-column:1/-1}
 }
+/* Kantons- und Gemeindeseite kürzer (19.12.2026): Zeilen zum Aufklappen (Pflichten, Nebenthemen, lokale Regeln), feste Sprungleiste,
+   kurze Checkliste, Gemeindeliste mit Filter. Wie die Zeilen der Themenseiten: Titel, Marke, Kurztext, Zeichen für auf und zu. */
+.folds{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);font-size:.95rem}
+.fold{border-bottom:1px solid var(--rule-soft)}
+.fold:last-child{border-bottom:0}
+.fold>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,22%) 10rem minmax(0,1fr) 1rem;column-gap:14px;align-items:baseline;padding:11px 0;min-height:44px}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary::after{content:"";grid-column:4;justify-self:end;align-self:center;width:7px;height:7px;border-right:2px solid var(--ink-2);border-bottom:2px solid var(--ink-2);transform:translateY(-2px) rotate(45deg)}
+.fold[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.fold>summary:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:2px}
+@media (hover:hover) and (pointer:fine){.fold>summary:hover{background:color-mix(in srgb,var(--sunk) 60%,transparent)}.fold>summary:hover .fold-k{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}}
+.fold-k{font-family:var(--sans);font-weight:700;font-stretch:90%;font-size:1rem;color:var(--ink)}
+.fold-m{justify-self:start}
+.fold-t{color:var(--ink-2);min-width:0}
+.fold-body{display:grid;gap:8px;padding:2px 0 18px;max-width:70ch}
+.fold-body p{margin:0}
+.fold-body .card-v{font-size:1.3rem;line-height:1.15;font-weight:780;font-stretch:82%}
+.fold-body>ul,.fold-body .list-card>ul{margin:0}
+.fold-body .list-card{display:grid;gap:8px}
+.fold-body .list-card p{margin:0}
+.fold-body .zones{margin-block:2px}
+.folds.ohne-marke>.fold>summary{grid-template-columns:minmax(0,34%) minmax(0,1fr) 1rem}
+.folds.ohne-marke .fold-m{display:none}
+.folds.ohne-marke>.fold>summary::after{grid-column:3}
+@media (max-width:640px){
+  .fold>summary{grid-template-columns:minmax(0,1fr) auto 1rem;row-gap:4px}
+  .fold-t{grid-column:1/-1;grid-row:2}
+  .fold>summary::after{grid-column:3;grid-row:1}
+  .folds.ohne-marke>.fold>summary{grid-template-columns:minmax(0,1fr) 1rem}
+  .folds.ohne-marke>.fold>summary::after{grid-column:2}
+}
+/* Geschlossen zeigt die Kurzzeile höchstens zwei Zeilen, offen ganz. */
+.fold:not([open])>summary .fold-t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+/* Ziele im Abschnitt unter der festen Sprungleiste stehen nicht darunter */
+.sprung-fest~*[id],.sprung-fest~* [id]{scroll-margin-top:48px!important}
+/* Sprungleiste «Auf dieser Seite» auf der Kantonsseite: eine Zeile zum Wischen, bleibt unter der Kopfzeile stehen */
+.sprung-fest{position:sticky;top:calc(var(--kopf-h) + env(safe-area-inset-top,0px));z-index:20;isolation:isolate;flex-wrap:nowrap;align-items:center;gap:0 4px;margin-top:-14px;padding:0;border:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.sprung-fest::-webkit-scrollbar{display:none}
+.sprung-fest::before{content:"";position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.sprung-fest>*{flex:none}
+.sprung-fest .sprung-k{padding-right:12px}
+.sprung-fest a{display:inline-flex;align-items:center;min-height:48px;padding:0 12px;text-decoration:none}
+.sprung-fest a:first-of-type{margin-left:-12px}
+.sprung-fest .sprung-k+a{margin-left:0}
+@media (hover:hover) and (pointer:fine){.sprung-fest a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}}
+.sprung-fest a:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+@media (max-width:640px){.sprung-fest .sprung-k{display:none}.sprung-fest a:first-of-type{margin-left:-12px}}
+/* Neu einen Hund: nur noch Schritt, Link und Marke, der Kurztext steht bei der Pflicht */
+.schritte.kurz{grid-template-columns:1.6rem minmax(0,1fr) auto;max-width:36rem}
+.schritte.kurz .schritt{grid-template-columns:subgrid;align-items:center;min-height:44px;padding:6px 0}
+@media (max-width:640px){.schritte.kurz{display:grid}}
+/* Gemeindeseite: «Kein Zutritt» zugeklappt hinter seiner Überschrift */
+.verbot-zu>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:44px;font-family:var(--sans);font-weight:700;font-stretch:90%;font-size:1.05rem}
+.verbot-zu>summary::-webkit-details-marker{display:none}
+.verbot-k{display:inline-flex;align-items:center;gap:10px}
+.verbot-zu>summary::after{content:"";margin-left:auto;width:7px;height:7px;border-right:2px solid var(--ink-2);border-bottom:2px solid var(--ink-2);transform:translateY(-2px) rotate(45deg)}
+.verbot-zu[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.verbot-zu>summary:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:2px}
+.verbot-body{border-top:0;padding-top:6px}
+.verbot-zu{border-top:3px solid var(--ink);padding-top:2px;min-width:0}
+/* Weitere Punkte hinter einer summary, Gemeindeliste mit Filterfeld */
+.more.rest{margin-top:6px}
+.more.rest ul{columns:auto;padding-left:0;margin:4px 0 0;font-size:inherit;list-style:none}
+.lf{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.filter-kopf{display:grid;gap:6px;max-width:30rem}
+.filter-feld{font:inherit;font-family:var(--sans);font-size:1rem;min-height:44px;padding:8px 12px;border-radius:var(--r);border:2px solid var(--ink);background:var(--sheet);color:var(--ink);width:100%}
+.filter-feld:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.lf [hidden]{display:none!important}
+.filter-rest,.themen-zu{margin-top:2px}
+.filter-rest>summary,.themen-zu>summary{display:flex;align-items:center;min-height:44px;font-size:.95rem}
+.lf.aktiv .filter-rest>summary{display:none}
+.filter-leer{margin:0;color:var(--ink-2);font-size:.95rem;min-height:0}
+.filter-leer:empty{display:none}
+@media print{.sprung-fest{position:static}.filter-kopf{display:none!important}}
 /* Rasse nachschlagen (/thema/rassen/): Suchfeld wie die Ortssuche, Treffer als Linienliste wie die Zeilen der
    Themenseiten (Kanton, Marke, Wert), darunter die passenden Einträge wörtlich mit Listenquadrat. Kantone ohne
    Treffer und ohne Liste als «Auf einen Blick». Versteckte Zeilen zählen für die Linien nicht. */

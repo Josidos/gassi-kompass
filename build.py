@@ -264,7 +264,7 @@ TEXTE = {
         "wild_h2": "Wild und Weidetiere {im}",
         "aufgabe_h2": "Hunde mit besonderer Aufgabe {im}",
         "neu_h2": "Neu einen Hund {im}: die Schritte",
-        "neu_p": "Du hast einen Hund übernommen oder holst bald einen zu dir? Hier stehen die Angaben dieser Seite in der Reihenfolge, in der sie für dich wichtig werden. Einzelheiten und Quellen findest du beim jeweiligen Punkt.",
+        "neu_p": "Die Punkte dieser Seite in der Reihenfolge, in der sie für dich wichtig werden. Einzelheiten und Quellen öffnet der Link.",
         "neu_wald": "Leine im Wald",
         "blick_wald": "Was {im} im Wald gilt", "kt_alle": "Alle Einzelheiten und Quellen",
         "zum_inhalt": "Zum Inhalt",
@@ -574,7 +574,7 @@ TEXTE = {
         "wild_h2": "Faune sauvage et pâturages {im}",
         "aufgabe_h2": "Chiens d'assistance, de service et de travail {im}",
         "neu_h2": "Nouveau chien {im} : les étapes",
-        "neu_p": "Vous avez pris en charge un chien ou vous en accueillez bientôt un ? Voici les informations de cette page dans l'ordre où elles deviennent importantes pour vous. Les détails et les sources se trouvent sous chaque point.",
+        "neu_p": "Les points de cette page dans l'ordre où ils deviennent importants pour vous. Le lien ouvre les détails et les sources.",
         "neu_wald": "Laisse en forêt",
         "blick_wald": "Ce qui s'applique en forêt {im}", "kt_alle": "Tous les détails et les sources",
         "zum_inhalt": "Aller au contenu",
@@ -877,7 +877,7 @@ TEXTE = {
         "wild_h2": "Selvaggina e animali al pascolo {im}",
         "aufgabe_h2": "Cani d'assistenza, di servizio e da lavoro {im}",
         "neu_h2": "Un nuovo cane {im}: i passi",
-        "neu_p": "Hai preso a carico un cane o ne accogli presto uno? Qui trovi le indicazioni di questa pagina nell'ordine in cui diventano importanti per te. Dettagli e fonti si trovano al punto corrispondente.",
+        "neu_p": "I punti di questa pagina nell'ordine in cui diventano importanti per te. Il link apre dettagli e fonti.",
         "neu_wald": "Guinzaglio nel bosco",
         "blick_wald": "Cosa vale nel bosco {im}", "kt_alle": "Tutti i dettagli e le fonti",
         "zum_inhalt": "Vai al contenuto",
@@ -1377,7 +1377,7 @@ TEXTE["en"] = {
     "wild_h2": "Wildlife and grazing animals {im}",
     "aufgabe_h2": "Assistance, service and working dogs {im}",
     "neu_h2": "A new dog {im}: the steps",
-    "neu_p": "Have you taken on a dog or are you about to? Here is the information on this page in the order in which it becomes important for you. Details and sources are under each point.",
+    "neu_p": "The points on this page in the order in which they become important for you. The link opens details and sources.",
     "neu_wald": "Leash in the forest",
     "blick_wald": "What applies in the forest {im}", "kt_alle": "All details and sources",
     "zum_inhalt": "Skip to content",
@@ -2273,23 +2273,51 @@ def qlinks(keys, Q, benutzt):
     return f'<div class="src"><span>{wort}</span>{links}</div>'
 
 
+def karte_mehr(c):
+    """Aufklappliste «mehr» einer Karte (Rassen, Beispiele), leer ohne Eintrag."""
+    if not c.get("mehr"):
+        return ""
+    liste = c["mehr"]["punkte"]
+    punkte = "".join(f"<li>{e(p)}</li>" for p in liste)
+    # Kurze Einträge wie Rassen stehen in zwei Spalten, ganze Sätze in einer (Median über 50 Zeichen).
+    saetze = ' class="saetze"' if sorted(len(p) for p in liste)[len(liste) // 2] > 50 else ""
+    return (f'<details class="more"><summary>{e(c["mehr"]["titel"])}</summary>'
+            f'<ul{saetze}>{punkte}</ul></details>')
+
+
 def karte(c, Q, benutzt, link=None, anker=None):
     """link: Adresse, auf die der Kartentitel führt (Themenseiten: zur Kantonsseite).
     anker: feste id der Karte (nur Kantonsseite, KARTEN_ANKER)."""
     kopf = f'<a href="{link}">{e(c["titel"])}</a>' if link else e(c["titel"])
     marke = f'<span class="chip {e(c["ton"])}">{e(c["marke"])}</span>' if c.get("marke") else ""
-    mehr = ""
-    if c.get("mehr"):
-        liste = c["mehr"]["punkte"]
-        punkte = "".join(f"<li>{e(p)}</li>" for p in liste)
-        # Kurze Einträge wie Rassen stehen in zwei Spalten, ganze Sätze in einer (Median über 50 Zeichen).
-        saetze = ' class="saetze"' if sorted(len(p) for p in liste)[len(liste) // 2] > 50 else ""
-        mehr = (f'<details class="more"><summary>{e(c["mehr"]["titel"])}</summary>'
-                f'<ul{saetze}>{punkte}</ul></details>')
     kennung = f' id="{anker}"' if anker else ""
     return (f'<article class="card"{kennung}><div class="card-top"><h3 class="card-k">{kopf}</h3>{marke}</div>'
-            f'<p class="card-v">{e(c["wert"])}</p><p>{e(c["text"])}</p>{mehr}'
+            f'<p class="card-v">{e(c["wert"])}</p><p>{e(c["text"])}</p>{karte_mehr(c)}'
             f'{qlinks(c["quellen"], Q, benutzt)}</article>')
+
+
+SATZ_ENDE = re.compile(r"(?<=\w\w\w[.!?])\s+(?=[A-ZÄÖÜÉÈÀÂÊÎÔÛÇ«\"'(])")
+
+
+def erster_satz(text):
+    """Teilt einen Text nach dem ersten Satz (mindestens 30 Zeichen): (erster Satz, Rest). Der Rest ist leer, wenn es
+    nur einen Satz gibt. Nichts geht verloren: Der erste Satz steht in der summary, der Rest im aufgeklappten Teil."""
+    for m in SATZ_ENDE.finditer(text):
+        if m.start() >= 30:
+            return text[:m.start()], text[m.end():]
+    return text, ""
+
+
+def falte(kennung, titel, marke, kurz, inhalt, klasse="", attr=""):
+    """Eine Zeile zum Aufklappen (details.fold): titel, marke (fertiges HTML oder leer), kurz (Text) in der summary,
+    darunter inhalt (fertiges HTML). kennung: id des details, Ziel von Ankerlinks (assets/aufklappen.js öffnet es).
+    Ohne Skript bleibt der Inhalt mit einem Klick auf die Zeile erreichbar."""
+    kid = f' id="{kennung}"' if kennung else ""
+    klasse = f"fold {klasse}".strip()
+    m = f'<span class="fold-m">{marke}</span>'
+    t = f'<span class="fold-t">{e(kurz)}</span>' if kurz else ""
+    return (f'<details class="{klasse}"{kid}{attr}><summary><span class="fold-k">{e(titel)}</span>{m}{t}</summary>'
+            f'<div class="fold-body">{inhalt}</div></details>')
 
 
 def wald(k, Q, benutzt, hinweis=None, anker=False, kurz=False):
@@ -2353,17 +2381,35 @@ def wald(k, Q, benutzt, hinweis=None, anker=False, kurz=False):
             f'<p class="bar-cap">{e(unter)}</p></div></div></section>')
 
 
-def regeln(k, Q, benutzt):
-    def li(punkte):
-        return "".join(f"<li>{e(p)}</li>" for p in punkte)
+LEINE_OFFEN = 2  # so viele Punkte der Listen «Leine» und «Verbot» stehen offen, der Rest hinter «weitere anzeigen»
+
+
+def punkte_kurz(punkte):
+    """Punkte als Liste: die ersten LEINE_OFFEN offen, der Rest eingeklappt (erst ab zwei weiteren Punkten)."""
+    li = lambda liste: "".join(f"<li>{e(p)}</li>" for p in liste)
+    if len(punkte) < LEINE_OFFEN + 2:
+        return f"<ul>{li(punkte)}</ul>"
+    rest = punkte[LEINE_OFFEN:]
+    return (f"<ul>{li(punkte[:LEINE_OFFEN])}</ul>"
+            f'<details class="more rest"><summary>{e(S["ux3"]["rest"].format(n=len(rest)))}</summary>'
+            f"<ul>{li(rest)}</ul></details>")
+
+
+def regeln(k, Q, benutzt, kompakt=False):
+    """Leine und Zutritt im Kanton. kompakt (Gemeindeseite): «Kein Zutritt» steht zugeklappt hinter seiner Überschrift."""
     lead = f'<p>{e(k["verbot"]["einleitung"])}</p>' if k["verbot"].get("einleitung") else ""
+    koerper = f'{lead}{punkte_kurz(k["verbot"]["punkte"])}{qlinks(k["verbot"]["quellen"], Q, benutzt)}'
+    kopf = f'<span class="chip none">{S["verbot_chip"]}</span>{S["verbot_h3"]}'
+    if kompakt:
+        verbot = (f'<details class="verbot-zu"><summary><span class="verbot-k">{kopf}</span></summary>'
+                  f'<div class="list-card verbot-body">{koerper}</div></details>')
+    else:
+        verbot = f'<div class="list-card"><h3>{kopf}</h3>{koerper}</div>'
     return (f'<section class="sec" id="leine"><div class="sec-head">'
             f'<h2>{S["regeln_h2"]} {e(k["im"])}</h2></div><div class="split">'
             f'<div class="list-card leash"><h3><span class="chip must">{S["leine_chip"]}</span>{S["leine_h3"]}</h3>'
-            f'<ul>{li(k["leine"]["punkte"])}</ul>{qlinks(k["leine"]["quellen"], Q, benutzt)}</div>'
-            f'<div class="list-card"><h3><span class="chip none">{S["verbot_chip"]}</span>{S["verbot_h3"]}</h3>'
-            f'{lead}<ul>{li(k["verbot"]["punkte"])}</ul>{qlinks(k["verbot"]["quellen"], Q, benutzt)}</div>'
-            '</div></section>')
+            f'{punkte_kurz(k["leine"]["punkte"])}{qlinks(k["leine"]["quellen"], Q, benutzt)}</div>'
+            f'{verbot}</div></section>')
 
 
 def kurz_zeilen(k, ziel=""):
@@ -2412,30 +2458,39 @@ def beschr_gemeinde(g, k, stand):
 
 
 def pflichten(k, Q, benutzt):
-    """Kantonsseite: zuerst die Übersicht (sechs Zeilen mit Link auf die Karte), dann die Karten mit Ankern."""
-    karten = "".join(karte(c, Q, benutzt, anker=KARTEN_ANKER[i]) for i, c in enumerate(k["karten"]))
-    umzug = ""
-    if k.get("umzug"):  # callout-k: Überschrift für das Verzeichnis der Suche (SuchLeser), ohne eigene Darstellung
-        umzug = (f'<div class="callout" id="umzug"><p><strong class="callout-k">'
-                 f'{e(S["umzug"].format(name=k["name"], im=k["im"]))}</strong> '
-                 f'{e(k["umzug"]["text"])}</p>{qlinks(k["umzug"]["quellen"], Q, benutzt)}</div>')
+    """Kantonsseite: die sechs Pflichten als Zeilen zum Aufklappen. Die summary zeigt Titel, Marke und Kurztext,
+    aufgeklappt stehen Wert, ausführlicher Text, Liste und Quellen der Karte. Jede Zeile trägt den Anker der Karte."""
+    zeilen = []
+    for (href, titel, marke, kurz), c in zip(kurz_zeilen(k), k["karten"]):
+        koerper = (f'<p class="card-v">{e(c["wert"])}</p><p>{e(c["text"])}</p>{karte_mehr(c)}'
+                   f'{qlinks(c["quellen"], Q, benutzt)}')
+        zeilen.append(falte(href[1:], titel, marke, kurz, koerper))
+    if k.get("umzug"):  # eine Zeile am Ende der Liste, Überschrift fürs Verzeichnis der Suche über fold-k
+        kurz, rest = erster_satz(k["umzug"]["text"])
+        zeilen.append(falte("umzug", S["umzug"].format(name=k["name"], im=k["im"]).rstrip(" :"), "", kurz,
+                            (f'<p>{e(rest)}</p>' if rest else "") + qlinks(k["umzug"]["quellen"], Q, benutzt),
+                            klasse="fold-umzug"))
     titel = f'{S["pflichten_h2"]} {k["im"]}'
     return (f'<section class="sec" id="pflichten"><div class="sec-head">'
-            f'<h2>{e(titel)}</h2></div>{blick(kurz_zeilen(k), titel, marken=True)}'
-            f'<div class="cards">{karten}</div>{umzug}{vergleich_verweis(k, bei_umzug=True)}</section>')
+            f'<h2>{e(titel)}</h2></div>'
+            f'<div class="folds" data-folds>{"".join(zeilen)}</div>'
+            f'{vergleich_verweis(k, bei_umzug=True)}</section>')
 
 
-def sprungleiste(ziele):
+def sprungleiste(ziele, fest=False):
     """Leiste «Auf dieser Seite»: beim Bund nach der Einleitung, beim Kanton nach der Tafel «Leine im Wald»,
     damit deren Status am Telefon im ersten Bildschirm bleibt. ziele: Schlüssel aus S["sprung"],
     zugleich die id des Abschnitts, in der Reihenfolge der Seite."""
     sp = S["sprung"]
     links = "".join(f'<a href="#{z}">{e(sp[z])}</a>' for z in ziele)
-    return (f'<nav class="sprung" aria-label="{e(sp["label"])}"><span class="sprung-k" aria-hidden="true">'
+    klasse = "sprung sprung-fest" if fest else "sprung"  # fest: bleibt beim Scrollen unter der Kopfzeile stehen (Kanton)
+    return (f'<nav class="{klasse}" aria-label="{e(sp["label"])}"><span class="sprung-k" aria-hidden="true">'
             f'{e(sp["label"])}</span>{links}</nav>')
 
 
 def lokal(g, Q, benutzt):
+    """Gemeindeseite: lokale Regeln als Zeilen zum Aufklappen. Die summary zeigt Titel, Marke und den Wert der Karte,
+    aufgeklappt stehen Text, Liste und Quellen. Die Anker #lokal-1 ff. und #freilauf öffnen die Zeile (aufklappen.js)."""
     intro = f'<p>{e(g["einleitung"])}</p>' if g.get("einleitung") else ""
     zonen = ""
     if g.get("freilaufzonen"):
@@ -2445,16 +2500,22 @@ def lokal(g, Q, benutzt):
             marken = f'<div class="tags">{marken}</div>' if marken else ""
             teile.append(f'<article class="zone"><div class="zone-name">{e(z["name"])}</div>{marken}'
                          f'<p>{e(z["text"])}</p></article>')
-        zonen = (f'<h3 class="sub" id="freilauf">{S["freilauf"]}</h3><div class="zones">{"".join(teile)}</div>'
-                 f'{qlinks(g["freilaufzonen_quellen"], Q, benutzt)}')
+        zonen = falte("freilauf", S["freilauf"], "", ", ".join(z["name"] for z in g["freilaufzonen"]),
+                      f'<div class="zones">{"".join(teile)}</div>{qlinks(g["freilaufzonen_quellen"], Q, benutzt)}',
+                      klasse="fold-zonen")
     zur_karte = ""
     if karten_geo(g):
         zur_karte = (f'<p><a class="text-link" href="{karte_pfad(LANG, g)}">'
                      f'{e(S["karte"]["link"].format(in_ort=g["in_ort"]))}</a></p>')
-    karten = "".join(karte(c, Q, benutzt, anker=f"lokal-{i + 1}") for i, c in enumerate(g["karten"]))
+    karten = []
+    for i, c in enumerate(g["karten"]):
+        marke = f'<span class="chip {e(c["ton"])}">{e(c["marke"])}</span>' if c.get("marke") else ""
+        koerper = f'<p>{e(c["text"])}</p>{karte_mehr(c)}{qlinks(c["quellen"], Q, benutzt)}'
+        karten.append(falte(f"lokal-{i + 1}", c["titel"], marke, c["wert"], koerper))
     return (f'<section class="sec" data-lokal><div class="sec-head">'
-            f'<h2>{e(S["lokal_h2"].format(in_ort=g["in_ort"]))}</h2>{intro}</div>{zonen}{zur_karte}'
-            f'<div class="cards">{karten}</div></section>')
+            f'<h2>{e(S["lokal_h2"].format(in_ort=g["in_ort"]))}</h2>{intro}</div>{zur_karte}'
+            f'<div class="folds{"" if any(c.get("marke") for c in g["karten"]) else " ohne-marke"}" data-folds>'
+            f'{"".join(karten)}{zonen}</div></section>')
 
 
 def blick(zeilen, label, marken=False):
@@ -2464,14 +2525,6 @@ def blick(zeilen, label, marken=False):
                  f'<span class="blick-t">{e(x)}</span></li>' for h, t, m, x in zeilen)
     klasse = "blick mit-marke" if marken else "blick"
     return f'<ul class="{klasse}" role="list" aria-label="{e(label)}" data-blick>{li}</ul>'
-
-
-def blick_gemeinde(g):
-    """Gemeindeseite: eine Zeile je lokaler Karte, dazu eine für die Freilaufzonen."""
-    zeilen = [(f"#lokal-{i + 1}", c["titel"], "", c["wert"]) for i, c in enumerate(g["karten"])]
-    if g.get("freilaufzonen"):
-        zeilen.append(("#freilauf", S["freilauf"], "", str(len(g["freilaufzonen"]))))
-    return blick(zeilen, S["lokal_h2"].format(in_ort=g["in_ort"]))
 
 
 def pflichten_kurz(k, Q, benutzt):
@@ -2530,12 +2583,41 @@ def tafel(href, name, unter="", aktiv=False, klasse="", code=""):
     return f'<a class="{art}" href="{href}"{cur}>{kenn}<span class="dest-name">{e(name)}</span>{sub}</a>'
 
 
-def gemeinde_tafeln(kid, ohne=None):
-    """Tafeln zu den Gemeinden eines Kantons mit ihrem kurzen Ortsnamen. Führt eine Tafel auf eine
-    Seite in einer anderen Sprache, nennt sie die Sprache. ohne: BFS-Nummer der Gemeinde, auf deren
+def gemeinde_tafel_liste(kid, ohne=None):
+    """Tafeln zu den Gemeinden eines Kantons mit ihrem kurzen Ortsnamen, eine Zeichenkette je Tafel. Führt eine Tafel
+    auf eine Seite in einer anderen Sprache, nennt sie die Sprache. ohne: BFS-Nummer der Gemeinde, auf deren
     Seite die Tafeln stehen."""
-    return "".join(tafel(g_pfad(lang, g), g["ort"], "" if lang == LANG else S["sprache"][lang])
-                   for lang, g in gemeinden_von(kid) if g["bfs"] != ohne)
+    return [tafel(g_pfad(lang, g), g["ort"], "" if lang == LANG else S["sprache"][lang])
+            for lang, g in gemeinden_von(kid) if g["bfs"] != ohne]
+
+
+def gemeinde_tafeln(kid, ohne=None):
+    return "".join(gemeinde_tafel_liste(kid, ohne))
+
+
+GM_MIN_FILTER = 8  # Gemeindeseite: ab so vielen weiteren Orten stehen sie eingeklappt mit Filterfeld
+GM_ZEIGE = 12  # Kantonsseite: so viele Gemeinden stehen offen, der Rest hinter «Alle N anzeigen»
+FILTER_SKRIPT = '<script src="/assets/filter.js" defer></script>\n'
+
+
+def gemeinde_filter(tafeln, zeige, nr):
+    """Gemeinden eines Kantons mit Filterfeld. Die ersten 'zeige' Tafeln stehen offen, der Rest in einem details
+    «Alle N anzeigen» (ohne Skript bedienbar). Alle Links stehen im HTML. Das Filterfeld zeigt erst assets/filter.js.
+    Bei höchstens 'zeige' Tafeln gibt es weder Feld noch details. nr: macht die id des Felds eindeutig."""
+    if not tafeln:
+        return ""
+    T = S["ux3"]
+    liste = lambda t: f'<div class="plates liste" data-filter-gruppe>{"".join(t)}</div>'
+    if len(tafeln) <= zeige:
+        return liste(tafeln)
+    offen, rest = tafeln[:zeige], tafeln[zeige:]
+    kopf = (f'<div class="filter-kopf" data-filter-kopf hidden><label class="gm-label" for="filter-{nr}">{e(T["filter"])}</label>'
+            f'<input class="filter-feld" id="filter-{nr}" type="search" autocomplete="off" autocapitalize="off" '
+            f'spellcheck="false" enterkeyhint="search" data-filter-feld></div>')
+    return (f'<div class="lf" data-filter>{kopf}{liste(offen) if offen else ""}'
+            f'<details class="more filter-rest" data-filter-rest><summary>{e(T["alle"].format(n=len(tafeln)))}</summary>'
+            f'{liste(rest)}</details>'
+            f'<p class="filter-leer" role="status" data-filter-leer data-text="{e(T["leer"])}"></p></div>')
 
 
 def suche(standort=False):
@@ -2752,11 +2834,11 @@ class SuchLeser(html.parser.HTMLParser):
     LEER = {"br", "img", "input", "meta", "link", "hr", "source", "wbr"}
     WEG_TAGS = {"script", "style", "nav", "noscript", "svg", "button", "template"}
     WEG_KLASSEN = {"src", "bar", "today-head", "kt-kopf", "blick", "plates", "facts", "transl", "months", "index", "schritte",
-                   "text-link", "q-wahl", "q-liste"}
+                   "text-link", "q-wahl", "q-liste", "filter-kopf", "filter-leer"}
     WEG_KLASSEN |= {"vg-wahl", "vg-teil"}  # Zwei Kantone vergleichen: nur Titel und Einleitung
     WEG_KLASSEN |= {"rs"}  # Rasse nachschlagen: Bedienung und versteckte Kopien der Karten «Rassen»
-    KOPF_KLASSEN = {"kt-name", "big", "zone-name", "callout-k"}
-    TRENN_KLASSEN = {"card-v", "kt-wert", "kt-kurz", "chip"}  # nach diesen Elementen steht im Text ein Mittelpunkt
+    KOPF_KLASSEN = {"kt-name", "big", "zone-name", "callout-k", "fold-k"}
+    TRENN_KLASSEN = {"card-v", "kt-wert", "kt-kurz", "chip", "fold-t"}  # nach diesen Elementen steht im Text ein Mittelpunkt
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -2922,11 +3004,14 @@ def ortsindex(orte):
             json.dumps({"v": v, "c": c}, separators=(",", ":")))
 
 
-def feld_liste(k, feld, Q, benutzt):
-    """Wahlweises Feld eines Kantons ('vermisst', 'gewerbe') als Linienliste mit Text, Schritten und Quellen."""
+def feld_liste(k, feld, Q, benutzt, text=None):
+    """Wahlweises Feld eines Kantons ('vermisst', 'gewerbe') als Linienliste mit Text, Schritten und Quellen.
+    text: der Teil des Einleitungstexts, der nicht schon als Kurzzeile in der summary steht (Kantonsseite)."""
     v = k[feld]
+    text = v["text"] if text is None else text
     punkte = ("<ul>" + "".join(f"<li>{e(p)}</li>" for p in v["punkte"]) + "</ul>") if v.get("punkte") else ""
-    return (f'<div class="list-card" data-{feld}><p>{e(v["text"])}</p>{punkte}'
+    absatz = f"<p>{e(text)}</p>" if text else ""
+    return (f'<div class="list-card" data-{feld}>{absatz}{punkte}'
             f'{qlinks(v["quellen"], Q, benutzt)}</div>')
 
 
@@ -2968,7 +3053,8 @@ def wald_karte(w):
 
 
 def abschnitt_neuer_hund(k):
-    """Abschnitt der Kantonsseite (#neuer-hund): sechs Schritte aus 'karten' und 'vergleich', ohne neue Angaben.
+    """Abschnitt der Kantonsseite (#neuer-hund): sechs Schritte aus 'karten' und 'wald', je eine Zeile mit Link auf die
+    Pflicht oben (der Anker öffnet sie) und der Marke des Kantons. Der Kurztext steht schon dort, hier nicht noch einmal.
     Ob etwas Pflicht ist, sagen nur Marke und Text des Kantons."""
     zeilen = []
     for pos, key in NEU_SCHRITTE:
@@ -2978,16 +3064,16 @@ def abschnitt_neuer_hund(k):
             c = k["karten"][pos]
             titel, ziel = c["titel"], KARTEN_ANKER[pos]
         marke = f'<span class="chip {e(c["ton"])}">{e(c["marke"])}</span>' if c.get("marke") else ""
-        zeilen.append(f'<li class="schritt"><a class="schritt-k" href="#{ziel}">{e(titel)}</a>{marke}'
-                      f'<span class="schritt-t">{e(k["vergleich"][key])}</span></li>')
+        zeilen.append(f'<li class="schritt"><a class="schritt-k" href="#{ziel}">{e(titel)}</a>{marke}</li>')
     return (f'<section class="sec" id="neuer-hund" data-neuer-hund><div class="sec-head">'
             f'<h2>{e(S["neu_h2"].format(im=k["im"]))}</h2><p>{e(S["neu_p"])}</p></div>'
-            f'<ol class="schritte" role="list">{"".join(zeilen)}</ol></section>')
+            f'<ol class="schritte kurz" role="list">{"".join(zeilen)}</ol></section>')
 
 
 def abschnitt_feld(k, feld, Q, benutzt):
-    """Abschnitt der Kantonsseite zu einem wahlweisen Feld (id = Name des Felds), nur wenn der Kanton es hat.
-    Überschrift aus TEXTE unter '<feld>_h2'. Hat TEXTE einen Satz '<feld>_bund', folgt ein Hinweis auf die Karte
+    """Eine Zeile zum Aufklappen (id = Name des Felds) zu einem wahlweisen Feld, nur wenn der Kanton es hat.
+    Überschrift aus TEXTE unter '<feld>_h2', als Kurzzeile der erste Satz des Einleitungstexts, der Rest steht
+    aufgeklappt, dazu Liste und Quellen. Hat TEXTE einen Satz '<feld>_bund', folgt ein Hinweis auf die Karte
     des Bundes mit derselben id: Beim Beruf legt der Bund die Schwellen fest (mehr als 5 Tiere pro Tag), und manche
     Kantonsseiten nennen sie nicht (St. Gallen, Tessin, Abnahme vom 28. November 2026)."""
     if not k.get(feld):
@@ -2997,8 +3083,19 @@ def abschnitt_feld(k, feld, Q, benutzt):
         bl, bpfad = bund_ziel()
         bund = (f'<p>{e(S[feld + "_bund"])}</p><p><a class="text-link" href="{bpfad}#{feld}">'
                 f'{e(S[feld + "_bund_link"])}{in_sprache(bl)}</a></p>')
-    return (f'<section class="sec" id="{feld}"><div class="sec-head"><h2>{e(S[feld + "_h2"].format(im=k["im"]))}</h2></div>'
-            f'{feld_liste(k, feld, Q, benutzt)}{bund}</section>')
+    kurz, rest = erster_satz(k[feld]["text"])
+    return falte(feld, S[feld + "_h2"].format(im=k["im"]), "", kurz,
+                 f'{feld_liste(k, feld, Q, benutzt, rest)}{bund}', klasse="fold-feld")
+
+
+def abschnitt_mehr(k, Q, benutzt):
+    """Kantonsseite (#mehr): die Nebenthemen (Vermisst, Beruf, Wild und Weide, Besondere Aufgabe) zugeklappt unter einer
+    Überschrift. Leer, wenn der Kanton keines hat."""
+    zeilen = [abschnitt_feld(k, f, Q, benutzt) for f in FELDER]
+    zeilen = [z for z in zeilen if z]
+    if not zeilen:
+        return ""
+    return (f'<section class="sec" id="mehr"><div class="sec-head"><h2>{e(S["ux3"]["mehr_h2"].format(im=k["im"]))}</h2></div><div class="folds ohne-marke" data-folds>{"".join(zeilen)}</div></section>')
 
 
 def themenleiste(ohne=None):
@@ -3343,6 +3440,34 @@ TEXTE["en"]["chkarte"] = {
 
 # Menü im Kopf, Gemeindeverzeichnis, Themenübersicht und Kacheln der Startseite (Umbau vom 18. Dezember 2026, Wunsch von Joss:
 # weniger Scrollen). Keine Gedankenstriche, Schweizer Rechtschreibung.
+# Kantons- und Gemeindeseite kürzer (UX-Schritt 3 und 4, 19.12.2026): Beschriftungen für Zeilen zum Aufklappen und Filter
+TEXTE["de"]["ux3"] = {
+    "themen_auf": "Alle {n} Themen anzeigen",
+    "rest": "Weitere {n} Punkte anzeigen",
+    "mehr_h2": "Weiteres {im}",
+    "filter": "Gemeinde suchen", "alle": "Alle {n} anzeigen", "leer": "Keine Gemeinde mit diesem Namen.",
+}
+TEXTE["fr"]["ux3"] = {
+    "themen_auf": "Afficher les {n} thèmes",
+    "rest": "Afficher {n} points de plus",
+    "mehr_h2": "Autres sujets {im}",
+    "filter": "Chercher une commune", "alle": "Afficher les {n}", "leer": "Aucune commune de ce nom.",
+}
+TEXTE["it"]["ux3"] = {
+    "themen_auf": "Mostra tutti i {n} temi",
+    "rest": "Mostra altri {n} punti",
+    "mehr_h2": "Altri temi {im}",
+    "filter": "Cerca un Comune", "alle": "Mostra tutti e {n}", "leer": "Nessun Comune con questo nome.",
+}
+TEXTE["en"]["ux3"] = {
+    "themen_auf": "Show all {n} topics",
+    "rest": "Show {n} more points",
+    "mehr_h2": "More topics {im}",
+    "filter": "Search a municipality", "alle": "Show all {n}", "leer": "No municipality with that name.",
+}
+for _l, _w in (("de", "Mehr"), ("fr", "Plus"), ("it", "Altro"), ("en", "More")):
+    TEXTE[_l]["sprung"]["mehr"] = _w
+
 TEXTE["de"]["menue"] = {
     "label": "Hauptmenü", "suche": "Suche", "orte": "Orte", "themen": "Themen", "vergleich": "Vergleichen",
     "karte": "Karte", "vermisst": "Hund vermisst", "knopf": "Menü", "knopf_zu": "Menü schliessen", "oben": "Nach oben",
@@ -3579,11 +3704,9 @@ def seite_kanton(k, Q):
     start = PRAEFIX[LANG] + "/"
     pfad = k_pfad(LANG, k["id"])
     bl, bpfad = bund_ziel()
-    tafeln = gemeinde_tafeln(k["id"])
-    orte = (f'<div class="plates liste">{tafeln}</div>' if tafeln else "")
+    orte = gemeinde_filter(gemeinde_tafel_liste(k["id"]), GM_ZEIGE, "kt")
     f = {"im": k["im"], "des": k["des"], "name": k["name"]}
-    ziele = ["leine", "pflichten", "neuer-hund"] + [f for f in FELDER if k.get(f)] + \
-        ["gemeinden", "themen", "quellen"]
+    ziele = ["leine", "gemeinden", "pflichten", "neuer-hund"] + (["mehr"] if any(k.get(f) for f in FELDER) else [])
     inhalt = f"""<section class="hero mit-lage"><!--KRUMEN-->
 {ch_lage(k["id"])}
 {titel_merken(e(S["kt_h1"].format(**f)), k["id"])}
@@ -3592,20 +3715,20 @@ def seite_kanton(k, Q):
 <p class="callout" data-ort-hinweis data-text="{e(S["kt_hinweis"].format(**f))}" hidden></p>
 </section>
 {wald(k, Q, benutzt, anker=True)}
-{sprungleiste(ziele)}
+{sprungleiste(ziele, fest=True)}
 {regeln(k, Q, benutzt)}
-{pflichten(k, Q, benutzt)}
-{abschnitt_neuer_hund(k)}
-{"".join(abschnitt_feld(k, f, Q, benutzt) for f in FELDER)}
 <section class="sec" id="gemeinden">
 <div class="sec-head"><h2>{e(S["kt_gm_h2"].format(**f))}</h2><p>{S["kt_gm_p"]}</p></div>
 {orte}
 <p><a class="text-link" href="{bpfad}">{S["link_schweiz"]}{in_sprache(bl)}</a></p>
 <p><a class="text-link" href="{start}">{S["link_suche"]}</a></p>
 </section>
+{pflichten(k, Q, benutzt)}
+{abschnitt_neuer_hund(k)}
+{abschnitt_mehr(k, Q, benutzt)}
 <section class="sec" id="themen">
 <div class="sec-head"><h2>{S["kt_themen_h2"]}</h2><p>{S["kt_themen_p"]}</p></div>
-{themenleiste()}
+<details class="more themen-zu"><summary>{e(S["ux3"]["themen_auf"].format(n=len(themen_da())))}</summary>{themenleiste()}</details>
 {vergleich_verweis(k, bei_umzug=False)}
 </section>"""
     # «Hundegesetz» steht nur im Titel, wenn die Seite einen Erlass dieses Namens zitiert. Sonst nennt der Titel
@@ -3614,27 +3737,26 @@ def seite_kanton(k, Q):
     titel = S["kt_titel"] if gesetz or "kt_titel_ohne" not in S else S["kt_titel_ohne"]
     return seite(pfad, titel.format(**f), beschr_kanton(k),
                  inhalt, [(S["start"], start), (k["name"], pfad)], k["geprueft"], benutzt, Q,
-                 alt={l: k_pfad(l, k["id"]) for l in k_sprachen(k["id"])}, skripte=MERKEN)
+                 alt={l: k_pfad(l, k["id"]) for l in k_sprachen(k["id"])}, skripte=MERKEN + AUFKLAPPEN + FILTER_SKRIPT)
 
 
 def seite_gemeinde(g, k, Q):
     benutzt = []
     start = PRAEFIX[LANG] + "/"
     bl, bpfad = bund_ziel()
-    andere = gemeinde_tafeln(k["id"], ohne=g["bfs"])
-    orte = f'<div class="plates liste">{andere}</div>' if andere else ""
+    andere = gemeinde_tafel_liste(k["id"], ohne=g["bfs"])
+    orte = gemeinde_filter(andere, 0 if len(andere) >= GM_MIN_FILTER else len(andere), "gm")
     stand = min(g["geprueft"], k["geprueft"])
     f = {"in_ort": g["in_ort"], "im": k["im"], "des": k["des"]}
     weiter = S["gm_weitere"].format(**f) if andere else S["gm_weiter_h2"]
     inhalt = f"""<section class="hero mit-lage"><!--KRUMEN-->
 {ch_lage(k["id"], g["bfs"])}
 {titel_merken(e(S["gm_h1"].format(**f)), f'{k["id"]}/{g["id"]}')}
-{blick_gemeinde(g)}
 {hinweis_uebersetzung(g, "g")}
 </section>
-{wald(k, Q, benutzt, g.get("hinweis_heute"), kurz=True)}
 {lokal(g, Q, benutzt)}
-{regeln(k, Q, benutzt)}
+{wald(k, Q, benutzt, g.get("hinweis_heute"), kurz=True)}
+{regeln(k, Q, benutzt, kompakt=True)}
 {pflichten_kurz(k, Q, benutzt)}
 <section class="sec">
 <div class="sec-head"><h2>{e(weiter)}</h2></div>
@@ -3646,7 +3768,7 @@ def seite_gemeinde(g, k, Q):
     pfad = g_pfad(LANG, g)
     return seite(pfad, S["gm_titel"].format(**f), beschr_gemeinde(g, k, stand),
                  inhalt, [(S["start"], start), (k["name"], k_pfad(LANG, k["id"])), (g["name"], pfad)],
-                 stand, benutzt, Q, alt=g_sprachen(g["bfs"]), skripte=MERKEN)
+                 stand, benutzt, Q, alt=g_sprachen(g["bfs"]), skripte=MERKEN + AUFKLAPPEN + FILTER_SKRIPT)
 
 
 # Gassi-Karte der ganzen Schweiz (/karte/, Entwurf vom 17. Dezember 2026). Die Seite lädt bis zum Klick nichts Fremdes.
