@@ -1,0 +1,38 @@
+{
+  "id": "haegglingen",
+  "kanton": "ag",
+  "bfs": 4068,
+  "uebersetzt_aus": "de",
+  "original": "a1519ca0f266",
+  "name": "Hägglingen",
+  "ort": "Hägglingen",
+  "in_ort": "à Hägglingen",
+  "einleitung": "Hägglingen règle la détention des chiens dans le Polizeireglement (règlement de police) commun à plusieurs communes. S'y ajoutent le Naturschutzreglement (règlement de protection de la nature) et le Friedhofreglement (règlement des cimetières) de la commune.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "routes, places, forêt, cimetière",
+      "text": "Il est interdit de laisser courir les chiens sans surveillance. Vous devez tenir votre chien en laisse sur les routes à fort trafic et sur les places ainsi qu'en forêt. Les exceptions de la législation sur la chasse sont réservées. Dans des cas particuliers, le Conseil communal peut ordonner la muselière ou l'obligation de laisse. État du Polizeireglement: 1er janvier 2016. Dans les cimetières, il est interdit de laisser les chiens courir librement ou faire leurs besoins (Friedhofreglement, en vigueur dès le 1er juin 2021).",
+      "quellen": [
+        "ag_haegglingen_polr",
+        "ag_haegglingen_friedhof"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser sur terrain public",
+      "text": "Sur terrain public, vous êtes tenu, en tant que détenteur de chien, de ramasser les crottes et de les éliminer de manière appropriée. État du Polizeireglement: 1er janvier 2016.",
+      "quellen": [
+        "ag_haegglingen_polr"
+      ]
+    },
+    {
+      "titel": "Zones de protection de la nature",
+      "wert": "ne pas laisser courir les chiens",
+      "text": "Dans les zones de protection de la nature, vous ne devez pas laisser courir les chiens. Cela vaut aussi au Birchweiher. Le Naturschutzreglement est en vigueur depuis le 1er mars 2009.",
+      "quellen": [
+        "ag_haegglingen_natur"
+      ]
+    }
+  ]
+}

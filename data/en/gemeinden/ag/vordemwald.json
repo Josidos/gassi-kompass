@@ -1,0 +1,47 @@
+{
+  "id": "vordemwald",
+  "kanton": "ag",
+  "bfs": 4287,
+  "uebersetzt_aus": "de",
+  "original": "50f00597c8d3",
+  "name": "Vordemwald",
+  "ort": "Vordemwald",
+  "in_ort": "in Vordemwald",
+  "einleitung": "In Vordemwald, the rules for dogs are in the Polizeireglement (police regulations) of the contracting municipalities of the Regionalpolizei Zofingen (regional police) (in force since 1 July 2014, catalogue of fines as at 1 January 2020), the Abfallreglement (waste regulations) (municipal assembly of 20 November 2014) and the Bestattungs- und Friedhofreglement (regulations on burials and cemeteries) (in force since 1 August 1997).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "roads, paths, squares, cemetery, facilities",
+      "text": "It is forbidden to let dogs run around unsupervised. On busy roads, on cycle paths and footpaths and on squares, in the cemetery and in public playgrounds, sports grounds, school grounds and parks, you keep your dog on a leash (lead). In the forest, hunting law applies. As at: Polizeireglement of the contracting municipalities of the Regionalpolizei Zofingen, in force since 1 July 2014.",
+      "quellen": [
+        "ag_vordemwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery: the regulations contradict each other",
+      "text": "The Bestattungs- und Friedhofreglement (regulations on burials and cemeteries) prohibits taking dogs into the cemetery (in force since 1 August 1997). The more recent Polizeireglement (in force since 1 July 2014), on the other hand, requires dogs to be kept on a leash in the cemetery. The two texts do not say the same thing.",
+      "quellen": [
+        "ag_vordemwald_friedhofreglement",
+        "ag_vordemwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up and dispose of dog mess",
+      "text": "As an animal owner, you make sure that public land and other people's private land, outside specially provided areas, is not soiled by your animal. You are obliged to pick up the dog mess and dispose of it properly. The municipal council makes sure that Robidogs are set up at suitable places and emptied regularly. The Robidogs are for disposing of dog mess in the bags provided for that purpose. It is forbidden to dispose of such bags in public waste bins. As at: Polizeireglement in force since 1 July 2014, Abfallreglement (waste regulations) of 20 November 2014.",
+      "quellen": [
+        "ag_vordemwald_polizeireglement",
+        "ag_vordemwald_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty of CHF 100",
+      "text": "If you do not keep your dog on a leash on busy roads, in the cemetery or on playgrounds, sports grounds and school grounds, the fixed penalty is CHF 100 (Ordnungsbussenkatalog, catalogue of fixed penalties, as at 1 January 2020). It is also CHF 100 for breaches of the rules on keeping animals (Polizeireglement § 18 paras 1 and 2). The amounts apply to a first offence. In case of repetition, a report is made to the municipal council. The municipal council punishes breaches of the Polizeireglement with a fine, within the limits of the statutory provisions.",
+      "quellen": [
+        "ag_vordemwald_polizeireglement"
+      ]
+    }
+  ]
+}

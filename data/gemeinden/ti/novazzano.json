@@ -1,0 +1,58 @@
+{
+  "id": "novazzano",
+  "kanton": "ti",
+  "bfs": 5260,
+  "uebersetzt_aus": "it",
+  "original": "b5338556961d",
+  "name": "Novazzano",
+  "ort": "Novazzano",
+  "in_ort": "in Novazzano",
+  "einleitung": "In Novazzano ist die Hundesteuer in der Ordinanza municipale concernente la tassa sui cani (Verordnung des Gemeinderats über die Hundesteuer) vom 4. Mai 2026 festgelegt. Für Hunde ohne Leine gibt es eine Hundefreilaufzone, die in der Ordinanza municipale Area di svago per cani (Verordnung des Gemeinderats über die Hundefreilaufzone) geregelt ist und seit dem 21. Juni 2025 gilt.",
+  "freilaufzonen": [
+    {
+      "name": "Hundefreilaufzone",
+      "marken": [
+        "eingezäunt",
+        "nur für Einwohner"
+      ],
+      "text": "Eingezäunte Grünfläche auf der Parzelle 233 RFD Novazzano, in der sich Hunde ohne Leine aufhalten dürfen. Täglich von 8.00 bis 22.00 Uhr geöffnet. Die Zone dürfen nur Halter und Führer von Hunden benutzen, die in der Gemeinde wohnen oder sich dort aufhalten."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ti_novazzano_area"
+  ],
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 115 pro Jahr",
+      "text": "Die Gemeinde erhebt eine jährliche Steuer von CHF 115 für jeden im Hunderegister eingetragenen Hund. Der Betrag enthält den Anteil des Tierhilfefonds (CHF 25) und den des Kantons (CHF 40). Die Steuer ist innert 30 Tagen nach der Mitteilung zu bezahlen. Stand: Verordnung des Gemeinderats vom 4. Mai 2026.",
+      "quellen": [
+        "ti_novazzano_tassa"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Hundefreilaufzone: Leine beim Eingang und beim Ausgang",
+      "text": "Beim Eingang und beim Ausgang der Hundefreilaufzone hältst du den Hund an der Leine. In der Zone darf der Hund ohne Leine und ohne Maulkorb sein, unter deiner Kontrolle und in deiner vollen Verantwortung. Hunde von Rassen, deren Aggressivität sich nicht leicht kontrollieren lässt, bleiben an der Leine und mit Maulkorb. Stand: Verordnung in Kraft seit dem 21. Juni 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "in der Zone: Kinder als Spielplatz, Hunde mit ansteckenden Krankheiten",
+      "text": "In der Hundefreilaufzone ist der Zutritt für Kinder verboten, die die Zone als Spielplatz benutzen wollen, und für Hunde, die ansteckende oder übertragbare Krankheiten haben. Verboten sind ausserdem Rauchen und Feuer im Freien, Picknicks und die Störung der öffentlichen Ruhe. Der Halter des Hundes ist mindestens 16 Jahre alt oder wird von einem Erwachsenen begleitet. Stand: Verordnung in Kraft seit dem 21. Juni 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und im Behälter ablegen",
+      "text": "In der Hundefreilaufzone sammelst du den Kot ein und legst ihn im dafür vorgesehenen Behälter ab. Nachdem du eingetreten oder hinausgegangen bist, schliesst du das Tor. Stand: Verordnung in Kraft seit dem 21. Juni 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    }
+  ]
+}

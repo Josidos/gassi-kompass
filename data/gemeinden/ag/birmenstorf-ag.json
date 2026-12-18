@@ -1,0 +1,44 @@
+{
+  "id": "birmenstorf-ag",
+  "kanton": "ag",
+  "bfs": 4024,
+  "name": "Birmenstorf (AG)",
+  "ort": "Birmenstorf",
+  "in_ort": "in Birmenstorf",
+  "geprueft": "2026-12-18",
+  "einleitung": "Birmenstorf regelt die Hundehaltung im gemeinsamen Polizeireglement der Gemeinden Baden, Birmenstorf, Ehrendingen, Ennetbaden, Freienwil, Gebenstorf, Obersiggenthal, Untersiggenthal und Würenlingen.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Schul- und Sportanlagen, Strassen, Spiel- und Grünflächen, Lokale",
+      "text": "Hunde unbeaufsichtigt laufen zu lassen ist verboten. An die Leine nimmst du deinen Hund zwingend im Bereich von Schul- und Sportanlagen, auf verkehrsreichen Strassen, auf öffentlichen Spiel- und Grünflächen und in Wirtschaftslokalen. Stand des Polizeireglements: 1. Juli 2025.",
+      "quellen": [
+        "ag_birmenstorf_polr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe",
+      "text": "Auf Friedhöfen darfst du deinen Hund nicht mitführen. Ausgenommen sind Blindenhunde und speziell ausgebildete Betreuungshunde. Stand des Polizeireglements: 1. Juli 2025.",
+      "quellen": [
+        "ag_birmenstorf_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und im Behälter entsorgen",
+      "text": "Du bist verpflichtet, den Hundekot einzusammeln und in den dafür bestimmten Behältern zu entsorgen. Stand des Polizeireglements: 1. Juli 2025.",
+      "quellen": [
+        "ag_birmenstorf_polr"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 und CHF 50",
+      "text": "Lässt du deinen Hund unbeaufsichtigt laufen, beträgt die Ordnungsbusse CHF 100. Ebenfalls CHF 100 kostet es, wenn du den Hundekot nicht einsammelst. Für die Missachtung des Hundeverbots nach § 34 beträgt die Ordnungsbusse CHF 50. Stand des Polizeireglements: 1. Juli 2025.",
+      "quellen": [
+        "ag_birmenstorf_polr"
+      ]
+    }
+  ]
+}

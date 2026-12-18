@@ -1,0 +1,53 @@
+{
+  "id": "flaesch",
+  "kanton": "gr",
+  "bfs": 3951,
+  "uebersetzt_aus": "de",
+  "original": "812f0dce030d",
+  "name": "Fläsch",
+  "ort": "Fläsch",
+  "in_ort": "à Fläsch",
+  "einleitung": "Fläsch règle la détention des chiens dans le Polizeigesetz (loi de police) et dans la Ordnungsbussenliste (liste des amendes d'ordre). L'impôt sur les chiens figure dans le Steuergesetz (loi fiscale) de la commune.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 à 200 pour le premier chien",
+      "text": "Pour chaque chien de plus de trois mois détenu sur le territoire communal, vous payez un impôt sur les chiens. Il s'élève à CHF 100 à 200 par an pour le premier chien et à CHF 200 à 400 pour chaque chien supplémentaire du même ménage. Le montant est fixé par l'exécutif communal (Gemeindevorstand). La date de référence est le 31 décembre. Vous devez payer dans un délai de 30 jours dès l'échéance. Le Steuergesetz est en vigueur depuis le 1er janvier 2026.",
+      "quellen": [
+        "gr_flaesch_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "zone d'habitation, zones de tranquillité pour la faune et de protection de la nature",
+      "text": "Sur tout le territoire communal, vous ne devez pas laisser courir les chiens sans surveillance. En dehors des zones sécurisées, votre chien doit être tenu en laisse dans toute la zone d'habitation, sauf dans votre propre domaine privé. Vous le tenez de même en laisse dans les zones de tranquillité pour la faune et dans les zones de protection de la nature (biotopes d'amphibiens Tola et Ellwald). État du Polizeigesetz: révision partielle du 17 septembre 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "école, maison communale, cimetière, terrains de sport et places de jeux pour enfants",
+      "text": "Les chiens n'ont pas accès aux bâtiments et installations publics tels que l'école, la maison communale, le cimetière ainsi que les terrains de sport et les places de jeux pour enfants. Sont exceptés les chiens d'assistance aux personnes handicapées et les chiens de service. État du Polizeigesetz: révision partielle du 17 septembre 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer dans le conteneur à déchets",
+      "text": "Vous ramassez immédiatement les crottes de chien sur tout le territoire communal, sur terrain public comme sur terrain privé. Vous devez les éliminer dans les conteneurs à déchets prévus à cet effet (Robidogs et semblables). État du Polizeigesetz: révision partielle du 17 septembre 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende d'ordre CHF 100",
+      "text": "Si vous ne respectez pas l'obligation de surveillance ou de laisse, l'amende d'ordre est de CHF 100. Il en coûte autant si votre chien met en danger ou importune des personnes ou des animaux, ou si vous laissez des crottes de chien sur terrain public ou privé. État de la Ordnungsbussenliste: révisée le 9 novembre 2020.",
+      "quellen": [
+        "gr_flaesch_bussenliste"
+      ]
+    }
+  ]
+}

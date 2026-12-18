@@ -1,0 +1,53 @@
+{
+  "id": "flaesch",
+  "kanton": "gr",
+  "bfs": 3951,
+  "uebersetzt_aus": "de",
+  "original": "812f0dce030d",
+  "name": "Fläsch",
+  "ort": "Fläsch",
+  "in_ort": "a Fläsch",
+  "einleitung": "Fläsch disciplina la detenzione dei cani nel Polizeigesetz (legge di polizia) e nella Ordnungsbussenliste (elenco delle multe disciplinari). L'imposta sui cani si trova nella Steuergesetz (legge tributaria) del Comune.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "da CHF 100 a 200 per il primo cane",
+      "text": "Per ogni cane di età superiore a tre mesi e detenuto sul territorio comunale paghi un'imposta sui cani. Ammonta da CHF 100 a 200 all'anno per il primo cane e da CHF 200 a 400 per ogni cane in più nella stessa economia domestica. L'importo è stabilito dal Municipio. La data di riferimento è il 31 dicembre. Devi pagare entro 30 giorni dalla scadenza. La Steuergesetz è in vigore dal 1° gennaio 2026.",
+      "quellen": [
+        "gr_flaesch_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "zona abitata, zone di tranquillità per la selvaggina e zone naturali protette",
+      "text": "Su tutto il territorio comunale non devi lasciare correre i cani senza sorveglianza. Al di fuori delle aree messe in sicurezza il tuo cane va tenuto al guinzaglio in tutta la zona abitata, tranne nella tua area privata. Lo tieni ugualmente al guinzaglio nelle zone di tranquillità per la selvaggina e nelle zone naturali protette (biotopi di anfibi Tola ed Ellwald). Stato del Polizeigesetz: revisione parziale del 17 settembre 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "scuola, casa comunale, cimitero, campi sportivi e aree giochi per bambini",
+      "text": "I cani non hanno accesso a edifici e impianti pubblici come la scuola, la casa comunale, il cimitero nonché i campi sportivi e le aree giochi per bambini. Sono esclusi i cani di assistenza per persone con disabilità e i cani di servizio. Stato del Polizeigesetz: revisione parziale del 17 settembre 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire nel contenitore dei rifiuti",
+      "text": "Raccogli subito gli escrementi del cane su tutto il territorio comunale, su suolo pubblico e su suolo privato. Devi smaltirli negli appositi contenitori dei rifiuti (Robidog e simili). Stato del Polizeigesetz: revisione parziale del 17 settembre 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multa disciplinare CHF 100",
+      "text": "Se non rispetti l'obbligo di sorveglianza o di guinzaglio, la multa disciplinare è di CHF 100. Costa altrettanto se il tuo cane mette in pericolo o molesta persone o animali, o se lasci escrementi del cane su suolo pubblico o privato. Stato della Ordnungsbussenliste: rivista il 9 novembre 2020.",
+      "quellen": [
+        "gr_flaesch_bussenliste"
+      ]
+    }
+  ]
+}

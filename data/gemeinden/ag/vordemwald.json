@@ -1,0 +1,46 @@
+{
+  "id": "vordemwald",
+  "kanton": "ag",
+  "bfs": 4287,
+  "name": "Vordemwald",
+  "ort": "Vordemwald",
+  "in_ort": "in Vordemwald",
+  "geprueft": "2026-12-18",
+  "einleitung": "In Vordemwald gelten für Hunde das Polizeireglement der Vertragsgemeinden der Regionalpolizei Zofingen (in Kraft seit 1. Juli 2014, Bussenkatalog Stand 1. Januar 2020), das Abfallreglement (Gemeindeversammlung vom 20. November 2014) und das Bestattungs- und Friedhofreglement (in Kraft seit 1. August 1997).",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Wege, Plätze, Friedhof, Anlagen",
+      "text": "Es ist verboten, Hunde unbeaufsichtigt laufen zu lassen. Auf verkehrsreichen Strassen, auf Rad- und Gehwegen sowie Plätzen, auf dem Friedhof und in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen führst du deinen Hund an der Leine. Im Wald gilt das Jagdrecht. Stand: Polizeireglement der Vertragsgemeinden der Regionalpolizei Zofingen, in Kraft seit 1. Juli 2014.",
+      "quellen": [
+        "ag_vordemwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof: Reglemente widersprechen sich",
+      "text": "Das Bestattungs- und Friedhofreglement untersagt im Friedhof das Mitführen von Hunden (in Kraft seit 1. August 1997). Das jüngere Polizeireglement (in Kraft seit 1. Juli 2014) verlangt im Friedhof dagegen, Hunde an der Leine zu führen. Die beiden Texte sagen nicht dasselbe.",
+      "quellen": [
+        "ag_vordemwald_friedhofreglement",
+        "ag_vordemwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot einsammeln und beseitigen",
+      "text": "Als Tierhalter sorgst du dafür, dass ausserhalb besonders eingerichteter Plätze der öffentliche und fremde private Grund nicht durch dein Tier verunreinigt wird. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu beseitigen. Der Gemeinderat sorgt dafür, dass an geeigneten Stellen Robidogs aufgestellt sind und regelmässig geleert werden. Die Robidogs dienen der Entsorgung von Hundekot in dafür vorgesehenen Säcklein. Solche Säcklein in öffentlichen Abfalleimern zu entsorgen, ist verboten. Stand: Polizeireglement in Kraft seit 1. Juli 2014, Abfallreglement vom 20. November 2014.",
+      "quellen": [
+        "ag_vordemwald_polizeireglement",
+        "ag_vordemwald_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 Ordnungsbusse",
+      "text": "Führst du deinen Hund auf verkehrsreichen Strassen, im Friedhof oder auf Spiel-, Sport- und Schulanlagen nicht an der Leine, beträgt die Ordnungsbusse CHF 100 (Ordnungsbussenkatalog, Stand 1. Januar 2020). Auch für Verstösse gegen die Vorschriften zur Tierhaltung (Polizeireglement § 18 Abs. 1 und 2) beträgt sie CHF 100. Die Beträge gelten beim ersten Verstoss. Bei Wiederholung wird eine Anzeige an den Gemeinderat erstellt. Verstösse gegen das Polizeireglement bestraft der Gemeinderat im Rahmen der gesetzlichen Bestimmungen mit Busse.",
+      "quellen": [
+        "ag_vordemwald_polizeireglement"
+      ]
+    }
+  ]
+}

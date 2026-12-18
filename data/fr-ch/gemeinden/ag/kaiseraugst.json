@@ -1,0 +1,37 @@
+{
+  "id": "kaiseraugst",
+  "kanton": "ag",
+  "bfs": 4252,
+  "uebersetzt_aus": "de",
+  "original": "cad91c2dee85",
+  "name": "Kaiseraugst",
+  "ort": "Kaiseraugst",
+  "in_ort": "à Kaiseraugst",
+  "einleitung": "Kaiseraugst règle la détention des chiens dans le Polizeireglement (règlement de police) commun des communes contractantes de la Regionalpolizei Unteres Fricktal (police régionale).",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "routes, chemins, places, cimetière, installations, forêt",
+      "text": "Il est interdit de laisser courir les chiens sans surveillance. Vous devez tenir votre chien en laisse sur les routes à fort trafic, sur les pistes cyclables et les chemins piétons, sur les places, au cimetière, dans les installations publiques de jeux, de sport, scolaires et les parcs publics, et en forêt. Le droit de la chasse est réservé. État du règlement: 1er juin 2023.",
+      "quellen": [
+        "ag_kaiseraugst_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer",
+      "text": "En dehors des places spécialement aménagées, votre chien ne doit pas souiller le terrain public ni le terrain privé d'autrui. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée.",
+      "quellen": [
+        "ag_kaiseraugst_polr"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende d'ordre CHF 50",
+      "text": "Si vous laissez courir votre chien sans surveillance, l'amende d'ordre est de CHF 50. Il en coûte autant de ne pas tenir un chien en laisse: sur les routes à fort trafic, sur les pistes cyclables et les chemins piétons, sur les places, au cimetière, dans les installations publiques de jeux, de sport, scolaires et les parcs publics et en forêt pendant la période de nidification et de mise bas. Si votre chien importune quelqu'un en raison d'une détention inappropriée, l'amende d'ordre est de CHF 100. État du tarif des amendes: 1er juin 2023.",
+      "quellen": [
+        "ag_kaiseraugst_polr"
+      ]
+    }
+  ]
+}

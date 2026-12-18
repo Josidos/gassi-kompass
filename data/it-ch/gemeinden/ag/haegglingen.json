@@ -1,0 +1,38 @@
+{
+  "id": "haegglingen",
+  "kanton": "ag",
+  "bfs": 4068,
+  "uebersetzt_aus": "de",
+  "original": "a1519ca0f266",
+  "name": "Hägglingen",
+  "ort": "Hägglingen",
+  "in_ort": "a Hägglingen",
+  "einleitung": "Hägglingen disciplina la detenzione dei cani nel Polizeireglement (regolamento di polizia) comune a più Comuni. A questo si aggiungono il Naturschutzreglement (regolamento sulla protezione della natura) e il Friedhofreglement (regolamento cimiteriale) del Comune.",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, piazze, bosco, cimitero",
+      "text": "È vietato lasciare correre i cani senza sorveglianza. Il tuo cane va tenuto al guinzaglio sulle strade a traffico intenso e sulle piazze nonché nel bosco. Restano valide le eccezioni della legislazione sulla caccia. In casi particolari l'esecutivo comunale può ordinare la museruola o l'obbligo di guinzaglio. Stato del Polizeireglement: 1° gennaio 2016. Nei cimiteri è vietato lasciare correre liberi i cani o lasciare che facciano i loro bisogni (Friedhofreglement, valido dal 1° giugno 2021).",
+      "quellen": [
+        "ag_haegglingen_polr",
+        "ag_haegglingen_friedhof"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere su suolo pubblico",
+      "text": "Su suolo pubblico hai l'obbligo, come detentore o detentrice di un cane, di raccogliere gli escrementi e di smaltirli in modo appropriato. Stato del Polizeireglement: 1° gennaio 2016.",
+      "quellen": [
+        "ag_haegglingen_polr"
+      ]
+    },
+    {
+      "titel": "Zone naturali protette",
+      "wert": "non lasciare correre i cani",
+      "text": "Nelle zone naturali protette non devi lasciare correre i cani. Questo vale anche al Birchweiher. Il Naturschutzreglement è valido dal 1° marzo 2009.",
+      "quellen": [
+        "ag_haegglingen_natur"
+      ]
+    }
+  ]
+}

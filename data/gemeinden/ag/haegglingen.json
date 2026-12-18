@@ -1,0 +1,37 @@
+{
+  "id": "haegglingen",
+  "kanton": "ag",
+  "bfs": 4068,
+  "name": "Hägglingen",
+  "ort": "Hägglingen",
+  "in_ort": "in Hägglingen",
+  "geprueft": "2026-12-18",
+  "einleitung": "Hägglingen regelt die Hundehaltung im gemeinsamen Polizeireglement mehrerer Gemeinden. Dazu kommen das Naturschutzreglement und das Friedhofreglement der Gemeinde.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Wald, Friedhof",
+      "text": "Hunde unbeaufsichtigt laufen zu lassen ist verboten. An die Leine gehört dein Hund auf verkehrsreichen Strassen und Plätzen sowie im Wald. Die Ausnahmen der Jagdgesetzgebung bleiben vorbehalten. In speziellen Fällen kann der Gemeinderat einen Maulkorb oder die Leinenpflicht anordnen. Stand des Polizeireglements: 1. Januar 2016. Auf den Friedhöfen ist untersagt, Hunde frei laufen oder ihr Geschäft verrichten zu lassen (Friedhofreglement, gültig ab 1. Juni 2021).",
+      "quellen": [
+        "ag_haegglingen_polr",
+        "ag_haegglingen_friedhof"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln auf öffentlichem Grund",
+      "text": "Auf öffentlichem Grund bist du als Hundehalterin oder Hundehalter verpflichtet, den Kot einzusammeln und zweckmässig zu entsorgen. Stand des Polizeireglements: 1. Januar 2016.",
+      "quellen": [
+        "ag_haegglingen_polr"
+      ]
+    },
+    {
+      "titel": "Naturschutzzonen",
+      "wert": "Hunde nicht laufen lassen",
+      "text": "In den Naturschutzzonen darfst du Hunde nicht laufen lassen. Das gilt auch am Birchweiher. Das Naturschutzreglement ist seit dem 1. März 2009 gültig.",
+      "quellen": [
+        "ag_haegglingen_natur"
+      ]
+    }
+  ]
+}

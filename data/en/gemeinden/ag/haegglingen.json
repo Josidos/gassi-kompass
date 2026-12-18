@@ -1,0 +1,38 @@
+{
+  "id": "haegglingen",
+  "kanton": "ag",
+  "bfs": 4068,
+  "uebersetzt_aus": "de",
+  "original": "a1519ca0f266",
+  "name": "Hägglingen",
+  "ort": "Hägglingen",
+  "in_ort": "in Hägglingen",
+  "einleitung": "Hägglingen regulates dog keeping in the joint Polizeireglement (police regulations) of several municipalities. The municipality's Naturschutzreglement (nature conservation regulations) and Friedhofreglement (cemetery regulations) also apply.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "roads, squares, forest, cemetery",
+      "text": "Letting dogs run around unsupervised is prohibited. Your dog must be kept on a leash (lead) on busy roads and squares and in the forest. The exceptions under hunting legislation still apply. In special cases, the municipal council can order a muzzle or a leash requirement. Status of the Polizeireglement: 1 January 2016. In cemeteries, letting dogs run free or relieve themselves is prohibited (Friedhofreglement, valid from 1 June 2021).",
+      "quellen": [
+        "ag_haegglingen_polr",
+        "ag_haegglingen_friedhof"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up on public land",
+      "text": "On public land, as a dog owner you are obliged to pick up the dog mess and dispose of it properly. Status of the Polizeireglement: 1 January 2016.",
+      "quellen": [
+        "ag_haegglingen_polr"
+      ]
+    },
+    {
+      "titel": "Nature conservation zones",
+      "wert": "do not let dogs run free",
+      "text": "In the nature conservation zones, you must not let dogs run free. This also applies at the Birchweiher. The Naturschutzreglement has been valid since 1 March 2009.",
+      "quellen": [
+        "ag_haegglingen_natur"
+      ]
+    }
+  ]
+}

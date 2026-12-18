@@ -1,0 +1,58 @@
+{
+  "id": "novazzano",
+  "kanton": "ti",
+  "bfs": 5260,
+  "uebersetzt_aus": "it",
+  "original": "b5338556961d",
+  "name": "Novazzano",
+  "ort": "Novazzano",
+  "in_ort": "in Novazzano",
+  "einleitung": "In Novazzano, the dog tax is set out in the Ordinanza municipale concernente la tassa sui cani (municipal ordinance on the dog tax) of 4 May 2026. For dogs off the leash (lead) there is an off-leash dog area, regulated by the Ordinanza municipale Area di svago per cani (municipal ordinance on the off-leash dog area), in force since 21 June 2025.",
+  "freilaufzonen": [
+    {
+      "name": "Off-leash dog area",
+      "marken": [
+        "fenced",
+        "residents only"
+      ],
+      "text": "Fenced green area on plot 233 RFD Novazzano, where dogs can be off the leash. Open every day from 8.00 to 22.00. Only owners and handlers of dogs who live or are resident in the municipality can use it."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ti_novazzano_area"
+  ],
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 115 per year",
+      "text": "The municipality levies an annual tax of CHF 115 for every dog entered in the dog register. The amount includes the share of the animal relief fund (CHF 25) and that of the canton (CHF 40). The tax must be paid within 30 days of notification. Status: municipal ordinance of 4 May 2026.",
+      "quellen": [
+        "ti_novazzano_tassa"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "off-leash area: leash at the entrance and exit",
+      "text": "At the entrance and exit of the off-leash dog area you keep your dog on a leash. Inside the area the dog can be off the leash and without a muzzle, under your control and your complete responsibility. Dogs of breeds whose aggression is not easily controlled stay on the leash and muzzled. Status: ordinance in force since 21 June 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "in the area: children using it as a playground, dogs with contagious diseases",
+      "text": "In the off-leash dog area, entry is forbidden to children who want to use the area as a playground and to dogs with infectious or contagious diseases. Smoking and lighting fires in the open, picnics and disturbing the public peace are also forbidden. The owner of the dog is at least 16 years old or is accompanied by an adult. Status: ordinance in force since 21 June 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up and put in the container",
+      "text": "In the off-leash dog area you pick up the mess and put it in the container provided. After entering or leaving, you close the gate. Status: ordinance in force since 21 June 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kaiseraugst",
+  "kanton": "ag",
+  "bfs": 4252,
+  "uebersetzt_aus": "de",
+  "original": "cad91c2dee85",
+  "name": "Kaiseraugst",
+  "ort": "Kaiseraugst",
+  "in_ort": "in Kaiseraugst",
+  "einleitung": "Kaiseraugst regulates dog keeping in the joint Polizeireglement (police regulations) of the contracting municipalities of the Regionalpolizei Unteres Fricktal (regional police).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "roads, paths, squares, cemetery, facilities, forest",
+      "text": "Letting dogs run around unsupervised is prohibited. Your dog must be kept on a leash (lead) on busy roads, on cycle paths and footpaths, on squares, in the cemetery, in public playgrounds, sports facilities, school grounds and parks, and in the forest. Hunting law still applies. Status of the regulations: 1 June 2023.",
+      "quellen": [
+        "ag_kaiseraugst_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it",
+      "text": "Outside specially equipped areas, your dog must not soil public land or other people's private land. You are obliged to pick up the dog mess and dispose of it properly.",
+      "quellen": [
+        "ag_kaiseraugst_polr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 50",
+      "text": "If you let your dog run around unsupervised, the fixed penalty is CHF 50. It costs the same not to keep a dog on a leash: on busy roads, on cycle paths and footpaths, on squares, in the cemetery, in public playgrounds, sports facilities, school grounds and parks, and in the forest during the breeding and nesting season. If your dog bothers someone because of improper dog keeping, the fixed penalty is CHF 100. Status of the fines tariff: 1 June 2023.",
+      "quellen": [
+        "ag_kaiseraugst_polr"
+      ]
+    }
+  ]
+}

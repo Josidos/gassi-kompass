@@ -1,0 +1,52 @@
+{
+  "id": "flaesch",
+  "kanton": "gr",
+  "bfs": 3951,
+  "name": "Fläsch",
+  "ort": "Fläsch",
+  "in_ort": "in Fläsch",
+  "geprueft": "2026-12-18",
+  "einleitung": "Fläsch regelt die Hundehaltung im Polizeigesetz und in der Ordnungsbussenliste. Die Hundesteuer steht im Steuergesetz der Gemeinde.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 bis 200 für den ersten Hund",
+      "text": "Für jeden Hund, der älter als drei Monate ist und auf dem Gemeindegebiet gehalten wird, zahlst du eine Hundesteuer. Sie beträgt für den ersten Hund CHF 100 bis 200 im Jahr, für jeden weiteren Hund im selben Haushalt CHF 200 bis 400. Den Betrag setzt der Gemeindevorstand fest. Stichtag ist der 31. Dezember. Bezahlen musst du innert 30 Tagen seit Fälligkeit. Das Steuergesetz gilt seit dem 1. Januar 2026.",
+      "quellen": [
+        "gr_flaesch_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Wohngebiet, Wildruhe- und Naturschutzzonen",
+      "text": "Auf dem ganzen Gemeindegebiet darfst du Hunde nicht ohne Aufsicht laufen lassen. Ausserhalb gesicherter Bereiche gehört dein Hund an die Leine im gesamten Wohngebiet, ausser in deinem eigenen, privaten Bereich. Ebenso an der Leine führst du ihn in den Wildruhezonen und Naturschutzzonen (Amphibien-Biotope Tola und Ellwald). Stand des Polizeigesetzes: Teilrevision vom 17. September 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Schule, Gemeindehaus, Friedhof, Sport- und Kinderspielplätze",
+      "text": "Zu öffentlichen Gebäuden und Anlagen wie Schule, Gemeindehaus, Friedhof sowie Sport- und Kinderspielplätzen haben Hunde keinen Zutritt. Ausgenommen sind Invaliden- und Diensthunde. Stand des Polizeigesetzes: Teilrevision vom 17. September 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "aufnehmen und im Abfallbehälter entsorgen",
+      "text": "Hundekot nimmst du auf dem ganzen Gemeindegebiet sofort auf, auf öffentlichem und auf privatem Grund. Entsorgen musst du ihn in den dafür vorgesehenen Abfallbehältern (Robidogs und dergleichen). Stand des Polizeigesetzes: Teilrevision vom 17. September 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbusse CHF 100",
+      "text": "Missachtest du die Aufsichts- oder die Leinenpflicht, beträgt die Ordnungsbusse CHF 100. Gleich viel kostet es, wenn dein Hund Mensch oder Tier gefährdet oder belästigt oder wenn du Hundekot auf öffentlichem oder privatem Grund liegen lässt. Stand der Ordnungsbussenliste: revidiert am 9. November 2020.",
+      "quellen": [
+        "gr_flaesch_bussenliste"
+      ]
+    }
+  ]
+}

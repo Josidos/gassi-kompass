@@ -1,0 +1,47 @@
+{
+  "id": "vordemwald",
+  "kanton": "ag",
+  "bfs": 4287,
+  "uebersetzt_aus": "de",
+  "original": "50f00597c8d3",
+  "name": "Vordemwald",
+  "ort": "Vordemwald",
+  "in_ort": "à Vordemwald",
+  "einleitung": "À Vordemwald, les chiens sont soumis au Polizeireglement (règlement de police) des communes contractantes de la police régionale de Zofingen (Regionalpolizei Zofingen) (en vigueur depuis le 1er juillet 2014, catalogue des amendes d'ordre dans l'état au 1er janvier 2020), au Abfallreglement (règlement sur les déchets) (assemblée communale du 20 novembre 2014) et au Bestattungs- und Friedhofreglement (règlement sur les inhumations et les cimetières) (en vigueur depuis le 1er août 1997).",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "routes, chemins, places, cimetière, installations",
+      "text": "Il est interdit de laisser courir des chiens sans surveillance. Sur les routes à fort trafic, sur les pistes cyclables et les chemins piétons ainsi que sur les places, au cimetière et dans les installations publiques de jeux, de sport, scolaires et de parc, vous tenez votre chien en laisse. En forêt, le droit de la chasse s'applique. État: Polizeireglement des communes contractantes de la police régionale de Zofingen, en vigueur depuis le 1er juillet 2014.",
+      "quellen": [
+        "ag_vordemwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière: les règlements se contredisent",
+      "text": "Le Bestattungs- und Friedhofreglement (règlement sur les inhumations et les cimetières) interdit d'emmener des chiens au cimetière (en vigueur depuis le 1er août 1997). Le Polizeireglement, plus récent (en vigueur depuis le 1er juillet 2014), exige en revanche de tenir les chiens en laisse au cimetière. Les deux textes ne disent pas la même chose.",
+      "quellen": [
+        "ag_vordemwald_friedhofreglement",
+        "ag_vordemwald_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer les crottes",
+      "text": "En tant que détenteur d'animaux, vous veillez à ce que le domaine public et le terrain privé d'autrui, en dehors des emplacements spécialement aménagés, ne soient pas souillés par votre animal. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée. Le conseil communal veille à ce que des Robidogs soient installés à des endroits appropriés et vidés régulièrement. Les Robidogs servent à éliminer les crottes de chien dans les sachets prévus à cet effet. Il est interdit de jeter ces sachets dans les poubelles publiques. État: Polizeireglement en vigueur depuis le 1er juillet 2014, Abfallreglement (règlement sur les déchets) du 20 novembre 2014.",
+      "quellen": [
+        "ag_vordemwald_polizeireglement",
+        "ag_vordemwald_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende d'ordre CHF 100",
+      "text": "Si vous ne tenez pas votre chien en laisse sur les routes à fort trafic, au cimetière ou dans les installations de jeux, de sport et scolaires, l'amende d'ordre est de CHF 100 (Ordnungsbussenkatalog, catalogue des amendes d'ordre, état au 1er janvier 2020). Elle est aussi de CHF 100 pour les infractions aux prescriptions sur la détention d'animaux (Polizeireglement § 18 al. 1 et 2). Les montants s'appliquent en cas de première infraction. En cas de récidive, une dénonciation est adressée au conseil communal. Le conseil communal punit d'une amende les infractions au Polizeireglement, dans le cadre des dispositions légales.",
+      "quellen": [
+        "ag_vordemwald_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "flaesch",
+  "kanton": "gr",
+  "bfs": 3951,
+  "uebersetzt_aus": "de",
+  "original": "812f0dce030d",
+  "name": "Fläsch",
+  "ort": "Fläsch",
+  "in_ort": "in Fläsch",
+  "einleitung": "Fläsch regulates dog keeping in the Polizeigesetz (Police Act) and in the Ordnungsbussenliste (list of fixed penalties). The dog tax is in the municipality's Steuergesetz (Tax Act).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 to 200 for the first dog",
+      "text": "You pay a dog tax for every dog that is older than three months and kept in the municipality. It is CHF 100 to 200 per year for the first dog and CHF 200 to 400 for each additional dog in the same household. The amount is set by the municipal executive (Gemeindevorstand). The reference date is 31 December. You must pay within 30 days of the due date. The Steuergesetz has applied since 1 January 2026.",
+      "quellen": [
+        "gr_flaesch_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "residential area, wildlife quiet zones and nature conservation zones",
+      "text": "Throughout the municipality, you must not let dogs run around unsupervised. Outside secured areas, your dog must be kept on a leash (lead) in the whole residential area, except in your own private area. You also keep it on a leash in the wildlife quiet zones (Wildruhezonen) and nature conservation zones (amphibian biotopes Tola and Ellwald). Status of the Polizeigesetz: partial revision of 17 September 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "school, municipal building, cemetery, sports grounds and children's playgrounds",
+      "text": "Dogs are not allowed in public buildings and facilities such as the school, the municipal building, the cemetery, and sports grounds and children's playgrounds. Assistance dogs for people with disabilities and service dogs are exempt. Status of the Polizeigesetz: partial revision of 17 September 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it in the waste bin",
+      "text": "You pick up dog mess immediately throughout the municipality, on public and on private land. You must dispose of it in the waste bins provided (Robidogs and the like). Status of the Polizeigesetz: partial revision of 17 September 2020.",
+      "quellen": [
+        "gr_flaesch_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 100",
+      "text": "If you breach the supervision or leash requirement, the fixed penalty is CHF 100. It costs the same if your dog endangers or bothers people or animals, or if you leave dog mess on public or private land. Status of the Ordnungsbussenliste: revised on 9 November 2020.",
+      "quellen": [
+        "gr_flaesch_bussenliste"
+      ]
+    }
+  ]
+}

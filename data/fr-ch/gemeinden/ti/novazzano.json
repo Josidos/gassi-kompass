@@ -1,0 +1,58 @@
+{
+  "id": "novazzano",
+  "kanton": "ti",
+  "bfs": 5260,
+  "uebersetzt_aus": "it",
+  "original": "b5338556961d",
+  "name": "Novazzano",
+  "ort": "Novazzano",
+  "in_ort": "à Novazzano",
+  "einleitung": "À Novazzano, l'impôt sur les chiens est fixé dans l'Ordinanza municipale concernente la tassa sui cani (ordonnance municipale concernant l'impôt sur les chiens) du 4 mai 2026. Pour les chiens sans laisse, il existe un espace de liberté pour chiens, réglé par l'Ordinanza municipale Area di svago per cani (ordonnance municipale sur l'espace de liberté pour chiens), en vigueur depuis le 21 juin 2025.",
+  "freilaufzonen": [
+    {
+      "name": "Espace de liberté pour chiens",
+      "marken": [
+        "clôturé",
+        "réservé aux résidents"
+      ],
+      "text": "Espace vert clôturé sur la parcelle 233 RFD Novazzano, où les chiens peuvent rester sans laisse. Ouvert tous les jours de 8.00 à 22.00. Seuls les détenteurs et les conducteurs de chiens domiciliés ou résidant dans la commune peuvent l'utiliser."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ti_novazzano_area"
+  ],
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 115 par an",
+      "text": "La commune perçoit un impôt annuel de CHF 115 pour chaque chien enregistré au registre des chiens. Le montant comprend la part du fonds de secours aux animaux (CHF 25) et celle du canton (CHF 40). L'impôt doit être payé dans les 30 jours suivant la notification. État: ordonnance municipale du 4 mai 2026.",
+      "quellen": [
+        "ti_novazzano_tassa"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "à l'espace de liberté: laisse à l'entrée et à la sortie",
+      "text": "À l'entrée et à la sortie de l'espace de liberté pour chiens, vous tenez le chien en laisse. À l'intérieur de l'espace, le chien peut être sans laisse et sans muselière, sous votre contrôle et sous votre entière responsabilité. Les chiens de races dont l'agressivité ne se contrôle pas facilement restent en laisse et avec une muselière. État: ordonnance en vigueur depuis le 21 juin 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "dans l'espace: enfants comme place de jeux, chiens atteints de maladies contagieuses",
+      "text": "Dans l'espace de liberté pour chiens, l'entrée est interdite aux enfants qui voudraient utiliser l'espace comme place de jeux et aux chiens atteints de maladies infectieuses ou contagieuses. Il est aussi interdit de fumer et d'allumer des feux en plein air, de pique-niquer et de troubler la tranquillité publique. Le détenteur du chien a au moins 16 ans ou est accompagné d'un adulte. État: ordonnance en vigueur depuis le 21 juin 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à ramasser et à déposer dans le conteneur",
+      "text": "Dans l'espace de liberté pour chiens, vous ramassez les crottes et les déposez dans le conteneur prévu à cet effet. Après être entré ou sorti, vous fermez le portail. État: ordonnance en vigueur depuis le 21 juin 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    }
+  ]
+}

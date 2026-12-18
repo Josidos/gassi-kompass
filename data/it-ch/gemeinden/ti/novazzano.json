@@ -1,0 +1,57 @@
+{
+  "id": "novazzano",
+  "kanton": "ti",
+  "bfs": 5260,
+  "name": "Novazzano",
+  "ort": "Novazzano",
+  "in_ort": "a Novazzano",
+  "geprueft": "2026-12-18",
+  "einleitung": "A Novazzano la tassa sui cani è fissata nell'ordinanza municipale concernente la tassa sui cani del 4 maggio 2026. Per i cani senza guinzaglio c'è un'area di svago, regolata dall'ordinanza municipale Area di svago per cani, in vigore dal 21 giugno 2025.",
+  "freilaufzonen": [
+    {
+      "name": "Area di svago per cani",
+      "marken": [
+        "recintata",
+        "solo residenti"
+      ],
+      "text": "Area verde recintata al mappale 233 RFD Novazzano, dove i cani possono stare senza guinzaglio. Aperta tutti i giorni dalle 8.00 alle 22.00. Possono usarla solo i detentori e i conduttori di cani domiciliati o residenti nel Comune."
+    }
+  ],
+  "freilaufzonen_quellen": [
+    "ti_novazzano_area"
+  ],
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 115 all'anno",
+      "text": "Il Comune preleva una tassa annuale di CHF 115 per ogni cane registrato all'anagrafe canina. L'importo comprende la quota del Fondo per il soccorso degli animali (CHF 25) e quella dello Stato (CHF 40). La tassa si paga entro 30 giorni dalla notifica. Stato: ordinanza municipale del 4 maggio 2026.",
+      "quellen": [
+        "ti_novazzano_tassa"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "all'area di svago: guinzaglio all'entrata e all'uscita",
+      "text": "All'entrata e all'uscita dell'area di svago per cani devi tenere il cane al guinzaglio. All'interno dell'area il cane può stare senza guinzaglio e senza museruola, sotto il tuo controllo e la tua completa responsabilità. I cani di razze la cui aggressività non può essere facilmente tenuta sotto controllo restano al guinzaglio e con la museruola. Stato: ordinanza in vigore dal 21 giugno 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "nell'area: bambini come parco giochi, cani con malattie contagiose",
+      "text": "Nell'area di svago per cani è vietato l'ingresso ai bambini per usare l'area come parco giochi e ai cani portatori di malattie infettive o contagiose. È vietato anche fumare e accendere fuochi all'aperto, fare pic nic e disturbare la quiete pubblica. Il detentore del cane ha almeno 16 anni oppure è accompagnato da un adulto. Stato: ordinanza in vigore dal 21 giugno 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e depositare nel contenitore",
+      "text": "Nell'area di svago per cani raccogli gli escrementi e li depositi nell'apposito contenitore. Dopo essere entrato o uscito, chiudi il cancello. Stato: ordinanza in vigore dal 21 giugno 2025.",
+      "quellen": [
+        "ti_novazzano_area"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,16 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, Stapel 20
+
+- 8 weitere Gemeinden in vier Sprachen, jetzt 461: Kaiseraugst, Hägglingen, Birmenstorf (AG), Fläsch, Roveredo (GR), Lauwil, Rickenbach (BL), Delley-Portalban.
+- Zu wenig lokale Angaben: Holderbank (AG), Vaz/Obervaz, Langnau am Albis, Russin, Rossinière, Vullierens, Villars-Sainte-Croix, Moudon und Faoug (Reglement ohne Genehmigungsvermerk), Rivaz, Sullens, Damphreux-Lugnez (Genehmigungsvermerk leer).
+
+## 2026-12-18: Alle Gemeinden, Stapel 19
+
+- 8 weitere Gemeinden in vier Sprachen, jetzt 453: Soubey, Rossemaison, Novazzano, Gravesano, Cadempino, Ronco sopra Ascona, Vordemwald, Brittnau.
+- Zu wenig lokale Angaben: Fétigny-Ménières (Reglement nur für die frühere Gemeinde Ménières, Genehmigung unlesbar), Guggisberg, Massongex, Mörel-Filet, Troistorrents, Oppens, Vaulion, La Praz, Premier und Founex (Reglement ohne Genehmigungsvermerk), Echichens, Rennaz.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 18
 
 - 8 weitere Gemeinden in vier Sprachen, jetzt 445: Niederdorf, Häfelfingen, Obersiggenthal, Oberrohrdorf, Killwangen, Stabio, Bedretto, Concise.
@@ -31,14 +41,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - 17 weitere Gemeinden in vier Sprachen, jetzt 409: Schwaderloch, Densbüren, Böztal, Eiken, Zuzgen, Cornol, Froideville, Lonay, Riaz, Boécourt, Pfeffingen, Diegten, Domleschg, Silvaplana, Stetten (AG), Pompaples, Vucherens.
 - Zu wenig lokale Angaben: Bougy-Villars, Bätterkinden, Hefenhofen, Hasle bei Burgdorf, Gebenstorf, Wileroltigen, Walliswil bei Niederbipp, Nidau, Randa, Vernayaz, Montagny (FR), Confignon, Dizy und Allaman (Reglement ohne lesbaren Genehmigungsvermerk), Champéry.
-
-## 2026-12-18: Alle Gemeinden, Stapel 9
-
-- 5 weitere Gemeinden in vier Sprachen, jetzt 392: Mandach, Tannay, Lausen, Dompierre (VD), Mervelier. Entwürfe teils von Codex, teils von Claude, Übersetzung von Codex, alles von Claude gelesen.
-- Zu wenig lokale Angaben: Lully (VD), Rüegsau, Commugny, Vugelles-La Mothe, Jorat-Mézières, Zollikofen, Radelfingen, Frutigen, Rorschacherberg, Niederhasli, Saicourt.
-
-## 2026-12-18: Alle Gemeinden, Stapel 8
-
-- 6 weitere Gemeinden in vier Sprachen, jetzt 387: Pura, Renan (BE), Cureglia, Saxon, Manno, Echallens. Erstmals von Codex übersetzt, von Claude gelesen und vereinheitlicht.
-- Zu wenig lokale Angaben: Rüschlikon, Kirchlindach, Oberburg, Aegerten, Fraubrunnen, Balsthal, Valbroye, Valeyres-sous-Rances, Grono (nur alte Erlasse vor der Fusion), Tartegnin (Polizeireglement 2024 ohne Genehmigungsvermerk).
 
