@@ -134,18 +134,22 @@
     }
     return drin;
   }
+  // Überlappen sich Flächen, gilt die strengste: Hundeverbot vor Leinenpflicht vor Freilauf.
+  // Die Stadt führt das Verbot in ihrer Liste zuletzt, darum nie einfach den ersten Treffer nehmen.
+  function strenge(z) { return z.art === 'verbot' ? 2 : z.art === 'leine' ? 1 : 0; }
   function zoneAn(lat, lng) {
     if (!ebenen.zonen || !karte.hasLayer(ebenen.zonen)) return null;
+    var beste = null;
     for (var i = 0; i < zonen.length; i++) {
       var z = zonen[i];
-      if (!z.b.contains([lat, lng])) continue;
+      if (!z.b.contains([lat, lng]) || (beste && strenge(z) <= strenge(beste))) continue;
       for (var t = 0; t < z.teile.length; t++) {
         var drin = false;
         z.teile[t].forEach(function (r) { if (imRingLL(r, lat, lng)) drin = !drin; });
-        if (drin) return z;
+        if (drin) { beste = z; break; }
       }
     }
-    return null;
+    return beste;
   }
   function zonenLaden() {
     if (!K.zonen || !ebenen.zonen || !karte.hasLayer(ebenen.zonen) || karte.getZoom() < 11) return;
@@ -164,7 +168,7 @@
             weight: art === 'verbot' ? 1.5 : 2, fillOpacity: art === 'leine' ? 0.3 : 0.45,
             dashArray: (z.z === 8 || z.z === 9 || z.z === 12) ? '6 5' : null
           }).addTo(ebenen.zonen);
-          zonen.push({ z: z, teile: teile, b: form.getBounds(), Z: Z });
+          zonen.push({ z: z, teile: teile, b: form.getBounds(), Z: Z, art: art });
         });
         wurzel.setAttribute('data-zonen', String(zonen.length));  // für den Test
         letzter = '';

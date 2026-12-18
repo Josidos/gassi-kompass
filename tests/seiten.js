@@ -490,7 +490,7 @@ function datei(url) {
     if (fs.existsSync(path.join(ROOT, 'wegnetz', 'index.json'))) {
       if (await p.isHidden('[data-gp]')) fehler.push(`${s}: Der Gassi-Planer erscheint nach dem Laden der Karte nicht`);
       else {
-        await p.evaluate(() => document.querySelector('[data-gk]')._karte.setView([47.074, 7.306], 15, { animate: false }));
+        await p.evaluate(() => { document.querySelector('[data-gk]')._karte.setView([47.074, 7.306], 15, { animate: false }); });
         await p.fill('#gp-distanz', '3');
         await p.click('[data-gp-planen]');
         await p.waitForFunction(() => document.querySelector('[data-gp]').hasAttribute('data-gp-km'), null, { timeout: 20000 }).catch(() => {});
@@ -498,6 +498,20 @@ function datei(url) {
         if (!(m >= 2000 && m <= 5000)) fehler.push(`${s}: Der Gassi-Planer plant bei Lyss für 3 km eine Route von ${m} m`);
       }
     }
+    // Hundezonen der Stadt Zürich: Liegt das Kreuz in zwei Flächen, nennt die Karte die strengste. An beiden Punkten
+    // überlappt eine Leinenpflicht (Bullingerhof, GZ Hirzenbach) ein Hundeverbot, die Stadt führt das Verbot zuletzt.
+    if (await p.$('[data-gk-ebene="zonen"]')) {
+      await p.evaluate(() => { const k = document.querySelector('[data-gk-ebene="zonen"]'); if (!k.checked) k.click(); });
+      const T = JSON.parse(await p.getAttribute('[data-gk]', 'data-texte'));
+      for (const [lat, lng, name] of [[47.379713, 8.513575, 'Bullingerhof'], [47.402411, 8.592179, 'Heerenschürli Sportanlage Umgebung']]) {
+        await p.evaluate(([a, b]) => { document.querySelector('[data-gk]')._karte.setView([a, b], 17, { animate: false }); }, [lat, lng]);
+        await p.waitForFunction(([h, n]) => { const b = [...document.querySelectorAll('[data-gk-panel] .gk-block')].find(x => (x.querySelector('h4') || {}).textContent === h);
+                                              return b && b.querySelector('.gk-gross').textContent === n; }, [T.zone_h, name], { timeout: 10000 }).catch(() => {});
+        const z = await p.evaluate(h => { const b = [...document.querySelectorAll('[data-gk-panel] .gk-block')].find(x => (x.querySelector('h4') || {}).textContent === h);
+                                          return b ? [b.querySelector('.gk-gross').textContent, b.querySelectorAll('p')[1].textContent] : null; }, T.zone_h);
+        if (!z || z[0] !== name || z[1] !== T.zone['1']) fehler.push(`${s}: Bei ${lat}, ${lng} nennt die Karte «${z ? z.join(': ') : 'keine Zone'}» statt «${name}: ${T.zone['1']}»`);
+      }
+    } else fehler.push(`${s}: Die Ebene «Hundezonen der Stadt Zürich» fehlt`);
     const andere = fremd.filter(u => !u.startsWith(KACHELN));
     if (andere.length) fehler.push(`${s}: Die Gassi-Karte ruft ausser wmts.geo.admin.ch noch ab: ${andere[0]}`);
     if (!fremd.some(u => u.startsWith(KACHELN))) fehler.push(`${s}: Die Gassi-Karte hat keine Kartenbilder angefordert`);

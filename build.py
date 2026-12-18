@@ -3568,7 +3568,7 @@ TEXTE["it"]["gk"] = {
     "lesen": [("wald", "Bosco: è il Cantone a stabilire se e quando il cane deve stare al guinzaglio. Che cosa vale nel punto scelto è indicato sotto la mappa."),
               ("wrz", "Zone di quiete: questa mappa non le mostra, la mappa della Confederazione sì. Nelle zone giuridicamente vincolanti puoi percorrere solo gli itinerari e i sentieri segnati. Nelle zone raccomandate i sentieri sono una raccomandazione. L'UFAM stesso indica che i dati sono lacunosi."),
               ("jagd", "Bandite federali e riserve di uccelli della Confederazione: {bund}"),
-              ("herden", "Alpeggi con cani da protezione delle greggi: su questi pascoli dei cani proteggono una mandria dagli attacchi, soprattutto dei lupi. Per lo più si tratta di pecore o capre, a volte di bovini. Dati dell'UFAM per il 2026."),
+              ("herden", "Alpeggi con cani da protezione delle greggi: su questi pascoli dei cani proteggono un gregge dagli attacchi, soprattutto dei lupi. Per lo più si tratta di pecore o capre, a volte di bovini. Dati dell'UFAM per il 2026."),
               ("schutz", "Paludi, zone golenali e siti di riproduzione di anfibi d'importanza nazionale (inventari federali). Che cosa vale per i cani lo stabilisce il Cantone. Sul posto valgono i cartelli."),
               ("zonen", "Zone per cani della città di Zurigo: verde area di svago, ruggine obbligo di guinzaglio, tratteggiato obbligo di guinzaglio in determinati periodi, scuro divieto per i cani. Se la croce è in una zona, la zona è indicata sotto la mappa. Dati della Città, stato al {stand}."),
               ("gemeinden", "Confini comunali: le regole sotto la mappa sono quelle del luogo più vicino. Vicino a un confine può essere competente il Comune vicino.")],
