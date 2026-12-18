@@ -889,3 +889,6 @@ thead th a{text-underline-offset:2px}
   .hero.mit-lage>:not(.ch-lage):not(.titel-zeile),.hero.mit-lage h1{max-width:calc(100% - 290px)}
 }
 @media print{.ch-karte,.ch-lage{display:none!important}}
+.gk-muster.herden{border-color:#d9822b;background:#f7c37e}
+.gk-muster.schutz{border-color:#00866b;background:linear-gradient(135deg,#7fd1b9 50%,#8fdcef 50%)}
+.gk-muster.zonen{border-color:var(--k-frei);background:linear-gradient(135deg,color-mix(in srgb,var(--k-frei) 50%,#fff) 50%,color-mix(in srgb,var(--k-leine) 35%,#fff) 50%)}
