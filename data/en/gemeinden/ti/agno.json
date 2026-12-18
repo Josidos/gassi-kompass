@@ -1,0 +1,46 @@
+{
+  "id": "agno",
+  "kanton": "ti",
+  "bfs": 5141,
+  "uebersetzt_aus": "it",
+  "original": "bc43022106bf",
+  "name": "Agno",
+  "ort": "Agno",
+  "in_ort": "in Agno",
+  "einleitung": "In Agno the local rules for dogs are based on the Ordinanza municipale concernente la custodia dei cani (municipal ordinance on keeping dogs) of 25 March 2019. Article 17 on the fee was amended by the municipal council (Municipio) on 26 January 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 115 for all breeds",
+      "text": "The annual dog fee is CHF 115 for all breeds. The amount includes the cantonal share and the share for the Fondo soccorso animali (animal relief fund). The municipal council amended article 17 of the ordinance on keeping dogs by a resolution of 26 January 2026. The amendment is in force retroactively from 1 January 2026, subject to any appeals.",
+      "quellen": [
+        "ti_agno_modifica_tassa"
+      ]
+    },
+    {
+      "titel": "Dog socialisation area",
+      "wert": "Via Campagna, from 8.00 to 21.00",
+      "text": "In Agno there is a dog socialisation area in Via Campagna. Access is allowed only to dogs of owners who live in the municipality and are properly registered. Dogs of breeds subject to restrictions and females in heat and in dioestrus are excluded. The area is open from Monday to Saturday, from 8.00 to 21.00, excluding public holidays. If other dogs are waiting, you may stay for 30 minutes at most. There may be at most 6 dogs at the same time. The person who brings the dog must be at least 16 years old or be accompanied by an adult. On entering and leaving, you keep your dog on a leash (lead): you may only let it off inside. Pick up the dog mess and put it in the bin provided.",
+      "quellen": [
+        "ti_agno_area_pagina",
+        "ti_agno_area_disposizioni"
+      ]
+    },
+    {
+      "titel": "Barking",
+      "wert": "avoid continuous or repeated barking",
+      "text": "Dog owners must avoid continuous or repeated barking. In case of repeated nuisance, the municipal council may order the owner to remove the animals. Breaches of the municipal ordinance on suppressing disturbing noise are punished with a fine of up to CHF 10'000.",
+      "quellen": [
+        "ti_agno_rumori"
+      ]
+    },
+    {
+      "titel": "Lost dog",
+      "wert": "CHF 50 for recovery",
+      "text": "For the operation to recover a lost dog, the municipality charges a fee of CHF 50. The rate is in the ordinance on fees for municipal services, in force from 1 January 2026.",
+      "quellen": [
+        "ti_agno_tasse_servizi"
+      ]
+    }
+  ]
+}

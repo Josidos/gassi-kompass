@@ -1,0 +1,37 @@
+{
+  "id": "rorbas",
+  "kanton": "zh",
+  "bfs": 68,
+  "uebersetzt_aus": "de",
+  "original": "c9ea2722ca73",
+  "name": "Rorbas",
+  "ort": "Rorbas",
+  "in_ort": "a Rorbas",
+  "einleitung": "Rorbas disciplina gli escrementi dei cani e i cani sulle superfici agricole nella Polizeiverordnung (ordinanza di polizia) del 23 giugno 2011.",
+  "karten": [
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere gli escrementi",
+      "text": "I detentori di cani devono raccogliere gli escrementi dei cani (Polizeiverordnung, art. 35). Chi detiene animali provvede inoltre a far sì che non sporchino né strade, né marciapiedi, né parchi, né superfici agricole coltivate, né giardini e proprietà di terzi. Le sporcizie vengono eliminate immediatamente.",
+      "quellen": [
+        "zh_rorbas_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "superfici agricole utili nel periodo di vegetazione",
+      "text": "Sulle superfici agricole utili è vietato accedere con i cani e lasciarli correre durante il periodo di vegetazione (Polizeiverordnung, art. 35).",
+      "quellen": [
+        "zh_rorbas_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 50",
+      "text": "Secondo l'elenco delle multe disciplinari di Rorbas, la mancata eliminazione delle sporcizie causate da animali costa CHF 50 (art. 35). Costa altrettanto l'accesso non autorizzato con cani o il fatto di lasciarli correre sulle superfici agricole utili durante il periodo di vegetazione.",
+      "quellen": [
+        "zh_rorbas_bussenliste"
+      ]
+    }
+  ]
+}

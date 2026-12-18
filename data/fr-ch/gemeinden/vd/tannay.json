@@ -1,0 +1,51 @@
+{
+  "id": "tannay",
+  "kanton": "vd",
+  "bfs": 5729,
+  "name": "Tannay",
+  "ort": "Tannay",
+  "in_ort": "à Tannay",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "sur la voie publique et dans tous les lieux accessibles au public",
+      "text": "Vous devez tenir votre chien en laisse sur la voie publique et dans tout lieu accessible au public. Cette règle s'applique aussi dans les jardins, les parcs publics et sur les terrains de sport. La Municipalité détermine les autres lieux et locaux où la laisse est obligatoire (règlement de police du 30.06.2010).",
+      "quellen": [
+        "vd_tannay_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et magasins d'alimentation",
+      "text": "Vous ne pouvez pas entrer avec votre chien dans les cimetières ni dans les magasins d'alimentation. La Municipalité détermine les autres lieux et locaux interdits aux chiens (règlement de police du 30.06.2010).",
+      "quellen": [
+        "vd_tannay_police"
+      ]
+    },
+    {
+      "titel": "Déjections canines",
+      "wert": "sacs « BRAVO » à disposition",
+      "text": "La Commune vous prie d'utiliser les sacs « BRAVO » mis à disposition à différents endroits de la commune pour éviter que votre chien ne souille les bords des chemins et les cultures agricoles.",
+      "quellen": [
+        "vd_tannay_recensement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "formulaire communal F4",
+      "text": "Pour annoncer votre chien, la Commune met à votre disposition le formulaire F4. Si vous achetez ou recevez un chien, vous devez l'annoncer dans les 15 jours.",
+      "quellen": [
+        "vd_tannay_recensement"
+      ]
+    },
+    {
+      "titel": "Collier",
+      "wert": "nom et domicile du propriétaire",
+      "text": "Votre chien doit porter un collier indiquant le nom et le domicile de son propriétaire. Tout chien trouvé sans collier ou sans puce électronique est saisi et mis en fourrière officielle (règlement de police du 30.06.2010).",
+      "quellen": [
+        "vd_tannay_police"
+      ]
+    }
+  ]
+}

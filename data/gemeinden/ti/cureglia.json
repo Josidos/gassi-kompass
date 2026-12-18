@@ -1,0 +1,59 @@
+{
+  "id": "cureglia",
+  "kanton": "ti",
+  "bfs": 5180,
+  "uebersetzt_aus": "it",
+  "original": "6b07fd158d8f",
+  "name": "Cureglia",
+  "ort": "Cureglia",
+  "in_ort": "in Cureglia",
+  "hinweis_heute": "In Cureglia musst du deinen Hund auf öffentlichen Strassen und Plätzen, auf Sportplätzen und in öffentlichen Parks und Gärten ständig an der Leine führen.",
+  "einleitung": "In Cureglia stehen die örtlichen Regeln für Hunde in der Ordinanza municipale sulla custodia dei cani (Gemeindeverordnung über die Hundehaltung) vom 16. März 2010. Für die Parks und das Schulareal gilt die Verordnung vom 12. September 2023, die Hundetaxe ist in der Gemeindeverordnung vom 3. Februar 2026 geregelt.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 110 pro Hund und Jahr",
+      "text": "In Cureglia beträgt die Hundetaxe CHF 110 pro Jahr für jeden gehaltenen Hund. Darin enthalten sind CHF 40 für den Kanton und CHF 25 für den Fondo per il soccorso degli animali (Tierhilfefonds). Wenn du während des Jahres den Wohnsitz wechselst, ist die Taxe nur einmal geschuldet. Mit der Zahlungsquittung der Gemeinde, in der du deinen Hund zuvor gehalten hast, kannst du die Befreiung geltend machen. Stand der Verordnung: Beschluss des Gemeinderats vom 3. Februar 2026, in Kraft nach Eintritt der Rechtskraft.",
+      "quellen": [
+        "ti_cureglia_tassa"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "ständig, Strassen, Plätze, Sportplätze, Parks",
+      "text": "Es ist streng verboten, deinen Hund auf öffentlichen Strassen, auf Plätzen, auf Schularealen, auf offenen oder eingezäunten Sportplätzen und in öffentlichen Parks und Gärten unbeaufsichtigt streunen zu lassen. Unabhängig von seiner Rasse und seinem Wesen musst du deinen Hund deshalb ständig an der Leine führen, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren aufgesucht werden. In Randgebieten oder auf offenem Land musst du ihn ständig beaufsichtigen, zurückrufen und wenn nötig an die Leine nehmen. Während ihres Einsatzes können Herdenschutzhunde und Hütehunde, Rettungshunde, Hunde der Polizei, der Guardie di confine (Grenzwachtkorps) und der Armee, Hunde für Menschen mit Behinderungen und Jagdhunde von dieser Pflicht ausgenommen sein. Stand der Verordnung: 16. März 2010.",
+      "quellen": [
+        "ti_cureglia_custodia",
+        "ti_cureglia_detentori"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "gemäss den Schildern vor Ort, in Parks nur an der Leine",
+      "text": "Der Gemeinderat (Municipio) kann Hunden auch an der Leine jederzeit durch Schilder den Zutritt zu bestimmten Gebieten, Strassen, öffentlichen Parks oder Gärten verbieten. In Parks, auf Kinderspielplätzen, auf Spielfeldern und auf dem Schulareal sind Hunde nur dort zugelassen, wo es nicht ausdrücklich verboten ist, und unter der Bedingung, dass sie an der Leine geführt werden (Verordnung vom 12. September 2023).",
+      "quellen": [
+        "ti_cureglia_custodia",
+        "ti_cureglia_parchi"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort einsammeln, Mindestbusse CHF 250",
+      "text": "Auf öffentlichem oder dem öffentlichen Verkehr zugänglichem Grund und auch auf landwirtschaftlich genutzten Wiesen oder Weiden musst du den Kot deines Hundes sofort mit den am besten geeigneten Hilfsmitteln (Plastikbeutel, Schaufel) einsammeln. Dafür musst du das nötige Material immer dabeihaben. Wo vorhanden, kannst du die von der Gemeinde bereitgestellten Beutel verwenden. Der Kot gehört in verschlossenen Beuteln in die dafür vorgesehenen Behälter oder, wenn solche fehlen, in die Abfallbehälter. In Parks musst du ihn sofort einsammeln. Die Mindestbusse für nicht eingesammelten Kot beträgt CHF 250. Die Gemeinde hat auf dem Gemeindegebiet Behälter mit speziellen Beuteln aufgestellt.",
+      "quellen": [
+        "ti_cureglia_custodia",
+        "ti_cureglia_parchi",
+        "ti_cureglia_detentori"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 20'000",
+      "text": "Verstösse gegen die Verordnung über die Hundehaltung werden mit einer Busse von bis zu CHF 20'000 bestraft. Der Gemeinderat bestraft insbesondere die Missachtung der Leinenpflicht, das Nichteinsammeln des Kots und das Betreten verbotener Bereiche. Für Verstösse gegen die Verordnung über die Parks und das Schulareal beträgt die Busse bis zu CHF 10'000.",
+      "quellen": [
+        "ti_cureglia_custodia",
+        "ti_cureglia_parchi"
+      ]
+    }
+  ]
+}

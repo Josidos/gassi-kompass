@@ -1,0 +1,52 @@
+{
+  "id": "zurzach",
+  "kanton": "ag",
+  "bfs": 4324,
+  "name": "Zurzach",
+  "ort": "Zurzach",
+  "in_ort": "in Zurzach",
+  "geprueft": "2026-12-17",
+  "einleitung": "Zurzach regelt die Hundehaltung im gemeinsamen Polizeireglement der Gemeinden im Zurzibiet.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120, Rechnung im Mai",
+      "text": "Die Hundetaxe beträgt CHF 120. Die Gemeinde stellt sie jährlich im Mai in Rechnung, für die Zeit von Mai bis April des Folgejahres. Taxpflichtig sind alle Hunde ab dem dritten Lebensmonat.",
+      "quellen": [
+        "ag_zurzach_hunde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen bei der Wohnsitzgemeinde",
+      "text": "Deinen Hund meldest du ab dem dritten Lebensmonat innert 10 Tagen bei deiner Wohnsitzgemeinde an und gibst eine Kopie des Hundeausweises (Heimtierausweis oder Impfpass) ab. Das gilt auch für Namens- und Adressänderungen, Halterwechsel und den Tod des Hundes. Beim ersten Hund eröffnet dir die Gemeinde in AMICUS, der nationalen Datenbank für Hunde, ein Benutzerkonto. In den folgenden Tagen bekommst du Personen-ID und Passwort. Die Tierärztin oder der Tierarzt braucht deine Personen-ID, um den Chip deines Hundes in AMICUS zu registrieren. Das Gemeindebüro erreichst du unter +41 56 269 71 11.",
+      "quellen": [
+        "ag_zurzach_hunde"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Begegnungen, Schul-, Sport-, Friedhofanlagen, Wald",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. Bei Begegnungen mit Menschen und Tieren führst du ihn an der Leine. Ausgenommen sind Hunde auf privatem, nicht öffentlich zugänglichem Areal. Bei Schul-, Sport- und Friedhofanlagen sowie auf öffentlichen Spiel- und Grünflächen und in Kurparks gehört der Hund zwingend an die Leine. Auch an den von der Gemeinde bezeichneten Orten führst du ihn an der Leine. Im Wald und am Waldrand gilt das vom 1. April bis 31. Juli. In der übrigen Zeit darf er auf Waldstrassen unter direkter Aufsicht ohne Leine geführt werden. Stand des Reglements: 15. Mai 2025.",
+      "quellen": [
+        "ag_zurzach_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln, in Behältern deponieren",
+      "text": "Als Hundehalter bist du verpflichtet, den Hundekot einzusammeln und in den dafür bestimmten Behältern zu deponieren (Polizeireglement, § 33).",
+      "quellen": [
+        "ag_zurzach_polr"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100",
+      "text": "Im Ordnungsbussenkatalog des Polizeireglements steht bei den Tatbeständen zum Hundewesen jeweils CHF 100. Dazu gehören die Verletzung der Leinen- und Führpflicht, die Verletzung der Aufnahme- und Entsorgungspflicht von Hundekot, das unbeaufsichtigte Laufenlassen und die Missachtung eines Hundeverbots. Stand des Ordnungsbussenkatalogs: Revision vom 1. Januar 2022.",
+      "quellen": [
+        "ag_zurzach_polr"
+      ]
+    }
+  ]
+}

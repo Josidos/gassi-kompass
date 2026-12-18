@@ -1,0 +1,37 @@
+{
+  "id": "rorbas",
+  "kanton": "zh",
+  "bfs": 68,
+  "uebersetzt_aus": "de",
+  "original": "c9ea2722ca73",
+  "name": "Rorbas",
+  "ort": "Rorbas",
+  "in_ort": "à Rorbas",
+  "einleitung": "Rorbas règle les crottes de chien et les chiens sur les surfaces agricoles dans la Polizeiverordnung (ordonnance de police) du 23 juin 2011.",
+  "karten": [
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser les crottes",
+      "text": "Les détenteurs de chiens doivent ramasser les crottes de chien (Polizeiverordnung, art. 35). Quiconque détient des animaux veille en outre à ce qu'ils ne souillent ni les routes, ni les trottoirs, ni les parcs, ni les surfaces agricoles cultivées, ni les jardins et la propriété de tiers. Les souillures sont éliminées immédiatement.",
+      "quellen": [
+        "zh_rorbas_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "surfaces agricoles utiles en période de végétation",
+      "text": "Il est interdit, pendant la période de végétation, d'entrer sur les surfaces agricoles utiles avec des chiens et de les y laisser courir (Polizeiverordnung, art. 35).",
+      "quellen": [
+        "zh_rorbas_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 50",
+      "text": "Selon la liste des amendes d'ordre de Rorbas, le fait de ne pas éliminer les souillures causées par des animaux coûte CHF 50 (art. 35). Le fait d'entrer sans autorisation sur des surfaces agricoles utiles avec des chiens ou de les y laisser courir pendant la période de végétation coûte autant.",
+      "quellen": [
+        "zh_rorbas_bussenliste"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "fisibach",
+  "kanton": "ag",
+  "bfs": 4306,
+  "uebersetzt_aus": "de",
+  "original": "debd683f6cd2",
+  "name": "Fisibach",
+  "ort": "Fisibach",
+  "in_ort": "à Fisibach",
+  "einleitung": "Fisibach règle la détention de chiens dans le Polizeireglement der Gemeinden im Zurzibiet (règlement de police commun des communes du Zurzibiet).",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "rencontres, installations scolaires, sportives et de cimetière, forêt",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Lors de rencontres entre personnes et animaux, vous devez le tenir en laisse. Font exception les chiens sur un terrain privé non accessible au public. Dans le périmètre des installations scolaires, sportives et de cimetière, sur les aires de jeu et les espaces verts publics et dans les parcs thermaux, l'obligation de laisse s'applique impérativement. Aux endroits désignés par la commune, vous devez aussi tenir votre chien en laisse. En forêt et en lisière de forêt, l'obligation de laisse s'applique du 1er avril au 31 juillet. Le reste du temps, les chiens peuvent être conduits sans laisse sur les chemins forestiers sous surveillance directe.",
+      "quellen": [
+        "ag_fisibach_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et jeter dans les récipients",
+      "text": "En tant que détenteur de chien, vous devez ramasser les crottes de chien et les déposer dans les récipients prévus à cet effet (Polizeireglement, § 33).",
+      "quellen": [
+        "ag_fisibach_polr"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière",
+      "text": "Dans l'enceinte du cimetière de Fisibach, il est interdit d'amener des chiens et de les laisser courir.",
+      "quellen": [
+        "ag_fisibach_friedhof"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100",
+      "text": "Le catalogue des amendes d'ordre du Polizeireglement indique chaque fois CHF 100 pour les infractions relatives aux chiens. Cela comprend la violation de l'obligation de tenir en laisse et de conduire, la violation de l'obligation de ramasser et d'éliminer les crottes de chien, le fait de laisser un chien courir sans surveillance et le non-respect d'une interdiction de chiens. État du catalogue des amendes d'ordre : révision du 1er janvier 2022.",
+      "quellen": [
+        "ag_fisibach_polr"
+      ]
+    }
+  ]
+}

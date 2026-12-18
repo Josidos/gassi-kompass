@@ -1,0 +1,44 @@
+{
+  "id": "ormont-dessous",
+  "kanton": "vd",
+  "bfs": 5410,
+  "name": "Ormont-Dessous",
+  "ort": "Ormont-Dessous",
+  "in_ort": "à Ormont-Dessous",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 200 par an, dont CHF 100 communal",
+      "text": "L'impôt sur les chiens se monte à CHF 200 : CHF 100 d'impôt cantonal et CHF 100 d'impôt communal. La taxe est annuelle et peut être fractionnée selon la durée de garde de l'animal. Elle doit être acquittée en cas d'entrée en possession d'un animal en cours d'année ou dès que l'animal a atteint l'âge de 3 mois.",
+      "quellen": [
+        "vd_ormontdessous_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "contrôle des habitants, dans les deux semaines",
+      "text": "Vous inscrivez votre chien auprès du contrôle des habitants (tél. 024 491 01 13), muni du carnet de vaccination ou à défaut du passeport ou de l'acte d'achat, et de l'attestation des cours pratiques. Selon le règlement de police de 2020 (art. 89), tout détenteur annonce à l'autorité communale compétente, dans les deux semaines, la naissance, l'acquisition, la cession ou la mort de l'animal, ainsi que tout changement d'adresse.",
+      "quellen": [
+        "vd_ormontdessous_chiens",
+        "vd_ormontdessous_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser sur tout le territoire communal",
+      "text": "Les propriétaires de chien sont tenus de ramasser les déjections sur tout le territoire communal et de les déposer dans les endroits prévus à cet effet, sauf pour les chiens d'utilité publique (art. 89). Les détenteurs d'animaux doivent aussi empêcher leurs animaux de salir la voie publique, les trottoirs, les parcs et les promenades ; ceux qui ramassent immédiatement les souillures ne sont pas punissables (art. 88). Une amende d'ordre de CHF 150 est prévue pour déposer, répandre ou déverser des excréments humains ou animaux sur le domaine public ou ses abords (art. 11 bis). Règlement de 2020.",
+      "quellen": [
+        "vd_ormontdessous_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, écoles, commerces d'alimentation, marchés, bains",
+      "text": "Les détenteurs d'animaux doivent prendre toute mesure utile pour empêcher leurs animaux de pénétrer dans les cimetières, les préaux et les terrains scolaires, les commerces d'alimentation, les marchés et les établissements de bains publics (art. 88). La Municipalité peut en plus définir des lieux publics dont l'accès est interdit aux chiens (art. 89). Règlement de 2020.",
+      "quellen": [
+        "vd_ormontdessous_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "zurzach",
+  "kanton": "ag",
+  "bfs": 4324,
+  "uebersetzt_aus": "de",
+  "original": "5e6bcf2eb055",
+  "name": "Zurzach",
+  "ort": "Zurzach",
+  "in_ort": "in Zurzach",
+  "einleitung": "Zurzach regulates dog keeping in the joint Polizeireglement der Gemeinden im Zurzibiet (police regulations of the municipalities in the Zurzibiet).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120, invoiced in May",
+      "text": "The dog tax is CHF 120. The municipality invoices it every year in May, for the period from May to April of the following year. All dogs from the third month of life are subject to the tax.",
+      "quellen": [
+        "ag_zurzach_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 10 days, with the municipality of residence",
+      "text": "You register your dog with your municipality of residence from the third month of its life, within 10 days, and hand in a copy of the dog's ID document (pet passport or vaccination record). This also applies to changes of name and address, changes of owner and the death of the dog. For your first dog, the municipality opens a user account for you in AMICUS, the national database for dogs. In the following days you receive your person ID and password. The vet needs your person ID to register your dog's chip in AMICUS. You can reach the municipal office on +41 56 269 71 11.",
+      "quellen": [
+        "ag_zurzach_hunde"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "when meeting others, school, sports and cemetery grounds, forest",
+      "text": "You must not let your dog run unsupervised. When people and animals meet, you must keep your dog on a leash (lead). Dogs on private land that is not open to the public are exempt. Near school grounds, sports grounds and cemeteries, on public playgrounds and green spaces and in spa parks, the leash requirement applies without exception. At the places designated by the municipality, you must also keep your dog on a leash. In the forest and at the forest edge, the leash requirement applies from 1 April to 31 July. At other times, dogs may be led off the leash on forest roads under direct supervision. Status of the regulations: 15 May 2025.",
+      "quellen": [
+        "ag_zurzach_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up and put in the bins",
+      "text": "As a dog owner, you must pick up dog mess and put it in the bins provided for this (Polizeireglement, § 33).",
+      "quellen": [
+        "ag_zurzach_polr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100",
+      "text": "The fixed penalty catalogue in the Polizeireglement sets CHF 100 each time for offences relating to dogs. These include breaching the leash and handling requirement, breaching the duty to pick up and dispose of dog mess, letting a dog run unsupervised and ignoring a dog ban. Status of the fixed penalty catalogue: revision of 1 January 2022.",
+      "quellen": [
+        "ag_zurzach_polr"
+      ]
+    }
+  ]
+}

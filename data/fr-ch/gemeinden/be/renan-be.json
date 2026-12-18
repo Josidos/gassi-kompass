@@ -1,0 +1,56 @@
+{
+  "id": "renan-be",
+  "kanton": "be",
+  "bfs": 441,
+  "name": "Renan (BE)",
+  "ort": "Renan",
+  "in_ort": "à Renan",
+  "geprueft": "2026-12-18",
+  "hinweis_heute": "À Renan, les chiens doivent être tenus en laisse, et dans le périmètre du village le Conseil municipal l'ordonne expressément.",
+  "einleitung": "À Renan, les règles de police sur les chiens figurent dans le règlement de police locale, en vigueur depuis le 1er juillet 2021. La taxe des chiens est fixée par la commune.",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 80 au village, CHF 40 aux environs",
+      "text": "À Renan, la taxe des chiens est de CHF 80 au village et de CHF 40 aux environs. Elle est due dès que le chien a atteint l'âge de 6 mois avant le 1er juillet.",
+      "quellen": [
+        "be_renan_chiens",
+        "be_renan_taxes"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "chiens tenus en laisse, village compris",
+      "text": "Selon le règlement de police locale, vos chiens sont tenus en laisse. Le règlement prévoit aussi que le Conseil municipal ordonne, dans une décision à portée générale, que les chiens sont tenus en laisse dans le périmètre du village. Si un chien est dangereux ou agressif, la police municipale peut ordonner d'autres mesures appropriées. État du règlement: en vigueur depuis le 1er juillet 2021.",
+      "quellen": [
+        "be_renan_police",
+        "be_renan_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "pas de souillure des espaces publics",
+      "text": "Les déjections de votre chien ne doivent pas souiller les espaces publics. Vous prenez les mesures nécessaires à cet effet.",
+      "quellen": [
+        "be_renan_police",
+        "be_renan_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "secrétariat municipal",
+      "text": "Vous annoncez tout nouveau chien au secrétariat municipal en présentant le carnet de vaccination ou le passeport de l'animal. Si vous n'avez jamais eu de chien, vous vous annoncez d'abord à la commune pour l'inscription dans la base de données Amicus. Si vous n'êtes plus propriétaire d'un chien, la commune vous prie d'en informer le secrétariat municipal. Commune de Renan, Rue du Collège 5, 2616 Renan, téléphone 032 962 65 00.",
+      "quellen": [
+        "be_renan_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5'000",
+      "text": "Si vous enfreignez l'obligation de laisse ou la règle sur les déjections prévues par le règlement de police locale, ou une décision générale qui s'appuie sur lui, vous risquez une amende d'un montant maximal de CHF 5'000. Les dispositions pénales cantonales et fédérales sont réservées.",
+      "quellen": [
+        "be_renan_police"
+      ]
+    }
+  ]
+}

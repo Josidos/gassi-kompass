@@ -1,0 +1,43 @@
+{
+  "id": "dompierre-vd",
+  "kanton": "vd",
+  "bfs": 5671,
+  "name": "Dompierre (VD)",
+  "ort": "Dompierre",
+  "in_ort": "à Dompierre",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 90 par chien",
+      "text": "À Dompierre, l'impôt sur les chiens est de CHF 90 par chien. Ce montant figure sur la page « Vivre à Dompierre » de la commune, sans date.",
+      "quellen": [
+        "vd_dompierre_vivre"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "à ramasser sur le domaine public",
+      "text": "Sur le domaine public et ses abords, il est interdit de ne pas ramasser les excréments d'animaux placés sous votre responsabilité. Votre chien ne doit pas salir la voie publique, les trottoirs, les parcs et les promenades. Si vous ramassez tout de suite les souillures, vous n'êtes pas punissable. C'est le règlement général de police, adopté en décembre 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et columbariums",
+      "text": "Dans un cimetière ou un columbarium, introduire des chiens ou d'autres animaux est passible d'une amende d'ordre de CHF 70. La municipalité peut en plus définir des lieux publics interdits aux chiens et d'autres où ils doivent être tenus en laisse. Règlement général de police, adopté en décembre 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 150 pour des crottes non ramassées",
+      "text": "Sur le domaine public ou à ses abords, ne pas ramasser les excréments de votre chien coûte une amende d'ordre de CHF 150. Introduire un chien dans un cimetière ou un columbarium coûte CHF 70. Les membres assermentés du personnel communal peuvent aussi infliger ces amendes. Règlement général de police, adopté en décembre 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    }
+  ]
+}

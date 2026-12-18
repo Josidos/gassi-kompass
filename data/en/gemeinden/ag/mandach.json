@@ -1,0 +1,44 @@
+{
+  "id": "mandach",
+  "kanton": "ag",
+  "bfs": 4105,
+  "uebersetzt_aus": "de",
+  "original": "f8d25a95f0a1",
+  "name": "Mandach",
+  "ort": "Mandach",
+  "in_ort": "in Mandach",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "when you encounter people and animals and in certain places",
+      "text": "You must not let your dog run unsupervised. When you encounter people and animals, you must put your dog on a leash (lead). Dogs on private land that is not accessible to the public are exempt. Dogs must also be kept on a leash in the vicinity of school grounds, sports grounds and cemeteries, in public play areas and green spaces, in spa parks and in places designated by the municipality. The legal basis is the Polizeireglement (police regulations) of the Regionalpolizei Zurzibiet (Zurzibiet regional police) (as at 15 May 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "You must not take your dog into the cemetery. This is set out in the Bestattungs- und Friedhofreglement (burial and cemetery regulations) of the Municipality of Mandach.",
+      "quellen": [
+        "ag_mandach_friedhofreglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it in the designated bins",
+      "text": "You must pick up dog mess and dispose of it in the bins provided for this purpose. This is required by the Polizeireglement of the Regionalpolizei Zurzibiet (as at 15 May 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Barking dogs",
+      "wert": "keep your dog indoors if it barks continuously",
+      "text": "If your dog barks continuously, you must keep it indoors. This is set out in the Polizeireglement of the Regionalpolizei Zurzibiet (as at 15 May 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    }
+  ]
+}

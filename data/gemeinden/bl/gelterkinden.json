@@ -1,0 +1,48 @@
+{
+  "id": "gelterkinden",
+  "kanton": "bl",
+  "bfs": 2846,
+  "name": "Gelterkinden",
+  "ort": "Gelterkinden",
+  "in_ort": "in Gelterkinden",
+  "geprueft": "2026-12-17",
+  "einleitung": "In Gelterkinden gilt das Reglement über die Hundehaltung, in Kraft seit 1. Januar 2009 (mit Stand 1. Januar 2014).",
+  "karten": [
+    {
+      "titel": "Hundegebühr",
+      "wert": "CHF 100 für den ersten Hund, CHF 150 für jeden weiteren",
+      "text": "In Gelterkinden zahlst du für den ersten Hund CHF 100 pro Jahr und für jeden weiteren Hund im gleichen Haushalt CHF 150 pro Jahr. Die Gebühr ist eine Jahrespauschale. Bei Halterwechsel, Wegzug oder Tod des Tieres gibt es keine Rückerstattung. Du erhältst anfangs Januar eine Rechnung, die Gebühr ist innert 30 Tagen fällig. Für eine Mahnung kommen CHF 50 dazu.",
+      "quellen": [
+        "bl_gelterkinden_hundehaltung",
+        "bl_gelterkinden_hundereglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 14 Tagen bei der Gemeindeverwaltung",
+      "text": "Du meldest das Halten eines Hundes, seine Weitergabe oder seinen Tod innert 14 Tagen der Gemeindeverwaltung. Die Gemeinde kann dabei Dokumente wie Hundeausweis oder Impfausweis verlangen. Wer einen neuen Hund hat, füllt das Anmeldeformular aus und reicht es mit den erforderlichen Unterlagen bei der Abteilung Einwohnerdienste ein. Ersthundehaltende melden sich vorgängig bei den Einwohnerdiensten. Einwohnerdienste: Marktgasse 8, 4460 Gelterkinden, 061 985 22 22.",
+      "quellen": [
+        "bl_gelterkinden_hundereglement",
+        "bl_gelterkinden_hundehaltung",
+        "bl_gelterkinden_flyer"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "bei fehlender Kontrolle, an verkehrsreichen Strassen, auf Spielplätzen",
+      "text": "Hunde, die nicht unter Kontrolle gehalten werden können, hältst du generell an der Leine. Zudem musst du deinen Hund aufgrund übergeordneten Rechts, an verkehrsreichen Strassen und auf Anordnung im Einzelfall an der Leine führen. Der Gemeinderat kann den Leinenzwang ganzjährig oder zeitlich befristet auf das ganze Siedlungsgebiet, auf die offiziellen Wanderwege und auf den Bereich des Vita Parcours ausdehnen. Für den Gemeindepark und die Spielplätze nennt die Benützungsverordnung: Hunde sind an der Leine zu führen.",
+      "quellen": [
+        "bl_gelterkinden_hundereglement",
+        "bl_gelterkinden_benutzungsverordnung"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und ordentlich entsorgen",
+      "text": "Als Hundehalter musst du den Kot deiner Hunde auf öffentlichem oder fremdem privatem Areal einsammeln und ordentlich entsorgen.",
+      "quellen": [
+        "bl_gelterkinden_hundereglement"
+      ]
+    }
+  ]
+}

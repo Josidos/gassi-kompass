@@ -1,0 +1,37 @@
+{
+  "id": "rorbas",
+  "kanton": "zh",
+  "bfs": 68,
+  "uebersetzt_aus": "de",
+  "original": "c9ea2722ca73",
+  "name": "Rorbas",
+  "ort": "Rorbas",
+  "in_ort": "in Rorbas",
+  "einleitung": "Rorbas regulates dog mess and dogs on farmland in the Polizeiverordnung (police ordinance) of 23 June 2011.",
+  "karten": [
+    {
+      "titel": "Dog mess",
+      "wert": "pick up dog mess",
+      "text": "Dog owners must pick up dog mess (Polizeiverordnung, Art. 35). Anyone who keeps animals must also make sure they do not soil roads, pavements, parks, cultivated farmland, gardens or the property of third parties. Any soiling is removed immediately.",
+      "quellen": [
+        "zh_rorbas_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "agricultural land during the growing season",
+      "text": "On agricultural land, it is prohibited to enter with dogs or let them run during the growing season (Polizeiverordnung, Art. 35).",
+      "quellen": [
+        "zh_rorbas_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50",
+      "text": "According to the Rorbas fixed penalty list, failing to remove soiling by animals costs CHF 50 (Art. 35). Entering agricultural land without permission with dogs, or letting them run there, during the growing season costs the same.",
+      "quellen": [
+        "zh_rorbas_bussenliste"
+      ]
+    }
+  ]
+}

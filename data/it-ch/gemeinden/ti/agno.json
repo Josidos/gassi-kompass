@@ -1,0 +1,45 @@
+{
+  "id": "agno",
+  "kanton": "ti",
+  "bfs": 5141,
+  "name": "Agno",
+  "ort": "Agno",
+  "in_ort": "ad Agno",
+  "geprueft": "2026-12-17",
+  "einleitung": "Ad Agno le regole locali per i cani fanno capo all'Ordinanza municipale concernente la custodia dei cani del 25 marzo 2019. L'articolo 17 sulla tassa è stato modificato dal Municipio il 26 gennaio 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 115 per tutte le razze",
+      "text": "La tassa annuale sui cani è di CHF 115 per tutte le razze. L'importo comprende la quota di spettanza cantonale e quella al Fondo soccorso animali. Il Municipio ha modificato l'articolo 17 dell'ordinanza sulla custodia dei cani con risoluzione del 26 gennaio 2026. La modifica è in vigore retroattivamente dal 1° gennaio 2026, riservati eventuali ricorsi.",
+      "quellen": [
+        "ti_agno_modifica_tassa"
+      ]
+    },
+    {
+      "titel": "Area di socializzazione",
+      "wert": "Via Campagna, dalle 8.00 alle 21.00",
+      "text": "Ad Agno c'è un'area di socializzazione per cani in Via Campagna. L'accesso è consentito unicamente ai cani di proprietari domiciliati nel Comune, regolarmente notificati. Sono esclusi i cani di razze soggette a restrizioni e le femmine nel periodo del calore e del diestro. L'area è aperta dal lunedì al sabato, dalle 8.00 alle 21.00, esclusi i giorni festivi. Se altri cani aspettano, puoi restare al massimo 30 minuti. Possono esserci al massimo 6 cani contemporaneamente. Chi porta il cane deve avere almeno 16 anni o essere accompagnato da un adulto. All'entrata e all'uscita tieni il cane al guinzaglio: puoi liberarlo solo all'interno. Raccogli gli escrementi e depositali nell'apposito cestino.",
+      "quellen": [
+        "ti_agno_area_pagina",
+        "ti_agno_area_disposizioni"
+      ]
+    },
+    {
+      "titel": "Abbaiare",
+      "wert": "evitare l'abbaiare continuo o ripetuto",
+      "text": "I detentori di cani devono evitare l'abbaiare continuo o ripetuto. In caso di ripetuta molestia il Municipio può ordinare al detentore l'allontanamento degli animali. Le contravvenzioni all'ordinanza comunale sulla repressione dei rumori molesti sono punite con una multa fino a CHF 10'000.",
+      "quellen": [
+        "ti_agno_rumori"
+      ]
+    },
+    {
+      "titel": "Cane smarrito",
+      "wert": "CHF 50 per il recupero",
+      "text": "Per l'intervento di recupero di un cane smarrito il Comune riscuote una tassa di CHF 50. La tariffa è nell'ordinanza sulle tasse dei servizi comunali, in vigore dal 1° gennaio 2026.",
+      "quellen": [
+        "ti_agno_tasse_servizi"
+      ]
+    }
+  ]
+}

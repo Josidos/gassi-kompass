@@ -1,0 +1,57 @@
+{
+  "id": "renan-be",
+  "kanton": "be",
+  "bfs": 441,
+  "uebersetzt_aus": "fr",
+  "original": "ca8c3c167d72",
+  "name": "Renan (BE)",
+  "ort": "Renan",
+  "in_ort": "in Renan",
+  "hinweis_heute": "In Renan gilt die Leinenpflicht für Hunde, und im Dorfgebiet ordnet der Conseil municipal (Gemeinderat) sie ausdrücklich an.",
+  "einleitung": "In Renan stehen die polizeilichen Regeln für Hunde im règlement de police locale (Ortspolizeireglement), das seit dem 1. Juli 2021 gilt. Die Gemeinde legt die Hundetaxe fest.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 80 im Dorf, CHF 40 in der Umgebung",
+      "text": "In Renan beträgt die Hundetaxe CHF 80 im Dorf und CHF 40 in der Umgebung. Sie ist geschuldet, sobald der Hund vor dem 1. Juli das Alter von 6 Monaten erreicht hat.",
+      "quellen": [
+        "be_renan_chiens",
+        "be_renan_taxes"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Leinenpflicht für Hunde, auch im Dorf",
+      "text": "Nach dem règlement de police locale musst du deine Hunde an der Leine führen. Das Reglement sieht auch vor, dass der Gemeinderat in einer Allgemeinverfügung die Leinenpflicht für Hunde im Dorfgebiet anordnet. Ist ein Hund gefährlich oder aggressiv, kann die police municipale (Gemeindepolizei) weitere geeignete Massnahmen anordnen. Stand des Reglements: in Kraft seit dem 1. Juli 2021.",
+      "quellen": [
+        "be_renan_police",
+        "be_renan_chiens"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "keine Verschmutzung öffentlicher Flächen",
+      "text": "Der Kot deines Hundes darf öffentliche Flächen nicht verschmutzen. Du triffst die dafür nötigen Massnahmen.",
+      "quellen": [
+        "be_renan_police",
+        "be_renan_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "secrétariat municipal (Gemeindesekretariat)",
+      "text": "Du meldest jeden neuen Hund beim Gemeindesekretariat an und legst dabei den Impfausweis oder den Heimtierpass vor. Wenn du noch nie einen Hund hattest, meldest du dich zuerst bei der Gemeinde für die Eintragung in die Datenbank Amicus. Wenn du keinen Hund mehr besitzt, bittet dich die Gemeinde, dies dem Gemeindesekretariat mitzuteilen. Commune de Renan, Rue du Collège 5, 2616 Renan, Telefon 032 962 65 00.",
+      "quellen": [
+        "be_renan_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5'000",
+      "text": "Wenn du gegen die Leinenpflicht oder die Vorschrift zum Kot im règlement de police locale oder gegen eine darauf gestützte Allgemeinverfügung verstösst, droht dir eine Busse von höchstens CHF 5'000. Die Strafbestimmungen des Kantons und des Bundes bleiben vorbehalten.",
+      "quellen": [
+        "be_renan_police"
+      ]
+    }
+  ]
+}

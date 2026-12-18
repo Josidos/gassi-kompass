@@ -1,0 +1,61 @@
+{
+  "id": "moiry",
+  "kanton": "vd",
+  "bfs": 5490,
+  "name": "Moiry",
+  "ort": "Moiry",
+  "in_ort": "à Moiry",
+  "geprueft": "2026-12-17",
+  "einleitung": "À Moiry, les règles locales pour les chiens figurent dans le règlement général de police de 2021, adopté par le conseil général le 21 juin 2021 et approuvé par le département cantonal le 23 juillet 2021.",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 40 par chien et par an",
+      "text": "La commune indique une taxe communale pour les chiens de CHF 40 par an et par chien. Pensez à annoncer au greffe l'acquisition ou le décès d'un chien.",
+      "quellen": [
+        "vd_moiry_taxes"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les deux semaines",
+      "text": "Vous annoncez à l'autorité communale compétente, dans les deux semaines, la naissance, l'acquisition, la cession ou la mort de votre chien, ainsi que tout changement d'adresse. L'administration communale se trouve à la place de l'Eglise 2, 1148 Moiry.",
+      "quellen": [
+        "vd_moiry_reglement",
+        "vd_moiry_taxes"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans les parcs publics",
+      "text": "Dans les parcs publics, vous tenez votre chien en laisse. La municipalité peut en plus définir des lieux publics dans lesquels les chiens doivent être tenus en laisse. Le règlement ne nomme pas ces lieux.",
+      "quellen": [
+        "vd_moiry_reglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, écoles, commerces d'alimentation, marchés",
+      "text": "Les détenteurs d'animaux doivent prendre toutes les mesures utiles pour empêcher leurs animaux de pénétrer dans les cimetières, les préaux et terrains scolaires, les commerces d'alimentation et les marchés. La municipalité peut en plus définir des lieux publics dont l'accès est interdit aux chiens.",
+      "quellen": [
+        "vd_moiry_reglement"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser immédiatement les souillures",
+      "text": "Les détenteurs d'animaux doivent empêcher leurs animaux de salir la voie publique, les trottoirs, les parcs et les promenades. Les détenteurs qui ramassent immédiatement les souillures ne sont pas punissables.",
+      "quellen": [
+        "vd_moiry_reglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 150 pour des excréments sur le domaine public",
+      "text": "Déposer, répandre ou déverser des excréments humains ou animaux sur le domaine public ou ses abords est passible d'une amende d'ordre de CHF 150. Introduire des chiens ou d'autres animaux dans le cimetière est passible d'une amende d'ordre de CHF 70.",
+      "quellen": [
+        "vd_moiry_reglement"
+      ]
+    }
+  ]
+}

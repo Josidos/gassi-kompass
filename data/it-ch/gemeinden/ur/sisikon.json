@@ -1,0 +1,53 @@
+{
+  "id": "sisikon",
+  "kanton": "ur",
+  "bfs": 1217,
+  "uebersetzt_aus": "de",
+  "original": "8ed74c745dac",
+  "name": "Sisikon",
+  "ort": "Sisikon",
+  "in_ort": "a Sisikon",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 75 all'anno",
+      "text": "Per ogni cane detenuto a Sisikon e di età superiore a tre mesi paghi un'imposta annuale di CHF 75. Per i cani acquistati solo dopo il 15 novembre non è dovuta alcuna imposta per l'anno in questione. L'imposta viene riscossa in primavera per l'anno in corso e va pagata entro 30 giorni. L'importo è indicato nella Hundehalterverordnung (ordinanza sui detentori di cani) del 9 giugno 2008.",
+      "quellen": [
+        "ur_sisikon_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "all'amministrazione comunale, entro un mese",
+      "text": "Chi detiene uno o più cani deve notificarlo all'amministrazione comunale entro un mese. Lo stesso vale per le uscite e i nuovi arrivi. Chi detiene un cane per la prima volta si annuncia al Comune di domicilio e riceve un ID personale. Dopo il veterinario può applicare il microchip al cane e registrarlo in AMICUS. L'amministrazione comunale è raggiungibile al numero 041 820 23 20.",
+      "quellen": [
+        "ur_sisikon_hundeverordnung",
+        "ur_sisikon_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nel bosco e di notte; cani in calore e cani che mordono sempre",
+      "text": "Nei boschi e al margine del bosco nonché, di notte, all'aperto non devi lasciare il tuo cane senza sorveglianza. Lì devi tenerlo al guinzaglio. I cani in calore, i cani che mordono e i cani affetti da una malattia contagiosa devi tenerli sempre al guinzaglio.",
+      "quellen": [
+        "ur_sisikon_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "eliminare subito gli escrementi",
+      "text": "Quando il tuo cane fa i suoi bisogni, devi eliminare subito gli escrementi nelle apposite installazioni (RobiDog's). I tuoi cani inoltre non devono sporcare marciapiedi, sentieri pedonali e per escursionisti, il cimitero, i parchi, le aree giochi per bambini né la vegetazione dei terreni utilizzati a scopo agricolo.",
+      "quellen": [
+        "ur_sisikon_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 1'000, dopo minaccia preventiva",
+      "text": "Dopo una minaccia preventiva di sanzione, l'esecutivo comunale può infliggere una multa fino a CHF 1'000. Ciò vale quando qualcuno viola l'obbligo di notifica, viola le norme a tutela dell'ordine pubblico e contro le immissioni o viola ripetutamente le norme sull'eliminazione degli escrementi. Nei casi lievi, per la prima volta, un ammonimento può sostituire la punizione.",
+      "quellen": [
+        "ur_sisikon_hundeverordnung"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,23 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, Stapel 9
+
+- 5 weitere Gemeinden in vier Sprachen, jetzt 392: Mandach, Tannay, Lausen, Dompierre (VD), Mervelier. Entwürfe teils von Codex, teils von Claude, Übersetzung von Codex, alles von Claude gelesen.
+- Zu wenig lokale Angaben: Lully (VD), Rüegsau, Commugny, Vugelles-La Mothe, Jorat-Mézières, Zollikofen, Radelfingen, Frutigen, Rorschacherberg, Niederhasli, Saicourt.
+
+## 2026-12-18: Alle Gemeinden, Stapel 8
+
+- 6 weitere Gemeinden in vier Sprachen, jetzt 387: Pura, Renan (BE), Cureglia, Saxon, Manno, Echallens. Erstmals von Codex übersetzt, von Claude gelesen und vereinheitlicht.
+- Zu wenig lokale Angaben: Rüschlikon, Kirchlindach, Oberburg, Aegerten, Fraubrunnen, Balsthal, Valbroye, Valeyres-sous-Rances, Grono (nur alte Erlasse vor der Fusion), Tartegnin (Polizeireglement 2024 ohne Genehmigungsvermerk).
+
+## 2026-12-18: Alle Gemeinden, Stapel 7
+
+- 18 weitere Gemeinden in vier Sprachen, jetzt 381: Frick, Tegerfelden, Recherswil, Sisikon, Moiry, Rue, Gelterkinden, Onsernone, Agno, Neyruz (FR), Morbio Inferiore, Bösingen, Vallorbe, Ormont-Dessous, Zurzach, Mellikon, Fisibach, Rorbas.
+- Vallorbe: Gemeindeseite (30 Tage) und Polizeireglement 2011 (zwei Wochen) nennen verschiedene Meldefristen, beide stehen mit Quelle im Text.
+- Zurzibiet: neuere Fassung des Polizeireglements vom 28. Mai 2026 (Website Klingnau) noch abgleichen.
+- Zu wenig lokale Angaben: Romainmôtier-Envy, Ardon, Melchnau, Schwerzenbach, Fischenthal, Ursy, Laufenburg, Hittnau, Brügg, Mühleberg, Seftigen, Wichtrach, La Sagne, Le Cerneux-Péquignot.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 6
 
 - Neu, in allen vier Sprachen, 23 Gemeinden: Uebeschi, Aarberg, Court, Grandval (BE); Bubendorf (BL); Kölliken, Kallern, Böttstein, Neuenhof (AG); Churwalden (GR); Buchs (SG); Bovernier, Mont-Noble, Val-d'Illiez (VS); Cuarnens, Ropraz, Saint-Sulpice, Hermenches (VD); Grandvillard, Saint-Aubin, Hauteville, Givisiez, Sâles (FR). Damit 363 Gemeinden.
@@ -39,45 +56,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Buus: Das Hundereglement ist von 1996, der Stand steht in den Karten. Beträge bei Gelegenheit bei der Gemeinde bestätigen lassen.
 - Zu wenig belegte lokale Angaben, keine Seite: Saules (BE), Mumpf (AG), Jorat-Menthue (VD), Bioggio (TI).
 - Suchprogramm: Bremse je Anbieter. Viele Gemeinden liegen auf denselben Servern, ab 22:26 Uhr antwortete ein Anbieter mit Fehler 500. Der Lauf wurde gestoppt; jetzt mindestens 1,2 Sekunden zwischen zwei Abrufen je Server-Netz und zehn Minuten Ruhe nach vier Serverfehlern in Folge.
-
-## 2026-12-17, spät: Alle Gemeinden, Stapel 1
-
-- Neu, in allen vier Sprachen: Beinwil (Freiamt), Niederlenz, Birrhard, Würenlingen (AG), Penthaz, Bourg-en-Lavaux, Gimel (VD), Courtedoux (JU). Damit 242 Gemeinden.
-- Quellen: heute von den Websites der Gemeinden geholt (Suchprogramm ohne Modell, robots.txt eingehalten). Entwürfe von Sonnet mit wörtlichen Zitaten, ein Skript hat Zitate und Zahlen im Text gesucht, die Sitzung hat jede Karte und jede Übersetzung gelesen.
-- Zu wenig belegte lokale Angaben, keine Seite: Schötz (LU, nur Steuer und Anmeldung), Hauptwil-Gottshaus (TG, zwei widersprüchliche Steuerbeträge), Avry (FR), Corcelles-le-Jorat (VD, Reglemente nur als Scan).
-
-## 2026-12-17, Nacht: Nachprüfung der fälligen Originalfassungen, Teil Bund und Kantone
-
-- Damit sind alle 66 fälligen Originalfassungen verglichen: 48 ganz, 18 nur teilweise (siehe «Nicht gelungen» hier und im Eintrag zum Teil Gemeinden).
-- Nachgeprüft, Datum auf heute gesetzt: Bund (Deutsch, Französisch, Italienisch), Graubünden, Nidwalden, Basel-Stadt, Wallis (Deutsch und Französisch), Genf. Neun Erlasse (BE, BS, VS, TG) waren über die Schnittstelle nicht erreichbar und wurden heute im Browser auf der amtlichen Gesetzessammlung gelesen. Im Wallis bleibt die Auskunft des Veterinäramts vom 26. November 2026 die Quelle für die Jagdbanngebiete.
-- Geändert, in allen vier Sprachen:
-  - Bund: Ausnahme für verbotene Hilfsmittel, alt «Fachpersonen mit kantonaler Bewilligung», neu nur therapeutischer Einsatz durch solche Fachpersonen (Deutsch und Englisch). Mehr als fünf Tiere aus einem Drittstaat: Bewilligung des BLV ergänzt.
-  - Basel-Stadt: Busse bei Leinenpflicht und Hundeverbot, alt CHF 100, neu CHF 100 laut Veterinäramt (Oktober 2026) mit dem Hinweis, dass das Merkblatt Hundesteuer 2026/27 noch CHF 50 nennt.
-  - Wallis: Meldepflicht auch, wenn der Hund ein anderes Tier erheblich verletzt. Verbotene Rassen bis 30 Tage: Leine und Maulkorb gelten ausserhalb des Privatbereichs, auch ein Zahnschutz genügt. Leinenpflicht in Schutzzonen gilt auch für Jagdhunde.
-  - Genf: medizinische Ausnahme bei Leine, Maulkorb und Kastration. Ausnahmen bei auf Angriff abgerichteten Hunden (Polizei, Zoll, Armee, geprüfte Sicherheitsleute). Bewilligung ab mehr als drei Hunden: Das Veterinäramt rechnet die eigenen mit. Fourrière: Impfausweis und Nachweis der Registrierung laut Reglement (Art. 7) für jeden Hund.
-  - Glarus: neues Merkblatt (Version 10.01 vom 4. November 2026, alt Version 9). Prüfung bei einem Hund, der mit über einem Jahr übernommen wird: innert eines Jahres. Name des Amtes nachgeführt.
-  - Thurgau: «Sie sagt dir, was du bei ihr melden musst» war nicht belegt, neu «Erkundige dich bei ihr».
-- Nicht gelungen, Prüfdatum unverändert, weil die robots.txt den Abruf verbietet: Schwyz (Hundegesetz und die Berichte zur Teilrevision, also fast die ganze Seite), Waadt (LPolC, RLPolC, RLFaune, RSFA), Glarus (Hüttenböschen, Jagdbanngebiete), Thurgau (vier Seiten und Formulare des Veterinäramts). Was mit anderen Quellen prüfbar war, stimmt.
-- Abholliste: 295 Einträge der Nachprüfung gestrichen, die früheren bleiben.
-
-## 2026-12-17, Nacht: Nachprüfung der fälligen Originalfassungen, Teil Gemeinden
-
-- Auftrag von Joss: alle 66 fälligen Originalfassungen nachprüfen. 53 davon sind Gemeinden. Jede Angabe wurde mit den heute abgerufenen Texten verglichen (Abholdienst, Browser, WebFetch), eingescannte Dokumente am Seitenbild. Verglichen haben Sonnet-Agenten mit wörtlichen Zitaten, ein Skript hat die Zitate im Text gesucht, jede Abweichung hat die Sitzung am Original geprüft.
-- Nachgeprüft, Datum auf heute gesetzt: 39 Gemeinden.
-- Geändert, in allen vier Sprachen:
-  - Thalwil: Gesuch um reduzierte Abgabe, alt bei der Sicherheitskommission, neu bei der Einwohnerkontrolle, jedes Jahr und mit Einsatzbescheinigung.
-  - Horw: Leine in der Villa Krämerstein, alt «bei Anlässen», neu bei Benutzung des Sockelgeschosses mit der Terrasse.
-  - Rheinfelden: Adresse Marktgasse 16 gestrichen (nicht belegt), Meldung von Abgabe und Tod alt als Pflicht, neu als Bitte der Stadt.
-  - Monthey und Collombey-Muraz: Fourrière nur, wenn die öffentliche Sicherheit oder der Tierschutz es rechtfertigt (Bedingung fehlte).
-  - Pully: Steuersätze gelten unverändert für 2026 und neu auch 2027.
-  - Gland: Leinenpflicht im Wald und auf den benachbarten Wiesen vom 1. April bis 15. Juli ergänzt.
-  - Thônex: Leine innerorts auf öffentlichem Grund ergänzt.
-  - Murten: Leinenpflicht im Wald vom 1. April bis 15. Juli ergänzt.
-  - Prilly: Verbot von Tieren im Friedhof ergänzt (Prescriptions, Art. 19).
-  - Ostermundigen: Verbot des freien Laufenlassens, alt «Park- und Grünanlagen», neu «Parkanlagen und Spielplätze».
-  - Oftringen: Leinenpflicht im Wald und am Waldrand vom 1. April bis 31. Juli und Stichtag 1. Mai ergänzt, nicht belegte Angaben zum Formular gestrichen. Prüfdatum bleibt alt (siehe unten).
-- Neue Adressen von Quellen: Winterthur (drei), Pully (eine), Wallisellen (Gebührentarifreglement in der Fassung vom 8. Dezember 2026, Beträge unverändert).
-- Nicht gelungen, Prüfdatum unverändert, weil mindestens eine Quelle gesperrt oder nicht abrufbar ist: Arbon, Volketswil, Nyon, Andermatt, Naters, Crans-Montana, Zofingen, Oftringen, Hochdorf, Kriens, Stäfa, Onex, Zürich (Vollzugsvorschriften). Yverdon-les-Bains: Das Datum des Beschlusses vom 30. Oktober 2025 steht in keinem abgerufenen Text, sonst stimmt alles.
-- Zu beobachten: Reinach BL, das Polizeireglement gilt laut Quelle nur bis 31.12.2026. Meilen nennt für die Meldung 14 Tage, der Kanton 10. Prilly: Art. 10 der Prescriptions (1999) erlaubt Freilauf im Wald Montolivet, kantonal gilt vom 1. April bis 15. Juli die Leine, darum nicht aufgenommen; im Friedhof büsst das Reglement von 2018 auch Hunde ohne kurze Leine, obwohl Art. 19 Tiere verbietet.
-- OmniRoute: Versuch mit Textvergleichen abgebrochen, das Gratis-Kontingent war nach wenigen Antworten aufgebraucht. Kein Ergebnis daraus verwendet.
 

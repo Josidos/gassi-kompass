@@ -1,0 +1,36 @@
+{
+  "id": "frick",
+  "kanton": "ag",
+  "bfs": 4163,
+  "uebersetzt_aus": "de",
+  "original": "c990f452ede2",
+  "name": "Frick",
+  "ort": "Frick",
+  "in_ort": "à Frick",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "écoles, installations sportives, cimetières et aires de jeu",
+      "text": "Dans le périmètre des installations scolaires, sportives et de cimetière ainsi que sur les aires de jeu et les espaces verts publics, vous devez impérativement tenir votre chien en laisse. La base est le Polizeireglement Oberes Fricktal (règlement de police du Haut-Fricktal), état au 1er juillet 2023.",
+      "quellen": [
+        "ag_frick_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Chiens qui aboient",
+      "wert": "garder à l'intérieur du bâtiment",
+      "text": "Vous devez garder à l'intérieur du bâtiment les chiens qui aboient fréquemment.",
+      "quellen": [
+        "ag_frick_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 chacune",
+      "text": "Le catalogue des amendes du Polizeireglement Oberes Fricktal indique CHF 100 chacune pour les cas relatifs aux chiens qui y figurent. Cela comprend la violation de l'obligation de tenir en laisse et de conduire, la violation de l'obligation de ramasser et d'éliminer les crottes de chien et le fait de laisser un chien courir sans surveillance.",
+      "quellen": [
+        "ag_frick_polizeireglement"
+      ]
+    }
+  ]
+}

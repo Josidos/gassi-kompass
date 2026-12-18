@@ -1,0 +1,44 @@
+{
+  "id": "mellikon",
+  "kanton": "ag",
+  "bfs": 4314,
+  "name": "Mellikon",
+  "ort": "Mellikon",
+  "in_ort": "in Mellikon",
+  "geprueft": "2026-12-17",
+  "einleitung": "Mellikon regelt die Hundehaltung im gemeinsamen Polizeireglement der Gemeinden im Zurzibiet.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Begegnungen, Schul-, Sport-, Friedhofanlagen, Wald",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. Bei Begegnungen mit Menschen und Tieren führst du ihn an der Leine. Ausgenommen sind Hunde auf privatem, nicht öffentlich zugänglichem Areal. Bei Schul-, Sport- und Friedhofanlagen sowie auf öffentlichen Spiel- und Grünflächen und in Kurparks gehört der Hund zwingend an die Leine. Auch an den von der Gemeinde bezeichneten Orten führst du ihn an der Leine. Im Wald und am Waldrand gilt das vom 1. April bis 31. Juli. In der übrigen Zeit darf er auf Waldstrassen unter direkter Aufsicht ohne Leine geführt werden.",
+      "quellen": [
+        "ag_mellikon_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln, in Behältern deponieren",
+      "text": "Als Hundehalter bist du verpflichtet, den Hundekot einzusammeln und in den dafür bestimmten Behältern zu deponieren (Polizeireglement, § 33).",
+      "quellen": [
+        "ag_mellikon_polr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Auf dem Friedhof Mellikon ist das Mitführen von Hunden nicht gestattet.",
+      "quellen": [
+        "ag_mellikon_friedhof"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100",
+      "text": "Im Ordnungsbussenkatalog des Polizeireglements steht bei den Tatbeständen zum Hundewesen jeweils CHF 100. Dazu gehören die Verletzung der Leinen- und Führpflicht, die Verletzung der Aufnahme- und Entsorgungspflicht von Hundekot, das unbeaufsichtigte Laufenlassen und die Missachtung eines Hundeverbots. Stand des Ordnungsbussenkatalogs: Revision vom 1. Januar 2022.",
+      "quellen": [
+        "ag_mellikon_polr"
+      ]
+    }
+  ]
+}

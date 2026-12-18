@@ -1,0 +1,44 @@
+{
+  "id": "tegerfelden",
+  "kanton": "ag",
+  "bfs": 4320,
+  "uebersetzt_aus": "de",
+  "original": "fc3c725a42d9",
+  "name": "Tegerfelden",
+  "ort": "Tegerfelden",
+  "in_ort": "à Tegerfelden",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "lors de rencontres et aux endroits désignés",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Lors de rencontres entre personnes et animaux, vous devez le tenir en laisse. Font exception les chiens sur un terrain privé non accessible au public. Dans le périmètre des installations scolaires, sportives et de cimetière, sur les aires de jeu et les espaces verts publics et dans les parcs thermaux, l'obligation de laisse s'applique impérativement. Aux endroits désignés par la commune, vous devez aussi tenir votre chien en laisse. En forêt et en lisière de forêt, l'obligation de laisse s'applique du 1er avril au 31 juillet. Le reste du temps, les chiens peuvent être conduits sans laisse sur les chemins forestiers sous surveillance directe. La base est le Polizeireglement der Gemeinden im Zurzibiet (règlement de police des communes du Zurzibiet), en vigueur dès le 15 mai 2025.",
+      "quellen": [
+        "ag_tegerfelden_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et jeter dans les récipients",
+      "text": "En tant que détenteur de chien, vous devez ramasser les crottes de chien et les déposer dans les récipients prévus à cet effet.",
+      "quellen": [
+        "ag_tegerfelden_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Chiens qui aboient",
+      "wert": "garder à l'intérieur du bâtiment",
+      "text": "Vous devez garder à l'intérieur du bâtiment les chiens qui aboient sans interruption.",
+      "quellen": [
+        "ag_tegerfelden_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 chacune",
+      "text": "Le catalogue des amendes d'ordre du Polizeireglement indique CHF 100 pour tous les cas relatifs aux chiens. Cela comprend la violation de l'obligation de tenir en laisse et de conduire, la violation de l'obligation de ramasser et d'éliminer les crottes de chien et le fait de laisser un chien courir sans surveillance.",
+      "quellen": [
+        "ag_tegerfelden_polizeireglement"
+      ]
+    }
+  ]
+}

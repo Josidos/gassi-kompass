@@ -1,0 +1,45 @@
+{
+  "id": "fisibach",
+  "kanton": "ag",
+  "bfs": 4306,
+  "uebersetzt_aus": "de",
+  "original": "debd683f6cd2",
+  "name": "Fisibach",
+  "ort": "Fisibach",
+  "in_ort": "in Fisibach",
+  "einleitung": "Fisibach regulates dog keeping in the joint Polizeireglement der Gemeinden im Zurzibiet (police regulations of the municipalities in the Zurzibiet).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "when meeting others, school, sports and cemetery grounds, forest",
+      "text": "You must not let your dog run unsupervised. When people and animals meet, you must keep your dog on a leash (lead). Dogs on private land that is not open to the public are exempt. Near school grounds, sports grounds and cemeteries, on public playgrounds and green spaces and in spa parks, the leash requirement applies without exception. At the places designated by the municipality, you must also keep your dog on a leash. In the forest and at the forest edge, the leash requirement applies from 1 April to 31 July. At other times, dogs may be led off the leash on forest roads under direct supervision.",
+      "quellen": [
+        "ag_fisibach_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up and put in the bins",
+      "text": "As a dog owner, you must pick up dog mess and put it in the bins provided for this (Polizeireglement, § 33).",
+      "quellen": [
+        "ag_fisibach_polr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "Bringing dogs into the grounds of Fisibach cemetery and letting them run free is prohibited.",
+      "quellen": [
+        "ag_fisibach_friedhof"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100",
+      "text": "The fixed penalty catalogue in the Polizeireglement sets CHF 100 each time for offences relating to dogs. These include breaching the leash and handling requirement, breaching the duty to pick up and dispose of dog mess, letting a dog run unsupervised and ignoring a dog ban. Status of the fixed penalty catalogue: revision of 1 January 2022.",
+      "quellen": [
+        "ag_fisibach_polr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mandach",
+  "kanton": "ag",
+  "bfs": 4105,
+  "uebersetzt_aus": "de",
+  "original": "f8d25a95f0a1",
+  "name": "Mandach",
+  "ort": "Mandach",
+  "in_ort": "à Mandach",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "lors de rencontres avec des personnes et des animaux ainsi qu'à certains endroits",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Lorsque vous rencontrez des personnes et des animaux, vous devez le mettre en laisse. Les chiens qui se trouvent sur un terrain privé non accessible au public font exception. La laisse est également obligatoire dans le périmètre des installations scolaires, des installations sportives et des cimetières, sur les aires de jeux et les espaces verts publics, dans les parcs de cure et aux endroits désignés par la commune. Ces règles se fondent sur le Polizeireglement (règlement de police) de la Regionalpolizei Zurzibiet (police régionale du Zurzibiet) (état au 15 mai 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière",
+      "text": "Vous ne devez pas emmener votre chien au cimetière. C'est ce que prévoit le Bestattungs- und Friedhofreglement (règlement sur les inhumations et le cimetière) de la commune de Mandach.",
+      "quellen": [
+        "ag_mandach_friedhofreglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et jeter dans les conteneurs prévus à cet effet",
+      "text": "Vous devez ramasser les crottes de chien et les jeter dans les conteneurs prévus à cet effet. C'est ce que prescrit le Polizeireglement de la Regionalpolizei Zurzibiet (état au 15 mai 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Chiens qui aboient",
+      "wert": "garder le chien à l'intérieur du bâtiment en cas d'aboiements incessants",
+      "text": "Si votre chien aboie sans interruption, vous devez le garder à l'intérieur du bâtiment. C'est ce que prévoit le Polizeireglement de la Regionalpolizei Zurzibiet (état au 15 mai 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    }
+  ]
+}

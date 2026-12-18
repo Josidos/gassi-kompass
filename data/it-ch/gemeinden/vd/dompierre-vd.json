@@ -1,0 +1,44 @@
+{
+  "id": "dompierre-vd",
+  "kanton": "vd",
+  "bfs": 5671,
+  "uebersetzt_aus": "fr",
+  "original": "204dd4128fe6",
+  "name": "Dompierre (VD)",
+  "ort": "Dompierre",
+  "in_ort": "a Dompierre",
+  "karten": [
+    {
+      "titel": "Imposta comunale",
+      "wert": "CHF 90 per cane",
+      "text": "A Dompierre l'imposta sui cani è di CHF 90 per cane. Questo importo figura sulla pagina «Vivre à Dompierre» del Comune, senza data.",
+      "quellen": [
+        "vd_dompierre_vivre"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere sul suolo pubblico",
+      "text": "Sul suolo pubblico e nelle sue immediate vicinanze è vietato lasciare senza raccoglierli gli escrementi degli animali sotto la tua responsabilità. Il tuo cane non deve sporcare la pubblica via, i marciapiedi, i parchi e le passeggiate. Se raccogli subito quanto ha lasciato il tuo cane, non sei punibile. Lo prevede il règlement général de police (regolamento generale di polizia), adottato nel dicembre 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri e colombari",
+      "text": "Se introduci cani o altri animali in un cimitero o in un colombario, rischi una multa disciplinare di CHF 70. La Municipalité (Municipio) può inoltre stabilire luoghi pubblici vietati ai cani e altri in cui devono essere tenuti al guinzaglio. Règlement général de police, adottato nel dicembre 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 150 per gli escrementi non raccolti",
+      "text": "Se non raccogli gli escrementi del tuo cane sul suolo pubblico o nelle sue immediate vicinanze, paghi una multa disciplinare di CHF 150. Introdurre un cane in un cimitero o in un colombario costa CHF 70. Anche i membri giurati del personale comunale possono infliggere queste multe. Règlement général de police, adottato nel dicembre 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    }
+  ]
+}

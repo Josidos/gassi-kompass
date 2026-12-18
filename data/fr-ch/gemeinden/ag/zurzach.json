@@ -1,0 +1,53 @@
+{
+  "id": "zurzach",
+  "kanton": "ag",
+  "bfs": 4324,
+  "uebersetzt_aus": "de",
+  "original": "5e6bcf2eb055",
+  "name": "Zurzach",
+  "ort": "Zurzach",
+  "in_ort": "à Zurzach",
+  "einleitung": "Zurzach règle la détention de chiens dans le Polizeireglement der Gemeinden im Zurzibiet (règlement de police commun des communes du Zurzibiet).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120, facture en mai",
+      "text": "L'impôt sur les chiens est de CHF 120. La commune le facture chaque année en mai, pour la période de mai à avril de l'année suivante. Tous les chiens dès le troisième mois de vie sont assujettis à l'impôt.",
+      "quellen": [
+        "ag_zurzach_hunde"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 10 jours, à la commune de domicile",
+      "text": "Vous annoncez votre chien, dès le troisième mois de vie, dans les 10 jours, à votre commune de domicile et remettez une copie de la pièce d'identité du chien (passeport pour animaux de compagnie ou carnet de vaccination). Cela vaut aussi pour les changements de nom et d'adresse, les changements de détenteur et le décès du chien. Pour un premier chien, la commune vous ouvre un compte utilisateur dans AMICUS, la banque de données nationale des chiens. Dans les jours suivants, vous recevez votre ID de personne et un mot de passe. Le vétérinaire a besoin de votre ID de personne pour enregistrer la puce de votre chien dans AMICUS. Vous joignez le bureau communal au +41 56 269 71 11.",
+      "quellen": [
+        "ag_zurzach_hunde"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rencontres, installations scolaires, sportives et de cimetière, forêt",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Lors de rencontres entre personnes et animaux, vous devez le tenir en laisse. Font exception les chiens sur un terrain privé non accessible au public. Dans le périmètre des installations scolaires, sportives et de cimetière, sur les aires de jeu et les espaces verts publics et dans les parcs thermaux, l'obligation de laisse s'applique impérativement. Aux endroits désignés par la commune, vous devez aussi tenir votre chien en laisse. En forêt et en lisière de forêt, l'obligation de laisse s'applique du 1er avril au 31 juillet. Le reste du temps, les chiens peuvent être conduits sans laisse sur les chemins forestiers sous surveillance directe. État du règlement : 15 mai 2025.",
+      "quellen": [
+        "ag_zurzach_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et jeter dans les récipients",
+      "text": "En tant que détenteur de chien, vous devez ramasser les crottes de chien et les déposer dans les récipients prévus à cet effet (Polizeireglement, § 33).",
+      "quellen": [
+        "ag_zurzach_polr"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100",
+      "text": "Le catalogue des amendes d'ordre du Polizeireglement indique chaque fois CHF 100 pour les infractions relatives aux chiens. Cela comprend la violation de l'obligation de tenir en laisse et de conduire, la violation de l'obligation de ramasser et d'éliminer les crottes de chien, le fait de laisser un chien courir sans surveillance et le non-respect d'une interdiction de chiens. État du catalogue des amendes d'ordre : révision du 1er janvier 2022.",
+      "quellen": [
+        "ag_zurzach_polr"
+      ]
+    }
+  ]
+}

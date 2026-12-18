@@ -1,0 +1,44 @@
+{
+  "id": "mandach",
+  "kanton": "ag",
+  "bfs": 4105,
+  "uebersetzt_aus": "de",
+  "original": "f8d25a95f0a1",
+  "name": "Mandach",
+  "ort": "Mandach",
+  "in_ort": "a Mandach",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "quando incontri persone e animali e in determinati luoghi",
+      "text": "Non puoi lasciare correre il tuo cane senza sorveglianza. Quando incontri persone e animali, devi metterlo al guinzaglio. Fanno eccezione i cani che si trovano su terreni privati non accessibili al pubblico. L'obbligo di guinzaglio vale anche nelle aree scolastiche, sportive e cimiteriali, nelle aree pubbliche di gioco e negli spazi verdi pubblici, nei parchi termali e nei luoghi indicati dal Comune. La base è il Polizeireglement (regolamento di polizia) della Regionalpolizei Zurzibiet (polizia regionale di Zurzibiet), stato al 15 maggio 2025.",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero",
+      "text": "Non puoi portare il tuo cane al cimitero. Lo stabilisce il Bestattungs- und Friedhofreglement (regolamento sulle sepolture e sul cimitero) del Comune di Mandach.",
+      "quellen": [
+        "ag_mandach_friedhofreglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire negli appositi contenitori",
+      "text": "Devi raccogliere gli escrementi del tuo cane e smaltirli negli appositi contenitori. Lo prescrive il Polizeireglement della Regionalpolizei Zurzibiet (stato al 15 maggio 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Cani che abbaiano",
+      "wert": "tenere all'interno dell'edificio se abbaiano senza sosta",
+      "text": "Se il tuo cane abbaia senza sosta, devi tenerlo all'interno dell'edificio. Lo stabilisce il Polizeireglement della Regionalpolizei Zurzibiet (stato al 15 maggio 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    }
+  ]
+}

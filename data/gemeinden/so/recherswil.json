@@ -1,0 +1,45 @@
+{
+  "id": "recherswil",
+  "kanton": "so",
+  "bfs": 2530,
+  "name": "Recherswil",
+  "ort": "Recherswil",
+  "in_ort": "in Recherswil",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100",
+      "text": "Die Hundesteuer beträgt CHF 100. Sie wird am 1. April fällig und ist innert 30 Tagen zu bezahlen. Die Gemeinde verschickt die Rechnungen im Verlaufe des Monats März an alle Halter von Hunden, die per 1. April (Stichtag) in Recherswil registriert sind. Die Zahlung ist laut Gemeinde bis spätestens 30. April nötig. Für verspätete Zahlung wird eine Mahngebühr verrechnet.",
+      "quellen": [
+        "so_recherswil_hundesteuer",
+        "so_recherswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "jährlich im April",
+      "text": "Du musst deinen Hund jedes Jahr im Monat April anmelden, aufgrund einer Publikation im Amtsanzeiger. Auch bei einem Halterwechsel ist die Anmeldung nötig. Anzumelden sind Tiere, die am 1. April über drei Monate alt sind. Änderungen deiner Adress- und Personendaten meldest du der Einwohnerkontrolle.",
+      "quellen": [
+        "so_recherswil_polizeireglement",
+        "so_recherswil_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "nicht unbeaufsichtigt frei laufen",
+      "text": "Auf öffentlichem Grund darfst du deinen Hund nicht unbeaufsichtigt frei laufen lassen. Der Gemeinderat kann mit einer Allgemeinverfügung Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen sind (Leinenzwang). Grundlage ist das Polizeireglement, gültig ab 1. Juli 2018, mit Änderungen ab 1. Juli 2022.",
+      "quellen": [
+        "so_recherswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Exkremente unverzüglich beseitigen",
+      "text": "Tierhalter müssen dafür sorgen, dass ihre Tiere Gehwege, Park- und Sportanlagen, Spielplätze, fremde Gärten und landwirtschaftliche Kulturen nicht verunreinigen oder beschädigen. Verrichtet ein Tier seine Notdurft an ungeeigneter Stelle, muss der Besitzer die Exkremente unverzüglich beseitigen.",
+      "quellen": [
+        "so_recherswil_polizeireglement"
+      ]
+    }
+  ]
+}

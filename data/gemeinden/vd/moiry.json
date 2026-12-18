@@ -1,0 +1,62 @@
+{
+  "id": "moiry",
+  "kanton": "vd",
+  "bfs": 5490,
+  "uebersetzt_aus": "fr",
+  "original": "a202e788a95a",
+  "name": "Moiry",
+  "ort": "Moiry",
+  "in_ort": "in Moiry",
+  "einleitung": "In Moiry stehen die lokalen Regeln für Hunde im allgemeinen Polizeireglement von 2021, das der Generalrat am 21. Juni 2021 angenommen und das kantonale Departement am 23. Juli 2021 genehmigt hat.",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 40 pro Jahr und Hund",
+      "text": "Die Gemeinde nennt eine Gemeindetaxe für Hunde von CHF 40 pro Jahr und Hund. Denk daran, den Erwerb oder den Tod eines Hundes der Gemeindeschreiberei (greffe) zu melden.",
+      "quellen": [
+        "vd_moiry_taxes"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert zwei Wochen",
+      "text": "Du meldest der zuständigen Gemeindebehörde innerhalb von zwei Wochen die Geburt, den Erwerb, die Abgabe oder den Tod deines Hundes sowie jede Adressänderung. Die Gemeindeverwaltung befindet sich an der Place de l'Eglise 2, 1148 Moiry.",
+      "quellen": [
+        "vd_moiry_reglement",
+        "vd_moiry_taxes"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "in öffentlichen Parks",
+      "text": "In öffentlichen Parks führst du deinen Hund an der Leine. Der Gemeinderat (Municipalité) kann zusätzlich öffentliche Orte festlegen, an denen Hunde an der Leine geführt werden müssen. Das Reglement nennt diese Orte nicht.",
+      "quellen": [
+        "vd_moiry_reglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe, Schulen, Lebensmittelgeschäfte, Märkte",
+      "text": "Tierhaltende treffen alle nötigen Massnahmen, damit ihre Tiere nicht auf Friedhöfe, Pausenplätze und Schulgelände, in Lebensmittelgeschäfte und auf Märkte gelangen. Der Gemeinderat kann zusätzlich öffentliche Orte festlegen, zu denen Hunde keinen Zutritt haben.",
+      "quellen": [
+        "vd_moiry_reglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Verschmutzungen sofort aufnehmen",
+      "text": "Tierhaltende müssen verhindern, dass ihre Tiere die öffentlichen Strassen, die Trottoirs, die Parks und die Promenaden verschmutzen. Tierhaltende, die die Verschmutzungen sofort aufnehmen, sind nicht strafbar.",
+      "quellen": [
+        "vd_moiry_reglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 150 für Kot auf öffentlichem Grund",
+      "text": "Wer Kot von Menschen oder Tieren auf öffentlichem Grund oder in dessen Umgebung ablegt, verstreut oder ausleert, kann mit einer Ordnungsbusse von CHF 150 bestraft werden. Wer Hunde oder andere Tiere in den Friedhof mitbringt, kann mit einer Ordnungsbusse von CHF 70 bestraft werden.",
+      "quellen": [
+        "vd_moiry_reglement"
+      ]
+    }
+  ]
+}

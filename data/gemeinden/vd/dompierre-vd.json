@@ -1,0 +1,44 @@
+{
+  "id": "dompierre-vd",
+  "kanton": "vd",
+  "bfs": 5671,
+  "uebersetzt_aus": "fr",
+  "original": "204dd4128fe6",
+  "name": "Dompierre (VD)",
+  "ort": "Dompierre",
+  "in_ort": "in Dompierre",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 90 pro Hund",
+      "text": "In Dompierre beträgt die Hundesteuer CHF 90 pro Hund. Dieser Betrag steht auf der undatierten Seite «Vivre à Dompierre» der Gemeinde.",
+      "quellen": [
+        "vd_dompierre_vivre"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "auf öffentlichem Grund einzusammeln",
+      "text": "Auf öffentlichem Grund und in dessen Nähe ist es verboten, den Kot von Tieren, für die du verantwortlich bist, liegen zu lassen. Dein Hund darf die öffentlichen Strassen, Trottoirs, Parks und Promenaden nicht verschmutzen. Wenn du die Verunreinigungen sofort beseitigst, machst du dich nicht strafbar. Das steht im règlement général de police (allgemeines Polizeireglement), das im Dezember 2023 verabschiedet wurde.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe und Kolumbarien",
+      "text": "Wer Hunde oder andere Tiere auf einen Friedhof oder in ein Kolumbarium mitnimmt, kann mit einer Ordnungsbusse von CHF 70 bestraft werden. Der Gemeinderat (Municipalité) kann zusätzlich öffentliche Orte festlegen, an denen Hunde verboten sind, und andere, an denen Leinenpflicht gilt. Règlement général de police, verabschiedet im Dezember 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 150 für nicht eingesammelten Kot",
+      "text": "Auf öffentlichem Grund oder in dessen Nähe kostet es eine Ordnungsbusse von CHF 150, den Kot deines Hundes nicht einzusammeln. Einen Hund auf einen Friedhof oder in ein Kolumbarium mitzunehmen, kostet CHF 70. Auch die vereidigten Mitglieder des Gemeindepersonals können diese Bussen verhängen. Règlement général de police, verabschiedet im Dezember 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    }
+  ]
+}

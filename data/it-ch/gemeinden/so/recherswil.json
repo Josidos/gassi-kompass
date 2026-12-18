@@ -1,0 +1,46 @@
+{
+  "id": "recherswil",
+  "kanton": "so",
+  "bfs": 2530,
+  "uebersetzt_aus": "de",
+  "original": "61ed91ed7270",
+  "name": "Recherswil",
+  "ort": "Recherswil",
+  "in_ort": "a Recherswil",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100",
+      "text": "L'imposta sui cani è di CHF 100. Scade il 1° aprile e va pagata entro 30 giorni. Il comune invia le fatture nel corso del mese di marzo a tutti i detentori di cani registrati a Recherswil al 1° aprile (giorno di riferimento). Secondo il comune, il pagamento è necessario al più tardi entro il 30 aprile. In caso di pagamento tardivo viene addebitata una tassa di sollecito.",
+      "quellen": [
+        "so_recherswil_hundesteuer",
+        "so_recherswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "ogni anno in aprile",
+      "text": "Devi notificare il tuo cane ogni anno nel mese di aprile, sulla base di una pubblicazione nell'Amtsanzeiger (foglio ufficiale). La notifica è necessaria anche in caso di cambio di detentore. Vanno notificati gli animali che il 1° aprile hanno più di tre mesi. Comunichi le modifiche dei tuoi dati di indirizzo e personali al controllo abitanti.",
+      "quellen": [
+        "so_recherswil_polizeireglement",
+        "so_recherswil_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "non lasciare correre liberi senza sorveglianza",
+      "text": "Sul suolo pubblico non devi lasciare il tuo cane correre libero senza sorveglianza. L'esecutivo comunale può designare con una decisione di portata generale luoghi, piazze e strade dove i cani devono essere tenuti al guinzaglio (obbligo di guinzaglio). La base è il Polizeireglement (regolamento di polizia), valido dal 1° luglio 2018, con modifiche dal 1° luglio 2022.",
+      "quellen": [
+        "so_recherswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "eliminare subito gli escrementi",
+      "text": "I detentori di animali devono fare in modo che i loro animali non sporchino né danneggino marciapiedi, parchi e impianti sportivi, aree giochi, giardini altrui e colture agricole. Se un animale fa i suoi bisogni in un luogo inadatto, il proprietario deve eliminare subito gli escrementi.",
+      "quellen": [
+        "so_recherswil_polizeireglement"
+      ]
+    }
+  ]
+}

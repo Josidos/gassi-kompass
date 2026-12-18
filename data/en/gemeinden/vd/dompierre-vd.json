@@ -1,0 +1,44 @@
+{
+  "id": "dompierre-vd",
+  "kanton": "vd",
+  "bfs": 5671,
+  "uebersetzt_aus": "fr",
+  "original": "204dd4128fe6",
+  "name": "Dompierre (VD)",
+  "ort": "Dompierre",
+  "in_ort": "in Dompierre",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 90 per dog",
+      "text": "In Dompierre, the dog tax is CHF 90 per dog. This amount appears on the municipality's undated «Vivre à Dompierre» page.",
+      "quellen": [
+        "vd_dompierre_vivre"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up on public land",
+      "text": "On public land and in the surrounding area, you must pick up the mess left by animals in your care. Your dog must not soil public roads, pavements, parks or promenades. If you pick up the mess immediately, you are not liable to punishment. This is laid down in the règlement général de police (general police regulations), adopted in December 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries and columbaria",
+      "text": "Taking dogs or other animals into a cemetery or columbarium is punishable by a fixed penalty of CHF 70. The municipal council can also designate public places where dogs are banned and others where they must be kept on a leash (lead). Règlement général de police, adopted in December 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 150 for failing to pick up dog mess",
+      "text": "On public land or in the surrounding area, failing to pick up your dog's mess carries a fixed penalty of CHF 150. Taking a dog into a cemetery or columbarium costs CHF 70. Sworn members of municipal staff can also impose these fines. Règlement général de police, adopted in December 2023.",
+      "quellen": [
+        "vd_dompierre_police"
+      ]
+    }
+  ]
+}

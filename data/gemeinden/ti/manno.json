@@ -1,0 +1,73 @@
+{
+  "id": "manno",
+  "kanton": "ti",
+  "bfs": 5194,
+  "uebersetzt_aus": "it",
+  "original": "66554810f300",
+  "name": "Manno",
+  "ort": "Manno",
+  "in_ort": "in Manno",
+  "hinweis_heute": "In Manno musst du deinen Hund an der Leine führen und seinen Kot einsammeln. Daran hat die Gemeinde am 16. Dezember 2026 erinnert.",
+  "einleitung": "In Manno stehen die örtlichen Regeln für Hunde in der Ordinanza municipale concernente la custodia dei cani (Gemeindeverordnung über die Hundehaltung) vom 2. Februar 2026. Für die Freilaufzone im Gebiet Rivalta gilt eine separate Verordnung vom 20. April 2011.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Wenn du in Manno wohnst, zahlst du für jeden Hund, der älter als drei Monate ist, eine jährliche Taxe. Die Taxe beträgt CHF 100 pro Hund und umfasst CHF 40 für den Kanton und CHF 25 für den Fondo Soccorso Animali (Tierhilfefonds). Sie wird den Hundehaltenden mitgeteilt und ist innerhalb von 30 Tagen nach der Mitteilung zahlbar. Allfällige Einwände musst du innerhalb von 30 Tagen nach Zustellung der Rechnung beim Gemeinderat (Municipio) einreichen. Die Taxe wird nicht anteilsmässig berechnet. Stand der Verordnung: 2. Februar 2026.",
+      "quellen": [
+        "ti_manno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Schulareale, Sportplätze, Parks",
+      "text": "Du darfst deinen Hund auf öffentlichen Strassen, auf Plätzen, auf Schularealen, auf offenen oder eingezäunten Sportplätzen, in öffentlichen Parks und Gärten und insbesondere an Orten, die von der Öffentlichkeit oder anderen Tieren aufgesucht werden, nicht ohne Leine umherlaufen lassen. Du musst zudem alle nötigen Vorkehrungen treffen, damit dir dein Hund nicht entwischen oder Menschen oder anderen Tieren Schaden zufügen kann. In Randgebieten oder auf freiem Feld musst du ihn ständig beaufsichtigen, zurückrufen und, wenn nötig, an die Leine nehmen. Für Herdenschutzhunde und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderungen und Jagdhunde können während ihres Einsatzes Ausnahmen gelten. Stand der Verordnung: 2. Februar 2026.",
+      "quellen": [
+        "ti_manno_ordinanza",
+        "ti_manno_comunicato"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "gemäss den Schildern vor Ort",
+      "text": "Der Gemeinderat kann Hunden jederzeit den Zutritt zu bestimmten Gebieten, Strassen, öffentlichen Parks oder Gärten verbieten, auch wenn sie an der Leine geführt werden. Schilder weisen auf das Verbot hin.",
+      "quellen": [
+        "ti_manno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Freilaufzone",
+      "wert": "Gebiet Rivalta, nur für Personen mit Wohnsitz in Manno, 7.00 bis 22.00 Uhr",
+      "text": "Die Freilaufzone für Hunde im Gebiet Rivalta darfst du nur betreten, wenn du in Manno wohnst und deine Hunde ordnungsgemäss angemeldet sind. Die Zone ist von 7.00 bis 22.00 Uhr geöffnet. Beim Betreten und Verlassen der Zone musst du deinen Hund an der Leine führen. Innerhalb der Zone darfst du ihn von der Leine lassen und ihm den Maulkorb abnehmen, wobei du ihn unter Kontrolle hältst und die volle Verantwortung für ihn trägst. Du musst den Kot einsammeln und im dafür vorgesehenen Abfalleimer entsorgen und das Tor geschlossen halten. Wenn du eine läufige Hündin hast, halte sie von der Zone fern. Du musst mindestens 16 Jahre alt sein oder von einer erwachsenen Person begleitet werden. Gehört dein Hund einer Rasse an, deren Aggressivität nicht leicht zu kontrollieren ist, muss er einen Maulkorb tragen und an der Leine geführt werden. Der Gemeinderat kann die Zone sofort schliessen, wenn Menschen, Tiere oder Sachen gefährdet sind. Stand der Verordnung: 20. April 2011.",
+      "quellen": [
+        "ti_manno_sgambamento"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort einsammeln",
+      "text": "Du musst den Kot deines Hundes auf öffentlichem Grund oder auf Grund, der dem öffentlichen Verkehr offensteht, und auch auf landwirtschaftlich genutzten Wiesen oder Weiden sofort mit den am besten geeigneten Mitteln (Plastikbeutel, Schaufel) einsammeln. Dafür musst du das nötige Material immer dabeihaben. Den Kot entsorgst du in verschlossenen Beuteln in den dafür vorgesehenen Behältern oder, wenn solche fehlen, in den Behältern oder Abfalleimern für Siedlungsabfälle. Verschmutzt der Hund diese Flächen, muss die Person, die ihn betreut, sofort für die vollständige Reinigung sorgen.",
+      "quellen": [
+        "ti_manno_ordinanza",
+        "ti_manno_comunicato"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis zu CHF 20'000",
+      "text": "Verstösse gegen die Verordnung werden mit einer Busse von bis zu CHF 20'000 bestraft. Der Gemeinderat bestraft insbesondere Verstösse gegen die Leinenpflicht, das Nichteinsammeln von Kot und das Betreten verbotener Bereiche. Die Höhe der Busse für die einzelnen Verstösse ist im Anhang des Regolamento sui cani (Hundereglement) festgelegt.",
+      "quellen": [
+        "ti_manno_ordinanza"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde",
+      "text": "Du meldest die Ankunft eines neuen Hundes der Gemeinde. Die Gemeinde stellt dir bei Bedarf die ID aus und registriert den Hund in der Hundedatenbank AMICUS. Seit dem 1. Januar 2016 musst du der Gemeinde auch Änderungen und den Tod des Tieres melden. Nach der Registrierung bei der Gemeinde kannst du für die Kennzeichnung mit dem Mikrochip zum Tierarzt gehen. Ufficio tecnico comunale (Technisches Amt der Gemeinde): Telefon 091 611 10 03, comune@manno.ch.",
+      "quellen": [
+        "ti_manno_animali",
+        "ti_manno_ufficio"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "frick",
+  "kanton": "ag",
+  "bfs": 4163,
+  "uebersetzt_aus": "de",
+  "original": "c990f452ede2",
+  "name": "Frick",
+  "ort": "Frick",
+  "in_ort": "a Frick",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "scuole, impianti sportivi, cimiteri e aree giochi",
+      "text": "Nell'area di impianti scolastici, sportivi e cimiteriali nonché di aree giochi e spazi verdi pubblici devi tenere obbligatoriamente il tuo cane al guinzaglio. La base è il Polizeireglement Oberes Fricktal (regolamento di polizia dell'Alto Fricktal), stato al 1° luglio 2023.",
+      "quellen": [
+        "ag_frick_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Cani che abbaiano",
+      "wert": "tenere all'interno dell'edificio",
+      "text": "I cani che abbaiano frequentemente devi tenerli all'interno dell'edificio.",
+      "quellen": [
+        "ag_frick_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "CHF 100 ciascuna",
+      "text": "Il catalogo delle multe del Polizeireglement Oberes Fricktal indica CHF 100 ciascuna per i casi relativi ai cani elencati. Ne fanno parte la violazione dell'obbligo di guinzaglio e di conduzione, la violazione dell'obbligo di raccogliere e smaltire gli escrementi dei cani e il fatto di lasciare correre un cane senza sorveglianza.",
+      "quellen": [
+        "ag_frick_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "cureglia",
+  "kanton": "ti",
+  "bfs": 5180,
+  "uebersetzt_aus": "it",
+  "original": "6b07fd158d8f",
+  "name": "Cureglia",
+  "ort": "Cureglia",
+  "in_ort": "in Cureglia",
+  "hinweis_heute": "In Cureglia, you must keep your dog on a leash (lead) at all times on public streets and squares, on sports grounds and in public parks and gardens.",
+  "einleitung": "In Cureglia, the local rules for dogs are set out in the Ordinanza municipale sulla custodia dei cani (municipal ordinance on keeping dogs) of 16 March 2010. The ordinance of 12 September 2023 applies to parks and school grounds, and the tax is governed by the municipal ordinance of 3 February 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 110 per dog per year",
+      "text": "In Cureglia, the dog tax is CHF 110 a year for each dog you keep. The amount includes CHF 40 for the canton and CHF 25 for the Fondo per il soccorso degli animali (animal relief fund). If you change your place of residence during the year, the tax is due only once. You can claim exemption by presenting the payment receipt from the municipality where you previously kept your dog. Status of the ordinance: municipal resolution of 3 February 2026, in force once the resolution becomes legally binding.",
+      "quellen": [
+        "ti_cureglia_tassa"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "at all times, streets, squares, sports grounds, parks",
+      "text": "It is strictly forbidden to let your dog roam unattended on public streets, in squares, on school grounds, on open or fenced sports grounds and in public parks and gardens. You must therefore keep your dog on a leash at all times, regardless of its breed or temperament, particularly in places frequented by the public or other animals. In outlying areas or in the open countryside, you must supervise your dog at all times, call it back and, if necessary, put it on a leash. Exceptions can be made for livestock guardian and herding dogs, rescue dogs, police dogs, dogs of the Guardie di confine (border guards) and the armed forces, assistance dogs for people with disabilities and hunting dogs while they are working. Status of the ordinance: 16 March 2010.",
+      "quellen": [
+        "ti_cureglia_custodia",
+        "ti_cureglia_detentori"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "as indicated by signs, only on a leash in parks",
+      "text": "The municipal council (Municipio) can at any time put up signs banning dogs, even those kept on a leash, from certain areas, streets, public parks or gardens. In parks, playgrounds, playing fields and school grounds, dogs are allowed only where they are not expressly banned and provided they are kept on a leash (ordinance of 12 September 2023).",
+      "quellen": [
+        "ti_cureglia_custodia",
+        "ti_cureglia_parchi"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up immediately, minimum fine CHF 250",
+      "text": "You must immediately pick up your dog's mess using the most appropriate means (plastic bags, scoop) on public land or land open to public passage and also in meadows or pastures used for farming. You must therefore always carry the necessary equipment with you. Where available, you can use the bags provided by the municipality. You must put the dog mess in sealed bags in the designated bins or, if there are none, in the rubbish bins. In parks, you must pick it up immediately. The minimum fine for failing to pick up dog mess is CHF 250. The municipality has installed bins with special bags throughout the municipal area.",
+      "quellen": [
+        "ti_cureglia_custodia",
+        "ti_cureglia_parchi",
+        "ti_cureglia_detentori"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 20'000",
+      "text": "Breaches of the ordinance on keeping dogs are punishable by a fine of up to CHF 20'000. The municipal council punishes in particular failure to keep your dog on a leash as required, failure to pick up dog mess and entry into prohibited areas. For breaches of the ordinance on parks and school grounds, the fine is up to CHF 10'000.",
+      "quellen": [
+        "ti_cureglia_custodia",
+        "ti_cureglia_parchi"
+      ]
+    }
+  ]
+}

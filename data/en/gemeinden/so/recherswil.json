@@ -1,0 +1,46 @@
+{
+  "id": "recherswil",
+  "kanton": "so",
+  "bfs": 2530,
+  "uebersetzt_aus": "de",
+  "original": "61ed91ed7270",
+  "name": "Recherswil",
+  "ort": "Recherswil",
+  "in_ort": "in Recherswil",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100",
+      "text": "The dog tax is CHF 100. It falls due on 1 April and must be paid within 30 days. The municipality sends the invoices during March to all dog owners who are registered in Recherswil on 1 April (reference date). According to the municipality, payment is required by 30 April at the latest. A reminder fee is charged for late payment.",
+      "quellen": [
+        "so_recherswil_hundesteuer",
+        "so_recherswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "every year in April",
+      "text": "You must register your dog every year in April, on the basis of a notice in the Amtsanzeiger (official gazette). Registration is also required when the owner changes. Animals that are over three months old on 1 April must be registered. You report changes to your address and personal details to the Einwohnerkontrolle (residents' registration office).",
+      "quellen": [
+        "so_recherswil_polizeireglement",
+        "so_recherswil_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "do not let dogs run free unsupervised",
+      "text": "On public land you must not let your dog run free unsupervised. The municipal council may use a general order to designate places, squares and streets where dogs must be kept on a leash (lead) (leash requirement). The basis is the Polizeireglement (police regulations), valid from 1 July 2018, with amendments from 1 July 2022.",
+      "quellen": [
+        "so_recherswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove excrement immediately",
+      "text": "Animal owners must make sure that their animals do not soil or damage pavements, parks and sports facilities, playgrounds, other people's gardens and agricultural crops. If an animal relieves itself in an unsuitable place, the owner must remove the excrement immediately.",
+      "quellen": [
+        "so_recherswil_polizeireglement"
+      ]
+    }
+  ]
+}

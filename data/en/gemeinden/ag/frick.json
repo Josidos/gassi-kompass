@@ -1,0 +1,36 @@
+{
+  "id": "frick",
+  "kanton": "ag",
+  "bfs": 4163,
+  "uebersetzt_aus": "de",
+  "original": "c990f452ede2",
+  "name": "Frick",
+  "ort": "Frick",
+  "in_ort": "in Frick",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "schools, sports grounds, cemeteries and play areas",
+      "text": "Near school grounds, sports grounds and cemeteries, and on public play areas and green spaces, you must keep your dog on a leash (lead). The basis is the Polizeireglement Oberes Fricktal (Upper Fricktal police regulations), status 1 July 2023.",
+      "quellen": [
+        "ag_frick_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Barking dogs",
+      "wert": "keep inside the building",
+      "text": "You must keep dogs that bark often inside the building.",
+      "quellen": [
+        "ag_frick_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 each",
+      "text": "The fine catalogue of the Polizeireglement Oberes Fricktal sets CHF 100 each for the listed offences relating to dogs. These include breaching the leash and handling requirement, breaching the duty to pick up and dispose of dog mess and letting a dog run unsupervised.",
+      "quellen": [
+        "ag_frick_polizeireglement"
+      ]
+    }
+  ]
+}

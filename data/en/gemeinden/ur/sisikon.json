@@ -1,0 +1,53 @@
+{
+  "id": "sisikon",
+  "kanton": "ur",
+  "bfs": 1217,
+  "uebersetzt_aus": "de",
+  "original": "8ed74c745dac",
+  "name": "Sisikon",
+  "ort": "Sisikon",
+  "in_ort": "in Sisikon",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 75 per year",
+      "text": "For every dog kept in Sisikon that is over three months old, you pay an annual tax of CHF 75. For dogs acquired only after 15 November, no dog tax is due for that year. The tax is levied in spring for the current year and must be paid within 30 days. The amount is set out in the Hundehalterverordnung (dog owners' ordinance) of 9 June 2008.",
+      "quellen": [
+        "ur_sisikon_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipal administration, within one month",
+      "text": "Anyone who keeps one or more dogs must report this to the municipal administration within one month. The same applies to dogs that leave and new arrivals. First-time owners register with their municipality of residence and receive a personal ID. The vet can then microchip the dog and register it on AMICUS. You can reach the municipal administration on 041 820 23 20.",
+      "quellen": [
+        "ur_sisikon_hundeverordnung",
+        "ur_sisikon_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the forest and at night; dogs in heat and biting dogs always",
+      "text": "In forests and at the forest edge, and outdoors at night, you must not leave your dog unsupervised. There you must keep it on a leash (lead). You must always keep dogs in heat, biting dogs and dogs with a contagious disease on a leash.",
+      "quellen": [
+        "ur_sisikon_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove excrement immediately",
+      "text": "When your dog relieves itself, you must immediately remove the excrement in the facilities provided for this (RobiDog's). Your dogs must also not soil pavements, footpaths and hiking trails, the cemetery, parks, children's playgrounds or the vegetation on agricultural land.",
+      "quellen": [
+        "ur_sisikon_hundeverordnung"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 1'000, after prior warning of a penalty",
+      "text": "After a prior warning of a penalty, the municipal council may impose a fine of up to CHF 1'000. This applies if someone breaches the duty to report, breaches the rules on protecting public order and on nuisance protection, or repeatedly breaches the rules on removing excrement. In minor cases, a warning may replace punishment the first time.",
+      "quellen": [
+        "ur_sisikon_hundeverordnung"
+      ]
+    }
+  ]
+}

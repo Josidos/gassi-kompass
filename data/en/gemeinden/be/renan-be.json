@@ -1,0 +1,57 @@
+{
+  "id": "renan-be",
+  "kanton": "be",
+  "bfs": 441,
+  "uebersetzt_aus": "fr",
+  "original": "ca8c3c167d72",
+  "name": "Renan (BE)",
+  "ort": "Renan",
+  "in_ort": "in Renan",
+  "hinweis_heute": "In Renan, dogs must be kept on a leash (lead), and the Conseil municipal (municipal council) expressly orders this within the village boundaries.",
+  "einleitung": "In Renan, the police rules on dogs are set out in the règlement de police locale (local police regulations), in force since 1 July 2021. The municipality sets the dog tax.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 in the village, CHF 40 in the surrounding area",
+      "text": "In Renan, the dog tax is CHF 80 in the village and CHF 40 in the surrounding area. It is due once the dog has reached the age of 6 months before 1 July.",
+      "quellen": [
+        "be_renan_chiens",
+        "be_renan_taxes"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "dogs kept on a leash, including in the village",
+      "text": "Under the règlement de police locale, you must keep your dogs on a leash. The regulations also provide for the Conseil municipal to issue a general order requiring dogs to be kept on a leash within the village boundaries. If a dog is dangerous or aggressive, the police municipale (municipal police) can order other appropriate measures. Status of the regulations: in force since 1 July 2021.",
+      "quellen": [
+        "be_renan_police",
+        "be_renan_chiens"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "no soiling of public spaces",
+      "text": "Your dog's mess must not soil public spaces. You take the necessary measures to prevent this.",
+      "quellen": [
+        "be_renan_police",
+        "be_renan_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "secrétariat municipal (municipal secretariat)",
+      "text": "You register every new dog with the secrétariat municipal by presenting the animal's vaccination record or passport. If you have never had a dog, you first register with the municipality for entry in the AMICUS database. If you no longer own a dog, the municipality asks you to inform the secrétariat municipal. Municipality of Renan, Rue du Collège 5, 2616 Renan, telephone 032 962 65 00.",
+      "quellen": [
+        "be_renan_chiens"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5'000",
+      "text": "If you breach the leash requirement or the rule on dog mess set out in the règlement de police locale, or a general order based on it, you risk a fine of up to CHF 5'000. Cantonal and federal criminal provisions still apply.",
+      "quellen": [
+        "be_renan_police"
+      ]
+    }
+  ]
+}

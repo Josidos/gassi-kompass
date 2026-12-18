@@ -1,0 +1,60 @@
+{
+  "id": "rue",
+  "kanton": "fr",
+  "bfs": 2097,
+  "name": "Rue",
+  "ort": "Rue",
+  "in_ort": "à Rue",
+  "geprueft": "2026-12-17",
+  "einleitung": "À Rue, les règles locales pour les chiens figurent dans le règlement communal sur la détention et l'imposition des chiens, adopté par le conseil général le 10 avril 2025. Il s'applique avec effet rétroactif au 1er janvier 2025, sous réserve de l'approbation cantonale.",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 75 par chien et par an",
+      "text": "La commune prélève un impôt sur les chiens auprès de tout détenteur domicilié dans la commune. Le montant est de CHF 75 par chien et par année. Pour un chien né ou acquis durant l'année, l'impôt annuel est complet. Il est facturé après six mois à dater de la naissance ou de l'acquisition du chien. La banque de données AMICUS sert de registre fiscal. Les chiens d'aide, de l'armée, de la police, des gardes-faune, d'avalanche, de recherche d'animaux blessés ou morts et de protection des troupeaux sont exonérés. Toute soustraction à l'impôt est passible, outre l'impôt, d'une amende de CHF 20 à CHF 1'000.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "sans attendre, au contrôle des habitants",
+      "text": "Vous annoncez sans attendre au contrôle des habitants de la commune votre qualité de détenteur de chien, ainsi que toute modification concernant l'inscription de votre chien dans la banque de données AMICUS. L'enregistrement d'un nouveau détenteur (création du compte AMICUS) donne lieu à un émolument communal de CHF 20. Aucun émolument n'est dû pour les mutations ultérieures, par exemple un déménagement ou le décès du chien.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "jardins publics, cimetières, abords des terrains de sport et des quartiers d'habitation",
+      "text": "Vous tenez obligatoirement votre chien en laisse dans les jardins publics et d'agrément, dans les cimetières, autour des terrains de sport, ainsi que dans et aux abords des quartiers d'habitation. Du 1er avril au 15 juillet, les chiens doivent aussi être tenus en laisse en forêt. Ces restrictions ne s'appliquent pas aux chiens d'aide ni aux chiens utilisés lors d'interventions listées à la loi cantonale.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux, cours d'écoles, terrains multisports",
+      "text": "Les chiens sont interdits sur les places de jeux, les cours d'écoles et les terrains multisports (revêtements de sols spéciaux).",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser et évacuer les déjections",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public ni le domaine privé d'autrui. Vous devez ramasser ses déjections et les évacuer dans les installations communales prévues à cet effet quand elles sont disponibles, ou les éliminer conformément au règlement communal sur la gestion des déchets.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à CHF 1'000",
+      "text": "Le Conseil communal peut infliger, selon la gravité du cas, une amende de CHF 20 à CHF 1'000 en cas de contravention à l'interdiction de laisser son chien errer sur le territoire communal, aux règles sur les espaces interdits et la laisse, ou à celles sur les souillures.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    }
+  ]
+}

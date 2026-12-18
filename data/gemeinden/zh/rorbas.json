@@ -1,0 +1,36 @@
+{
+  "id": "rorbas",
+  "kanton": "zh",
+  "bfs": 68,
+  "name": "Rorbas",
+  "ort": "Rorbas",
+  "in_ort": "in Rorbas",
+  "geprueft": "2026-12-17",
+  "einleitung": "Rorbas regelt Hundekot und Hunde auf landwirtschaftlichen Flächen in der Polizeiverordnung vom 23. Juni 2011.",
+  "karten": [
+    {
+      "titel": "Hundekot",
+      "wert": "Kot aufnehmen",
+      "text": "Die Halter von Hunden müssen den Hundekot aufnehmen (Polizeiverordnung, Art. 35). Wer Tiere hält, sorgt ausserdem dafür, dass sie weder Strassen, Gehwege, Parkanlagen, landwirtschaftliche Kulturflächen noch Gärten und Eigentum Dritter verunreinigen. Verunreinigungen werden sofort beseitigt.",
+      "quellen": [
+        "zh_rorbas_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "landwirtschaftliche Nutzflächen in der Vegetationszeit",
+      "text": "Auf landwirtschaftlichen Nutzflächen ist das Betreten und das Laufenlassen von Hunden während der Vegetationszeit verboten (Polizeiverordnung, Art. 35).",
+      "quellen": [
+        "zh_rorbas_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 50",
+      "text": "Nach der Ordnungsbussenliste von Rorbas kostet die Nichtbeseitigung von Verunreinigung durch Tiere CHF 50 (Art. 35). Gleich viel kostet das unbefugte Betreten oder Laufenlassen von Hunden auf landwirtschaftlichen Nutzflächen während der Vegetationszeit.",
+      "quellen": [
+        "zh_rorbas_bussenliste"
+      ]
+    }
+  ]
+}

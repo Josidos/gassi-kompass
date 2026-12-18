@@ -1,0 +1,43 @@
+{
+  "id": "mandach",
+  "kanton": "ag",
+  "bfs": 4105,
+  "name": "Mandach",
+  "ort": "Mandach",
+  "in_ort": "in Mandach",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "bei Begegnungen mit Menschen und Tieren sowie an bestimmten Orten",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt laufen lassen. Bei Begegnungen mit Menschen und Tieren musst du ihn an die Leine nehmen. Ausgenommen sind Hunde auf privatem, nicht öffentlich zugänglichem Areal. Leinenpflicht gilt auch im Bereich von Schul-, Sport- und Friedhofanlagen, auf öffentlichen Spiel- und Grünflächen, in Kurparks und an den von der Gemeinde bezeichneten Orten. Grundlage ist das Polizeireglement der Regionalpolizei Zurzibiet (Stand 15. Mai 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Auf den Friedhof darfst du deinen Hund nicht mitnehmen. Das steht im Bestattungs- und Friedhofreglement der Gemeinde Mandach.",
+      "quellen": [
+        "ag_mandach_friedhofreglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und in den vorgesehenen Behältern entsorgen",
+      "text": "Du musst den Hundekot einsammeln und in den dafür bestimmten Behältern entsorgen. Das schreibt das Polizeireglement der Regionalpolizei Zurzibiet vor (Stand 15. Mai 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bellende Hunde",
+      "wert": "bei ununterbrochenem Bellen im Gebäudeinnern halten",
+      "text": "Bellt dein Hund ununterbrochen, musst du ihn im Gebäudeinnern halten. Das steht im Polizeireglement der Regionalpolizei Zurzibiet (Stand 15. Mai 2025).",
+      "quellen": [
+        "ag_mandach_polizeireglement"
+      ]
+    }
+  ]
+}

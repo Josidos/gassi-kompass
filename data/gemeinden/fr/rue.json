@@ -1,0 +1,61 @@
+{
+  "id": "rue",
+  "kanton": "fr",
+  "bfs": 2097,
+  "uebersetzt_aus": "fr",
+  "original": "83318fa1e590",
+  "name": "Rue",
+  "ort": "Rue",
+  "in_ort": "in Rue",
+  "einleitung": "In Rue stehen die lokalen Regeln für Hunde im Gemeindereglement über das Halten und die Besteuerung von Hunden, das der Generalrat am 10. April 2025 angenommen hat. Es gilt rückwirkend auf den 1. Januar 2025, vorbehaltlich der Genehmigung durch den Kanton.",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 75 pro Hund und Jahr",
+      "text": "Die Gemeinde erhebt eine Hundesteuer, die von allen Hundehaltenden mit Wohnsitz in der Gemeinde geschuldet ist. Sie beträgt CHF 75 pro Hund und Jahr. Für einen im Lauf des Jahres geborenen oder erworbenen Hund ist die Jahressteuer voll geschuldet. Sie wird nach sechs Monaten ab der Geburt oder dem Erwerb des Hundes in Rechnung gestellt. Die Datenbank AMICUS dient als Steuerregister. Befreit sind Hilfshunde, Armeehunde, Polizeihunde, Hunde der Wildhut, Lawinenhunde, Hunde zur Suche nach verletzten oder toten Tieren und Herdenschutzhunde. Wer die Steuer hinterzieht, wird zusätzlich zur Steuer mit einer Busse von CHF 20 bis CHF 1'000 bestraft.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "ohne Verzug, bei der Einwohnerkontrolle",
+      "text": "Du meldest der Einwohnerkontrolle der Gemeinde ohne Verzug, dass du einen Hund hältst, sowie jede Änderung des Eintrags deines Hundes in der Datenbank AMICUS. Die Erfassung eines neuen Hundehaltenden (Erstellung des AMICUS-Kontos) löst eine Gemeindegebühr von CHF 20 aus. Für spätere Mutationen, zum Beispiel einen Umzug oder den Tod des Hundes, wird keine Gebühr erhoben.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Gärten, Friedhöfe, Umgebung von Sportplätzen und Wohnquartieren",
+      "text": "Du führst deinen Hund zwingend an der Leine in öffentlichen Gärten und Grünanlagen, auf Friedhöfen, rund um Sportplätze sowie in und am Rand von Wohnquartieren. Vom 1. April bis 15. Juli müssen Hunde auch im Wald an der Leine geführt werden. Diese Einschränkungen gelten nicht für Hilfshunde und nicht für Hunde, die bei den im kantonalen Gesetz aufgeführten Einsätzen verwendet werden.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze, Schulhöfe, Multisportplätze",
+      "text": "Hunde sind auf Spielplätzen, Schulhöfen und Multisportplätzen (spezielle Bodenbeläge) verboten.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot aufnehmen und entsorgen",
+      "text": "Du sorgst dafür, dass dein Hund den öffentlichen und fremden privaten Grund nicht verschmutzt. Du musst seinen Kot aufnehmen und, wenn sie verfügbar sind, in den dafür vorgesehenen Anlagen der Gemeinde entsorgen oder gemäss dem Gemeindereglement über die Abfallbewirtschaftung beseitigen.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 20 bis CHF 1'000",
+      "text": "Der Gemeinderat kann je nach Schwere des Falls eine Busse von CHF 20 bis CHF 1'000 verhängen, wenn jemand dem Verbot, den Hund auf dem Gemeindegebiet streunen zu lassen, den Regeln zu den verbotenen Räumen und zur Leine oder den Regeln zur Verschmutzung zuwiderhandelt.",
+      "quellen": [
+        "fr_rue_reglement_chiens"
+      ]
+    }
+  ]
+}
