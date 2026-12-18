@@ -6,6 +6,7 @@ Zweig `claude/gassi-karte-4d30c3`, nicht veröffentlicht. Lokal ansehen: `python
 
 - `/karte/` in vier Sprachen (`/fr-ch/karte/`, `/it-ch/karte/`, `/en/karte/`), Kachel auf jeder Startseite.
 - Vor dem Klick lädt die Seite nichts Fremdes. Zwei Knöpfe: «Karte laden» und «Karte an meinem Standort laden».
+- Kartenhintergrund wählbar: Luftbild (SWISSIMAGE, Vorgabe), grau oder farbig (Landeskarte).
 - Ebenen zum Ein- und Ausschalten: Wald, Gemeindegrenzen, Wildruhezonen, Jagdbanngebiete, Vogelreservate.
 - Ortssuche nach Name oder Postleitzahl (alle 2112 Gemeinden, 5699 Orte).
 - Unter der Karte (am Desktop daneben) steht, was am Kreuz in der Kartenmitte gilt: Regeln der Gemeinde (293 Gemeinden mit Seite), Leine im Wald mit Tagesstatus, Orte mit Leine oder Verbot im Kanton, Wild und Schutzgebiete des Kantons, Regel des Bundes für Jagdbanngebiete und Vogelreservate. Mit Links auf Gemeinde- und Kantonsseite.
@@ -31,6 +32,7 @@ Zweig `claude/gassi-karte-4d30c3`, nicht veröffentlicht. Lokal ansehen: `python
 | Daten | Herkunft | Bedingung | Quellenangabe auf der Seite |
 |---|---|---|---|
 | Grundkarte (Landeskarte grau, swissTLM grau) | swisstopo, wmts.geo.admin.ch | Frei, auch kommerziell, Quellenangabe Pflicht (swisstopo, Nutzungsbedingungen kostenlose Geodaten, Version 1.3.2021). Ohne Konto und Schlüssel. Fair Use: Webanwendungen bis im Schnitt 20'000 Nutzer pro Tag, bei übermässiger Nutzung kann der Zugang eingeschränkt werden (geo.admin.ch/terms-of-use, Stand 01.01.2025). | «© swisstopo» im Kartenbild und unter der Karte |
+| Luftbild (`ch.swisstopo.swissimage`), farbige Landeskarte (`ch.swisstopo.pixelkarte-farbe`, `ch.swisstopo.swisstlm3d-karte-farbe`) | swisstopo | wie oben | © swisstopo |
 | Wald (`ch.swisstopo.swisstlm3d-wald`) | swisstopo | wie oben | © swisstopo |
 | Gemeindegrenzen (`ch.swisstopo.swissboundaries3d-gemeinde-flaeche.fill`) | swisstopo | wie oben | © swisstopo |
 | Wildruhezonen (`ch.bafu.wrz-wildruhezonen_portal`) | BAFU und Kantone, Datenstand 10.11.2026 | Über geo.admin.ch frei abrufbar. Lizenz auf opendata.swiss nicht gelesen (403). Legende des BAFU: Datensatz hat Lücken, rechtsverbindliche und empfohlene Zonen. | «BAFU und Kantone», Link auf die Legende |

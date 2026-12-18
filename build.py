@@ -3313,10 +3313,14 @@ GK_EBENEN = [  # (Schlüssel, Ebene auf wmts.geo.admin.ch, Endung, Deckkraft, Na
     ("jagd", "ch.bafu.bundesinventare-jagdbanngebiete", "png", 0.65, "BAFU"),
     ("vogel", "ch.bafu.bundesinventare-vogelreservate", "png", 0.65, "BAFU"),
 ]
-GK_GRUND = [  # Landeskarte grau bis Zoom 13, darüber die graue swissTLM-Karte wie bei der Karte der Hundezonen
-    {"u": "https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-grau/default/current/3857/{z}/{x}/{y}.jpeg", "von": 8, "bis": 13},
-    {"u": "https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.swisstlm3d-karte-grau/default/current/3857/{z}/{x}/{y}.png", "von": 14, "bis": 18},
-]
+W_ = "https://wmts.geo.admin.ch/1.0.0/{}/default/current/3857/{{z}}/{{x}}/{{y}}.{}"
+GK_GRUND = {  # Kartenhintergründe von swisstopo, alle frei mit «© swisstopo». Der erste ist die Vorgabe (Luftbild, Wunsch von Joss vom 18.12.2026).
+    "luftbild": [{"u": W_.format("ch.swisstopo.swissimage", "jpeg"), "von": 8, "bis": 18, "o": 1}],
+    "grau": [{"u": W_.format("ch.swisstopo.pixelkarte-grau", "jpeg"), "von": 8, "bis": 13, "o": 0.75},
+             {"u": W_.format("ch.swisstopo.swisstlm3d-karte-grau", "png"), "von": 14, "bis": 18, "o": 0.75}],
+    "farbig": [{"u": W_.format("ch.swisstopo.pixelkarte-farbe", "jpeg"), "von": 8, "bis": 13, "o": 1},
+               {"u": W_.format("ch.swisstopo.swisstlm3d-karte-farbe", "png"), "von": 14, "bis": 18, "o": 1}],
+}
 GK_LEGENDE_WRZ = "https://api3.geo.admin.ch/rest/services/api/MapServer/ch.bafu.wrz-wildruhezonen_portal/legend?lang="
 
 TEXTE["de"]["gk"] = {
@@ -3330,10 +3334,11 @@ TEXTE["de"]["gk"] = {
     "ohne_js": "Die Karte braucht JavaScript. Die Regeln jedes Kantons und vieler Gemeinden findest du über die Suche auf der Startseite.",
     "standort_hinweis": "Dein Standort bleibt in deinem Browser. Die Seite speichert und sendet ihn nicht.",
     "suche_label": "Ort suchen", "suche_beispiel": "Ort oder Postleitzahl",
+    "grund": "Kartenhintergrund", "grund_namen": {"luftbild": "Luftbild", "grau": "Grau", "farbig": "Farbig"},
     "ebenen": "Ebenen",
     "ebene": {"wald": "Wald", "gemeinden": "Gemeindegrenzen", "wrz": "Wildruhezonen", "jagd": "Jagdbanngebiete", "vogel": "Vogelreservate"},
     "hinweis": "Die Karte fasst amtliche Regeln zusammen. Vor Ort gelten die Tafeln und die Signalisation.",
-    "nachweis": "Kartenbild, Wald und Gemeindegrenzen: © swisstopo. Wildruhezonen: BAFU und Kantone. Jagdbanngebiete und Vogelreservate: BAFU.",
+    "nachweis": "Kartenbild, Luftbild, Wald und Gemeindegrenzen: © swisstopo. Wildruhezonen: BAFU und Kantone. Jagdbanngebiete und Vogelreservate: BAFU.",
     "h2_lesen": "So liest du die Karte",
     "lesen": [("wald", "Wald: Ob und wann dein Hund dort an die Leine muss, legt der Kanton fest. Was an der gewählten Stelle gilt, steht unter der Karte."),
               ("wrz", "Wildruhezonen: In rechtsverbindlichen Wildruhezonen darfst du nur auf den eingezeichneten Routen und Wegen gehen. In empfohlenen Zonen sind die Wege eine Empfehlung. Das BAFU sagt selbst, dass der Datensatz Lücken hat."),
@@ -3379,10 +3384,11 @@ TEXTE["fr"]["gk"] = {
     "ohne_js": "La carte a besoin de JavaScript. Les règles de chaque canton et de nombreuses communes se trouvent avec la recherche de la page d'accueil.",
     "standort_hinweis": "Ta position reste dans ton navigateur. La page ne l'enregistre pas et ne l'envoie pas.",
     "suche_label": "Chercher un lieu", "suche_beispiel": "Lieu ou numéro postal",
+    "grund": "Fond de carte", "grund_namen": {"grau": "Gris", "farbig": "Couleur", "luftbild": "Photo aérienne"},
     "ebenen": "Couches",
     "ebene": {"wald": "Forêt", "gemeinden": "Limites communales", "wrz": "Zones de tranquillité", "jagd": "Districts francs", "vogel": "Réserves d'oiseaux"},
     "hinweis": "La carte résume des règles officielles. Sur place, les panneaux et la signalisation font foi.",
-    "nachweis": "Fond de carte, forêt et limites communales : © swisstopo. Zones de tranquillité : OFEV et cantons. Districts francs et réserves d'oiseaux : OFEV.",
+    "nachweis": "Fond de carte, photo aérienne, forêt et limites communales : © swisstopo. Zones de tranquillité : OFEV et cantons. Districts francs et réserves d'oiseaux : OFEV.",
     "h2_lesen": "Comment lire la carte",
     "lesen": [("wald", "Forêt : le canton fixe si et quand ton chien doit y être en laisse. Ce qui s'applique à l'endroit choisi figure sous la carte."),
               ("wrz", "Zones de tranquillité : dans les zones juridiquement contraignantes, tu ne peux emprunter que les itinéraires et chemins indiqués. Dans les zones recommandées, les chemins sont une recommandation. L'OFEV indique lui-même que les données présentent des lacunes."),
@@ -3428,10 +3434,11 @@ TEXTE["it"]["gk"] = {
     "ohne_js": "La mappa ha bisogno di JavaScript. Le regole di ogni Cantone e di molti Comuni si trovano con la ricerca nella pagina iniziale.",
     "standort_hinweis": "La tua posizione resta nel tuo browser. La pagina non la salva e non la invia.",
     "suche_label": "Cerca un luogo", "suche_beispiel": "Luogo o numero postale",
+    "grund": "Sfondo della mappa", "grund_namen": {"grau": "Grigio", "farbig": "A colori", "luftbild": "Foto aerea"},
     "ebenen": "Livelli",
     "ebene": {"wald": "Bosco", "gemeinden": "Confini comunali", "wrz": "Zone di quiete", "jagd": "Bandite federali", "vogel": "Riserve di uccelli"},
     "hinweis": "La mappa riassume regole ufficiali. Sul posto valgono i cartelli e la segnaletica.",
-    "nachweis": "Mappa di base, bosco e confini comunali: © swisstopo. Zone di quiete: UFAM e Cantoni. Bandite federali e riserve di uccelli: UFAM.",
+    "nachweis": "Mappa di base, foto aerea, bosco e confini comunali: © swisstopo. Zone di quiete: UFAM e Cantoni. Bandite federali e riserve di uccelli: UFAM.",
     "h2_lesen": "Come leggere la mappa",
     "lesen": [("wald", "Bosco: è il Cantone a stabilire se e quando il cane deve stare al guinzaglio. Che cosa vale nel punto scelto è indicato sotto la mappa."),
               ("wrz", "Zone di quiete: nelle zone giuridicamente vincolanti puoi percorrere solo gli itinerari e i sentieri segnati. Nelle zone raccomandate i sentieri sono una raccomandazione. L'UFAM stesso indica che i dati sono lacunosi."),
@@ -3477,10 +3484,11 @@ TEXTE["en"]["gk"] = {
     "ohne_js": "The map needs JavaScript. The rules of every canton and of many municipalities can be found with the search on the home page.",
     "standort_hinweis": "Your location stays in your browser. The page neither stores nor sends it.",
     "suche_label": "Search for a place", "suche_beispiel": "Place or postcode",
+    "grund": "Background map", "grund_namen": {"grau": "Grey", "farbig": "Colour", "luftbild": "Aerial photo"},
     "ebenen": "Layers",
     "ebene": {"wald": "Forest", "gemeinden": "Municipal borders", "wrz": "Wildlife rest areas", "jagd": "No-hunting areas", "vogel": "Bird reserves"},
     "hinweis": "The map summarises official rules. On site, the signs apply.",
-    "nachweis": "Base map, forest and municipal borders: © swisstopo. Wildlife rest areas: FOEN and cantons. No-hunting areas and bird reserves: FOEN.",
+    "nachweis": "Base map, aerial photo, forest and municipal borders: © swisstopo. Wildlife rest areas: FOEN and cantons. No-hunting areas and bird reserves: FOEN.",
     "h2_lesen": "How to read the map",
     "lesen": [("wald", "Forest: the canton decides whether and when your dog must be on a leash there. What applies at the chosen place is shown below the map."),
               ("wrz", "Wildlife rest areas: in legally binding rest areas you may only use the routes and paths marked. In recommended areas the paths are a recommendation. The FOEN itself says that the data has gaps."),
@@ -3581,6 +3589,145 @@ def gk_kachel():
             f'<span class="topic-name">{e(G["h1"])}</span><span class="topic-text">{e(G["kachel"])}</span></a></div>')
 
 
+# Gassi-Planer auf der Gassi-Karte (Entwurf vom 18. Dezember 2026, Wunsch von Joss: Distanz, flach, Wald, Park oder
+# See, Rundgang oder Ziel). Rechnet im Browser auf dem Wegnetz aus swissTLM3D (tools/wegnetz.py, Ordner wegnetz/).
+# Ohne wegnetz/index.json gibt es den Planer nicht.
+GP_NETZ = "/wegnetz/"
+
+TEXTE["de"]["gp"] = {
+    "h3": "Gassi-Route planen",
+    "p": "Die Route beginnt am Kreuz in der Kartenmitte oder an dem Start, den du setzt.",
+    "art": "Art", "rund": "Rundgang", "ziel": "Zum Ziel",
+    "distanz": "Länge des Rundgangs",
+    "wunsch": "Möglichst", "wuensche": {"wald": "durch Wald", "park": "durch Parks", "wasser": "am Wasser"},
+    "flach": "möglichst flach",
+    "start_setzen": "Start hier setzen", "ziel_setzen": "Ziel hier setzen",
+    "ziel_p": "Verschiebe die Karte zum Ziel und tippe auf «Ziel hier setzen».",
+    "planen": "Route planen", "andere": "Andere Route",
+    "js": {
+        "komma": ",", "rechnet": "Die Route wird berechnet.", "fertig": "Route geplant.",
+        "fehler": "Die Route liess sich nicht berechnen. Versuch es später noch einmal.",
+        "kein_netz": "Hier gibt es keine Wege in der Nähe des Starts.",
+        "keine_route": "Zwischen Start und Ziel fand sich kein Weg.",
+        "zu_weit": "Start und Ziel liegen zu weit auseinander. Wähle eine kürzere Strecke.",
+        "erst_karte": "Lade zuerst die Karte.", "ziel_fehlt": "Setze zuerst ein Ziel.",
+        "start_ok": "Start gesetzt.", "ziel_ok": "Ziel gesetzt.",
+        "summe": "{km} km, {auf} Höhenmeter bergauf, rund {min} Minuten.",
+        "anteil": {"wald": "{p} % im Wald", "wasser": "{p} % am Wasser", "park": "{p} % in Parks"},
+        "strasse": "Ein Teil der Route führt über grössere Strassen.",
+        "hinweis": "Die Route folgt dem Wegnetz von swisstopo. Ob Wege offen sind und ob Leine, Wildruhezonen oder Verbote gelten, zeigen die Tafeln vor Ort.",
+    },
+}
+TEXTE["fr"]["gp"] = {
+    "h3": "Planifier une promenade",
+    "p": "L'itinéraire commence à la croix au centre de la carte ou au départ que tu fixes.",
+    "art": "Type", "rund": "Boucle", "ziel": "Vers un but",
+    "distanz": "Longueur de la boucle",
+    "wunsch": "Si possible", "wuensche": {"wald": "en forêt", "park": "dans les parcs", "wasser": "au bord de l'eau"},
+    "flach": "si possible plat",
+    "start_setzen": "Départ ici", "ziel_setzen": "But ici",
+    "ziel_p": "Déplace la carte jusqu'au but et touche « But ici ».",
+    "planen": "Planifier l'itinéraire", "andere": "Autre itinéraire",
+    "js": {
+        "komma": ",", "rechnet": "Calcul de l'itinéraire.", "fertig": "Itinéraire planifié.",
+        "fehler": "L'itinéraire n'a pas pu être calculé. Réessaie plus tard.",
+        "kein_netz": "Il n'y a pas de chemin près du départ.",
+        "keine_route": "Aucun chemin trouvé entre le départ et le but.",
+        "zu_weit": "Le départ et le but sont trop éloignés. Choisis un trajet plus court.",
+        "erst_karte": "Charge d'abord la carte.", "ziel_fehlt": "Fixe d'abord un but.",
+        "start_ok": "Départ fixé.", "ziel_ok": "But fixé.",
+        "summe": "{km} km, {auf} mètres de montée, environ {min} minutes.",
+        "anteil": {"wald": "{p} % en forêt", "wasser": "{p} % au bord de l'eau", "park": "{p} % dans les parcs"},
+        "strasse": "Une partie de l'itinéraire emprunte des routes importantes.",
+        "hinweis": "L'itinéraire suit le réseau de chemins de swisstopo. Les panneaux sur place indiquent si les chemins sont ouverts et si la laisse, des zones de tranquillité ou des interdictions s'appliquent.",
+    },
+}
+TEXTE["it"]["gp"] = {
+    "h3": "Pianificare una passeggiata",
+    "p": "Il percorso inizia alla croce al centro della mappa o alla partenza che imposti.",
+    "art": "Tipo", "rund": "Giro ad anello", "ziel": "Verso una meta",
+    "distanz": "Lunghezza del giro",
+    "wunsch": "Se possibile", "wuensche": {"wald": "nel bosco", "park": "nei parchi", "wasser": "lungo l'acqua"},
+    "flach": "se possibile in piano",
+    "start_setzen": "Partenza qui", "ziel_setzen": "Meta qui",
+    "ziel_p": "Sposta la mappa fino alla meta e tocca «Meta qui».",
+    "planen": "Pianifica il percorso", "andere": "Altro percorso",
+    "js": {
+        "komma": ",", "rechnet": "Calcolo del percorso.", "fertig": "Percorso pianificato.",
+        "fehler": "Non è stato possibile calcolare il percorso. Riprova più tardi.",
+        "kein_netz": "Non ci sono sentieri vicino alla partenza.",
+        "keine_route": "Nessun sentiero trovato tra partenza e meta.",
+        "zu_weit": "Partenza e meta sono troppo lontane. Scegli un tragitto più corto.",
+        "erst_karte": "Carica prima la mappa.", "ziel_fehlt": "Imposta prima una meta.",
+        "start_ok": "Partenza impostata.", "ziel_ok": "Meta impostata.",
+        "summe": "{km} km, {auf} metri di salita, circa {min} minuti.",
+        "anteil": {"wald": "{p} % nel bosco", "wasser": "{p} % lungo l'acqua", "park": "{p} % nei parchi"},
+        "strasse": "Una parte del percorso passa su strade importanti.",
+        "hinweis": "Il percorso segue la rete di sentieri di swisstopo. I cartelli sul posto indicano se i sentieri sono aperti e se valgono guinzaglio, zone di quiete o divieti.",
+    },
+}
+TEXTE["en"]["gp"] = {
+    "h3": "Plan a dog walk",
+    "p": "The route starts at the cross in the centre of the map or at the start you set.",
+    "art": "Type", "rund": "Round walk", "ziel": "To a destination",
+    "distanz": "Length of the round walk",
+    "wunsch": "Preferably", "wuensche": {"wald": "through forest", "park": "through parks", "wasser": "by the water"},
+    "flach": "as flat as possible",
+    "start_setzen": "Set start here", "ziel_setzen": "Set destination here",
+    "ziel_p": "Move the map to the destination and tap “Set destination here”.",
+    "planen": "Plan route", "andere": "Another route",
+    "js": {
+        "komma": ".", "rechnet": "Calculating the route.", "fertig": "Route planned.",
+        "fehler": "The route could not be calculated. Please try again later.",
+        "kein_netz": "There are no paths near the start.",
+        "keine_route": "No path found between start and destination.",
+        "zu_weit": "Start and destination are too far apart. Choose a shorter distance.",
+        "erst_karte": "Load the map first.", "ziel_fehlt": "Set a destination first.",
+        "start_ok": "Start set.", "ziel_ok": "Destination set.",
+        "summe": "{km} km, {auf} metres of ascent, about {min} minutes.",
+        "anteil": {"wald": "{p} % in forest", "wasser": "{p} % by the water", "park": "{p} % in parks"},
+        "strasse": "Part of the route uses larger roads.",
+        "hinweis": "The route follows the path network of swisstopo. Signs on site show whether paths are open and whether leash rules, wildlife rest areas or bans apply.",
+    },
+}
+
+
+def gp_da():
+    return (ROOT / "wegnetz" / "index.json").exists()
+
+
+def gassiplan():
+    """Block des Gassi-Planers unter der Karte. Versteckt, bis die Karte geladen ist (Ereignis gk-bereit)."""
+    if not gp_da():
+        return ""
+    P = S["gp"]
+    wunsch = "".join(f'<label><input type="checkbox" data-gp-wunsch value="{w}">{e(t)}</label>'
+                     for w, t in P["wuensche"].items())
+    return f"""<div class="gp" data-gp data-netz="{GP_NETZ}" data-texte="{e(json.dumps(P["js"], ensure_ascii=False))}" hidden>
+<h3>{e(P["h3"])}</h3>
+<p class="gp-p">{e(P["p"])}</p>
+<fieldset class="karte-wahl gk-ebenen"><legend class="gk-legende-t">{e(P["art"])}</legend>
+<label><input type="radio" name="gp-art" value="rund" checked>{e(P["rund"])}</label>
+<label><input type="radio" name="gp-art" value="ziel">{e(P["ziel"])}</label>
+</fieldset>
+<div class="gp-zeile" data-gp-rund><label for="gp-distanz">{e(P["distanz"])}: <strong data-gp-distanz-wert>4 km</strong></label>
+<input id="gp-distanz" type="range" min="1" max="15" step="0.5" value="4"></div>
+<fieldset class="karte-wahl gk-ebenen"><legend class="gk-legende-t">{e(P["wunsch"])}</legend>{wunsch}
+<label><input type="checkbox" id="gp-flach">{e(P["flach"])}</label></fieldset>
+<div class="gp-knoepfe">
+<button type="button" class="dest" data-gp-start-setzen aria-pressed="false">{e(P["start_setzen"])}</button>
+<div class="gp-ziel" data-gp-ziel hidden><button type="button" class="dest" data-gp-ziel-setzen aria-pressed="false">{e(P["ziel_setzen"])}</button><p>{e(P["ziel_p"])}</p></div>
+</div>
+<div class="gp-knoepfe">
+<button type="button" class="dest gp-los" data-gp-planen>{e(P["planen"])}</button>
+<button type="button" class="dest" data-gp-andere hidden>{e(P["andere"])}</button>
+</div>
+<p class="karte-status" data-gp-status role="status"></p>
+<div class="gp-ergebnis" data-gp-ergebnis aria-live="polite" hidden></div>
+</div>
+"""
+
+
 def seite_gassikarte(Q):
     """Gassi-Karte der ganzen Schweiz. Bis zum Klick nichts Fremdes, danach Kartenbilder und Ebenen von geo.admin.ch."""
     G = S["gk"]
@@ -3594,6 +3741,10 @@ def seite_gassikarte(Q):
         f'<label><input type="checkbox" data-gk-ebene="{key}" checked>'
         f'<span class="gk-muster {key}" aria-hidden="true"></span>{e(G["ebene"][key])}</label>'
         for key, *_ in GK_EBENEN)
+    gruende = "".join(
+        f'<label><input type="radio" name="gk-grund" value="{key}" data-gk-grund{" checked" if i == 0 else ""}>'
+        f'<span class="gk-muster grund-{key}" aria-hidden="true"></span>{e(G["grund_namen"][key])}</label>'
+        for i, key in enumerate(GK_GRUND))
     konfig = {"grund": GK_GRUND, "ebenen": [{"k": k, "u": f"https://wmts.geo.admin.ch/1.0.0/{lid}/default/current/3857/{{z}}/{{x}}/{{y}}.{ext}",
                                               "o": o} for k, lid, ext, o, _ in GK_EBENEN]}
     lesen = []
@@ -3636,8 +3787,9 @@ def seite_gassikarte(Q):
 </div>
 <p class="karte-status" data-karte-status role="status"></p>
 <div class="karte-ort" hidden><button type="button" class="dest" data-gk-ort aria-pressed="false">{e(js["standort"])}</button><p>{e(G["standort_hinweis"])}</p></div>
-<fieldset class="karte-wahl gk-ebenen" data-gk-ebenen hidden><legend class="sr">{e(G["ebenen"])}</legend>{ebenen}</fieldset>
-</div>
+<fieldset class="karte-wahl gk-ebenen" data-gk-gruende hidden><legend class="gk-legende-t">{e(G["grund"])}</legend>{gruende}</fieldset>
+<fieldset class="karte-wahl gk-ebenen" data-gk-ebenen hidden><legend class="gk-legende-t">{e(G["ebenen"])}</legend>{ebenen}</fieldset>
+{gassiplan()}</div>
 <div class="gk-panel" data-gk-panel aria-live="polite" hidden></div>
 </div>
 <p class="src">{e(G["nachweis"])}</p>
@@ -3655,7 +3807,8 @@ def seite_gassikarte(Q):
     stand = min(k["geprueft"] for k in W[LANG]["k"])
     return seite(pfad, G["titel"], G["beschr"], inhalt, [(S["start"], start), (G["pfad"], pfad)], stand, benutzt, Q,
                  alt={l: gk_pfad(l) for l in SPRACHEN if gk_da(l)},
-                 skripte='<script src="/assets/gassikarte.js" defer></script>\n')
+                 skripte='<script src="/assets/gassikarte.js" defer></script>\n'
+                 + ('<script src="/assets/gassiplan.js" defer></script>\n' if gp_da() else ''))
 
 
 def seite_karte(g, k, geo, Q):

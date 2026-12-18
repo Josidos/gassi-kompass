@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""Wegnetz für den Gassi-Planer der Gassi-Karte (Entwurf vom 18. Dezember 2026).
+
+Grundlage ist swissTLM3D von swisstopo (frei, auch kommerziell, Quellenangabe «© swisstopo»), als GeoPackage für die
+ganze Schweiz (rund 4,8 GB gepackt). Der Arbeitsplatz lädt das nicht herunter: Die Action .github/workflows/wegnetz.yml
+holt die Datei, ruft dieses Skript auf und legt das Ergebnis auf den Zweig `wegnetz`.
+
+  python3 tools/wegnetz.py --erkunden <datei.gpkg>
+      druckt Ebenen, Spalten und die Werte von objektart: zum Prüfen des Schemas, bevor gebaut wird
+  python3 tools/wegnetz.py --bauen <datei.gpkg> <ausgabe> [--gebiet E1,N1,E2,N2]
+      schreibt je Kachel von 5 km (LV95) eine Datei <ausgabe>/<e>_<n>.json und <ausgabe>/index.json
+
+Kachelformat (ganze Meter in LV95, Kachel = Lage des ersten Punkts einer Kante):
+  {"v": 1, "k": [[flags, laenge, auf, ab, E0, N0, dE1, dN1, dE2, dN2, ...], ...]}
+  flags: 1 Wald, 2 am Wasser, 4 Park oder Grünanlage, 8 Wanderweg, 16 Naturbelag, 32 kleine Strasse, 64 grosse Strasse
+  auf/ab: Höhenmeter bergauf und bergab in Richtung der Punkte, aus den Höhen von swissTLM3D.
+Die Knoten des Netzes sind die Endpunkte der Kanten, auf den Meter gerundet. So passen die Kacheln am Rand zusammen.
+
+Braucht: shapely (pip install shapely). Liest das GeoPackage mit sqlite3, ohne GDAL.
+"""
+import json
+import math
+import sqlite3
+import struct
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+KACHEL = 5000
+# Was nicht zu Fuss geht. Die Namen prüft --erkunden, bevor gebaut wird.
+OHNE = {"autobahn", "autostrasse", "ausfahrt", "einfahrt", "autozug", "faehre", "fähre", "raststaette", "raststätte",
+        "dienstzufahrt", "verbindung"}
+GROSS = {"10m strasse", "8m strasse", "6m strasse"}
+KLEIN = {"4m strasse", "3m strasse"}
+WALD = {"wald", "wald offen", "gebueschwald", "gebüschwald"}
+PARK = {"parkanlage", "park", "golfplatz"}
+WASSER_ABSTAND = 60  # Meter: so nah am Ufer zählt ein Weg als «am Wasser»
+
+
+def ebene(con, *woerter):
+    """Name der Ebene, deren Name alle Wörter enthält (Gross- und Kleinschreibung egal)."""
+    namen = [r[0] for r in con.execute("SELECT table_name FROM gpkg_contents WHERE data_type='features'")]
+    treffer = [n for n in namen if all(w in n.lower() for w in woerter)]
+    if not treffer:
+        raise SystemExit(f"Keine Ebene mit {woerter}. Vorhanden: {', '.join(sorted(namen))}")
+    return min(treffer, key=len)
+
+
+def geom_spalte(con, tabelle):
+    return con.execute("SELECT column_name FROM gpkg_geometry_columns WHERE table_name=?", (tabelle,)).fetchone()[0]
+
+
+def spalten(con, tabelle):
+    return [r[1] for r in con.execute(f'PRAGMA table_info("{tabelle}")')]
+
+
+def wkb(blob):
+    """GeoPackage-Geometrie ohne Kopf, als WKB."""
+    if blob is None or blob[:2] != b"GP":
+        return None
+    flags = blob[3]
+    hull = {0: 0, 1: 32, 2: 48, 3: 48, 4: 64}[(flags >> 1) & 7]
+    return blob[8 + hull:]
+
+
+def lies(con, tabelle, wo="", gebiet=None, extra=()):
+    """Zeilen (Werte der Spalten in extra, WKB) einer Ebene, wahlweise nur im Rechteck gebiet (über den R-Baum)."""
+    g = geom_spalte(con, tabelle)
+    sp = ", ".join(f'"{s}"' for s in extra)
+    sql = f'SELECT {sp + ", " if sp else ""}"{g}" FROM "{tabelle}" AS t'
+    bed = [wo] if wo else []
+    if gebiet:
+        rtree = f"rtree_{tabelle}_{g}"
+        sql += f' JOIN "{rtree}" AS r ON r.id = t.fid'
+        bed.append(f"r.maxx >= {gebiet[0]} AND r.minx <= {gebiet[2]} AND r.maxy >= {gebiet[1]} AND r.miny <= {gebiet[3]}")
+    if bed:
+        sql += " WHERE " + " AND ".join(bed)
+    for zeile in con.execute(sql):
+        yield zeile[:-1], wkb(zeile[-1])
+
+
+def erkunden(pfad):
+    con = sqlite3.connect(f"file:{pfad}?mode=ro", uri=True)
+    for (n,) in con.execute("SELECT table_name FROM gpkg_contents WHERE data_type='features' ORDER BY 1"):
+        anzahl = con.execute(f'SELECT count(*) FROM "{n}"').fetchone()[0]
+        sp = spalten(con, n)
+        print(f"\n== {n} ({anzahl} Objekte)\n   Spalten: {', '.join(sp)}")
+        for s in sp:
+            if s.lower() in ("objektart", "wanderwege", "belagsart", "kunstbaute", "verkehrsbeschraenkung"):
+                werte = con.execute(f'SELECT "{s}", count(*) FROM "{n}" GROUP BY 1 ORDER BY 2 DESC LIMIT 40').fetchall()
+                print(f"   {s}: " + "; ".join(f"{w}={c}" for w, c in werte))
+
+
+def bauen(pfad, ziel, gebiet=None):
+    from shapely import STRtree, from_wkb, force_2d, line_interpolate_point, intersection
+    from shapely.geometry import LineString
+
+    con = sqlite3.connect(f"file:{pfad}?mode=ro", uri=True)
+    t_str = ebene(con, "strasse")
+    t_bb = ebene(con, "bodenbedeckung")
+    t_fz = ebene(con, "freizeitareal")
+    t_see = ebene(con, "stehendes")
+    sp = {s.lower(): s for s in spalten(con, t_str)}
+    felder = [sp["objektart"]] + [sp[s] for s in ("wanderwege", "belagsart") if s in sp]
+
+    def flaechen(tabelle, arten):
+        s = {x.lower(): x for x in spalten(con, tabelle)}["objektart"]
+        out = []
+        for (art,), b in lies(con, tabelle, gebiet=gebiet, extra=[s]):
+            if b and str(art).lower() in arten:
+                out.append(force_2d(from_wkb(b)))
+        return out
+
+    wald = flaechen(t_bb, WALD)
+    park = flaechen(t_fz, PARK)
+    wasser = [force_2d(from_wkb(b)).boundary for _, b in lies(con, t_see, gebiet=gebiet) if b]
+    t_fl = None
+    try:
+        t_fl = ebene(con, "fliessgewaesser")
+    except SystemExit:
+        pass
+    if t_fl:
+        wasser += [force_2d(from_wkb(b)) for _, b in lies(con, t_fl, gebiet=gebiet) if b]
+    print(f"Wald {len(wald)}, Park {len(park)}, Wasser {len(wasser)} Objekte")
+    baum = {k: (STRtree(v) if v else None, v) for k, v in (("wald", wald), ("park", park), ("wasser", wasser))}
+
+    def anteil(linie, k):
+        tr, liste = baum[k]
+        if tr is None:
+            return 0
+        laenge = linie.length or 1
+        if k == "wasser":
+            return 1 if len(tr.query(linie, predicate="dwithin", distance=WASSER_ABSTAND)) else 0
+        drin = 0.0
+        for i in tr.query(linie, predicate="intersects"):
+            drin += intersection(linie, liste[i]).length
+        return drin / laenge
+
+    kacheln = defaultdict(list)
+    arten = Counter()
+    for werte, b in lies(con, t_str, gebiet=gebiet, extra=felder):
+        if not b:
+            continue
+        art = str(werte[0]).lower()
+        arten[art] += 1
+        if art in OHNE:
+            continue
+        g = from_wkb(b)
+        teile = list(g.geoms) if g.geom_type.startswith("Multi") else [g]
+        for teil in teile:
+            pkt = list(teil.coords)
+            if len(pkt) < 2:
+                continue
+            auf = ab = 0.0
+            if len(pkt[0]) > 2:
+                for p, q in zip(pkt, pkt[1:]):
+                    d = q[2] - p[2]
+                    if d > 0:
+                        auf += d
+                    else:
+                        ab -= d
+            flach = LineString([(p[0], p[1]) for p in pkt]).simplify(1.5)
+            flags = 0
+            if anteil(flach, "wald") > 0.5:
+                flags |= 1
+            if anteil(flach, "wasser"):
+                flags |= 2
+            if anteil(flach, "park") > 0.5:
+                flags |= 4
+            if len(werte) > 1 and werte[1] and str(werte[1]).lower() not in ("keine", "k_w", "none", "0"):
+                flags |= 8
+            if len(werte) > 2 and werte[2] and str(werte[2]).lower().startswith("natur"):
+                flags |= 16
+            if art in KLEIN:
+                flags |= 32
+            if art in GROSS:
+                flags |= 64
+            xy = [(round(x), round(y)) for x, y in flach.coords]
+            zeile = [flags, round(flach.length), round(auf), round(ab), xy[0][0], xy[0][1]]
+            for (x0, y0), (x1, y1) in zip(xy, xy[1:]):
+                zeile += [x1 - x0, y1 - y0]
+            kacheln[(xy[0][0] // KACHEL, xy[0][1] // KACHEL)].append(zeile)
+    ziel = Path(ziel)
+    ziel.mkdir(parents=True, exist_ok=True)
+    groesse = 0
+    for (e, n), kanten in kacheln.items():
+        text = json.dumps({"v": 1, "k": kanten}, separators=(",", ":"))
+        (ziel / f"{e}_{n}.json").write_text(text, "utf-8")
+        groesse += len(text)
+    (ziel / "index.json").write_text(json.dumps({"v": 1, "kachel": KACHEL, "da": sorted(f"{e}_{n}" for e, n in kacheln)},
+                                                separators=(",", ":")), "utf-8")
+    print("Arten:", "; ".join(f"{a}={c}" for a, c in arten.most_common()))
+    print(f"{len(kacheln)} Kacheln, {sum(len(v) for v in kacheln.values())} Kanten, {groesse / 1e6:.1f} MB")
+
+
+def main():
+    a = sys.argv[1:]
+    if len(a) >= 2 and a[0] == "--erkunden":
+        erkunden(a[1])
+    elif len(a) >= 3 and a[0] == "--bauen":
+        gebiet = None
+        if "--gebiet" in a:
+            gebiet = [float(x) for x in a[a.index("--gebiet") + 1].split(",")]
+        bauen(a[1], a[2], gebiet)
+    else:
+        print(__doc__)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

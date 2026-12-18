@@ -22,6 +22,7 @@
   var eingabe = wurzel.querySelector('#gk-ort');
   var trefferListe = wurzel.querySelector('#gk-treffer');
   var ebenenBox = wurzel.querySelector('[data-gk-ebenen]');
+  var grundBox = wurzel.querySelector('[data-gk-gruende]');
   var ruhig = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var SCHWEIZ = [[45.75, 5.9], [47.86, 10.55]];
   var karte = null, ladung = null, D = null, O = null, C = null, ebenen = {};
@@ -169,8 +170,23 @@
       minZoom: 8, maxZoom: 18, maxBounds: L.latLngBounds(SCHWEIZ).pad(0.15), zoomControl: false
     });
     L.control.zoom({ zoomInTitle: T.zoom_rein, zoomOutTitle: T.zoom_raus }).addTo(karte);
-    K.grund.forEach(function (g) { L.tileLayer(g.u, { minZoom: g.von, maxZoom: g.bis, opacity: 0.75 }).addTo(karte); });
-    K.ebenen.forEach(function (x) { ebenen[x.k] = L.tileLayer(x.u, { minZoom: 8, maxZoom: 18, opacity: x.o }); });
+    // Kartenhintergrund: Luftbild (Vorgabe), grau oder farbig. Die Ebenen liegen immer darüber.
+    var gruende = {}, grund = null;
+    Object.keys(K.grund).forEach(function (name) {
+      gruende[name] = L.layerGroup(K.grund[name].map(function (g) { return L.tileLayer(g.u, { minZoom: g.von, maxZoom: g.bis, opacity: g.o, zIndex: 0 }); }));
+    });
+    var waehleGrund = function (name) {
+      if (grund) karte.removeLayer(grund);
+      grund = gruende[name] || gruende[Object.keys(gruende)[0]];
+      grund.addTo(karte);
+      wurzel.setAttribute('data-grund', name);
+    };
+    Array.prototype.forEach.call(grundBox.querySelectorAll('[data-gk-grund]'), function (r) {
+      r.addEventListener('change', function () { if (r.checked) waehleGrund(r.value); });
+      if (r.checked) waehleGrund(r.value);
+    });
+    if (!grund) waehleGrund(Object.keys(gruende)[0]);
+    K.ebenen.forEach(function (x) { ebenen[x.k] = L.tileLayer(x.u, { minZoom: 8, maxZoom: 18, opacity: x.o, zIndex: 2 }); });
     L.control.attribution({ prefix: false }).addAttribution('© swisstopo, BAFU').addTo(karte);
     karte.fitBounds(SCHWEIZ);
     Array.prototype.forEach.call(ebenenBox.querySelectorAll('[data-gk-ebene]'), function (kasten) {
@@ -184,11 +200,13 @@
     karte.on('moveend', zeige);
     kreuz.hidden = false;
     ebenenBox.hidden = false;
+    grundBox.hidden = false;
     sucheBox.hidden = false;
     ortKnopf.parentNode.hidden = false;
     wurzel._karte = karte;  // für den Test und die Fehlersuche
     melde(T.bereit);
     zeige();
+    document.dispatchEvent(new CustomEvent('gk-bereit'));  // der Gassi-Planer (assets/gassiplan.js) zeigt sich
   }
 
   function lade() {

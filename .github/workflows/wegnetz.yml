@@ -1,0 +1,53 @@
+# Wegnetz für den Gassi-Planer (Entwurf vom 18. Dezember 2026). Holt swissTLM3D von swisstopo (frei, Quellenangabe
+# «© swisstopo», rund 4,8 GB), baut mit tools/wegnetz.py Kacheln des Wegnetzes und legt sie auf den Zweig `wegnetz`.
+# Der Zweig `main` und die Website bleiben unberührt. Probe: nur das Gebiet Bern, Lyss, Biel.
+# Start: Push auf den Zweig des Entwurfs mit Änderung an Skript oder Action, oder von Hand (workflow_dispatch).
+name: Wegnetz bauen
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/gassi-karte-4d30c3]
+    paths: [tools/wegnetz.py, .github/workflows/wegnetz.yml]
+
+permissions:
+  contents: write
+
+env:
+  TLM: https://data.geo.admin.ch/ch.swisstopo.swisstlm3d/swisstlm3d_2026-02/swisstlm3d_2026-02_2056_5728.gpkg.zip
+  GEBIET: "2580000,1190000,2610000,1225000"
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Platz schaffen
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+      - name: swissTLM3D holen
+        run: |
+          mkdir -p /tmp/tlm && cd /tmp/tlm
+          curl -sSfL --retry 3 -A "gassi-kompass-wegnetz (GitHub Action)" -o tlm.zip "$TLM"
+          unzip -l tlm.zip | tail -5
+          unzip -q tlm.zip '*.gpkg'
+          rm tlm.zip
+          ls -la; find . -name '*.gpkg' -exec ls -la {} \;
+      - name: Schema ansehen
+        run: |
+          pip install -q shapely
+          python3 tools/wegnetz.py --erkunden "$(find /tmp/tlm -name '*.gpkg' | head -1)"
+      - name: Kacheln bauen
+        run: python3 tools/wegnetz.py --bauen "$(find /tmp/tlm -name '*.gpkg' | head -1)" ausgabe/wegnetz --gebiet "$GEBIET"
+      - name: Auf den Zweig wegnetz legen
+        run: |
+          du -sh ausgabe/wegnetz; ls ausgabe/wegnetz | wc -l
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan wegnetz-neu
+          git rm -rqf --cached .
+          git add -f ausgabe/wegnetz
+          git commit -qm "Wegnetz aus swissTLM3D (Probe ${GEBIET}), gebaut am $(date -u +%F)"
+          git push -f origin HEAD:wegnetz

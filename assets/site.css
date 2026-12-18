@@ -732,6 +732,10 @@ thead th a{text-underline-offset:2px}
 .gk-muster.wrz{border-color:#c4471d;background:#efa27e}
 .gk-muster.jagd{border-color:#b5651d;background:#f3d4ae}
 .gk-muster.vogel{border-color:#2d6fa3;background:#bcd7ec}
+.gk-muster.grund-grau{border-color:#6b6b6b;background:#d9d9d9}
+.gk-muster.grund-farbig{border-color:#3d7a3f;background:linear-gradient(135deg,#f3eed9 50%,#a9cf95 50%)}
+.gk-muster.grund-luftbild{border-color:#4a4a3a;background:linear-gradient(135deg,#6f7d4e 40%,#a39b7d 40%)}
+.gk-legende-t{float:left;width:100%;margin:0 0 2px;padding:0;font-family:var(--sans);font-weight:700;font-size:.95rem}
 .gk-knoepfe{display:flex;flex-wrap:wrap;gap:10px}
 .karte-start .dest.gk-zwei{background:var(--sheet);color:var(--ink);border-color:var(--binding)}
 @media (hover:hover) and (pointer:fine){.karte-start .dest.gk-zwei:hover{background:var(--sunk);border-color:var(--ink)}}
@@ -769,4 +773,22 @@ thead th a{text-underline-offset:2px}
   .gk[data-stand="bereit"] .gk-haupt{grid-template-columns:minmax(0,1fr) 370px;align-items:start;gap:18px}
   .gk[data-stand="bereit"] .gk-panel{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
 }
-@media print{.gk-suche,.gk-ebenen,.gk-panel{display:none!important}}
+.gp{display:grid;gap:12px;padding:16px;border:1px solid var(--rule);border-radius:var(--r);background:var(--sheet)}
+.gp h3{margin:0;font-family:var(--sans);font-size:1.15rem;font-weight:760}
+.gp p{margin:0}
+.gp-p,.gp-ziel p{font-family:var(--sans);font-size:.9rem;color:var(--ink-2)}
+.gp-zeile{display:grid;gap:6px}
+.gp-zeile label{font-family:var(--sans);font-size:.95rem}
+.gp-zeile input[type=range]{width:100%;max-width:28rem;min-height:44px;accent-color:var(--k-ort)}
+.gp-knoepfe,.gp-ziel{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.gp .dest{font-weight:720}
+.gp .dest[aria-pressed="true"]{border-color:var(--ink)}
+.gp .gp-los{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+@media (hover:hover) and (pointer:fine){.gp .gp-los:hover{background:var(--ink-2)}}
+.gp .gp-los:active{background:var(--ink-2)}
+.gp .gp-los:disabled{opacity:.6;cursor:progress}
+.gp-ergebnis{display:grid;gap:6px;padding-top:10px;border-top:1px solid var(--rule)}
+.gp-summe{font-family:var(--sans);font-weight:720;font-size:1.05rem}
+.gp-achtung{color:var(--must)}
+.gp-hinweis{font-size:.9rem;color:var(--ink-2)}
+@media print{.gk-suche,.gk-ebenen,.gk-panel,.gp{display:none!important}}
