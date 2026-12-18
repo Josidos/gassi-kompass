@@ -716,6 +716,9 @@ thead th a{text-underline-offset:2px}
 .fr-form label{font-family:var(--sans);font-size:.95rem;font-weight:700}
 .fr-zeile{display:flex;gap:8px;min-width:0}
 .fr-zeile input{flex:1 1 auto;min-width:0;font:inherit;font-family:var(--sans);font-size:1.12rem;padding:12px 14px;min-height:48px;border-radius:var(--r);border:2px solid var(--ink);background:var(--sheet);color:var(--ink)}
+/* Am Telefon steht das Feld allein in der ersten Zeile, Mikrofon und «Fragen» darunter: sonst blieben für die Frage
+   nur rund 170 Pixel, und die Beispielfrage war abgeschnitten (Angleichung an die Neugestaltung, 18. Dezember 2026) */
+@media (max-width:480px){.fr-zeile{flex-wrap:wrap}.fr-zeile input{flex-basis:100%}.fr-zeile .fr-senden{flex:1 1 auto}}
 .fr-zeile input::placeholder{color:var(--ink-2);opacity:.85}
 .fr-zeile input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .fr-senden,.fr-mic,.fr-text,.fr-bsp{appearance:none;font:inherit;font-family:var(--sans);cursor:pointer;min-height:48px;border-radius:var(--r);-webkit-user-select:none;user-select:none;touch-action:manipulation}
