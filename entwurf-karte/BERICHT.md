@@ -62,3 +62,25 @@ Ergebnis: Grosse Städte veröffentlichen keine Hunderouten, nur Regeln und Frei
 5. Binningen und Allschwil: Waldkarte mit Hundefreilaufwegen, Stand 2009 (zu alt ohne Nachprüfung).
 
 Gesucht und nichts gefunden: Zürich, Bern, Basel, Winterthur, St. Gallen, Luzern, Lausanne, Lugano und 20 weitere Städte.
+
+## Gassi-Planer (Stand 18. Dezember 2026)
+
+Was geht (lokal mit der Probe Bern, Lyss, Biel geprüft):
+
+- Rundgang mit Länge 1 bis 15 km oder Weg zu einem Ziel, Wünsche Wald, Parks, Wasser und flach.
+- Rechnung im Browser in rund 0,25 Sekunden. Beispiel Lyss, 5 km mit Wald gewünscht: 5,6 km, 38 Höhenmeter, 23 % im Wald.
+- «Andere Route» zeigt die nächste Variante (bis 8).
+- Bilder: `handy-5-rundgang-lyss-wald*.png`, `desktop-4-rundgang-biel-wasser-flach*.png`.
+
+Wegnetz: swissTLM3D 2026-02 von swisstopo (frei, Quellenangabe «© swisstopo»), gebaut von der Action `wegnetz.yml` auf den Zweig `wegnetz`. Ohne Autobahnen, Autostrassen, Klettersteige und Alpinwanderwege. Parks: «Öffentliches Parkareal». Wasser: Seen und benannte Flüsse und Bäche bis 60 m Abstand.
+
+Was fehlt:
+
+1. Das Wegnetz der ganzen Schweiz. Probe: 1050 km² ergeben 5,6 MB. Hochgerechnet auf die Schweiz rund 100 MB [Geschätzt], je Planung lädt das Handy davon nur 0,5 bis 1 MB.
+2. Ob ein Weg durch eine Wildruhezone oder ein Hundeverbot führt, weiss der Planer nicht. Der Hinweis unter jeder Route sagt das.
+3. Grosse Strassen meidet der Planer, verbietet sie aber nicht. Die Route sagt es, wenn mehr als 10 % darüber führen.
+
+Entscheid für Joss: Wo liegt das Wegnetz?
+
+1. Im Repository der Website, Ordner `wegnetz/` (Empfehlung). Gratis, gleiche Adresse, keine fremden Server. Nachteil: rund 100 MB mehr im Repository bei jeder Erneuerung (einmal im Jahr).
+2. In einem eigenen Repository nur für die Daten. Hält die Website schlank, braucht aber ein zweites Repository.
