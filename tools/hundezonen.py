@@ -6,8 +6,14 @@ https://data.stadt-zuerich.ch/dataset/geo_hundezonen
 
 Der Arbeitsplatz des Laufs erreicht die Server der Stadt nicht, und auch Artefakte einer Action kann er
 nicht laden. Darum holt eine GitHub Action die Daten (.github/workflows/hundezonen.yml), bereitet sie mit
-diesem Skript auf und legt drei Dateien auf den Zweig `geodaten`: roh.json (Antwort der Stadt), paket.json
-(Angaben zum Datensatz) und zh-zuerich.json (die aufbereitete Fassung). Der Zweig `main` bleibt unberührt.
+diesem Skript auf und legt drei Dateien auf den Zweig `geodaten`: roh.json (Antwort der Stadt), paket.html
+(Seite des Datensatzes, daraus das Aktualisierungsdatum) und zh-zuerich.json (die aufbereitete Fassung).
+Der Zweig `main` bleibt unberührt.
+
+robots.txt: Vor jedem Abruf liest das Skript die robots.txt der Website und bricht ab, wenn sie den Abruf
+verbietet. data.stadt-zuerich.ch sperrt /api/, darum kommt das Datum von der Seite des Datensatzes und nicht
+mehr aus der Schnittstelle (seit 18. Dezember 2026). Die Flächen kommen vom WFS-Dienst, den die Seite des
+Datensatzes nennt (www.ogd.stadt-zuerich.ch, ohne robots.txt).
 
     gh api -X POST repos/Josidos/gassi-kompass/actions/workflows/hundezonen.yml/dispatches -f ref=main
     gh run list -R Josidos/gassi-kompass --workflow hundezonen.yml --limit 1     # muss «completed success» zeigen
@@ -15,8 +21,8 @@ diesem Skript auf und legt drei Dateien auf den Zweig `geodaten`: roh.json (Antw
     git show FETCH_HEAD:geodaten/zh-zuerich.json > data/geo/zh-zuerich.json
     python3 build.py && node tests/seiten.js
 
-Zum Nachrechnen am Arbeitsplatz: roh.json und paket.json genauso aus dem Zweig holen, dann
-`python3 tools/hundezonen.py roh.json paket.json`. Das schreibt data/geo/zh-zuerich.json neu.
+Zum Nachrechnen am Arbeitsplatz: roh.json und paket.html genauso aus dem Zweig holen, dann
+`python3 tools/hundezonen.py roh.json paket.html`. Das schreibt data/geo/zh-zuerich.json neu.
 
 Was das Skript tut: Es behält jede Fläche mit Zone, Namen und Bemerkung der Stadt, vereinfacht die Umrisse
 (Douglas-Peucker, höchstens 1 Meter, bei schmalen Streifen weniger) und rundet auf fünf Stellen (rund 1 Meter). Koordinaten stehen als ganze
@@ -26,7 +32,11 @@ Der Ring ist geschlossen, der Schlusspunkt fehlt.
 import json
 import math
 import sys
+import re
+import urllib.error
 import urllib.request
+import urllib.robotparser
+from urllib.parse import urlsplit
 from datetime import date
 from pathlib import Path
 
@@ -34,7 +44,8 @@ ROOT = Path(__file__).resolve().parent.parent
 ZIEL = ROOT / "data" / "geo" / "zh-zuerich.json"
 WFS = ("https://www.ogd.stadt-zuerich.ch/wfs/geoportal/Hundezonen?service=WFS&version=1.1.0&request=GetFeature"
        "&typename=hundezone&outputFormat=application%2Fvnd.geo%2Bjson&srsName=EPSG%3A4326")
-PAKET = "https://data.stadt-zuerich.ch/api/3/action/package_show?id=geo_hundezonen"
+PAKET = "https://data.stadt-zuerich.ch/dataset/geo_hundezonen"   # Seite des Datensatzes, nicht /api/ (robots.txt)
+KENNUNG = "gassi-kompass.ch (Hundezonen, kontakt@gassi-kompass.ch)"
 ZONEN = {1, 3, 7, 8, 9, 12}   # Bedeutung laut Datensatz, siehe ZONEN in build.py
 TOLERANZ = 1.0                # Meter
 BREITE = math.radians(47.38)  # für die Umrechnung von Grad in Meter
@@ -42,8 +53,39 @@ MX = 111320.0 * math.cos(BREITE)
 MY = 110540.0
 
 
+def erlaubt(url):
+    """Liest die robots.txt der Website. Fehlt sie (404), ist alles erlaubt. Ist sie nicht lesbar: nicht erlaubt."""
+    teile = urlsplit(url)
+    robots = f"{teile.scheme}://{teile.netloc}/robots.txt"
+    leser = urllib.robotparser.RobotFileParser()
+    try:
+        with urllib.request.urlopen(urllib.request.Request(robots, headers={"User-Agent": KENNUNG}), timeout=60) as antwort:
+            leser.parse(antwort.read().decode("utf-8", "replace").splitlines())
+    except urllib.error.HTTPError as fehler:
+        if fehler.code in (404, 410):
+            return True
+        return False
+    except OSError:
+        return False
+    return leser.can_fetch(KENNUNG, url)
+
+
+def stand_aus(text):
+    """Aktualisierungsdatum des Datensatzes aus der Seite des Datensatzes (früher aus der Schnittstelle)."""
+    try:
+        paket = json.loads(text)
+        return str(paket.get("result", paket).get("dateLastUpdated") or "")
+    except ValueError:
+        pass
+    m = re.search(r'dateLastUpdated\\?"\s*:\s*\\?"(\d{2}\.\d{2}\.\d{4})', text) or \
+        re.search(r"Aktualisierungsdatum\s*(?:<[^>]*>\s*)*(\d{2}\.\d{2}\.\d{4})", text)
+    return m.group(1) if m else ""
+
+
 def hole(url, ziel):
-    anfrage = urllib.request.Request(url, headers={"User-Agent": "gassi-kompass.ch (Hundezonen, kontakt@gassi-kompass.ch)"})
+    if not erlaubt(url):
+        sys.exit(f"robots.txt verbietet den Abruf von {url}: nichts geholt.")
+    anfrage = urllib.request.Request(url, headers={"User-Agent": KENNUNG})
     with urllib.request.urlopen(anfrage, timeout=120) as antwort:
         daten = antwort.read()
     Path(ziel).write_bytes(daten)
@@ -168,7 +210,7 @@ def verarbeite(roh, paket=None):
     zonen.sort(key=lambda z: (z["z"] != 7, z["z"] == 1, z["n"].lower(), z["g"][0][0][:2]))
     stand = ""
     if paket:
-        stand = str(paket.get("result", paket).get("dateLastUpdated") or "")
+        stand = stand_aus(paket)
     return {
         "quelle": "zh_zonen",
         "stand": stand,
@@ -183,14 +225,14 @@ def main():
         ordner = Path(arg[1] if len(arg) > 1 else ".")
         ordner.mkdir(parents=True, exist_ok=True)
         hole(WFS, ordner / "roh.json")
-        hole(PAKET, ordner / "paket.json")
+        hole(PAKET, ordner / "paket.html")
         roh = json.loads((ordner / "roh.json").read_text("utf-8"))
         print(f"Flächen: {len(roh['features'])}")
         return
     if not arg:
         sys.exit(__doc__)
     roh = json.loads(Path(arg[0]).read_text("utf-8"))
-    paket = json.loads(Path(arg[1]).read_text("utf-8")) if len(arg) > 1 else None
+    paket = Path(arg[1]).read_text("utf-8") if len(arg) > 1 else None
     daten, (flaechen, vorher, nachher, verloren, winzig) = verarbeite(roh, paket)
     if len(daten["zonen"]) != flaechen:
         sys.exit(f"Es fehlen Flächen: {len(daten['zonen'])} von {flaechen}")

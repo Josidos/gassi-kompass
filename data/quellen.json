@@ -16,7 +16,7 @@
   },
   "zh_zonen": {
     "kurz": "Datensatz Hundezonen",
-    "lang": "Stadt Zürich: Datensatz Hundezonen (Stand der Daten 27.11.2026)",
+    "lang": "Stadt Zürich: Datensatz Hundezonen (Stand der Daten 02.12.2026)",
     "url": "https://data.stadt-zuerich.ch/dataset/geo_hundezonen"
   },
   "lu_huv": {
@@ -1510,5 +1510,30 @@
     "kurz": "BAFU Wildruhezonen",
     "lang": "Bundesamt für Umwelt BAFU und Kantone: Wildruhezonen, Legende der Karte auf geo.admin.ch (Datenstand 10.11.2026)",
     "url": "https://api3.geo.admin.ch/rest/services/api/MapServer/ch.bafu.wrz-wildruhezonen_portal/legend?lang=de"
+  },
+  "ch_bafu_alpweiden_hsh": {
+    "kurz": "BAFU Alpweiden mit Herdenschutzhunden",
+    "lang": "Bundesamt für Umwelt BAFU: Alpweiden geschützt durch Herdenschutzhunde 2026, Legende der Karte auf geo.admin.ch (Datenstand 18.05.2026)",
+    "url": "https://api3.geo.admin.ch/rest/services/api/MapServer/ch.bafu.alpweiden-herdenschutzhunde/legend?lang=de"
+  },
+  "ch_bafu_flachmoore": {
+    "kurz": "BAFU Flachmoore",
+    "lang": "Bundesamt für Umwelt BAFU: Bundesinventar der Flachmoore von nationaler Bedeutung, Legende der Karte auf geo.admin.ch (Datenstand 01.12.2025)",
+    "url": "https://api3.geo.admin.ch/rest/services/api/MapServer/ch.bafu.bundesinventare-flachmoore/legend?lang=de"
+  },
+  "ch_bafu_hochmoore": {
+    "kurz": "BAFU Hochmoore",
+    "lang": "Bundesamt für Umwelt BAFU: Bundesinventar der Hoch- und Übergangsmoore von nationaler Bedeutung, Legende der Karte auf geo.admin.ch (Datenstand 01.12.2025)",
+    "url": "https://api3.geo.admin.ch/rest/services/api/MapServer/ch.bafu.bundesinventare-hochmoore/legend?lang=de"
+  },
+  "ch_bafu_auen": {
+    "kurz": "BAFU Auengebiete",
+    "lang": "Bundesamt für Umwelt BAFU: Bundesinventar der Auengebiete von nationaler Bedeutung, Legende der Karte auf geo.admin.ch (Datenstand 01.11.2017)",
+    "url": "https://api3.geo.admin.ch/rest/services/api/MapServer/ch.bafu.bundesinventare-auen/legend?lang=de"
+  },
+  "ch_bafu_amphibien": {
+    "kurz": "BAFU Amphibienlaichgebiete",
+    "lang": "Bundesamt für Umwelt BAFU: Bundesinventar der Amphibienlaichgebiete von nationaler Bedeutung, ortsfeste Objekte, Legende der Karte auf geo.admin.ch (Datenstand 20.05.2026)",
+    "url": "https://api3.geo.admin.ch/rest/services/api/MapServer/ch.bafu.bundesinventare-amphibien/legend?lang=de"
   }
 }

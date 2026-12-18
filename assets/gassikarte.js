@@ -28,6 +28,7 @@
   var SCHWEIZ = [[45.75, 5.9], [47.86, 10.55]];
   var karte = null, ladung = null, D = null, O = null, C = null, G = null, ebenen = {};
   var wache = null, ortPunkt = null, ortKreis = null, ort = null, ortGezeigt = false, letzter = '';
+  var zonen = [], zonenLaedt = {};  // Hundezonen als Flächen (K.zonen, heute nur die Stadt Zürich)
 
   function melde(text) { status.textContent = text; }
   function stand(s) { wurzel.setAttribute('data-stand', s); }
@@ -120,6 +121,62 @@
     return d;
   }
 
+  // Hundezonen: Ringe wie in assets/karte.js (Länge und Breite mal 100 000, danach Differenzen)
+  function ring(flach) {
+    var x = flach[0], y = flach[1], aus = [[y / 1e5, x / 1e5]];
+    for (var i = 2; i < flach.length; i += 2) { x += flach[i]; y += flach[i + 1]; aus.push([y / 1e5, x / 1e5]); }
+    return aus;
+  }
+  function imRingLL(r, lat, lng) {
+    var drin = false;
+    for (var i = 0, j = r.length - 1; i < r.length; j = i++) {
+      if ((r[i][0] > lat) !== (r[j][0] > lat) && lng < (r[j][1] - r[i][1]) * (lat - r[i][0]) / (r[j][0] - r[i][0]) + r[i][1]) drin = !drin;
+    }
+    return drin;
+  }
+  // Überlappen sich Flächen, gilt die strengste: Hundeverbot vor Leinenpflicht vor Freilauf.
+  // Die Stadt führt das Verbot in ihrer Liste zuletzt, darum nie einfach den ersten Treffer nehmen.
+  function strenge(z) { return z.art === 'verbot' ? 2 : z.art === 'leine' ? 1 : 0; }
+  function zoneAn(lat, lng) {
+    if (!ebenen.zonen || !karte.hasLayer(ebenen.zonen)) return null;
+    var beste = null;
+    for (var i = 0; i < zonen.length; i++) {
+      var z = zonen[i];
+      if (!z.b.contains([lat, lng]) || (beste && strenge(z) <= strenge(beste))) continue;
+      for (var t = 0; t < z.teile.length; t++) {
+        var drin = false;
+        z.teile[t].forEach(function (r) { if (imRingLL(r, lat, lng)) drin = !drin; });
+        if (drin) { beste = z; break; }
+      }
+    }
+    return beste;
+  }
+  function zonenLaden() {
+    if (!K.zonen || !ebenen.zonen || !karte.hasLayer(ebenen.zonen) || karte.getZoom() < 11) return;
+    var L = window.L, sicht = karte.getBounds();
+    K.zonen.forEach(function (Z, nr) {
+      if (zonenLaedt[nr] || !sicht.intersects(L.latLngBounds([Z.b[0], Z.b[1]], [Z.b[2], Z.b[3]]))) return;
+      zonenLaedt[nr] = true;
+      json(Z.u).then(function (d) {
+        var leinwand = L.canvas({ padding: 0.3 });
+        d.zonen.forEach(function (z) {
+          var art = Z.a[String(z.z)];
+          if (!art) return;
+          var f = farbe('--k-' + art), teile = z.g.map(function (teil) { return teil.map(ring); });
+          var form = L.polygon(teile, {
+            renderer: leinwand, color: f, fillColor: f, interactive: false,
+            weight: art === 'verbot' ? 1.5 : 2, fillOpacity: art === 'leine' ? 0.3 : 0.45,
+            dashArray: (z.z === 8 || z.z === 9 || z.z === 12) ? '6 5' : null
+          }).addTo(ebenen.zonen);
+          zonen.push({ z: z, teile: teile, b: form.getBounds(), Z: Z, art: art });
+        });
+        wurzel.setAttribute('data-zonen', String(zonen.length));  // für den Test
+        letzter = '';
+        zeige();
+      }).catch(function () { zonenLaedt[nr] = false; });
+    });
+  }
+
   function block(titel) {
     var b = el('div', 'gk-block');
     b.appendChild(el('h4', null, titel));
@@ -133,7 +190,8 @@
     var n = naechster(mitte.lat, mitte.lng);
     // Neu zeichnen, wenn Ort, Standort, Entfernung oder Tag wechseln
     var aussen = n.i < 0 || n.km > 15 || !inDerSchweiz(mitte.lat, mitte.lng);
-    var schluessel = n.i + '|' + amOrt + '|' + (aussen ? 'weit' : km(n.km)) + '|' + new Date().toDateString();
+    var zone = aussen ? null : zoneAn(mitte.lat, mitte.lng);
+    var schluessel = n.i + '|' + amOrt + '|' + (aussen ? 'weit' : km(n.km)) + '|' + new Date().toDateString() + '|' + (zone ? zonen.indexOf(zone) : -1);
     if (schluessel === letzter) return;
     letzter = schluessel;
     panel.textContent = '';
@@ -146,6 +204,13 @@
     kopf.appendChild(el('h3', null, mitKanton(ortName(n.i), kt)));
     kopf.appendChild(el('p', 'gk-naechster', T.naechster.replace('{ort}', ortName(n.i)).replace('{km}', km(n.km))));
     ansage.textContent = mitKanton(ortName(n.i), kt);  // nur der Ort wird angesagt, nicht das ganze Panel
+    if (zone) {  // Hundezone am Kreuz: die genaueste Angabe, darum zuerst
+      var bz = block(T.zone_h);
+      bz.appendChild(el('p', 'gk-gross', zone.z.n || T.ohne_name));
+      bz.appendChild(el('p', null, T.zone[String(zone.z.z)]));
+      var pz0 = el('p'); pz0.appendChild(link(zone.Z.k, zone.Z.t)); bz.appendChild(pz0);
+      panel.appendChild(bz);
+    }
     var seiten = gem[2] || {}, gpfad = seiten[LANG], g = gpfad && D.g[gpfad];
     // Gemeinde zuerst: Ihre Regeln gehen weiter als die des Kantons
     var bg = block(g ? g.h : gem[0]);
@@ -215,18 +280,23 @@
       if (r.checked) waehleGrund(r.value);
     });
     if (!grund) waehleGrund(Object.keys(gruende)[0]);
-    K.ebenen.forEach(function (x) { ebenen[x.k] = L.tileLayer(x.u, { minZoom: 8, maxZoom: 18, opacity: x.o, zIndex: 2 }); });
+    K.ebenen.forEach(function (x) {
+      ebenen[x.k] = L.layerGroup(x.u.map(function (u) { return L.tileLayer(u, { minZoom: 8, maxZoom: 18, opacity: x.o, zIndex: 2 }); }));
+    });
+    if (K.zonen) ebenen.zonen = L.layerGroup();
     L.control.attribution({ prefix: false }).addAttribution('© swisstopo, BAFU').addTo(karte);
     karte.fitBounds(SCHWEIZ);
     Array.prototype.forEach.call(ebenenBox.querySelectorAll('[data-gk-ebene]'), function (kasten) {
       var schalte = function () {
         var e = ebenen[kasten.getAttribute('data-gk-ebene')];
         if (kasten.checked) e.addTo(karte); else karte.removeLayer(e);
+        if (kasten.getAttribute('data-gk-ebene') === 'zonen') { zonenLaden(); letzter = ''; zeige(); }
       };
       kasten.addEventListener('change', schalte);
       schalte();
     });
     karte.on('moveend', zeige);
+    karte.on('moveend', zonenLaden);
     kreuz.hidden = false;
     ebenenBox.hidden = false;
     grundBox.hidden = false;

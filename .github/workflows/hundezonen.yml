@@ -20,11 +20,11 @@ jobs:
       - name: Datensatz holen und aufbereiten
         run: |
           python3 tools/hundezonen.py --holen ausgabe
-          python3 tools/hundezonen.py ausgabe/roh.json ausgabe/paket.json
+          python3 tools/hundezonen.py ausgabe/roh.json ausgabe/paket.html
       - name: Auf den Zweig geodaten legen
         run: |
           mkdir -p geodaten
-          cp ausgabe/roh.json ausgabe/paket.json data/geo/zh-zuerich.json geodaten/
+          cp ausgabe/roh.json ausgabe/paket.html data/geo/zh-zuerich.json geodaten/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -q --orphan geodaten-neu
