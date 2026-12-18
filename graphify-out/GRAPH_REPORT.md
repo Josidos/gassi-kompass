@@ -1,7 +1,7 @@
 # Graph Report - ux-neugestaltung-f0cd06  (2026-12-18)
 
 ## Corpus Check
-- Large corpus: 1780 files · ~1,731,249 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
+- Large corpus: 1780 files · ~1,731,348 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
 
 ## Summary
 - 3267 nodes · 7871 edges · 355 communities (277 shown, 78 thin omitted)

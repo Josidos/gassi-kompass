@@ -258,6 +258,7 @@ Chatbot Stufe 1 auf `/frage/` und den Fassungen `/fr-ch/frage/`, `/it-ch/frage/`
 - **Spracheingabe.** Knopf nur, wenn der Browser `SpeechRecognition` kennt. Vor der ersten Aufnahme der Hinweis `mic_text` (Aufnahme geht meist an den Hersteller, in Chrome an Google), aufgenommen wird erst nach «Einverstanden». Die Zustimmung gilt nur bis zum Neuladen.
 - **Texte** in `TEXTE` unter `frage`. **Test:** `entwurf-chatbot/fragen.js` (41 Fragen in vier Sprachen), `tests/tippflaechen.js` misst `/frage/` auch mit Antwort.
 - **Links.** Auf jeder Startseite direkt unter dem Suchfeld (`frage_link()`, Text `start_link`) und im Fuss jeder Seite nach «Ort oder Stichwort suchen» (`frage_fuss()`, Text `pfad`). Umgesetzt am 17. Dezember 2026 nach dem Wort von Joss «das was am sinnvollsten ist» zu den drei Empfehlungen im Bericht.
+- **Angleichung an die Neugestaltung** (18. Dezember 2026, Auftrag «Ja, angleichen»): `/frage/` in vier Sprachen, hell und dunkel, bei 390 und 1280 Pixeln angesehen, mit und ohne Antwort. Geändert nur: Bis 480 Pixel steht das Feld allein in der ersten Zeile, Mikrofon und «Fragen» darunter (vorher rund 170 Pixel für die Frage, die Beispielfrage war abgeschnitten).
 
 ## Rasse nachschlagen (gebaut am 16. Dezember 2026)
 
