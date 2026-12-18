@@ -8,6 +8,9 @@ holt die Datei, ruft dieses Skript auf und legt das Ergebnis auf den Zweig `wegn
   python3 tools/wegnetz.py --erkunden <datei.gpkg>
       druckt Ebenen, Spalten und die Werte von objektart: zum Prüfen des Schemas, bevor gebaut wird
   python3 tools/wegnetz.py --bauen <datei.gpkg> <ausgabe> [--gebiet E1,N1,E2,N2]
+  python3 tools/wegnetz.py --grenze <swissboundaries3d.gpkg> <ausgabe>/grenze.json
+      Landesgrenze der Schweiz aus swissBOUNDARIES3D, auf 25 m vereinfacht, in LV95 (ganze Meter):
+      {"v": 1, "f": [[[E0, N0, dE1, dN1, ...], [Loch...]], ...]}  je Fläche Aussenring und Löcher
       schreibt je Kachel von 5 km (LV95) eine Datei <ausgabe>/<e>_<n>.json und <ausgabe>/index.json
 
 Kachelformat (ganze Meter in LV95, Kachel = Lage des ersten Punkts einer Kante):
@@ -215,10 +218,43 @@ def bauen(pfad, ziel, gebiet=None):
     print(f"{len(kacheln)} Kacheln, {nummer} Kanten, {groesse / 1e6:.1f} MB")
 
 
+def grenze(pfad, ziel):
+    """Landesgebiet der Schweiz (ohne Liechtenstein, mit den Enklaven als Löcher) für die Gassi-Karte."""
+    from shapely import from_wkb, force_2d, union_all
+    con = sqlite3.connect(f"file:{pfad}?mode=ro", uri=True)
+    t = ebene(con, "landesgebiet")
+    sp = spalten(con, t)
+    print("Spalten:", ", ".join(sp))
+    textspalten = [c for c in sp if c.lower() in ("icc", "name", "objektart")]
+    teile = []
+    for werte, b in lies(con, t, extra=textspalten):
+        print("  Objekt:", werte)
+        if b and any(str(w).strip().upper() in ("CH", "SCHWEIZ") for w in werte):
+            teile.append(force_2d(from_wkb(b)))
+    if not teile:
+        raise SystemExit("Kein Landesgebiet CH gefunden")
+    g = union_all(teile).simplify(25)
+    flaechen = list(g.geoms) if g.geom_type == "MultiPolygon" else [g]
+
+    def ring(r):
+        xy = [(round(x), round(y)) for x, y in r.coords]
+        aus = [xy[0][0], xy[0][1]]
+        for (x0, y0), (x1, y1) in zip(xy, xy[1:]):
+            aus += [x1 - x0, y1 - y0]
+        return aus
+
+    f = [[ring(p.exterior)] + [ring(i) for i in p.interiors] for p in flaechen if p.area > 1e4]
+    text = json.dumps({"v": 1, "f": f}, separators=(",", ":"))
+    Path(ziel).write_text(text, "utf-8")
+    print(f"Landesgrenze: {len(f)} Flächen, {len(text) / 1e3:.0f} kB")
+
+
 def main():
     a = sys.argv[1:]
     if len(a) >= 2 and a[0] == "--erkunden":
         erkunden(a[1])
+    elif len(a) >= 3 and a[0] == "--grenze":
+        grenze(a[1], a[2])
     elif len(a) >= 3 and a[0] == "--bauen":
         gebiet = None
         if "--gebiet" in a:

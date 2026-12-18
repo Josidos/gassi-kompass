@@ -17,6 +17,7 @@ permissions:
 env:
   TLM: https://data.geo.admin.ch/ch.swisstopo.swisstlm3d/swisstlm3d_2026-02/swisstlm3d_2026-02_2056_5728.gpkg.zip
   GEBIET: ""
+  GRENZE: https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/swissboundaries3d_2026-01_2056_5728.gpkg.zip
 
 jobs:
   bauen:
@@ -44,6 +45,13 @@ jobs:
           python3 tools/wegnetz.py --erkunden "$GPKG" > ausgabe/schema.txt 2>&1 || true
           python3 tools/wegnetz.py --bauen "$GPKG" ausgabe/wegnetz ${GEBIET:+--gebiet "$GEBIET"} > ausgabe/bau.txt 2>&1 || echo "FEHLGESCHLAGEN" >> ausgabe/bau.txt
           tail -40 ausgabe/bau.txt
+      - name: Landesgrenze (swissBOUNDARIES3D)
+        run: |
+          mkdir -p /tmp/grenze && cd /tmp/grenze
+          curl -sSfL --retry 3 -A "gassi-kompass-wegnetz (GitHub Action)" -o g.zip "$GRENZE" && unzip -q g.zip '*.gpkg'
+          cd "$GITHUB_WORKSPACE"
+          python3 tools/wegnetz.py --grenze "$(find /tmp/grenze -name '*.gpkg' | head -1)" ausgabe/wegnetz/grenze.json > ausgabe/grenze.txt 2>&1 || echo "FEHLGESCHLAGEN" >> ausgabe/grenze.txt
+          tail -5 ausgabe/grenze.txt
       - name: Auf den Zweig wegnetz legen
         run: |
           du -sh ausgabe/wegnetz; ls ausgabe/wegnetz | wc -l
