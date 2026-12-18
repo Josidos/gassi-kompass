@@ -1,6 +1,7 @@
 # Wegnetz für den Gassi-Planer (Entwurf vom 18. Dezember 2026). Holt swissTLM3D von swisstopo (frei, Quellenangabe
 # «© swisstopo», rund 4,8 GB), baut mit tools/wegnetz.py Kacheln des Wegnetzes und legt sie auf den Zweig `wegnetz`.
-# Der Zweig `main` und die Website bleiben unberührt. Probe: nur das Gebiet Bern, Lyss, Biel.
+# Der Zweig `main` und die Website bleiben unberührt. Ganze Schweiz (Entscheid von Joss vom 18.12.2026: Wegnetz im
+# Repository der Website). Für eine Probe GEBIET setzen, zum Beispiel "2580000,1190000,2610000,1225000" (Bern, Lyss, Biel).
 # Start: Push auf den Zweig des Entwurfs mit Änderung an Skript oder Action, oder von Hand (workflow_dispatch).
 name: Wegnetz bauen
 
@@ -15,12 +16,12 @@ permissions:
 
 env:
   TLM: https://data.geo.admin.ch/ch.swisstopo.swisstlm3d/swisstlm3d_2026-02/swisstlm3d_2026-02_2056_5728.gpkg.zip
-  GEBIET: "2580000,1190000,2610000,1225000"
+  GEBIET: ""
 
 jobs:
   bauen:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - name: Platz schaffen
@@ -41,7 +42,7 @@ jobs:
           mkdir -p ausgabe/wegnetz
           GPKG="$(find /tmp/tlm -name '*.gpkg' | head -1)"
           python3 tools/wegnetz.py --erkunden "$GPKG" > ausgabe/schema.txt 2>&1 || true
-          python3 tools/wegnetz.py --bauen "$GPKG" ausgabe/wegnetz --gebiet "$GEBIET" > ausgabe/bau.txt 2>&1 || echo "FEHLGESCHLAGEN" >> ausgabe/bau.txt
+          python3 tools/wegnetz.py --bauen "$GPKG" ausgabe/wegnetz ${GEBIET:+--gebiet "$GEBIET"} > ausgabe/bau.txt 2>&1 || echo "FEHLGESCHLAGEN" >> ausgabe/bau.txt
           tail -40 ausgabe/bau.txt
       - name: Auf den Zweig wegnetz legen
         run: |
@@ -51,5 +52,5 @@ jobs:
           git checkout -q --orphan wegnetz-neu
           git rm -rqf --cached .
           git add -f ausgabe/
-          git commit -qm "Wegnetz aus swissTLM3D (Probe ${GEBIET}), gebaut am $(date -u +%F)"
+          git commit -qm "Wegnetz aus swissTLM3D (${GEBIET:-ganze Schweiz}), gebaut am $(date -u +%F)"
           git push -f origin HEAD:wegnetz
