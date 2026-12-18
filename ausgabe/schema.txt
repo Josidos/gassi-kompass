@@ -1,0 +1,134 @@
+
+== tlm_areale_freizeitareal (3400 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, name, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_areale_name_uuid
+   objektart: Sportplatzareal=1209; Schwimmbadareal=854; Standplatzareal=457; Campingplatzareal=441; Golfplatzareal=198; Freizeitanlagenareal=143; Zooareal=89; Pferderennbahnareal=9
+
+== tlm_areale_nutzungsareal (36368 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, name, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_areale_name_uuid, ris_id
+   objektart: Reben=7817; Schul- und Hochschulareal=6576; Wald nicht bestockt=5577; Obstanlage=4525; Friedhof=2854; Baumschule=2218; Historisches Areal=1312; Schrebergartenareal=1294; Oeffentliches Parkareal=863; Kraftwerkareal=712; Abwasserreinigungsareal=680; Abbauareal=504; Unterwerkareal=493; Spitalareal=392; Deponieareal=157; Truppenuebungsplatz=141; Klosterareal=82; Massnahmenvollzugsanstaltsareal=67; Antennenareal=53; Kehrichtverbrennungsareal=30; Messeareal=21
+
+== tlm_areale_schutzgebiet (2 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, name, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_grenzen_name_uuid
+   objektart: Nationalpark=2
+
+== tlm_areale_verkehrsareal (15167 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, name, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_areale_name_uuid
+   objektart: Oeffentliches Parkplatzareal=10107; Privates Parkplatzareal=4270; Verkehrsflaeche=437; Rastplatzareal=168; Privates Fahrareal=101; Flugfeldareal=39; Heliport=21; Flugplatzareal=17; Gleisareal=5; Flughafenareal=2
+
+== tlm_bauten_gebaeude_footprint (4125163 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, name, tlm_bauten_name_uuid, nutzung
+   objektart: Gebaeude=3657142; Offenes Gebaeude=332678; Lagertank=53585; Flugdach=19102; Im Bau=15117; Sakrales Gebaeude=11746; Mauer gross=10847; Treibhaus=5434; Hochhaus=4734; Kapelle=4512; Sakraler Turm=4457; Turm=1520; Verbindungsbruecke=1503; Unterirdisches Gebaeude=1195; Hochkamin=861; Mauer gross gedeckt=575; Lueftungsschacht=101; Einhausung=28; Historische Baute=22; Kuehlturm=4
+
+== tlm_bauten_leitung (2882 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, stufe, netzebene, name, tlm_bauten_name_uuid
+   objektart: Stromleitung=2882
+
+== tlm_bauten_mauer (16675 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet
+   objektart: Mauer=16675
+
+== tlm_bauten_sportbaute_lin (3160 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_bauten_name_uuid, name
+   objektart: Scheibenstand=2883; Laufbahn=197; Pferderennbahn=30; Rodelbahn=25; Skisprungschanze=24; Bobbahn=1
+
+== tlm_bauten_sportbaute_ply (16641 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_bauten_name_uuid, name
+   objektart: Sportplatz=16641
+
+== tlm_bauten_staubaute (73219 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_bauten_name_uuid, name
+   objektart: Wasserbecken=71164; Schutzdamm=1472; Wehr=325; Staumauer=153; Staudamm=105
+
+== tlm_bauten_verbauung (83109 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet
+   objektart: Schutzverbauung=38485; Gewaesserverbauung=28029; Trockenmauer=16595
+
+== tlm_bauten_verkehrsbaute_lin (1966 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, stufe
+   objektart: Hafensteg=1966
+
+== tlm_bauten_verkehrsbaute_ply (2965 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet
+   objektart: Perron=2793; Rollfeld Hartbelag=75; Hartbelagpiste=41; Graspiste=36; Rollfeld Gras=15; Schleuse=5
+
+== tlm_bauten_versorgungsbaute_pkt (6831 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet
+   objektart: Antenne klein=6544; Antenne gross=202; Windturbine=85
+
+== tlm_bb_bodenbedeckung (848065 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet
+   objektart: Gehoelzflaeche=239015; Fels=194603; Lockergestein=130626; Wald=104145; Lockergestein locker=38724; Fels locker=37539; Gebueschwald=33413; Wald offen=22983; Stehende Gewaesser=18005; Feuchtgebiet=15835; Schneefeld Toteis=4524; Felsbloecke=4143; Gletscher=2038; Felsbloecke locker=1341; Fliessgewaesser=1131
+
+== tlm_bb_einzelbaum (11494720 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet
+   objektart: Einzelbaum=11494720
+
+== tlm_eo_einzelobjekt (23749 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, name, tlm_eo_name_uuid
+   objektart: Wasserversorgung=7393; Landesgrenzstein=6885; Bildstock=5080; Wasserfall=2790; Gipfelkreuz=446; Quelle=329; Brunnen=272; Denkmal=249; Grotte, Hoehle=247; Triangulationspyramide=58
+
+== tlm_gewaesser_fliessgewaesser (671334 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_gewaesser_name_uuid, name, verlauf, tlm_gewaesser_lauf_uuid, gewiss_nr, lauf_nr, linst, gwl_nr, stufe
+   objektart: Fliessgewaesser=465312; Trockenrinne=186476; Seeachse=11239; Bisse Suone=6957; Druckstollen=738; Druckleitung einfach=512; Druckleitung mehrfach=100
+   verlauf: Oberirdisch=519122; Unterirdisch bestimmt=116370; Unterirdisch unbestimmt=21462; k_W=11239; Wasserfall=2791; Bruecke=350
+
+== tlm_gewaesser_stehendes_gewaesser (43204 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_gewaesser_name_uuid, name, tlm_gewaesser_lauf_uuid, gewiss_nr, lauf_nr, linst, gwl_nr, wasserstand_wechselnd
+   objektart: See=40998; Seeinsel=2206
+
+== tlm_name_gelaendename (15966 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_namen_name_uuid, name
+   objektart: Graben=8852; Tal=3616; Grat=2527; Gletscher=754; Massiv=67; Haupttal=65; Seeteil=47; Huegelzug=38
+
+== tlm_namen_flurname (279477 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_namen_name_uuid, name
+   objektart: Flurname swisstopo=261528; Lokalname swisstopo=17949
+
+== tlm_namen_gebietsname (3927 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_namen_name_uuid, name
+   objektart: Gebiet=3839; Landschaftsname=77; Grossregion=11
+
+== tlm_namen_name_pkt (12529 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, hoehe, tlm_namen_name_uuid, name
+   objektart: Huegel=2825; Hauptgipfel=2774; Gipfel=2696; Pass=2309; Haupthuegel=1347; Felskopf=251; Alpiner Gipfel=203; Strassenpass=124
+
+== tlm_namen_siedlungsname (54885 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_namen_name_uuid, name, einwohnerkategorie
+   objektart: Ort=34254; Quartierteil=18409; Quartier=1751; Ortsteil=471
+
+== tlm_namen_siedlungsname_zentrum (54885 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_namen_name_uuid, name, einwohnerkategorie, tlm_siedlungsname_uuid
+   objektart: Ort=34254; Quartierteil=18409; Quartier=1751; Ortsteil=471
+
+== tlm_oev_eisenbahn (56026 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, kunstbaute, anschlussgleis, achse_dkm, museumsbahn, auf_strasse, eroeffnungsdatum, stufe, ausser_betrieb, zahnradbahn, standseilbahn, betriebsbahn, tlm_oev_name_uuid, name, anzahl_spuren, verkehrsmittel
+   objektart: Normalspur=43535; Schmalspur=12126; Schmalspur mit Normalspur=241; Kleinbahn=124
+   kunstbaute: Keine=46239; Bruecke=6759; Tunnel=1465; in/auf Gebaeude=1243; Unterfuehrung=177; Galerie=129; Gedeckte Bruecke=14
+
+== tlm_oev_haltestelle (28042 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_oev_name_uuid, name, dienststellen_nummer
+   objektart: Haltestelle Bus=23331; Haltestelle Bahn=3157; Uebrige Bahnen=1191; Haltestelle Schiff=363
+
+== tlm_oev_schifffahrt (27 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_oev_name_uuid, name
+   objektart: Personenfaehre=24; Autofaehre=3
+
+== tlm_oev_uebrige_bahn (2903 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_oev_name_uuid, name, ausser_betrieb, stufe, betriebsbahn, eroeffnungsdatum
+   objektart: Transportseil=1076; Skilift=821; Sesselbahn=366; Luftseilbahn=322; Foerderband=149; Gondelbahn=144; Lift=25
+
+== tlm_strassen_aus_einfahrt (1915 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tlm_strassen_name_uuid, name, nummer
+   objektart: Ausfahrt=802; Einfahrt=787; Verzweigung=260; Ein- und Ausfahrt=66
+
+== tlm_strassen_strasse (2096632 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, kunstbaute, wanderwege, befahrbarkeit, eroeffnungsdatum, stufe, richtungsgetrennt, tlm_strassen_name_uuid, name, belagsart, kreisel, verkehrsbeschraenkung, eigentuemer, verkehrsbedeutung, strassenname
+   objektart: 2m Weg=710496; 4m Strasse=425569; 3m Strasse=402420; 1m Weg=337017; 6m Strasse=128032; 8m Strasse=25473; 10m Strasse=16420; Verbindung=16236; 1m Wegfragment=8195; Markierte Spur=6748; Autobahn=6160; Platz=3997; Einfahrt=1838; Ausfahrt=1825; 2m Wegfragment=1732; Dienstzufahrt=1621; Autostrasse=1542; Raststaette=705; Zufahrt=432; Klettersteig=141; Faehre=27; Autozug=6
+   kunstbaute: Keine=1961749; Bruecke=56012; Treppe=38328; k_W=27155; Unterfuehrung=6555; Tunnel=1739; Furt=1702; Bruecke mit Treppe=876; in/auf Gebaeude=610; Galerie=440; Gedeckte Bruecke=424; Unterfuehrung mit Treppe=415; Steg=334; Staumauer, Wehr=232; Staudamm=43; Bruecke mit Galerie=18
+   wanderwege: None=1687368; Wanderweg=318572; Bergwanderweg=87997; Alpinwanderweg=2695
+   belagsart: Hart=1433191; Natur=640283; k_W=23158
+   verkehrsbeschraenkung: Keine=1949900; Allgemeine Verkehrsbeschraenkung=127868; k_W=16404; Panzerpiste=1541; Gesicherte Kletterpartie=201; Zeitlich geregelt=179; Teststrecke=165; Militaerstrasse=128; Gesperrt=122; Rennstrecke=84; Allgemeines Fahrverbot=40
+
+== tlm_strassen_strasseninfo (1654515 Objekte)
+   Spalten: id, geom, uuid, datum_aenderung, datum_erstellung, erstellung_jahr, erstellung_monat, grund_aenderung, herkunft, herkunft_jahr, herkunft_monat, objektart, revision_jahr, revision_monat, revision_qualitaet, tankstelle, restaurant, shop, toiletten, tlm_strassen_name_uuid, name
+   objektart: Standardknoten=1611694; Durchfahrtssperre=23796; Namen=14205; MISTRA Zusatzknoten=2867; Loop Junction=1596; Raststaette=174; Zollamt 24h 24h=154; Verladestation=15; Zollamt 24h eingeschraenkt=9; Zahlstelle=3; Zollamt eingeschraenkt=2
