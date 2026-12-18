@@ -1,0 +1,45 @@
+{
+  "id": "mathod",
+  "kanton": "vd",
+  "bfs": 5919,
+  "uebersetzt_aus": "fr",
+  "original": "26d20dd2b3cf",
+  "name": "Mathod",
+  "ort": "Mathod",
+  "in_ort": "in Mathod",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "public roads, gardens, parks, sports grounds",
+      "text": "On public roads and in places accessible to the public, you keep your dog on a leash (lead), unless it is trained well enough not to bother other people. In gardens, public parks and sports grounds, your dog is kept on a leash. The municipal council determines the places and premises that dogs must not enter and those where they must be kept on a leash. Status: police regulations adopted by the municipal council on 30 October 2006.",
+      "quellen": [
+        "vd_mathod_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery and food shops",
+      "text": "It is forbidden to take dogs into cemeteries and food shops. It is also forbidden to let dogs or any other animal into the cemetery.",
+      "quellen": [
+        "vd_mathod_police"
+      ]
+    },
+    {
+      "titel": "Cleanliness",
+      "wert": "do not soil public roads, parks and promenades",
+      "text": "Animal keepers take all necessary measures to stop their animals from soiling public roads, in particular the pavements, public parks and promenades.",
+      "quellen": [
+        "vd_mathod_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the greffe municipal (municipal clerk's office), within fifteen days",
+      "text": "According to the police regulations, you register your dog with the greffe municipal within fifteen days of acquiring it or within ninety days of its birth. The municipality's “Animaux” (animals) page says that dogs are to be reported to the office of the Contrôle des habitants (residents' registration office).",
+      "quellen": [
+        "vd_mathod_police",
+        "vd_mathod_animaux"
+      ]
+    }
+  ]
+}

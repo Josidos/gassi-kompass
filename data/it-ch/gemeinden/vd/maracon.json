@@ -1,0 +1,44 @@
+{
+  "id": "maracon",
+  "kanton": "vd",
+  "bfs": 5790,
+  "uebersetzt_aus": "fr",
+  "original": "bb714d190372",
+  "name": "Maracon",
+  "ort": "Maracon",
+  "in_ort": "a Maracon",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "vie pubbliche, giardini, parchi, campi sportivi",
+      "text": "Sulle vie pubbliche e nei luoghi accessibili al pubblico tieni il tuo cane al guinzaglio, a meno che non sia sufficientemente addestrato da comportarsi in modo da non disturbare gli altri. Nei giardini, nei parchi pubblici e sui campi sportivi il tuo cane è tenuto al guinzaglio. Il Municipio stabilisce i luoghi e i locali il cui accesso è vietato ai cani e quelli in cui devono essere tenuti al guinzaglio. Versione: regolamento di polizia adottato dal Municipio il 15 novembre 2004.",
+      "quellen": [
+        "vd_maracon_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri e negozi di alimentari",
+      "text": "È vietato introdurre cani nei cimiteri e nei negozi di alimentari.",
+      "quellen": [
+        "vd_maracon_police"
+      ]
+    },
+    {
+      "titel": "Pulizia",
+      "wert": "non sporcare le vie pubbliche, i parchi e le passeggiate",
+      "text": "Chi detiene animali adotta tutte le misure utili per impedire che i propri animali sporchino le vie pubbliche, in particolare i marciapiedi, i parchi e le passeggiate pubblici.",
+      "quellen": [
+        "vd_maracon_police"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "al greffe municipal (cancelleria comunale), entro 15 giorni",
+      "text": "Annunci il tuo cane al greffe municipal entro 15 giorni dalla sua acquisizione o entro 90 giorni dalla sua nascita.",
+      "quellen": [
+        "vd_maracon_police"
+      ]
+    }
+  ]
+}

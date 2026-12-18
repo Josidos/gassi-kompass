@@ -2,6 +2,12 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18 (nachts): Stempel doppelt gelesen
+
+- 10 weitere Gemeinden, jetzt 601: Ueberstorf, Mex, Morrens, Vaux-sur-Morges, Montanaire, Grens, L'Abergement, Sergey, Maracon, Mathod.
+- Genehmigungsstempel von 43 Scans durch zwei unabhängige Leser (Sonnet-Agent und Prüfer) gelesen; ein Datum zählt nur, wenn beide es gleich und sicher lesen (20 von 43). Fontenais zählt nicht (Genehmigung «sous réserve»).
+- Prüfer: Mathod ohne Steuerkarte (Kantonssteuer), Ueberstorf ohne Bussenkarte (allgemeiner Rahmen Art. 86 GG). Übersetzungen durch Sonnet, Zahlen gegen OmniRoute abgeglichen.
+
 ## 2026-12-18 (abends): Alle Gemeinden, OCR zweiter Lauf
 
 - 38 weitere Gemeinden in vier Sprachen, jetzt 591. Vor allem Tessin (Cadenazzo, Isone, Faido, Tresa, Balerna, Vacallo, Riviera, Cevio u. a.), Berner Jura (Corgémont, Courtelary, Sonceboz-Sombeval, Belprahon, Champoz, Crémines, Eschert), Jura (Movelier, Les Breuleux, Les Genevez, La Baroche), Waadt (Denens, Préverenges, Démoret), Wallis (Collonges, Evionnaz, Icogne), La Côte-aux-Fées und Aefligen, Schwadernau.
@@ -41,9 +47,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - 8 weitere Gemeinden in vier Sprachen, jetzt 453: Soubey, Rossemaison, Novazzano, Gravesano, Cadempino, Ronco sopra Ascona, Vordemwald, Brittnau.
 - Zu wenig lokale Angaben: Fétigny-Ménières (Reglement nur für die frühere Gemeinde Ménières, Genehmigung unlesbar), Guggisberg, Massongex, Mörel-Filet, Troistorrents, Oppens, Vaulion, La Praz, Premier und Founex (Reglement ohne Genehmigungsvermerk), Echichens, Rennaz.
-
-## 2026-12-18: Alle Gemeinden, Stapel 18
-
-- 8 weitere Gemeinden in vier Sprachen, jetzt 445: Niederdorf, Häfelfingen, Obersiggenthal, Oberrohrdorf, Killwangen, Stabio, Bedretto, Concise.
-- Zu wenig lokale Angaben: La Ferrière, Dotzigen, Granges-Paccot, Ruswil, Steg-Hohtenn, Vex, Evolène, Bergün Filisur (Verordnung nur für die frühere Gemeinde Bergün belegt), Plasselb, Pont-en-Ogoz und Attalens (Reglement ohne lesbaren Genehmigungsvermerk), Ins.
 

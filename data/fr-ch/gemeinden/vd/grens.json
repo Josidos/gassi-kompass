@@ -1,0 +1,52 @@
+{
+  "id": "grens",
+  "kanton": "vd",
+  "name": "Grens (VD)",
+  "ort": "Grens",
+  "in_ort": "à Grens",
+  "bfs": 5722,
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Taxe communale",
+      "wert": "CHF 150",
+      "text": "Sur sa page «Chiens», la commune indique une taxe communale de CHF 150.",
+      "quellen": [
+        "vd_grens_services"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et lieux accessibles au public",
+      "text": "Sur la voie publique et dans un lieu accessible au public, toute personne accompagnée d'un chien doit le tenir en laisse. La Municipalité détermine les autres lieux où les chiens doivent être tenus en laisse. Stand: règlement de police adopté par le Conseil général le 12 octobre 2010.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, magasins d'alimentation, cultures",
+      "text": "Il est interdit d'introduire des chiens dans les cimetières ainsi que dans les magasins d'alimentation. Il est aussi interdit de pénétrer dans les cultures fruitières, les vignobles, les cultures maraîchères et les champs sur le territoire communal; la règle cite notamment les chiens. La Municipalité détermine en outre les autres lieux et locaux dont l'accès est interdit aux chiens.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Déjections",
+      "wert": "voie publique, trottoirs, parcs et promenades",
+      "text": "Vous devez prendre toutes les mesures utiles pour empêcher votre animal de salir la voie publique, notamment les trottoirs, les parcs et les promenades publics.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au greffe municipal",
+      "text": "Selon le règlement, vous annoncez votre chien au greffe municipal dans les 15 jours dès son acquisition ou dans les 90 jours dès sa naissance. Selon la page de la commune, vous le déclarez à l'administration communale dans un délai de 15 jours dès son acquisition, en présentant le carnet de vaccination.",
+      "quellen": [
+        "vd_grens_police",
+        "vd_grens_services"
+      ]
+    }
+  ]
+}

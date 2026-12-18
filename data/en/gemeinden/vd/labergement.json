@@ -1,0 +1,44 @@
+{
+  "id": "labergement",
+  "kanton": "vd",
+  "bfs": 5741,
+  "uebersetzt_aus": "fr",
+  "original": "f52ee0b43249",
+  "name": "L'Abergement",
+  "ort": "L'Abergement",
+  "in_ort": "in L'Abergement",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "public roads and places accessible to the public",
+      "text": "On public roads and in places accessible to the public, you keep your dog on a leash (lead). The municipal council determines the places and premises that dogs must not enter and those where they must be kept on a leash. Status: police regulations adopted by the municipal council on 28 February 2006.",
+      "quellen": [
+        "vd_labergement_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries and food shops",
+      "text": "It is forbidden to take dogs into cemeteries and food shops.",
+      "quellen": [
+        "vd_labergement_police"
+      ]
+    },
+    {
+      "titel": "Cleanliness",
+      "wert": "do not soil public roads",
+      "text": "Animal keepers take all necessary measures to stop their animals from soiling public roads, in particular public paths, playgrounds and their surroundings.",
+      "quellen": [
+        "vd_labergement_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the greffe municipal (municipal clerk's office), within 15 days",
+      "text": "You register your dog with the greffe municipal within 15 days of acquiring it or within 90 days of its birth.",
+      "quellen": [
+        "vd_labergement_police"
+      ]
+    }
+  ]
+}

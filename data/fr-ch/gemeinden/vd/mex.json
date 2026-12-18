@@ -1,0 +1,43 @@
+{
+  "id": "mex",
+  "kanton": "vd",
+  "name": "Mex (VD)",
+  "ort": "Mex",
+  "in_ort": "à Mex",
+  "bfs": 5489,
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "voie publique, lieux accessibles au public, jardins, parcs, terrains de sport, places de jeu",
+      "text": "Sur la voie publique et dans un lieu accessible au public, vous tenez votre chien en laisse, à moins qu'il ne soit suffisamment dressé pour se conduire de manière à ne pas importuner autrui. Dans les jardins, les parcs publics, les terrains de sport et les places de jeu, les chiens doivent être tenus en laisse. La Municipalité détermine les autres lieux où les chiens doivent être tenus en laisse. Stand: règlement de police adopté par le Conseil général le 17 juin 2013.",
+      "quellen": [
+        "vd_mex_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et magasins d'alimentation",
+      "text": "Il est interdit d'introduire des chiens dans les cimetières ainsi que dans les magasins d'alimentation. La Municipalité détermine en outre les autres lieux et locaux dont l'accès est interdit aux chiens.",
+      "quellen": [
+        "vd_mex_police"
+      ]
+    },
+    {
+      "titel": "Déjections",
+      "wert": "voie publique, trottoirs, parcs et promenades",
+      "text": "Vous devez prendre toutes les mesures utiles pour empêcher votre animal de salir la voie publique, notamment les trottoirs, les parcs et les promenades publics.",
+      "quellen": [
+        "vd_mex_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au Contrôle des habitants dans les 14 jours",
+      "text": "D'après la page de la commune, vous annoncez au Contrôle des habitants toute acquisition ou arrivée d'un chien en cours d'année dans les 14 jours. Les chiens décédés, disparus, vendus ou donnés doivent aussi être annoncés.",
+      "quellen": [
+        "vd_mex_inscription"
+      ]
+    }
+  ]
+}

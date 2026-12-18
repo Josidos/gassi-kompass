@@ -1,0 +1,53 @@
+{
+  "id": "grens",
+  "kanton": "vd",
+  "bfs": 5722,
+  "uebersetzt_aus": "fr",
+  "original": "c78857a96961",
+  "name": "Grens (VD)",
+  "ort": "Grens",
+  "in_ort": "a Grens",
+  "karten": [
+    {
+      "titel": "Imposta comunale",
+      "wert": "CHF 150",
+      "text": "Nella sua pagina «Chiens» (cani), il Comune indica un'imposta comunale di CHF 150.",
+      "quellen": [
+        "vd_grens_services"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "vie pubbliche e luoghi accessibili al pubblico",
+      "text": "Sulle vie pubbliche e nei luoghi accessibili al pubblico chiunque sia accompagnato da un cane deve tenerlo al guinzaglio. Il Municipio stabilisce gli altri luoghi in cui i cani devono essere tenuti al guinzaglio. Versione: regolamento di polizia adottato dal Consiglio generale il 12 ottobre 2010.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri, negozi di alimentari, colture",
+      "text": "È vietato introdurre cani nei cimiteri e nei negozi di alimentari. È vietato anche entrare nelle colture frutticole, nei vigneti, nelle colture orticole e nei campi sul territorio comunale; la regola cita in particolare i cani. Il Municipio stabilisce inoltre gli altri luoghi e locali il cui accesso è vietato ai cani.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "vie pubbliche, marciapiedi, parchi e passeggiate",
+      "text": "Devi adottare tutte le misure utili per impedire che il tuo animale sporchi le vie pubbliche, in particolare i marciapiedi, i parchi e le passeggiate pubblici.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "al greffe municipal (cancelleria comunale)",
+      "text": "Secondo il regolamento, annunci il tuo cane al greffe municipal entro 15 giorni dalla sua acquisizione o entro 90 giorni dalla sua nascita. Secondo la pagina del Comune, lo annunci all'amministrazione comunale entro 15 giorni dalla sua acquisizione, presentando il libretto delle vaccinazioni.",
+      "quellen": [
+        "vd_grens_police",
+        "vd_grens_services"
+      ]
+    }
+  ]
+}

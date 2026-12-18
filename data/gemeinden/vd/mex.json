@@ -1,0 +1,44 @@
+{
+  "id": "mex",
+  "kanton": "vd",
+  "bfs": 5489,
+  "uebersetzt_aus": "fr",
+  "original": "42b206bbfde7",
+  "name": "Mex (VD)",
+  "ort": "Mex",
+  "in_ort": "in Mex",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen, öffentlich zugängliche Orte, Gärten, Parks, Sportplätze, Spielplätze",
+      "text": "Auf öffentlichen Strassen und an öffentlich zugänglichen Orten führst du deinen Hund an der Leine, ausser er ist so gut erzogen, dass er andere nicht belästigt. In Gärten, öffentlichen Parks, auf Sportplätzen und Spielplätzen müssen Hunde an der Leine geführt werden. Der Gemeinderat (Municipalité) bestimmt die weiteren Orte, an denen Hunde an der Leine geführt werden müssen. Stand: Polizeireglement, vom Gemeindeparlament (Conseil général) am 17. Juni 2013 verabschiedet.",
+      "quellen": [
+        "vd_mex_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe und Lebensmittelgeschäfte",
+      "text": "Es ist verboten, Hunde auf Friedhöfe und in Lebensmittelgeschäfte mitzunehmen. Der Gemeinderat bestimmt ausserdem die weiteren Orte und Räume, zu denen Hunde keinen Zutritt haben.",
+      "quellen": [
+        "vd_mex_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Strassen, Gehwege, Parks und Promenaden",
+      "text": "Du musst alle nötigen Massnahmen treffen, damit dein Tier die öffentlichen Strassen, insbesondere die Gehwege, die öffentlichen Parks und Promenaden, nicht verschmutzt.",
+      "quellen": [
+        "vd_mex_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim Contrôle des habitants innert 14 Tagen",
+      "text": "Laut der Seite der Gemeinde meldest du dem Contrôle des habitants jeden Erwerb und jeden Zuzug eines Hundes im Lauf des Jahres innert 14 Tagen an. Auch verstorbene, verschwundene, verkaufte oder verschenkte Hunde müssen gemeldet werden.",
+      "quellen": [
+        "vd_mex_inscription"
+      ]
+    }
+  ]
+}

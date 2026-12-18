@@ -1,0 +1,44 @@
+{
+  "id": "vaux-sur-morges",
+  "kanton": "vd",
+  "bfs": 5650,
+  "uebersetzt_aus": "fr",
+  "original": "da1ec1eab5b4",
+  "name": "Vaux-sur-Morges (VD)",
+  "ort": "Vaux-sur-Morges",
+  "in_ort": "in Vaux-sur-Morges",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "public roads and places accessible to the public",
+      "text": "On public roads and in places accessible to the public, you keep your dog on a leash (lead), unless it is trained well enough not to bother other people. Status: police regulations approved by the municipal council on 23 May 2005.",
+      "quellen": [
+        "vd_vauxsurmorges_police"
+      ]
+    },
+    {
+      "titel": "Cemetery",
+      "wert": "dogs on a leash only",
+      "text": "It is forbidden to let domestic animals into the cemetery, except for dogs kept on a leash. The municipal council also determines the places, premises or events that dogs must not enter.",
+      "quellen": [
+        "vd_vauxsurmorges_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "public roads, pavements, parks and promenades, meadows",
+      "text": "You must take all necessary measures to stop your animal from soiling public roads, in particular the pavements, public parks and promenades, as well as meadows where animals graze, or else clean up. Animal keepers who pick up the mess immediately are not liable to punishment.",
+      "quellen": [
+        "vd_vauxsurmorges_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the greffe municipal (municipal clerk's office)",
+      "text": "You register your dog with the greffe municipal within fifteen days of acquiring it or within ninety days of its birth.",
+      "quellen": [
+        "vd_vauxsurmorges_police"
+      ]
+    }
+  ]
+}

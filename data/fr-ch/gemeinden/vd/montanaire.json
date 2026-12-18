@@ -1,0 +1,43 @@
+{
+  "id": "montanaire",
+  "kanton": "vd",
+  "name": "Montanaire (VD)",
+  "ort": "Montanaire",
+  "in_ort": "à Montanaire",
+  "bfs": 5693,
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "abords des places de jeux, terrains de sport et écoles, centre des villages, quartiers d'habitations",
+      "text": "Votre chien doit obligatoirement être tenu en laisse aux abords des places de jeux, aux abords des terrains de sport, aux abords des écoles, au centre des villages et dans les quartiers d'habitations. Stand: avenant 2025 à l'article 68 du règlement de police communale.",
+      "quellen": [
+        "vd_montanaire_avenant"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "écoles, crèches et accueil extrascolaire, places de jeux, terrains de sport",
+      "text": "Les chiens sont interdits dans les écoles, dans les cours et institutions de la petite enfance et d'accueil extrascolaire, ainsi que sur les places de jeux et les terrains de sport.",
+      "quellen": [
+        "vd_montanaire_avenant"
+      ]
+    },
+    {
+      "titel": "Impôt cantonal et communal",
+      "wert": "CHF 200 au total",
+      "text": "D'après la commune, tout propriétaire de chien s'acquitte d'un impôt cantonal et communal d'un montant total de CHF 200. La commune ne détaille pas ici la part communale.",
+      "quellen": [
+        "vd_montanaire_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au contrôle des habitants, avec le carnet de vaccination",
+      "text": "Vous déclarez votre chien au contrôle des habitants, avec le carnet de vaccination, s'il a été acquis ou reçu en cours d'année ou s'il n'a pas encore été annoncé. Les chiens vendus, décédés ou donnés en cours d'année sont annoncés pour radiation.",
+      "quellen": [
+        "vd_montanaire_chiens"
+      ]
+    }
+  ]
+}

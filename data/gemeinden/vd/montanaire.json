@@ -1,0 +1,44 @@
+{
+  "id": "montanaire",
+  "kanton": "vd",
+  "bfs": 5693,
+  "uebersetzt_aus": "fr",
+  "original": "1d8ef39665ab",
+  "name": "Montanaire (VD)",
+  "ort": "Montanaire",
+  "in_ort": "in Montanaire",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Umgebung von Spielplätzen, Sportplätzen und Schulen, Dorfzentren, Wohnquartiere",
+      "text": "Dein Hund muss in der Umgebung von Spielplätzen, Sportplätzen und Schulen, in den Dorfzentren und in Wohnquartieren zwingend an der Leine geführt werden. Stand: Nachtrag 2025 zu Artikel 68 des kommunalen Polizeireglements (règlement de police communale).",
+      "quellen": [
+        "vd_montanaire_avenant"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Schulen, Krippen und ausserschulische Betreuung, Spielplätze, Sportplätze",
+      "text": "Hunde sind in Schulen, auf den Höfen und in Einrichtungen der frühen Kindheit und der ausserschulischen Betreuung sowie auf Spielplätzen und Sportplätzen verboten.",
+      "quellen": [
+        "vd_montanaire_avenant"
+      ]
+    },
+    {
+      "titel": "Kantons- und Gemeindesteuer",
+      "wert": "CHF 200 insgesamt",
+      "text": "Laut der Gemeinde entrichtet jeder Hundehalter eine Kantons- und Gemeindesteuer von insgesamt CHF 200. Die Gemeinde nennt hier den Gemeindeanteil nicht einzeln.",
+      "quellen": [
+        "vd_montanaire_chiens"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim Contrôle des habitants, mit dem Impfbüchlein",
+      "text": "Du meldest deinen Hund mit dem Impfbüchlein beim Contrôle des habitants an, wenn du ihn im Lauf des Jahres erworben oder erhalten hast oder wenn er noch nicht gemeldet wurde. Verkaufte, verstorbene oder verschenkte Hunde werden im Lauf des Jahres zur Löschung gemeldet.",
+      "quellen": [
+        "vd_montanaire_chiens"
+      ]
+    }
+  ]
+}

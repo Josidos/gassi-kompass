@@ -1,0 +1,44 @@
+{
+  "id": "montanaire",
+  "kanton": "vd",
+  "bfs": 5693,
+  "uebersetzt_aus": "fr",
+  "original": "1d8ef39665ab",
+  "name": "Montanaire (VD)",
+  "ort": "Montanaire",
+  "in_ort": "in Montanaire",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "around playgrounds, sports grounds and schools, village centres, residential areas",
+      "text": "Your dog must be kept on a leash (lead) around playgrounds, around sports grounds, around schools, in village centres and in residential areas. Status: 2025 addendum to article 68 of the municipal police regulations (règlement de police communale).",
+      "quellen": [
+        "vd_montanaire_avenant"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "schools, nurseries and out-of-school care, playgrounds, sports grounds",
+      "text": "Dogs are not allowed in schools, in the courtyards and institutions for early childhood and out-of-school care, or on playgrounds and sports grounds.",
+      "quellen": [
+        "vd_montanaire_avenant"
+      ]
+    },
+    {
+      "titel": "Cantonal and municipal tax",
+      "wert": "CHF 200 in total",
+      "text": "According to the municipality, every dog owner pays a cantonal and municipal tax of CHF 200 in total. The municipality does not give the municipal share separately here.",
+      "quellen": [
+        "vd_montanaire_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Contrôle des habitants (residents' registration office), with the vaccination record",
+      "text": "You report your dog to the Contrôle des habitants (residents' registration office), with the vaccination record, if you acquired or received it during the year or if it has not yet been reported. Dogs sold, deceased or given away during the year are reported for deregistration.",
+      "quellen": [
+        "vd_montanaire_chiens"
+      ]
+    }
+  ]
+}

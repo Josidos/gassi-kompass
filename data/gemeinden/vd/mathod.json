@@ -1,0 +1,45 @@
+{
+  "id": "mathod",
+  "kanton": "vd",
+  "bfs": 5919,
+  "uebersetzt_aus": "fr",
+  "original": "26d20dd2b3cf",
+  "name": "Mathod",
+  "ort": "Mathod",
+  "in_ort": "in Mathod",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen, Gärten, Parks, Sportplätze",
+      "text": "Auf öffentlichen Strassen und an öffentlich zugänglichen Orten führst du deinen Hund an der Leine, ausser er ist so gut erzogen, dass er andere nicht belästigt. In Gärten, öffentlichen Parks und auf Sportplätzen wird dein Hund an der Leine geführt. Der Gemeinderat (Municipalité) bestimmt die Orte und Räume, zu denen Hunde keinen Zutritt haben, und die Orte, an denen sie an der Leine geführt werden müssen. Stand: Polizeireglement, vom Gemeinderat am 30. Oktober 2006 verabschiedet.",
+      "quellen": [
+        "vd_mathod_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof und Lebensmittelgeschäfte",
+      "text": "Es ist verboten, Hunde auf Friedhöfe und in Lebensmittelgeschäfte mitzunehmen. Es ist auch verboten, Hunde oder andere Tiere auf den Friedhof zu lassen.",
+      "quellen": [
+        "vd_mathod_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Strassen, Parks und Promenaden nicht verschmutzen",
+      "text": "Wer ein Tier hält, trifft alle nötigen Massnahmen, damit sein Tier die öffentlichen Strassen, insbesondere die Gehwege, die öffentlichen Parks und Promenaden, nicht verschmutzt.",
+      "quellen": [
+        "vd_mathod_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim greffe municipal, innert fünfzehn Tagen",
+      "text": "Nach dem Polizeireglement meldest du deinen Hund innert fünfzehn Tagen nach dem Erwerb oder innert neunzig Tagen nach der Geburt beim greffe municipal an. Die Seite «Animaux» (Tiere) der Gemeinde nennt, dass Hunde beim Büro des Contrôle des habitants zu melden sind.",
+      "quellen": [
+        "vd_mathod_police",
+        "vd_mathod_animaux"
+      ]
+    }
+  ]
+}
