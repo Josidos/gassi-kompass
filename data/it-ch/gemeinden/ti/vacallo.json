@@ -1,0 +1,52 @@
+{
+  "id": "vacallo",
+  "kanton": "ti",
+  "bfs": 5268,
+  "name": "Vacallo",
+  "ort": "Vacallo",
+  "in_ort": "a Vacallo",
+  "geprueft": "2026-12-18",
+  "einleitung": "A Vacallo le regole di custodia dei cani e la tassa sono fissate nell'ordinanza municipale del 14 aprile 2026, pubblicata all'albo dal 14 aprile 2026 al 15 maggio 2026 e in vigore trascorso il periodo di pubblicazione.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 115 per cane e anno",
+      "text": "Il Comune preleva una tassa annuale di CHF 115 per ogni cane registrato all'anagrafe canina con residenza a Vacallo. La tassa va pagata entro 30 giorni dalla notifica.",
+      "quellen": [
+        "ti_vacallo_custodia"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nei luoghi frequentati dal pubblico o da altri animali",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, piazze, areali scolastici, campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza ed indole devono quindi essere tenuti costantemente al guinzaglio nei luoghi frequentati dal pubblico o da altri animali. Fanno eccezione, solo durante l'impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della Polizia, delle Guardie di Confine e dell'Esercito, i cani per i disabili e quelli da caccia. Nelle zone periferiche o in aperta campagna devi esercitare una costante sorveglianza sul cane e, se necessario, richiamarlo e metterlo al guinzaglio.",
+      "quellen": [
+        "ti_vacallo_custodia"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "secondo la segnaletica",
+      "text": "Il Municipio può proibire in ogni tempo l'accesso ai cani, anche se custoditi al guinzaglio, in determinate zone, strade, parchi o giardini pubblici. Il divieto è indicato da una segnaletica.",
+      "quellen": [
+        "ti_vacallo_custodia"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere subito",
+      "text": "Devi raccogliere immediatamente, con i mezzi più appropriati, gli escrementi lasciati dal tuo cane sul suolo pubblico o aperto al pubblico transito, come pure nei prati o pascoli utilizzati a scopo agricolo. Per questo devi avere sempre con te il materiale necessario. I sacchetti chiusi vanno depositati negli appositi contenitori o, in mancanza, nei contenitori dei rifiuti.",
+      "quellen": [
+        "ti_vacallo_custodia"
+      ]
+    },
+    {
+      "titel": "Area di svago per cani",
+      "wert": "zona ponte del Picio, dalle 07.00 alle 22.00",
+      "text": "Nell'area recintata del fondo n. 814 in zona ponte del Picio i cani possono essere liberati dal guinzaglio o dalla museruola, sotto il controllo e la completa responsabilità del detentore. All'entrata e all'uscita i cani devono essere al guinzaglio. L'area è utilizzabile dalle 07.00 alle 22.00. Il detentore deve avere almeno 16 anni o essere accompagnato da un adulto e deve raccogliere gli escrementi e depositarli nell'apposito contenitore. L'ordinanza è del 9 febbraio 2015.",
+      "quellen": [
+        "ti_vacallo_svago"
+      ]
+    }
+  ]
+}

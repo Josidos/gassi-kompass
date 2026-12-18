@@ -1,0 +1,52 @@
+{
+  "id": "breggia",
+  "kanton": "ti",
+  "bfs": 5269,
+  "name": "Breggia",
+  "ort": "Breggia",
+  "in_ort": "a Breggia",
+  "geprueft": "2026-12-17",
+  "einleitung": "A Breggia tassa, custodia dei cani e igiene delle aree pubbliche sono regolate dall'ordinanza municipale adottata il 26 gennaio 2026 e pubblicata all'albo dal 16 febbraio 2026 al 17 marzo 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 115 per cane e anno",
+      "text": "Il Comune preleva una tassa annuale di CHF 115 per ogni cane registrato all'anagrafe canina. La tassa va pagata entro 30 giorni dalla notifica.",
+      "quellen": [
+        "ti_breggia_ordinanza"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "su vie, piazze, parchi e aree scolastiche",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, piazze, aree scolastiche, campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza ed indole devono quindi essere tenuti costantemente al guinzaglio. Fanno eccezione, durante l'impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della Polizia, delle Guardie di Confine e dell'Esercito, i cani per i disabili e quelli da caccia. Il Municipio può definire aree di svago delimitate e segnalate: lì i cani possono essere privi di guinzaglio.",
+      "quellen": [
+        "ti_breggia_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "secondo la segnaletica",
+      "text": "Il Municipio può proibire in ogni tempo l'accesso ai cani, anche se custoditi al guinzaglio, in determinate zone, strade, parchi o giardini pubblici. Il divieto è indicato da una segnaletica.",
+      "quellen": [
+        "ti_breggia_ordinanza"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere subito",
+      "text": "Devi raccogliere immediatamente, con i mezzi più appropriati (sacchetti di plastica, paletta, ecc.), gli escrementi lasciati dal tuo cane sul suolo pubblico o aperto al pubblico transito, come pure nei prati o pascoli utilizzati a scopo agricolo. Per questo devi avere sempre con te il materiale necessario. I sacchetti chiusi vanno depositati negli appositi contenitori o, in mancanza, nei contenitori per la raccolta dei rifiuti.",
+      "quellen": [
+        "ti_breggia_ordinanza"
+      ]
+    },
+    {
+      "titel": "Annuncio al Comune",
+      "wert": "con l'apposito formulario",
+      "text": "Il detentore di un nuovo cane è tenuto ad annunciarsi al Comune tramite l'apposito formulario.",
+      "quellen": [
+        "ti_breggia_ordinanza"
+      ]
+    }
+  ]
+}

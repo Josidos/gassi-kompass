@@ -1,0 +1,43 @@
+{
+  "id": "demoret",
+  "kanton": "vd",
+  "bfs": 5912,
+  "name": "Démoret (VD)",
+  "ort": "Démoret",
+  "in_ort": "à Démoret",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Annonce",
+      "wert": "au greffe municipal",
+      "text": "Vous annoncez votre chien au greffe municipal dans les quinze jours dès son acquisition ou dans les nonante jours dès sa naissance. Chaque chien doit porter un collier indiquant le nom et le domicile du propriétaire et être identifié au moyen d'une puce électronique.",
+      "quellen": [
+        "vd_demoret_reglementpolice"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique, jardins, parcs, terrains de sport",
+      "text": "Sur la voie publique ou dans un lieu accessible au public, vous tenez votre chien en laisse, à moins qu'il ne soit suffisamment dressé pour se conduire de manière à ne pas importuner autrui. Dans les jardins, les parcs publics et les terrains de sport, les chiens doivent être tenus en laisse. La Municipalité détermine les autres lieux où ils doivent l'être. État: règlement de police approuvé par le Conseil d'Etat le 19 janvier 2005.",
+      "quellen": [
+        "vd_demoret_reglementpolice"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, magasins d'alimentation",
+      "text": "Il est interdit d'introduire des chiens dans les cimetières et dans les magasins d'alimentation. La Municipalité détermine les autres lieux et locaux dont l'accès est interdit aux chiens. État: règlement de police approuvé par le Conseil d'Etat le 19 janvier 2005.",
+      "quellen": [
+        "vd_demoret_reglementpolice"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ne pas salir la voie publique",
+      "text": "Les détenteurs d'animaux prennent toutes les mesures utiles pour empêcher que leur animal salisse la voie publique, notamment les trottoirs, les parcs et les promenades publics.",
+      "quellen": [
+        "vd_demoret_reglementpolice"
+      ]
+    }
+  ]
+}

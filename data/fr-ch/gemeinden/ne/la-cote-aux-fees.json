@@ -1,0 +1,51 @@
+{
+  "id": "la-cote-aux-fees",
+  "kanton": "ne",
+  "bfs": 6504,
+  "name": "La Côte-aux-Fées",
+  "ort": "La Côte-aux-Fées",
+  "in_ort": "à La Côte-aux-Fées",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 70 par chien et par an",
+      "text": "La Côte-aux-Fées facture une taxe de CHF 70 par chien et par année.",
+      "quellen": [
+        "ne_lacotefees_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la Commune",
+      "text": "Tout nouveau propriétaire de chien doit s'annoncer à la Commune pour obtenir un numéro d'identification de la base de données Amicus et pour la facturation de la taxe annuelle. Si vous acquérez un nouveau chien, changez de coordonnées ou de propriétaire, ou si l'animal meurt, vous informez l'administration communale.",
+      "quellen": [
+        "ne_lacotefees_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "maîtrise par la voix ou le geste, sinon en laisse",
+      "text": "À La Côte-aux-Fées, vous devez pouvoir maîtriser votre chien à tout moment par la voix ou par le geste; sinon, il doit être tenu en laisse. Les chiens doivent être tenus en laisse aux abords immédiats des écoles et en forêt, du 15 avril au 30 juin. Il est interdit de laisser les chiens errer, quêter, poursuivre ou chasser des animaux sauvages. Rappel de la commune du 28 août 2026.",
+      "quellen": [
+        "ne_lacotefees_rappels"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "jardins publics communaux et cimetière",
+      "text": "Dans les jardins publics communaux, il est défendu d'y pénétrer avec des chiens. Au cimetière, il est interdit d'introduire des chiens. Règlement de police, juin 2018.",
+      "quellen": [
+        "ne_lacotefees_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "le domaine public doit rester propre",
+      "text": "Veillez à ce que votre chien ne souille pas le domaine public. En cas de souillure, c'est à vous de prendre toutes les mesures utiles pour rendre l'endroit propre. Rappel de la commune du 28 août 2026.",
+      "quellen": [
+        "ne_lacotefees_rappels"
+      ]
+    }
+  ]
+}

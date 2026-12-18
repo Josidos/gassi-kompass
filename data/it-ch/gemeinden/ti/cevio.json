@@ -1,0 +1,52 @@
+{
+  "id": "cevio",
+  "kanton": "ti",
+  "bfs": 5310,
+  "name": "Cevio",
+  "ort": "Cevio",
+  "in_ort": "a Cevio",
+  "geprueft": "2026-12-17",
+  "einleitung": "A Cevio detenzione dei cani e tassa sono regolate dall'ordinanza municipale approvata il 3 marzo 2026 e pubblicata agli albi dal 6 marzo 2026 per 30 giorni. Entra in vigore dal 1° gennaio 2026, trascorso il periodo di pubblicazione.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 125 per cane e anno",
+      "text": "Il Comune preleva una tassa annuale di CHF 125 per ogni cane registrato in AMICUS con residenza nel Comune di Cevio.",
+      "quellen": [
+        "ti_cevio_ordinanza"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "su vie, piazze, parchi e aree scolastiche",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, piazze, aree scolastiche, campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza ed indole devono quindi essere tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Fanno eccezione, durante l'impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della Polizia, delle Guardie di Confine e dell'Esercito, i cani per i disabili e quelli da caccia. Il Municipio può definire aree di svago delimitate e segnalate: lì i cani possono essere privi di guinzaglio.",
+      "quellen": [
+        "ti_cevio_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "secondo la segnaletica",
+      "text": "Il Municipio può proibire in ogni tempo l'accesso ai cani, anche se custoditi al guinzaglio, in determinate zone, strade, parchi o giardini pubblici. Il divieto è indicato da una segnaletica.",
+      "quellen": [
+        "ti_cevio_ordinanza"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere subito",
+      "text": "Devi raccogliere immediatamente gli escrementi lasciati dal tuo cane sul suolo pubblico o aperto al pubblico transito, come pure nei prati o pascoli utilizzati a scopo agricolo. Per questo devi avere sempre con te il materiale necessario. I sacchetti chiusi vanno depositati negli appositi contenitori o, in mancanza, nei contenitori pubblici di raccolta dei rifiuti oppure smaltiti direttamente presso l'abitazione privata.",
+      "quellen": [
+        "ti_cevio_ordinanza"
+      ]
+    },
+    {
+      "titel": "Annuncio al Comune",
+      "wert": "ogni cambiamento rilevante",
+      "text": "Tutti i cani devono essere iscritti alla banca dati AMICUS e muniti di microchip. Il proprietario è tenuto ad annunciare al Comune ogni cambiamento rilevante, in particolare l'assunzione di un nuovo cane, la cessione di un animale a terzi, il cambio di domicilio e la data del decesso dell'animale.",
+      "quellen": [
+        "ti_cevio_ordinanza"
+      ]
+    }
+  ]
+}

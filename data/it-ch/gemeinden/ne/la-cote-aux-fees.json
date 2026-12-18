@@ -1,0 +1,52 @@
+{
+  "id": "la-cote-aux-fees",
+  "kanton": "ne",
+  "bfs": 6504,
+  "uebersetzt_aus": "fr",
+  "original": "89bdf9a3332e",
+  "name": "La Côte-aux-Fées",
+  "ort": "La Côte-aux-Fées",
+  "in_ort": "a La Côte-aux-Fées",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 70 per cane e per anno",
+      "text": "La Côte-aux-Fées fattura una tassa di CHF 70 per cane e per anno.",
+      "quellen": [
+        "ne_lacotefees_chiens"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "al Comune",
+      "text": "Chi diventa proprietario di un cane deve annunciarsi al Comune per ottenere un numero di identificazione della banca dati AMICUS e per la fatturazione della tassa annuale. Se acquisti un nuovo cane, se cambiano i tuoi recapiti o il proprietario, o se l'animale muore, informi l'amministrazione comunale.",
+      "quellen": [
+        "ne_lacotefees_chiens"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "controllo con la voce o il gesto, altrimenti al guinzaglio",
+      "text": "A La Côte-aux-Fées devi poter controllare il tuo cane in ogni momento con la voce o con il gesto; altrimenti va tenuto al guinzaglio. I cani vanno tenuti al guinzaglio nelle immediate vicinanze delle scuole e nel bosco, dal 15 aprile al 30 giugno. È vietato lasciare che i cani vaghino, elemosinino, inseguano o cacciino animali selvatici. Richiamo del Comune del 28 agosto 2026.",
+      "quellen": [
+        "ne_lacotefees_rappels"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "giardini pubblici comunali e cimitero",
+      "text": "Nei giardini pubblici comunali è vietato entrarvi con i cani. Nel cimitero è vietato introdurre cani. Règlement de police (regolamento di polizia), giugno 2018.",
+      "quellen": [
+        "ne_lacotefees_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "il suolo pubblico deve restare pulito",
+      "text": "Fai in modo che il tuo cane non sporchi il suolo pubblico. In caso di sporcizia, spetta a te adottare tutte le misure utili per ripulire il luogo. Richiamo del Comune del 28 agosto 2026.",
+      "quellen": [
+        "ne_lacotefees_rappels"
+      ]
+    }
+  ]
+}

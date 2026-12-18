@@ -1,0 +1,52 @@
+{
+  "id": "la-cote-aux-fees",
+  "kanton": "ne",
+  "bfs": 6504,
+  "uebersetzt_aus": "fr",
+  "original": "89bdf9a3332e",
+  "name": "La Côte-aux-Fées",
+  "ort": "La Côte-aux-Fées",
+  "in_ort": "in La Côte-aux-Fées",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 70 per dog per year",
+      "text": "La Côte-aux-Fées charges a tax of CHF 70 per dog per year.",
+      "quellen": [
+        "ne_lacotefees_chiens"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipality",
+      "text": "Anyone who becomes the owner of a dog must register with the municipality to obtain an identification number from the AMICUS database and for the invoicing of the annual tax. If you acquire a new dog, if your contact details or the owner change, or if the animal dies, you inform the municipal administration.",
+      "quellen": [
+        "ne_lacotefees_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "control by voice or gesture, otherwise on a leash (lead)",
+      "text": "In La Côte-aux-Fées, you must be able to control your dog at all times by voice or gesture; otherwise it must be on a leash. Dogs must be on a leash in the immediate vicinity of schools and in the forest, from 15 April to 30 June. You must not let dogs roam, beg, or chase or hunt wild animals. Reminder from the municipality of 28 August 2026.",
+      "quellen": [
+        "ne_lacotefees_rappels"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "municipal public gardens and cemetery",
+      "text": "It is forbidden to enter the municipal public gardens with dogs. It is forbidden to bring dogs into the cemetery. Règlement de police (police regulation), June 2018.",
+      "quellen": [
+        "ne_lacotefees_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "public land must stay clean",
+      "text": "Make sure your dog does not soil public land. If it does, it is up to you to take all necessary steps to clean the spot. Reminder from the municipality of 28 August 2026.",
+      "quellen": [
+        "ne_lacotefees_rappels"
+      ]
+    }
+  ]
+}

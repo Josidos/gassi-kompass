@@ -1,0 +1,46 @@
+{
+  "id": "cadenazzo",
+  "kanton": "ti",
+  "bfs": 5003,
+  "uebersetzt_aus": "it",
+  "original": "07f58a0c69c0",
+  "name": "Cadenazzo",
+  "ort": "Cadenazzo",
+  "in_ort": "à Cadenazzo",
+  "einleitung": "À Cadenazzo, les règles locales sur les chiens figurent dans l'Ordinanza municipale sulla custodia dei cani (ordonnance municipale sur la garde des chiens), en vigueur depuis le 1er janvier 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien et par an",
+      "text": "Si vous détenez un chien à Cadenazzo, vous payez un impôt annuel de CHF 120 par chien. Le montant comprend la part cantonale de CHF 40 et CHF 25 pour le fonds de secours aux animaux. Il est fixé dans l'Ordinanza municipale sulla custodia dei cani, en vigueur depuis le 1er janvier 2026.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "toujours, dans les lieux publics",
+      "text": "Dans les lieux fréquentés par le public ou par d'autres animaux (voies publiques, places, parcs, jardins et autres lieux publics ou ouverts au public), vous devez toujours tenir votre chien en laisse, quelle que soit sa race ou son caractère. Si les circonstances l'exigent, le chien porte aussi une muselière. La Municipalité peut définir des espaces de liberté pour chiens, délimités et signalés : les chiens peuvent y être sans laisse.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser tout de suite",
+      "text": "Vous devez ramasser tout de suite les crottes de votre chien sur le sol public ou ouvert au public (trottoirs, rues, esplanades, sentiers, parcs, parcours Vita) et les jeter dans les poubelles ou dans les récipients indiqués. Sinon, vous les rapportez chez vous. Les abandonner ailleurs est interdit. Vous devez toujours avoir avec vous le matériel nécessaire. Les règles valent aussi pour les propriétés privées.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux et terrains de jeu",
+      "text": "Dans les places de jeux et sur les terrains de jeu, il est interdit d'introduire des chiens. Font exception les chiens qui accompagnent des personnes malvoyantes ou qui sont engagés par la police ou par des services de sécurité privés pour des raisons de service. Dans les jardins publics, les chiens sont admis si vous les tenez toujours en laisse. La Municipalité peut en outre interdire l'accès aux chiens, même en laisse, dans des lieux publics signalés. L'ordonnance sur les places de jeux, publiée du 28 septembre au 27 octobre 2022, est en vigueur depuis la fin de la publication.",
+      "quellen": [
+        "ti_cadenazzo_cani",
+        "ti_cadenazzo_parchi"
+      ]
+    }
+  ]
+}

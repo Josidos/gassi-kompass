@@ -1,0 +1,45 @@
+{
+  "id": "courtelary",
+  "kanton": "be",
+  "bfs": 434,
+  "uebersetzt_aus": "fr",
+  "original": "f64b7aa59849",
+  "name": "Courtelary (BE)",
+  "ort": "Courtelary",
+  "in_ort": "in Courtelary",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50.00 für das Dorf und den Berg",
+      "text": "Die Gemeinde nennt eine Hundetaxe von CHF 50.00 für das Dorf und den Berg.",
+      "quellen": [
+        "be_courtelary_annonces",
+        "be_courtelary_taxes"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Hunde an der Leine führen",
+      "text": "Nach dem Polizeireglement (règlement de police municipale de Courtelary, seit 1. Juli 2007 in Kraft) musst du deine Hunde an der Leine führen. Der Gemeinderat kann durch Allgemeinverfügung die Orte, Plätze und Strassen bestimmen, an denen Hunde nicht an der Leine geführt werden müssen.",
+      "quellen": [
+        "be_courtelary_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Räume nicht verschmutzen",
+      "text": "Der Kot deines Hundes darf die öffentlichen Räume nicht verschmutzen. Die Hundehaltenden treffen dafür die nötigen Massnahmen.",
+      "quellen": [
+        "be_courtelary_police"
+      ]
+    },
+    {
+      "titel": "Bellende Hunde",
+      "wert": "keine Störung der öffentlichen Ruhe",
+      "text": "Dein Hund darf die öffentliche Ruhe nicht durch andauerndes Bellen stören.",
+      "quellen": [
+        "be_courtelary_police"
+      ]
+    }
+  ]
+}

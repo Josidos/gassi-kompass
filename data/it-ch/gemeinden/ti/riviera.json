@@ -1,0 +1,52 @@
+{
+  "id": "riviera",
+  "kanton": "ti",
+  "bfs": 5287,
+  "name": "Riviera",
+  "ort": "Riviera",
+  "in_ort": "a Riviera",
+  "geprueft": "2026-12-17",
+  "einleitung": "A Riviera custodia dei cani e tassa sono regolate dall'ordinanza municipale adottata il 9 febbraio 2026 e pubblicata agli albi dal 17 febbraio al 12 marzo 2026. Entra in vigore al termine del periodo di pubblicazione.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Il Comune preleva una tassa annuale di CHF 100 per ogni cane, con residenza a Riviera, registrato nella banca dati federale. Le tasse devono essere pagate entro 30 giorni dalla notificazione.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "su vie, piazze, parchi e aree scolastiche",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, piazze, areali scolastici, campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza ed indole devono pertanto essere tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Possono costituire eccezione, durante l'impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della Polizia, delle Guardie di confine e dell'Esercito, i cani per disabili e quelli da caccia.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "parchi giochi e areali scolastici",
+      "text": "È vietato in generale l'accesso dei cani ai parchi giochi pubblici e agli areali scolastici. Inoltre il Municipio può proibire in ogni tempo l'accesso ai cani, anche se custoditi al guinzaglio, in determinate zone, indicate da una segnaletica.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere subito",
+      "text": "Devi raccogliere immediatamente, con i mezzi più appropriati (sacchetti di plastica, paletta, ecc), gli escrementi lasciati dal tuo cane sul suolo pubblico o aperto al pubblico transito, come pure nei prati o pascoli utilizzati a scopo agricolo. Per questo devi avere sempre con te il materiale necessario. I sacchetti chiusi vanno depositati negli appositi contenitori o, in mancanza, nei cestini pubblici.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Registrazione",
+      "wert": "Servizi amministrativi",
+      "text": "Il Municipio, tramite i Servizi amministrativi, è competente per verificare la corretta identificazione dei cani presenti sul territorio e per procedere alla registrazione del detentore nella banca dati stabilita dalla Legge federale sulle epizoozie.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "riviera",
+  "kanton": "ti",
+  "bfs": 5287,
+  "uebersetzt_aus": "it",
+  "original": "7073acb16516",
+  "name": "Riviera",
+  "ort": "Riviera",
+  "in_ort": "in Riviera",
+  "einleitung": "In Riviera sind die Hundehaltung und die Taxe in der kommunalen Verordnung geregelt, die am 9. Februar 2026 erlassen und vom 17. Februar bis zum 12. März 2026 an den Anschlagtafeln veröffentlicht wurde. Sie tritt am Ende der Veröffentlichungsfrist in Kraft.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Die Gemeinde erhebt jährlich eine Taxe von CHF 100 für jeden in der Bundesdatenbank eingetragenen Hund mit Wohnsitz in Riviera. Die Taxen sind innert 30 Tagen nach der Zustellung zu bezahlen.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf Strassen, Plätzen, in Parks und auf Schularealen",
+      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen sowie in öffentlichen Parks und Gärten streunen zu lassen. Hunde jeder Rasse und jeden Wesens müssen daher ständig an der Leine geführt werden, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden. Ausgenommen sein können im Einsatz Herdenschutz- und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderung sowie Jagdhunde.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze und Schulareale",
+      "text": "Der Zutritt von Hunden zu öffentlichen Spielplätzen und Schularealen ist grundsätzlich verboten. Ausserdem kann der Gemeinderat (Municipio) Hunden jederzeit den Zutritt zu bestimmten Zonen verbieten, auch wenn sie an der Leine geführt werden; das Verbot wird durch Schilder angezeigt.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort einsammeln",
+      "text": "Du musst den Kot, den dein Hund auf öffentlichem oder dem öffentlichen Verkehr zugänglichem Boden hinterlässt, mit den geeignetsten Mitteln (Plastikbeutel, Schaufel usw.) sofort einsammeln, ebenso auf Wiesen oder Weiden, die landwirtschaftlich genutzt werden. Du musst dafür immer das nötige Material bei dir haben. Die verschlossenen Beutel sind in die dafür vorgesehenen Behälter oder, falls es keine gibt, in die öffentlichen Abfalleimer zu legen.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Registrierung",
+      "wert": "Servizi amministrativi (Verwaltungsdienste)",
+      "text": "Der Gemeinderat ist über die Servizi amministrativi (Verwaltungsdienste) dafür zuständig, die korrekte Kennzeichnung der auf dem Gemeindegebiet gehaltenen Hunde zu überprüfen und die haltende Person in der durch das Tierseuchengesetz festgelegten Datenbank zu registrieren.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    }
+  ]
+}

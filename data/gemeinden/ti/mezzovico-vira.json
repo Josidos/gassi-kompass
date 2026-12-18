@@ -1,0 +1,53 @@
+{
+  "id": "mezzovico-vira",
+  "kanton": "ti",
+  "bfs": 5199,
+  "uebersetzt_aus": "it",
+  "original": "86b3eb57b2b6",
+  "name": "Mezzovico-Vira",
+  "ort": "Mezzovico-Vira",
+  "in_ort": "in Mezzovico-Vira",
+  "einleitung": "In Mezzovico-Vira stehen die lokalen Regeln für Hunde in der Gemeindeverordnung über die Hundehaltung (ordinanza municipale sulla custodia dei cani) vom 13. April 2026.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 90 pro Hund und Jahr",
+      "text": "Die Gemeinde erhebt eine jährliche Steuer von CHF 90 für jeden Hund, der im Hunderegister mit Wohnsitz in Mezzovico-Vira eingetragen ist. Die Rechnung ist in einer einzigen Rate innerhalb von 30 Tagen nach der Mitteilung zu bezahlen.",
+      "quellen": [
+        "ti_mezzovico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf Strassen, Plätzen, in Parks und Schularealen",
+      "text": "Es ist strikt verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Gärten herumstreunen zu lassen, einschliesslich des Parks San Mamete und des Parks der Kirchen San Abbondio und Loreto. Hunde jeder Rasse und jedes Wesens müssen deshalb ständig an der Leine geführt werden, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Ausgenommen sind im Einsatz die Herdenschutz- und Hütehunde, die Rettungshunde, die Hunde der Polizei, der Grenzwache und der Armee, die Hunde für Menschen mit Behinderung und die Jagdhunde. Der Gemeinderat (Municipio) kann abgegrenzte und beschilderte Freilaufzonen festlegen: Dort dürfen Hunde ohne Leine sein.",
+      "quellen": [
+        "ti_mezzovico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "gemäss Beschilderung",
+      "text": "Der Gemeinderat kann Hunden jederzeit den Zutritt zu bestimmten Zonen, Strassen, Parks oder öffentlichen Gärten verbieten, auch wenn sie an der Leine geführt werden. Das Verbot wird durch Schilder angezeigt.",
+      "quellen": [
+        "ti_mezzovico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort aufnehmen",
+      "text": "Du musst den Kot, den dein Hund auf öffentlichem oder öffentlich zugänglichem Boden sowie auf landwirtschaftlich genutzten Wiesen oder Weiden hinterlässt, sofort mit den geeignetsten Mitteln (Plastikbeutel, Schaufel usw.) aufnehmen. Dafür musst du das nötige Material immer dabeihaben. Die verschlossenen Beutel sind in die dafür vorgesehenen Behälter oder, wenn es keine gibt, in die Abfallbehälter zu werfen.",
+      "quellen": [
+        "ti_mezzovico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Ufficio controllo abitanti",
+      "text": "Wer zum ersten Mal einen Hund hält, wendet sich zuerst an das Ufficio controllo abitanti (Einwohnerkontrolle) des Wohnorts, das die persönlichen Daten in der zentralen Hundedatenbank Amicus erfasst.",
+      "quellen": [
+        "ti_mezzovico_polizia"
+      ]
+    }
+  ]
+}

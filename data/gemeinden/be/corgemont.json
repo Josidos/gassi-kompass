@@ -1,0 +1,44 @@
+{
+  "id": "corgemont",
+  "kanton": "be",
+  "bfs": 431,
+  "uebersetzt_aus": "fr",
+  "original": "18e1063af4ed",
+  "name": "Corgémont (BE)",
+  "ort": "Corgémont",
+  "in_ort": "in Corgémont",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 80 pro Jahr und Hund",
+      "text": "Die Hundetaxe wird ab einem Alter von 3 Monaten erhoben. Sie beträgt CHF 80 pro Jahr und Hund. Die Gemeinde schickt die Rechnung jedes Jahr direkt an die Hundehaltenden.",
+      "quellen": [
+        "be_corgemont_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Hunde an der Leine führen",
+      "text": "Nach dem Polizeireglement (règlement de police municipale de Corgémont, Juni 2007, seit 1. Juli 2007 in Kraft) musst du deine Hunde an der Leine führen. Der Gemeinderat kann durch Allgemeinverfügung die Orte, Plätze und Strassen bestimmen, an denen Hunde nicht an der Leine geführt werden müssen.",
+      "quellen": [
+        "be_corgemont_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Räume nicht verschmutzen",
+      "text": "Der Kot deines Hundes darf die öffentlichen Räume nicht verschmutzen. Die Hundehaltenden treffen dafür die nötigen Massnahmen.",
+      "quellen": [
+        "be_corgemont_police"
+      ]
+    },
+    {
+      "titel": "Bellende Hunde",
+      "wert": "keine Störung der öffentlichen Ruhe",
+      "text": "Dein Hund darf die öffentliche Ruhe nicht durch andauerndes Bellen stören.",
+      "quellen": [
+        "be_corgemont_police"
+      ]
+    }
+  ]
+}

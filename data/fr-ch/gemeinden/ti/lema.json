@@ -1,0 +1,53 @@
+{
+  "id": "lema",
+  "kanton": "ti",
+  "bfs": 5395,
+  "uebersetzt_aus": "it",
+  "original": "c05eb98be828",
+  "name": "Lema",
+  "ort": "Lema",
+  "in_ort": "à Lema",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "Si vous habitez à Lema, vous payez CHF 100 par an pour chaque chien inscrit au registre des chiens. Le montant comprend la part du canton: la commune lui reverse CHF 65 par chien. Elle est fixée par l'ordonnance municipale du 26 janvier 2026.",
+      "quellen": [
+        "ti_lema_tassa"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans les lieux fréquentés par le public ou par d'autres animaux",
+      "text": "Il est strictement interdit de laisser les chiens errer sans surveillance sur les voies publiques, les places, les aires scolaires, les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Dans les lieux fréquentés par le public ou par d'autres animaux, vous devez tenir votre chien en laisse. Peuvent faire exception, pendant leur engagement, par exemple les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police et les chiens pour personnes handicapées.",
+      "quellen": [
+        "ti_lema_custodia"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "là où la Municipalité pose un panneau",
+      "text": "La Municipalité peut interdire à tout moment l'accès aux chiens, même surveillés et tenus en laisse, dans certaines zones, rues, pâturages, parcs ou jardins publics. L'interdiction s'applique avec la signalisation correspondante. Dans la circulaire de juin 2025, la commune écrit en outre que l'accès aux pâturages est strictement interdit à tout moment de l'année.",
+      "quellen": [
+        "ti_lema_custodia",
+        "ti_lema_circolare"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à ramasser immédiatement",
+      "text": "Vous devez ramasser immédiatement, avec les moyens les plus appropriés comme des sachets en plastique et une pelle, les excréments laissés par votre chien sur le sol public ou ouvert à la circulation publique et dans les prés. Fermez-les dans les sachets et jetez-les dans les conteneurs prévus à cet effet ou, à défaut, dans les conteneurs à déchets urbains.",
+      "quellen": [
+        "ti_lema_custodia"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "au moins CHF 100 pour des excréments non ramassés",
+      "text": "La Municipalité sanctionne notamment le non-respect de l'obligation de laisse et les excréments non ramassés. Pour des excréments non ramassés, l'amende minimale est de CHF 100.",
+      "quellen": [
+        "ti_lema_custodia"
+      ]
+    }
+  ]
+}

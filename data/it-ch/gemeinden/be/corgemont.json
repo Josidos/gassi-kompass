@@ -1,0 +1,44 @@
+{
+  "id": "corgemont",
+  "kanton": "be",
+  "bfs": 431,
+  "uebersetzt_aus": "fr",
+  "original": "18e1063af4ed",
+  "name": "Corgémont (BE)",
+  "ort": "Corgémont",
+  "in_ort": "a Corgémont",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 80 per anno e per cane",
+      "text": "L'imposta sui cani è prelevata a partire dai 3 mesi di età. Ammonta a CHF 80 per anno e per cane. Il Comune invia la fattura ogni anno direttamente ai proprietari.",
+      "quellen": [
+        "be_corgemont_chiens"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "cani tenuti al guinzaglio",
+      "text": "Secondo il regolamento di polizia (règlement de police municipale de Corgémont, giugno 2007, in vigore dal 1° luglio 2007), devi tenere i tuoi cani al guinzaglio. L'esecutivo comunale può designare con una decisione di portata generale i luoghi, le piazze e le strade in cui i cani non devono essere tenuti al guinzaglio.",
+      "quellen": [
+        "be_corgemont_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "non sporcare gli spazi pubblici",
+      "text": "Gli escrementi del tuo cane non devono sporcare gli spazi pubblici. I proprietari adottano le misure necessarie a tal fine.",
+      "quellen": [
+        "be_corgemont_police"
+      ]
+    },
+    {
+      "titel": "Cani che abbaiano",
+      "wert": "nessun disturbo della quiete pubblica",
+      "text": "Il tuo cane non deve disturbare la quiete pubblica con abbaiamenti continui.",
+      "quellen": [
+        "be_corgemont_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "schwadernau",
+  "kanton": "be",
+  "bfs": 748,
+  "uebersetzt_aus": "de",
+  "original": "cdb930a5cef3",
+  "name": "Schwadernau",
+  "ort": "Schwadernau",
+  "in_ort": "in Schwadernau",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "facilities open to the public",
+      "text": "In facilities open to the public, you keep your dog on a leash (lead). The municipal council can also order a general leash requirement for individual public squares, paths or roads, or for the whole municipal area. On private land, you must not let your dog run around unsupervised without the landowner's consent. Version: Ortspolizeireglement (local police regulation), valid from 19 June 2008.",
+      "quellen": [
+        "be_schwadernau_polr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "public children's playgrounds",
+      "text": "Dogs are not allowed on public children's playgrounds. Version: Ortspolizeireglement, valid from 19 June 2008.",
+      "quellen": [
+        "be_schwadernau_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove immediately",
+      "text": "You make sure that your dog does not soil pavements, parks and sports grounds, playgrounds, other people's gardens or agricultural crops. If it has done its business in an unsuitable place, you remove the mess immediately.",
+      "quellen": [
+        "be_schwadernau_polr"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "between CHF 50 and CHF 150, reference date 1 August",
+      "text": "You owe the dog tax for every dog older than six months. The reference date is 1 August. Each year, when the budget is set, the municipal council sets the amount per dog between CHF 50 and CHF 150. The regulation does not give the exact amount. The municipal administration invoices the tax every year, payable within 30 days. On request, specially trained dogs are exempt if you prove the training. Version: Hundetaxe-Reglement (dog tax regulation), decision of the municipal assembly of 20 June 2013.",
+      "quellen": [
+        "be_schwadernau_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "municipal clerk's office, AMICUS database",
+      "text": "You register your dog for entry in the municipal register immediately after acquiring it. You deregister sold or deceased dogs with the municipal administration without delay. As a dog owner, you can make changes directly in the AMICUS database. For the first registration you need a person number; contact the municipal clerk's office for it.",
+      "quellen": [
+        "be_schwadernau_hundetaxe",
+        "be_schwadernau_schalter"
+      ]
+    }
+  ]
+}

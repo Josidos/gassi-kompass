@@ -1,0 +1,62 @@
+{
+  "id": "champoz",
+  "kanton": "be",
+  "bfs": 683,
+  "uebersetzt_aus": "fr",
+  "original": "913adf9349fe",
+  "name": "Champoz",
+  "ort": "Champoz",
+  "in_ort": "in Champoz",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 40 pro Hund",
+      "text": "In Champoz beträgt die Hundetaxe CHF 40 pro Hund. Alle Hundehalter mit Wohnsitz in der Gemeinde am 1. Juli unterliegen ihr. Für Hofhunde und Hunde im Dorf gibt es keinen anderen Tarif. Stand des Tarifs: von der Gemeindeversammlung am 18. November 2019 angenommen, in Kraft ab dem 1. Januar 2020.",
+      "quellen": [
+        "be_champoz_emoluments",
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Online-Formular «Chien (inscription et désinscription)»",
+      "text": "Du musst deinen Hund bei der Gemeinde anmelden. Auf der Website der Gemeinde gibt es das Online-Formular «Chien (inscription et désinscription)» (Hund, An- und Abmeldung).",
+      "quellen": [
+        "be_champoz_reglement_police",
+        "be_champoz_chien_formulaire"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "im Dorf und in Gaststätten",
+      "text": "Im Dorf musst du deinen Hund an der Leine führen. Auch in Gastbetrieben führst du ihn an der Leine, sofern der Verantwortliche des Betriebs seine Anwesenheit duldet. Stand des Reglements: von der Gemeindeversammlung am 18. November 2019 angenommen, in Kraft ab dem 1. Januar 2020.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Räume nicht verschmutzen",
+      "text": "Im Dorf darf der Kot deines Hundes die öffentlichen Räume nicht verschmutzen. Du triffst die nötigen Massnahmen, um das zu verhindern.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Ausserhalb der Ortschaft",
+      "wert": "Hund ständig im Blick, Rückruf möglich",
+      "text": "Ausserhalb der Ortschaft bleibt dein Hund ständig im Blickfeld der Person, die ihn betreut. Du musst ihn zurückrufen und unter deiner Kontrolle halten können. Stand des Reglements: in Kraft ab dem 1. Januar 2020.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Lebensmittelräume",
+      "text": "Es ist verboten, Tiere, also auch deinen Hund, in einen Raum mitzunehmen, in dem Lebensmittel verarbeitet, zubereitet, gelagert oder verkauft werden.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    }
+  ]
+}

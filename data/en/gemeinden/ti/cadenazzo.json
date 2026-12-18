@@ -1,0 +1,46 @@
+{
+  "id": "cadenazzo",
+  "kanton": "ti",
+  "bfs": 5003,
+  "uebersetzt_aus": "it",
+  "original": "07f58a0c69c0",
+  "name": "Cadenazzo",
+  "ort": "Cadenazzo",
+  "in_ort": "in Cadenazzo",
+  "einleitung": "In Cadenazzo, the local dog rules are set out in the Ordinanza municipale sulla custodia dei cani (municipal ordinance on keeping dogs), in force since 1 January 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog per year",
+      "text": "If you keep a dog in Cadenazzo, you pay an annual tax of CHF 120 per dog. The amount includes the cantonal share of CHF 40 and CHF 25 for the animal relief fund. It is set in the Ordinanza municipale sulla custodia dei cani, in force since 1 January 2026.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "always, in public places",
+      "text": "In places visited by the public or by other animals (public streets, squares, parks, gardens and other public places or places open to the public), you must always keep your dog on a leash (lead), whatever its breed or temperament. If the circumstances require it, the dog also wears a muzzle. The municipal council (Municipio) can define off-leash areas for dogs, fenced off and signposted: dogs may be off the leash there.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up straight away",
+      "text": "You must pick up your dog's mess straight away on public ground or ground open to the public (pavements, streets, forecourts, paths, parks, fitness trail) and put it in the waste bins or in the bins provided. Otherwise you take it home. Leaving it anywhere else is forbidden. You must always carry the necessary equipment. The rules also apply to private property.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds and playing fields",
+      "text": "Bringing dogs into playgrounds and playing fields is forbidden. Exceptions are dogs that accompany visually impaired people or that are used by the police or by private security services for official reasons. In public gardens, dogs are allowed if you always keep them on a leash. The municipal council can also ban dogs, even on a leash, from signposted public places. The ordinance on playgrounds, published from 28 September to 27 October 2022, has been in force since the end of the publication period.",
+      "quellen": [
+        "ti_cadenazzo_cani",
+        "ti_cadenazzo_parchi"
+      ]
+    }
+  ]
+}

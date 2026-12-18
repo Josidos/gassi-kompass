@@ -1,0 +1,53 @@
+{
+  "id": "mezzovico-vira",
+  "kanton": "ti",
+  "bfs": 5199,
+  "uebersetzt_aus": "it",
+  "original": "86b3eb57b2b6",
+  "name": "Mezzovico-Vira",
+  "ort": "Mezzovico-Vira",
+  "in_ort": "in Mezzovico-Vira",
+  "einleitung": "In Mezzovico-Vira, the local dog rules are set out in the municipal ordinance on keeping dogs (ordinanza municipale sulla custodia dei cani) of 13 April 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 90 per dog per year",
+      "text": "The municipality charges an annual tax of CHF 90 for each dog entered in the dog register with residence in Mezzovico-Vira. The invoice must be paid in a single instalment within 30 days of notification.",
+      "quellen": [
+        "ti_mezzovico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on streets, squares, in parks and school areas",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school areas, open or fenced sports fields and in public parks and gardens, including San Mamete park and the park of the churches of San Abbondio and Loreto. Dogs of every breed and temperament must therefore be kept on a leash (lead) at all times, especially in places visited by the public or by other animals. Exceptions, while on duty, are livestock guardian and herding dogs, search and rescue dogs, police, border guard and army dogs, dogs for people with disabilities and hunting dogs. The municipal council (Municipio) can define off-leash areas, fenced off and signposted: dogs may be off the leash there.",
+      "quellen": [
+        "ti_mezzovico_ordinanza"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "according to the signs",
+      "text": "The municipal council can ban dogs at any time, even on a leash, from certain zones, streets, parks or public gardens. The ban is shown by signs.",
+      "quellen": [
+        "ti_mezzovico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up straight away",
+      "text": "You must pick up immediately, with the most suitable means (plastic bags, scoop, etc.), the mess your dog leaves on public ground or ground open to the public, and in meadows or pastures used for agriculture. For this you must always carry the necessary equipment. The sealed bags must be put in the bins provided or, failing that, in the waste bins.",
+      "quellen": [
+        "ti_mezzovico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Ufficio controllo abitanti",
+      "text": "Anyone who keeps a dog for the first time first goes to the Ufficio controllo abitanti (residents' registration office) of their place of residence, which records the personal data in the central dog database Amicus.",
+      "quellen": [
+        "ti_mezzovico_polizia"
+      ]
+    }
+  ]
+}

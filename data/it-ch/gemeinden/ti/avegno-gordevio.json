@@ -1,0 +1,59 @@
+{
+  "id": "avegno-gordevio",
+  "kanton": "ti",
+  "bfs": 5324,
+  "name": "Avegno Gordevio",
+  "ort": "Avegno Gordevio",
+  "in_ort": "ad Avegno Gordevio",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Se abiti ad Avegno Gordevio, il Comune preleva una tassa annuale di CHF 100 per ogni cane registrato all'anagrafe canina. Se arrivi nel secondo semestre o parti nel primo semestre dell'anno, la tassa è applicata al 50%. Devi pagare entro 30 giorni dalla notifica. Lo prevede l'ordinanza municipale del 20 gennaio 2026.",
+      "quellen": [
+        "ti_avegnogordevio_tassa"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "sulle vie pubbliche, nelle piazze e nei parchi",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, piazze, aree scolastiche, campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza e indole devono essere tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Fanno eccezione, durante l'impiego, ad esempio i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della polizia e i cani per i disabili.",
+      "quellen": [
+        "ti_avegnogordevio_custodia"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "dove il Municipio pone un cartello",
+      "text": "Il Municipio può proibire in ogni tempo l'accesso ai cani, anche se custoditi e al guinzaglio, in determinate zone, strade, parchi o giardini pubblici. Il divieto vale con l'apposita segnaletica.",
+      "quellen": [
+        "ti_avegnogordevio_custodia"
+      ]
+    },
+    {
+      "titel": "Aree di svago",
+      "wert": "il Municipio può definirle",
+      "text": "Il Municipio può definire aree di svago riservate ai cani, delimitate o recintate e segnalate al pubblico. Anche in zone periferiche o in aperta campagna devi sorvegliarlo costantemente.",
+      "quellen": [
+        "ti_avegnogordevio_custodia"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere subito",
+      "text": "Devi raccogliere subito, con sacchetti di plastica, paletta o simili, gli escrementi lasciati dal tuo cane sul suolo pubblico o aperto al pubblico transito, nei prati e nei pascoli usati a scopo agricolo. Porta sempre con te il materiale necessario.",
+      "quellen": [
+        "ti_avegnogordevio_custodia"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "almeno CHF 250 per escrementi non raccolti",
+      "text": "Il Municipio punisce tra l'altro la mancata tenuta al guinzaglio, la mancata raccolta degli escrementi e l'accesso alle aree vietate. Per gli escrementi non raccolti la multa minima è di CHF 250.",
+      "quellen": [
+        "ti_avegnogordevio_custodia"
+      ]
+    }
+  ]
+}

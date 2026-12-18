@@ -1,0 +1,53 @@
+{
+  "id": "lema",
+  "kanton": "ti",
+  "bfs": 5395,
+  "uebersetzt_aus": "it",
+  "original": "c05eb98be828",
+  "name": "Lema",
+  "ort": "Lema",
+  "in_ort": "in Lema",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog per year",
+      "text": "If you live in Lema, you pay CHF 100 a year for each dog registered in the dog register. The amount includes the canton's share: the municipality passes CHF 65 per dog on to it. It is set by the municipal ordinance of 26 January 2026.",
+      "quellen": [
+        "ti_lema_tassa"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in places frequented by the public or other animals",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. In places frequented by the public or other animals, you must keep your dog on a leash (lead). Exceptions may be, while working, for example livestock guardian and herding dogs, rescue dogs, police dogs and dogs for people with disabilities.",
+      "quellen": [
+        "ti_lema_custodia"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "where the municipal council (Municipio) puts up a sign",
+      "text": "The municipal council can ban dogs at any time, even if supervised and kept on a leash, from certain areas, streets, pastures, public parks or gardens. The ban applies with the corresponding signs. In its circular of June 2025, the municipality also states that access to pastures is strictly prohibited at any time of the year.",
+      "quellen": [
+        "ti_lema_custodia",
+        "ti_lema_circolare"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up immediately",
+      "text": "You must immediately pick up, using the most appropriate means such as plastic bags and a shovel, the dog mess your dog leaves on public land or land open to public traffic and in meadows. Seal it in the bags and put it in the bins provided for this purpose or, if there are none, in the municipal waste bins.",
+      "quellen": [
+        "ti_lema_custodia"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "at least CHF 100 for failing to pick up dog mess",
+      "text": "The municipal council punishes, among other things, failing to keep a dog on a leash and failing to pick up dog mess. The minimum fine for failing to pick up dog mess is CHF 100.",
+      "quellen": [
+        "ti_lema_custodia"
+      ]
+    }
+  ]
+}

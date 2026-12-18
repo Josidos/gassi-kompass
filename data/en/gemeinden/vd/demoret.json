@@ -1,0 +1,44 @@
+{
+  "id": "demoret",
+  "kanton": "vd",
+  "bfs": 5912,
+  "uebersetzt_aus": "fr",
+  "original": "0c9e269b6874",
+  "name": "Démoret (VD)",
+  "ort": "Démoret",
+  "in_ort": "in Démoret",
+  "karten": [
+    {
+      "titel": "Registration",
+      "wert": "at the greffe municipal (municipal clerk's office)",
+      "text": "You register your dog with the greffe municipal (municipal clerk's office) within fifteen days of acquiring it, or within ninety days of its birth. Every dog must wear a collar showing the owner's name and address and be identified by a microchip.",
+      "quellen": [
+        "vd_demoret_reglementpolice"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public roads, gardens, parks, sports fields",
+      "text": "On public roads or in any place accessible to the public, you keep your dog on a leash (lead), unless it is trained well enough to behave in a way that does not bother others. In gardens, public parks and sports fields, dogs must be kept on a leash. The Municipalité (municipal council) designates the other places where they must be. Status: police regulations approved by the Conseil d'Etat (cantonal government) on 19 January 2005.",
+      "quellen": [
+        "vd_demoret_reglementpolice"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, food shops",
+      "text": "It is forbidden to take dogs into cemeteries and food shops. The Municipalité designates the other places and premises to which dogs are not admitted. Status: police regulations approved by the Conseil d'Etat on 19 January 2005.",
+      "quellen": [
+        "vd_demoret_reglementpolice"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public roads",
+      "text": "Animal owners take all appropriate measures to prevent their animal from soiling the public road, in particular the pavements, public parks and promenades.",
+      "quellen": [
+        "vd_demoret_reglementpolice"
+      ]
+    }
+  ]
+}

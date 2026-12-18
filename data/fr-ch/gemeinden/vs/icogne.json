@@ -1,0 +1,35 @@
+{
+  "id": "icogne",
+  "kanton": "vs",
+  "bfs": 6239,
+  "name": "Icogne (VS)",
+  "ort": "Icogne",
+  "in_ort": "À Icogne",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 150 par chien et par an",
+      "text": "Selon la commune, tout détenteur de chien établi à Icogne paie l'impôt communal de CHF 150 directement au bureau communal, dès le 5 janvier et jusqu'au 31 mars de l'année en cours. Passé ce délai, un procès-verbal est établi et une amende pouvant aller jusqu'au triple du montant de l'impôt est notifiée. La taxe est due en plus de l'amende.",
+      "quellen": [
+        "vs_icogne_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "dans la localité, sous contrôle en dehors",
+      "text": "Votre chien doit être tenu en laisse à l'intérieur de la localité et sous contrôle en dehors de celle-ci, sous réserve d'une décision contraire de l'autorité. Règlement intercommunal de police des communes de Crans-Montana, homologué par le Conseil d'Etat le 20 février 2013.",
+      "quellen": [
+        "vs_icogne_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser sur les propriétés publiques et privées",
+      "text": "Vous devez ramasser les excréments de votre chien sur les propriétés publiques et privées et disposer du matériel nécessaire à cet effet. Règlement intercommunal de police des communes de Crans-Montana, homologué par le Conseil d'Etat le 20 février 2013.",
+      "quellen": [
+        "vs_icogne_police"
+      ]
+    }
+  ]
+}

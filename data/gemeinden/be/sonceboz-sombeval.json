@@ -1,0 +1,44 @@
+{
+  "id": "sonceboz-sombeval",
+  "kanton": "be",
+  "bfs": 444,
+  "uebersetzt_aus": "fr",
+  "original": "aa0ee9f31366",
+  "name": "Sonceboz-Sombeval (BE)",
+  "ort": "Sonceboz-Sombeval",
+  "in_ort": "in Sonceboz-Sombeval",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 pro Jahr und Hund",
+      "text": "Die Hundetaxe wird ab einem Alter von 6 Monaten erhoben. Sie beträgt CHF 50.00 pro Jahr und Hund. Die Rechnung wird jedes Jahr im Lauf des Monats August verschickt.",
+      "quellen": [
+        "be_sonceboz_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Hunde an der Leine führen",
+      "text": "Nach dem Polizeireglement (règlement de police locale de Sonceboz-Sombeval, seit 1. Juli 2007 in Kraft) musst du deine Hunde an der Leine führen. Der Gemeinderat kann durch Allgemeinverfügung die Orte, Plätze und Strassen bestimmen, an denen Hunde nicht an der Leine geführt werden müssen.",
+      "quellen": [
+        "be_sonceboz_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Räume nicht verschmutzen",
+      "text": "Der Kot deines Hundes darf die öffentlichen Räume nicht verschmutzen. Die Hundehaltenden treffen dafür die nötigen Massnahmen.",
+      "quellen": [
+        "be_sonceboz_police"
+      ]
+    },
+    {
+      "titel": "Bellende Hunde",
+      "wert": "keine Störung der öffentlichen Ruhe",
+      "text": "Dein Hund darf die öffentliche Ruhe nicht durch andauerndes Bellen stören.",
+      "quellen": [
+        "be_sonceboz_police"
+      ]
+    }
+  ]
+}

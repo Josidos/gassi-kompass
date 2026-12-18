@@ -1,0 +1,53 @@
+{
+  "id": "personico",
+  "kanton": "ti",
+  "bfs": 5076,
+  "uebersetzt_aus": "it",
+  "original": "b40419906ee1",
+  "name": "Personico",
+  "ort": "Personico",
+  "in_ort": "à Personico",
+  "einleitung": "À Personico, les règles locales sur les chiens figurent dans l'Ordinanza municipale concernente la custodia dei cani (ordonnance municipale sur la garde des chiens), en vigueur avec effet rétroactif depuis le 1er janvier 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 115 par chien et par an",
+      "text": "À Personico, la commune perçoit un impôt annuel de CHF 115 pour chaque chien enregistré dans le registre des chiens (base de données AMICUS). Le débiteur est le propriétaire du chien. L'impôt doit être payé dans les 30 jours suivant la notification. L'ordonnance s'applique avec effet rétroactif depuis le 1er janvier 2026.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "toujours, pour les chiens de toute race",
+      "text": "Il est absolument interdit de laisser vagabonder des chiens sans surveillance sur les voies publiques, sur les places, dans les zones scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs ou jardins publics. Les chiens de toute race et de tout caractère doivent être tenus constamment en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Font exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, de sauvetage, de la police, des gardes-frontière, de l'armée, les chiens pour personnes handicapées et les chiens de chasse.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "selon la signalisation",
+      "text": "La Municipalité peut interdire en tout temps l'accès aux chiens, même tenus en laisse, dans certaines zones, rues ou parcs publics, en posant une signalisation.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Espaces de liberté",
+      "wert": "surveillance constante",
+      "text": "Dans les zones périphériques ou en pleine campagne, vous devez exercer une surveillance constante sur votre chien. Là aussi, vous devez éviter qu'il puisse nuire à d'autres personnes ou animaux ou les importuner, en particulier en le surveillant, en le rappelant et, si nécessaire, en le mettant en laisse.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser tout de suite",
+      "text": "Ramassez tout de suite les crottes de votre chien sur le sol public ou ouvert au public et dans les prés ou pâturages agricoles. Ayez toujours avec vous le matériel nécessaire. Fermez les crottes dans un sac et déposez-les dans les récipients prévus ou, s'il n'y en a pas, dans les poubelles.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    }
+  ]
+}

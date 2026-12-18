@@ -1,0 +1,61 @@
+{
+  "id": "champoz",
+  "kanton": "be",
+  "bfs": 683,
+  "name": "Champoz",
+  "ort": "Champoz",
+  "in_ort": "à Champoz",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 40 par chien",
+      "text": "À Champoz, la taxe des chiens est de CHF 40 par chien. Tous les détenteurs de chiens domiciliés dans la commune au 1er juillet y sont soumis. Il n'y a pas de tarif différent pour les chiens de ferme ni pour les chiens au village. Version du tarif: adopté par l'Assemblée communale le 18 novembre 2019, en vigueur dès le 1er janvier 2020.",
+      "quellen": [
+        "be_champoz_emoluments",
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "formulaire en ligne «Chien (inscription et désinscription)»",
+      "text": "Vous devez annoncer votre chien à la commune. Le site de la commune propose le formulaire en ligne «Chien (inscription et désinscription)».",
+      "quellen": [
+        "be_champoz_reglement_police",
+        "be_champoz_chien_formulaire"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "au village et dans les restaurants",
+      "text": "Au village, votre chien doit être tenu en laisse. Dans les établissements de la restauration, il est tenu en laisse aussi, pour autant que le responsable de l'établissement tolère sa présence. Version du règlement: adopté par l'Assemblée communale le 18 novembre 2019, en vigueur dès le 1er janvier 2020.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ne pas souiller les espaces publics",
+      "text": "Au village, les déjections de votre chien ne doivent pas souiller les espaces publics. Vous prenez les mesures nécessaires pour l'éviter.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Hors de la localité",
+      "wert": "chien constamment à vue, rappel possible",
+      "text": "À l'extérieur de la localité, votre chien reste constamment à vue de la personne qui le garde. Vous devez pouvoir le rappeler et le tenir sous votre contrôle. Version du règlement: en vigueur dès le 1er janvier 2020.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "locaux de denrées alimentaires",
+      "text": "Il est interdit d'introduire des animaux, donc aussi votre chien, dans un local où des denrées alimentaires sont transformées, préparées, stockées ou vendues.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    }
+  ]
+}

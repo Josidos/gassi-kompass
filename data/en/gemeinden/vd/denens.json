@@ -1,0 +1,45 @@
+{
+  "id": "denens",
+  "kanton": "vd",
+  "bfs": 5631,
+  "uebersetzt_aus": "fr",
+  "original": "5ba64f03d615",
+  "name": "Denens",
+  "ort": "Denens",
+  "in_ort": "in Denens",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "public roads, places accessible to the public, gardens, parks, sports fields",
+      "text": "In Denens, on public roads or in any place accessible to the public, you must keep your dog on a leash (lead), unless it is trained well enough to behave in a way that does not bother others. In gardens, public parks and sports fields, dogs must be kept on a leash. The Municipalité (municipal council) designates other places where a leash is compulsory. Police regulations approved by the Conseil d'Etat (cantonal government) on 25 November 1998.",
+      "quellen": [
+        "vd_denens_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, food shops",
+      "text": "It is forbidden to take dogs into cemeteries and food shops. The Municipalité designates the other places and premises to which dogs are not admitted. Police regulations approved by the Conseil d'Etat on 25 November 1998.",
+      "quellen": [
+        "vd_denens_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "public roads, pavements, parks and promenades",
+      "text": "You must take all appropriate measures to prevent your animals from soiling the public road, in particular the pavements, public parks and promenades. This rule applies to all animal owners. Police regulations approved by the Conseil d'Etat on 25 November 1998.",
+      "quellen": [
+        "vd_denens_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the greffe municipal (municipal clerk's office), within fifteen days",
+      "text": "You must register your dog with the greffe municipal (municipal clerk's office) within fifteen days of acquiring it, or within ninety days of its birth. Every dog must wear a collar showing the owner's name and address. The contrôle des habitants (residents' registration office) keeps the dog register.",
+      "quellen": [
+        "vd_denens_police",
+        "vd_denens_controle"
+      ]
+    }
+  ]
+}

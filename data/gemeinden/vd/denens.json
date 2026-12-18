@@ -1,0 +1,45 @@
+{
+  "id": "denens",
+  "kanton": "vd",
+  "bfs": 5631,
+  "uebersetzt_aus": "fr",
+  "original": "5ba64f03d615",
+  "name": "Denens",
+  "ort": "Denens",
+  "in_ort": "in Denens",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen, öffentlich zugängliche Orte, Gärten, Parks, Sportplätze",
+      "text": "In Denens musst du deinen Hund auf öffentlichen Strassen oder an einem öffentlich zugänglichen Ort an der Leine führen, es sei denn, er ist ausreichend erzogen, sodass er andere nicht belästigt. In Gärten, öffentlichen Parks und auf Sportplätzen müssen Hunde an der Leine geführt werden. Der Gemeinderat (Municipalité) bestimmt weitere Orte, an denen Leinenpflicht gilt. Polizeireglement, vom Staatsrat (Conseil d'Etat) am 25. November 1998 genehmigt.",
+      "quellen": [
+        "vd_denens_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe, Lebensmittelgeschäfte",
+      "text": "Es ist verboten, Hunde auf Friedhöfe und in Lebensmittelgeschäfte mitzunehmen. Der Gemeinderat bestimmt die übrigen Orte und Räumlichkeiten, zu denen Hunde keinen Zutritt haben. Polizeireglement, vom Staatsrat am 25. November 1998 genehmigt.",
+      "quellen": [
+        "vd_denens_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Strassen, Trottoirs, Parks und Promenaden",
+      "text": "Du musst alle geeigneten Massnahmen treffen, damit deine Tiere die öffentliche Strasse nicht verschmutzen, insbesondere die Trottoirs, die öffentlichen Parks und die Promenaden. Diese Regel gilt für alle Tierhaltenden. Polizeireglement, vom Staatsrat am 25. November 1998 genehmigt.",
+      "quellen": [
+        "vd_denens_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim greffe municipal (Gemeindeschreiberei), innert fünfzehn Tagen",
+      "text": "Du musst deinen Hund innert fünfzehn Tagen nach der Anschaffung oder innert neunzig Tagen nach seiner Geburt beim greffe municipal (Gemeindeschreiberei) anmelden. Jeder Hund muss ein Halsband mit Name und Wohnort des Eigentümers tragen. Das contrôle des habitants (Einwohnerkontrolle) führt das Hunderegister.",
+      "quellen": [
+        "vd_denens_police",
+        "vd_denens_controle"
+      ]
+    }
+  ]
+}

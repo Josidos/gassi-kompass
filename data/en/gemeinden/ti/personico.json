@@ -1,0 +1,53 @@
+{
+  "id": "personico",
+  "kanton": "ti",
+  "bfs": 5076,
+  "uebersetzt_aus": "it",
+  "original": "b40419906ee1",
+  "name": "Personico",
+  "ort": "Personico",
+  "in_ort": "in Personico",
+  "einleitung": "In Personico, the local dog rules are set out in the Ordinanza municipale concernente la custodia dei cani (municipal ordinance on keeping dogs), in force with retroactive effect since 1 January 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 115 per dog per year",
+      "text": "In Personico, the municipality charges an annual tax of CHF 115 for each dog entered in the dog register (AMICUS database). The person liable is the dog's owner. The tax must be paid within 30 days of notification. The ordinance applies with retroactive effect from 1 January 2026.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "always, for dogs of every breed",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, in squares, school grounds, open or fenced sports fields and public parks or gardens. Dogs of every breed and temperament must be kept on a leash (lead) at all times, especially in places visited by the public or by other animals. Exceptions, while on duty, are livestock guardian and herding dogs, search and rescue dogs, police, border guard and army dogs, dogs for people with disabilities and hunting dogs.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "according to the signs",
+      "text": "The municipal council (Municipio) can ban dogs at any time, even on a leash, from certain zones, streets or public parks by putting up signs.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Off-leash exercise",
+      "wert": "constant supervision",
+      "text": "In outlying areas or in open country, you must supervise your dog constantly. There too, you must prevent it from harming or bothering other people or animals, in particular by supervising it, calling it back and, if necessary, putting it on a leash.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up straight away",
+      "text": "Pick up your dog's mess straight away on public ground or ground open to the public and in agricultural meadows or pastures. Always carry the necessary equipment. Seal the mess in a bag and put it in the bins provided or, if there are none, in the waste bins.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    }
+  ]
+}
