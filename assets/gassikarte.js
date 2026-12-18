@@ -55,6 +55,8 @@
   // Ortsverzeichnis: o = [Ortsname oder 0, PLZ, Gemeinde-Nr.], g = [Gemeindename, Kanton-Nr., {Sprache: Adresse} oder 0]
   function ortName(i) { var o = O.o[i]; return o[0] || O.g[o[2]][0]; }
   function kantonVon(i) { return O.k[O.g[O.o[i][2]][1]][0]; }
+  // Ortsname mit Kanton in Klammern, ausser der Name endet schon auf das Kürzel («Bürglen OW», nicht «Bürglen OW (OW)»)
+  function mitKanton(name, kt) { var K = kt.toUpperCase(); return / [A-Z]{2}$/.test(name) && name.slice(-2) === K ? name : name + ' (' + K + ')'; }
 
   function naechster(lat, lon) {
     var best = -1, bd = Infinity, kos = Math.cos(lat * Math.PI / 180);
@@ -141,9 +143,9 @@
     panel.appendChild(kopf);
     if (aussen) { kopf.appendChild(el('p', null, T.ausland)); ansage.textContent = T.ausland; return; }
     var kt = kantonVon(n.i), k = D.k[kt], gem = O.g[O.o[n.i][2]];
-    kopf.appendChild(el('h3', null, ortName(n.i) + ' (' + kt.toUpperCase() + ')'));
+    kopf.appendChild(el('h3', null, mitKanton(ortName(n.i), kt)));
     kopf.appendChild(el('p', 'gk-naechster', T.naechster.replace('{ort}', ortName(n.i)).replace('{km}', km(n.km))));
-    ansage.textContent = ortName(n.i) + ' (' + kt.toUpperCase() + ')';  // nur der Ort wird angesagt, nicht das ganze Panel
+    ansage.textContent = mitKanton(ortName(n.i), kt);  // nur der Ort wird angesagt, nicht das ganze Panel
     var seiten = gem[2] || {}, gpfad = seiten[LANG], g = gpfad && D.g[gpfad];
     // Gemeinde zuerst: Ihre Regeln gehen weiter als die des Kantons
     var bg = block(g ? g.h : gem[0]);
