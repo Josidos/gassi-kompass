@@ -1,0 +1,53 @@
+{
+  "id": "aarberg",
+  "kanton": "be",
+  "bfs": 301,
+  "uebersetzt_aus": "de",
+  "original": "b3efa5fa113d",
+  "name": "Aarberg",
+  "ort": "Aarberg",
+  "in_ort": "in Aarberg",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog",
+      "text": "The dog tax is CHF 100 per dog. All dogs that are older than 6 months on the reference date of 1 August of the year concerned are liable to pay. You pay the tax in August for the current year. It cannot be split into instalments. The invoice is sent in August to registered dog owners.",
+      "quellen": [
+        "be_aarberg_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "register immediately, online form",
+      "text": "Register your new dog immediately. You also report it to the municipality if your dog has died or is no longer in your possession. The website of the town of Aarberg has the form «An- und Abmeldung Hund» (dog registration and deregistration) for this.",
+      "quellen": [
+        "be_aarberg_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "under control at all times, leash requirement by general order",
+      "text": "According to the Polizeireglement (police regulations, of 1 July 2015), you do not let your dog run free unsupervised on public land and you keep it under effective control at all times. The cantonal dog act designates places and squares where a leash (lead) is compulsory. In addition, the municipal police authority can, by a general order, designate places, squares and streets where dogs must be kept on a leash.",
+      "quellen": [
+        "be_aarberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up in every case",
+      "text": "According to the Polizeireglement (of 1 July 2015), you pick up your dog's mess in every case, whether in dog toilets or from public or private land. You also make sure your dog does not soil or damage parts of buildings, pavements, parks and sports grounds, playgrounds, other people's gardens, agricultural crops and forests.",
+      "quellen": [
+        "be_aarberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5'000",
+      "text": "According to the Polizeireglement (of 1 July 2015), anyone who breaks the regulations or orders issued under them is punished with a fine of up to CHF 5'000, unless federal or cantonal penal provisions apply. In minor cases, a fine can be waived. According to the municipality, a person liable to pay the dog tax who evades it is also punished with a fine of up to CHF 5'000.",
+      "quellen": [
+        "be_aarberg_polizeireglement",
+        "be_aarberg_hundetaxe"
+      ]
+    }
+  ]
+}

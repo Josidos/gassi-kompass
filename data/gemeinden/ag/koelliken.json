@@ -1,0 +1,51 @@
+{
+  "id": "koelliken",
+  "kanton": "ag",
+  "bfs": 4276,
+  "name": "Kölliken",
+  "ort": "Kölliken",
+  "in_ort": "in Kölliken",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund, fällig im Mai",
+      "text": "Die Gemeinde erhebt die Hundetaxe von CHF 120 über eine Rechnung. Für alle Hunde, die am Stichtag 30. April in Kölliken gemeldet sind, wird die Taxe im Mai fällig. Ziehst du nach dem Stichtag zu oder schaffst du dir danach einen Hund an, zahlst du die Taxe erst im darauffolgenden Jahr.",
+      "quellen": [
+        "ag_koelliken_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei den Einwohnerdiensten, Änderungen innert 10 Tagen",
+      "text": "Hast du einen Hund, der über drei Monate alt ist, registrierst du ihn bei den Einwohnerdiensten mit dem Heimtierausweis. Alle Änderungen (Namens-, Halter-, Wohnortswechsel, Adressänderung, Tod des Hundes) meldest du innert 10 Tagen der Einwohnerkontrolle und der AMICUS.",
+      "quellen": [
+        "ag_koelliken_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Rad- und Gehwege, Plätze, Friedhof, Spiel-, Sport-, Schul- und Parkanlagen",
+      "text": "Laut Polizeireglement der Vertragsgemeinden der Regionalpolizei Zofingen (vom 1. Juli 2014) ist es verboten, Hunde unbeaufsichtigt laufen zu lassen. Auf verkehrsreichen Strassen, auf Rad- und Gehwegen sowie Plätzen, auf dem Friedhof und auf öffentlichen Spiel-, Sport-, Schul- und Parkanlagen führst du deinen Hund an der Leine. Im Wald gilt das Jagdrecht.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und zweckmässig beseitigen",
+      "text": "Laut Polizeireglement (vom 1. Juli 2014) sorgst du dafür, dass der öffentliche und fremde private Grund nicht durch deinen Hund verunreinigt wird, ausser auf besonders eingerichteten Plätzen. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu beseitigen.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 für einen Hund ohne Leine",
+      "text": "Laut Ordnungsbussenliste zum Polizeireglement (in Kraft seit 1. Juli 2014) kostet das Mitführen eines nicht an der Leine geführten Hundes auf verkehrsreichen Strassen, im Friedhof sowie auf Spiel-, Sport- und Schulanlagen CHF 100. Ebenfalls CHF 100 kostet eine Widerhandlung gegen die Vorschriften zur Tierhaltung (§ 18 Abs. 1 und 2). Die Beträge gelten bei erstmaliger Gesetzesübertretung.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sales",
+  "kanton": "fr",
+  "bfs": 2152,
+  "name": "Sâles",
+  "ort": "Sâles",
+  "in_ort": "à Sâles",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 30 par chien et par année",
+      "text": "La taxe communale annuelle pour la détention de chiens est de CHF 30 par chien. L'impôt est facturé dans le délai de trois mois à dater de la naissance ou de l'acquisition du chien. Les chiens d'aide, de l'armée, de la police, des gardes-faune, d'avalanches et de recherches d'animaux blessés ou morts sont exonérés.",
+      "quellen": [
+        "fr_sales_taxes",
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration communale",
+      "text": "Les nouveaux compagnons ou leur décès sont à annoncer rapidement à l'administration communale. Toute modification de l'inscription de votre chien dans la banque de données AMICUS est à annoncer au contrôle des habitants de la commune.",
+      "quellen": [
+        "fr_sales_taxes",
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "abords des écoles, places de jeux et de sport, quartiers d'habitation",
+      "text": "Les chiens doivent obligatoirement être tenus en laisse aux abords des cours d'écoles, aux abords et sur les places de jeux, aux abords et sur les places de sport et dans les quartiers d'habitations. Du 1er avril au 15 juillet, ils doivent aussi être tenus en laisse en forêt. Les prescriptions relatives aux réserves naturelles sont réservées (règlement communal, art. 7 et 8). Règlement adopté le 10 mai 2011.",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cours d'écoles, écoles, administration, cimetière",
+      "text": "Les chiens sont interdits dans les cours d'écoles, les bâtiments scolaires, l'administration communale et le cimetière (règlement communal, art. 7).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser et évacuer",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public et privé d'autrui. Vous devez ramasser ses déjections et les évacuer dans les installations communales prévues à cet effet (règlement communal, art. 9).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "de CHF 20 à CHF 1'000",
+      "text": "Une contravention à l'interdiction de laisser son chien errer (art. 4 al. 2), aux règles sur les espaces interdits et la laisse (art. 7) ou sur les souillures (art. 9) est passible, selon la gravité du cas, d'une amende de CHF 20 à CHF 1'000, prononcée par le conseil communal (règlement communal, art. 16).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    }
+  ]
+}

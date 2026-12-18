@@ -1,0 +1,36 @@
+{
+  "id": "bovernier",
+  "kanton": "vs",
+  "bfs": 6131,
+  "name": "Bovernier",
+  "ort": "Bovernier",
+  "in_ort": "à Bovernier",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 130 par an, avant le 31 mars",
+      "text": "Selon la commune, vous payez pour un chien de plus de 6 mois un impôt annuel de CHF 130, avant le 31 mars de chaque année. Si vous acquérez le chien en cours d'année, vous avez 15 jours pour payer ce montant au guichet communal.",
+      "quellen": [
+        "vs_bovernier_guichet",
+        "vs_bovernier_impots"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "localités, abords des écoles, aires de jeux et de sport, lieux publics fréquentés",
+      "text": "Selon le règlement de police (juillet 2017), vous tenez votre chien en laisse dans les localités, aux abords des écoles, sur les aires publiques de jeux et de sport, dans les transports publics, les gares et aux arrêts, sur les lieux publics fréquentés, aux abords immédiats des routes à fort trafic ou dépourvues de visibilité, à proximité des animaux de rente et sur les autres lieux signalés. Cette règle s'applique sauf bases légales et décision contraire de l'Autorité. Partout ailleurs, votre chien reste sous contrôle. Il est interdit de laisser errer des chiens sans surveillance dans les espaces publics et sur les parcelles agricoles exploitées.",
+      "quellen": [
+        "vs_bovernier_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser sur la voie publique et les surfaces agricoles",
+      "text": "Selon le règlement de police (juillet 2017), vous ramassez les excréments de votre chien sur la voie publique et sur toutes les surfaces agricoles. Vous avez le matériel nécessaire avec vous. Sinon, le Tribunal de Police prononce une amende.",
+      "quellen": [
+        "vs_bovernier_police"
+      ]
+    }
+  ]
+}

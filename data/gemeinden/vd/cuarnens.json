@@ -1,0 +1,53 @@
+{
+  "id": "cuarnens",
+  "kanton": "vd",
+  "bfs": 5479,
+  "uebersetzt_aus": "fr",
+  "original": "8ced21c6c8ba",
+  "name": "Cuarnens",
+  "ort": "Cuarnens",
+  "in_ort": "in Cuarnens",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 80 pro Hund",
+      "text": "Laut Gemeinde beträgt die Gemeindesteuer auf Hunde CHF 80 pro Hund.",
+      "quellen": [
+        "vd_cuarnens_services"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 2 Wochen, bei der Einwohnerkontrolle",
+      "text": "Laut Gemeinde meldest du deinen Hund innert 2 Wochen ab dem Erwerb bei der Einwohnerkontrolle an. Du legst den Impfausweis oder den Heimtierausweis des Hundes vor. Du meldest auch die Schenkung oder den Tod des Hundes. Das allgemeine Polizeireglement (2021) verlangt, innerhalb von zwei Wochen die Geburt, den Erwerb, die Abgabe oder den Tod des Tieres sowie jede Adressänderung zu melden.",
+      "quellen": [
+        "vd_cuarnens_police",
+        "vd_cuarnens_services"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Pausenplätze und Schulgelände, Lebensmittelgeschäfte, Märkte",
+      "text": "Nach dem allgemeinen Polizeireglement (2021) triffst du alle nötigen Massnahmen, damit dein Hund nicht auf Pausenplätze und Schulgelände, in Lebensmittelgeschäfte und auf Märkte gelangt. Auf Friedhöfen sind nur Hunde an der Leine zugelassen.",
+      "quellen": [
+        "vd_cuarnens_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Strassen nicht verschmutzen",
+      "text": "Nach dem allgemeinen Polizeireglement (2021) triffst du alle nötigen Massnahmen, damit dein Hund die öffentlichen Strassen, die Trottoirs, die Parks und die Promenaden nicht verschmutzt. Wer die Verschmutzungen sofort aufnimmt, ist nicht strafbar.",
+      "quellen": [
+        "vd_cuarnens_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 150 für Kot, CHF 70 auf dem Friedhof",
+      "text": "Nach dem allgemeinen Polizeireglement (2021) erhält eine Ordnungsbusse von CHF 150, wer auf öffentlichem Grund oder in seiner Umgebung Kot von Menschen oder Tieren unmittelbar oder mittelbar ablegt, verstreut oder ausleert. Wer in einen Friedhof oder ein Kolumbarium ein Haustier mitbringt, das nicht an der Leine geführt wird, zahlt CHF 70.",
+      "quellen": [
+        "vd_cuarnens_police"
+      ]
+    }
+  ]
+}

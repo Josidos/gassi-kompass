@@ -1,0 +1,52 @@
+{
+  "id": "buchs-sg",
+  "kanton": "sg",
+  "bfs": 3271,
+  "uebersetzt_aus": "de",
+  "original": "522d7d383be8",
+  "name": "Buchs (SG)",
+  "ort": "Buchs",
+  "in_ort": "in Buchs",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog per year",
+      "text": "In Buchs the annual dog tax is CHF 120 per dog. The invoice is issued every year in the first quarter. The owner must pay it where the dog is at the start of the calendar year. No tax is charged for guide dogs for the blind and dogs for people with disabilities, for dogs for which a dog tax has already been paid in another political municipality or another canton in the same year, and for dogs acquired in the current year to replace dogs that have died.",
+      "quellen": [
+        "sg_buchs_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the finance department",
+      "text": "Anyone who keeps a dog must register it with their municipality of residence. In the city of Buchs the Finanzverwaltung (finance department) is responsible. It registers your dog in the municipality's own database and invoices you for the dog tax. The municipality does not issue dog tags.",
+      "quellen": [
+        "sg_buchs_anmelden"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "school playgrounds, playgrounds, cemetery, local bus",
+      "text": "On the school playgrounds of the public schools, on children's playgrounds, in the cemetery and on the local bus you keep your dog on a leash (lead) (Polizeireglement (police regulations), art. 18).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "public baths",
+      "text": "Dogs are banned in the public baths. Exempt are dogs led by a person with a visual or motor disability (Polizeireglement, art. 18).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fine or written warning",
+      "text": "Anyone who intentionally or negligently breaks the provisions of the Polizeireglement or ignores orders based on it is punished with a fine. In minor cases a written warning can replace the fine (art. 36). The regulations date from 2009 (ballot-box vote of 17 May 2009).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    }
+  ]
+}

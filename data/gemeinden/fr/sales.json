@@ -1,0 +1,62 @@
+{
+  "id": "sales",
+  "kanton": "fr",
+  "bfs": 2152,
+  "uebersetzt_aus": "fr",
+  "original": "4c7179a669fc",
+  "name": "Sâles",
+  "ort": "Sâles",
+  "in_ort": "in Sâles",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 30 pro Hund und Jahr",
+      "text": "Die jährliche Gemeindetaxe für das Halten von Hunden beträgt CHF 30 pro Hund. Die Steuer wird innert drei Monaten ab der Geburt oder dem Erwerb des Hundes in Rechnung gestellt. Befreit sind Hilfshunde, Armeehunde, Polizeihunde, Hunde der Wildhut, Lawinenhunde und Hunde zur Suche nach verletzten oder toten Tieren.",
+      "quellen": [
+        "fr_sales_taxes",
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeverwaltung",
+      "text": "Neue Hunde und deren Tod sind der Gemeindeverwaltung rasch zu melden. Jede Änderung des Eintrags deines Hundes in der Datenbank AMICUS ist der Einwohnerkontrolle der Gemeinde zu melden.",
+      "quellen": [
+        "fr_sales_taxes",
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Schulumgebung, Spiel- und Sportplätze, Wohnquartiere",
+      "text": "Hunde müssen in der Umgebung der Schulhöfe, in der Umgebung von und auf den Spielplätzen, in der Umgebung von und auf den Sportplätzen und in den Wohnquartieren zwingend an der Leine geführt werden. Vom 1. April bis 15. Juli müssen sie auch im Wald an der Leine geführt werden. Die Vorschriften zu den Naturschutzgebieten bleiben vorbehalten (Gemeindereglement, Art. 7 und 8). Reglement angenommen am 10. Mai 2011.",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Schulhöfe, Schulen, Verwaltung, Friedhof",
+      "text": "Hunde sind auf den Schulhöfen, in den Schulgebäuden, in der Gemeindeverwaltung und auf dem Friedhof verboten (Gemeindereglement, Art. 7).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "aufnehmen und entsorgen",
+      "text": "Du sorgst dafür, dass dein Hund den öffentlichen und fremden privaten Grund nicht verschmutzt. Du musst den Kot deines Hundes aufnehmen und in den dafür vorgesehenen Anlagen der Gemeinde entsorgen (Gemeindereglement, Art. 9).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "von CHF 20 bis CHF 1'000",
+      "text": "Wer dem Verbot, den Hund streunen zu lassen (Art. 4 Abs. 2), den Regeln zu den verbotenen Räumen und zur Leine (Art. 7) oder der Regel zur Verschmutzung (Art. 9) zuwiderhandelt, wird je nach Schwere des Falls mit einer Busse von CHF 20 bis CHF 1'000 bestraft, die der Gemeinderat ausspricht (Gemeindereglement, Art. 16).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    }
+  ]
+}

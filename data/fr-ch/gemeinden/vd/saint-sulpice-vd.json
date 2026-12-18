@@ -1,0 +1,44 @@
+{
+  "id": "saint-sulpice-vd",
+  "kanton": "vd",
+  "bfs": 5648,
+  "name": "Saint-Sulpice (VD)",
+  "ort": "Saint-Sulpice",
+  "in_ort": "à Saint-Sulpice",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 100 par année",
+      "text": "Selon la commune, la part communale de l'impôt sur les chiens est de CHF 100 par année. S'y ajoute l'impôt cantonal de CHF 100, soit CHF 200 au total.",
+      "quellen": [
+        "vd_saintsulpice_population",
+        "vd_saintsulpice_recensement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "guichet de l'Office de la population ou par courriel",
+      "text": "Selon la commune, vous annoncez votre chien directement au guichet de l'Office de la population et réception ou par courriel, avec le formulaire d'annonce. Le passeport du chien ou son carnet de vaccination accompagne le formulaire. Les nouveaux propriétaires obtiennent leur numéro d'identification AMICUS auprès de l'Office de la population et réception.",
+      "quellen": [
+        "vd_saintsulpice_recensement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voies publiques, rues et places piétonnières",
+      "text": "Selon le règlement de police de l'Association de communes «Sécurité dans l'Ouest lausannois» (approuvé le 23 mars 2011), vous tenez votre chien en laisse dans les rues et les places piétonnières. Sur les voies publiques ou dans un lieu accessible au public, il doit aussi être en laisse, à moins qu'il soit suffisamment éduqué pour ne pas importuner autrui, pour rester à proximité de vous et pour répondre à votre rappel. Il est interdit de laisser votre chien errer. La municipalité détermine les lieux et locaux dont l'accès est interdit aux chiens et ceux où ils doivent être tenus en laisse. La police intercommunale peut interdire l'accès des chiens aux lieux de manifestations publiques si leur présence peut porter atteinte à l'ordre de la manifestation.",
+      "quellen": [
+        "vd_saintsulpice_polouest"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "empêcher de souiller; ramasser tout de suite",
+      "text": "Selon le règlement de police intercommunal (approuvé le 23 mars 2011), vous prenez toutes mesures utiles pour empêcher votre chien de souiller les surfaces réservées à l'usage des piétons, les seuils et façades des bâtiments, les espaces verts et décorations florales en bordure d'une place ou d'une voie publique, ainsi que les cultures et plantations. Si vous ramassez immédiatement les souillures déposées sur la voie publique ou dans des surfaces herbeuses, vous n'êtes pas punissable.",
+      "quellen": [
+        "vd_saintsulpice_polouest"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "hermenches",
+  "kanton": "vd",
+  "bfs": 5673,
+  "uebersetzt_aus": "fr",
+  "original": "8746d4e46882",
+  "name": "Hermenches",
+  "ort": "Hermenches",
+  "in_ort": "in Hermenches",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 50 per dog, CHF 100 for 2026",
+      "text": "According to the municipality's «Impôts et taxes» (taxes and duties) page, the dog tax is CHF 50 per dog (CHF 100 for 2026). The page adds the note «Avec les impôts cantonaux» (with the cantonal taxes).",
+      "quellen": [
+        "vd_hermenches_impots"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal clerk's office, within 15 days",
+      "text": "Dog owners must register their dogs with the municipal clerk's office (greffe municipal) within 15 days of acquiring them or within 90 days of their birth (police regulations, art. 68). The Contrôle des habitants (residents' registration office) keeps the dog register. The municipality's virtual counter mentions «inscriptions des chiens» (dog registrations).",
+      "quellen": [
+        "vd_hermenches_reglement",
+        "vd_hermenches_controle",
+        "vd_hermenches_guichet"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public land, public places, gardens, parks",
+      "text": "On public land or in a place open to the public, anyone accompanied by a dog must keep it on a leash (lead), unless it is sufficiently trained to behave without bothering others. In gardens, public parks and sports grounds, dogs must be kept on a leash. The municipal council (Municipalité) determines the other places where they must be kept on a leash (police regulations, art. 68).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries and food shops",
+      "text": "It is prohibited to bring dogs into cemeteries and food shops. The municipal council (Municipalité) determines other places and premises to which dogs are denied access (police regulations, art. 68).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up in gardens, parks, sports grounds",
+      "text": "In gardens, public parks and sports grounds, dog mess must be picked up (police regulations, art. 68). Animal owners must also take all necessary measures to stop their animals soiling public roads, in particular pavements and public parks and promenades (art. 67).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    }
+  ]
+}

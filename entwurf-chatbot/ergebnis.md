@@ -1,6 +1,6 @@
 # Beispielfragen an «Frage stellen» (Stufe 1)
 
-Stand: 2026-12-17, Telefonbreite 390 px, Chromium. 50 von 50 Antworten wie erwartet. Mikrofon-Knopf sichtbar: ja. Fremde Abrufe: 0. Skriptfehler: 0.
+Stand: 2026-12-18, Telefonbreite 390 px, Chromium. 50 von 50 Antworten wie erwartet. Mikrofon-Knopf sichtbar: ja. Fremde Abrufe: 0. Skriptfehler: 0.
 
 Spalten: Nr., Sprache, Frage, Kopf der Antwort, gezeigte Karten, erster Link, Zahl der Quellenlinks, Ergebnis.
 

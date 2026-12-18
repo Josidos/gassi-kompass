@@ -1,0 +1,54 @@
+{
+  "id": "hermenches",
+  "kanton": "vd",
+  "bfs": 5673,
+  "uebersetzt_aus": "fr",
+  "original": "8746d4e46882",
+  "name": "Hermenches",
+  "ort": "Hermenches",
+  "in_ort": "a Hermenches",
+  "karten": [
+    {
+      "titel": "Imposta comunale",
+      "wert": "CHF 50 per cane, CHF 100 per il 2026",
+      "text": "Secondo la pagina «Impôts et taxes» (imposte e tasse) del comune, l'imposta sui cani è di CHF 50 per cane (CHF 100 per il 2026). La pagina aggiunge la menzione «Avec les impôts cantonaux» (con le imposte cantonali).",
+      "quellen": [
+        "vd_hermenches_impots"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "alla cancelleria comunale, entro 15 giorni",
+      "text": "I proprietari di cani devono notificarli alla cancelleria comunale entro 15 giorni dall'acquisto o entro 90 giorni dalla nascita (regolamento di polizia, art. 68). Il controllo abitanti tiene il registro dei cani. Lo sportello virtuale del comune menziona le «inscriptions des chiens» (iscrizioni dei cani).",
+      "quellen": [
+        "vd_hermenches_reglement",
+        "vd_hermenches_controle",
+        "vd_hermenches_guichet"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "suolo pubblico, luoghi pubblici, giardini, parchi",
+      "text": "Sul suolo pubblico o in un luogo accessibile al pubblico, chiunque sia accompagnato da un cane deve tenerlo al guinzaglio, a meno che non sia sufficientemente addestrato da comportarsi senza importunare gli altri. Nei giardini, nei parchi pubblici e nei campi sportivi i cani devono essere tenuti al guinzaglio. Il Municipio determina gli altri luoghi in cui devono essere tenuti al guinzaglio (regolamento di polizia, art. 68).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimiteri e negozi di alimentari",
+      "text": "È vietato introdurre cani nei cimiteri e nei negozi di alimentari. Il Municipio determina altri luoghi e locali il cui accesso è vietato ai cani (regolamento di polizia, art. 68).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere nei giardini, nei parchi, nei campi sportivi",
+      "text": "Nei giardini, nei parchi pubblici e nei campi sportivi gli escrementi dei cani devono essere raccolti (regolamento di polizia, art. 68). I detentori di animali devono inoltre prendere tutte le misure utili per impedire che sporchino la via pubblica, in particolare i marciapiedi, i parchi e le passeggiate pubblici (art. 67).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    }
+  ]
+}

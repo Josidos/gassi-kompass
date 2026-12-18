@@ -1,0 +1,53 @@
+{
+  "id": "saint-aubin-fr",
+  "kanton": "fr",
+  "bfs": 2041,
+  "uebersetzt_aus": "fr",
+  "original": "7db783afd6e2",
+  "name": "Saint-Aubin (FR)",
+  "ort": "Saint-Aubin",
+  "in_ort": "in Saint-Aubin",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 pro Hund und Jahr",
+      "text": "Laut Gemeinde beträgt die Steuer CHF 50 pro Hund und Jahr. Die Hunde sind in der Datenbank AMICUS registriert, die als Steuerregister für die Erhebung der kantonalen und kommunalen Steuer dient.",
+      "quellen": [
+        "fr_saintaubin_chien",
+        "fr_saintaubin_taxes"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerkontrolle, dann Tierarzt",
+      "text": "Laut Gemeinde meldest du dich mit dem Online-Formular an. Die Einwohnerkontrolle von St-Aubin schickt dir danach per E-Mail die ID-Nummer des Halters. Mit dieser Nummer gehst du zu deiner Tierärztin oder deinem Tierarzt, die oder der den Hund registriert.",
+      "quellen": [
+        "fr_saintaubin_chien"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Ortschaft, Spiel- und Sportplätze, Veranstaltungen",
+      "text": "Nach dem Polizeireglement (angenommen am 15. Dezember 2008) müssen Hunde an öffentlichen Orten innerhalb der Ortschaft, auf Spiel- und Sportplätzen und bei Veranstaltungen an der Leine geführt werden. Ausserhalb der Wohnzonen führst du sie bei der Annäherung von Passanten an der Leine. Streunende Hunde können auf Kosten des Halters ins Tierheim gebracht werden.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "keine Notdurft auf privatem Grund",
+      "text": "Nach dem Polizeireglement (angenommen am 15. Dezember 2008) ist es verboten, deinen Hund seine Notdurft auf privatem Grund verrichten zu lassen, ausser die Eigentümerin oder der Eigentümer des privaten Grundstücks erlaubt es.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 20 bis 1'000",
+      "text": "Nach dem Polizeireglement (angenommen am 15. Dezember 2008) werden Verstösse gegen das Reglement mit einer Busse von CHF 20 bis 1'000 geahndet.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    }
+  ]
+}

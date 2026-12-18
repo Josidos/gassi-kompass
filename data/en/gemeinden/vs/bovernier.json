@@ -1,0 +1,37 @@
+{
+  "id": "bovernier",
+  "kanton": "vs",
+  "bfs": 6131,
+  "uebersetzt_aus": "fr",
+  "original": "f8ff84eec126",
+  "name": "Bovernier",
+  "ort": "Bovernier",
+  "in_ort": "in Bovernier",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 130 per year, before 31 March",
+      "text": "According to the municipality, for a dog older than 6 months you pay an annual tax of CHF 130, before 31 March each year. If you acquire the dog during the year, you have 15 days to pay this amount at the municipal counter.",
+      "quellen": [
+        "vs_bovernier_guichet",
+        "vs_bovernier_impots"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "built-up areas, near schools, playgrounds and sports grounds, busy public places",
+      "text": "According to the police regulations (July 2017), you keep your dog on a leash (lead) in built-up areas, near schools, on public playgrounds and sports grounds, on public transport, at stations and stops, in busy public places, in the immediate vicinity of roads with heavy traffic or poor visibility, near farm animals and in other signposted places. This rule applies unless legal provisions or a contrary decision of the authority say otherwise. Everywhere else, your dog stays under control. It is prohibited to let dogs roam unsupervised in public spaces and on farmed agricultural plots.",
+      "quellen": [
+        "vs_bovernier_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up on public roads and farmland",
+      "text": "According to the police regulations (July 2017), you pick up your dog's mess on the public road and on all agricultural land. You have the necessary equipment with you. Otherwise the police court imposes a fine.",
+      "quellen": [
+        "vs_bovernier_police"
+      ]
+    }
+  ]
+}

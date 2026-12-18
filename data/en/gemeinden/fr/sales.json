@@ -1,0 +1,62 @@
+{
+  "id": "sales",
+  "kanton": "fr",
+  "bfs": 2152,
+  "uebersetzt_aus": "fr",
+  "original": "4c7179a669fc",
+  "name": "Sâles",
+  "ort": "Sâles",
+  "in_ort": "in Sâles",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 30 per dog per year",
+      "text": "The annual municipal dog tax for keeping dogs is CHF 30 per dog. The tax is invoiced within three months of the dog's birth or acquisition. Exempt are assistance dogs, army dogs, police dogs, game wardens' dogs, avalanche dogs and dogs used to search for injured or dead animals.",
+      "quellen": [
+        "fr_sales_taxes",
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipal administration",
+      "text": "New dogs and their deaths must be reported promptly to the municipal administration. Any change to the entry for your dog in the AMICUS database must be reported to the municipality's Contrôle des habitants (residents' registration office).",
+      "quellen": [
+        "fr_sales_taxes",
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "near schools, playgrounds and sports grounds, residential areas",
+      "text": "Dogs must be kept on a leash (lead) near school yards, near and on playgrounds, near and on sports grounds and in residential areas. From 1 April to 15 July they must also be kept on a leash in the forest. The rules on nature reserves still apply (municipal regulations, art. 7 and 8). Regulations adopted on 10 May 2011.",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "school yards, schools, administration, cemetery",
+      "text": "Dogs are banned in school yards, in school buildings, in the municipal administration and in the cemetery (municipal regulations, art. 7).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it",
+      "text": "You make sure your dog does not soil public land or other people's private land. It is your duty to pick up your dog's mess and dispose of it in the municipal facilities provided for this (municipal regulations, art. 9).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "from CHF 20 to CHF 1'000",
+      "text": "Breaking the ban on letting your dog roam (art. 4 para. 2), the rules on prohibited areas and the leash (art. 7) or the rule on soiling (art. 9) can be punished, depending on the seriousness of the case, with a fine of CHF 20 to CHF 1'000, imposed by the municipal council (municipal regulations, art. 16).",
+      "quellen": [
+        "fr_sales_reglement"
+      ]
+    }
+  ]
+}

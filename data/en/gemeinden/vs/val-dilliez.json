@@ -1,0 +1,62 @@
+{
+  "id": "val-dilliez",
+  "kanton": "vs",
+  "bfs": 6157,
+  "uebersetzt_aus": "fr",
+  "original": "fc6352869366",
+  "name": "Val-d'Illiez",
+  "ort": "Val-d'Illiez",
+  "in_ort": "in Val-d'Illiez",
+  "einleitung": "Val-d'Illiez regulates dog policing in its police regulations (2021 version). Among other things, the regulations require dogs to be kept on a leash in localities and dog mess to be picked up on public roads.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "on a leash in localities",
+      "text": "Unless the municipal authority decides otherwise, dogs must be kept on a leash (lead) inside localities and be under control outside them (police regulations, art. 26). Dangerous or potentially dangerous dogs according to the Council of State's list must be kept on a leash and muzzled outside the private sphere. Version of the regulations: 2021.",
+      "quellen": [
+        "vs_valdilliez_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up on public roads",
+      "text": "Dog owners are required to pick up their animal's mess on public roads. They must have the necessary equipment for this (police regulations, art. 26).",
+      "quellen": [
+        "vs_valdilliez_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "possible in certain public places",
+      "text": "The municipal authority can ban dogs from certain public places when their presence is liable to harm order, safety, hygiene or health (police regulations, art. 26). The text of the regulations does not name any specific places.",
+      "quellen": [
+        "vs_valdilliez_police"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 145, by invoice",
+      "text": "According to the municipality's registration form, the dog tax is CHF 145, by invoice. If you arrive during the year, bring proof of payment in your previous municipality of residence.",
+      "quellen": [
+        "vs_valdilliez_formulaire"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "municipal form",
+      "text": "The municipality includes with the information for new residents a form «registration of a dog». On it you give the details of the owner and the dog, including the microchip number.",
+      "quellen": [
+        "vs_valdilliez_nouveaux",
+        "vs_valdilliez_formulaire"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5'000",
+      "text": "Any breach of the police regulations that does not fall under federal or cantonal criminal law is punished with a fine of at most CHF 5'000 (art. 59). An animal can be taken to the pound if the regulations are not complied with, without prejudice to the fine and the costs (art. 27).",
+      "quellen": [
+        "vs_valdilliez_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "bubendorf",
+  "kanton": "bl",
+  "bfs": 2823,
+  "uebersetzt_aus": "de",
+  "original": "49cc3b80120c",
+  "name": "Bubendorf",
+  "ort": "Bubendorf",
+  "in_ort": "in Bubendorf",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 for the first dog",
+      "text": "According to the municipality's Merkblatt (information sheet, version of January 2025), the fee is CHF 80 per year for the first dog and CHF 160 for each additional dog. The Hundereglement (Dog Regulations, in force since 1 January 2025) provides for CHF 80 to 120 for the first dog and CHF 80 to 240 for each additional dog in the same household. The municipality sets the amount in a fee schedule. The municipal accounts office issues the fee every year with an invoice. If you complete a basic training course with a cynological society (dog-training club), the fee is waived in the year of the course. You submit the proof to the municipal administration in good time.",
+      "quellen": [
+        "bl_bubendorf_merkblatt",
+        "bl_bubendorf_hundereglement",
+        "bl_bubendorf_gebuehren"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 14 days, at the municipal counter",
+      "text": "If you have a new dog, you register it at the counter of the Einwohnergemeinde (municipality) of Bubendorf. The municipality gives a reporting period of 14 days for this. You register in person. You must bring the vaccination certificate with the number of the implanted microchip and proof of liability insurance. You report changes concerning your dog's registration in the AMICUS database to the municipality within 14 days. You report dogs that have run away to the municipality within 2 days.",
+      "quellen": [
+        "bl_bubendorf_anmeldung",
+        "bl_bubendorf_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "pavements, squares, playgrounds, school grounds, cemetery, forest in summer",
+      "text": "According to the Hundereglement (in force since 1 January 2025), you keep your dog on a leash (lead) on busy pavements and squares, in crowds, at festive events and at markets, on children's playgrounds and on kindergarten and school grounds, in nature reserves and in the cemetery. The municipal council can provide for exceptions. During the main breeding season and the season when wild animals give birth (Setzzeit), from 1 April to 31 July, you keep your dog on a leash in the forest and near the forest. The Merkblatt (version of January 2025) gives a general leash requirement for the forest from April to June. Dogs must not be allowed to run free unsupervised. If you cannot keep your dog under control, you keep it on a leash.",
+      "quellen": [
+        "bl_bubendorf_hundereglement",
+        "bl_bubendorf_merkblatt"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "sports facilities",
+      "text": "According to the Hundereglement (in force since 1 January 2025), dogs are prohibited at sports facilities.",
+      "quellen": [
+        "bl_bubendorf_hundereglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up and dispose of properly",
+      "text": "According to the Hundereglement (in force since 1 January 2025), you pick up your dog's mess in publicly accessible spaces and on land used for agriculture and dispose of it properly.",
+      "quellen": [
+        "bl_bubendorf_hundereglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5'000",
+      "text": "According to the Hundereglement (in force since 1 January 2025), breaches of the regulations are punished with a fine of up to CHF 5'000. Negligent breaches are punishable too.",
+      "quellen": [
+        "bl_bubendorf_hundereglement"
+      ]
+    }
+  ]
+}

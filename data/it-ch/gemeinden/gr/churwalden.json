@@ -1,0 +1,44 @@
+{
+  "id": "churwalden",
+  "kanton": "gr",
+  "bfs": 3911,
+  "uebersetzt_aus": "de",
+  "original": "656168a62a69",
+  "name": "Churwalden",
+  "ort": "Churwalden",
+  "in_ort": "a Churwalden",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 80, ogni ulteriore cane CHF 160",
+      "text": "Per ogni cane di età superiore a tre mesi detenuto sul territorio comunale è dovuta un'imposta. Ammonta a CHF 80 per il primo cane e a CHF 160 per ogni ulteriore cane nella stessa economia domestica, ed è dovuta ogni anno. Sono esenti i cani della polizia, da valanga e da catastrofe, i cani guida per ciechi e i cani per non udenti nonché i cani da traccia con autorizzazione di ricerca valida.",
+      "quellen": [
+        "gr_churwalden_steuern"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "zona abitata e zone di tranquillità per la fauna",
+      "text": "All'interno della zona abitata (entro i confini delle zone edificabili) e all'interno delle zone di tranquillità per la fauna e delle zone di protezione della fauna i cani devono essere tenuti al guinzaglio. Sono esclusi i cani da fattoria, da pastore e da protezione del bestiame nelle loro aziende o sui pascoli utilizzati (Polizeigesetz (legge di polizia), art. 14). La legge è in vigore dal 1° luglio 2026.",
+      "quellen": [
+        "gr_churwalden_polg"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere subito, Robidog",
+      "text": "Fai in modo che il tuo cane non sporchi marciapiedi, strade, terreni e impianti pubblici e privati né i terreni agricoli. Raccogli subito gli escrementi del cane e li smaltisci correttamente. Il comune mette a disposizione contenitori adatti come i Robidog (Polizeigesetz, art. 14).",
+      "quellen": [
+        "gr_churwalden_polg"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "guinzaglio da CHF 50 a CHF 100, escrementi CHF 100",
+      "text": "Secondo il catalogo delle multe disciplinari, l'inosservanza dell'obbligo di guinzaglio costa CHF 50 nella zona abitata e CHF 100 nelle zone di tranquillità per la fauna. Lasciare gli escrementi del cane costa CHF 100, come pure il mancato adempimento dell'obbligo di notifica e di registrazione dei cani. Stato del catalogo: valido dal 1° luglio 2026.",
+      "quellen": [
+        "gr_churwalden_polv"
+      ]
+    }
+  ]
+}

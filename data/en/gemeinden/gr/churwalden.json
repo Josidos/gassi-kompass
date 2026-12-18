@@ -1,0 +1,44 @@
+{
+  "id": "churwalden",
+  "kanton": "gr",
+  "bfs": 3911,
+  "uebersetzt_aus": "de",
+  "original": "656168a62a69",
+  "name": "Churwalden",
+  "ort": "Churwalden",
+  "in_ort": "in Churwalden",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80, each further dog CHF 160",
+      "text": "A tax must be paid for every dog over three months old kept in the municipal area. It is CHF 80 for the first dog and CHF 160 for each further dog in the same household, and it must be paid every year. Exempt are police dogs, avalanche and disaster dogs, guide dogs for the blind and hearing dogs for the deaf, and blood-tracking dogs with a valid tracking permit.",
+      "quellen": [
+        "gr_churwalden_steuern"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "residential area and wildlife quiet zones",
+      "text": "Within the residential area (within the building zone boundaries) and within wildlife quiet zones (Wildruhezonen) and wildlife protection zones, dogs must be kept on a leash (lead). Exempt are farm dogs, herding dogs and livestock guardian dogs on their farms or on grazed pastures (Polizeigesetz (police act), art. 14). The act has applied since 1 July 2026.",
+      "quellen": [
+        "gr_churwalden_polg"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up immediately, Robidogs",
+      "text": "You make sure your dog does not soil pavements, roads, public and private land and facilities, or farmland. You pick up dog mess immediately and dispose of it properly. The municipality provides suitable bins such as Robidogs (Polizeigesetz, art. 14).",
+      "quellen": [
+        "gr_churwalden_polg"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "leash CHF 50 to CHF 100, dog mess CHF 100",
+      "text": "According to the fixed penalty catalogue, ignoring the leash requirement costs CHF 50 in the residential area and CHF 100 in wildlife quiet zones. Leaving dog mess behind costs CHF 100, as does failing to meet the duty to report and register dogs. Status of the catalogue: valid from 1 July 2026.",
+      "quellen": [
+        "gr_churwalden_polv"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "court",
+  "kanton": "be",
+  "bfs": 690,
+  "uebersetzt_aus": "fr",
+  "original": "6cfaa27e4aa6",
+  "name": "Court",
+  "ort": "Court",
+  "in_ort": "a Court",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 50 (villaggio), CHF 20 (fattorie isolate)",
+      "text": "Secondo il comune, la tassa sui cani è di CHF 50 al villaggio. Nelle fattorie isolate è di CHF 20 per il primo cane e di CHF 50 dal secondo cane. L'ordinanza sulle tasse sui cani (approvata l'11 luglio 2013) dice lo stesso: CHF 50 per cane e CHF 20 per il primo cane da fattoria. Sono soggetti alla tassa solo i detentori di cani di più di sei mesi al 1° agosto.",
+      "quellen": [
+        "be_court_impots",
+        "be_court_ordonnance",
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "all'amministrazione comunale, entro 30 giorni",
+      "text": "Secondo il regolamento concernente la custodia e la tassa dei cani (approvato il 17 giugno 2013), ti notifichi all'amministrazione comunale entro 30 giorni dal giorno in cui sei entrato in possesso del cane, per farlo iscrivere nel registro comunale. Se prendi domicilio nel comune, segnali il cane al momento della registrazione al controllo abitanti. Informi l'amministrazione comunale entro 30 giorni quando cessi di detenere un cane (morte, vendita, donazione).",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "scuole, aree di gioco e sportive, trasporti pubblici, pascoli",
+      "text": "Secondo il regolamento (approvato il 17 giugno 2013), è vietato lasciare vagabondare il tuo cane sul suolo pubblico. Lo tieni al guinzaglio in mancanza di altre possibilità di controllo efficaci, nelle scuole, nelle aree pubbliche di gioco e sportive, sui trasporti pubblici, nelle stazioni e alle fermate, quando attraversi pascoli dove soggiorna del bestiame e se l'ordine viene dato in un caso particolare. L'esecutivo comunale può designare altri luoghi in cui i cani devono essere tenuti al guinzaglio.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "negozi di derrate alimentari, laboratori, cucine",
+      "text": "Secondo il regolamento (approvato il 17 giugno 2013), i cani non sono ammessi nei negozi di derrate alimentari, nei laboratori, nelle cucine e nei locali ad uso pubblico. Possono accedere ai bar, ai caffè e ai ristoranti con il consenso del gestore. L'esecutivo comunale può designare altri luoghi a cui i cani non hanno accesso.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "eliminare gli escrementi",
+      "text": "Secondo il regolamento (approvato il 17 giugno 2013), prendi misure affinché il tuo cane non sporchi la via pubblica, in particolare i marciapiedi e le banchine erbose, né le proprietà private. Chi porta a passeggio un cane deve eliminarne gli escrementi.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 5'000",
+      "text": "Secondo il regolamento (approvato il 17 giugno 2013), chi infrange volontariamente o per negligenza le disposizioni del regolamento è passibile di una multa di al massimo CHF 5'000 a carico del detentore in colpa, sempre che non siano applicabili altre disposizioni penali federali o cantonali.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    }
+  ]
+}

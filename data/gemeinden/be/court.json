@@ -1,0 +1,62 @@
+{
+  "id": "court",
+  "kanton": "be",
+  "bfs": 690,
+  "uebersetzt_aus": "fr",
+  "original": "6cfaa27e4aa6",
+  "name": "Court",
+  "ort": "Court",
+  "in_ort": "in Court",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 (Dorf), CHF 20 (abgelegene Bauernhöfe)",
+      "text": "Laut Gemeinde beträgt die Hundetaxe im Dorf CHF 50. Auf abgelegenen Bauernhöfen beträgt sie CHF 20 für den ersten Hund und CHF 50 ab dem zweiten Hund. Die Verordnung über die Hundetaxen (genehmigt am 11. Juli 2013) sagt dasselbe: CHF 50 pro Hund und CHF 20 für den ersten Hofhund. Nur wer einen Hund hält, der am 1. August älter als sechs Monate ist, ist taxpflichtig.",
+      "quellen": [
+        "be_court_impots",
+        "be_court_ordonnance",
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeverwaltung, innert 30 Tagen",
+      "text": "Nach dem Reglement über das Halten und die Taxe von Hunden (genehmigt am 17. Juni 2013) meldest du dich innert 30 Tagen ab dem Tag, an dem du den Hund in Besitz genommen hast, bei der Gemeindeverwaltung, damit er im Gemeinderegister eingetragen wird. Wer in die Gemeinde zieht, meldet den Hund bei der Registrierung bei der Einwohnerkontrolle. Du informierst die Gemeindeverwaltung innert 30 Tagen, wenn du keinen Hund mehr hältst (Tod, Verkauf, Schenkung).",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Schulen, Spiel- und Sportplätze, öffentlicher Verkehr, Weiden",
+      "text": "Nach dem Reglement (genehmigt am 17. Juni 2013) ist es verboten, deinen Hund auf öffentlichem Grund herumstreunen zu lassen. Du führst ihn an der Leine, wenn keine andere wirksame Kontrollmöglichkeit besteht, in Schulen, auf öffentlichen Spiel- und Sportplätzen, in öffentlichen Verkehrsmitteln, an Bahnhöfen und Haltestellen, wenn du Weiden durchquerst, auf denen sich Vieh aufhält, und wenn im Einzelfall die Anordnung dazu ergeht. Der Gemeinderat kann weitere Orte bestimmen, wo Hunde an der Leine geführt werden müssen.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Lebensmittelgeschäfte, Labors, Küchen",
+      "text": "Nach dem Reglement (genehmigt am 17. Juni 2013) sind Hunde in Lebensmittelgeschäften, Labors, Küchen und Räumen mit öffentlicher Nutzung nicht erlaubt. In Bars, Cafés und Restaurants dürfen sie mit Zustimmung des Betreibers hinein. Der Gemeinderat kann weitere Orte bestimmen, zu denen Hunde keinen Zutritt haben.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot beseitigen",
+      "text": "Nach dem Reglement (genehmigt am 17. Juni 2013) triffst du Massnahmen, damit dein Hund die öffentliche Strasse, insbesondere die Trottoirs und Grünstreifen, sowie private Grundstücke nicht verschmutzt. Wer einen Hund ausführt, muss dessen Kot beseitigen.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5'000",
+      "text": "Nach dem Reglement (genehmigt am 17. Juni 2013) kann, wer die Bestimmungen des Reglements vorsätzlich oder fahrlässig verletzt, gegen den fehlbaren Halter mit einer Busse von höchstens CHF 5'000 bestraft werden, sofern nicht andere eidgenössische oder kantonale Strafbestimmungen anwendbar sind.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    }
+  ]
+}

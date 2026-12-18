@@ -1,0 +1,52 @@
+{
+  "id": "koelliken",
+  "kanton": "ag",
+  "bfs": 4276,
+  "uebersetzt_aus": "de",
+  "original": "a77f0acba623",
+  "name": "Kölliken",
+  "ort": "Kölliken",
+  "in_ort": "in Kölliken",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per dog, due in May",
+      "text": "The municipality charges the dog tax of CHF 120 by invoice. For all dogs registered in Kölliken on the reference date of 30 April, the tax falls due in May. If you move in after the reference date or get a dog after it, you pay the tax only in the following year.",
+      "quellen": [
+        "ag_koelliken_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerdienste, changes within 10 days",
+      "text": "If you have a dog older than three months, you register it with the pet passport at the Einwohnerdienste (residents' registration office). You report all changes (of name, owner, residence, address, death of the dog) within 10 days to the Einwohnerkontrolle and to AMICUS.",
+      "quellen": [
+        "ag_koelliken_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "streets, cycle paths and footpaths, squares, cemetery, playgrounds, sports grounds, school grounds and parks",
+      "text": "According to the Polizeireglement (police regulations) of the contracting municipalities of the Regionalpolizei Zofingen (Zofingen regional police, of 1 July 2014), it is prohibited to let dogs run unsupervised. On busy streets, on cycle paths and footpaths and on squares, in the cemetery and in public playgrounds, sports grounds, school grounds and parks, you keep your dog on a leash (lead). In the forest, hunting law applies.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up and dispose of properly",
+      "text": "According to the Polizeireglement (of 1 July 2014), you make sure that your dog does not soil public land or other people's private land, except in specially designated places. You are required to pick up the dog mess and dispose of it properly.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 for a dog without a leash",
+      "text": "According to the fixed penalty list of the Polizeireglement (in force since 1 July 2014), taking a dog that is not on a leash onto busy streets, into the cemetery and onto playgrounds, sports grounds and school grounds costs CHF 100. Breaking the rules on keeping animals (§ 18 paras 1 and 2) also costs CHF 100. The amounts apply to a first offence against the law.",
+      "quellen": [
+        "ag_koelliken_polizeireglement"
+      ]
+    }
+  ]
+}

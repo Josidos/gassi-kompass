@@ -1,0 +1,45 @@
+{
+  "id": "saint-sulpice-vd",
+  "kanton": "vd",
+  "bfs": 5648,
+  "uebersetzt_aus": "fr",
+  "original": "c51b1f8b159d",
+  "name": "Saint-Sulpice (VD)",
+  "ort": "Saint-Sulpice",
+  "in_ort": "in Saint-Sulpice",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 100 per year",
+      "text": "According to the municipality, the municipal share of the dog tax is CHF 100 per year. The cantonal tax of CHF 100 is added to this, making CHF 200 in total.",
+      "quellen": [
+        "vd_saintsulpice_population",
+        "vd_saintsulpice_recensement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Office de la population counter or by e-mail",
+      "text": "According to the municipality, you register your dog directly at the counter of the Office de la population et réception (population office and reception) or by e-mail, with the registration form. The dog's passport or its vaccination booklet goes with the form. New owners get their AMICUS identification number from the Office de la population et réception.",
+      "quellen": [
+        "vd_saintsulpice_recensement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public roads, pedestrian streets and squares",
+      "text": "According to the police regulations of the «Sécurité dans l'Ouest lausannois» association of municipalities (approved on 23 March 2011), you keep your dog on a leash (lead) in pedestrian streets and squares. On public roads or in a place open to the public, it must also be on a leash, unless it is sufficiently well trained not to bother others, to stay close to you and to respond to your recall. It is prohibited to let your dog roam. The municipal council (Municipalité) determines the places and premises to which dogs are denied access and those where they must be kept on a leash. The intermunicipal police (police intercommunale) can ban dogs from public events if their presence may disrupt the order of the event.",
+      "quellen": [
+        "vd_saintsulpice_polouest"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "stop fouling; pick up immediately",
+      "text": "According to the intermunicipal police regulations (approved on 23 March 2011), you take all necessary measures to stop your dog soiling areas reserved for pedestrians, doorsteps and building fronts, green spaces and flower displays at the edge of a square or public road, and crops and plantings. If you pick up the mess left on the public road or on grassy areas immediately, you cannot be punished.",
+      "quellen": [
+        "vd_saintsulpice_polouest"
+      ]
+    }
+  ]
+}

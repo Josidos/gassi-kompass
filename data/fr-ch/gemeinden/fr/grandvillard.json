@@ -1,0 +1,61 @@
+{
+  "id": "grandvillard",
+  "kanton": "fr",
+  "bfs": 2134,
+  "name": "Grandvillard",
+  "ort": "Grandvillard",
+  "in_ort": "à Grandvillard",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 40 par chien et par année",
+      "text": "Selon le règlement communal sur la détention et l'imposition des chiens, l'impôt est de CHF 40 par chien et par année. La page «Taxes et impôts» de la commune indique aussi CHF 40 pour les chiens. Un chien né ou acquis durant l'année donne lieu à un impôt annuel complet. Si un chien décède dans l'année, l'impôt annuel est dû. Les chiens d'aide, de l'armée, de la police, des gardes-faune, d'avalanche, de recherche d'animaux blessés ou morts et les chiens de protection des troupeaux sont exonérés.",
+      "quellen": [
+        "fr_grandvillard_reglement",
+        "fr_grandvillard_impots"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au contrôle des habitants, sans attendre",
+      "text": "Selon le règlement communal, vous annoncez sans attendre au contrôle des habitants de la commune votre qualité de détenteur de chien, ainsi que toute modification concernant l'inscription de votre chien dans la banque de données AMICUS. Chaque annonce donne lieu à un émolument de chancellerie. Si vous acquérez un chien pour la première fois, vous vous annoncez auprès de l'Administration communale pour obtenir vos identifiants AMICUS. Le détenteur annonce dans les quinze jours tout changement d'adresse ainsi que la mort de l'animal.",
+      "quellen": [
+        "fr_grandvillard_reglement",
+        "fr_grandvillard_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "grotte et parc de la grotte, places de jeux, cimetière",
+      "text": "Selon le règlement communal, vous tenez obligatoirement votre chien en laisse à la grotte et dans le parc de la grotte, sur les places de jeux du Saudillet et des Golettes et au cimetière. Ces restrictions ne s'appliquent pas aux chiens d'aide. Il est interdit de laisser votre chien errer sur le territoire communal.",
+      "quellen": [
+        "fr_grandvillard_reglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cour de l'école",
+      "text": "Selon le règlement communal, les chiens sont interdits dans la cour de l'école. Cette restriction ne s'applique pas aux chiens d'aide.",
+      "quellen": [
+        "fr_grandvillard_reglement"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser et évacuer",
+      "text": "Selon le règlement communal, vous veillez à ce que votre chien ne souille pas le domaine public ni le domaine privé d'autrui. Il vous incombe de ramasser ses déjections et de les évacuer dans les installations communales prévues à cet effet.",
+      "quellen": [
+        "fr_grandvillard_reglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à 1'000",
+      "text": "Selon le règlement communal, les infractions à l'interdiction d'errer, aux espaces interdits et à la tenue en laisse (art. 7) et aux souillures (art. 9) sont passibles, selon la gravité du cas, d'une amende de CHF 20 à 1'000, prononcée par le conseil communal. Soustraire l'impôt communal sur les chiens est passible, en plus de l'impôt, d'une amende de CHF 20 à 1'000.",
+      "quellen": [
+        "fr_grandvillard_reglement"
+      ]
+    }
+  ]
+}
