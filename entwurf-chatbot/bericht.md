@@ -1,6 +1,6 @@
 # Bericht an Joss: Chatbot «Frage stellen», Stufe 1
 
-Live geht «Frage stellen», sobald du den Pull Request öffnest und zusammenführst: https://github.com/Josidos/gassi-kompass/pull/new/claude/gassi-chatbot-95fe5a . Bis dahin ist nichts veröffentlicht. Den Text für den Pull Request findest du unten.
+Live geht «Frage stellen», sobald du den Pull Request öffnest und zusammenführst: https://github.com/Josidos/gassi-kompass/pull/new/claude/gassi-chatbot-95fe5a . Bis dahin ist nichts veröffentlicht. Titel und Text für den Pull Request stehen in `entwurf-chatbot/pull-request.md`.
 
 **Schwäche zuerst:** Der Bot versteht nur Fragen mit einem Ort und einem Stichwort aus seiner Liste. Quartiere wie «Oerlikon» kennt er nicht, und zu Themen ohne geprüfte Angabe sagt er «keine Angabe». Er erfindet nichts, er kann aber auch nichts, was nicht auf den Seiten steht. [Sicher]
 
