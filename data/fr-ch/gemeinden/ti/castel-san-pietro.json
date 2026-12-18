@@ -1,0 +1,53 @@
+{
+  "id": "castel-san-pietro",
+  "kanton": "ti",
+  "bfs": 5249,
+  "uebersetzt_aus": "it",
+  "original": "3c04aa7d064e",
+  "name": "Castel San Pietro",
+  "ort": "Castel San Pietro",
+  "in_ort": "à Castel San Pietro",
+  "einleitung": "À Castel San Pietro, la taxe, la garde des chiens et la propreté des espaces publics sont réglées par l'ordonnance municipale (résolution municipale du 11 mai 2026), en vigueur avec effet rétroactif depuis le 1er janvier 2026.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 115 par chien et par an",
+      "text": "La commune perçoit une taxe annuelle de CHF 115 pour chaque chien enregistré dans la banque de données sur les chiens. La taxe doit être payée dans les 30 jours suivant la notification.",
+      "quellen": [
+        "ti_castelsanpietro_ordinanza"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "sur les voies publiques, places, parcs et aires scolaires",
+      "text": "Il est strictement interdit de laisser les chiens errer sans surveillance sur les voies publiques, les places, les aires scolaires, les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race, taille et tempérament doivent donc être tenus en laisse en permanence, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Font exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. La Municipalité peut définir des espaces de liberté délimités et signalés: les chiens peuvent y être sans laisse.",
+      "quellen": [
+        "ti_castelsanpietro_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "selon la signalisation",
+      "text": "La Municipalité peut interdire à tout moment l'accès aux chiens, même tenus en laisse, dans certaines zones, rues, parcs ou jardins publics. L'interdiction est indiquée par une signalisation.",
+      "quellen": [
+        "ti_castelsanpietro_ordinanza"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à ramasser immédiatement",
+      "text": "Vous devez ramasser immédiatement avec les moyens les plus appropriés (sachets en plastique, pelle, etc.) les excréments laissés par votre chien sur le sol public ou ouvert à la circulation publique, ainsi que dans les prés, pâturages ou terrains utilisés à des fins agricoles. Vous devez donc toujours avoir sur vous le matériel nécessaire. Les sachets fermés doivent être déposés dans les conteneurs de collecte des déchets.",
+      "quellen": [
+        "ti_castelsanpietro_ordinanza"
+      ]
+    },
+    {
+      "titel": "Annonce à la commune",
+      "wert": "obligatoire pour les détenteurs",
+      "text": "Les détenteurs de chiens doivent annoncer leur chien à la commune. Une personne qui détient un chien pour la première fois doit prouver qu'elle a suivi le cours de base pour la détention de chiens et qu'elle a conclu une assurance responsabilité civile d'un montant minimal de trois millions de francs.",
+      "quellen": [
+        "ti_castelsanpietro_ordinanza"
+      ]
+    }
+  ]
+}

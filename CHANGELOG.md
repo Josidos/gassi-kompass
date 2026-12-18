@@ -2,6 +2,23 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18 (nachts, 2): Grundsatz Inkrafttreten
+
+- 6 weitere Gemeinden, jetzt 607: Cudrefin, Ferreyres, Rances, Grandfontaine, Les Bois, Montfaucon.
+- Entscheid Joss: Ein Reglement mit lesbar datierter kantonaler Genehmigung zählt, auch wenn die Gemeinde das Inkrafttreten festlegt und das Datum fehlt; die Lücke steht in den offenen Punkten (festgehalten in auftrag.md).
+- Übersetzungen durch Sonnet, Zahlen gegen OmniRoute abgeglichen, ohne Abweichung.
+
+## 2026-12-18 (nachts): Stempel doppelt gelesen
+
+- 10 weitere Gemeinden, jetzt 601: Ueberstorf, Mex, Morrens, Vaux-sur-Morges, Montanaire, Grens, L'Abergement, Sergey, Maracon, Mathod.
+- Genehmigungsstempel von 43 Scans durch zwei unabhängige Leser (Sonnet-Agent und Prüfer) gelesen; ein Datum zählt nur, wenn beide es gleich und sicher lesen (20 von 43). Fontenais zählt nicht (Genehmigung «sous réserve»).
+- Prüfer: Mathod ohne Steuerkarte (Kantonssteuer), Ueberstorf ohne Bussenkarte (allgemeiner Rahmen Art. 86 GG). Übersetzungen durch Sonnet, Zahlen gegen OmniRoute abgeglichen.
+
+## 2026-12-18 (abends): Alle Gemeinden, OCR zweiter Lauf
+
+- 38 weitere Gemeinden in vier Sprachen, jetzt 591. Vor allem Tessin (Cadenazzo, Isone, Faido, Tresa, Balerna, Vacallo, Riviera, Cevio u. a.), Berner Jura (Corgémont, Courtelary, Sonceboz-Sombeval, Belprahon, Champoz, Crémines, Eschert), Jura (Movelier, Les Breuleux, Les Genevez, La Baroche), Waadt (Denens, Préverenges, Démoret), Wallis (Collonges, Evionnaz, Icogne), La Côte-aux-Fées und Aefligen, Schwadernau.
+- Prüfer-Stichprobe (14 Gemeinden): Bussenkarten mit blossem Höchstrahmen der Verordnung gestrichen (Cadenazzo, Isone, Personico), bei Brusino Arsizio, weil die Beträge der Staatsrat festlegt. Avegno Gordevio und Les Breuleux nicht strenger als die Quelle. Grundsatz JU: Reglement mit lesbar datierter kantonaler Genehmigung zählt, auch wenn der Gemeinderat das Inkrafttreten festlegt; die Lücke steht in den offenen Punkten.
+- Übersetzungen durch drei Sonnet-Agenten (Codex bis 23.12. gesperrt), Zahlen in 44 Dateien gegen die Zweitfassung von OmniRoute abgeglichen, ohne Abweichung (67 Aufträge vom Anbieter mit 403 abgewiesen).
 ## 2026-12-18: Menü im Kopf, Gemeinden auf eigener Seite (Branch ux-menue-startseite)
 
 - Neu: feste Kopfzeile auf jeder Seite mit Suche, Orten, Themen, Vergleichen, Karte und «Hund vermisst», auf dem Telefon als Menü. Dazu ein Knopf «Nach oben». Vier Sprachen.
@@ -37,19 +54,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - 8 weitere Gemeinden in vier Sprachen, jetzt 461: Kaiseraugst, Hägglingen, Birmenstorf (AG), Fläsch, Roveredo (GR), Lauwil, Rickenbach (BL), Delley-Portalban.
 - Zu wenig lokale Angaben: Holderbank (AG), Vaz/Obervaz, Langnau am Albis, Russin, Rossinière, Vullierens, Villars-Sainte-Croix, Moudon und Faoug (Reglement ohne Genehmigungsvermerk), Rivaz, Sullens, Damphreux-Lugnez (Genehmigungsvermerk leer).
-
-## 2026-12-18: Alle Gemeinden, Stapel 19
-
-- 8 weitere Gemeinden in vier Sprachen, jetzt 453: Soubey, Rossemaison, Novazzano, Gravesano, Cadempino, Ronco sopra Ascona, Vordemwald, Brittnau.
-- Zu wenig lokale Angaben: Fétigny-Ménières (Reglement nur für die frühere Gemeinde Ménières, Genehmigung unlesbar), Guggisberg, Massongex, Mörel-Filet, Troistorrents, Oppens, Vaulion, La Praz, Premier und Founex (Reglement ohne Genehmigungsvermerk), Echichens, Rennaz.
-
-## 2026-12-18: Alle Gemeinden, Stapel 18
-
-- 8 weitere Gemeinden in vier Sprachen, jetzt 445: Niederdorf, Häfelfingen, Obersiggenthal, Oberrohrdorf, Killwangen, Stabio, Bedretto, Concise.
-- Zu wenig lokale Angaben: La Ferrière, Dotzigen, Granges-Paccot, Ruswil, Steg-Hohtenn, Vex, Evolène, Bergün Filisur (Verordnung nur für die frühere Gemeinde Bergün belegt), Plasselb, Pont-en-Ogoz und Attalens (Reglement ohne lesbaren Genehmigungsvermerk), Ins.
-
-## 2026-12-18: Alle Gemeinden, Stapel 17
-
-- 8 weitere Gemeinden in vier Sprachen, jetzt 437: Ormalingen, Blauen, Coldrerio, Comano, Pollegio, Terre di Pedemonte, Clos du Doubs, Jouxtens-Mézery.
-- Zu wenig lokale Angaben: Dully, Aclens, Savigny, Val Mara (Erlasse aus der Zeit vor der Fusion), Erlach, Rebstein, Châtillon (JU), Grône, Grosshöchstetten, Pomy, Croy, Fiez.
 

@@ -1,0 +1,53 @@
+{
+  "id": "riviera",
+  "kanton": "ti",
+  "bfs": 5287,
+  "uebersetzt_aus": "it",
+  "original": "7073acb16516",
+  "name": "Riviera",
+  "ort": "Riviera",
+  "in_ort": "in Riviera",
+  "einleitung": "In Riviera, the keeping of dogs and the tax are governed by the municipal ordinance adopted on 9 February 2026 and displayed on the noticeboards from 17 February to 12 March 2026. It comes into force at the end of the publication period.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog per year",
+      "text": "The municipality charges an annual tax of CHF 100 for each dog, resident in Riviera, registered in the federal database. The taxes must be paid within 30 days of notification.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on roads, squares, in parks and school grounds",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times, particularly in places frequented by the public or other animals. Exceptions may be, while working, livestock guardian and herding dogs, rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playgrounds and school grounds",
+      "text": "Dogs are generally not allowed on public playgrounds and school grounds. In addition, the municipal council (Municipio) can ban dogs at any time, even if kept on a leash, from certain areas, marked by signs.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up immediately",
+      "text": "You must immediately pick up the dog mess your dog leaves on public land or land open to public traffic, using the most appropriate means (plastic bags, shovel, etc.), as well as in meadows or pastures used for farming. You must therefore always carry the necessary equipment. Sealed bags must be placed in the bins provided for this purpose or, if there are none, in the public waste bins.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Servizi amministrativi (administrative services)",
+      "text": "The municipal council, through the Servizi amministrativi (administrative services), is responsible for checking that dogs in the municipality are correctly identified and for registering the keeper in the database established by the Federal Act on Epizootic Diseases.",
+      "quellen": [
+        "ti_riviera_ordinanza"
+      ]
+    }
+  ]
+}

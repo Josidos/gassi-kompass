@@ -1,0 +1,43 @@
+{
+  "id": "labergement",
+  "kanton": "vd",
+  "bfs": 5741,
+  "name": "L'Abergement",
+  "ort": "L'Abergement",
+  "in_ort": "à L'Abergement",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et lieux accessibles au public",
+      "text": "Sur la voie publique et dans un lieu accessible au public, vous tenez votre chien en laisse. La Municipalité détermine les autres lieux et locaux dont l'accès est interdit aux chiens et ceux où ils doivent être tenus en laisse. Stand: règlement de police adopté par la Municipalité le 28 février 2006.",
+      "quellen": [
+        "vd_labergement_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et magasins d'alimentation",
+      "text": "Il est interdit d'introduire des chiens dans les cimetières et dans les magasins d'alimentation.",
+      "quellen": [
+        "vd_labergement_police"
+      ]
+    },
+    {
+      "titel": "Propreté",
+      "wert": "ne pas salir la voie publique",
+      "text": "Les détenteurs d'animaux prennent toutes les mesures utiles pour empêcher leurs animaux de salir la voie publique, notamment les chemins publics, les places de jeux et leurs abords.",
+      "quellen": [
+        "vd_labergement_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "greffe municipal, dans les 15 jours",
+      "text": "Vous annoncez votre chien au greffe municipal dans les 15 jours dès son acquisition ou dans les 90 jours dès sa naissance.",
+      "quellen": [
+        "vd_labergement_police"
+      ]
+    }
+  ]
+}

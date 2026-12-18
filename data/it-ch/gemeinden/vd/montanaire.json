@@ -1,0 +1,44 @@
+{
+  "id": "montanaire",
+  "kanton": "vd",
+  "bfs": 5693,
+  "uebersetzt_aus": "fr",
+  "original": "1d8ef39665ab",
+  "name": "Montanaire (VD)",
+  "ort": "Montanaire",
+  "in_ort": "a Montanaire",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "dintorni di aree giochi, campi sportivi e scuole, centro dei villaggi, quartieri residenziali",
+      "text": "Il tuo cane deve obbligatoriamente essere tenuto al guinzaglio nei dintorni delle aree giochi, nei dintorni dei campi sportivi, nei dintorni delle scuole, al centro dei villaggi e nei quartieri residenziali. Versione: aggiunta 2025 all'articolo 68 del regolamento di polizia comunale.",
+      "quellen": [
+        "vd_montanaire_avenant"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "scuole, asili nido e accoglienza extrascolastica, aree giochi, campi sportivi",
+      "text": "I cani sono vietati nelle scuole, nei cortili e nelle istituzioni della prima infanzia e dell'accoglienza extrascolastica, nonché nelle aree giochi e sui campi sportivi.",
+      "quellen": [
+        "vd_montanaire_avenant"
+      ]
+    },
+    {
+      "titel": "Imposta cantonale e comunale",
+      "wert": "CHF 200 in totale",
+      "text": "Secondo il Comune, chi detiene un cane paga un'imposta cantonale e comunale per un importo totale di CHF 200. Il Comune non indica qui la quota comunale in dettaglio.",
+      "quellen": [
+        "vd_montanaire_chiens"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "al controllo abitanti, con il libretto delle vaccinazioni",
+      "text": "Annunci il tuo cane al controllo abitanti, con il libretto delle vaccinazioni, se l'hai acquistato o ricevuto nel corso dell'anno o se non è ancora stato annunciato. I cani venduti, morti o regalati nel corso dell'anno vengono annunciati per la cancellazione.",
+      "quellen": [
+        "vd_montanaire_chiens"
+      ]
+    }
+  ]
+}

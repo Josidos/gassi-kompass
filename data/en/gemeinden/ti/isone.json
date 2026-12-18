@@ -1,0 +1,46 @@
+{
+  "id": "isone",
+  "kanton": "ti",
+  "bfs": 5009,
+  "uebersetzt_aus": "it",
+  "original": "98562e1d48fa",
+  "name": "Isone",
+  "ort": "Isone",
+  "in_ort": "in Isone",
+  "einleitung": "In Isone, the local dog rules are set out in the Ordinanza municipale concernente i cani (municipal ordinance on dogs) of 10 February 2026, in force immediately.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog per year",
+      "text": "If you live in Isone, the municipality charges an annual tax of CHF 100 for each dog entered in the dog register (AMICUS database). The amount includes the shares of CHF 40 for the canton and CHF 25 for the animal relief fund. The tax must be paid within 30 days of notification. Ordinance of 10 February 2026.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "always, for dogs of every breed",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, in squares, school grounds, open or fenced sports fields and public parks and gardens. Dogs of every breed must be kept on a leash (lead) at all times. Exceptions, while on duty, are police, customs and army dogs, dogs for people with disabilities, search and rescue dogs and hunting dogs.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "according to the signs",
+      "text": "The municipal council (Municipio) can ban dogs at any time, even on a leash, from certain zones, streets, parks or public gardens by putting up signs. Bringing dogs into municipal playgrounds, public gardens and playing fields is forbidden, except dogs that accompany visually impaired people or that are used by the police or by private security services for official reasons. In the off-leash areas, dogs are allowed on a leash and accompanied by an adult. The ordinance on playgrounds of 28 April 2026 is posted on the notice boards from 30 April 2026 for 30 days and comes into force at the end of this period.",
+      "quellen": [
+        "ti_isone_cani",
+        "ti_isone_parchi"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up straight away",
+      "text": "Pick up your dog's mess straight away on public ground or ground open to the public, in agricultural meadows or pastures and anywhere else. Seal it in a bag and put it in the bins provided or, if there are none, in the waste bins. Where available, you can use the bags from the municipality's dispensers.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    }
+  ]
+}

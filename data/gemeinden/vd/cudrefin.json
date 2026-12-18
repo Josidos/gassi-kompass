@@ -1,0 +1,36 @@
+{
+  "id": "cudrefin",
+  "kanton": "vd",
+  "bfs": 5456,
+  "uebersetzt_aus": "fr",
+  "original": "dc78ea36840a",
+  "name": "Cudrefin (VD)",
+  "ort": "Cudrefin",
+  "in_ort": "in Cudrefin",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strasse und öffentlich zugängliche Orte",
+      "text": "Auf öffentlicher Strasse und an öffentlich zugänglichen Orten führst du deinen Hund an der Leine, ausser er ist genügend erzogen, um sich so zu verhalten, dass er andere nicht belästigt. Stand: Polizeireglement, vom Gemeinderat am 8. Januar 2001 angenommen.",
+      "quellen": [
+        "vd_cudrefin_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Es ist verboten, Tiere auf den Friedhof mitzunehmen. Der Gemeinderat bestimmt ausserdem die Orte und Veranstaltungen, zu denen Hunde keinen Zutritt haben.",
+      "quellen": [
+        "vd_cudrefin_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Gehwege, Türschwellen, Hausfassaden und öffentliche Spazierwege",
+      "text": "Auf öffentlicher Strasse ist es insbesondere verboten, deinen Hund die Gehwege, die Türschwellen, die Hausfassaden und die öffentlichen Spazierwege verschmutzen zu lassen. Wer die öffentliche Strasse verschmutzt, muss sie wieder sauber machen.",
+      "quellen": [
+        "vd_cudrefin_police"
+      ]
+    }
+  ]
+}

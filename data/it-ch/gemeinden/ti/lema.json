@@ -1,0 +1,52 @@
+{
+  "id": "lema",
+  "kanton": "ti",
+  "bfs": 5395,
+  "name": "Lema",
+  "ort": "Lema",
+  "in_ort": "a Lema",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Se abiti a Lema, paghi CHF 100 all'anno per ogni cane registrato all'anagrafe canina. L'importo comprende la quota del Cantone: il Comune gli riversa CHF 65 per cane. Lo fissa l'ordinanza municipale del 26 gennaio 2026.",
+      "quellen": [
+        "ti_lema_tassa"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nei luoghi frequentati dal pubblico o da altri animali",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, piazze, areali scolastici, campi sportivi aperti o cintati e nei parchi e giardini pubblici. Nei luoghi frequentati dal pubblico o da altri animali devi tenere il cane al guinzaglio. Possono fare eccezione, durante l'impiego, ad esempio i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della polizia e i cani per i disabili.",
+      "quellen": [
+        "ti_lema_custodia"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "dove il Municipio pone un cartello",
+      "text": "Il Municipio può proibire in ogni tempo l'accesso ai cani, anche se custoditi e al guinzaglio, in determinate zone, strade, pascoli, parchi o giardini pubblici. Il divieto vale con l'apposita segnaletica. Nella circolare di giugno 2025 il Comune scrive inoltre che l'accesso ai pascoli è strettamente proibito in ogni momento dell'anno.",
+      "quellen": [
+        "ti_lema_custodia",
+        "ti_lema_circolare"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere subito",
+      "text": "Devi raccogliere subito, con i mezzi più appropriati come sacchetti di plastica e paletta, gli escrementi lasciati dal tuo cane sul suolo pubblico o aperto al pubblico transito e nei prati. Chiudili nei sacchetti e gettali negli appositi contenitori o, se mancano, nei contenitori dei rifiuti urbani.",
+      "quellen": [
+        "ti_lema_custodia"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "almeno CHF 100 per escrementi non raccolti",
+      "text": "Il Municipio punisce tra l'altro la mancata tenuta al guinzaglio e la mancata raccolta degli escrementi. Per gli escrementi non raccolti la multa minima è di CHF 100.",
+      "quellen": [
+        "ti_lema_custodia"
+      ]
+    }
+  ]
+}

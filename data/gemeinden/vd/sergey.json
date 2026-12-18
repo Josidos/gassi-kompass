@@ -1,0 +1,44 @@
+{
+  "id": "sergey",
+  "kanton": "vd",
+  "bfs": 5762,
+  "uebersetzt_aus": "fr",
+  "original": "ac3095150307",
+  "name": "Sergey",
+  "ort": "Sergey",
+  "in_ort": "in Sergey",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen, Gärten, Parks, Sportplätze",
+      "text": "Auf öffentlichen Strassen und an öffentlich zugänglichen Orten führst du deinen Hund an der Leine, ausser er ist so gut erzogen, dass er andere nicht belästigt. In Gärten, öffentlichen Parks und auf Sportplätzen wird dein Hund an der Leine geführt. Der Gemeinderat (Municipalité) bestimmt die Orte und Räume, zu denen Hunde keinen Zutritt haben, und die Orte, an denen sie an der Leine geführt werden müssen.",
+      "quellen": [
+        "vd_sergey_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe und Lebensmittelgeschäfte",
+      "text": "Es ist verboten, Hunde auf Friedhöfe und in Lebensmittelgeschäfte mitzunehmen.",
+      "quellen": [
+        "vd_sergey_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Strassen, Parks und Promenaden nicht verschmutzen",
+      "text": "Wer ein Tier hält, trifft alle nötigen Massnahmen, damit sein Tier die öffentlichen Strassen, insbesondere die Gehwege, die öffentlichen Parks und Promenaden, nicht verschmutzt.",
+      "quellen": [
+        "vd_sergey_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim greffe municipal, innert 15 Tagen",
+      "text": "Du meldest deinen Hund innert 15 Tagen nach dem Erwerb oder innert 90 Tagen nach der Geburt beim greffe municipal an.",
+      "quellen": [
+        "vd_sergey_police"
+      ]
+    }
+  ]
+}

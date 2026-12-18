@@ -1,0 +1,43 @@
+{
+  "id": "sonceboz-sombeval",
+  "kanton": "be",
+  "bfs": 444,
+  "name": "Sonceboz-Sombeval (BE)",
+  "ort": "Sonceboz-Sombeval",
+  "in_ort": "à Sonceboz-Sombeval",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 50 par année et par chien",
+      "text": "La taxe des chiens est perçue dès l'âge de 6 mois. Elle s'élève à CHF 50.00 par année et par chien. La facture est envoyée chaque année dans le courant du mois d'août.",
+      "quellen": [
+        "be_sonceboz_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "chiens tenus en laisse",
+      "text": "Selon le règlement de police (règlement de police locale de Sonceboz-Sombeval, en vigueur depuis le 1er juillet 2007), vos chiens doivent être tenus en laisse. Le conseil municipal peut désigner par décision de portée générale les lieux, places et rues où les chiens ne doivent pas être tenus en laisse.",
+      "quellen": [
+        "be_sonceboz_police"
+      ]
+    },
+    {
+      "titel": "Déjections",
+      "wert": "ne pas souiller les espaces publics",
+      "text": "Les déjections de votre chien ne doivent pas souiller les espaces publics. Les propriétaires prennent les mesures nécessaires à cet effet.",
+      "quellen": [
+        "be_sonceboz_police"
+      ]
+    },
+    {
+      "titel": "Aboiements",
+      "wert": "pas de troubles de la tranquillité publique",
+      "text": "Votre chien ne doit pas troubler la tranquillité publique par des aboiements continus.",
+      "quellen": [
+        "be_sonceboz_police"
+      ]
+    }
+  ]
+}

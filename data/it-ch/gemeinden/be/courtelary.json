@@ -1,0 +1,45 @@
+{
+  "id": "courtelary",
+  "kanton": "be",
+  "bfs": 434,
+  "uebersetzt_aus": "fr",
+  "original": "f64b7aa59849",
+  "name": "Courtelary (BE)",
+  "ort": "Courtelary",
+  "in_ort": "a Courtelary",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 50.00 per il villaggio e la montagna",
+      "text": "Il Comune indica un'imposta sui cani di CHF 50.00 per il villaggio e la montagna.",
+      "quellen": [
+        "be_courtelary_annonces",
+        "be_courtelary_taxes"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "cani tenuti al guinzaglio",
+      "text": "Secondo il regolamento di polizia (règlement de police municipale de Courtelary, in vigore dal 1° luglio 2007), devi tenere i tuoi cani al guinzaglio. L'esecutivo comunale può designare con una decisione di portata generale i luoghi, le piazze e le strade in cui i cani non devono essere tenuti al guinzaglio.",
+      "quellen": [
+        "be_courtelary_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "non sporcare gli spazi pubblici",
+      "text": "Gli escrementi del tuo cane non devono sporcare gli spazi pubblici. I proprietari adottano le misure necessarie a tal fine.",
+      "quellen": [
+        "be_courtelary_police"
+      ]
+    },
+    {
+      "titel": "Cani che abbaiano",
+      "wert": "nessun disturbo della quiete pubblica",
+      "text": "Il tuo cane non deve disturbare la quiete pubblica con abbaiamenti continui.",
+      "quellen": [
+        "be_courtelary_police"
+      ]
+    }
+  ]
+}

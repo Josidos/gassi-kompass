@@ -1,0 +1,52 @@
+{
+  "id": "tresa",
+  "kanton": "ti",
+  "bfs": 5239,
+  "name": "Tresa",
+  "ort": "Tresa",
+  "in_ort": "a Tresa",
+  "geprueft": "2026-12-17",
+  "einleitung": "A Tresa le regole per i cani e la tassa sono fissate nell'ordinanza municipale sulla custodia dei cani, in vigore dal 1° giugno 2026. Abroga le ordinanze sui cani degli ex Comuni di Croglio, Monteggio, Ponte Tresa e Sessa.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Il Comune preleva una tassa annuale di CHF 100 per ogni cane registrato all'anagrafe canina con residenza nel Comune di Tresa. La tassa viene notificata ai detentori ed è pagabile entro 30 giorni dalla notifica.",
+      "quellen": [
+        "ti_tresa_ordinanza"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "su vie, piazze, parchi e aree scolastiche",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, piazze, areali scolastici, campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza ed indole devono quindi essere tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Fanno eccezione, durante l'impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della Polizia, delle Guardie di Confine e dell'Esercito, i cani per disabili e quelli da caccia. Il Municipio può definire aree di svago delimitate e segnalate: lì i cani possono essere privi di guinzaglio.",
+      "quellen": [
+        "ti_tresa_ordinanza"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "secondo la segnaletica",
+      "text": "Il Municipio può proibire in ogni tempo l'accesso ai cani, anche se custoditi al guinzaglio, in determinate zone, strade, parchi o giardini pubblici. Il divieto è indicato da una segnaletica.",
+      "quellen": [
+        "ti_tresa_ordinanza"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere subito",
+      "text": "Devi raccogliere immediatamente, con i mezzi più appropriati (sacchetti di plastica, paletta ecc.), gli escrementi lasciati dal tuo cane sul suolo pubblico o aperto al pubblico transito, come pure nei prati o pascoli utilizzati a scopo agricolo. Per questo devi avere sempre con te il materiale necessario. I sacchetti chiusi vanno depositati negli appositi contenitori o, in mancanza, nei contenitori dei rifiuti.",
+      "quellen": [
+        "ti_tresa_ordinanza"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 100 per il guinzaglio",
+      "text": "L'ordinanza indica queste multe: mancato obbligo di tenuta al guinzaglio CHF 100 (in caso di recidiva CHF 150); mancata raccolta degli escrementi CHF 150 (recidiva CHF 200); fuga del cane CHF 50 (recidiva CHF 100).",
+      "quellen": [
+        "ti_tresa_ordinanza"
+      ]
+    }
+  ]
+}

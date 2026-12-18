@@ -1,0 +1,44 @@
+{
+  "id": "eschert",
+  "kanton": "be",
+  "bfs": 692,
+  "uebersetzt_aus": "fr",
+  "original": "2454a190977e",
+  "name": "Eschert",
+  "ort": "Eschert",
+  "in_ort": "in Eschert",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "im Dorf und in Gaststätten",
+      "text": "Im Dorf musst du deinen Hund an der Leine führen. Auch in Gastbetrieben führst du ihn an der Leine, sofern der Verantwortliche des Betriebs seine Anwesenheit duldet. Stand des Reglements: von der Gemeindeversammlung am 30. November 2006 angenommen.",
+      "quellen": [
+        "be_eschert_reglement_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Räume nicht verschmutzen",
+      "text": "Im Dorf darf der Kot deines Hundes die öffentlichen Räume nicht verschmutzen. Du triffst die nötigen Massnahmen, um das zu verhindern.",
+      "quellen": [
+        "be_eschert_reglement_police"
+      ]
+    },
+    {
+      "titel": "Ausserhalb der Ortschaft",
+      "wert": "Hund ständig im Blick, Rückruf möglich",
+      "text": "Ausserhalb der Ortschaft bleibt dein Hund ständig im Blickfeld der Person, die ihn betreut. Du musst ihn zurückrufen und unter deiner Kontrolle halten können (Ausbildungsnachweis). Stand des Reglements: von der Gemeindeversammlung am 30. November 2006 angenommen.",
+      "quellen": [
+        "be_eschert_reglement_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Lebensmittelräume",
+      "text": "Es ist verboten, Tiere, also auch deinen Hund, in einen Raum mitzunehmen, in dem Lebensmittel verarbeitet, zubereitet, gelagert oder verkauft werden.",
+      "quellen": [
+        "be_eschert_reglement_police"
+      ]
+    }
+  ]
+}

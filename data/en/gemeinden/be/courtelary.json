@@ -1,0 +1,45 @@
+{
+  "id": "courtelary",
+  "kanton": "be",
+  "bfs": 434,
+  "uebersetzt_aus": "fr",
+  "original": "f64b7aa59849",
+  "name": "Courtelary (BE)",
+  "ort": "Courtelary",
+  "in_ort": "in Courtelary",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50.00 for the village and the mountain",
+      "text": "The municipality gives a dog tax of CHF 50.00 for the village and the mountain.",
+      "quellen": [
+        "be_courtelary_annonces",
+        "be_courtelary_taxes"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "dogs kept on a leash (lead)",
+      "text": "Under the police regulations (règlement de police municipale de Courtelary, in force since 1 July 2007), your dogs must be kept on a leash. The municipal council may designate by general ruling the places, squares and streets where dogs do not have to be kept on a leash.",
+      "quellen": [
+        "be_courtelary_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public spaces",
+      "text": "Your dog's mess must not soil public spaces. Owners take the necessary measures for this.",
+      "quellen": [
+        "be_courtelary_police"
+      ]
+    },
+    {
+      "titel": "Barking dogs",
+      "wert": "no disturbance of public peace and quiet",
+      "text": "Your dog must not disturb public peace and quiet with continuous barking.",
+      "quellen": [
+        "be_courtelary_police"
+      ]
+    }
+  ]
+}

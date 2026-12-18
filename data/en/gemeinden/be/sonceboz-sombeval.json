@@ -1,0 +1,44 @@
+{
+  "id": "sonceboz-sombeval",
+  "kanton": "be",
+  "bfs": 444,
+  "uebersetzt_aus": "fr",
+  "original": "aa0ee9f31366",
+  "name": "Sonceboz-Sombeval (BE)",
+  "ort": "Sonceboz-Sombeval",
+  "in_ort": "in Sonceboz-Sombeval",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 per dog per year",
+      "text": "The dog tax is charged from the age of 6 months. It is CHF 50.00 per dog per year. The invoice is sent every year during August.",
+      "quellen": [
+        "be_sonceboz_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "dogs kept on a leash (lead)",
+      "text": "Under the police regulations (règlement de police locale de Sonceboz-Sombeval, in force since 1 July 2007), your dogs must be kept on a leash. The municipal council may designate by general ruling the places, squares and streets where dogs do not have to be kept on a leash.",
+      "quellen": [
+        "be_sonceboz_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public spaces",
+      "text": "Your dog's mess must not soil public spaces. Owners take the necessary measures for this.",
+      "quellen": [
+        "be_sonceboz_police"
+      ]
+    },
+    {
+      "titel": "Barking dogs",
+      "wert": "no disturbance of public peace and quiet",
+      "text": "Your dog must not disturb public peace and quiet with continuous barking.",
+      "quellen": [
+        "be_sonceboz_police"
+      ]
+    }
+  ]
+}

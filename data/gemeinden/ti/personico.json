@@ -1,0 +1,53 @@
+{
+  "id": "personico",
+  "kanton": "ti",
+  "bfs": 5076,
+  "uebersetzt_aus": "it",
+  "original": "b40419906ee1",
+  "name": "Personico",
+  "ort": "Personico",
+  "in_ort": "in Personico",
+  "einleitung": "In Personico stehen die lokalen Regeln für Hunde in der Ordinanza municipale concernente la custodia dei cani (Gemeindeverordnung über die Hundehaltung), die rückwirkend seit 1. Januar 2026 gilt.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 115 pro Hund und Jahr",
+      "text": "In Personico erhebt die Gemeinde eine jährliche Steuer von CHF 115 für jeden Hund, der im Hunderegister (Datenbank AMICUS) eingetragen ist. Steuerschuldner ist die Eigentümerin oder der Eigentümer des Hundes. Die Steuer ist innerhalb von 30 Tagen nach der Mitteilung zu bezahlen. Die Verordnung gilt rückwirkend seit 1. Januar 2026.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "immer, für Hunde jeder Rasse",
+      "text": "Es ist strikt verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, auf Plätzen, in Schularealen, auf offenen oder umzäunten Sportplätzen und in öffentlichen Parks oder Gärten herumstreunen zu lassen. Hunde jeder Rasse und jedes Wesens müssen ständig an der Leine geführt werden, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Ausgenommen sind im Einsatz die Herdenschutz- und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderung und Jagdhunde.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "gemäss Beschilderung",
+      "text": "Der Gemeinderat (Municipio) kann Hunden jederzeit den Zutritt zu bestimmten Zonen, Strassen oder öffentlichen Parks verbieten, auch wenn sie an der Leine geführt werden, und dazu Schilder aufstellen.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Freilauf",
+      "wert": "ständige Beaufsichtigung",
+      "text": "In Randzonen oder auf offenem Land musst du deinen Hund ständig beaufsichtigen. Auch dort musst du verhindern, dass er andere Personen oder Tiere schädigen oder belästigen kann, besonders indem du ihn beaufsichtigst, zurückrufst und, wenn nötig, an die Leine nimmst.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort aufnehmen",
+      "text": "Nimm den Kot deines Hundes auf öffentlichem oder öffentlich zugänglichem Boden und auf landwirtschaftlichen Wiesen oder Weiden sofort auf. Nimm immer das nötige Material mit. Verschliesse den Kot in einem Beutel und wirf ihn in die dafür vorgesehenen Behälter oder, wenn es keine gibt, in die Abfallbehälter.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    }
+  ]
+}

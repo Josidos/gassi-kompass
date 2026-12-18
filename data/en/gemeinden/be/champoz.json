@@ -1,0 +1,62 @@
+{
+  "id": "champoz",
+  "kanton": "be",
+  "bfs": 683,
+  "uebersetzt_aus": "fr",
+  "original": "913adf9349fe",
+  "name": "Champoz",
+  "ort": "Champoz",
+  "in_ort": "in Champoz",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 40 per dog",
+      "text": "In Champoz, the dog tax is CHF 40 per dog. All dog owners living in the municipality on 1 July are subject to it. There is no different rate for farm dogs or for dogs in the village. Version of the rate: adopted by the municipal assembly on 18 November 2019, in force from 1 January 2020.",
+      "quellen": [
+        "be_champoz_emoluments",
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "online form «Chien (inscription et désinscription)»",
+      "text": "You must register your dog with the municipality. The municipality's website offers the online form «Chien (inscription et désinscription)» (dog, registration and deregistration).",
+      "quellen": [
+        "be_champoz_reglement_police",
+        "be_champoz_chien_formulaire"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in the village and in restaurants",
+      "text": "In the village, your dog must be on a leash (lead). In catering establishments, it is also kept on a leash, as long as the person in charge of the establishment tolerates its presence. Version of the regulation: adopted by the municipal assembly on 18 November 2019, in force from 1 January 2020.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public spaces",
+      "text": "In the village, your dog's mess must not soil public spaces. You take the necessary steps to prevent this.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Outside built-up areas",
+      "wert": "dog always in sight, recall possible",
+      "text": "Outside the village, your dog stays in sight of the person looking after it at all times. You must be able to recall it and keep it under your control. Version of the regulation: in force from 1 January 2020.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "food premises",
+      "text": "You must not bring animals, including your dog, into a room where food is processed, prepared, stored or sold.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "grens",
+  "kanton": "vd",
+  "bfs": 5722,
+  "uebersetzt_aus": "fr",
+  "original": "c78857a96961",
+  "name": "Grens (VD)",
+  "ort": "Grens",
+  "in_ort": "in Grens",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 150",
+      "text": "On its “Chiens” (dogs) page, the municipality states a municipal tax of CHF 150.",
+      "quellen": [
+        "vd_grens_services"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public roads and places accessible to the public",
+      "text": "On public roads and in places accessible to the public, anyone accompanied by a dog must keep it on a leash (lead). The municipal council determines the other places where dogs must be kept on a leash. Status: police regulations adopted by the municipal parliament (Conseil général) on 12 October 2010.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, food shops, crops",
+      "text": "It is forbidden to take dogs into cemeteries and food shops. It is also forbidden to enter fruit orchards, vineyards, vegetable crops and fields in the municipal area; the rule names dogs in particular. The municipal council also determines the other places and premises that dogs must not enter.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "public roads, pavements, parks and promenades",
+      "text": "You must take all necessary measures to stop your animal from soiling public roads, in particular the pavements, public parks and promenades.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the greffe municipal (municipal clerk's office)",
+      "text": "According to the regulations, you register your dog with the greffe municipal within 15 days of acquiring it or within 90 days of its birth. According to the municipality's page, you report it to the municipal administration within 15 days of acquiring it, presenting the vaccination record.",
+      "quellen": [
+        "vd_grens_police",
+        "vd_grens_services"
+      ]
+    }
+  ]
+}

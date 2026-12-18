@@ -1,0 +1,44 @@
+{
+  "id": "morrens",
+  "kanton": "vd",
+  "bfs": 5527,
+  "uebersetzt_aus": "fr",
+  "original": "82cbb3c5e1f3",
+  "name": "Morrens (VD)",
+  "ort": "Morrens",
+  "in_ort": "in Morrens",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "public roads, places accessible to the public, gardens, parks, sports grounds, around schools",
+      "text": "On public roads and in places accessible to the public, you keep your dog on a leash (lead). In gardens, public parks, sports grounds, and around schools and children's premises, dogs must also be kept on a leash. The municipal council determines the other places where dogs must be kept on a leash. Status: general police regulations adopted by the municipal council on 19 March 2013.",
+      "quellen": [
+        "vd_morrens_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, schools and food shops",
+      "text": "It is forbidden to take dogs into cemeteries, schools and food shops. The municipal council also determines the other places and premises that dogs must not enter.",
+      "quellen": [
+        "vd_morrens_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "public roads, pavements, parks and promenades",
+      "text": "You must take all necessary measures to stop your animal from soiling public roads, in particular the pavements, public parks and promenades.",
+      "quellen": [
+        "vd_morrens_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the greffe municipal (municipal clerk's office) within 15 days of acquisition",
+      "text": "You register your dog with the greffe municipal within 15 days of acquiring it or within 90 days of its birth. Every dog must wear a collar showing the name and place of residence of its owner.",
+      "quellen": [
+        "vd_morrens_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "champoz",
+  "kanton": "be",
+  "bfs": 683,
+  "uebersetzt_aus": "fr",
+  "original": "913adf9349fe",
+  "name": "Champoz",
+  "ort": "Champoz",
+  "in_ort": "a Champoz",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 40 per cane",
+      "text": "A Champoz l'imposta sui cani è di CHF 40 per cane. Vi sono soggetti tutti i detentori di cani domiciliati nel Comune al 1° luglio. Non esiste una tariffa diversa per i cani da fattoria né per i cani nel villaggio. Versione della tariffa: adottata dall'assemblea comunale il 18 novembre 2019, in vigore dal 1° gennaio 2020.",
+      "quellen": [
+        "be_champoz_emoluments",
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "modulo online «Chien (inscription et désinscription)»",
+      "text": "Devi annunciare il tuo cane al Comune. Il sito del Comune propone il modulo online «Chien (inscription et désinscription)» (cane, iscrizione e cancellazione).",
+      "quellen": [
+        "be_champoz_reglement_police",
+        "be_champoz_chien_formulaire"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nel villaggio e nei ristoranti",
+      "text": "Nel villaggio il tuo cane va tenuto al guinzaglio. Anche negli esercizi di ristorazione va tenuto al guinzaglio, purché il responsabile dell'esercizio ne tolleri la presenza. Versione del regolamento: adottato dall'assemblea comunale il 18 novembre 2019, in vigore dal 1° gennaio 2020.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "non sporcare gli spazi pubblici",
+      "text": "Nel villaggio gli escrementi del tuo cane non devono sporcare gli spazi pubblici. Prendi le misure necessarie per evitarlo.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Fuori dalla località",
+      "wert": "cane sempre a vista, richiamo possibile",
+      "text": "Fuori dalla località il tuo cane resta costantemente a vista della persona che lo custodisce. Devi poterlo richiamare e tenerlo sotto il tuo controllo. Versione del regolamento: in vigore dal 1° gennaio 2020.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "locali per generi alimentari",
+      "text": "È vietato introdurre animali, quindi anche il tuo cane, in un locale in cui si trasformano, preparano, conservano o vendono generi alimentari.",
+      "quellen": [
+        "be_champoz_reglement_police"
+      ]
+    }
+  ]
+}

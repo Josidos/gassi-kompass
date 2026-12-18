@@ -1,0 +1,44 @@
+{
+  "id": "mex",
+  "kanton": "vd",
+  "bfs": 5489,
+  "uebersetzt_aus": "fr",
+  "original": "42b206bbfde7",
+  "name": "Mex (VD)",
+  "ort": "Mex",
+  "in_ort": "in Mex",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "public roads, places accessible to the public, gardens, parks, sports grounds, playgrounds",
+      "text": "On public roads and in places accessible to the public, you keep your dog on a leash (lead), unless it is trained well enough not to bother other people. In gardens, public parks, sports grounds and playgrounds, dogs must be kept on a leash. The municipal council determines the other places where dogs must be kept on a leash. Status: police regulations adopted by the municipal parliament (Conseil général) on 17 June 2013.",
+      "quellen": [
+        "vd_mex_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries and food shops",
+      "text": "It is forbidden to take dogs into cemeteries and food shops. The municipal council also determines the other places and premises that dogs must not enter.",
+      "quellen": [
+        "vd_mex_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "public roads, pavements, parks and promenades",
+      "text": "You must take all necessary measures to stop your animal from soiling public roads, in particular the pavements, public parks and promenades.",
+      "quellen": [
+        "vd_mex_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Contrôle des habitants (residents' registration office) within 14 days",
+      "text": "According to the municipality's page, you report every acquisition or arrival of a dog during the year to the Contrôle des habitants (residents' registration office) within 14 days. Dogs that have died, gone missing, been sold or been given away must also be reported.",
+      "quellen": [
+        "vd_mex_inscription"
+      ]
+    }
+  ]
+}

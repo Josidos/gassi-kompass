@@ -1,0 +1,52 @@
+{
+  "id": "personico",
+  "kanton": "ti",
+  "bfs": 5076,
+  "name": "Personico",
+  "ort": "Personico",
+  "in_ort": "a Personico",
+  "geprueft": "2026-12-18",
+  "einleitung": "A Personico le regole locali per i cani sono fissate nell'Ordinanza municipale concernente la custodia dei cani, in vigore con effetto retroattivo dal 1° gennaio 2026.",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 115 per cane e anno",
+      "text": "A Personico il Comune preleva una tassa annuale di CHF 115 per ogni cane registrato nell'anagrafe canina (banca dati AMICUS). Debitore è il proprietario del cane. La tassa va pagata entro 30 giorni dalla notifica. L'ordinanza vale con effetto retroattivo dal 1° gennaio 2026.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "sempre, per cani di ogni razza",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, sulle piazze, nelle aree scolastiche, nei campi sportivi aperti o cintati e nei parchi o giardini pubblici. I cani di qualsiasi razza e indole devono essere tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Fanno eccezione, durante l'impiego, i cani da protezione e conduzione del bestiame, da soccorso, della polizia, delle guardie di confine, dell'esercito, i cani per disabili e quelli da caccia.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "secondo la segnaletica",
+      "text": "Il Municipio può proibire in ogni tempo l'accesso ai cani, anche se custoditi al guinzaglio, in determinate zone, strade o parchi pubblici, ponendo una segnaletica.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Aree di sfogo",
+      "wert": "sorveglianza costante",
+      "text": "Nelle zone periferiche o in aperta campagna devi esercitare una costante sorveglianza sul tuo cane. Anche lì devi evitare che possa nuocere o importunare altre persone o animali, in particolare sorvegliandolo, richiamandolo e, se necessario, mettendolo al guinzaglio.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere subito",
+      "text": "Raccogli subito gli escrementi del tuo cane sul suolo pubblico o aperto al pubblico transito e nei prati o pascoli agricoli. Porta sempre con te il materiale necessario. Chiudi gli escrementi in un sacchetto e depositali negli appositi contenitori o, se mancano, nei contenitori dei rifiuti.",
+      "quellen": [
+        "ti_personico_cani"
+      ]
+    }
+  ]
+}

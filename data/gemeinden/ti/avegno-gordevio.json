@@ -1,0 +1,60 @@
+{
+  "id": "avegno-gordevio",
+  "kanton": "ti",
+  "bfs": 5324,
+  "uebersetzt_aus": "it",
+  "original": "9c3f33db446b",
+  "name": "Avegno Gordevio",
+  "ort": "Avegno Gordevio",
+  "in_ort": "in Avegno Gordevio",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Wenn du in Avegno Gordevio wohnst, erhebt die Gemeinde jährlich eine Taxe von CHF 100 für jeden im Hunderegister eingetragenen Hund. Wenn du im zweiten Halbjahr zuziehst oder im ersten Halbjahr des Jahres wegziehst, wird die Taxe zu 50% erhoben. Du musst innert 30 Tagen nach der Zustellung zahlen. Das sieht die kommunale Verordnung vom 20. Januar 2026 vor.",
+      "quellen": [
+        "ti_avegnogordevio_tassa"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf öffentlichen Strassen, Plätzen und in Parks",
+      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen sowie in öffentlichen Parks und Gärten streunen zu lassen. Hunde jeder Rasse und jeden Wesens müssen ständig an der Leine geführt werden, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden. Ausgenommen sind im Einsatz zum Beispiel Herdenschutz- und Hütehunde, Rettungshunde, Polizeihunde und Hunde für Menschen mit Behinderung.",
+      "quellen": [
+        "ti_avegnogordevio_custodia"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "wo der Gemeinderat (Municipio) ein Schild anbringt",
+      "text": "Der Gemeinderat kann Hunden jederzeit den Zutritt zu bestimmten Zonen, Strassen, öffentlichen Parks oder Gärten verbieten, auch wenn sie beaufsichtigt und an der Leine geführt werden. Das Verbot gilt mit der entsprechenden Beschilderung.",
+      "quellen": [
+        "ti_avegnogordevio_custodia"
+      ]
+    },
+    {
+      "titel": "Freilaufzonen",
+      "wert": "der Gemeinderat kann sie festlegen",
+      "text": "Der Gemeinderat kann Freilaufzonen für Hunde festlegen, die abgegrenzt oder umzäunt und für die Öffentlichkeit beschildert sind. Auch in Randzonen oder auf offenem Land musst du ihn ständig beaufsichtigen.",
+      "quellen": [
+        "ti_avegnogordevio_custodia"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort einsammeln",
+      "text": "Du musst den Kot, den dein Hund auf öffentlichem oder dem öffentlichen Verkehr zugänglichem Boden, auf Wiesen und auf landwirtschaftlich genutzten Weiden hinterlässt, sofort mit Plastikbeuteln, Schaufel oder Ähnlichem einsammeln. Führe immer das nötige Material mit dir.",
+      "quellen": [
+        "ti_avegnogordevio_custodia"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "mindestens CHF 250 für nicht eingesammelten Kot",
+      "text": "Der Gemeinderat bestraft unter anderem das Fehlen der Leine, den nicht eingesammelten Kot und den Zutritt zu verbotenen Bereichen. Für nicht eingesammelten Kot beträgt die Mindestbusse CHF 250.",
+      "quellen": [
+        "ti_avegnogordevio_custodia"
+      ]
+    }
+  ]
+}

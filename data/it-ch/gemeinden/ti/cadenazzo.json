@@ -1,0 +1,45 @@
+{
+  "id": "cadenazzo",
+  "kanton": "ti",
+  "bfs": 5003,
+  "name": "Cadenazzo",
+  "ort": "Cadenazzo",
+  "in_ort": "a Cadenazzo",
+  "geprueft": "2026-12-18",
+  "einleitung": "A Cadenazzo le regole locali per i cani sono fissate nell'Ordinanza municipale sulla custodia dei cani, in vigore dal 1° gennaio 2026.",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 120 per cane e anno",
+      "text": "Se tieni un cane a Cadenazzo, paghi una tassa annuale di CHF 120 per ogni cane. L'importo comprende la quota cantonale di CHF 40 e CHF 25 per il Fondo per il soccorso degli animali. È fissato nell'Ordinanza municipale sulla custodia dei cani, in vigore dal 1° gennaio 2026.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "sempre, nei luoghi pubblici",
+      "text": "Nei luoghi frequentati dal pubblico o da altri animali (vie pubbliche, piazze, parchi, giardini e altri luoghi pubblici o aperti al pubblico) devi tenere il tuo cane sempre al guinzaglio, di qualsiasi razza e indole. Se le circostanze lo richiedono, il cane porta anche la museruola. Il Municipio può definire aree di svago per i cani, delimitate e segnalate: lì i cani possono stare senza guinzaglio.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere subito",
+      "text": "Devi raccogliere subito gli escrementi del tuo cane sul suolo pubblico o aperto al pubblico (marciapiedi, strade, piazzali, sentieri, parchi, percorso vita) e metterli nei cestini dei rifiuti o in quelli indicati. Altrimenti li porti a casa. Abbandonarli altrove è vietato. Devi avere sempre con te il materiale necessario. Le regole valgono anche per le proprietà private.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "parchi giochi e campi da gioco",
+      "text": "Nei parchi giochi e nei campi da gioco è vietato introdurre cani. Fanno eccezione i cani che accompagnano persone ipovedenti o che sono impiegati dalla polizia o dai servizi di vigilanza privata per motivi di servizio. Nei giardini pubblici i cani sono ammessi se li tieni sempre al guinzaglio. Il Municipio può inoltre vietare l'accesso ai cani, anche al guinzaglio, in luoghi pubblici segnalati. L'ordinanza sui parchi giochi, pubblicata dal 28 settembre al 27 ottobre 2022, è in vigore dalla fine della pubblicazione.",
+      "quellen": [
+        "ti_cadenazzo_cani",
+        "ti_cadenazzo_parchi"
+      ]
+    }
+  ]
+}

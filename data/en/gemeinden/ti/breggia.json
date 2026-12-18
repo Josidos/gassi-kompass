@@ -1,0 +1,53 @@
+{
+  "id": "breggia",
+  "kanton": "ti",
+  "bfs": 5269,
+  "uebersetzt_aus": "it",
+  "original": "2d63385d2bfc",
+  "name": "Breggia",
+  "ort": "Breggia",
+  "in_ort": "in Breggia",
+  "einleitung": "In Breggia, the tax, the keeping of dogs and the cleanliness of public areas are governed by the municipal ordinance adopted on 26 January 2026 and displayed on the noticeboard from 16 February 2026 to 17 March 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 115 per dog per year",
+      "text": "The municipality charges an annual tax of CHF 115 for each dog registered in the dog register. The tax must be paid within 30 days of notification.",
+      "quellen": [
+        "ti_breggia_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on roads, squares, in parks and school grounds",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times. Exceptions are, while working, livestock guardian and herding dogs, rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs. The municipal council (Municipio) can define marked-out and signposted off-leash areas: dogs may be off the leash there.",
+      "quellen": [
+        "ti_breggia_ordinanza"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "as indicated by signs",
+      "text": "The municipal council can ban dogs at any time, even if kept on a leash, from certain areas, streets, public parks or gardens. The ban is shown by signs.",
+      "quellen": [
+        "ti_breggia_ordinanza"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up immediately",
+      "text": "You must immediately pick up the dog mess your dog leaves on public land or land open to public traffic, using the most appropriate means (plastic bags, shovel, etc.), as well as in meadows or pastures used for farming. You must therefore always carry the necessary equipment. Sealed bags must be placed in the bins provided for this purpose or, if there are none, in the waste collection bins.",
+      "quellen": [
+        "ti_breggia_ordinanza"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the form provided",
+      "text": "The keeper of a new dog must register with the municipality using the form provided.",
+      "quellen": [
+        "ti_breggia_ordinanza"
+      ]
+    }
+  ]
+}

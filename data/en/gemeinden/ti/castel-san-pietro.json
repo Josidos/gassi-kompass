@@ -1,0 +1,53 @@
+{
+  "id": "castel-san-pietro",
+  "kanton": "ti",
+  "bfs": 5249,
+  "uebersetzt_aus": "it",
+  "original": "3c04aa7d064e",
+  "name": "Castel San Pietro",
+  "ort": "Castel San Pietro",
+  "in_ort": "in Castel San Pietro",
+  "einleitung": "In Castel San Pietro, the tax, the keeping of dogs and the cleanliness of public areas are governed by the municipal ordinance (municipal resolution of 11 May 2026), in force retroactively since 1 January 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 115 per dog per year",
+      "text": "The municipality charges an annual tax of CHF 115 for each dog registered in the dog database. The tax must be paid within 30 days of notification.",
+      "quellen": [
+        "ti_castelsanpietro_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on roads, squares, in parks and school grounds",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. Dogs of any breed, size and temperament must therefore be kept on a leash (lead) at all times, particularly in places frequented by the public or other animals. Exceptions are, while working, livestock guardian and herding dogs, rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs. The municipal council (Municipio) can define marked-out and signposted off-leash areas: dogs may be off the leash there.",
+      "quellen": [
+        "ti_castelsanpietro_ordinanza"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "as indicated by signs",
+      "text": "The municipal council can ban dogs at any time, even if kept on a leash, from certain areas, streets, public parks or gardens. The ban is shown by signs.",
+      "quellen": [
+        "ti_castelsanpietro_ordinanza"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up immediately",
+      "text": "You must immediately pick up the dog mess your dog leaves on public land or land open to public traffic, using the most appropriate means (plastic bags, shovel, etc.), as well as in meadows, pastures or fields used for farming. You must therefore always carry the necessary equipment. Sealed bags must be placed in the waste collection bins.",
+      "quellen": [
+        "ti_castelsanpietro_ordinanza"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "compulsory for dog owners",
+      "text": "Dog owners must register their dog with the municipality. First-time owners must show that they have attended the basic course on keeping dogs and have taken out liability insurance for a minimum of three million francs.",
+      "quellen": [
+        "ti_castelsanpietro_ordinanza"
+      ]
+    }
+  ]
+}

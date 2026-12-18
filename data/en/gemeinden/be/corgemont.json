@@ -1,0 +1,44 @@
+{
+  "id": "corgemont",
+  "kanton": "be",
+  "bfs": 431,
+  "uebersetzt_aus": "fr",
+  "original": "18e1063af4ed",
+  "name": "Corgémont (BE)",
+  "ort": "Corgémont",
+  "in_ort": "in Corgémont",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80 per dog per year",
+      "text": "The dog tax is charged from the age of 3 months. It is CHF 80 per dog per year. The municipality sends the invoice directly to the owners every year.",
+      "quellen": [
+        "be_corgemont_chiens"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "dogs kept on a leash (lead)",
+      "text": "Under the police regulations (règlement de police municipale de Corgémont, June 2007, in force since 1 July 2007), your dogs must be kept on a leash. The municipal council may designate by general ruling the places, squares and streets where dogs do not have to be kept on a leash.",
+      "quellen": [
+        "be_corgemont_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public spaces",
+      "text": "Your dog's mess must not soil public spaces. Owners take the necessary measures for this.",
+      "quellen": [
+        "be_corgemont_police"
+      ]
+    },
+    {
+      "titel": "Barking dogs",
+      "wert": "no disturbance of public peace and quiet",
+      "text": "Your dog must not disturb public peace and quiet with continuous barking.",
+      "quellen": [
+        "be_corgemont_police"
+      ]
+    }
+  ]
+}

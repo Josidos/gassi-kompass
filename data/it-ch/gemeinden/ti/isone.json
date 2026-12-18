@@ -1,0 +1,45 @@
+{
+  "id": "isone",
+  "kanton": "ti",
+  "bfs": 5009,
+  "name": "Isone",
+  "ort": "Isone",
+  "in_ort": "a Isone",
+  "geprueft": "2026-12-18",
+  "einleitung": "A Isone le regole locali per i cani sono fissate nell'Ordinanza municipale concernente i cani del 10 febbraio 2026, in vigore subito.",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Se vivi a Isone, il Comune preleva una tassa annuale di CHF 100 per ogni cane registrato nell'anagrafe canina (banca dati AMICUS). Nell'importo sono comprese le quote di CHF 40 per il Cantone e di CHF 25 per il Fondo per il soccorso degli animali. La tassa va pagata entro 30 giorni dalla notifica. Ordinanza del 10 febbraio 2026.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "sempre, per cani di ogni razza",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, sulle piazze, nelle aree scolastiche, nei campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza devono essere tenuti costantemente al guinzaglio. Fanno eccezione, durante l'impiego, i cani degli organi di polizia, doganali e dell'esercito, i cani per disabili, i cani da soccorso e quelli da caccia.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "secondo la segnaletica",
+      "text": "Il Municipio può proibire in ogni tempo l'accesso ai cani, anche se custoditi al guinzaglio, in determinate zone, strade, parchi o giardini pubblici, ponendo una segnaletica. Nei parchi giochi comunali, nei giardini pubblici e nei campi da gioco è vietato introdurre cani, salvo quelli che accompagnano persone ipovedenti o che sono impiegati dalla polizia o dai servizi di vigilanza privata per motivi di servizio. Nelle aree di svago i cani sono ammessi al guinzaglio e accompagnati da un adulto. L'ordinanza sui parchi giochi del 28 aprile 2026 è esposta agli albi dal 30 aprile 2026 per 30 giorni ed entra in vigore alla fine di questo periodo.",
+      "quellen": [
+        "ti_isone_cani",
+        "ti_isone_parchi"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere subito",
+      "text": "Raccogli subito gli escrementi del tuo cane sul suolo pubblico o aperto al pubblico transito, nei prati o pascoli agricoli e in qualsiasi altro luogo. Chiudili in un sacchetto e depositali negli appositi contenitori o, se mancano, nei contenitori dei rifiuti. Dove disponibili puoi usare i sacchetti dei distributori del Comune.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    }
+  ]
+}

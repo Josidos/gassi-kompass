@@ -1,0 +1,46 @@
+{
+  "id": "isone",
+  "kanton": "ti",
+  "bfs": 5009,
+  "uebersetzt_aus": "it",
+  "original": "98562e1d48fa",
+  "name": "Isone",
+  "ort": "Isone",
+  "in_ort": "à Isone",
+  "einleitung": "À Isone, les règles locales sur les chiens figurent dans l'Ordinanza municipale concernente i cani (ordonnance municipale concernant les chiens) du 10 février 2026, en vigueur immédiatement.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "Si vous habitez à Isone, la commune perçoit un impôt annuel de CHF 100 pour chaque chien enregistré dans le registre des chiens (base de données AMICUS). Le montant comprend les parts de CHF 40 pour le canton et de CHF 25 pour le fonds de secours aux animaux. L'impôt doit être payé dans les 30 jours suivant la notification. Ordonnance du 10 février 2026.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "toujours, pour les chiens de toute race",
+      "text": "Il est absolument interdit de laisser vagabonder des chiens sans surveillance sur les voies publiques, sur les places, dans les zones scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race doivent être tenus constamment en laisse. Font exception, pendant leur engagement, les chiens de la police, des douanes et de l'armée, les chiens pour personnes handicapées, les chiens de sauvetage et les chiens de chasse.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "selon la signalisation",
+      "text": "La Municipalité peut interdire en tout temps l'accès aux chiens, même tenus en laisse, dans certaines zones, rues, parcs ou jardins publics, en posant une signalisation. Dans les places de jeux communales, les jardins publics et les terrains de jeu, il est interdit d'introduire des chiens, sauf ceux qui accompagnent des personnes malvoyantes ou qui sont engagés par la police ou par des services de sécurité privés pour des raisons de service. Dans les espaces de liberté pour chiens, les chiens sont admis en laisse et accompagnés d'un adulte. L'ordonnance sur les places de jeux du 28 avril 2026 est affichée aux tableaux d'affichage dès le 30 avril 2026 pendant 30 jours et entre en vigueur à la fin de cette période.",
+      "quellen": [
+        "ti_isone_cani",
+        "ti_isone_parchi"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser tout de suite",
+      "text": "Ramassez tout de suite les crottes de votre chien sur le sol public ou ouvert au public, dans les prés ou pâturages agricoles et en tout autre lieu. Fermez-les dans un sac et déposez-les dans les récipients prévus ou, s'il n'y en a pas, dans les poubelles. Là où ils sont disponibles, vous pouvez utiliser les sacs des distributeurs de la commune.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    }
+  ]
+}

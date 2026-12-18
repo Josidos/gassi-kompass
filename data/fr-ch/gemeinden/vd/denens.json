@@ -1,0 +1,44 @@
+{
+  "id": "denens",
+  "kanton": "vd",
+  "bfs": 5631,
+  "name": "Denens",
+  "ort": "Denens",
+  "in_ort": "à Denens",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "voie publique, lieux accessibles au public, jardins, parcs, terrains de sport",
+      "text": "À Denens, sur la voie publique ou dans un lieu accessible au public, vous devez tenir votre chien en laisse, à moins qu'il ne soit suffisamment dressé pour se conduire de manière à ne pas importuner autrui. Dans les jardins, les parcs publics et les terrains de sport, les chiens doivent être tenus en laisse. La Municipalité détermine d'autres lieux où la laisse est obligatoire. Règlement de police approuvé par le Conseil d'Etat le 25 novembre 1998.",
+      "quellen": [
+        "vd_denens_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, magasins d'alimentation",
+      "text": "Il est interdit d'introduire des chiens dans les cimetières et dans les magasins d'alimentation. La Municipalité détermine les autres lieux et locaux dont l'accès est interdit aux chiens. Règlement de police approuvé par le Conseil d'Etat le 25 novembre 1998.",
+      "quellen": [
+        "vd_denens_police"
+      ]
+    },
+    {
+      "titel": "Propreté",
+      "wert": "voie publique, trottoirs, parcs et promenades",
+      "text": "Vous devez prendre toutes les mesures utiles pour empêcher vos animaux de salir la voie publique, notamment les trottoirs, les parcs et les promenades publics. Cette règle s'applique à tous les détenteurs d'animaux. Règlement de police approuvé par le Conseil d'Etat le 25 novembre 1998.",
+      "quellen": [
+        "vd_denens_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "greffe municipal, quinze jours",
+      "text": "Vous devez annoncer votre chien au greffe municipal dans les quinze jours dès son acquisition, ou dans les nonante jours dès sa naissance. Chaque chien doit porter un collier indiquant le nom et le domicile du propriétaire. Le contrôle des habitants tient le registre des chiens.",
+      "quellen": [
+        "vd_denens_police",
+        "vd_denens_controle"
+      ]
+    }
+  ]
+}

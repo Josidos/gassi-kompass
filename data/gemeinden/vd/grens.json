@@ -1,0 +1,53 @@
+{
+  "id": "grens",
+  "kanton": "vd",
+  "bfs": 5722,
+  "uebersetzt_aus": "fr",
+  "original": "c78857a96961",
+  "name": "Grens (VD)",
+  "ort": "Grens",
+  "in_ort": "in Grens",
+  "karten": [
+    {
+      "titel": "Gemeindesteuer",
+      "wert": "CHF 150",
+      "text": "Auf ihrer Seite «Chiens» (Hunde) nennt die Gemeinde eine Gemeindesteuer von CHF 150.",
+      "quellen": [
+        "vd_grens_services"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strassen und öffentlich zugängliche Orte",
+      "text": "Wenn du auf öffentlichen Strassen oder an öffentlich zugänglichen Orten mit einem Hund unterwegs bist, führst du ihn an der Leine. Der Gemeinderat (Municipalité) bestimmt die weiteren Orte, an denen Hunde an der Leine geführt werden müssen. Stand: Polizeireglement, vom Gemeindeparlament (Conseil général) am 12. Oktober 2010 verabschiedet.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe, Lebensmittelgeschäfte, Kulturen",
+      "text": "Es ist verboten, Hunde auf Friedhöfe und in Lebensmittelgeschäfte mitzunehmen. Verboten ist auch das Betreten von Obstkulturen, Rebbergen, Gemüsekulturen und Feldern auf dem Gemeindegebiet; die Regel nennt dabei insbesondere die Hunde. Der Gemeinderat bestimmt ausserdem die weiteren Orte und Räume, zu denen Hunde keinen Zutritt haben.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Strassen, Gehwege, Parks und Promenaden",
+      "text": "Du musst alle nötigen Massnahmen treffen, damit dein Tier die öffentlichen Strassen, insbesondere die Gehwege, die öffentlichen Parks und Promenaden, nicht verschmutzt.",
+      "quellen": [
+        "vd_grens_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "beim greffe municipal",
+      "text": "Nach dem Reglement meldest du deinen Hund innert 15 Tagen nach dem Erwerb oder innert 90 Tagen nach der Geburt beim greffe municipal an. Laut der Seite der Gemeinde meldest du ihn innert 15 Tagen nach dem Erwerb bei der Gemeindeverwaltung an und legst dabei das Impfbüchlein vor.",
+      "quellen": [
+        "vd_grens_police",
+        "vd_grens_services"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "vaux-sur-morges",
+  "kanton": "vd",
+  "name": "Vaux-sur-Morges (VD)",
+  "ort": "Vaux-sur-Morges",
+  "in_ort": "à Vaux-sur-Morges",
+  "bfs": 5650,
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et lieux accessibles au public",
+      "text": "Sur la voie publique et dans un lieu accessible au public, vous tenez votre chien en laisse, à moins qu'il ne soit suffisamment dressé pour se conduire de manière à ne pas importuner autrui. Stand: règlement de police approuvé par la Municipalité le 23 mai 2005.",
+      "quellen": [
+        "vd_vauxsurmorges_police"
+      ]
+    },
+    {
+      "titel": "Cimetière",
+      "wert": "chiens en laisse seulement",
+      "text": "Il est interdit de laisser pénétrer des animaux domestiques dans le cimetière, à l'exception des chiens tenus en laisse. La Municipalité détermine en outre les lieux, locaux ou manifestations dont l'accès est interdit aux chiens.",
+      "quellen": [
+        "vd_vauxsurmorges_police"
+      ]
+    },
+    {
+      "titel": "Déjections",
+      "wert": "voie publique, trottoirs, parcs et promenades, prairies",
+      "text": "Vous devez prendre toutes les mesures utiles pour empêcher votre animal de salir la voie publique, notamment les trottoirs, les parcs et les promenades publics, ainsi que les prairies où paissent les animaux, ou alors procéder au nettoyage. Les détenteurs d'animaux qui ramassent immédiatement les souillures ne sont pas punissables.",
+      "quellen": [
+        "vd_vauxsurmorges_police"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au greffe municipal",
+      "text": "Vous annoncez votre chien au greffe municipal dans les quinze jours dès son acquisition ou dans les nonante jours dès sa naissance.",
+      "quellen": [
+        "vd_vauxsurmorges_police"
+      ]
+    }
+  ]
+}

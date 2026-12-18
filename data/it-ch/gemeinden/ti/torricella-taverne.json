@@ -1,0 +1,52 @@
+{
+  "id": "torricella-taverne",
+  "kanton": "ti",
+  "bfs": 5227,
+  "name": "Torricella-Taverne",
+  "ort": "Torricella-Taverne",
+  "in_ort": "a Torricella-Taverne",
+  "geprueft": "2026-12-17",
+  "einleitung": "A Torricella-Taverne le regole di custodia dei cani sono fissate nell'ordinanza municipale adottata il 25 ottobre 2021, in vigore dal 1° gennaio 2022. La tassa sui cani è regolata da un'ordinanza separata, pubblicata dal 21 gennaio 2026 al 19 febbraio 2026.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane e anno",
+      "text": "Il Comune preleva una tassa annuale di CHF 100 per ogni cane registrato all'anagrafe canina con residenza a Torricella-Taverne. L'ordinanza è stata pubblicata agli albi dal 21 gennaio 2026 al 19 febbraio 2026 ed entra in vigore trascorso il periodo di pubblicazione.",
+      "quellen": [
+        "ti_torricella_tassa"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "su vie, piazze, parchi e aree scolastiche",
+      "text": "È vietato lasciare vagare i cani incustoditi sulle pubbliche vie, piazze, areali scolastici, campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza ed indole devono quindi essere tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Fanno eccezione, durante l'impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della Polizia, delle Guardie di Confine e dell'Esercito, i cani per i disabili e quelli da caccia. Nelle zone periferiche o in aperta campagna, per esempio sugli argini del fiume Vedeggio, devi esercitare una costante sorveglianza sul cane e, se opportuno, usare il guinzaglio. Ai pedoni e ai ciclisti è richiesta particolare attenzione.",
+      "quellen": [
+        "ti_torricella_custodia"
+      ]
+    },
+    {
+      "titel": "Pascoli e prati",
+      "wert": "vietato liberare i cani",
+      "text": "È vietato liberare i cani nei terreni privati adibiti al pascolo e allo sfalcio di fieno.",
+      "quellen": [
+        "ti_torricella_custodia"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "secondo la segnaletica",
+      "text": "Il Municipio può proibire in ogni tempo l'accesso ai cani, anche se custoditi al guinzaglio, in determinate zone, strade, parchi, giardini pubblici o edifici pubblici. Il divieto è indicato da una segnaletica specifica.",
+      "quellen": [
+        "ti_torricella_custodia"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da raccogliere, multa minima CHF 150",
+      "text": "Devi raccogliere immediatamente, con i mezzi più appropriati (sacchetti di plastica, paletta ecc.), gli escrementi lasciati dal tuo cane sul suolo pubblico o aperto al pubblico transito, come pure nei prati o pascoli utilizzati a scopo agricolo. Per questo devi avere sempre con te il materiale necessario. Per la mancata raccolta degli escrementi l'importo minimo della multa è di CHF 150.",
+      "quellen": [
+        "ti_torricella_custodia"
+      ]
+    }
+  ]
+}

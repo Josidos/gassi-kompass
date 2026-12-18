@@ -1,0 +1,44 @@
+{
+  "id": "rances",
+  "kanton": "vd",
+  "bfs": 5760,
+  "uebersetzt_aus": "fr",
+  "original": "3ada33a00205",
+  "name": "Rances",
+  "ort": "Rances",
+  "in_ort": "in Rances",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "öffentliche Strasse und öffentlich zugängliche Orte",
+      "text": "Auf öffentlicher Strasse und an einem öffentlich zugänglichen Ort führst du deinen Hund an der Leine. Bei Sportveranstaltungen, Aufführungen, Umzügen und anderen Veranstaltungen werden Hunde an der Leine geführt. Der Gemeinderat bestimmt die Orte und Veranstaltungen, zu denen Hunde keinen Zutritt haben. Stand: Polizeireglement, vom Gemeindeparlament am 20. Dezember 2001 angenommen.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Lebensmittelgeschäfte, Post, Schulen, Friedhof",
+      "text": "Es ist verboten, Hunde in Lebensmittelgeschäfte, Poststellen, Schulhöfe und Schulareale und den Friedhof mitzunehmen.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Gehwege, Spazierwege, Rabatten",
+      "text": "Es ist verboten, deinen Hund die Gehwege, die Türschwellen und die Hausfassaden, die öffentlichen Spazierwege, die Rabatten und die Blumenbeete, die zum öffentlichen Grund gehören, verschmutzen zu lassen.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Einwohnerkontrolle, innerhalb von 15 Tagen",
+      "text": "Du meldest deinen Hund innerhalb von 15 Tagen nach dem Erwerb bei der Einwohnerkontrolle an. Der Impfausweis des Hundes muss vorgelegt werden. Eine Meldung ist auch bei Schenkung oder Tod des Hundes nötig.",
+      "quellen": [
+        "vd_rances_inscription"
+      ]
+    }
+  ]
+}

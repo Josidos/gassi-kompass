@@ -1,0 +1,44 @@
+{
+  "id": "rances",
+  "kanton": "vd",
+  "bfs": 5760,
+  "uebersetzt_aus": "fr",
+  "original": "3ada33a00205",
+  "name": "Rances",
+  "ort": "Rances",
+  "in_ort": "in Rances",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "public road and places open to the public",
+      "text": "On the public road and in a place open to the public, you keep your dog on a leash (lead). At sporting events, shows, parades and other events, dogs are kept on a leash. The municipal council decides which places and events dogs are not allowed to enter. Version of the regulation: police regulation adopted by the municipal parliament on 20 December 2001.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "food shops, post office, schools, cemetery",
+      "text": "Dogs must not be brought into food shops, post offices, school yards and school grounds, or the cemetery.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Cleanliness",
+      "wert": "pavements, promenades, flower borders",
+      "text": "It is forbidden to let your dog soil the pavements, doorsteps and house façades, the public promenades, and the flower borders and flower beds that are part of public land.",
+      "quellen": [
+        "vd_rances_police"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "residents' registration office, within 15 days",
+      "text": "You register your dog with the residents' registration office within 15 days of acquiring it. The dog's vaccination record must be presented. A report is also required if the dog is given away or dies.",
+      "quellen": [
+        "vd_rances_inscription"
+      ]
+    }
+  ]
+}

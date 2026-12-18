@@ -1,0 +1,46 @@
+{
+  "id": "isone",
+  "kanton": "ti",
+  "bfs": 5009,
+  "uebersetzt_aus": "it",
+  "original": "98562e1d48fa",
+  "name": "Isone",
+  "ort": "Isone",
+  "in_ort": "in Isone",
+  "einleitung": "In Isone stehen die lokalen Regeln für Hunde in der Ordinanza municipale concernente i cani (Gemeindeverordnung über die Hunde) vom 10. Februar 2026, die sofort gilt.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Wenn du in Isone wohnst, erhebt die Gemeinde eine jährliche Steuer von CHF 100 für jeden Hund, der im Hunderegister (Datenbank AMICUS) eingetragen ist. Im Betrag sind die Anteile von CHF 40 für den Kanton und von CHF 25 für den Tierhilfefonds enthalten. Die Steuer ist innerhalb von 30 Tagen nach der Mitteilung zu bezahlen. Verordnung vom 10. Februar 2026.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "immer, für Hunde jeder Rasse",
+      "text": "Es ist strikt verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, auf Plätzen, in Schularealen, auf offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Gärten herumstreunen zu lassen. Hunde jeder Rasse müssen ständig an der Leine geführt werden. Ausgenommen sind im Einsatz die Hunde der Polizei, des Zolls und der Armee, Hunde für Menschen mit Behinderung, Rettungshunde und Jagdhunde.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "gemäss Beschilderung",
+      "text": "Der Gemeinderat (Municipio) kann Hunden jederzeit den Zutritt zu bestimmten Zonen, Strassen, Parks oder öffentlichen Gärten verbieten, auch wenn sie an der Leine geführt werden, und dazu Schilder aufstellen. Auf den gemeindeeigenen Spielplätzen, in öffentlichen Gärten und auf Spielfeldern ist es verboten, Hunde mitzubringen, ausser Hunden, die sehbehinderte Personen begleiten oder die von der Polizei oder von privaten Sicherheitsdiensten aus dienstlichen Gründen eingesetzt werden. In den Freilaufzonen sind Hunde an der Leine und in Begleitung einer erwachsenen Person erlaubt. Die Verordnung über die Spielplätze vom 28. April 2026 hängt ab dem 30. April 2026 während 30 Tagen an den Anschlagbrettern aus und tritt am Ende dieser Frist in Kraft.",
+      "quellen": [
+        "ti_isone_cani",
+        "ti_isone_parchi"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort aufnehmen",
+      "text": "Nimm den Kot deines Hundes auf öffentlichem oder öffentlich zugänglichem Boden, auf landwirtschaftlichen Wiesen oder Weiden und an jedem anderen Ort sofort auf. Verschliesse ihn in einem Beutel und wirf ihn in die dafür vorgesehenen Behälter oder, wenn es keine gibt, in die Abfallbehälter. Wo vorhanden, kannst du die Beutel aus den Spendern der Gemeinde verwenden.",
+      "quellen": [
+        "ti_isone_cani"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cadenazzo",
+  "kanton": "ti",
+  "bfs": 5003,
+  "uebersetzt_aus": "it",
+  "original": "07f58a0c69c0",
+  "name": "Cadenazzo",
+  "ort": "Cadenazzo",
+  "in_ort": "in Cadenazzo",
+  "einleitung": "In Cadenazzo stehen die lokalen Regeln für Hunde in der Ordinanza municipale sulla custodia dei cani (Gemeindeverordnung über die Hundehaltung), die seit 1. Januar 2026 gilt.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Wenn du in Cadenazzo einen Hund hältst, zahlst du eine jährliche Steuer von CHF 120 pro Hund. Der Betrag enthält den Kantonsanteil von CHF 40 und CHF 25 für den Tierhilfefonds. Er ist in der Ordinanza municipale sulla custodia dei cani festgelegt, die seit 1. Januar 2026 gilt.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "immer, an öffentlichen Orten",
+      "text": "An Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden (öffentliche Strassen, Plätze, Parks, Gärten und andere öffentliche oder öffentlich zugängliche Orte), musst du deinen Hund immer an der Leine führen, egal welche Rasse und welches Wesen. Wenn die Umstände es verlangen, trägt der Hund auch einen Maulkorb. Der Gemeinderat (Municipio) kann abgegrenzte und beschilderte Freilaufzonen für Hunde festlegen: Dort dürfen Hunde ohne Leine sein.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort aufnehmen",
+      "text": "Du musst den Kot deines Hundes auf öffentlichem oder öffentlich zugänglichem Boden (Gehwege, Strassen, Plätze, Wege, Parks, Vitaparcours) sofort aufnehmen und in die Abfallkörbe oder in die dafür bezeichneten Behälter werfen. Sonst nimmst du ihn mit nach Hause. Ihn anderswo liegen zu lassen ist verboten. Du musst das nötige Material immer dabeihaben. Die Regeln gelten auch für Privatgrundstücke.",
+      "quellen": [
+        "ti_cadenazzo_cani"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielplätze und Spielfelder",
+      "text": "Auf Spielplätzen und Spielfeldern ist es verboten, Hunde mitzubringen. Ausgenommen sind Hunde, die sehbehinderte Personen begleiten oder die von der Polizei oder von privaten Sicherheitsdiensten aus dienstlichen Gründen eingesetzt werden. In öffentlichen Gärten sind Hunde erlaubt, wenn du sie immer an der Leine führst. Der Gemeinderat kann ausserdem den Zutritt für Hunde, auch an der Leine, an signalisierten öffentlichen Orten verbieten. Die Verordnung über die Spielplätze, die vom 28. September bis 27. Oktober 2022 veröffentlicht war, gilt seit dem Ende der Veröffentlichung.",
+      "quellen": [
+        "ti_cadenazzo_cani",
+        "ti_cadenazzo_parchi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "schwadernau",
+  "kanton": "be",
+  "bfs": 748,
+  "name": "Schwadernau",
+  "ort": "Schwadernau",
+  "in_ort": "in Schwadernau",
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "öffentlich zugängliche Anlagen",
+      "text": "In öffentlich zugänglichen Anlagen führst du deinen Hund an der Leine. Der Gemeinderat kann auch für einzelne öffentliche Plätze, Wege oder Strassen oder für das ganze Gemeindegebiet generellen Leinenzwang verfügen. Auf Privatgrund darfst du deinen Hund ohne Einwilligung des Grundbesitzers nicht unbeaufsichtigt laufen lassen. Stand: Ortspolizeireglement, gültig ab 19. Juni 2008.",
+      "quellen": [
+        "be_schwadernau_polr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "öffentliche Kinderspielplätze",
+      "text": "Auf öffentlichen Kinderspielplätzen sind Hunde nicht erlaubt. Stand: Ortspolizeireglement, gültig ab 19. Juni 2008.",
+      "quellen": [
+        "be_schwadernau_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "unverzüglich beseitigen",
+      "text": "Du sorgst dafür, dass dein Hund Gehwege, Park- und Sportanlagen, Spielplätze, fremde Gärten und landwirtschaftliche Kulturen nicht verunreinigt. Hat er an ungeeigneter Stelle sein Geschäft verrichtet, beseitigst du es unverzüglich.",
+      "quellen": [
+        "be_schwadernau_polr"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "zwischen CHF 50 und CHF 150, Stichtag 1. August",
+      "text": "Für jeden Hund, der älter als sechs Monate ist, schuldest du die Hundetaxe. Stichtag ist der 1. August. Der Gemeinderat legt die Höhe pro Hund jedes Jahr beim Voranschlag zwischen CHF 50 und CHF 150 fest. Den genauen Betrag nennt das Reglement nicht. Die Gemeindeverwaltung stellt die Taxe jährlich in Rechnung, zahlbar innert 30 Tagen. Auf Gesuch befreit werden speziell ausgebildete Hunde, wenn du die Ausbildung nachweist. Stand: Hundetaxe-Reglement, Beschluss der Gemeindeversammlung vom 20. Juni 2013.",
+      "quellen": [
+        "be_schwadernau_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Gemeindeschreiberei, Datenbank AMICUS",
+      "text": "Du meldest deinen Hund unmittelbar nach der Anschaffung zur Aufnahme ins Register der Gemeinde. Verkaufte oder verstorbene Hunde meldest du ohne Verzug auf der Gemeindeverwaltung ab. Änderungen kannst du als Hundehalter direkt in der Datenbank AMICUS vornehmen. Bei der ersten Anmeldung brauchst du eine Personennummer, dafür wendest du dich an die Gemeindeschreiberei.",
+      "quellen": [
+        "be_schwadernau_hundetaxe",
+        "be_schwadernau_schalter"
+      ]
+    }
+  ]
+}

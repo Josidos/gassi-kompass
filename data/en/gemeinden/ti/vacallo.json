@@ -1,0 +1,53 @@
+{
+  "id": "vacallo",
+  "kanton": "ti",
+  "bfs": 5268,
+  "uebersetzt_aus": "it",
+  "original": "d64011b9d49d",
+  "name": "Vacallo",
+  "ort": "Vacallo",
+  "in_ort": "in Vacallo",
+  "einleitung": "In Vacallo, the rules for keeping dogs and the tax are laid down in the municipal ordinance of 14 April 2026, displayed on the noticeboard from 14 April 2026 to 15 May 2026 and in force once the publication period has ended.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 115 per dog per year",
+      "text": "The municipality charges an annual tax of CHF 115 for each dog registered in the dog register and resident in Vacallo. The tax must be paid within 30 days of notification.",
+      "quellen": [
+        "ti_vacallo_custodia"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "in places frequented by the public or other animals",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times in places frequented by the public or other animals. Exceptions are, only while working, livestock guardian and herding dogs, rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs. In outlying areas or open countryside, you must keep constant watch over your dog and, if necessary, call it back and put it on a leash.",
+      "quellen": [
+        "ti_vacallo_custodia"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "as indicated by signs",
+      "text": "The municipal council (Municipio) can ban dogs at any time, even if kept on a leash, from certain areas, streets, public parks or gardens. The ban is shown by signs.",
+      "quellen": [
+        "ti_vacallo_custodia"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up immediately",
+      "text": "You must immediately pick up the dog mess your dog leaves on public land or land open to public traffic, using the most appropriate means, as well as in meadows or pastures used for farming. You must therefore always carry the necessary equipment. Sealed bags must be placed in the bins provided for this purpose or, if there are none, in the waste bins.",
+      "quellen": [
+        "ti_vacallo_custodia"
+      ]
+    },
+    {
+      "titel": "Off-leash area",
+      "wert": "Ponte del Picio area, from 07.00 to 22.00",
+      "text": "In the fenced area of plot no. 814 in the Ponte del Picio area, dogs may be let off the leash or have their muzzle removed, under the control and full responsibility of the owner. Dogs must be on a leash at the entrance and exit. The area can be used from 07.00 to 22.00. The owner must be at least 16 years old or accompanied by an adult, and must pick up the dog mess and place it in the bin provided. The ordinance dates from 9 February 2015.",
+      "quellen": [
+        "ti_vacallo_svago"
+      ]
+    }
+  ]
+}
