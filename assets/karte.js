@@ -83,6 +83,32 @@
     zeigeInfo(form.zone);
   }
 
+  // Überlappen sich Flächen, gilt die strengste: Hundeverbot vor Leinenpflicht vor Freilauf. Ein Tipp trifft sonst
+  // die oberste Fläche, und Verbote liegen zuunterst (Befund des Prüfers vom 18. Dezember 2026).
+  function strenge(z) { return ART[z.z] === 'verbot' ? 2 : ART[z.z] === 'leine' ? 1 : 0; }
+  function imRing(r, lat, lng) {
+    var drin = false;
+    for (var i = 0, k = r.length - 1; i < r.length; k = i++) {
+      if ((r[i][0] > lat) !== (r[k][0] > lat) && lng < (r[k][1] - r[i][1]) * (lat - r[i][0]) / (r[k][0] - r[i][0]) + r[i][1]) drin = !drin;
+    }
+    return drin;
+  }
+  function enthaelt(form, ll) {
+    if (!form.getBounds().contains(ll)) return false;
+    return form.teile.some(function (teil) {
+      var drin = false;
+      teil.forEach(function (r) { if (imRing(r, ll.lat, ll.lng)) drin = !drin; });
+      return drin;
+    });
+  }
+  function strengsteAn(form, ll) {
+    var beste = form;
+    formen.forEach(function (f) {
+      if (strenge(f.zone) > strenge(beste.zone) && karte.hasLayer(gruppen[ART[f.zone.z]]) && enthaelt(f, ll)) beste = f;
+    });
+    return beste;
+  }
+
   function zeigeZone(form) {
     karte.fitBounds(form.getBounds().pad(0.6), { maxZoom: 17, animate: !ruhig });
     waehle(form);
@@ -107,11 +133,14 @@
     stil.leinwand = L.canvas({ padding: 0.3, tolerance: 8 });
     ['verbot', 'leine', 'frei'].forEach(function (art) { gruppen[art] = L.layerGroup().addTo(karte); });
     daten.zonen.forEach(function (z, i) {
-      var form = L.polygon(z.g.map(function (teil) { return teil.map(ring); }), stil(z.z, false));
+      var teile = z.g.map(function (teil) { return teil.map(ring); });
+      var form = L.polygon(teile, stil(z.z, false));
       form.zone = z;
+      form.teile = teile;
       form.on('click', function (ereignis) {
         L.DomEvent.stopPropagation(ereignis);
-        if (ART[z.z] === 'frei' && karte.getZoom() < 15) zeigeZone(form); else waehle(form);
+        var ziel = strengsteAn(form, ereignis.latlng);
+        if (ART[ziel.zone.z] === 'frei' && karte.getZoom() < 15) zeigeZone(ziel); else waehle(ziel);
       });
       formen[i] = form;
     });

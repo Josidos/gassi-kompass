@@ -430,6 +430,23 @@ function datei(url) {
         const nach = await p.evaluate(() => ({ zoom: document.querySelector('[data-karte]')._karte.getZoom(), info: document.querySelector('[data-karte-info]').hidden ? '' : document.querySelector('[data-karte-info]').textContent }));
         if (nach.zoom < 15 || !nach.info.includes(frei.n)) fehler.push(`${s}: Ein Tipp auf den Punkt der Freilaufzone «${frei.n}» holt sie nicht heran (Zoom ${nach.zoom})`);
       }
+      // Überlappen sich Flächen, nennt ein Tipp die strengste: An beiden Punkten liegt eine Leinenpflicht über einem Hundeverbot
+      if (k.stand === 'bereit' && s.endsWith('/zh/zuerich/karte/')) {
+        const T = JSON.parse(await p.getAttribute('[data-karte]', 'data-texte'));
+        for (const [lat, lng, name] of [[47.379713, 8.513575, 'Bullingerhof'], [47.402411, 8.592179, 'Heerenschürli Sportanlage Umgebung']]) {
+          await p.locator('.karte-blatt').scrollIntoViewIfNeeded();
+          const wo = await p.evaluate(([a, b]) => {
+            const karte = document.querySelector('[data-karte]')._karte;
+            karte.setView([a, b], 18, { animate: false });
+            const q = karte.latLngToContainerPoint([a, b]), f = document.querySelector('.karte-blatt').getBoundingClientRect();
+            return { x: f.left + q.x, y: f.top + q.y };
+          }, [lat, lng]);
+          await p.mouse.click(wo.x, wo.y);
+          await p.waitForFunction(() => !document.querySelector('[data-karte-info]').hidden, null, { timeout: 5000 }).catch(() => {});
+          const z = await p.evaluate(() => { const x = document.querySelector('[data-karte-info]'); return x.hidden ? null : [x.querySelector('h3').textContent, x.querySelector('p').textContent]; });
+          if (!z || z[0] !== name || z[1] !== T.zone['1']) fehler.push(`${s}: Ein Tipp bei ${lat}, ${lng} zeigt «${z ? z.join(': ') : 'nichts'}» statt «${name}: ${T.zone['1']}»`);
+        }
+      }
       // Nach dem Laden hat jeder Eintrag der Liste «Auf der Karte zeigen»: Der Knopf zeigt die Fläche an
       const zlZeige = await p.$$eval('.zl-zeige', xs => xs.length);
       if (zlZeige !== soll) fehler.push(`${s}: ${zlZeige} Knöpfe «Auf der Karte zeigen» in der Liste, soll ${soll}`);
