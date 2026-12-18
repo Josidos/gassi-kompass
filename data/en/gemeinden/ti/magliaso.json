@@ -1,0 +1,45 @@
+{
+  "id": "magliaso",
+  "kanton": "ti",
+  "bfs": 5193,
+  "uebersetzt_aus": "it",
+  "original": "6a400c7dd2cf",
+  "name": "Magliaso",
+  "ort": "Magliaso",
+  "in_ort": "in Magliaso",
+  "einleitung": "In Magliaso, the local dog rules are set out in the Ordinanza municipale sui cani (municipal ordinance on dogs) of 13 April 2026 and in the Ordinanza municipale concernente la tassa sui cani (municipal ordinance on the dog tax) of 2 February 2026.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 90 per dog and year",
+      "text": "In Magliaso, the dog tax is CHF 90 per year for every dog entered in the dog register and resident in the municipality. Of this amount, CHF 40 goes to the canton and CHF 25 to the animal relief fund. The tax must be paid within 30 days of notification. Status of the ordinance: 2 February 2026.",
+      "quellen": [
+        "ti_magliaso_tassa"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "at all times, throughout the municipality",
+      "text": "Under the Ordinanza municipale sui cani (13 April 2026), you must keep your dog, of any size, on a leash (lead) at all times throughout the municipality. It is forbidden to let dogs roam unsupervised on public land or on private land open to public traffic. Exceptions, while on duty, are livestock guardian and herding dogs, search and rescue dogs, dogs of the police, the border guard and the army, dogs for people with disabilities and hunting dogs.",
+      "quellen": [
+        "ti_magliaso_ordinanza"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "recreation areas (schools, playgrounds), sports ground",
+      "text": "Under the Ordinanza municipale sui cani (13 April 2026), it is forbidden to walk your dog on the green spaces of recreation areas (schools, playgrounds), on the sports ground and wherever the relevant signs are posted. The municipal council (Municipio) can also ban dogs from other places at any time by putting up the appropriate signs.",
+      "quellen": [
+        "ti_magliaso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up immediately",
+      "text": "Under the Ordinanza municipale sui cani (13 April 2026), you must pick up immediately, with the most suitable means (plastic bags, shovel, etc.), the mess your dog leaves on public land or land open to public traffic, as well as in meadows or pastures used for farming. For this you must always carry the necessary material with you. The dog mess, closed in bags, goes into the containers provided.",
+      "quellen": [
+        "ti_magliaso_ordinanza"
+      ]
+    }
+  ]
+}

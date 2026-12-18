@@ -1,0 +1,53 @@
+{
+  "id": "dintikon",
+  "kanton": "ag",
+  "bfs": 4194,
+  "uebersetzt_aus": "de",
+  "original": "9e6bb6841e37",
+  "name": "Dintikon",
+  "ort": "Dintikon",
+  "in_ort": "in Dintikon",
+  "einleitung": "On its «Tiere» (animals) page, Dintikon states the dog tax, registration with the Einwohnerkontrolle (residents' registration office) and the rules from the municipality's Polizeireglement (police regulations) and the Reglement über die Benützung der Schul-, Sport- und Freizeitanlagen (regulations on the use of school, sports and leisure facilities).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120, invoice at the start of May",
+      "text": "The dog tax is CHF 120. The finance department (Abteilung Finanzen) invoices it every year at the start of May. All dogs from the age of three months must be registered, including those bred by their owners.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the Einwohnerkontrolle",
+      "text": "First-time owners register in advance with the Einwohnerkontrolle of their place of residence. It enters the personal details in the central dog database Amicus. The user data then arrive by post or e-mail, and the dog is registered through the vet. You report changes of name and address directly to the Einwohnerkontrolle Dintikon.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up dog mess, fixed penalty of CHF 100",
+      "text": "Picking up dog mess in residential and farming areas and along roads and paths is compulsory. If you ignore this, you can be given a fixed penalty of CHF 100. Under the municipality's Polizeireglement, you must pick up animal droppings on public land and dispose of them properly.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "on public facilities",
+      "text": "On the municipality's school, sports and leisure facilities, you keep your dog on a leash (lead). This is stated in the regulations on the use of these facilities.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "playing fields, sports turf, all-weather pitches, sand areas",
+      "text": "Dogs are not allowed on the playing fields, the sports turf, the all-weather pitches and the sand areas. You also do not take them into public rooms. This is stated in the regulations on the use of the school, sports and leisure facilities of the municipality of Dintikon.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    }
+  ]
+}

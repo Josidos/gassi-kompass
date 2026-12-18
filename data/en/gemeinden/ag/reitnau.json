@@ -1,0 +1,45 @@
+{
+  "id": "reitnau",
+  "kanton": "ag",
+  "bfs": 4281,
+  "uebersetzt_aus": "de",
+  "original": "152349680dee",
+  "name": "Reitnau",
+  "ort": "Reitnau",
+  "in_ort": "in Reitnau",
+  "einleitung": "In Reitnau, the rules for dogs are in the Polizeireglement (police regulations) of the contracting municipalities of the Regionalpolizei Zofingen (regional police) (of 1 July 2014, as at 1 January 2020) and the Bestattungs- und Friedhofsreglement (regulations on burials and cemeteries) of the municipalities of Reitnau and Wiliberg (of 1 January 2019).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "streets, squares, cemetery, playgrounds, sports grounds, school grounds and parks",
+      "text": "Under the Polizeireglement (police regulations) of the contracting municipalities of the Regionalpolizei Zofingen (regional police) (of 1 July 2014, as at 1 January 2020), you must not let your dog run around unsupervised. On busy roads, on cycle paths and footpaths and on squares, in the cemetery and in public playgrounds, sports grounds, school grounds and parks, you must keep it on a leash (lead). In the forest, hunting law applies.",
+      "quellen": [
+        "ag_reitnau_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up and dispose of",
+      "text": "Under the Polizeireglement of the contracting municipalities of the Regionalpolizei Zofingen (of 1 July 2014, as at 1 January 2020), as an animal owner you must make sure that public land and other people's private land, outside specially provided areas, is not soiled by your animal. You are obliged to pick up the dog mess and dispose of it properly.",
+      "quellen": [
+        "ag_reitnau_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "Under the Bestattungs- und Friedhofsreglement (regulations on burials and cemeteries) of the municipalities of Reitnau and Wiliberg (of 1 January 2019), taking dogs into the cemetery is prohibited.",
+      "quellen": [
+        "ag_reitnau_friedhof"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 for a dog off the leash in certain places",
+      "text": "Under the Ordnungsbussenkatalog (catalogue of fixed penalties) of the Polizeireglement of the contracting municipalities of the Regionalpolizei Zofingen (as at 1 January 2020), the fine is CHF 100 if you do not keep a dog on a leash on busy roads, in the cemetery, on playgrounds, sports grounds and school grounds. The fine amounts apply to a first offence.",
+      "quellen": [
+        "ag_reitnau_polizeireglement"
+      ]
+    }
+  ]
+}

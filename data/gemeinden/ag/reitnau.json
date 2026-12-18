@@ -1,0 +1,44 @@
+{
+  "id": "reitnau",
+  "kanton": "ag",
+  "bfs": 4281,
+  "name": "Reitnau",
+  "ort": "Reitnau",
+  "in_ort": "in Reitnau",
+  "geprueft": "2026-12-17",
+  "einleitung": "In Reitnau gelten für Hunde das Polizeireglement der Vertragsgemeinden der Regionalpolizei Zofingen (vom 1. Juli 2014, Stand 1. Januar 2020) und das Bestattungs- und Friedhofsreglement der Gemeinden Reitnau und Wiliberg (vom 1. Januar 2019).",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Friedhof, Spiel-, Sport-, Schul- und Parkanlagen",
+      "text": "Nach dem Polizeireglement der Vertragsgemeinden der Regionalpolizei Zofingen (vom 1. Juli 2014, Stand 1. Januar 2020) darfst Du Deinen Hund nicht unbeaufsichtigt laufen lassen. Auf verkehrsreichen Strassen, auf Rad- und Gehwegen sowie Plätzen, auf dem Friedhof und in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen musst Du ihn an der Leine führen. Im Wald gilt das Jagdrecht.",
+      "quellen": [
+        "ag_reitnau_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und beseitigen",
+      "text": "Nach dem Polizeireglement der Vertragsgemeinden der Regionalpolizei Zofingen (vom 1. Juli 2014, Stand 1. Januar 2020) musst Du als Tierhalter dafür sorgen, dass der öffentliche und fremde private Grund ausserhalb besonders eingerichteter Plätze nicht durch Dein Tier verunreinigt wird. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu beseitigen.",
+      "quellen": [
+        "ag_reitnau_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Nach dem Bestattungs- und Friedhofsreglement der Gemeinden Reitnau und Wiliberg (vom 1. Januar 2019) ist das Mitnehmen von Hunden auf den Friedhof verboten.",
+      "quellen": [
+        "ag_reitnau_friedhof"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100 für Hund ohne Leine an bestimmten Orten",
+      "text": "Nach dem Ordnungsbussenkatalog zum Polizeireglement der Vertragsgemeinden der Regionalpolizei Zofingen (Stand 1. Januar 2020) beträgt die Busse CHF 100, wenn Du einen Hund nicht an der Leine führst auf verkehrsreichen Strassen, im Friedhof, auf Spiel-, Sport- und Schulanlagen. Die Bussenbeträge gelten bei erstmaliger Gesetzesübertretung.",
+      "quellen": [
+        "ag_reitnau_polizeireglement"
+      ]
+    }
+  ]
+}

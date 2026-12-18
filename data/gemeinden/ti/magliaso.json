@@ -1,0 +1,45 @@
+{
+  "id": "magliaso",
+  "kanton": "ti",
+  "bfs": 5193,
+  "uebersetzt_aus": "it",
+  "original": "6a400c7dd2cf",
+  "name": "Magliaso",
+  "ort": "Magliaso",
+  "in_ort": "in Magliaso",
+  "einleitung": "In Magliaso stehen die lokalen Regeln für Hunde in der Ordinanza municipale sui cani (Verordnung des Gemeinderats über die Hunde) vom 13. April 2026 und in der Ordinanza municipale concernente la tassa sui cani (Verordnung des Gemeinderats über die Hundesteuer) vom 2. Februar 2026.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 90 pro Hund und Jahr",
+      "text": "In Magliaso beträgt die Hundesteuer CHF 90 pro Jahr für jeden im Hunderegister eingetragenen Hund mit Wohnsitz in der Gemeinde. Von diesem Betrag gehen CHF 40 an den Kanton und CHF 25 an den Tierhilfefonds. Die Steuer ist innert 30 Tagen nach der Mitteilung zu bezahlen. Stand der Verordnung: 2. Februar 2026.",
+      "quellen": [
+        "ti_magliaso_tassa"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "ständig, auf dem ganzen Gemeindegebiet",
+      "text": "Nach der Ordinanza municipale sui cani (13. April 2026) musst du deinen Hund, gleich welcher Grösse, auf dem ganzen Gemeindegebiet ständig an der Leine führen. Es ist verboten, Hunde unbeaufsichtigt auf öffentlichem Grund oder auf privatem Grund, der dem öffentlichen Verkehr offensteht, frei herumlaufen zu lassen. Ausgenommen sind, während des Einsatzes, Herdenschutz- und Hirtenhunde, Rettungshunde, Hunde der Polizei, des Grenzwachtkorps und der Armee, Hunde für Menschen mit Behinderung und Jagdhunde.",
+      "quellen": [
+        "ti_magliaso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Freizeitanlagen (Schulen, Spielplätze), Sportplatz",
+      "text": "Nach der Ordinanza municipale sui cani (13. April 2026) ist es verboten, den Hund auf den Grünflächen der Freizeitanlagen (Schulen, Spielplätze), auf dem Sportplatz und dort, wo die entsprechende Beschilderung angebracht ist, spazieren zu führen. Der Gemeinderat (Municipio) kann ausserdem jederzeit den Zutritt für Hunde an anderen Orten mit einer entsprechenden Beschilderung verbieten.",
+      "quellen": [
+        "ti_magliaso_ordinanza"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort einsammeln",
+      "text": "Nach der Ordinanza municipale sui cani (13. April 2026) musst du den Kot, den dein Hund auf öffentlichem Grund oder auf Boden, der dem öffentlichen Verkehr offensteht, hinterlassen hat, sowie auf landwirtschaftlich genutzten Wiesen oder Weiden sofort mit den geeignetsten Mitteln (Plastikbeutel, Schaufel usw.) einsammeln. Dafür musst du immer das nötige Material bei dir haben. Der Kot gehört, in Beutel verpackt, in die dafür vorgesehenen Behälter.",
+      "quellen": [
+        "ti_magliaso_ordinanza"
+      ]
+    }
+  ]
+}

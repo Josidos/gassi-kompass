@@ -2,6 +2,11 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, Stapel 15 und 16
+
+- 6 weitere Gemeinden in vier Sprachen, jetzt 429: Schöftland, Dintikon, Reitnau, Sils im Domleschg, Magliaso, Aranno.
+- Zu wenig lokale Angaben: Lengnau (AG), Endingen, Kradolf-Schönenberg, Romont (BE), Echarlens, Meggen, Martigny-Combe, Egg, Oberhofen am Thunersee, Wil (SG), Curtilles, Sévaz, Montricher, Belmont-sur-Lausanne, Ried bei Kerzers, Courchavon, Oberrieden, Cugnasco-Gerra, Servion, Roggenburg, Oberhünigen, Saint-Léonard, Vuisternens-devant-Romont, Saint-Cergue, Cheyres-Châbles, Wald (BE), Arnex-sur-Nyon, Etoy, Rueyres, Crassier. Bei mehreren liegt das Reglement nur als Scan ohne Text vor.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 13 und 14
 
 - 10 weitere Gemeinden in vier Sprachen, jetzt 423: Dittingen, Luzein, Laténa, L'Isle, Fislisbach, Liedertswil, Thürnen, Rechthalten, Fräschels, Lungern.
@@ -39,11 +44,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Zwei Varianten gebaut, Joss wählte die ruhige ohne 3D («b»). Die Variante mit 3D beim Scrollen war gekippt schlechter lesbar.
 - Unabhängige Prüfung: freigeben mit Korrekturen, 8 Befunde behoben (unter anderem Obwalden als «je nach Gemeinde», Rost und Grün auch in der Punktgrösse verschieden, Dunkelmodus).
 - `<lastmod>` neu nur für die vier Startseiten. Bau, `tests/seiten.js` und `tests/tippflaechen.js` fehlerfrei.
-
-## 2026-12-18: Alle Gemeinden, Stapel 6
-
-- Neu, in allen vier Sprachen, 23 Gemeinden: Uebeschi, Aarberg, Court, Grandval (BE); Bubendorf (BL); Kölliken, Kallern, Böttstein, Neuenhof (AG); Churwalden (GR); Buchs (SG); Bovernier, Mont-Noble, Val-d'Illiez (VS); Cuarnens, Ropraz, Saint-Sulpice, Hermenches (VD); Grandvillard, Saint-Aubin, Hauteville, Givisiez, Sâles (FR). Damit 363 Gemeinden.
-- Ropraz: Leinenzeit im Wald aus dem Reglement 2004 (15. April bis 30. Juni) weggelassen, weil heute die längere Kantonsregel gilt.
-- Bubendorf, Hermenches: zwei Beträge mit Beleg (Merkblatt und Reglement, Seite der Gemeinde mit Betrag 2026).
-- Zu wenig belegte lokale Angaben, keine Seite: Saint-Prex, Essertines-sur-Yverdon, Chéserex, Saint-Livres (VD); Grimisuat (VS); Vinelz (BE); Oberhof, Gansingen (AG); Pfyn (TG).
 

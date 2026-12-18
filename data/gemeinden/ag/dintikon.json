@@ -1,0 +1,52 @@
+{
+  "id": "dintikon",
+  "kanton": "ag",
+  "bfs": 4194,
+  "name": "Dintikon",
+  "ort": "Dintikon",
+  "in_ort": "in Dintikon",
+  "geprueft": "2026-12-17",
+  "einleitung": "Dintikon nennt auf der Seite «Tiere» die Hundetaxe, die Anmeldung bei der Einwohnerkontrolle und die Regeln aus dem Polizeireglement der Gemeinde und dem Reglement über die Benützung der Schul-, Sport- und Freizeitanlagen.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120, Rechnung Anfang Mai",
+      "text": "Die Hundetaxe beträgt CHF 120. Die Abteilung Finanzen stellt sie jährlich Anfang Mai in Rechnung. Alle Hunde ab dem dritten Lebensmonat sind meldepflichtig, auch die aus eigener Zucht.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Einwohnerkontrolle",
+      "text": "Ersthundehaltende melden sich vorgängig bei der Einwohnerkontrolle des Wohnortes. Diese erfasst die Personalien in der zentralen Hundedatenbank Amicus. Die Benutzerdaten kommen danach per Post oder E-Mail, und die Registrierung des Hundes erfolgt über die Tierärztin oder den Tierarzt. Namens- und Adressänderungen gibst du direkt der Einwohnerkontrolle Dintikon bekannt.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot aufnehmen, Ordnungsbusse CHF 100",
+      "text": "Die Aufnahme des Kots in Siedlungs- und Landwirtschaftsgebieten sowie entlang von Strassen und Wegen ist obligatorisch. Bei Missachtung kannst du mit einer Ordnungsbusse von CHF 100 belegt werden. Nach dem Polizeireglement der Gemeinde bist du auf öffentlichem Grund verpflichtet, den Tierkot einzusammeln und zweckmässig zu entsorgen.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf den öffentlichen Anlagen",
+      "text": "Auf den Schul-, Sport- und Freizeitanlagen der Gemeinde führst du deinen Hund an der Leine. So steht es im Reglement über die Benützung dieser Anlagen.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielfelder, Sportrasen, Allwetterplätze, Sandfelder",
+      "text": "Auf die Spielfelder, den Sportrasen, die Allwetterplätze und die Sandfelder dürfen Hunde nicht. Du nimmst sie auch nicht in öffentliche Räume mit. Das steht im Reglement über die Benützung der Schul-, Sport- und Freizeitanlagen der Gemeinde Dintikon.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "dintikon",
+  "kanton": "ag",
+  "bfs": 4194,
+  "uebersetzt_aus": "de",
+  "original": "9e6bb6841e37",
+  "name": "Dintikon",
+  "ort": "Dintikon",
+  "in_ort": "à Dintikon",
+  "einleitung": "Dintikon indique sur la page «Tiere» (animaux) l'impôt sur les chiens, l'annonce au contrôle des habitants et les règles du Polizeireglement (règlement de police) de la commune et du Reglement über die Benützung der Schul-, Sport- und Freizeitanlagen (règlement sur l'utilisation des installations scolaires, sportives et de loisirs).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120, facture début mai",
+      "text": "L'impôt sur les chiens est de CHF 120. Le service des finances (Abteilung Finanzen) le facture chaque année début mai. Tous les chiens dès le troisième mois de vie sont soumis à l'annonce, y compris ceux issus d'un élevage personnel.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès du contrôle des habitants",
+      "text": "Les personnes qui détiennent un chien pour la première fois s'annoncent au préalable au contrôle des habitants de leur lieu de domicile. Celui-ci saisit les données personnelles dans la base de données centrale sur les chiens Amicus. Les données d'accès arrivent ensuite par la poste ou par e-mail, et l'enregistrement du chien se fait par la vétérinaire ou le vétérinaire. Vous communiquez les changements de nom et d'adresse directement au contrôle des habitants de Dintikon.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser les crottes, amende d'ordre CHF 100",
+      "text": "Le ramassage des crottes dans les zones d'habitation et agricoles ainsi que le long des routes et des chemins est obligatoire. En cas de non-respect, vous pouvez être sanctionné d'une amende d'ordre de CHF 100. Selon le Polizeireglement de la commune, vous êtes tenu, sur le domaine public, de ramasser les crottes d'animaux et de les éliminer de manière appropriée.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "sur les installations publiques",
+      "text": "Sur les installations scolaires, sportives et de loisirs de la commune, vous tenez votre chien en laisse. C'est ce que prévoit le règlement sur l'utilisation de ces installations.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "terrains de jeu, pelouses de sport, terrains tout temps, aires de sable",
+      "text": "Les chiens ne sont pas admis sur les terrains de jeu, les pelouses de sport, les terrains tout temps et les aires de sable. Vous ne les emmenez pas non plus dans les locaux publics. C'est ce que prévoit le règlement sur l'utilisation des installations scolaires, sportives et de loisirs de la commune de Dintikon.",
+      "quellen": [
+        "ag_dintikon_tiere"
+      ]
+    }
+  ]
+}
