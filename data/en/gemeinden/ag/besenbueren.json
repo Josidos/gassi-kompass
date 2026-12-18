@@ -1,0 +1,61 @@
+{
+  "id": "besenbueren",
+  "kanton": "ag",
+  "bfs": 4226,
+  "uebersetzt_aus": "de",
+  "original": "a117e3aa0fac",
+  "name": "Besenbüren",
+  "ort": "Besenbüren",
+  "in_ort": "in Besenbüren",
+  "einleitung": "Besenbüren regulates dog keeping in the Polizeireglement (police regulations, status of 23 May 2018) and in the Bau- und Nutzungsordnung (building and land-use regulations). The municipality of residence is responsible for the dog tax.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120, reference date 30 April",
+      "text": "You must pay the dog tax for dogs from 3 months of age. It is CHF 120. The reference date is 30 April. The municipality of residence is responsible for collecting it. There are no longer pro rata invoices or refunds. For certain dogs, for example guide dogs for the blind or rescue dogs, a tax exemption applies in the canton of Aargau.",
+      "quellen": [
+        "ag_besenbueren_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "report changes to the municipality",
+      "text": "The municipality asks you to report all changes to the municipality and to enter them in AMICUS. This includes changes of name, owner and place of residence, changes of address and the death of the dog. This avoids corrections and cancellations of invoices. You can reach the municipality by telephone on 056 677 87 70.",
+      "quellen": [
+        "ag_besenbueren_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "busy streets, squares, forest",
+      "text": "You must not let your dog run unsupervised. On busy streets, on squares and in the forest you keep it on a leash (lead). The provisions of the hunting act still apply (Polizeireglement). Status of the regulations: 23 May 2018.",
+      "quellen": [
+        "ag_besenbueren_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it",
+      "text": "You make sure that public land and other people's private land are not soiled by your dog. You pick up the dog mess and dispose of it properly (Polizeireglement).",
+      "quellen": [
+        "ag_besenbueren_polr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "Bringing dogs into the cemetery is prohibited. This is set out in the cemetery and burial regulations of the municipalities of Bünzen and Besenbüren (2013 edition).",
+      "quellen": [
+        "ag_besenbueren_friedhof"
+      ]
+    },
+    {
+      "titel": "Nature protection zones",
+      "wert": "do not let dogs run free",
+      "text": "In nature protection zones it is prohibited to let dogs run free. Leaving the paths there is also prohibited (Bau- und Nutzungsordnung, adopted on 22 November 2024).",
+      "quellen": [
+        "ag_besenbueren_bno"
+      ]
+    }
+  ]
+}

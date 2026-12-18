@@ -1,0 +1,52 @@
+{
+  "id": "wilderswil",
+  "kanton": "be",
+  "bfs": 594,
+  "name": "Wilderswil",
+  "ort": "Wilderswil",
+  "in_ort": "in Wilderswil",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 90 pro Jahr",
+      "text": "Die Hundetaxe in Wilderswil beträgt CHF 90. Mit den Einnahmen finanziert die Gemeinde unter anderem ein gemeindeweites Netz von Hundekoteimern. Dort bekommst du auch die Spezialsäcke, mit denen du den Hundekot sauber entsorgst.",
+      "quellen": [
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Gemeindeschreiberei, AMICUS",
+      "text": "Du meldest deinen Hund in der Gemeindeschreiberei Wilderswil an. Ausserdem musst du ihn in der Hundedatenbank AMICUS erfassen.",
+      "quellen": [
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "wo die Gemeinde Leinenzwang verfügt",
+      "text": "Die Gemeindepolizeibehörde kann mit einer Allgemeinverfügung Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen sind. Hunde musst du so halten, dass sie die Öffentlichkeit nicht gefährden oder belästigen. Stand des Reglements: 1. Januar 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Beseitigung ist Pflicht",
+      "text": "Du bist verpflichtet, den Kot deines Hundes auf öffentlichem Grund und auf fremdem, privatem Areal zu beseitigen (Polizeireglement, Art. 21). Stand des Reglements: 1. Januar 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement",
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 100 für Haltung und Kot",
+      "text": "Verstösse gegen die Pflicht, den Hund so zu halten, dass er die Öffentlichkeit nicht gefährdet oder belästigt, und gegen die Kotbeseitigung werden mit Busse bis CHF 100 bestraft (Art. 21 Abs. 4). Für andere Verstösse gegen das Reglement oder gegen darauf gestützte Verfügungen gilt eine Busse bis CHF 5'000, sofern nicht eidgenössische oder kantonale Strafbestimmungen anwendbar sind. In leichten Fällen kann eine Verwarnung genügen (Art. 28). Stand des Reglements: 1. Januar 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lantsch-lenz",
+  "kanton": "gr",
+  "bfs": 3513,
+  "name": "Lantsch/Lenz",
+  "ort": "Lantsch/Lenz",
+  "in_ort": "in Lantsch/Lenz",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 75 erster Hund, CHF 100 jeder weitere",
+      "text": "Für jeden Hund über drei Monate, der in Lantsch/Lenz gehalten wird, zahlst du eine Steuer. Sie beträgt CHF 75 für den ersten Hund und CHF 100 für jeden weiteren Hund im selben Haushalt. Hältst du den Hund nicht das ganze Jahr, wird die Steuer anteilsmässig berechnet, mindestens für drei Monate. Veranlagung und Rechnung kommen zu Jahresbeginn. Du musst den Hund der Gemeinde innerhalb von 30 Tagen melden. Befreit sind Polizei-, Lawinen- und Suchhunde, Blindenführ- und Gehörlosenhunde, Schweisshunde mit gültiger Bewilligung des Bündner Schweisshunde-Clubs und registrierte Herdenschutzhunde.",
+      "quellen": [
+        "gr_lantschlenz_hunde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen bei der Gemeinde",
+      "text": "Das Halten eines Hundes, jeder Halterwechsel und der Tod eines Hundes musst du der Gemeinde innerhalb von 10 Tagen melden. Zusätzlich registrierst du den Hund bei AMICUS. Für die Steuer musst du den Hund der Gemeinde innerhalb von 30 Tagen melden. Stand des Polizeigesetzes: 3. Dezember 2008.",
+      "quellen": [
+        "gr_lantschlenz_hunde",
+        "gr_lantschlenz_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Wohngebiet und Wildruhezonen",
+      "text": "Auf dem ganzen Gemeindegebiet darfst du Hunde nicht ohne Aufsicht frei laufen lassen. Ausserhalb gesicherter Bereiche führst du den Hund im gesamten Wohngebiet an der Leine, ausgenommen im eigenen privaten Bereich, und in Wildruhezonen. Auch ausserhalb dieser Gebiete musst du dafür sorgen, dass Mensch und Tier durch deinen Hund in keiner Art gefährdet oder belästigt werden. Dein Hund darf nicht in Brunnen baden. Stand des Polizeigesetzes: 3. Dezember 2008.",
+      "quellen": [
+        "gr_lantschlenz_polizeigesetz",
+        "gr_lantschlenz_hunde"
+      ]
+    },
+    {
+      "titel": "Felder",
+      "wert": "kein freies Laufen in der Vegetationszeit",
+      "text": "Während der Vegetationszeit, vom 1. April oder 1. Mai bis 15. November, ist das Betreten landwirtschaftlicher Flächen für Unberechtigte verboten. Hunde dürfen dort nicht frei herumlaufen. Wurfspielzeug darf nicht in Felder geworfen oder liegen gelassen werden. Die Gemeinde begründet das mit dem Parasiten Neospora caninum im Hundekot, der bei Kühen zu Unfruchtbarkeit, Fehl- und Totgeburten führen kann.",
+      "quellen": [
+        "gr_lantschlenz_hunde"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort beseitigen",
+      "text": "Hundekot musst du auf dem gesamten Gemeindegebiet, auf öffentlichem und privatem Grund, unverzüglich beseitigen. Entsorge ihn korrekt, zum Beispiel in Robidog-Behältern. Stand des Polizeigesetzes: 3. Dezember 2008.",
+      "quellen": [
+        "gr_lantschlenz_polizeigesetz",
+        "gr_lantschlenz_hunde"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 10'000, Ordnungsbussen bis CHF 300",
+      "text": "Wer gegen das Polizeigesetz der Gemeinde verstösst, wird im ordentlichen Verwaltungsstrafverfahren mit Busse bis zu CHF 10'000 bestraft. Der Gemeindevorstand erlässt eine Liste mit Übertretungen, die mit Ordnungsbussen bis zu CHF 300 geahndet werden können. In der Regel ahndet die Gemeinde Widerhandlungen im Ordnungsbussenverfahren. Die Quellen nennen die Liste nicht, die Beträge für einzelne Hunde-Verstösse sind darum nicht bekannt.",
+      "quellen": [
+        "gr_lantschlenz_polizeigesetz"
+      ]
+    }
+  ]
+}

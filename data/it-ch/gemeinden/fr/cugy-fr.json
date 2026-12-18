@@ -1,0 +1,66 @@
+{
+  "id": "cugy-fr",
+  "kanton": "fr",
+  "bfs": 2011,
+  "uebersetzt_aus": "fr",
+  "original": "8770e155ef93",
+  "name": "Cugy (FR)",
+  "ort": "Cugy",
+  "in_ort": "a Cugy",
+  "karten": [
+    {
+      "titel": "Tassa sui cani",
+      "wert": "CHF 60 per cane",
+      "text": "Secondo il Comune, la tassa è di CHF 60 per cane. Il Comune consegna una medaglietta per cani alla ricezione del pagamento. Emette la fattura sulla base della banca dati AMICUS. Il regolamento comunale, adottato il 17 dicembre 2008, fissa a sua volta l'imposta a CHF 100 per cane e per anno e conferisce all'esecutivo comunale la competenza di stabilirla.",
+      "quellen": [
+        "fr_cugy_chiens",
+        "fr_cugy_impots",
+        "fr_cugy_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "numero ID presso l'ufficio comunale",
+      "text": "Se diventi detentore di un cane, ottieni prima un numero di identificazione (ID) presso l'ufficio comunale. Lo trasmetti poi al tuo veterinario, che iscrive l'animale in AMICUS. Notifichi al controllo abitanti ogni modifica riguardante l'iscrizione del tuo cane.",
+      "quellen": [
+        "fr_cugy_chiens",
+        "fr_cugy_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nel bosco dal 1° aprile al 15 luglio",
+      "text": "Dal 1° aprile al 15 luglio tieni il tuo cane al guinzaglio nel bosco. Restano riservate le disposizioni sulle riserve naturali. Inoltre è vietato lasciare vagare il tuo cane sul territorio comunale.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cortile scolastico, parco giochi, campi sportivi, cimitero",
+      "text": "I cani sono vietati nel cortile scolastico, nel parco giochi, nei campi sportivi e nel cimitero.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire",
+      "text": "Il tuo cane non deve sporcare il suolo pubblico né il suolo privato altrui. Spetta a te raccogliere i suoi escrementi e smaltirli. Su tutto il territorio comunale sono a disposizione cestini e sacchetti di plastica.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "da CHF 100 a 1'000",
+      "text": "Le infrazioni alle regole sul vagabondaggio dei cani, sui luoghi vietati e sull'imbrattamento sono punite, secondo la gravità del caso, con una multa da CHF 100 a 1'000, pronunciata dall'esecutivo comunale (regolamento del 17 dicembre 2008). L'evasione dell'imposta sui cani è punita, oltre all'imposta, con una multa da CHF 20 a 1'000.",
+      "quellen": [
+        "fr_cugy_reglement_chiens"
+      ]
+    }
+  ]
+}

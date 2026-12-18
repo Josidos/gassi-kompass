@@ -1,0 +1,56 @@
+{
+  "id": "basse-vendline",
+  "kanton": "ju",
+  "bfs": 6812,
+  "name": "Basse-Vendline",
+  "ort": "Basse-Vendline",
+  "in_ort": "à Basse-Vendline",
+  "geprueft": "2026-12-17",
+  "einleitung": "À Basse-Vendline, les règles sur les chiens figurent sur la page «Animaux domestiques» de la commune et dans le règlement concernant la garde et la taxe des chiens.",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 60 par chien (budget 2026)",
+      "text": "Le tableau «Quotité et taxes» du budget 2026 indique une taxe des chiens de CHF 60 par chien. Seuls les détenteurs de chiens de plus de trois mois au 1er mai sont soumis à la taxe. Il n'est pas perçu de taxe pour les chiens auxiliaires de vie et les chiens affectés à un service public. Si vous ne respectez pas votre devoir d'annoncer vos chiens ou de payer la taxe, une taxe répressive peut atteindre au maximum le double du montant de la taxe annuelle.",
+      "quellen": [
+        "ju_basse_vendline_taxes2026",
+        "ju_basse_vendline_animaux",
+        "ju_basse_vendline_reglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration communale",
+      "text": "Tout détenteur de chien qui prend domicile dans la commune signale la détention de cet animal lors de son enregistrement au contrôle des habitants, pour l'inscription au registre communal. Quand vous acquérez un chien, vous vous annoncez à l'administration communale. Vous informez aussi l'administration communale lorsque vous cessez de détenir un chien (mort, vente, donation, etc.).",
+      "quellen": [
+        "ju_basse_vendline_animaux"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et espaces ouverts au public",
+      "text": "Il est interdit de laisser son chien vagabonder sur le domaine public. Tout chien doit être tenu en laisse sur la voie publique, dans les espaces ouverts au public ainsi que sur les domaines privés accessibles au public. Hors voie publique, vous tenez votre chien en permanence sous contrôle, les dispositions sur la chasse et la protection du gibier restent réservées.",
+      "quellen": [
+        "ju_basse_vendline_animaux",
+        "ju_basse_vendline_reglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "places de jeux, pataugeoires, cimetières, écoles",
+      "text": "Les chiens sont interdits dans les emplacements de jeux pour enfants, dans les pataugeoires, sur les cimetières et dans les complexes scolaires, à l'exception des chiens pour personnes handicapées tenus en laisse. Les chiens ne sont pas autorisés dans les commerces de denrées alimentaires, les laboratoires, cuisines et locaux à usage public. Ils peuvent accéder aux bars, cafés et restaurants avec l'accord du tenancier.",
+      "quellen": [
+        "ju_basse_vendline_animaux",
+        "ju_basse_vendline_reglement"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "éliminer les excréments",
+      "text": "Le détenteur d'un chien, ou la personne à qui il l'a confié, prend des mesures afin que son chien ne souille pas la voie publique, notamment les trottoirs et les banquettes herbeuses, ainsi que les propriétés privées. Le détenteur élimine les excréments que son chien laisse sur la voie publique.",
+      "quellen": [
+        "ju_basse_vendline_animaux"
+      ]
+    }
+  ]
+}

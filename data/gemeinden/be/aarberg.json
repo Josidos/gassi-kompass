@@ -1,0 +1,52 @@
+{
+  "id": "aarberg",
+  "kanton": "be",
+  "bfs": 301,
+  "name": "Aarberg",
+  "ort": "Aarberg",
+  "in_ort": "in Aarberg",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund",
+      "text": "Die Hundetaxe beträgt CHF 100 pro Hund. Gebührenpflichtig sind alle Hunde, die am Stichtag 1. August des jeweiligen Jahres über 6 Monate alt sind. Du zahlst die Taxe im August für das laufende Jahr. Eine Aufteilung in Teilbeträge ist nicht möglich. Die Rechnung wird im August an die gemeldeten Hundebesitzer versandt.",
+      "quellen": [
+        "be_aarberg_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "sofort melden, Formular online",
+      "text": "Melde deinen neuen Hund sofort an. Ebenso meldest du es der Gemeinde, wenn dein Hund gestorben oder nicht mehr in deinem Besitz ist. Dafür gibt es auf der Website der Stadt Aarberg das Formular «An- und Abmeldung Hund».",
+      "quellen": [
+        "be_aarberg_hundetaxe"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "jederzeit unter Kontrolle, Leinenzwang nach Allgemeinverfügung",
+      "text": "Laut Polizeireglement (vom 1. Juli 2015) lässt du deinen Hund auf öffentlichem Grund nicht unbeaufsichtigt frei laufen und hältst ihn jederzeit wirksam unter Kontrolle. Das kantonale Hundegesetz bezeichnet Orte und Plätze mit Leinenpflicht. Zusätzlich kann die Gemeindepolizeibehörde mittels Allgemeinverfügung Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen sind.",
+      "quellen": [
+        "be_aarberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "in jedem Fall wegräumen",
+      "text": "Laut Polizeireglement (vom 1. Juli 2015) räumst du den Kot deines Hundes in jedem Fall weg, sei es in Hundetoiletten oder von öffentlichem oder privatem Grund. Du sorgst ausserdem dafür, dass dein Hund Gebäudeteile, Gehwege, Park- und Sportanlagen, Spielplätze, fremde Gärten, landwirtschaftliche Kulturen und Wälder nicht verunreinigt oder beschädigt.",
+      "quellen": [
+        "be_aarberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5'000",
+      "text": "Laut Polizeireglement (vom 1. Juli 2015) wird bestraft, wer gegen das Reglement oder gestützt darauf erlassene Verfügungen verstösst, mit einer Busse bis zu CHF 5'000, sofern nicht eidgenössische oder kantonale Strafbestimmungen anwendbar sind. In leichten Fällen kann auf eine Busse verzichtet werden. Wer als taxpflichtige Person die Hundetaxe hinterzieht, wird laut der Gemeinde ebenfalls mit Busse bis CHF 5'000 bestraft.",
+      "quellen": [
+        "be_aarberg_polizeireglement",
+        "be_aarberg_hundetaxe"
+      ]
+    }
+  ]
+}

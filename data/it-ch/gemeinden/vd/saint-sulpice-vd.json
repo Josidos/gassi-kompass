@@ -1,0 +1,45 @@
+{
+  "id": "saint-sulpice-vd",
+  "kanton": "vd",
+  "bfs": 5648,
+  "uebersetzt_aus": "fr",
+  "original": "c51b1f8b159d",
+  "name": "Saint-Sulpice (VD)",
+  "ort": "Saint-Sulpice",
+  "in_ort": "a Saint-Sulpice",
+  "karten": [
+    {
+      "titel": "Imposta comunale",
+      "wert": "CHF 100 all'anno",
+      "text": "Secondo il comune, la quota comunale dell'imposta sui cani è di CHF 100 all'anno. A ciò si aggiunge l'imposta cantonale di CHF 100, ossia CHF 200 in totale.",
+      "quellen": [
+        "vd_saintsulpice_population",
+        "vd_saintsulpice_recensement"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "sportello dell'Ufficio della popolazione o per e-mail",
+      "text": "Secondo il comune, notifichi il tuo cane direttamente allo sportello dell'Office de la population et réception (Ufficio della popolazione e accoglienza) o per e-mail, con il modulo di notifica. Al modulo si allega il passaporto del cane o il suo libretto delle vaccinazioni. I nuovi proprietari ottengono il loro numero di identificazione AMICUS presso l'Office de la population et réception.",
+      "quellen": [
+        "vd_saintsulpice_recensement"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "vie pubbliche, strade e piazze pedonali",
+      "text": "Secondo il regolamento di polizia dell'Associazione di comuni «Sécurité dans l'Ouest lausannois» (approvato il 23 marzo 2011), tieni il tuo cane al guinzaglio nelle strade e nelle piazze pedonali. Sulle vie pubbliche o in un luogo accessibile al pubblico deve essere al guinzaglio anche lui, a meno che sia sufficientemente educato da non importunare gli altri, da restare vicino a te e da rispondere al tuo richiamo. È vietato lasciare vagare il tuo cane. Il Municipio determina i luoghi e i locali il cui accesso è vietato ai cani e quelli in cui devono essere tenuti al guinzaglio. La polizia intercomunale può vietare l'accesso dei cani ai luoghi di manifestazioni pubbliche se la loro presenza può turbare l'ordine della manifestazione.",
+      "quellen": [
+        "vd_saintsulpice_polouest"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "impedire di sporcare; raccogliere subito",
+      "text": "Secondo il regolamento di polizia intercomunale (approvato il 23 marzo 2011), prendi tutte le misure utili per impedire che il tuo cane sporchi le superfici riservate ai pedoni, le soglie e le facciate degli edifici, gli spazi verdi e le decorazioni floreali ai bordi di una piazza o di una via pubblica, nonché le colture e le piantagioni. Se raccogli subito le sporcizie depositate sulla via pubblica o sulle superfici erbose, non sei punibile.",
+      "quellen": [
+        "vd_saintsulpice_polouest"
+      ]
+    }
+  ]
+}

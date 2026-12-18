@@ -1,0 +1,52 @@
+{
+  "id": "veltheim-ag",
+  "kanton": "ag",
+  "bfs": 4120,
+  "uebersetzt_aus": "de",
+  "original": "54234d2f26bc",
+  "name": "Veltheim (AG)",
+  "ort": "Veltheim",
+  "in_ort": "à Veltheim",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par an",
+      "text": "Pour chaque chien de plus de trois mois, vous payez un impôt annuel sur les chiens de CHF 120. La commune le facture au début de mai. Vous le payez jusqu'au 31 mai.",
+      "quellen": [
+        "ag_veltheim_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "aux Einwohnerdienste",
+      "text": "Tous les chiens à partir de l'âge de trois mois sont soumis à l'obligation d'annonce. Si vous détenez un nouveau chien, vous l'annoncez aux Einwohnerdienste (contrôle des habitants). Vous présentez pour cela le passeport pour animaux de compagnie ou le carnet de vaccination, ainsi que les éventuelles mesures d'un autre canton pour les chiens présentant des troubles du comportement. Si votre chien meurt ou si le propriétaire change, vous l'annoncez, s'il vous plaît, à AMICUS.",
+      "quellen": [
+        "ag_veltheim_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "rues, places, cimetière, installations de jeux, de sport et scolaires",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Il doit être tenu en laisse sur les rues et places très fréquentées, au cimetière, sur les places de jeux publiques, dans les parcs ainsi que dans les installations sportives et scolaires et les lieux comparables. Cela figure dans le règlement de police (Polizeireglement, § 17 al. 3), valable dès le 1er avril 2026.",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ni sur le domaine public ni sur celui d'autrui",
+      "text": "En dehors des places spécialement aménagées, vous veillez à ce que votre chien ne souille ni le domaine public ni le terrain privé d'autrui (Polizeireglement § 17 al. 4, dès le 1er avril 2026).",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende d'ordre, montant illisible",
+      "text": "Pour avoir laissé courir des chiens sans surveillance et pour le non-respect de l'obligation de laisse à certains endroits, le catalogue des amendes d'ordre du Polizeireglement prévoit une amende d'ordre. Nous n'avons pas pu lire le montant dans le document.",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    }
+  ]
+}

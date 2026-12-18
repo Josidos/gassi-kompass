@@ -1,0 +1,51 @@
+{
+  "id": "buchs-sg",
+  "kanton": "sg",
+  "bfs": 3271,
+  "name": "Buchs (SG)",
+  "ort": "Buchs",
+  "in_ort": "in Buchs",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "In Buchs beträgt die jährliche Hundetaxe CHF 120 pro Hund. Die Rechnung wird jährlich im ersten Quartal erhoben. Bezahlen muss sie der Halter dort, wo sich der Hund zu Beginn des Kalenderjahres aufhält. Keine Taxe wird erhoben für Blindenführ- und Behindertenhunde, für Hunde, für die im gleichen Jahr bereits in einer anderen politischen Gemeinde oder in einem anderen Kanton eine Hundesteuer entrichtet wurde, und für Hunde, die im laufenden Jahr als Ersatz für verstorbene Hunde angeschafft werden.",
+      "quellen": [
+        "sg_buchs_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Finanzverwaltung",
+      "text": "Wer einen Hund hält, muss ihn bei der Wohnsitzgemeinde anmelden. In der Stadt Buchs ist die Finanzverwaltung dafür zuständig. Sie registriert deinen Hund in der gemeindeeigenen Datenbank und stellt dir die Hundetaxe in Rechnung. Hundemarken gibt die Gemeinde keine ab.",
+      "quellen": [
+        "sg_buchs_anmelden"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Pausenplätze, Spielplätze, Friedhof, Ortsbus",
+      "text": "Auf Pausenplätzen von Schulhäusern der Volksschule, auf Kinderspielplätzen, auf dem Friedhof und im Ortsbus führst du deinen Hund an der Leine (Polizeireglement, Art. 18).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Badeanstalt",
+      "text": "In der Badeanstalt sind Hunde verboten. Ausgenommen sind Hunde, die eine seh- oder motorisch behinderte Person führt (Polizeireglement, Art. 18).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Busse oder schriftliche Verwarnung",
+      "text": "Wer die Bestimmungen des Polizeireglements vorsätzlich oder fahrlässig verletzt oder darauf gestützte Anordnungen missachtet, wird mit Busse bestraft. In leichten Fällen kann an die Stelle der Busse eine schriftliche Verwarnung treten (Art. 36). Das Reglement stammt aus dem Jahr 2009 (Urnenabstimmung vom 17. Mai 2009).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    }
+  ]
+}

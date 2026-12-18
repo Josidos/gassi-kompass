@@ -1,0 +1,52 @@
+{
+  "id": "cuarnens",
+  "kanton": "vd",
+  "bfs": 5479,
+  "name": "Cuarnens",
+  "ort": "Cuarnens",
+  "in_ort": "à Cuarnens",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 80 par chien",
+      "text": "Selon la commune, l'impôt communal sur les chiens est de CHF 80 par chien.",
+      "quellen": [
+        "vd_cuarnens_services"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 2 semaines, au contrôle des habitants",
+      "text": "Selon la commune, vous déclarez votre chien au contrôle des habitants dans un délai de 2 semaines dès son acquisition. Vous présentez le carnet de vaccination ou le passeport du chien. Vous annoncez aussi la donation ou le décès du chien. Le règlement général de police (2021) demande d'annoncer dans les deux semaines la naissance, l'acquisition, la cession ou la mort de l'animal, ainsi que tout changement d'adresse.",
+      "quellen": [
+        "vd_cuarnens_police",
+        "vd_cuarnens_services"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "préaux et terrains scolaires, commerces d'alimentation, marchés",
+      "text": "Selon le règlement général de police (2021), vous empêchez votre chien de pénétrer dans les préaux et terrains scolaires, dans les commerces d'alimentation et sur les marchés. Dans les cimetières, seuls les chiens tenus en laisse sont admis.",
+      "quellen": [
+        "vd_cuarnens_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ne pas salir la voie publique",
+      "text": "Selon le règlement général de police (2021), vous empêchez votre chien de salir la voie publique, les trottoirs, les parcs et les promenades. Si vous ramassez immédiatement les souillures, vous n'êtes pas punissable.",
+      "quellen": [
+        "vd_cuarnens_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 150 pour des excréments, CHF 70 au cimetière",
+      "text": "Selon le règlement général de police (2021), déposer, répandre ou déverser des excréments humains ou animaux sur le domaine public ou à ses abords coûte une amende d'ordre de CHF 150. Dans un cimetière ou un columbarium, introduire un animal domestique qui n'est pas tenu en laisse coûte CHF 70.",
+      "quellen": [
+        "vd_cuarnens_police"
+      ]
+    }
+  ]
+}

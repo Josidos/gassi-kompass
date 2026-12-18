@@ -1,0 +1,53 @@
+{
+  "id": "wilderswil",
+  "kanton": "be",
+  "bfs": 594,
+  "uebersetzt_aus": "de",
+  "original": "277dd8abcd68",
+  "name": "Wilderswil",
+  "ort": "Wilderswil",
+  "in_ort": "à Wilderswil",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 90 par an",
+      "text": "L'impôt sur les chiens à Wilderswil est de CHF 90. Avec ces recettes, la commune finance entre autres un réseau de poubelles à crottes de chien sur tout son territoire. Vous y trouvez aussi les sacs spéciaux avec lesquels vous éliminez proprement les crottes de chien.",
+      "quellen": [
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "Gemeindeschreiberei, AMICUS",
+      "text": "Vous annoncez votre chien à la Gemeindeschreiberei (secrétariat communal) de Wilderswil. Vous devez en outre l'enregistrer dans la banque de données sur les chiens AMICUS.",
+      "quellen": [
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "là où la commune ordonne l'obligation de laisse",
+      "text": "Par une décision de portée générale, l'autorité de police communale peut désigner des lieux, places et rues où les chiens doivent être tenus en laisse. Vous devez détenir vos chiens de manière à ne pas mettre en danger ni importuner le public. État du règlement: 1er janvier 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "élimination obligatoire",
+      "text": "Vous êtes tenu d'éliminer les crottes de votre chien sur le domaine public et sur les terrains privés d'autrui (Polizeireglement, art. 21). État du règlement: 1er janvier 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement",
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 100 pour la détention et les crottes",
+      "text": "Les infractions à l'obligation de détenir le chien de manière à ne pas mettre en danger ni importuner le public, et à l'obligation d'éliminer les crottes, sont punies d'une amende jusqu'à CHF 100 (art. 21 al. 4). Pour les autres infractions au règlement ou aux décisions fondées sur celui-ci, l'amende peut aller jusqu'à CHF 5'000, pour autant que des dispositions pénales fédérales ou cantonales ne soient pas applicables. Dans les cas bénins, un avertissement peut suffire (art. 28). État du règlement: 1er janvier 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement"
+      ]
+    }
+  ]
+}

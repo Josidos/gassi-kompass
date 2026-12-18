@@ -1,0 +1,60 @@
+{
+  "id": "airolo",
+  "kanton": "ti",
+  "bfs": 5061,
+  "name": "Airolo",
+  "ort": "Airolo",
+  "in_ort": "ad Airolo",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 90 all'anno per cane",
+      "text": "La tassa sui cani è di CHF 90 all'anno per cane. L'importo comprende CHF 40 per il Cantone e CHF 25 per il Fondo soccorso animali. Il Comune notifica la tassa ai detentori, da pagare entro 30 giorni. Non si riscuotono tasse pro rata temporis. I Servizi finanziari del Comune emettono e incassano la tassa sui cani. Stato: ordinanza del 27 gennaio 2026.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani",
+        "ti_airolo_servizi_finanziari"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "subito al Comune",
+      "text": "Se ti trasferisci con un cane proveniente da un altro Cantone o da un altro Paese, lo notifichi subito al Comune. Stato: ordinanza del 27 gennaio 2026.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "nei luoghi frequentati dal pubblico",
+      "text": "Non puoi lasciare vagare il tuo cane incustodito su vie pubbliche, piazze, aree scolastiche, campi sportivi e in parchi e giardini pubblici. Nei luoghi frequentati dal pubblico o da altri animali tieni il cane costantemente al guinzaglio, di qualsiasi razza. Il Comune non prevede aree di svago riservate ai cani. In campagna aperta e nei boschi sorvegli il cane costantemente: se necessario usi il guinzaglio. Stato: ordinanza del 27 gennaio 2026.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "dove c'è la segnaletica",
+      "text": "Il Municipio può vietare in ogni momento l'accesso ai cani, anche al guinzaglio, in determinate zone, strade, parchi o giardini pubblici. Lo fa con una segnaletica corrispondente.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere subito",
+      "text": "Raccogli subito, con i mezzi più appropriati, gli escrementi del tuo cane sul suolo pubblico o aperto al pubblico transito e nei prati o pascoli agricoli. Devi avere sempre con te il materiale necessario. Dove ci sono, puoi usare i sacchetti messi a disposizione dal Comune mediante distributori.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 20'000",
+      "text": "Le infrazioni all'ordinanza sono punite con una multa fino a un massimo di CHF 20'000. Il Municipio punisce in particolare le infrazioni elencate nell'allegato al Regolamento sui cani con multe disciplinari. Gli importi dell'allegato non abbiamo potuto leggerli nel documento.",
+      "quellen": [
+        "ti_airolo_ordinanza_cani"
+      ]
+    }
+  ]
+}

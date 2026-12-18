@@ -1,0 +1,65 @@
+{
+  "id": "cugy-fr",
+  "kanton": "fr",
+  "bfs": 2011,
+  "name": "Cugy (FR)",
+  "ort": "Cugy",
+  "in_ort": "à Cugy",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 60 par chien",
+      "text": "Selon la commune, la taxe est de CHF 60 par chien. La commune remet une médaille pour chien à réception du paiement. Elle établit la facture sur la base de la banque de données AMICUS. Le règlement communal, adopté le 17 décembre 2008, fixe pour sa part l'impôt à CHF 100 par chien et par année et donne au conseil communal la compétence de le fixer.",
+      "quellen": [
+        "fr_cugy_chiens",
+        "fr_cugy_impots",
+        "fr_cugy_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "numéro ID au bureau communal",
+      "text": "Si vous devenez détenteur d'un chien, vous obtenez d'abord un numéro d'identification (ID) auprès du bureau communal. Vous le transmettez ensuite à votre vétérinaire, qui inscrit l'animal dans AMICUS. Vous annoncez au contrôle des habitants toute modification concernant l'inscription de votre chien.",
+      "quellen": [
+        "fr_cugy_chiens",
+        "fr_cugy_reglement_chiens"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "en forêt du 1er avril au 15 juillet",
+      "text": "Du 1er avril au 15 juillet, vous tenez votre chien en laisse en forêt. Les prescriptions relatives aux réserves naturelles sont réservées. Il est en outre interdit de laisser votre chien errer sur le territoire communal.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cour d'école, place de jeux, terrains de sport, cimetière",
+      "text": "Les chiens sont interdits dans la cour d'école, sur la place de jeux, sur les terrains de sport et au cimetière.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser et évacuer",
+      "text": "Votre chien ne doit pas souiller le domaine public ni le domaine privé d'autrui. Il vous incombe de ramasser ses déjections et de les évacuer. Des poubelles et des sacs en plastique sont à disposition sur tout le territoire communal.",
+      "quellen": [
+        "fr_cugy_reglement_chiens",
+        "fr_cugy_chiens"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 à 1'000",
+      "text": "Les infractions aux règles sur l'errance des chiens, les lieux interdits et les souillures sont passibles, selon la gravité du cas, d'une amende de CHF 100 à 1'000, prononcée par le conseil communal (règlement du 17 décembre 2008). Soustraire l'impôt sur les chiens est passible, en plus de l'impôt, d'une amende de CHF 20 à 1'000.",
+      "quellen": [
+        "fr_cugy_reglement_chiens"
+      ]
+    }
+  ]
+}

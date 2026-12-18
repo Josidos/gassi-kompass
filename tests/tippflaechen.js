@@ -8,6 +8,7 @@
 //   verwenden» mit einem Standort in Lyss (Abschnitt «In deiner Nähe»).
 //   «/thema/hundesteuer/|gemeinden» öffnet alle Kantone im Abschnitt «Hundesteuer nach Gemeinde», damit die Links gemessen werden.
 //   «/thema/rassen/|rasse:rottweiler» tippt einen Namen in «Rasse nachschlagen», damit die Treffer gemessen werden.
+//   «/frage/|frage:Hundesteuer Bern» stellt auf «Frage stellen» eine Frage, damit die Antwort gemessen wird.
 //   node tests/tippflaechen.js /zh/ /ueber/    prüft nur diese Seiten
 // Gemessen wird durch die Mitte jedes Ziels (Link, Knopf, Feld, summary): wie viele Pixel nach oben und unten
 // ein Tipp noch dieses Ziel trifft. Das ist die wirkliche Tippfläche, auch wenn sie unsichtbar über das Ziel
@@ -19,7 +20,7 @@ const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium, devices } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
 const TYP = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
-const MUSTER = ['/', '/|merken', '/|standort', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/hundesteuer/|gemeinden', '/fr-ch/thema/hundesteuer/|gemeinden', '/it-ch/thema/hundesteuer/|gemeinden', '/en/thema/hundesteuer/|gemeinden', '/thema/rassen/|rasse:rottweiler', '/thema/vermisst/', '/thema/reisen/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/', '/karte/|gk', '/fr-ch/karte/|gk'];
+const MUSTER = ['/', '/|merken', '/|standort', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/hundesteuer/|gemeinden', '/fr-ch/thema/hundesteuer/|gemeinden', '/it-ch/thema/hundesteuer/|gemeinden', '/en/thema/hundesteuer/|gemeinden', '/thema/rassen/|rasse:rottweiler', '/thema/vermisst/', '/thema/reisen/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/', '/frage/', '/frage/|frage:Hundesteuer Bern', '/fr-ch/frage/|frage:laisse Lausanne', '/karte/|gk', '/fr-ch/karte/|gk'];
 const FEHLER_UNTER = 28, HINWEIS_UNTER = 40;
 
 function datei(url) {
@@ -75,6 +76,10 @@ function datei(url) {
     } else if (kanton && kanton.startsWith('suche:')) {
       await page.fill('#zonensuche', kanton.slice(6));
       await page.waitForTimeout(80);
+    } else if (kanton && kanton.startsWith('frage:')) {
+      await page.fill('#frage-feld', kanton.slice(6));
+      await page.press('#frage-feld', 'Enter');
+      try { await page.waitForSelector('.fr-antwort', { timeout: 15000 }); } catch (e) { fehler.push(`${s}: «Frage stellen» zeigt keine Antwort.`); }
     } else if (kanton && kanton.startsWith('rasse:')) {
       await page.fill('#rassensuche', kanton.slice(6));
       await page.waitForTimeout(80);

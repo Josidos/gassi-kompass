@@ -2,6 +2,35 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Punktkarte der Schweiz (Sitzung, Auftrag «Seite wirkt fad»)
+
+- Neu: Startseiten mit einer Punktkarte der Schweiz aus dem Ortschaftenverzeichnis (swisstopo), jeder Kanton nach der Leine im Wald von heute eingefärbt; Kennzahlen gross. Kantons- und Gemeindeseiten am Bildschirm mit Lagekarte neben dem Titel. Neue Dateien `tools/punktkarte.py`, `assets/schweiz.js`, erzeugt `assets/schweiz.svg`.
+- Zwei Varianten gebaut, Joss wählte die ruhige ohne 3D («b»). Die Variante mit 3D beim Scrollen war gekippt schlechter lesbar.
+- Unabhängige Prüfung: freigeben mit Korrekturen, 8 Befunde behoben (unter anderem Obwalden als «je nach Gemeinde», Rost und Grün auch in der Punktgrösse verschieden, Dunkelmodus).
+- `<lastmod>` neu nur für die vier Startseiten. Bau, `tests/seiten.js` und `tests/tippflaechen.js` fehlerfrei.
+
+## 2026-12-18: Alle Gemeinden, Stapel 6
+
+- Neu, in allen vier Sprachen, 23 Gemeinden: Uebeschi, Aarberg, Court, Grandval (BE); Bubendorf (BL); Kölliken, Kallern, Böttstein, Neuenhof (AG); Churwalden (GR); Buchs (SG); Bovernier, Mont-Noble, Val-d'Illiez (VS); Cuarnens, Ropraz, Saint-Sulpice, Hermenches (VD); Grandvillard, Saint-Aubin, Hauteville, Givisiez, Sâles (FR). Damit 363 Gemeinden.
+- Ropraz: Leinenzeit im Wald aus dem Reglement 2004 (15. April bis 30. Juni) weggelassen, weil heute die längere Kantonsregel gilt.
+- Bubendorf, Hermenches: zwei Beträge mit Beleg (Merkblatt und Reglement, Seite der Gemeinde mit Betrag 2026).
+- Zu wenig belegte lokale Angaben, keine Seite: Saint-Prex, Essertines-sur-Yverdon, Chéserex, Saint-Livres (VD); Grimisuat (VS); Vinelz (BE); Oberhof, Gansingen (AG); Pfyn (TG).
+
+## 2026-12-18, Nacht: Alle Gemeinden, Stapel 5
+
+- Neu, in allen vier Sprachen, 26 Gemeinden: Konolfingen, Scheuren, Ipsach, Diemtigen, Cortébert, Bolligen, Lützelflüh (BE); Niederwil, Olsberg, Jonen, Schlossrued, Besenbüren, Oberwil-Lieli, Bözberg, Veltheim, Bünzen (AG); Chalais, Raron (VS); Gryon, Trey, Vich (VD); Courtepin, Cugy (FR); Basse-Vendline (JU); Les Ponts-de-Martel (NE); Airolo (TI). Damit 340 Gemeinden.
+- Zwei Beträge mit Beleg: Cugy (Website CHF 60, Reglement 2008 CHF 100), Oberwil-Lieli (Kot-Busse Website CHF 100, Polizeireglement 2010 CHF 50), Trey (Gemeinde CHF 50 und Kanton CHF 60).
+- Basse-Vendline: Bussen-Karte weggelassen, weil das Reglement der früheren Gemeinde Bonfol (2005) stammt und seine Geltung für die ganze Gemeinde unklar ist.
+- Zu wenig belegte lokale Angaben, keine Seite: Arbaz (VS, neues Polizeireglement erst Entwurf); Ermatingen, Steckborn, Lommis, Sommeri (TG); Erlenbach (ZH); Hemishofen (SH).
+- Versuch, die Übersetzungen über OmniRoute zu erstellen: 6 von 6 Aufträgen gescheitert (Anbieter mit 403 gesperrt oder Zeitüberschreitung). Übersetzt wie bisher mit Claude.
+
+## 2026-12-17, Nacht: Alle Gemeinden, Stapel 4
+
+- Neu, in allen vier Sprachen, 21 Gemeinden: Fiesch, Leytron (VS); Bois-d'Amont, Treyvaux, Siviriez (FR); Corbeyrier, Ogens, Borex, Essertines-sur-Rolle (VD); Schwarzenburg, Wilderswil, Hilterfingen, Laupen, Rüti bei Büren, Bühl, Zweisimmen (BE); Lantsch/Lenz (GR); Waldenburg, Seltisberg (BL); Herznach-Ueken (AG); Vezia (TI). Damit 314 Gemeinden.
+- Bühl, Siviriez und Waldenburg: heutiger Betrag der Hundetaxe nicht lesbar oder nicht veröffentlicht, nur der Rahmen aus dem Reglement steht in der Karte.
+- Herznach-Ueken: Polizeireglement Oberes Fricktal nach der Fassung auf der Website Kaisten (Stand 1. Juli 2023).
+- Zu wenig belegte lokale Angaben, keine Seite: Mont-Tramelan, Lütschental, Wangen an der Aare, Bönigen (BE); Gletterens (FR); Lignières (NE); Céligny, Vandoeuvres, Collex-Bossy (GE); Hohentannen (TG); Ottenbach (ZH). In Genf wiederholen die Gemeindeseiten meist das Kantonsrecht.
+
 ## 2026-12-17, Nacht: Alle Gemeinden, Stapel 3
 
 - Neu, in allen vier Sprachen, 26 Gemeinden: Bitsch, Ernen, Termen, Isérables, Vétroz (VS); Corminboeuf, Vuadens, Belmont-Broye, Tentlingen (FR); Villars-le-Terroir (VD); Leissigen, Münchenbuchsee, Perrefitte, Corcelles (BE); Eichberg (SG); Seelisberg (UR); Klingnau, Siglistorf, Schneisingen, Rüfenach, Riniken, Kaisten, Wölflinswil (AG); Braunau (TG); Langenbruck (BL); Büttenhardt (SH). Damit 293 Gemeinden.
@@ -58,24 +87,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Nicht gelungen, Prüfdatum unverändert, weil mindestens eine Quelle gesperrt oder nicht abrufbar ist: Arbon, Volketswil, Nyon, Andermatt, Naters, Crans-Montana, Zofingen, Oftringen, Hochdorf, Kriens, Stäfa, Onex, Zürich (Vollzugsvorschriften). Yverdon-les-Bains: Das Datum des Beschlusses vom 30. Oktober 2025 steht in keinem abgerufenen Text, sonst stimmt alles.
 - Zu beobachten: Reinach BL, das Polizeireglement gilt laut Quelle nur bis 31.12.2026. Meilen nennt für die Meldung 14 Tage, der Kanton 10. Prilly: Art. 10 der Prescriptions (1999) erlaubt Freilauf im Wald Montolivet, kantonal gilt vom 1. April bis 15. Juli die Leine, darum nicht aufgenommen; im Friedhof büsst das Reglement von 2018 auch Hunde ohne kurze Leine, obwohl Art. 19 Tiere verbietet.
 - OmniRoute: Versuch mit Textvergleichen abgebrochen, das Gratis-Kontingent war nach wenigen Antworten aufgebraucht. Kein Ergebnis daraus verwendet.
-
-## 2026-12-17, später Abend: Hundesteuer nach Gemeinde
-
-- Neu auf `/thema/hundesteuer/` in allen vier Sprachen: Abschnitt «Hundesteuer nach Gemeinde» mit 222 Gemeinden in 23 Kantonen, Wert wörtlich aus der Karte der Gemeinde, ohne Rang (Auftrag von Joss: Gassi-Kompass in dieser Sitzung weiter ausbauen). Keine neue Angabe. Zweck: eine Übersicht, die andere Websites verlinken können. Gebaut von einem Agenten nach Vorgabe, Code, Sätze und Telefonbild von der Sitzung abgenommen.
-- Es fehlen zwölf Gemeinden ohne eigene Steuerkarte: Baden, Bremgarten, Büttikon, Wettingen, Zofingen, Bonaduz, St. Margrethen, Chêne-Bougeries, Meyrin, Belmont-sur-Yverdon, Prilly, Martigny.
-
-## 2026-12-17, Nacht: Staffel «Themenfelder», Welle 2 veröffentlicht, Staffel abgeschlossen
-
-- Neu: `wild` für 17 weitere Kantone und `aufgabe` für 17 weitere, in allen Originalfassungen (BE, FR, VS deutsch und französisch, GR deutsch und italienisch, TI italienisch, VD, GE, NE, JU französisch) und übersetzt in alle vier Sprachen (51 Übersetzungen). Belegt sind jetzt `wild` für 23 und `aufgabe` für 23 von 26 Kantonen. Zurückgestellt: Bern und Schwyz (`robots.txt` sperrt den Abruf, keine Texte), Zürich `wild` (kein Erlasstext), Obwalden `aufgabe` (keine Regel in den Quellen).
-- Aufträge `tf-a` bis `tf-j`: je ein Schreib-Lauf auf Opus mit eigenem Zweig. Ein unabhängiger Prüfer auf Opus fand in 9 von 10 Aufträgen Mängel, alle am Wortlaut gegenüber dem Zitat: fehlende Bedingung (GR, Zitat bis zum Satzende), «ausgenommen» statt «kann erlassen werden» (BS Blindenführhunde), Busse beim falschen Tatbestand (ZG), überholte Entwürfe als geltende Regel (VD Wildruhezonen), veraltete Gemeindeliste (JU Doubs). Alle behoben und neu mit `abnahme_feld.py` geprüft: alle Zitate stehen im Text.
-- Übersetzungen: fünf Sonnet-Agenten, fünf Gegenleser auf Opus. Gefunden und berichtigt: vertauschte Rollen bei Führhunden (BS), falsche Hundeart (VS «Treibhunde», SH «braque»), «und» zu «oder», Hundesteuer als Gebühr (ZH), «Wildhüter» als «wardens» ausserhalb des Glossars und weitere Wortwahl. Nach der Anpassung des deutschen FR-Originals (Ausweis und jährliche Übungen) wurden FR it und en nachgeführt.
-- Offen, bewusst nicht behoben: TI aufgabe «famiglie adottive» steht wörtlich (gemeint vermutlich Pflegefamilien, am Erlass nicht geklärt). FR wild: die beiden Originale stützen sich auf verschiedene Mitteilungen (2022 und 2024). Quellen ohne Zitat: zh_vet, zh_broschuere, vd_rlfaune, vd_laisse, vd_impot, vd_ricc, ge_promenade, ju_milieux_2026 (Angaben aus bestehenden Karten wiederholt, mit Schlüssel KARTE belegt oder Quelle ungelesen). VS: `vs_reglement_impot` zeigt auf die Kopie der Gemeinde Savièse. GR stützt sich auf lexfind, nicht auf gr-lex.gr.ch. Die Jagdverordnung OW endet am 31.12.2026.
-- Aufgeräumt: Einträge der Abholliste mit `fuer: Kanton …` gestrichen (ausser Bern und Schwyz), Protokolle der Aufträge hier zusammengefasst und gelöscht, Vorgabe und Aufgaben der Staffel gelöscht, Backlog 9.6 und 9.7 nachgeführt.
-
-## 2026-12-17, Abend: Staffel «Themenfelder», Welle 1 veröffentlicht
-
-- Neu: Feld `aufgabe` für AG, LU, SG, BL, GL, NW in allen vier Sprachen, dazu die Karte des Bundes «Schutzdienst, Jagd und Zug» auf `/thema/aufgabe/`. Abnahme: 133 Zitate maschinell im Text gefunden, jeder Satz von einem zweiten Agenten gegen seine Belege gelesen, Korrekturen eingearbeitet (BL: Punkt Schutzdienst gestrichen, Ausnahmen der Fachstelle ergänzt; AG: Liste der Befreiungen abschliessend formuliert; SG: Liste der Jagdhunde offen formuliert; GL: Prüfung als eine von mehreren Voraussetzungen; LU: Nachweise und Brevet-Pflicht ergänzt).
-- Übersetzt (18 Dateien, zwei Sonnet-Agenten) und von einem dritten Agenten gegengelesen: drei Sinnfehler behoben (LU fr und it «Hundegespann», NW en «Vorbehalten bleiben»), weitere Wortwahl angepasst.
-- Die Texte von Bern und Schwyz fehlen weiter (`robots.txt`), Welle 2 liegt auf Zweigen und wird abgenommen.
-- Technik: `tests/seiten.js` lief auf diesem Laptop mit Playwright aus einem Ordner ausserhalb des Repositorys (`NODE_PATH`). `abnahme_feld.py` braucht unter Windows `PYTHONUTF8=1`.
 

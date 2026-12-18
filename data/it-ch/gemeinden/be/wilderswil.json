@@ -1,0 +1,53 @@
+{
+  "id": "wilderswil",
+  "kanton": "be",
+  "bfs": 594,
+  "uebersetzt_aus": "de",
+  "original": "277dd8abcd68",
+  "name": "Wilderswil",
+  "ort": "Wilderswil",
+  "in_ort": "a Wilderswil",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 90 all'anno",
+      "text": "L'imposta sui cani a Wilderswil è di CHF 90. Con le entrate il Comune finanzia, tra l'altro, una rete di cestini per gli escrementi dei cani su tutto il territorio comunale. Lì trovi anche i sacchetti speciali con cui smaltisci gli escrementi dei cani in modo pulito.",
+      "quellen": [
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "Gemeindeschreiberei, AMICUS",
+      "text": "Annunci il tuo cane presso la Gemeindeschreiberei (cancelleria comunale) di Wilderswil. Devi inoltre registrarlo nella banca dati dei cani AMICUS.",
+      "quellen": [
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "dove il Comune dispone l'obbligo di guinzaglio",
+      "text": "Con una decisione di portata generale l'autorità di polizia comunale può designare luoghi, piazze e vie in cui i cani devono essere tenuti al guinzaglio. Devi tenere i cani in modo che non mettano in pericolo né disturbino il pubblico. Stato del regolamento: 1° gennaio 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "rimozione obbligatoria",
+      "text": "Sei tenuto a rimuovere gli escrementi del tuo cane sul suolo pubblico e su area privata altrui (Polizeireglement, art. 21). Stato del regolamento: 1° gennaio 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement",
+        "be_wilderswil_hunde"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 100 per la detenzione e gli escrementi",
+      "text": "Le violazioni dell'obbligo di tenere il cane in modo che non metta in pericolo né disturbi il pubblico e dell'obbligo di rimuovere gli escrementi sono punite con una multa fino a CHF 100 (art. 21 cpv. 4). Per le altre violazioni del regolamento o delle decisioni fondate su di esso vale una multa fino a CHF 5'000, sempre che non siano applicabili disposizioni penali federali o cantonali. Nei casi lievi può bastare un ammonimento (art. 28). Stato del regolamento: 1° gennaio 2017.",
+      "quellen": [
+        "be_wilderswil_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "borex",
+  "kanton": "vd",
+  "bfs": 5706,
+  "uebersetzt_aus": "fr",
+  "original": "28928ecdda39",
+  "name": "Borex",
+  "ort": "Borex",
+  "in_ort": "in Borex",
+  "karten": [
+    {
+      "titel": "Registration",
+      "wert": "at the municipal administration, 15 days or two weeks",
+      "text": "According to the municipality's page, you register your dog with the municipal administration within 15 days of acquiring it, presenting its vaccination record. You also report a donation or a death. According to the general police regulations, the owner reports to the municipal authority within two weeks the birth, acquisition, transfer or death of the dog, and any change of address. The municipality offers an online form for registering a new dog. Version of the regulations: adopted by the Municipalité (municipal council) on 14 June 2021.",
+      "quellen": [
+        "vd_borex_chiens",
+        "vd_borex_police"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "forest and vineyards, according to the municipality's page",
+      "text": "According to the municipality's page, when walking in the forest, dogs must be kept on a leash (lead) from 1 May to 15 July and at all times in the vineyards. The general police regulations provide that the Municipalité can designate public places where dogs must be kept on a leash.",
+      "quellen": [
+        "vd_borex_chiens",
+        "vd_borex_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, school playgrounds and school grounds, food shops",
+      "text": "According to the general police regulations, you take all appropriate measures to stop your animal from entering cemeteries, school playgrounds and school grounds and food shops. The Municipalité can also designate public places where dogs are not allowed. Version of the regulations: adopted by the Municipalité on 14 June 2021.",
+      "quellen": [
+        "vd_borex_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public land",
+      "text": "According to the general police regulations, you take all appropriate measures to stop your animal from soiling public land, pavements, parks and promenades. Animal owners who pick up the mess immediately cannot be punished. Version of the regulations: adopted by the Municipalité on 14 June 2021.",
+      "quellen": [
+        "vd_borex_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 200 for animal faeces",
+      "text": "Leaving, spreading or dumping human or animal faeces costs a fixed penalty of CHF 200. The police and sworn members of the municipal staff can impose these fines. Version of the regulations: adopted by the Municipalité on 14 June 2021.",
+      "quellen": [
+        "vd_borex_police"
+      ]
+    }
+  ]
+}

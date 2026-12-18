@@ -1,0 +1,52 @@
+{
+  "id": "buchs-sg",
+  "kanton": "sg",
+  "bfs": 3271,
+  "uebersetzt_aus": "de",
+  "original": "522d7d383be8",
+  "name": "Buchs (SG)",
+  "ort": "Buchs",
+  "in_ort": "à Buchs",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par chien et par année",
+      "text": "À Buchs, l'impôt annuel sur les chiens est de CHF 120 par chien. La facture est établie chaque année au premier trimestre. Elle doit être payée par le détenteur à l'endroit où le chien se trouve au début de l'année civile. Aucun impôt n'est perçu pour les chiens guides d'aveugles et les chiens pour personnes handicapées, pour les chiens pour lesquels un impôt sur les chiens a déjà été payé la même année dans une autre commune politique ou dans un autre canton, et pour les chiens acquis dans l'année en cours en remplacement de chiens décédés.",
+      "quellen": [
+        "sg_buchs_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration des finances",
+      "text": "Toute personne qui détient un chien doit l'annoncer à sa commune de domicile. Dans la ville de Buchs, l'administration des finances (Finanzverwaltung) en est chargée. Elle enregistre votre chien dans la banque de données propre à la commune et vous facture l'impôt sur les chiens. La commune ne remet pas de médailles.",
+      "quellen": [
+        "sg_buchs_anmelden"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "préaux, places de jeux, cimetière, bus local",
+      "text": "Dans les préaux des écoles de la scolarité obligatoire, sur les places de jeux pour enfants, au cimetière et dans le bus local, vous tenez votre chien en laisse (Polizeireglement (règlement de police), art. 18).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "établissement de bains",
+      "text": "Les chiens sont interdits dans l'établissement de bains. Font exception les chiens conduits par une personne ayant un handicap visuel ou moteur (Polizeireglement, art. 18).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende ou avertissement écrit",
+      "text": "Quiconque viole intentionnellement ou par négligence les dispositions du Polizeireglement ou ne respecte pas les ordres fondés sur celui-ci est puni d'une amende. Dans les cas bénins, un avertissement écrit peut remplacer l'amende (art. 36). Le règlement date de 2009 (votation aux urnes du 17 mai 2009).",
+      "quellen": [
+        "sg_buchs_polizeireglement"
+      ]
+    }
+  ]
+}

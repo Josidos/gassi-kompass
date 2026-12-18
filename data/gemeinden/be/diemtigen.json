@@ -1,0 +1,45 @@
+{
+  "id": "diemtigen",
+  "kanton": "be",
+  "bfs": 762,
+  "name": "Diemtigen",
+  "ort": "Diemtigen",
+  "in_ort": "in Diemtigen",
+  "geprueft": "2026-12-17",
+  "einleitung": "Diemtigen regelt die Hundehaltung im Gemeindepolizeireglement der Gemischten Gemeinde. Die Gemeindeschreiberei nimmt Abmeldungen entgegen.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100, Stichtag 1. Juli",
+      "text": "Stichtag der Hundetaxe ist in Diemtigen der 1. Juli. Ein Hund ist taxpflichtig, wenn er am Stichtag älter als sechs Monate ist. Die Hundetaxe beträgt CHF 100 pro Hund.",
+      "quellen": [
+        "be_diemtigen_hunde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei den Einwohnerdiensten",
+      "text": "Ersthundehaltende melden sich vorgängig bei den Einwohnerdiensten des Wohnortes. Diese erfassen die Personalien in der Hundedatenbank Amicus. Namens- und Adressänderungen gibst du direkt den Einwohnerdiensten bekannt. Ist dein Hund verstorben oder hast du ihn weggegeben, meldest du ihn bei der Gemeindeschreiberei ab. Telefon: 033 681 80 20.",
+      "quellen": [
+        "be_diemtigen_hunde"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "nicht unbeaufsichtigt frei laufen lassen",
+      "text": "Auf öffentlichem Grund darfst du deinen Hund nicht unbeaufsichtigt frei laufen lassen. Der Gemeinderat kann mit einer Allgemeinverfügung Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen sind (Leinenzwang). Welche Orte das sind, nennt das Reglement nicht. Stand: Gemeindepolizeireglement 2005.",
+      "quellen": [
+        "be_diemtigen_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Robidog-Behälter",
+      "text": "Die Gemeinde stellt an geeigneten Stellen Behälter zur Entsorgung von Hundekot auf (Robidog-Behälter). Die Behälter werden von den Wegmeistern oder anderen verantwortlichen Personen betreut. Die Gemeinde kann nicht an allen gewünschten Standorten Robidog-Kästen bereitstellen, die Standorte zeigt eine Karte auf der Gemeindeseite. Stand des Abfallreglements: 2012.",
+      "quellen": [
+        "be_diemtigen_robidog",
+        "be_diemtigen_abfall"
+      ]
+    }
+  ]
+}

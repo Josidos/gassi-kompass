@@ -1,0 +1,57 @@
+{
+  "id": "cortebert",
+  "kanton": "be",
+  "bfs": 433,
+  "uebersetzt_aus": "fr",
+  "original": "70d6b63c685f",
+  "name": "Cortébert",
+  "ort": "Cortébert",
+  "in_ort": "in Cortébert",
+  "einleitung": "In Cortébert stehen die Regeln zu Hunden im Reglement der Gemeindepolizei. Die Gemeindeverwaltung führt die Hundekontrolle.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 50 pro Hund",
+      "text": "Die Gemeinde erhebt jährlich eine Taxe für jeden Hund über 6 Monate. Sie beträgt CHF 50 pro Hund.",
+      "quellen": [
+        "be_cortebert_chiens",
+        "be_cortebert_impots"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindeverwaltung, ab 3 Monaten",
+      "text": "In der Gemeinde meldest du deinen Hund ab einem Alter von 3 Monaten bei der Gemeindeverwaltung an.",
+      "quellen": [
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Hunde an der Leine",
+      "text": "Nach dem Reglement der Gemeindepolizei werden Hunde an der Leine geführt. Der Gemeinderat kann in einer Allgemeinverfügung die Orte, Plätze und Strassen bezeichnen, wo Hunde nicht an der Leine geführt werden müssen. Der Gemeinderat erinnert die Besitzerinnen und Besitzer daran, dass ihre Hunde an der Leine zu führen sind. Fassung des Reglements: in Kraft seit 1. Juli 2007.",
+      "quellen": [
+        "be_cortebert_reglement",
+        "be_cortebert_police",
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "öffentliche Räume nicht verschmutzen",
+      "text": "Der Kot deines Hundes darf öffentliche Räume nicht verschmutzen. Die Besitzerinnen und Besitzer treffen die dafür nötigen Massnahmen. An verschiedenen Orten im Dorf sind Robidogs aufgestellt. Wiederholtes Bellen ist zu vermeiden.",
+      "quellen": [
+        "be_cortebert_reglement",
+        "be_cortebert_chiens"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5'000",
+      "text": "Nach dem Reglement der Gemeindepolizei wird mit einer Busse bis höchstens CHF 5'000 bestraft, wer die Leinenpflicht für Hunde oder das Verbot missachtet, Kot öffentliche Räume verschmutzen zu lassen. Die Strafbestimmungen des Kantons und des Bundes bleiben vorbehalten.",
+      "quellen": [
+        "be_cortebert_reglement"
+      ]
+    }
+  ]
+}

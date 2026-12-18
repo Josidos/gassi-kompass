@@ -1,0 +1,52 @@
+{
+  "id": "saint-aubin-fr",
+  "kanton": "fr",
+  "bfs": 2041,
+  "name": "Saint-Aubin (FR)",
+  "ort": "Saint-Aubin",
+  "in_ort": "à Saint-Aubin",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 50 par chien et par année",
+      "text": "Selon la commune, le montant de l'impôt est de CHF 50 par chien et par année. Les chiens sont enregistrés dans la banque de données AMICUS, qui sert de registre fiscal pour la perception de l'impôt cantonal et communal.",
+      "quellen": [
+        "fr_saintaubin_chien",
+        "fr_saintaubin_taxes"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "contrôle des habitants, puis vétérinaire",
+      "text": "Selon la commune, vous vous inscrivez avec le formulaire en ligne. Le contrôle des habitants de St-Aubin vous envoie ensuite par e-mail le numéro ID du détenteur. Vous allez avec ce numéro chez votre vétérinaire, qui enregistre le chien.",
+      "quellen": [
+        "fr_saintaubin_chien"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "localité, places de jeux et de sport, manifestations",
+      "text": "Selon le règlement de police (adopté le 15 décembre 2008), les chiens se trouvant sur les lieux publics sont tenus en laisse à l'intérieur de la localité, sur les places de jeux et de sport et lors de manifestations. En dehors des zones d'habitation, ils sont tenus en laisse à l'approche de passants. Les chiens errants peuvent être mis en fourrière aux frais du détenteur.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "pas de besoins sur les domaines privés",
+      "text": "Selon le règlement de police (adopté le 15 décembre 2008), il est interdit de laisser votre chien faire ses besoins naturels sur les domaines privés, sauf autorisation du propriétaire du domaine privé.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 20 à 1'000",
+      "text": "Selon le règlement de police (adopté le 15 décembre 2008), les infractions au règlement sont réprimées par une amende de CHF 20 à 1'000.",
+      "quellen": [
+        "fr_saintaubin_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "court",
+  "kanton": "be",
+  "bfs": 690,
+  "uebersetzt_aus": "fr",
+  "original": "6cfaa27e4aa6",
+  "name": "Court",
+  "ort": "Court",
+  "in_ort": "in Court",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 50 (village), CHF 20 (isolated farms)",
+      "text": "According to the municipality, the dog tax is CHF 50 in the village. On isolated farms, it is CHF 20 for the first dog and CHF 50 from the second dog. The dog tax ordinance (approved on 11 July 2013) says the same: CHF 50 per dog, and CHF 20 for the first farm dog. Only owners of dogs older than six months on 1 August are subject to the tax.",
+      "quellen": [
+        "be_court_impots",
+        "be_court_ordonnance",
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipal administration, within 30 days",
+      "text": "According to the regulations on keeping dogs and the dog tax (approved on 17 June 2013), you report to the municipal administration within 30 days of the day you took possession of the dog, so that it is entered in the municipal register. If you take up residence in the municipality, you report the dog when you register with the residents' registration office. You inform the municipal administration within 30 days when you stop keeping a dog (death, sale, gift).",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "schools, playgrounds and sports grounds, public transport, pastures",
+      "text": "According to the regulations (approved on 17 June 2013), it is prohibited to let your dog roam on public land. You keep it on a leash (lead) where there is no other effective means of control, in schools, on public playgrounds and sports grounds, on public transport, at stations and stops, when you cross pastures where livestock are kept and if the order is given in a particular case. The municipal council can designate other places where dogs must be kept on a leash.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "food shops, laboratories, kitchens",
+      "text": "According to the regulations (approved on 17 June 2013), dogs are not permitted in food shops, laboratories, kitchens and premises for public use. They can enter bars, cafés and restaurants with the proprietor's consent. The municipal council can designate other places to which dogs have no access.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove the mess",
+      "text": "According to the regulations (approved on 17 June 2013), you take measures so that your dog does not soil the public road, in particular pavements and grass verges, or private property. Anyone walking a dog must remove its mess.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5'000",
+      "text": "According to the regulations (approved on 17 June 2013), anyone who breaks the provisions of the regulations, intentionally or through negligence, can be punished with a fine of at most CHF 5'000 against the owner at fault, unless other federal or cantonal penal provisions apply.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    }
+  ]
+}

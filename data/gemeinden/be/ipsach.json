@@ -1,0 +1,48 @@
+{
+  "id": "ipsach",
+  "kanton": "be",
+  "bfs": 739,
+  "name": "Ipsach",
+  "ort": "Ipsach",
+  "in_ort": "in Ipsach",
+  "geprueft": "2026-12-17",
+  "einleitung": "Ipsach regelt die Hundetaxe in einem eigenen Hundetaxereglement und einer Hundetaxeverordnung. Das Polizeireglement enthält eine Regel zu Leinenzwang und Hundeverboten.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100, Stichtag 1. August",
+      "text": "Für jeden Hund, der älter als sechs Monate ist, zahlst du eine Hundetaxe von CHF 100. Stichtag ist der 1. August. Bezügerinnen und Bezüger von Ergänzungsleistungen zur AHV/IV-Rente sowie Sozialhilfebeziehende zahlen CHF 70 pro Hund. Die Gemeinde stellt die Taxe im September in Rechnung, sie ist innert 30 Tagen zahlbar. Hunde, die am 1. August noch nicht 6 Monate alt waren, bleiben taxfrei. Du musst sie aber bei der Gemeindeverwaltung registrieren. Stand der Hundetaxeverordnung: gültig ab 1. Januar 2019.",
+      "quellen": [
+        "be_ipsach_hundesteuer",
+        "be_ipsach_hundetaxereglement",
+        "be_ipsach_hundetaxeverordnung"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Formular oder Schalter, Abteilung Einwohner und Finanzen",
+      "text": "Du meldest deinen Hund mit dem Anmeldeformular der Gemeinde an oder persönlich am Schalter der Abteilung Einwohner und Finanzen. Bring das Impfbüchlein des Hundes mit. Die Abmeldung meldest du per E-Mail mit Name des Besitzers, Name des Hundes, Chip-Nummer und Todesdatum. Nach dem Reglement meldest du den Hund unmittelbar nach der Anschaffung zur Aufnahme ins Register, verkaufte oder verstorbene Hunde meldest du ohne Verzug auf der Gemeindeverwaltung ab. Mutationen teilst du der Gemeinde laufend mit und erfasst sie in AMICUS.",
+      "quellen": [
+        "be_ipsach_anmeldung",
+        "be_ipsach_hundetaxereglement",
+        "be_ipsach_hundesteuer"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Orte bezeichnet das Polizeiorgan",
+      "text": "Das Polizeiorgan der Gemeinde kann mit einer Allgemeinverfügung Orte, Plätze und Strassenzüge bezeichnen, wo Hunde an der Leine zu führen sind (Leinenzwang) oder wo Hunde verboten sind. Welche Orte das sind, steht im Reglement nicht. Das Polizeireglement ist seit August 2024 in Kraft.",
+      "quellen": [
+        "be_ipsach_polr"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Hinterziehung der Hundetaxe bis CHF 5'000",
+      "text": "Bei vollendeter oder versuchter Hinterziehung von Hundetaxen wird nach dem Hundetaxereglement eine Busse von bis zu CHF 5'000 verfügt. Stand des Reglements: Version 1.1, gültig ab 1. Januar 2019.",
+      "quellen": [
+        "be_ipsach_hundetaxereglement"
+      ]
+    }
+  ]
+}

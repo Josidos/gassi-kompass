@@ -1,0 +1,44 @@
+{
+  "id": "kallern",
+  "kanton": "ag",
+  "bfs": 4233,
+  "name": "Kallern",
+  "ort": "Kallern",
+  "in_ort": "in Kallern",
+  "geprueft": "2026-12-17",
+  "einleitung": "Kallern regelt die Hundehaltung im gemeinsamen Polizeireglement der Gemeinden im Freiamt (Stand 1. Januar 2019). Für Anmeldung und Hundesteuer sind die Einwohnerdienste zuständig.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 120 pro Hund und Jahr",
+      "text": "Die Hundeabgabe wird den Hundehaltenden jährlich in Rechnung gestellt. Die Jahresgebühr pro Hund beträgt CHF 120.",
+      "quellen": [
+        "ag_kallern_hundewesen"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei den Einwohnerdiensten",
+      "text": "Hältst du zum ersten Mal einen Hund, meldest du dich vorgängig bei den Einwohnerdiensten des Wohnortes. Sie erfassen deine Personalien in der Hundedatenbank Amicus. Die Benutzerdaten bekommst du danach per Post oder E-Mail. Namens- und Adressänderungen teilst du direkt den Einwohnerdiensten mit.",
+      "quellen": [
+        "ag_kallern_hundewesen"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen, Plätze, Wald",
+      "text": "Hunde unbeaufsichtigt laufen zu lassen ist verboten. Auf verkehrsreichen Strassen, auf Plätzen und im Wald sind Hunde an der Leine zu führen. Die Bestimmungen des Jagdgesetzes bleiben vorbehalten (Polizeireglement, § 18). Stand des Reglements: 1. Januar 2019.",
+      "quellen": [
+        "ag_kallern_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und entsorgen",
+      "text": "Du sorgst dafür, dass öffentlicher und privater Grund Dritter nicht durch deinen Hund verunreinigt wird. Du bist verpflichtet, den Kot deines Hundes einzusammeln und zweckmässig zu entsorgen (Polizeireglement, § 18).",
+      "quellen": [
+        "ag_kallern_polr"
+      ]
+    }
+  ]
+}

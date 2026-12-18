@@ -1,0 +1,61 @@
+{
+  "id": "court",
+  "kanton": "be",
+  "bfs": 690,
+  "name": "Court",
+  "ort": "Court",
+  "in_ort": "à Court",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 50 (village), CHF 20 (fermes isolées)",
+      "text": "Selon la commune, la taxe des chiens est de CHF 50 au village. Dans les fermes isolées, elle est de CHF 20 pour le premier chien et de CHF 50 dès le deuxième chien. L'ordonnance sur les taxes des chiens (approuvée le 11 juillet 2013) dit la même chose: CHF 50 par chien, et CHF 20 pour le premier chien de ferme. Seuls les détenteurs de chiens de plus de six mois au 1er août sont soumis à la taxe.",
+      "quellen": [
+        "be_court_impots",
+        "be_court_ordonnance",
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration communale, dans les 30 jours",
+      "text": "Selon le règlement concernant la garde et la taxe des chiens (approuvé le 17 juin 2013), vous vous annoncez à l'administration communale dans les 30 jours à compter du jour où vous êtes entré en possession du chien, pour le faire inscrire au registre communal. Si vous prenez domicile dans la commune, vous signalez le chien lors de votre enregistrement au contrôle des habitants. Vous informez l'administration communale dans les 30 jours quand vous cessez de détenir un chien (mort, vente, donation).",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "écoles, aires de jeux et de sport, transports publics, pâturages",
+      "text": "Selon le règlement (approuvé le 17 juin 2013), il est interdit de laisser votre chien vagabonder sur le domaine public. Vous le tenez en laisse en l'absence d'autres possibilités de contrôle efficaces, dans les écoles, les aires de jeux et de sport publiques, dans les transports publics, les gares et aux arrêts, lorsque vous franchissez des pâturages où séjourne du bétail et si l'ordre en est donné dans un cas particulier. Le Conseil municipal peut désigner d'autres lieux où les chiens doivent être tenus en laisse.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "commerces de denrées alimentaires, laboratoires, cuisines",
+      "text": "Selon le règlement (approuvé le 17 juin 2013), les chiens ne sont pas autorisés dans les commerces de denrées alimentaires, les laboratoires, les cuisines et les locaux à usage public. Ils peuvent accéder aux bars, cafés et restaurants avec l'accord du tenancier. Le Conseil municipal peut désigner d'autres lieux auxquels les chiens n'ont pas accès.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "éliminer les déjections",
+      "text": "Selon le règlement (approuvé le 17 juin 2013), vous prenez des mesures pour que votre chien ne souille pas la voie publique, notamment les trottoirs et les banquettes herbeuses, ni les propriétés privées. Quiconque promène un chien doit en éliminer les déjections.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5'000",
+      "text": "Selon le règlement (approuvé le 17 juin 2013), celui qui enfreint volontairement ou par négligence les dispositions du règlement est passible d'une amende d'une somme maximum de CHF 5'000 à l'encontre du détenteur fautif, pour autant que d'autres dispositions pénales fédérales ou cantonales ne soient pas applicables.",
+      "quellen": [
+        "be_court_reglement"
+      ]
+    }
+  ]
+}

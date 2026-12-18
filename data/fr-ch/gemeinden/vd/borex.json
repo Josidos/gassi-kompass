@@ -1,0 +1,53 @@
+{
+  "id": "borex",
+  "kanton": "vd",
+  "bfs": 5706,
+  "name": "Borex",
+  "ort": "Borex",
+  "in_ort": "à Borex",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration communale, 15 jours ou deux semaines",
+      "text": "Selon la page de la commune, vous déclarez votre chien à l'administration communale dans un délai de 15 jours dès son acquisition, en présentant son carnet de vaccination. Vous annoncez aussi un don ou un décès. Selon le règlement général de police, le détenteur annonce à l'autorité communale dans les deux semaines la naissance, l'acquisition, la cession ou la mort du chien, ainsi que tout changement d'adresse. La commune propose un formulaire en ligne d'annonce d'un nouveau chien. Version du règlement: adopté par la Municipalité le 14 juin 2021.",
+      "quellen": [
+        "vd_borex_chiens",
+        "vd_borex_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "forêt et vignes, selon la page de la commune",
+      "text": "Selon la page de la commune, lors de promenades en forêt, les chiens doivent être tenus en laisse du 1er mai au 15 juillet et en tout temps dans les vignes. Le règlement général de police prévoit que la Municipalité peut définir des lieux publics où les chiens doivent être tenus en laisse.",
+      "quellen": [
+        "vd_borex_chiens",
+        "vd_borex_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, préaux et terrains scolaires, commerces d'alimentation",
+      "text": "Selon le règlement général de police, vous prenez toutes les mesures utiles pour empêcher votre animal de pénétrer dans les cimetières, les préaux et terrains scolaires et les commerces d'alimentation. La Municipalité peut en plus définir des lieux publics dont l'accès est interdit aux chiens. Version du règlement: adopté par la Municipalité le 14 juin 2021.",
+      "quellen": [
+        "vd_borex_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ne pas salir la voie publique",
+      "text": "Selon le règlement général de police, vous prenez toutes les mesures utiles pour empêcher votre animal de salir la voie publique, les trottoirs, les parcs et les promenades. Les détenteurs d'animaux qui ramassent immédiatement les souillures ne sont pas punissables. Version du règlement: adopté par la Municipalité le 14 juin 2021.",
+      "quellen": [
+        "vd_borex_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 200 pour des excréments d'animaux",
+      "text": "Déposer, répandre ou déverser des excréments humains ou animaux coûte une amende d'ordre de CHF 200. La police et les membres assermentés du personnel communal peuvent infliger ces amendes. Version du règlement: adopté par la Municipalité le 14 juin 2021.",
+      "quellen": [
+        "vd_borex_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "rueti-bei-bueren",
+  "kanton": "be",
+  "bfs": 393,
+  "uebersetzt_aus": "de",
+  "original": "b219e40cabb3",
+  "name": "Rüti bei Büren",
+  "ort": "Rüti bei Büren",
+  "in_ort": "in Rüti bei Büren",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100, CHF 50 on the outlying farms",
+      "text": "The dog tax in Rüti bei Büren is CHF 100 per dog, and CHF 50 per dog on the outlying farms. It is payable for all dogs that are older than 3 months on 1 August. You get the dog tags (Hundemarken) from the municipality. You must pay for them by 31 July at the latest. If you give a dog away, you inform the municipality so that you do not receive unnecessary invoices and reminders.",
+      "quellen": [
+        "be_ruetibeibueren_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "not unsupervised, leash requirement possible",
+      "text": "On public land you must not let your dog run free unsupervised. Supervise it so that it endangers or annoys nobody and does not soil or damage paths, pavements, gardens or agricultural crops. By a general order, the municipal council can designate places, squares and streets where dogs must be kept on a leash (lead). Every dog must wear a dog tag. Status of the regulations: 1 June 2008.",
+      "quellen": [
+        "be_ruetibeibueren_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it in the collection bin",
+      "text": "You must pick up dog mess and dispose of it in the proper collection bin (Polizeireglement, Art. 6). You get Robidog bags free of charge from the municipal administration. Status of the regulations: 1 June 2008.",
+      "quellen": [
+        "be_ruetibeibueren_polizeireglement",
+        "be_ruetibeibueren_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "at least CHF 80, up to CHF 1'000 for repeat offences",
+      "text": "Anyone who ignores the rules on keeping dogs is punished with a fine of at least CHF 80. For a repeat offence, the fine can be up to CHF 1'000. The municipal council appoints an inspector who may issue fines. Status of the regulations: 1 June 2008.",
+      "quellen": [
+        "be_ruetibeibueren_polizeireglement"
+      ]
+    }
+  ]
+}

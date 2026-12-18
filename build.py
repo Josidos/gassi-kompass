@@ -48,6 +48,7 @@ SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 MMTT = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$")
 RESERVIERT = {"assets", "data", "tests", "tools", "ueber", "schweiz", "thema", "quellen", "fr-ch", "it-ch", "en"}
 RESERVIERT |= {"vergleich"}  # Zwei Kantone vergleichen (seite_vergleich)
+RESERVIERT |= {"frage"}  # Frage stellen (seite_frage, Entwurf Chatbot)
 VERGLEICH = [("wald", "Leine im Wald"), ("haft", "Haftpflicht"), ("kurs", "Kurs"),
              ("rassen", "Rassen"), ("steuer", "Hundesteuer"), ("anm", "Anmeldung")]
 # Sprachen der Seite. Deutsch an der Wurzel, die anderen unter ihrem Präfix. Nicht /fr/: das ist Freiburg.
@@ -3141,7 +3142,7 @@ def seite(pfad, titel, beschr, inhalt, krumen, stand, benutzt, Q, index=True, al
 <p>{S["fuss_recht"]}</p>
 <p>{S["fuss_fehler"].format(mail=mail)}</p>
 {quellen}
-<nav aria-label="{S["fussnav"]}"><a href="{start}">{S["nav_suche"]}</a><a href="{bund_ziel()[1]}">{S["nav_schweiz"]}{in_sprache(bund_ziel()[0])}</a><a href="{start}#vergleich">{S["nav_vergleich"]}</a><a href="{start}quellen/">{S["nav_quellen"]}</a><a href="{start}ueber/">{S["nav_ueber"]}</a></nav>
+<nav aria-label="{S["fussnav"]}"><a href="{start}">{S["nav_suche"]}</a>{frage_fuss()}<a href="{bund_ziel()[1]}">{S["nav_schweiz"]}{in_sprache(bund_ziel()[0])}</a><a href="{start}#vergleich">{S["nav_vergleich"]}</a><a href="{start}quellen/">{S["nav_quellen"]}</a><a href="{start}ueber/">{S["nav_ueber"]}</a></nav>
 </footer>
 </div>
 <script src="/assets/heute.js" defer></script>
@@ -3149,6 +3150,104 @@ def seite(pfad, titel, beschr, inhalt, krumen, stand, benutzt, Q, index=True, al
 {skripte}</body>
 </html>
 """
+
+
+# --------------------------------------------------------------------- Punktkarte der Schweiz
+# Eine Datei assets/schweiz.svg mit je einem Pfad pro Kanton (tools/punktkarte.py, aus data/orte.json). Die Seiten
+# zeigen sie mit <use href="/assets/schweiz.svg#zh">: einmal geladen, dann aus dem Zwischenspeicher. Startseite: die
+# Kantone nach der Leine im Wald von heute (assets/schweiz.js), Kantons- und Gemeindeseite: Lage neben dem Titel.
+# Die Karte ist Schmuck und Wegweiser, nie eine Angabe: aria-hidden, die Kantone stehen als Liste darunter.
+
+CH = {}  # {"masse": (breite, hoehe), "lage": {bfs: (x, y)}}, gesetzt in baue()
+CH_SVG = "/assets/schweiz.svg"
+CH_SKRIPT = '<script src="/assets/schweiz.js" defer></script>\n'
+TEXTE["de"]["chkarte"] = {
+    "kopf": "Leine im Wald heute", "in": "Leinenpflicht im Wald", "aus": "Ausserhalb der Leinenzeit",
+    "ohne": "Keine feste Leinenzeit", "p": "Regeln der Kantone. Gemeinden können strenger sein, Schilder vor Ort gehen vor.", "ort": "Je nach Gemeinde",
+    "quelle": "Umriss vereinfacht nach dem Ortschaftenverzeichnis von swisstopo.",
+}
+TEXTE["fr"]["chkarte"] = {
+    "kopf": "Laisse en forêt aujourd'hui", "in": "Laisse obligatoire en forêt", "aus": "Hors période de laisse",
+    "ohne": "Pas de période fixe", "p": "Règles des cantons. Les communes peuvent être plus strictes, la signalisation sur place prime.", "ort": "Selon la commune",
+    "quelle": "Contours simplifiés d'après le répertoire des localités de swisstopo.",
+}
+TEXTE["it"]["chkarte"] = {
+    "kopf": "Guinzaglio nel bosco oggi", "in": "Obbligo di guinzaglio nel bosco", "aus": "Fuori dal periodo di guinzaglio",
+    "ohne": "Nessun periodo fisso", "p": "Regole dei Cantoni. I Comuni possono essere più severi, la segnaletica sul posto prevale.", "ort": "Secondo il Comune",
+    "quelle": "Contorni semplificati secondo l'elenco delle località di swisstopo.",
+}
+TEXTE["en"]["chkarte"] = {
+    "kopf": "Leash in the forest today", "in": "Leash required in the forest", "aus": "Outside the leash period",
+    "ohne": "No fixed period", "p": "Cantonal rules. Municipalities may be stricter, signs on site take precedence.", "ort": "Depending on the municipality",
+    "quelle": "Outline simplified from the swisstopo register of localities.",
+}
+
+
+def ch_vorbereiten(orte):
+    """Raster einmal je Bau rechnen. Liefert den Text von assets/schweiz.svg."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import punktkarte
+    CH["masse"] = punktkarte.masse(orte)
+    CH["lage"] = punktkarte.lagen(orte)
+    return punktkarte.svg_datei(orte)
+
+
+def ch_box():
+    b, h = CH["masse"]
+    return f'viewBox="0 0 {b} {h}"'
+
+
+def ch_wald(kid):
+    """Leine im Wald eines Kantons für das Skript: [von, bis], "j" (das ganze Jahr), "g" (eigener Titel, zum Beispiel
+    «je nach Gemeinde» in Obwalden: Die Karte darf nie weniger streng wirken als die Tafel) oder 0 (keine feste Zeit)."""
+    for l in [LANG] + SPRACHEN:
+        for k in W[l]["k"]:
+            if k["id"] == kid:
+                w = k["wald"]
+                if w.get("saison"):
+                    return [w["von"], w["bis"]]
+                return "j" if w.get("ganzjaehrig") else ("g" if w.get("titel") else 0)
+    return None
+
+
+def ch_karte_start():
+    """Startseite: alle Kantone als Punktkarte. Ohne Skript neutral, mit Skript nach der Leine im Wald von heute."""
+    t = S["chkarte"]
+    ziele, wald, teile = {}, {}, []
+    for kid, _ in KANTONE_ALLE:
+        ziel = k_ziel(kid)
+        if ziel:
+            ziele[kid] = ziel[1]
+        w = ch_wald(kid)
+        if w is not None:
+            wald[kid] = w
+        teile.append(f'<use href="{CH_SVG}#{kid}" class="ch-kt" data-kt="{kid}"/>')
+    js = {key: S["heute"][key] for key in ("datum", "punkt", "erster")}
+    js["mon"], js["wt"] = S["monate"], S["wochentage"]
+    namen = {kid: KANTONSNAMEN[LANG][kid] for kid, _ in KANTONE_ALLE}
+    daten = json.dumps({"ziele": ziele, "wald": wald, "namen": namen, "t": js}, ensure_ascii=False, separators=(",", ":"))
+    legende = "".join(f'<li><span class="ch-m {c}"></span>{e(t[k])}</li>'
+                      for k, c in (("in", "must"), ("ort", "note"), ("ohne", "none"), ("aus", "free")))
+    # Die ganze Karte ist aria-hidden: Ohne Zuordnung zu Kantonen sagt die Legende nichts. Wer nicht sieht, wählt den
+    # Kanton in der Liste darunter, der Stand von heute steht auf der Kantonsseite. Kopf und Legende erst mit Skript.
+    return (f'<figure class="ch-karte" data-ch-karte data-daten="{e(daten)}" aria-hidden="true">'
+            f'<figcaption class="ch-kopf" data-nosnippet hidden><span class="eyebrow">{e(t["kopf"])}</span>'
+            '<span class="today-date" data-ch-datum></span></figcaption>'
+            f'<div class="ch-feld"><svg class="ch-svg" {ch_box()} aria-hidden="true" focusable="false">{"".join(teile)}</svg>'
+            '<span class="ch-name" aria-hidden="true" hidden></span></div>'
+            f'<ul class="ch-legende" data-nosnippet hidden>{legende}</ul>'
+            f'<p class="ch-p">{e(t["p"])} <span class="ch-quelle">{e(t["quelle"])}</span></p></figure>')
+
+
+def ch_lage(kid, bfs=None):
+    """Kantons- und Gemeindeseite: kleine Karte neben dem Titel, der Kanton in Einbandgrün, die Gemeinde als Punkt."""
+    ort = ""
+    if bfs is not None and CH["lage"].get(bfs):
+        x, y = CH["lage"][bfs]
+        ort = f'<circle class="ch-ort" cx="{x}" cy="{y}" r="1.7"/>'
+    return (f'<svg class="ch-lage" {ch_box()} aria-hidden="true" focusable="false">'
+            f'<use href="{CH_SVG}#alle" class="ch-rest"/><use href="{CH_SVG}#{kid}" class="ch-hier"/>{ort}</svg>')
+
 
 
 # --------------------------------------------------------------------- Seiten
@@ -3166,10 +3265,12 @@ def seite_start(Q):
     zahlen = (len(erfasste()), gemeinden, ZAHLEN.get("quellen", len(Q)))
     fakten = "".join(f"<li><strong>{n}</strong> {e(text)}</li>" for n, text in zip(zahlen, S["fakten"]))
     stand = min([k["geprueft"] for k in kantone] + ([W[LANG]["b"]["geprueft"]] if W[LANG].get("b") else []))
-    inhalt = f"""<section class="hero">
+    inhalt = f"""<section class="hero start-hero">
 <h1>{S["start_h1"]}</h1>
 {suche(standort=True)}
+{frage_link()}
 {meine_orte()}
+{ch_karte_start()}
 <p class="lede">{S["start_lede"]}</p>
 {hinweis_seite()}
 <ul class="facts">{fakten}</ul>
@@ -3189,7 +3290,7 @@ def seite_start(Q):
 {gk_kachel()}
 </section>"""
     return seite(start, S["start_titel"], S["start_beschr"], inhalt, None, stand, [], Q, alt=startseiten(),
-                 skripte=MERKEN)
+                 skripte=MERKEN + CH_SKRIPT)
 
 
 def seite_schweiz(Q):
@@ -3238,7 +3339,8 @@ def seite_kanton(k, Q):
     f = {"im": k["im"], "des": k["des"], "name": k["name"]}
     ziele = ["leine", "pflichten", "neuer-hund"] + [f for f in FELDER if k.get(f)] + \
         ["gemeinden", "themen", "quellen"]
-    inhalt = f"""<section class="hero"><!--KRUMEN-->
+    inhalt = f"""<section class="hero mit-lage"><!--KRUMEN-->
+{ch_lage(k["id"])}
 {titel_merken(e(S["kt_h1"].format(**f)), k["id"])}
 <p class="lede">{e(S["kt_lede"].format(**f))}</p>
 {hinweis_uebersetzung(k, "k")}{hinweis_durchsicht(k)}
@@ -3279,7 +3381,8 @@ def seite_gemeinde(g, k, Q):
     stand = min(g["geprueft"], k["geprueft"])
     f = {"in_ort": g["in_ort"], "im": k["im"], "des": k["des"]}
     weiter = S["gm_weitere"].format(**f) if andere else S["gm_weiter_h2"]
-    inhalt = f"""<section class="hero"><!--KRUMEN-->
+    inhalt = f"""<section class="hero mit-lage"><!--KRUMEN-->
+{ch_lage(k["id"], g["bfs"])}
 {titel_merken(e(S["gm_h1"].format(**f)), f'{k["id"]}/{g["id"]}')}
 {blick_gemeinde(g)}
 {hinweis_uebersetzung(g, "g")}
@@ -4675,6 +4778,521 @@ def seite_vergleich(Q):
                  alt={l: PRAEFIX[l] + "/vergleich/" for l in SPRACHEN if vergleich_da(l)}, skripte=VG_SKRIPT)
 
 
+# ------------------------------------------------------------ Frage stellen (/frage/, Entwurf Chatbot Stufe 1)
+# Besucherinnen und Besucher schreiben oder sprechen eine Frage («Muss mein Hund in Worben an die Leine?»).
+# assets/frage.js erkennt darin Ort (über /assets/orte.json) und Thema (Wörter unten) und zeigt die passenden Karten
+# wörtlich aus /assets/frage-<Sprache>.json, mit Link auf die Seite und die amtliche Quelle. Es antwortet kein
+# Sprachmodell, nichts wird gesendet. Findet das Skript nichts, sagt es das und verweist auf die Suche.
+FR_SKRIPT = '<script src="/assets/frage.js" defer></script>\n'
+# Themen der Fragen: id, Themenseite (oder None). Reihenfolge = Vorrang, wenn eine Frage mehrere nennt.
+FR_THEMEN = [("wald", "leinenpflicht-wald"), ("freilauf", None), ("leine", "leinenpflicht-wald"), ("zutritt", None),
+             ("steuer", "hundesteuer"), ("anmeldung", "anmeldung"), ("kot", None), ("bussen", None),
+             ("haft", "haftpflicht"), ("kurs", "hundekurs"), ("maulkorb", "rassen"), ("rassen", "rassen"),
+             ("vermisst", "vermisst"), ("gewerbe", "gewerbe"), ("laerm", None), ("wild", "wild"),
+             ("aufgabe", "aufgabe"), ("reisen", "reisen"), ("umzug", None)]
+# Titel einer Karte (normiert wie such_norm) → Themen. Gilt für Karten der Gemeinden und des Bundes in allen Sprachen.
+FR_TITEL = [
+    ("steuer", r"steuer|taxe|abgabe|gebuhr|impot|imposta|tassa|tasse|\btax\b|\bfees?\b|emolument|befreiung|ermassigung|"
+               r"exoneration|reduction|esenzione|riduzione|exemption|mahngebuhr|rappel|sollecito|reminder"),
+    ("anmeldung", r"anmeld|melde|annonce|notific|registr|hundekontrolle|controle des chiens|controllo dei cani|"
+                  r"reporting|annuncio|anderungen|chip|puce|enregistrement"),
+    ("leine", r"leine|laisse|guinzaglio|leash|aufsicht|surveillance|sorveglianza|supervision|unattended|incustoditi|"
+              r"halsband|collar"),
+    ("freilauf", r"freilauf|auslauf|liberte|svago|off leash|dog zones"),
+    ("zutritt", r"zutritt|acces|accesso|no dogs|friedhof|cimeti|pflanzg|jardins|\borti\b|allotment|wiesen|\bpres\b|prati|"
+                r"meadow|kulturland|terres|terreni|farmland|naturschutz|protegees|protette|nature reserve|wegegebot|"
+                r"chemins|sentieri|paths|landschaftspark"),
+    ("kot", r"\bkot\b|hundekot|crotte|excrement|escrement|\bmess\b|urin"),
+    ("bussen", r"busse|amende|\bmulte\b|\bfines\b"),
+    ("vermisst", r"entlauf|vermisst|gefunden|verloren|perdu|egare|trouve|echappe|fuite|smarrit|trovato|fuggito|\bfuga\b|"
+                 r"\blost\b|missing|found|run away|escaping"),
+    ("laerm", r"larm|bruit|rumore|noise|barking|aboiement|abbaiare"),
+    ("rassen", r"gefahrlich|dangereux|pericolosi|dangerous"),
+    ("haft", r"versicherung|assurance|assicurazione|insurance"),
+    ("kurs", r"\bkurs\b|\bcours\b|\bcorso\b|\bcourse\b"),
+    ("reisen", r"ausland|etranger|estero|abroad|\breisen\b|voyages|viaggi|travel"),
+    ("wild", r"\bwild\b|faune|selvaggina|wildlife"),
+    ("gewerbe", r"beruf|professionnel|professione|profession"),
+    ("vermisst", r"vermisst oder gefunden|perdu ou trouve|smarrito o trovato|lost or found"),
+]
+FR_TEXT_KOT = r"\bkot\b|hundekot|crottes?\b|dejections|excrements|escrementi|deiezioni|\bfaeces\b|dog mess|droppings"
+FR_TEXT_MAULKORB = r"maulkorb|museliere|museruola|muzzle"
+# Wörter der Fragen je Thema und Sprache, normiert. «*» am Ende: Wortanfang genügt. Sonst das ganze Wort.
+FR_WOERTER = {
+    "de": {
+        "leine": ["leine", "leinen", "leinenpflicht*", "leinenzwang*", "anlein*", "angeleint", "hundeleine*"],
+        "wald": ["wald", "walde", "walder", "waldrand*", "brutzeit*", "setzzeit*"],
+        "freilauf": ["freilauf*", "frei", "auslauf*", "hundezone*", "hundewiese*", "hundepark*", "rennen"],
+        "zutritt": ["zutritt*", "verbot", "verboten", "spielplatz*", "friedhof*", "schulanlage*", "schulhaus*",
+                    "pausenplatz*", "badi", "badeanstalt*", "strandbad*", "schwimmbad*", "betreten"],
+        "steuer": ["steuer*", "hundesteuer*", "taxe", "hundetaxe*", "abgabe*", "gebuhr*", "kostet", "kosten", "preis",
+                   "zahlen", "bezahlen", "teuer", "hundemarke*"],
+        "anmeldung": ["anmeld*", "registr*", "chip*", "mikrochip*", "amicus", "ummeld*", "abmeld*"],
+        "kot": ["kot", "hundekot*", "haufen", "haufchen", "gack*", "robidog*", "kotsack*", "kotbeutel*", "sackli",
+                "aufnehmen", "aufheben", "entsorgen"],
+        "bussen": ["busse", "bussen", "bussgeld*", "strafe*", "bestraft", "ordnungsbusse*"],
+        "haft": ["haftpflicht*", "versicher*", "haftung"],
+        "kurs": ["kurs", "kurse", "hundekurs*", "kurspflicht*", "hundeschule*", "sachkunde*", "skn", "welpenkurs*"],
+        "rassen": ["rasse*", "listenhund*", "kampfhund*", "pitbull*", "rottweiler*", "gefahrlich*", "dobermann*",
+                   "amstaff*", "staffordshire*", "bullterrier*"],
+        "maulkorb": ["maulkorb*", "beisskorb*"],
+        "vermisst": ["vermisst*", "entlaufen*", "weggelaufen*", "verloren", "gefunden", "zugelaufen*", "findel*",
+                     "fundhund*", "abgehauen"],
+        "gewerbe": ["hundepension*", "tierpension*", "pension", "hundesitter*", "sitter", "dogwalker*", "walker",
+                    "gassiservice*", "hundebetreuung*", "zucht", "zuchter*", "zuchten", "hundezucht*", "gewerb*", "beruf*"],
+        "laerm": ["bellen", "bellt", "gebell", "larm*", "heulen"],
+        "wild": ["wild", "wildtier*", "rehe", "reh", "weide*", "kuh", "kuhe", "schafe", "herdenschutz*", "wildruhe*",
+                 "jagen", "jagt"],
+        "aufgabe": ["assistenzhund*", "blindenhund*", "fuhrhund*", "diensthund*", "rettungshund*", "therapiehund*",
+                    "jagdhund*", "hundesport*", "agility"],
+        "reisen": ["reise*", "ausland*", "ferien", "urlaub", "einreise*", "zoll", "tollwut*", "heimtierpass*", "grenze"],
+        "umzug": ["umzug*", "umzieh*", "zuzug*", "zuzieh*", "zugezogen"],
+    },
+    "fr": {
+        "leine": ["laisse*", "attache*", "tenu", "tenir"],
+        "wald": ["foret*", "bois", "lisiere*", "nidification", "reproduction"],
+        "freilauf": ["liberte", "libre*", "lacher", "detache*", "courir", "ebats", "caniparc*"],
+        "zutritt": ["acces", "interdit*", "interdiction*", "cimetiere*", "jeux", "piscine*", "plage*", "entrer"],
+        "steuer": ["impot*", "taxe*", "coute", "cout*", "prix", "payer", "combien", "emolument*", "medaille*"],
+        "anmeldung": ["annonce*", "annoncer", "inscri*", "enregistr*", "puce*", "amicus", "declarer", "declaration*",
+                      "identification"],
+        "kot": ["crotte*", "dejection*", "excrement*", "caca", "ramasser", "sachet*"],
+        "bussen": ["amende*", "contravention*", "sanction*", "penalite*", "puni*"],
+        "haft": ["assurance*", "rc", "responsabilite*", "assurer"],
+        "kurs": ["cours", "formation*", "education*", "educateur*", "attestation*"],
+        "rassen": ["race*", "dangereux", "dangereuse*", "molosse*", "combat", "pitbull*", "rottweiler*"],
+        "maulkorb": ["museliere*", "museler", "muselee*"],
+        "vermisst": ["perdu*", "disparu*", "egare*", "fugue*", "trouve*", "echappe*", "errant*"],
+        "gewerbe": ["pension*", "garde", "gardien*", "dogsitter*", "promeneur*", "professionnel*", "elevage*", "eleveur*"],
+        "laerm": ["aboie*", "aboiement*", "bruit*", "hurle*"],
+        "wild": ["faune", "gibier", "sauvage*", "paturage*", "betail", "troupeau*", "vache*", "mouton*", "chasser"],
+        "aufgabe": ["assistance", "aveugle*", "sauvetage", "avalanche*", "therapie", "agility", "chasse", "guide"],
+        "reisen": ["voyage*", "voyager", "passeport*", "douane*", "rage", "etranger", "vacances", "frontiere*"],
+        "umzug": ["demenage*", "demenagement*", "emmenage*"],
+    },
+    "it": {
+        "leine": ["guinzaglio", "guinzagli", "legato", "legare", "tenuto"],
+        "wald": ["bosco", "boschi", "foresta*", "nidificazione", "riproduzione"],
+        "freilauf": ["svago", "sgambamento", "sgambatura", "liberta", "libero", "libera", "correre"],
+        "zutritt": ["accesso", "vietato", "vietati", "divieto*", "cimitero*", "giochi", "piscina*", "spiaggia*", "lido",
+                    "entrare"],
+        "steuer": ["imposta*", "tassa*", "tasse", "costa", "costo*", "prezzo", "pagare", "quanto", "contrassegno",
+                   "medaglietta"],
+        "anmeldung": ["notifica*", "notificare", "registr*", "annunci*", "iscri*", "microchip", "chip", "amicus"],
+        "kot": ["escrementi", "deiezion*", "feci", "bisogni", "cacca", "raccogliere", "sacchett*"],
+        "bussen": ["multa", "multe", "contravvenzion*", "sanzion*"],
+        "haft": ["assicurazion*", "rc", "responsabilita", "assicurare"],
+        "kurs": ["corso", "corsi", "formazione", "educazione", "attestato"],
+        "rassen": ["razza", "razze", "pericolos*", "pitbull*", "rottweiler*", "combattimento"],
+        "maulkorb": ["museruola*"],
+        "vermisst": ["smarrit*", "scomparso", "scomparsa", "fuggit*", "scappat*", "perso", "persa", "trovato", "trovata",
+                     "ritrovato"],
+        "gewerbe": ["pensione*", "asilo", "dogsitter*", "petsitter*", "accudimento", "custodia", "professione*",
+                    "professionale*", "allevamento*", "allevatore*"],
+        "laerm": ["abbaia*", "rumore*", "ululare"],
+        "wild": ["selvaggina", "selvatic*", "fauna", "pascol*", "bestiame", "gregge", "mandria", "mucche", "pecore"],
+        "aufgabe": ["assistenza", "ciechi", "guida", "salvataggio", "valanga", "valanghe", "terapia", "agility", "caccia"],
+        "reisen": ["viaggio", "viaggi", "viaggiare", "passaporto", "dogana", "rabbia", "estero", "vacanze", "vacanza",
+                   "frontiera"],
+        "umzug": ["trasloco", "traslocare", "trasferi*"],
+    },
+    "en": {
+        "leine": ["leash*", "lead", "leashed"],
+        "wald": ["forest*", "woods", "woodland*", "nesting"],
+        "freilauf": ["off", "offleash", "free", "run", "running", "loose"],
+        "zutritt": ["allowed", "banned", "ban", "forbidden", "prohibited", "access", "cemetery", "playground*",
+                    "pool", "beach", "enter"],
+        "steuer": ["tax*", "fee", "fees", "cost*", "price", "pay", "much"],
+        "anmeldung": ["regist*", "microchip*", "chip", "amicus"],
+        "kot": ["poo*", "mess", "faeces", "feces", "droppings", "excrement", "bag", "bags", "pick"],
+        "bussen": ["fine", "fines", "fined", "penalty", "penalties"],
+        "haft": ["insurance", "insured", "liability", "insure"],
+        "kurs": ["course*", "training", "trainer", "certificate", "class", "classes"],
+        "rassen": ["breed", "breeds", "dangerous", "pitbull*", "rottweiler*", "listed", "fighting"],
+        "maulkorb": ["muzzle*"],
+        "vermisst": ["lost", "missing", "runaway", "stray", "found", "escaped"],
+        "gewerbe": ["boarding", "kennel*", "daycare", "sitter*", "sitting", "walker*", "professional*", "business",
+                    "breeder*", "breeding"],
+        "laerm": ["bark*", "noise", "howl*"],
+        "wild": ["wildlife", "wild", "grazing", "livestock", "cattle", "herd*", "sheep", "cows", "deer"],
+        "aufgabe": ["assistance", "guide", "rescue", "avalanche", "therapy", "agility", "hunting"],
+        "reisen": ["travel*", "passport", "rabies", "customs", "abroad", "holiday*", "border", "import*"],
+        "umzug": ["moving", "move", "relocat*"],
+    },
+}
+# Wörter vor einem Ort («in Wald») und vor einem Kanton («Kanton Bern»), normiert.
+FR_VOR_ORT = {"de": ["in", "nach", "bei", "aus", "fur"], "fr": ["a", "en", "pour", "dans"],
+              "it": ["a", "in", "per"], "en": ["in", "at", "for"]}
+# Artikel: Danach ist ein einzelnes Wort keine Gemeinde («im Zug», «am See»), wohl aber ein Kanton («im Aargau»).
+FR_ARTIKEL = {"de": ["im", "am", "beim", "vom", "zum", "zur", "ins", "ans", "dem", "den", "der", "die", "das"],
+              "fr": ["le", "la", "les", "du", "au", "aux"], "it": ["il", "lo", "la", "nel", "al", "sul", "dal"],
+              "en": ["the"]}
+FR_VOR_KANTON = ["kanton", "kantons", "canton", "cantone", "cantons", "cantoni"]
+# Anschlussfragen: «Und in Bern?» übernimmt das Thema, «Und die Hundesteuer?» den Ort der letzten Frage.
+FR_UND = {"de": ["und"], "fr": ["et"], "it": ["e"], "en": ["and", "what", "about"]}
+# Weitere Wörter, die in einer Frage kein Ort sind (zu STOPPWOERTER): «ins Ausland» ist nicht die Gemeinde Ins.
+# Nach einem Wort aus FR_VOR_ORT gilt ein solches Wort doch als Ort («Hundesteuer in Ins»).
+FR_STOPP = {"de": ["ins", "ans", "aufs", "beim", "brauche", "braucht", "habe", "hat", "soll", "viel", "hoch", "welche",
+                   "welcher", "wer", "wenn", "nicht", "kein", "keine", "bitte", "hier", "dort", "jetzt", "heute"],
+            "fr": ["au", "aux", "est", "ce", "doit", "dois", "faut", "il", "elle", "y", "ici", "pas", "ne"],
+            "it": ["al", "ai", "nel", "serve", "deve", "devo", "qui", "non", "c", "e"],
+            "en": ["need", "does", "is", "are", "here", "not", "no", "about", "much", "many"]}
+# Findet sich zu einem Thema keine Karte, gilt das verwandte Thema: Maulkorb steht meist bei den Rassen,
+# Freilauf und Wald bei der Leine.
+FR_ERSATZ = {"maulkorb": "rassen", "freilauf": "leine", "wald": "leine"}
+
+TEXTE["de"]["frage"] = {
+    "kontext_thema": "Thema aus deiner letzten Frage: {thema}.",
+    "mehr_karten": "Weitere passende Angaben stehen auf der Seite.",
+    "start_link": "Lieber eine Frage stellen",
+    "ersatz": "Zu «{thema}» gibt es keine eigene Angabe. Verwandt ist «{verwandt}».",
+    "pfad": "Frage stellen",
+    "h1": "Frag den Gassi-Kompass",
+    "titel": "Frag den Gassi-Kompass: Hunderegeln für deinen Ort | Gassi-Kompass",
+    "beschr": "Stell eine Frage zu Leine, Hundesteuer, Anmeldung, Hundekot oder Bussen an deinem Ort. Die Antwort kommt aus den geprüften Angaben, mit Link zur amtlichen Quelle.",
+    "lede": "Frag nach einer Regel an deinem Ort, zum Beispiel zu Leine, Hundesteuer oder Hundekot. Die Antwort kommt Wort für Wort aus den geprüften Angaben dieser Seite, mit Link zur amtlichen Quelle.",
+    "label": "Deine Frage", "beispiel": "Muss mein Hund in Worben an die Leine?", "senden": "Fragen",
+    "beispiele_h": "Zum Beispiel",
+    "beispiele": ["Muss mein Hund in Worben an die Leine?", "Was kostet die Hundesteuer in Vezia?",
+                  "Hundekot Winterthur", "Brauche ich im Kanton Zürich einen Hundekurs?"],
+    "verlauf": "Fragen und Antworten", "du": "Du fragst", "wir": "Antwort",
+    "hinweis": "Es antwortet kein Sprachmodell. Die Seite sucht in deiner Frage einen Ort und ein Thema und zeigt die passenden geprüften Angaben unverändert. Massgebend ist die amtliche Quelle. Deine Frage verlässt den Browser nicht.",
+    "lade": "Die Angaben werden geladen.",
+    "fehler": "Die Angaben lassen sich gerade nicht laden. Versuch es später noch einmal oder nutze die Suche.",
+    "ort_fehlt": "Für welchen Ort? Nenne eine Gemeinde, eine Postleitzahl oder einen Kanton, zum Beispiel «{beispiel}».",
+    "je_ort": "Das ist je nach Kanton und Gemeinde verschieden.",
+    "thema_link": "Alle Kantone im Vergleich: {name}",
+    "nichts": "Dazu finde ich in den geprüften Angaben nichts. Nenne einen Ort und ein Thema, zum Beispiel «Hundesteuer Lyss», oder nutze die Suche.",
+    "zur_suche": "Zur Suche",
+    "ohne_thema": "Das gilt {in_ort}. Frag nach einem Thema, zum Beispiel Leine oder Hundesteuer.",
+    "keine_seite": "Für {ort} gibt es keine eigenen Angaben. Es gilt, was der Kanton regelt. Die Gemeinde kann zusätzliche Regeln haben.",
+    "lokal_nichts": "Zu diesem Thema steht bei {ort} keine lokale Regel.",
+    "im_kanton": "Dazu {im}:",
+    "bund": "Dazu die Regeln des Bundes:",
+    "keine_angabe": "Zu diesem Thema gibt es hier keine geprüfte Angabe.",
+    "zur_seite": "Zur Seite {name}",
+    "quelle": "Quelle:",
+    "kontext": "Ort aus deiner letzten Frage: {ort}.",
+    "mehrdeutig": "Mehrere Gemeinden passen dazu. Gemeint ist hier {ort}, {kt}. Nenne sonst den Kanton dazu, zum Beispiel «Wald ZH».",
+    "mic": "Frage sprechen", "mic_stop": "Aufnahme beenden", "hoert": "Sprich jetzt. Die Aufnahme endet von selbst.",
+    "mic_h": "Bevor du sprichst",
+    "mic_text": "Die Spracheingabe nutzt die Spracherkennung deines Browsers. Dafür schickt der Browser die Aufnahme meist an einen Dienst seines Herstellers, in Chrome an Google. Gassi-Kompass selbst erhält und speichert nichts davon. Du kannst die Frage auch eintippen.",
+    "mic_ja": "Einverstanden, aufnehmen", "mic_nein": "Lieber tippen",
+    "mic_fehler": "Die Spracheingabe hat nicht geklappt. Tippe deine Frage bitte ein.",
+    "mic_verboten": "Der Browser hat das Mikrofon nicht freigegeben. Tippe deine Frage bitte ein.",
+    "themen": {"leine": "Leine", "wald": "Leine im Wald", "freilauf": "Freilauf", "zutritt": "Zutritt",
+               "steuer": "Hundesteuer", "anmeldung": "Anmeldung", "kot": "Hundekot", "bussen": "Bussen",
+               "haft": "Haftpflicht", "kurs": "Kurs", "rassen": "Rassen", "maulkorb": "Maulkorb",
+               "vermisst": "Hund vermisst oder gefunden", "gewerbe": "Hunde als Beruf", "laerm": "Lärm",
+               "wild": "Wild und Weiden", "aufgabe": "Hunde mit besonderer Aufgabe", "reisen": "Reisen",
+               "umzug": "Umzug"},
+    "kachel": "Schreib oder sprich deine Frage, die Seite zeigt die passende Regel mit Quelle.",
+}
+TEXTE["fr"]["frage"] = {
+    "kontext_thema": "Thème repris de votre dernière question : {thema}.",
+    "mehr_karten": "D'autres indications sur ce thème figurent sur la page.",
+    "start_link": "Plutôt poser une question",
+    "ersatz": "Il n'y a pas d'indication propre sur « {thema} ». Thème voisin : « {verwandt} ».",
+    "pfad": "Poser une question",
+    "h1": "Posez votre question",
+    "titel": "Posez votre question : règles pour chiens dans votre commune | Gassi-Kompass",
+    "beschr": "Posez une question sur la laisse, l'impôt sur les chiens, l'annonce, les crottes ou les amendes dans votre commune. La réponse vient des indications vérifiées, avec un lien vers la source officielle.",
+    "lede": "Demandez une règle dans votre commune, par exemple sur la laisse, l'impôt sur les chiens ou les crottes. La réponse reprend mot pour mot les indications vérifiées de ce site, avec un lien vers la source officielle.",
+    "label": "Votre question", "beispiel": "Mon chien doit-il être en laisse à Lausanne ?", "senden": "Demander",
+    "beispiele_h": "Par exemple",
+    "beispiele": ["Mon chien doit-il être en laisse à Lausanne ?", "Combien coûte l'impôt sur les chiens à Genève ?",
+                  "Crottes de chien Neuchâtel", "Faut-il une assurance dans le canton de Vaud ?"],
+    "verlauf": "Questions et réponses", "du": "Votre question", "wir": "Réponse",
+    "hinweis": "Aucun modèle de langage ne répond. Le site cherche un lieu et un thème dans votre question et affiche les indications vérifiées correspondantes sans les modifier. La source officielle fait foi. Votre question ne quitte pas le navigateur.",
+    "lade": "Chargement des indications.",
+    "fehler": "Les indications ne peuvent pas être chargées pour le moment. Réessayez plus tard ou utilisez la recherche.",
+    "ort_fehlt": "Pour quel lieu ? Indiquez une commune, un numéro postal ou un canton, par exemple « {beispiel} ».",
+    "je_ort": "Cela varie selon le canton et la commune.",
+    "thema_link": "Tous les cantons comparés : {name}",
+    "nichts": "Je ne trouve rien à ce sujet dans les indications vérifiées. Indiquez un lieu et un thème, par exemple « impôt chiens Lausanne », ou utilisez la recherche.",
+    "zur_suche": "Vers la recherche",
+    "ohne_thema": "Voici ce qui s'applique {in_ort}. Demandez un thème, par exemple la laisse ou l'impôt sur les chiens.",
+    "keine_seite": "Il n'y a pas d'indications propres pour {ort}. Les règles du canton s'appliquent. La commune peut avoir des règles supplémentaires.",
+    "lokal_nichts": "Aucune règle locale sur ce thème pour {ort}.",
+    "im_kanton": "À ce sujet {im} :",
+    "bund": "À ce sujet, les règles de la Confédération :",
+    "keine_angabe": "Il n'y a ici aucune indication vérifiée sur ce thème.",
+    "zur_seite": "Vers la page {name}",
+    "quelle": "Source :",
+    "kontext": "Lieu repris de votre dernière question : {ort}.",
+    "mehrdeutig": "Plusieurs communes correspondent. Il s'agit ici de {ort}, {kt}. Sinon, ajoutez le canton, par exemple « Corcelles BE ».",
+    "mic": "Poser la question à voix haute", "mic_stop": "Arrêter l'enregistrement",
+    "hoert": "Parlez maintenant. L'enregistrement s'arrête tout seul.",
+    "mic_h": "Avant de parler",
+    "mic_text": "La saisie vocale utilise la reconnaissance vocale de votre navigateur. Pour cela, le navigateur envoie le plus souvent l'enregistrement à un service de son fabricant, à Google dans Chrome. Gassi-Kompass ne reçoit et n'enregistre rien. Vous pouvez aussi taper votre question.",
+    "mic_ja": "D'accord, enregistrer", "mic_nein": "Plutôt taper",
+    "mic_fehler": "La saisie vocale n'a pas fonctionné. Veuillez taper votre question.",
+    "mic_verboten": "Le navigateur n'a pas autorisé le micro. Veuillez taper votre question.",
+    "themen": {"leine": "Laisse", "wald": "Laisse en forêt", "freilauf": "Espaces de liberté", "zutritt": "Accès",
+               "steuer": "Impôt sur les chiens", "anmeldung": "Annonce", "kot": "Crottes de chien", "bussen": "Amendes",
+               "haft": "Responsabilité civile", "kurs": "Cours", "rassen": "Races", "maulkorb": "Muselière",
+               "vermisst": "Chien perdu ou trouvé", "gewerbe": "Chiens et profession", "laerm": "Bruit",
+               "wild": "Faune et pâturages", "aufgabe": "Chiens avec une tâche particulière", "reisen": "Voyages",
+               "umzug": "Déménagement"},
+    "kachel": "Écrivez ou dites votre question, le site affiche la règle correspondante avec sa source.",
+}
+TEXTE["it"]["frage"] = {
+    "kontext_thema": "Tema ripreso dalla tua ultima domanda: {thema}.",
+    "mehr_karten": "Altre indicazioni su questo tema sono sulla pagina.",
+    "start_link": "Preferisci fare una domanda",
+    "ersatz": "Non c'è un'indicazione propria su «{thema}». Tema affine: «{verwandt}».",
+    "pfad": "Fai una domanda",
+    "h1": "Chiedi al Gassi-Kompass",
+    "titel": "Chiedi al Gassi-Kompass: regole per cani nel tuo Comune | Gassi-Kompass",
+    "beschr": "Fai una domanda su guinzaglio, imposta sui cani, notifica, escrementi o multe nel tuo Comune. La risposta viene dalle indicazioni verificate, con il link alla fonte ufficiale.",
+    "lede": "Chiedi una regola nel tuo Comune, per esempio su guinzaglio, imposta sui cani o escrementi. La risposta riprende parola per parola le indicazioni verificate di questo sito, con il link alla fonte ufficiale.",
+    "label": "La tua domanda", "beispiel": "Il mio cane deve stare al guinzaglio a Lugano?", "senden": "Chiedi",
+    "beispiele_h": "Per esempio",
+    "beispiele": ["Il mio cane deve stare al guinzaglio a Lugano?", "Quanto costa l'imposta sui cani a Vezia?",
+                  "Escrementi Bellinzona", "Serve un corso nel Cantone Ticino?"],
+    "verlauf": "Domande e risposte", "du": "La tua domanda", "wir": "Risposta",
+    "hinweis": "Non risponde un modello linguistico. Il sito cerca nella tua domanda un luogo e un tema e mostra senza modifiche le indicazioni verificate corrispondenti. Fa fede la fonte ufficiale. La tua domanda non lascia il browser.",
+    "lade": "Caricamento delle indicazioni.",
+    "fehler": "Le indicazioni non si possono caricare in questo momento. Riprova più tardi o usa la ricerca.",
+    "ort_fehlt": "Per quale luogo? Indica un Comune, un numero postale o un Cantone, per esempio «{beispiel}».",
+    "je_ort": "Dipende dal Cantone e dal Comune.",
+    "thema_link": "Tutti i Cantoni a confronto: {name}",
+    "nichts": "Non trovo nulla su questo nelle indicazioni verificate. Indica un luogo e un tema, per esempio «imposta cani Lugano», oppure usa la ricerca.",
+    "zur_suche": "Alla ricerca",
+    "ohne_thema": "Ecco cosa vale {in_ort}. Chiedi un tema, per esempio guinzaglio o imposta sui cani.",
+    "keine_seite": "Per {ort} non ci sono indicazioni proprie. Valgono le regole del Cantone. Il Comune può avere regole supplementari.",
+    "lokal_nichts": "Su questo tema non c'è una regola locale per {ort}.",
+    "im_kanton": "In merito {im}:",
+    "bund": "In merito, le regole della Confederazione:",
+    "keine_angabe": "Su questo tema non c'è qui un'indicazione verificata.",
+    "zur_seite": "Alla pagina {name}",
+    "quelle": "Fonte:",
+    "kontext": "Luogo ripreso dalla tua ultima domanda: {ort}.",
+    "mehrdeutig": "Corrispondono più Comuni. Qui si intende {ort}, {kt}. Altrimenti aggiungi il Cantone, per esempio «Wald ZH».",
+    "mic": "Fai la domanda a voce", "mic_stop": "Ferma la registrazione",
+    "hoert": "Parla ora. La registrazione si ferma da sola.",
+    "mic_h": "Prima di parlare",
+    "mic_text": "L'immissione vocale usa il riconoscimento vocale del tuo browser. Per questo il browser invia di solito la registrazione a un servizio del suo produttore, a Google in Chrome. Gassi-Kompass non riceve e non salva nulla. Puoi anche scrivere la domanda.",
+    "mic_ja": "D'accordo, registra", "mic_nein": "Preferisco scrivere",
+    "mic_fehler": "L'immissione vocale non ha funzionato. Scrivi la tua domanda, per favore.",
+    "mic_verboten": "Il browser non ha autorizzato il microfono. Scrivi la tua domanda, per favore.",
+    "themen": {"leine": "Guinzaglio", "wald": "Guinzaglio nel bosco", "freilauf": "Aree di svago", "zutritt": "Accesso",
+               "steuer": "Imposta sui cani", "anmeldung": "Notifica", "kot": "Escrementi", "bussen": "Multe",
+               "haft": "Responsabilità civile", "kurs": "Corso", "rassen": "Razze", "maulkorb": "Museruola",
+               "vermisst": "Cane smarrito o trovato", "gewerbe": "Cani e professione", "laerm": "Rumore",
+               "wild": "Selvaggina e pascoli", "aufgabe": "Cani con un compito particolare", "reisen": "Viaggi",
+               "umzug": "Trasloco"},
+    "kachel": "Scrivi o di' la tua domanda, il sito mostra la regola corrispondente con la fonte.",
+}
+TEXTE["en"]["frage"] = {
+    "kontext_thema": "Topic taken from your last question: {thema}.",
+    "mehr_karten": "More matching information is on the page.",
+    "start_link": "Rather ask a question",
+    "ersatz": "There is no separate information on “{thema}”. Related topic: “{verwandt}”.",
+    "pfad": "Ask a question",
+    "h1": "Ask Gassi-Kompass",
+    "titel": "Ask Gassi-Kompass: dog rules for your place | Gassi-Kompass",
+    "beschr": "Ask about the leash, dog tax, registration, dog mess or fines where you live. The answer comes from the checked information, with a link to the official source.",
+    "lede": "Ask about a rule where you live, for example the leash, dog tax or dog mess. The answer repeats the checked information of this site word for word, with a link to the official source.",
+    "label": "Your question", "beispiel": "Does my dog need a leash in Zurich?", "senden": "Ask",
+    "beispiele_h": "For example",
+    "beispiele": ["Does my dog need a leash in Zurich?", "How much is the dog tax in Bern?", "Dog mess Basel",
+                  "Do I need insurance in Geneva?"],
+    "verlauf": "Questions and answers", "du": "You asked", "wir": "Answer",
+    "hinweis": "No language model answers. The site looks for a place and a topic in your question and shows the matching checked information unchanged. The official source applies. Your question does not leave the browser.",
+    "lade": "Loading the information.",
+    "fehler": "The information cannot be loaded right now. Try again later or use the search.",
+    "ort_fehlt": "For which place? Name a municipality, a postcode or a canton, for example “{beispiel}”.",
+    "je_ort": "This differs from canton to canton and from municipality to municipality.",
+    "thema_link": "All cantons compared: {name}",
+    "nichts": "I cannot find anything on this in the checked information. Name a place and a topic, for example “dog tax Lyss”, or use the search.",
+    "zur_suche": "Go to the search",
+    "ohne_thema": "This applies {in_ort}. Ask about a topic, for example the leash or dog tax.",
+    "keine_seite": "There is no separate information for {ort}. The rules of the canton apply. The municipality may have additional rules.",
+    "lokal_nichts": "There is no local rule on this topic for {ort}.",
+    "im_kanton": "On this {im}:",
+    "bund": "On this, the federal rules:",
+    "keine_angabe": "There is no checked information on this topic here.",
+    "zur_seite": "Go to the page {name}",
+    "quelle": "Source:",
+    "kontext": "Place taken from your last question: {ort}.",
+    "mehrdeutig": "Several municipalities match. This answer is for {ort}, {kt}. Otherwise add the canton, for example “Wald ZH”.",
+    "mic": "Speak your question", "mic_stop": "Stop recording", "hoert": "Speak now. Recording stops by itself.",
+    "mic_h": "Before you speak",
+    "mic_text": "Voice input uses your browser's speech recognition. For this, the browser usually sends the recording to a service of its maker, to Google in Chrome. Gassi-Kompass itself receives and stores nothing. You can also type your question.",
+    "mic_ja": "OK, start recording", "mic_nein": "I'd rather type",
+    "mic_fehler": "Voice input did not work. Please type your question.",
+    "mic_verboten": "The browser did not allow the microphone. Please type your question.",
+    "themen": {"leine": "Leash", "wald": "Leash in the forest", "freilauf": "Off-leash areas", "zutritt": "Access",
+               "steuer": "Dog tax", "anmeldung": "Registration", "kot": "Dog mess", "bussen": "Fines",
+               "haft": "Liability insurance", "kurs": "Course", "rassen": "Breeds", "maulkorb": "Muzzle",
+               "vermisst": "Dog lost or found", "gewerbe": "Dogs as a profession", "laerm": "Noise",
+               "wild": "Wildlife and pastures", "aufgabe": "Dogs with a special task", "reisen": "Travel",
+               "umzug": "Moving"},
+    "kachel": "Type or say your question, the site shows the matching rule with its source.",
+}
+
+
+def frage_da(lang=None):
+    """Gibt es die Seite /frage/ in dieser Sprache? Wie der Vergleich: sobald es dort Kantone gibt."""
+    return bool(W[lang or LANG]["k"])
+
+
+def frage_link():
+    """Startseite: Link auf «Frage stellen» direkt unter dem Suchfeld."""
+    if not frage_da():
+        return ""
+    return f'<p class="fr-start"><a class="text-link" href="{frage_pfad()}">{e(S["frage"]["start_link"])}</a></p>'
+
+
+def frage_fuss():
+    """Fuss jeder Seite: Link auf «Frage stellen» nach «Ort oder Stichwort suchen»."""
+    return f'<a href="{frage_pfad()}">{e(S["frage"]["pfad"])}</a>' if frage_da() else ""
+
+
+def frage_pfad():
+    return f"{PRAEFIX[LANG]}/frage/"
+
+
+def fr_titel_themen(titel):
+    t = such_norm(titel)
+    return sorted({tid for tid, muster in FR_TITEL if re.search(muster, t)})
+
+
+def frage_verzeichnis(Q):
+    """assets/frage-<Sprache>.json: alle Karten der Kantone, Gemeinden und des Bundes dieser Sprache mit ihren Themen,
+    Wort für Wort, dazu Kurzname und Adresse jeder Quelle. Kompakt als Listen:
+    Karte [Themen, Titel, Wert, Text, [Quellen-Nr.], Anker auf der Seite]."""
+    quellen, nr = [], {}
+
+    def qn(keys):
+        aus = []
+        for key in keys:
+            if key not in nr:
+                nr[key] = len(quellen)
+                quellen.append([Q[key]["kurz"], Q[key]["url"]])
+            aus.append(nr[key])
+        return aus
+
+    def kt(c, themen, anker):
+        return [themen, c["titel"], c.get("wert", ""), c["text"], qn(c["quellen"]), anker]
+
+    def ue(d, art):
+        aus = d.get("uebersetzt_aus")
+        if not aus:
+            return 0
+        ziel = {"k": lambda: k_pfad(aus, d["id"]), "g": lambda: g_pfad(aus, d),
+                "b": lambda: PRAEFIX[aus] + "/schweiz/"}[art]()
+        return [S["ueb"][aus], S["ueb_link"][aus], ziel]
+
+    kantone = {}
+    for k in W[LANG]["k"]:
+        w = wald_karte(k["wald"])
+        karten = [[["wald", "leine"], S["neu_wald"], w["wert"], w["text"], qn(w["quellen"]), "wald"],
+                  [["leine"], S["leine_h3"], "", "; ".join(k["leine"]["punkte"]) + ".", qn(k["leine"]["quellen"]), "leine"],
+                  [["zutritt"], S["verbot_h3"], "",
+                   " ".join(filter(None, [k["verbot"].get("einleitung", ""), "; ".join(k["verbot"]["punkte"]) + "."])),
+                   qn(k["verbot"]["quellen"]), "leine"]]
+        eigene = [["haft"], ["kurs"], ["anmeldung"], ["steuer"], ["rassen"], ["unterwegs"]]
+        for i, c in enumerate(k["karten"]):
+            th = list(eigene[i])
+            text = such_norm(c["text"] + " " + c["wert"])
+            if re.search(FR_TEXT_MAULKORB, text):
+                th.append("maulkorb")
+            if i == 5 and re.search(FR_TEXT_KOT, text):
+                th.append("kot")
+            karten.append(kt(c, th, KARTEN_ANKER[i]))
+        if k.get("umzug"):
+            karten.append([["umzug"], S["umzug"].format(name=k["name"], im=k["im"]).rstrip(" :"), "", k["umzug"]["text"],
+                           qn(k["umzug"]["quellen"]), "umzug"])
+        for feld in FELDER:
+            if k.get(feld):
+                f = k[feld]
+                text = " ".join([f["text"]] + f.get("punkte", []))
+                karten.append([[feld], S[feld + "_h2"].format(im=k["im"]), "", text, qn(f["quellen"]), feld])
+        kantone[k["id"]] = [k["name"], k["im"], k_pfad(LANG, k["id"]), karten, ue(k, "k")]
+    gemeinden = {}
+    for g in W[LANG]["g"]:
+        karten = []
+        if g.get("freilaufzonen"):
+            karten.append([["freilauf"], S["freilauf"], ", ".join(z["name"] for z in g["freilaufzonen"]),
+                           " ".join(f'{z["name"]}: {z["text"]}' for z in g["freilaufzonen"]),
+                           qn(g["freilaufzonen_quellen"]), "freilauf"])
+        for i, c in enumerate(g["karten"]):
+            th = fr_titel_themen(c["titel"])
+            text = such_norm(c["text"])  # ein Thema, das nur im Text steht, zählt nach denen aus dem Titel
+            if "kot" not in th and re.search(FR_TEXT_KOT, text):
+                th.append("kot")
+            if re.search(FR_TEXT_MAULKORB, text):
+                th.append("maulkorb")
+            karten.append(kt(c, th, f"lokal-{i + 1}"))
+        gemeinden[g_pfad(LANG, g)] = [g["name"], g["kanton"], g["in_ort"], karten, ue(g, "g")]
+    bund = None
+    b = W[LANG].get("b")
+    if b:
+        ids = [c.get("id") or f"karte-{i + 1}" for i, c in enumerate(b["karten"])]
+        karten = []
+        for i, c in enumerate(b["karten"]):
+            th = set(fr_titel_themen(c["titel"]))
+            if c.get("id"):
+                th.add(c["id"])
+            karten.append(kt(c, sorted(th), ids[i]))
+        bund = [bund_ziel()[1], karten, ue(b, "b")]
+    themen = {}
+    for tid, seite in FR_THEMEN:
+        t = next((t for t in THEMEN if t["id"] == seite), None)
+        link = [thema_pfad(seite), S["themen"][seite]["name"]] if t and thema_da(t) else 0
+        if tid == "umzug" and vergleich_da():
+            link = [vergleich_pfad(), S["vergleich"]["h1"]]
+        themen[tid] = [S["frage"]["themen"][tid], link]
+    daten = {"q": quellen, "t": themen, "o": [tid for tid, _ in FR_THEMEN], "w": FR_WOERTER[LANG],
+             "stop": STOPPWOERTER[LANG] + FR_STOPP[LANG], "ersatz": FR_ERSATZ, "vor": FR_VOR_ORT[LANG], "artikel": FR_ARTIKEL[LANG], "vork": FR_VOR_KANTON, "und": FR_UND[LANG],
+             "k": kantone, "g": gemeinden, "b": bund}
+    return json.dumps(daten, ensure_ascii=False, separators=(",", ":"))
+
+
+def seite_frage(Q):
+    """Frage stellen: Feld, Mikrofon-Knopf, Beispiele und Verlauf. Ohne Skript: Titel, Einleitung und Link zur Suche."""
+    f = S["frage"]
+    start = PRAEFIX[LANG] + "/"
+    pfad = frage_pfad()
+    texte = {key: f[key] for key in ("lade", "fehler", "ort_fehlt", "je_ort", "thema_link", "nichts", "zur_suche",
+                                     "ohne_thema", "keine_seite", "lokal_nichts", "im_kanton", "bund", "keine_angabe",
+                                     "zur_seite", "quelle", "kontext", "mehrdeutig", "mic", "mic_stop", "hoert",
+                                     "mic_fehler", "mic_verboten", "du", "wir", "beispiel", "ersatz", "kontext_thema", "mehr_karten")}
+    texte["kt"] = S["suche"]["kt"]
+    beispiele = "".join(f'<li><button type="button" class="fr-bsp" data-frage-bsp>{e(b)}</button></li>'
+                        for b in f["beispiele"])
+    inhalt = f"""<section class="hero"><!--KRUMEN-->
+<h1>{e(f["h1"])}</h1>
+<p class="lede">{e(f["lede"])}</p>
+<div class="fr" data-frage data-lang="{LANG}" data-sprache="{HTMLLANG[LANG]}" data-start="{start}" data-texte="{e(json.dumps(texte, ensure_ascii=False))}" hidden>
+<form class="fr-form" data-frage-form>
+<label for="frage-feld">{e(f["label"])}</label>
+<div class="fr-zeile">
+<input id="frage-feld" type="text" autocomplete="off" enterkeyhint="send" maxlength="200" placeholder="{e(f["beispiel"])}" aria-describedby="frage-status">
+<button type="button" class="fr-mic" data-frage-mic aria-pressed="false" aria-label="{e(f["mic"])}" title="{e(f["mic"])}" hidden><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg></button>
+<button type="submit" class="fr-senden">{e(f["senden"])}</button>
+</div>
+<p class="search-status" id="frage-status" role="status"></p>
+</form>
+<div class="fr-mic-hinweis" data-frage-mic-hinweis role="dialog" aria-labelledby="frage-mic-h" hidden>
+<p class="such-h" id="frage-mic-h">{e(f["mic_h"])}</p>
+<p>{e(f["mic_text"])}</p>
+<p class="fr-knoepfe"><button type="button" class="fr-senden" data-frage-mic-ja>{e(f["mic_ja"])}</button>
+<button type="button" class="fr-text" data-frage-mic-nein>{e(f["mic_nein"])}</button></p>
+</div>
+<div class="fr-bsp-box"><p class="such-h" id="frage-bsp-h">{e(f["beispiele_h"])}</p>
+<ul class="fr-bsp-liste" aria-labelledby="frage-bsp-h">{beispiele}</ul></div>
+<div class="fr-verlauf" data-frage-verlauf role="log" aria-label="{e(f["verlauf"])}"></div>
+<p class="fr-hinweis">{e(f["hinweis"])}</p>
+</div>
+<noscript><p><a class="text-link" href="{start}">{e(f["zur_suche"])}</a></p></noscript>
+</section>"""
+    return seite(pfad, f["titel"], f["beschr"], inhalt, [(S["start"], start), (f["pfad"], pfad)],
+                 None, [], Q, alt={l: PRAEFIX[l] + "/frage/" for l in SPRACHEN if frage_da(l)}, skripte=FR_SKRIPT)
+
+
 def kanton_titel(kid):
     """Name des Kantons als Zwischenüberschrift: «Kanton Zürich», «Canton de Vaud», aus den Formen der Seiten."""
     return kantonsformen(LANG, kid)["name"]
@@ -4703,6 +5321,7 @@ def inhalt_summe(titel, beschr, inhalt, benutzt, Q):
     """Prüfsumme über das, was an einer Seite zählt: Titel, Beschreibung, Text und Linkziele des Inhalts und die
     Quellen im Fuss. Kopf, Fuss, Navigation und Auszeichnung zählen nicht: Eine neue Klasse oder ein neuer Link im
     Fuss aller Seiten ist keine Änderung der Seite. Daraus entsteht <lastmod> in der Sitemap."""
+    inhalt = re.sub(r"<use [^>]*>", "", inhalt)  # Punktkarte: Schmuck, keine Änderung der Seite
     text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", inhalt))).strip()
     ziele = " ".join(re.findall(r'href="([^"]*)"', inhalt))
     quellen = " ".join(Q[key]["url"] + " " + Q[key]["lang"] for key in benutzt)
@@ -4748,6 +5367,7 @@ def baue(Q, orte):
     for ordner in ROOT.iterdir():
         if ordner.is_dir() and (ordner / MARKE).exists():
             shutil.rmtree(ordner)
+    ch_svg = ch_vorbereiten(orte)
     ZITIERT.clear()
     SUMMEN.clear()
     urls = []
@@ -4785,6 +5405,12 @@ def baue(Q, orte):
             urls.append((f"{start}karte/", aeltester))
             if lang == "de":
                 schreibe(f"karte/{MARKE}", "")
+        if frage_da(lang):  # Frage stellen: Seite und Verzeichnis der Karten dieser Sprache
+            schreibe(f"{start}frage/index.html", seite_frage(Q))
+            schreibe(f"assets/frage-{lang}.json", frage_verzeichnis(Q))
+            urls.append((f"{start}frage/", None))
+            if lang == "de":
+                schreibe(f"frage/{MARKE}", "")
         if lang == "de":
             schreibe("404.html", seite_404(Q))
             for ordner in ("ueber", "schweiz", "thema", "quellen"):
@@ -4816,6 +5442,7 @@ def baue(Q, orte):
     index, koord = ortsindex(orte)
     schreibe("assets/orte.json", index)
     schreibe("assets/orte-koord.json", koord)
+    schreibe("assets/schweiz.svg", ch_svg)
     geaendert = lastmod_stand([pfad for pfad, _ in urls])
     eintraege = "".join(f"  <url><loc>{SITE}{pfad}</loc><lastmod>{geaendert[pfad]}</lastmod></url>\n" for pfad, _ in urls)
     schreibe("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'

@@ -1,0 +1,54 @@
+{
+  "id": "chalais",
+  "kanton": "vs",
+  "bfs": 6232,
+  "name": "Chalais",
+  "ort": "Chalais",
+  "in_ort": "à Chalais",
+  "geprueft": "2026-12-17",
+  "einleitung": "À Chalais, les règles sur les chiens figurent dans le règlement communal de police et sur la page «Enregistrement d'un chien». Le Contrôle des habitants tient l'enregistrement.",
+  "karten": [
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 170 par an",
+      "text": "L'impôt annuel sur les chiens se monte à CHF 170. Si vous recevez un chien en cours d'année, vous payez la taxe sans fractionnement, dès que l'animal a atteint l'âge de 6 mois. Si vous ne payez pas la taxe, vous êtes passible d'un rappel d'impôt ou d'une amende pouvant aller jusqu'au triple du montant d'impôt.",
+      "quellen": [
+        "vs_chalais_enregistrement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'administration communale",
+      "text": "Vous devez inscrire votre chien auprès de l'administration communale. Il faut fournir l'attestation d'assurance RC ménage avec mention détenteur de chien, la copie du carnet de vaccination avec inscription de la puce électronique et l'attestation de suivi des cours obligatoires pour tout nouveau détenteur de chien. Les changements d'adresse, les changements de détenteur et le décès de l'animal doivent être annoncés à la banque de données Amicus ainsi qu'à l'administration communale. Les chiens de plus de six mois doivent porter la médaille officielle délivrée par l'Administration. Contrôle des habitants: tél. +41 27 459 11 11.",
+      "quellen": [
+        "vs_chalais_enregistrement",
+        "vs_chalais_police"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "chiens tenus en laisse",
+      "text": "Selon le règlement communal de police, les chiens doivent être tenus en laisse. Il est interdit de les exciter contre les personnes ou contre d'autres animaux ou de les mettre en fureur de toute autre façon. Tout chien errant est mis en fourrière.",
+      "quellen": [
+        "vs_chalais_police",
+        "vs_chalais_enregistrement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "manifestations publiques et établissements publics",
+      "text": "L'accès des chiens, même en laisse, aux lieux où se déroulent des manifestations publiques, ou à d'autres établissements publics, peut être interdit lorsque leur présence est de nature à porter atteinte à l'ordre.",
+      "quellen": [
+        "vs_chalais_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ne pas souiller le domaine public",
+      "text": "Le règlement de police interdit de laisser les chiens et autres animaux souiller les trottoirs, les seuils et les façades des maisons ou autres lieux du domaine public et de la propriété d'autrui.",
+      "quellen": [
+        "vs_chalais_police"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "schlossrued",
+  "kanton": "ag",
+  "bfs": 4142,
+  "uebersetzt_aus": "de",
+  "original": "f6f603dd16f0",
+  "name": "Schlossrued",
+  "ort": "Schlossrued",
+  "in_ort": "in Schlossrued",
+  "einleitung": "Schlossrued regulates dog keeping in the Polizeireglement (police regulations). The dog register and the dog tax are handled by the Einwohnerdienste (residents' registration office).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120, invoiced in May",
+      "text": "The dog tax is CHF 120. The municipality invoices dog owners every year in May. The decisive date is 30 April: the tax for the year is collected where you live on that day as a dog owner. People who move in from other cantons or from abroad do not have to pay a dog tax for the current tax year.",
+      "quellen": [
+        "ag_schlossrued_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the Einwohnerdienste",
+      "text": "Anyone in Schlossrued who has a dog older than three months must register it with the pet passport at the Einwohnerdienste. First-time owners register in advance with the Einwohnerdienste, which enter the personal details in the Amicus dog database. You report changes of name and address directly to the Einwohnerdienste. If you keep a dog with increased hazard potential, you send the municipality a copy of the permit to keep it from the cantonal veterinary office. Telephone of the municipal administration: 062 721 13 63.",
+      "quellen": [
+        "ag_schlossrued_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "streets, paths, squares, cemetery, grounds",
+      "text": "You must not let your dog run unsupervised. It must be on a leash (lead) on busy streets, on cycle paths and footpaths and on squares, in the cemetery and in public playgrounds, sports grounds, school grounds and parks. In the forest, hunting law applies.",
+      "quellen": [
+        "ag_schlossrued_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up, Robidog bins",
+      "text": "Except in specially designated places, your dog must not soil public land or other people's private land. You are required to pick up the dog mess and dispose of it properly. To dispose of dog mess you use the waste bins provided for it (Robidog). You must not throw ordinary small waste into these bins (Abfallreglement, waste regulations).",
+      "quellen": [
+        "ag_schlossrued_polr",
+        "ag_schlossrued_abfall"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "Bringing dogs and other animals into the cemetery grounds and letting them run is prohibited (Friedhofsreglement, cemetery regulations, adopted on 23 November 2007, partial amendments of 11 June 2010).",
+      "quellen": [
+        "ag_schlossrued_friedhof"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 for no leash",
+      "text": "The fine catalogue of the Polizeireglement sets a fine of CHF 100 for taking a dog that is not on a leash onto busy streets, into the cemetery and onto playgrounds, sports grounds and school grounds. The catalogue amount for breaking the rules on keeping animals is also CHF 100.",
+      "quellen": [
+        "ag_schlossrued_polr"
+      ]
+    }
+  ]
+}

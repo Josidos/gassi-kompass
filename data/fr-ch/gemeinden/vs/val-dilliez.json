@@ -1,0 +1,61 @@
+{
+  "id": "val-dilliez",
+  "kanton": "vs",
+  "bfs": 6157,
+  "name": "Val-d'Illiez",
+  "ort": "Val-d'Illiez",
+  "in_ort": "à Val-d'Illiez",
+  "geprueft": "2026-12-17",
+  "einleitung": "Val-d'Illiez règle la police des chiens dans son règlement de police (version 2021). Les chiens y sont notamment soumis à la laisse dans les localités et à l'obligation de ramasser les excréments sur la voie publique.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "en laisse dans les localités",
+      "text": "Sans décision contraire de l'autorité communale, les chiens doivent être tenus en laisse à l'intérieur des localités et être sous contrôle en dehors de celles-ci (règlement de police, art. 26). Les chiens dangereux ou potentiellement dangereux selon la liste du Conseil d'Etat doivent être tenus en laisse et munis d'une muselière en dehors de la sphère privée. Version du règlement : 2021.",
+      "quellen": [
+        "vs_valdilliez_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser sur la voie publique",
+      "text": "Les détenteurs de chiens ont l'obligation de ramasser les excréments de leur animal sur la voie publique. Ils doivent disposer du matériel nécessaire à cet effet (règlement de police, art. 26).",
+      "quellen": [
+        "vs_valdilliez_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "possible dans certains lieux publics",
+      "text": "L'autorité communale peut interdire l'accès des chiens en certains lieux publics lorsque leur présence est de nature à porter atteinte à l'ordre, à la sécurité, à l'hygiène ou à la santé (règlement de police, art. 26). Le texte du règlement ne nomme pas de lieux précis.",
+      "quellen": [
+        "vs_valdilliez_police"
+      ]
+    },
+    {
+      "titel": "Taxe des chiens",
+      "wert": "CHF 145, sous facture",
+      "text": "Selon le formulaire d'annonce de la commune, l'impôt sur les chiens est de CHF 145, sous facture. Si vous arrivez en cours d'année, apportez la preuve du paiement dans votre précédente commune de domicile.",
+      "quellen": [
+        "vs_valdilliez_formulaire"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "formulaire de la commune",
+      "text": "La commune joint aux informations pour les nouveaux habitants un formulaire « annonce d'un chien ». Vous y indiquez les données du détenteur et du chien, dont le numéro de puce.",
+      "quellen": [
+        "vs_valdilliez_nouveaux",
+        "vs_valdilliez_formulaire"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5'000",
+      "text": "Toute contravention au règlement de police qui ne tombe pas sous le coup de la législation pénale fédérale ou cantonale est punie d'une amende de CHF 5'000 au plus (art. 59). Un animal peut être mis en fourrière en cas de non-respect du règlement, sans préjudice de l'amende et des frais (art. 27).",
+      "quellen": [
+        "vs_valdilliez_police"
+      ]
+    }
+  ]
+}

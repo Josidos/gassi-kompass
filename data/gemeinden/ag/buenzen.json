@@ -1,0 +1,63 @@
+{
+  "id": "buenzen",
+  "kanton": "ag",
+  "bfs": 4229,
+  "name": "Bünzen",
+  "ort": "Bünzen",
+  "in_ort": "in Bünzen",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 pro Hund",
+      "text": "Ab dem dritten Lebensmonat ist dein Hund taxpflichtig, auch wenn er aus eigener Zucht stammt. Die Hundetaxe beträgt CHF 120 pro Hund. Die Gemeinde erhebt sie jährlich mit Stichtag 30. April. Sie ist per 1. Mai fällig. Es gibt weder halbe Taxen noch Rückzahlungen. Unterjährige Zu- und Abgänge werden nicht mehr berücksichtigt.",
+      "quellen": [
+        "ag_buenzen_hundehaltung",
+        "ag_buenzen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindekanzlei",
+      "text": "Hältst du einen Hund, der älter als drei Monate ist, meldest du das der Gemeindekanzlei. Auch Halterwechsel, Tod des Hundes, Namens- oder Adressänderungen und von einem anderen Kanton angeordnete Massnahmen meldest du. Du gibst dabei eine Kopie des Heimtierausweises ab. Das Merkblatt der Gemeinde nennt eine Meldefrist von 10 Tagen.",
+      "quellen": [
+        "ag_buenzen_hundehaltung",
+        "ag_buenzen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Wald",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt laufen lassen. Auf verkehrsreichen Strassen, Plätzen und im Wald führst du ihn an der Leine (Polizeireglement § 18 Abs. 3, Stand 23. Mai 2018). Die Bestimmungen des Jagdgesetzes bleiben vorbehalten. Das Merkblatt der Gemeinde nennt für Wald und Waldrand die Setzzeit des Wildes vom 1. April bis 31. Juli nach der kantonalen Jagdverordnung.",
+      "quellen": [
+        "ag_buenzen_polizeireglement",
+        "ag_buenzen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und entsorgen",
+      "text": "Dein Hund darf öffentlichen und privaten Grund Dritter nicht verunreinigen. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu entsorgen (Polizeireglement § 18 Abs. 4, Stand 23. Mai 2018). Wer das missachtet, kann laut Merkblatt der Gemeinde mit einer Ordnungsbusse belegt werden.",
+      "quellen": [
+        "ag_buenzen_polizeireglement",
+        "ag_buenzen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Wiesen und Äcker",
+      "wert": "Betreten grundsätzlich nicht gestattet",
+      "text": "Das Betreten von Wiesen und Äckern ist grundsätzlich nicht gestattet. Es ist nur erlaubt, soweit es weder das Grundeigentum beeinträchtigt noch schädigt. Darum verzichtest du darauf besonders in der Vegetationszeit vom 15. März bis 30. November.",
+      "quellen": [
+        "ag_buenzen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbussen, Beträge nicht lesbar",
+      "text": "Für das unbeaufsichtigte Laufenlassen eines Hundes und die nicht zweckmässige Entsorgung von Tierkot sieht der Ordnungsbussenkatalog zum Polizeireglement (Stand 9. August 2010) Ordnungsbussen vor. Die Beträge konnten wir im Dokument nicht lesen.",
+      "quellen": [
+        "ag_buenzen_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "hermenches",
+  "kanton": "vd",
+  "bfs": 5673,
+  "name": "Hermenches",
+  "ort": "Hermenches",
+  "in_ort": "à Hermenches",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 50 par chien, CHF 100 pour 2026",
+      "text": "Selon la page « Impôts et taxes » de la commune, l'impôt sur les chiens est de CHF 50 par chien (CHF 100 pour 2026). La page ajoute la mention « Avec les impôts cantonaux ».",
+      "quellen": [
+        "vd_hermenches_impots"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "au greffe municipal, dans les 15 jours",
+      "text": "Les propriétaires de chiens doivent les annoncer au greffe municipal dans les 15 jours dès leur acquisition ou dans les 90 jours dès la naissance (règlement de police, art. 68). Le contrôle des habitants tient le registre des chiens. Le guichet virtuel de la commune mentionne les « inscriptions des chiens ».",
+      "quellen": [
+        "vd_hermenches_reglement",
+        "vd_hermenches_controle",
+        "vd_hermenches_guichet"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique, lieux publics, jardins, parcs",
+      "text": "Sur la voie publique ou dans un lieu accessible au public, toute personne accompagnée d'un chien doit le tenir en laisse, à moins qu'il ne soit suffisamment dressé pour se conduire de manière à ne pas importuner autrui. Dans les jardins, parcs publics et terrains de sport, les chiens doivent être tenus en laisse. La Municipalité détermine les autres lieux où ils doivent être tenus en laisse (règlement de police, art. 68).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et magasins d'alimentation",
+      "text": "Il est interdit d'introduire des chiens dans les cimetières et dans les magasins d'alimentation. La Municipalité détermine les autres lieux et locaux dont l'accès est interdit aux chiens (règlement de police, art. 68).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ramasser dans les jardins, parcs, terrains de sport",
+      "text": "Dans les jardins, parcs publics et terrains de sport, les déjections des chiens doivent être ramassées (règlement de police, art. 68). Les détenteurs d'animaux doivent aussi prendre toutes mesures utiles pour les empêcher de salir la voie publique, notamment les trottoirs, les parcs et promenades publics (art. 67).",
+      "quellen": [
+        "vd_hermenches_reglement"
+      ]
+    }
+  ]
+}

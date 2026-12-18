@@ -1,0 +1,64 @@
+{
+  "id": "buenzen",
+  "kanton": "ag",
+  "bfs": 4229,
+  "uebersetzt_aus": "de",
+  "original": "511626779594",
+  "name": "Bünzen",
+  "ort": "Bünzen",
+  "in_ort": "a Bünzen",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per cane",
+      "text": "Dal terzo mese di vita il tuo cane è soggetto all'imposta, anche se proviene dal tuo allevamento. L'imposta sui cani ammonta a CHF 120 per cane. Il Comune la riscuote ogni anno con data di riferimento 30 aprile. Diventa esigibile il 1° maggio. Non esistono mezze imposte né rimborsi. Gli arrivi e le partenze nel corso dell'anno non vengono più considerati.",
+      "quellen": [
+        "ag_buenzen_hundehaltung",
+        "ag_buenzen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "alla Gemeindekanzlei",
+      "text": "Se detieni un cane di più di tre mesi, lo notifichi alla Gemeindekanzlei (cancelleria comunale). Notifichi anche il cambio di detentore, la morte del cane, il cambio di nome o di indirizzo e le misure ordinate da un altro Cantone. In quell'occasione consegni una copia del passaporto per animali da compagnia. Il promemoria del Comune (Merkblatt) indica un termine di notifica di 10 giorni.",
+      "quellen": [
+        "ag_buenzen_hundehaltung",
+        "ag_buenzen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, piazze, bosco",
+      "text": "Non puoi lasciare il tuo cane correre senza sorveglianza. Sulle strade e sulle piazze molto trafficate e nel bosco lo tieni al guinzaglio (Polizeireglement (regolamento di polizia) § 18 cpv. 3, stato al 23 maggio 2018). Restano riservate le disposizioni della legge sulla caccia. Il promemoria del Comune indica per il bosco e il margine del bosco il periodo di nascita della selvaggina dal 1° aprile al 31 luglio secondo l'ordinanza cantonale sulla caccia.",
+      "quellen": [
+        "ag_buenzen_polizeireglement",
+        "ag_buenzen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere e smaltire",
+      "text": "Il tuo cane non deve sporcare il suolo pubblico né il suolo privato di terzi. Sei tenuto a raccogliere gli escrementi e a smaltirli in modo appropriato (Polizeireglement § 18 cpv. 4, stato al 23 maggio 2018). Chi non lo rispetta può essere punito con una multa disciplinare, secondo il promemoria del Comune.",
+      "quellen": [
+        "ag_buenzen_polizeireglement",
+        "ag_buenzen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Prati e campi",
+      "wert": "ingresso in linea di principio non consentito",
+      "text": "In linea di principio non è consentito entrare nei prati e nei campi. È permesso solo nella misura in cui non pregiudica né danneggia la proprietà fondiaria. Per questo vi rinunci, in particolare nel periodo vegetativo dal 15 marzo al 30 novembre.",
+      "quellen": [
+        "ag_buenzen_merkblatt"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multe disciplinari, importi non leggibili",
+      "text": "Per aver lasciato un cane libero senza sorveglianza e per lo smaltimento non appropriato degli escrementi degli animali, il catalogo delle multe disciplinari del Polizeireglement (stato al 9 agosto 2010) prevede multe disciplinari. Non abbiamo potuto leggere gli importi nel documento.",
+      "quellen": [
+        "ag_buenzen_polizeireglement"
+      ]
+    }
+  ]
+}

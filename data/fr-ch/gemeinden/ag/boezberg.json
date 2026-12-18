@@ -1,0 +1,53 @@
+{
+  "id": "boezberg",
+  "kanton": "ag",
+  "bfs": 4124,
+  "uebersetzt_aus": "de",
+  "original": "9358a66730d0",
+  "name": "Bözberg",
+  "ort": "Bözberg",
+  "in_ort": "à Bözberg",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 120 par an",
+      "text": "L'impôt sur les chiens est de CHF 120 par an. La commune envoie la facture chaque année fin mai. Il vaut pour la période du 1er mai au 30 avril.",
+      "quellen": [
+        "ag_boezberg_hundewesen"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "jusqu'au 30 avril, Abteilung Finanzen",
+      "text": "Vous annoncez les nouveaux chiens et les décès de chiens à l'Abteilung Finanzen (service des finances) de Bözberg jusqu'au 30 avril de l'année concernée. Vous annoncez en outre à AMICUS les modifications telles que données personnelles, adresses, changement de détenteur et mort du chien.",
+      "quellen": [
+        "ag_boezberg_hundewesen"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "lors de rencontres, sur les installations, en forêt",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Lors de rencontres entre personnes et animaux, vous le tenez en laisse. Font exception les chiens sur un terrain privé non accessible au public et les accords entre détenteurs de chiens. La laisse s'applique dans le périmètre des installations scolaires, sportives et de cimetière, des aires de jeux et des espaces verts publics ainsi qu'en d'autres lieux désignés par le Conseil communal. En forêt et en lisière de forêt, vous le tenez en laisse du 1er avril au 31 juillet. Le reste du temps, il peut courir sans laisse sur les chemins forestiers sous surveillance directe. État du Polizeireglement (règlement de police): en vigueur dès le 1er juillet 2025 (§ 30).",
+      "quellen": [
+        "ag_boezberg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer",
+      "text": "Votre chien ne doit pas souiller l'espace public (rues, trottoirs, places). Vous êtes tenu de ramasser les crottes et autres souillures et de les éliminer de manière appropriée (Polizeireglement § 29 al. 3). Pour les crottes de chien, vous utilisez les récipients Robidog prévus à cet effet, selon le Abfallreglement (règlement sur les déchets) du 1er janvier 2013. La commune veille, en cas de besoin, à leur mise à disposition et à leur vidange.",
+      "quellen": [
+        "ag_boezberg_polizeireglement",
+        "ag_boezberg_abfallreglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100",
+      "text": "Selon le catalogue des amendes d'ordre du Polizeireglement, laisser courir un chien sans surveillance coûte CHF 100. La violation de l'obligation de laisse et de conduite et le non-respect d'une interdiction de chiens coûtent aussi CHF 100 chacun.",
+      "quellen": [
+        "ag_boezberg_polizeireglement"
+      ]
+    }
+  ]
+}

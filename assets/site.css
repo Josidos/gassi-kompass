@@ -792,3 +792,97 @@ thead th a{text-underline-offset:2px}
 .gp-achtung{color:var(--must)}
 .gp-hinweis{font-size:.9rem;color:var(--ink-2)}
 @media print{.gk-suche,.gk-ebenen,.gk-panel,.gp{display:none!important}}
+
+/* Frage stellen (/frage/, Entwurf Chatbot): Feld wie die Suche, Antworten als Karten aus den Seiten */
+.fr{display:grid;gap:18px;max-width:680px;min-width:0}
+.fr-form{display:grid;gap:8px;min-width:0}
+.fr-form label{font-family:var(--sans);font-size:.95rem;font-weight:700}
+.fr-zeile{display:flex;gap:8px;min-width:0}
+.fr-zeile input{flex:1 1 auto;min-width:0;font:inherit;font-family:var(--sans);font-size:1.12rem;padding:12px 14px;min-height:48px;border-radius:var(--r);border:2px solid var(--ink);background:var(--sheet);color:var(--ink)}
+.fr-zeile input::placeholder{color:var(--ink-2);opacity:.85}
+.fr-zeile input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.fr-senden,.fr-mic,.fr-text,.fr-bsp{appearance:none;font:inherit;font-family:var(--sans);cursor:pointer;min-height:48px;border-radius:var(--r);-webkit-user-select:none;user-select:none;touch-action:manipulation}
+.fr-senden{flex:none;padding:0 18px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);font-weight:700;font-size:1rem}
+.fr-mic{flex:none;width:48px;display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--ink);background:var(--sheet);color:var(--ink)}
+.fr-mic[aria-pressed="true"]{background:var(--must);border-color:var(--must);color:var(--sheet)}
+.fr-text{padding:0 14px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font-size:.95rem}
+.fr-senden:focus-visible,.fr-mic:focus-visible,.fr-text:focus-visible,.fr-bsp:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media (hover:hover) and (pointer:fine){.fr-mic:hover,.fr-text:hover,.fr-bsp:hover{background:var(--sunk)}.fr-senden:hover{background:var(--binding);border-color:var(--binding)}}
+.fr-mic-hinweis{padding:14px 16px;border:1px solid var(--rule);border-radius:var(--r);background:var(--sheet);display:grid;gap:8px}
+.fr-mic-hinweis p{margin:0;font-size:.95rem}
+.fr-knoepfe{display:flex;flex-wrap:wrap;gap:8px}
+.fr-bsp-box{display:grid;gap:8px}
+.fr-bsp-liste{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.fr-bsp{padding:8px 14px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font-size:.95rem;text-align:left}
+.fr-verlauf{display:grid;gap:16px;min-width:0}
+.fr-verlauf:empty{display:none}
+.fr-du{justify-self:end;max-width:85%;margin:0;padding:8px 14px;border-radius:var(--r);background:var(--binding);color:var(--on-binding);font-family:var(--sans);overflow-wrap:anywhere}
+.fr-antwort{display:grid;gap:10px;padding:14px 16px 16px;border:1px solid var(--rule);border-radius:var(--r);background:var(--sheet);min-width:0;overflow-wrap:break-word}
+.fr-antwort:focus{outline:none}
+.fr-antwort:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.fr-antwort>p{margin:0}
+.fr-kopf{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.fr-antwort .card{padding:10px 0 4px}
+.fr-zusatz{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:.95rem}
+.fr-zusatz strong{font-family:var(--sans)}
+.fr-links{display:flex;flex-wrap:wrap;gap:4px 18px}
+@media (pointer:coarse){.fr-zusatz{gap:16px}.fr-zusatz a{display:inline-block;padding-block:11px;margin-block:-11px}}
+.fr-hinweis{margin:0;color:var(--ink-2);font-size:.9rem;max-width:64ch}
+@media (max-width:480px){.fr-senden{padding:0 14px}.fr-du{max-width:100%}}
+@media print{.fr-form,.fr-mic-hinweis,.fr-bsp-box{display:none!important}}
+.fr-start{margin:0;font-family:var(--sans);font-size:.95rem}
+@media print{.fr-start{display:none!important}}
+.fr-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Punktkarte der Schweiz (seit 17. Dezember 2026). Ein Raster aus Quadraten wie die Listenpunkte, je Kanton ein Pfad
+   in assets/schweiz.svg. Startseite: die Kantone nach der Leine im Wald von heute, nur mit Skript gefärbt (Rost,
+   Blattgrün, Stein: die drei Bedeutungen der Marken). Kantons- und Gemeindeseite: Lage neben dem Titel, der Kanton im
+   Grün des gewählten Zustands, die Gemeinde als Punkt in Kennungs-Rost. Keine Bewegung ausser Farbwechsel. */
+.ch-karte{margin:0;display:grid;gap:10px;align-content:start}
+.ch-kopf{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding-top:10px;border-top:2px solid var(--ink);font-family:var(--sans);font-size:.95rem}
+.ch-kopf .today-date{margin-left:auto;font-size:.78rem;color:var(--ink-2)}
+.ch-feld{position:relative}
+.ch-svg{display:block;width:100%;height:auto}
+/* Grösse der Punkte (Rechnung in tools/punktkarte.py): Rost und Schieferblau gross, Stein mittel, Blattgrün klein.
+   So unterscheiden sich Pflicht und frei auch ohne Farbsehen. */
+.ch-svg use,.ch-lage use{fill:none;stroke-width:.72;stroke-dasharray:.72 .28;stroke-dashoffset:0}
+.ch-kt{stroke:var(--rule);transition:opacity .15s ease,stroke .15s ease}
+.ch-farbig .ch-kt.must{stroke:var(--must)}
+.ch-farbig .ch-kt.note{stroke:var(--note)}
+.ch-farbig .ch-kt.none{stroke:var(--none);stroke-width:.6;stroke-dasharray:.6 .4;stroke-dashoffset:-.06}
+.ch-farbig .ch-kt.free{stroke:var(--free);stroke-width:.46;stroke-dasharray:.46 .54;stroke-dashoffset:-.13}
+@media (hover:hover) and (pointer:fine){.ch-svg{cursor:pointer}}
+.ch-svg.zeigt .ch-kt:not(.an){opacity:.28}
+.ch-svg.zeigt .ch-kt.an{opacity:1}
+.ch-name{position:absolute;left:0;top:0;padding:3px 9px;border-radius:2px;background:var(--ink);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:.85rem;font-stretch:88%;white-space:nowrap;pointer-events:none}
+.ch-legende{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px;font-family:var(--sans);font-size:.82rem;color:var(--ink-2)}
+.ch-legende li{display:flex;align-items:center;gap:7px}
+.ch-m{width:10px;height:10px;border-radius:1px;flex:none;box-sizing:border-box}
+.ch-m.must{background:var(--must)}.ch-m.note{background:var(--note)}
+.ch-m.none{background:var(--none);border:1px solid var(--paper)}
+.ch-m.free{background:var(--free);border:2px solid var(--paper)}
+.ch-p{margin:0;font-family:var(--sans);font-size:.78rem;color:var(--ink-2);line-height:1.5}
+@media (min-width:900px){
+  .start-hero{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);column-gap:56px;align-items:start}
+  .start-hero>*{grid-column:1}
+  .start-hero>.ch-karte{grid-column:2;grid-row:1 / span 8;margin-top:12px}
+}
+@media (max-width:899px){.start-hero>.ch-karte{margin-top:6px}}
+/* Zahlen der Startseite als kleine Kennzahlen: Ziffer gross in Archivo schmal, Wort darunter */
+.start-hero .facts{gap:14px 36px;margin-top:4px}
+.start-hero .facts li{display:grid;gap:2px}
+.start-hero .facts strong{font-size:2rem;line-height:1;font-stretch:76%}
+/* Lage neben dem Titel, nur wo rechts Platz ist */
+.ch-lage{display:none}
+.ch-rest{stroke:var(--rule)}
+.ch-hier{stroke:var(--binding)}
+/* Im dunklen Modus ist das Einbandgrün fast der Seitengrund: dort trägt der Kanton die Schriftfarbe */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ch-hier{stroke:var(--ink)}}
+:root[data-theme="dark"] .ch-hier{stroke:var(--ink)}
+.ch-ort{fill:var(--code);stroke:var(--paper);stroke-width:.9}
+@media (min-width:1000px){
+  .hero.mit-lage{position:relative;min-height:240px;align-content:start}
+  .hero.mit-lage>.ch-lage{display:block;position:absolute;right:0;top:60px;width:250px;height:auto}
+  .hero.mit-lage>:not(.ch-lage):not(.titel-zeile),.hero.mit-lage h1{max-width:calc(100% - 290px)}
+}
+@media print{.ch-karte,.ch-lage{display:none!important}}

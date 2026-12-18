@@ -1,0 +1,53 @@
+{
+  "id": "cuarnens",
+  "kanton": "vd",
+  "bfs": 5479,
+  "uebersetzt_aus": "fr",
+  "original": "8ced21c6c8ba",
+  "name": "Cuarnens",
+  "ort": "Cuarnens",
+  "in_ort": "in Cuarnens",
+  "karten": [
+    {
+      "titel": "Municipal dog tax",
+      "wert": "CHF 80 per dog",
+      "text": "According to the municipality, the municipal dog tax is CHF 80 per dog.",
+      "quellen": [
+        "vd_cuarnens_services"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 2 weeks, at the residents' registration office",
+      "text": "According to the municipality, you register your dog with the Contrôle des habitants (residents' registration office) within 2 weeks of acquiring it. You present the vaccination booklet or the dog's passport. You also report the gift or death of the dog. The general police regulations (2021) require the birth, acquisition, transfer or death of the animal, as well as any change of address, to be reported within two weeks.",
+      "quellen": [
+        "vd_cuarnens_police",
+        "vd_cuarnens_services"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "school playgrounds and grounds, food shops, markets",
+      "text": "According to the general police regulations (2021), you take all necessary measures to prevent your dog from entering school playgrounds and grounds, food shops and markets. In cemeteries, only dogs on a leash (lead) are admitted.",
+      "quellen": [
+        "vd_cuarnens_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public roads",
+      "text": "According to the general police regulations (2021), you take all necessary measures to stop your dog soiling public roads, pavements, parks and promenades. If you pick up the mess immediately, you cannot be punished.",
+      "quellen": [
+        "vd_cuarnens_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 150 for excrement, CHF 70 in a cemetery",
+      "text": "According to the general police regulations (2021), on public land or its surroundings, depositing, spreading or pouring out human or animal excrement, directly or indirectly, costs a fixed penalty of CHF 150. In a cemetery or columbarium, bringing in a pet that is not on a leash costs CHF 70.",
+      "quellen": [
+        "vd_cuarnens_police"
+      ]
+    }
+  ]
+}

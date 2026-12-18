@@ -1,0 +1,54 @@
+{
+  "id": "jonen",
+  "kanton": "ag",
+  "bfs": 4071,
+  "uebersetzt_aus": "de",
+  "original": "6b66a53d3390",
+  "name": "Jonen",
+  "ort": "Jonen",
+  "in_ort": "à Jonen",
+  "einleitung": "Jonen règle la détention de chiens dans le Polizeireglement (règlement de police) de la commune. Le registre des chiens est tenu par le Kundendienst Einwohner (service à la clientèle, habitants).",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "rues, chemins, places, forêt, site scolaire, cimetière",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Il doit être tenu en laisse sur les rues très fréquentées, les chemins et les places, en forêt et en lisière de forêt, sur l'ensemble du site scolaire avec les installations sportives et les places de jeux pour enfants, sur le site de l'église et du cimetière et dans les zones de protection de la nature. Les prescriptions d'actes de rang supérieur, notamment dans la législation sur la chasse et la protection de la nature, sont réservées. État du Polizeireglement: valable dès le 1er janvier 2010.",
+      "quellen": [
+        "ag_jonen_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer",
+      "text": "Vous veillez à ce que le domaine public et le terrain privé de tiers ne soient pas souillés par votre chien. Vous êtes tenu de ramasser les crottes sur l'ensemble du territoire communal et de les éliminer de manière appropriée. La commune veille à ce que des possibilités d'élimination suffisantes pour les crottes de chien soient disponibles.",
+      "quellen": [
+        "ag_jonen_polr"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière, bâtiments scolaires",
+      "text": "Il est interdit d'emmener des chiens et d'autres animaux au cimetière (Friedhofreglement, règlement du cimetière, valable dès le 1er janvier 1992, révision partielle du 8 novembre 2004). Sur les places de jeux, les préaux et les autres installations extérieures des sites scolaires, vous ne devez pas laisser courir les chiens, la laisse est obligatoire. Vous ne devez pas les emmener dans les bâtiments (Benützungsreglement, règlement d'utilisation, valable dès le 1er janvier 2017).",
+      "quellen": [
+        "ag_jonen_friedhof",
+        "ag_jonen_schulanlagen"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "registre des chiens au Kundendienst Einwohner",
+      "text": "La commune tient le registre des chiens. Le Kundendienst Einwohner est compétent, téléphone 056 649 92 92.",
+      "quellen": [
+        "ag_jonen_kundendienst"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "laisse obligatoire et crottes, CHF 50 chacune",
+      "text": "Si vous ne respectez pas la laisse obligatoire pour les chiens, l'amende d'ordre s'élève à CHF 50 dans le catalogue du Polizeireglement. L'amende s'élève aussi à CHF 50 si vous n'éliminez pas correctement les déjections animales sur le domaine public.",
+      "quellen": [
+        "ag_jonen_polr"
+      ]
+    }
+  ]
+}

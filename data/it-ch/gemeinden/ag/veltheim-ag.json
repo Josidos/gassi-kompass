@@ -1,0 +1,52 @@
+{
+  "id": "veltheim-ag",
+  "kanton": "ag",
+  "bfs": 4120,
+  "uebersetzt_aus": "de",
+  "original": "54234d2f26bc",
+  "name": "Veltheim (AG)",
+  "ort": "Veltheim",
+  "in_ort": "a Veltheim",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 all'anno",
+      "text": "Per ogni cane di età superiore a tre mesi paghi un'imposta annuale sui cani di CHF 120. Il Comune la fattura all'inizio di maggio. La paghi entro il 31 maggio.",
+      "quellen": [
+        "ag_veltheim_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso gli Einwohnerdienste",
+      "text": "Tutti i cani a partire da tre mesi di età sono soggetti all'obbligo di notifica. Se detieni un nuovo cane, lo notifichi agli Einwohnerdienste (servizi agli abitanti). A tal fine presenti il passaporto per animali da compagnia o il libretto delle vaccinazioni, insieme alle eventuali misure di un altro Cantone per cani con problemi di comportamento. Se il tuo cane muore o cambia il proprietario, lo comunichi per favore ad AMICUS.",
+      "quellen": [
+        "ag_veltheim_hundetaxen"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, piazze, cimitero, aree giochi, impianti sportivi e scolastici",
+      "text": "Non puoi lasciare il tuo cane libero senza sorveglianza. Va tenuto al guinzaglio sulle strade e sulle piazze molto trafficate, nel cimitero, nei parchi giochi pubblici, nei parchi nonché negli impianti sportivi e scolastici e in luoghi analoghi. Lo prevede il regolamento di polizia (Polizeireglement, § 17 cpv. 3), valido dal 1° aprile 2026.",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "non sul suolo pubblico o altrui",
+      "text": "Al di fuori delle aree appositamente attrezzate devi fare in modo che il tuo cane non sporchi il suolo pubblico né il suolo privato altrui (Polizeireglement § 17 cpv. 4, dal 1° aprile 2026).",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multa disciplinare, importo non leggibile",
+      "text": "Per aver lasciato i cani liberi senza sorveglianza e per l'inosservanza dell'obbligo di guinzaglio in determinati luoghi, il catalogo delle multe disciplinari del Polizeireglement prevede una multa disciplinare. Non abbiamo potuto leggere l'importo nel documento.",
+      "quellen": [
+        "ag_veltheim_polizeireglement"
+      ]
+    }
+  ]
+}
