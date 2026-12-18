@@ -50,8 +50,3 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - 17 weitere Gemeinden in vier Sprachen, jetzt 478: Lavertezzo, Giornico, Leuggern, Tägerig, Zufikon, Rudolfstetten-Friedlisberg, Röschenz, Brislach, Wassen, Realp, Bottens, Vufflens-la-Ville, Yvorne, Safenwil, Berikon, Ennetbaden, Wittinsburg (Übersetzung durch Codex, gelesen).
 - Zu wenig lokale Angaben: 39 Gemeinden, darunter Aigle und Chavannes-de-Bogis (Genehmigungsdatum unlesbar), La Brillaz, Hermance, Villmergen, Lindau, Russikon. Bei mehreren liegt das Reglement nur als Scan ohne Text vor.
 
-## 2026-12-18: Alle Gemeinden, Stapel 20
-
-- 8 weitere Gemeinden in vier Sprachen, jetzt 461: Kaiseraugst, Hägglingen, Birmenstorf (AG), Fläsch, Roveredo (GR), Lauwil, Rickenbach (BL), Delley-Portalban.
-- Zu wenig lokale Angaben: Holderbank (AG), Vaz/Obervaz, Langnau am Albis, Russin, Rossinière, Vullierens, Villars-Sainte-Croix, Moudon und Faoug (Reglement ohne Genehmigungsvermerk), Rivaz, Sullens, Damphreux-Lugnez (Genehmigungsvermerk leer).
-
