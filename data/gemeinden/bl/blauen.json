@@ -1,0 +1,63 @@
+{
+  "id": "blauen",
+  "kanton": "bl",
+  "bfs": 2781,
+  "name": "Blauen",
+  "ort": "Blauen",
+  "in_ort": "in Blauen",
+  "geprueft": "2026-12-17",
+  "einleitung": "Blauen regelt die Hundehaltung im Reglement über die Hundehaltung vom 1. Januar 1997 mit einem Gebührenanhang vom 4. Dezember 2001. Die Gemeinde informiert zusätzlich auf ihrer Seite «Hunde».",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Für jeden Hund zahlst du CHF 100 pro Jahr. So steht es im Gebührenanhang, den die Gemeindeversammlung am 4. Dezember 2001 beschlossen hat. Die Gemeindebuchhaltung stellt die Hundesteuer jährlich per Rechnung aus. Die Gebühr wird pro Kalenderjahr erhoben, im ersten Jahr anteilmässig bis Ende Jahr. Bei Halterwechsel, Wegzug oder Tod des Hundes gibt es keine Rückerstattung.",
+      "quellen": [
+        "bl_blauen_gebuehren",
+        "bl_blauen_hunde",
+        "bl_blauen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Blauen Weide in der Sömmerungszeit, Wald",
+      "text": "Auf dem ganzen Gebiet der Blauen Weide führst du deinen Hund während der ganzen Sömmerungszeit an der Leine. Die Leine gilt auch auf Anordnung der Kantonstierärztin oder des Kantonstierarztes. In Wäldern und an Waldrändern sowie zur Nachtzeit im Freien darfst du deinen Hund nicht unbeaufsichtigt frei laufen lassen.",
+      "quellen": [
+        "bl_blauen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof, Schulhausplätze, Kinderspielplatz",
+      "text": "Auf dem Areal des Friedhofes, auf den Schulhausplätzen und auf dem Kinderspielplatz haben Hunde keinen Zutritt. Der Gemeinderat kann weitere Plätze und Orte bezeichnen, zu denen Hunde keinen Zutritt haben.",
+      "quellen": [
+        "bl_blauen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot beseitigen",
+      "text": "Auf öffentlichem oder privatem Areal bist du verpflichtet, den Kot deines Hundes zu beseitigen.",
+      "quellen": [
+        "bl_blauen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "persönlich, innert 14 Tagen, CHF 20",
+      "text": "Für Hundehalter gilt eine gesetzliche Meldepflicht von 14 Tagen. Du meldest dich persönlich an und bringst den Haftpflichtversicherungsnachweis und den Impfausweis mit. Die Anmeldegebühr beträgt einmalig CHF 20. Die Einwohnerkontrolle erreichst du unter 061 761 17 73.",
+      "quellen": [
+        "bl_blauen_hunde",
+        "bl_blauen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 1'000",
+      "text": "Wer das Hundereglement oder kantonale Bestimmungen zur Hundehaltung verletzt, kann mit Strafen bis CHF 1'000 belegt werden, sofern nicht kantonales Recht vorgeht. Strafbar ist auch die fahrlässige Übertretung des Reglements.",
+      "quellen": [
+        "bl_blauen_hundereglement"
+      ]
+    }
+  ]
+}

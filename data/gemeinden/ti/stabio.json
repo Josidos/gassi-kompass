@@ -1,0 +1,45 @@
+{
+  "id": "stabio",
+  "kanton": "ti",
+  "bfs": 5266,
+  "uebersetzt_aus": "it",
+  "original": "d83a4b9143b9",
+  "name": "Stabio",
+  "ort": "Stabio",
+  "in_ort": "in Stabio",
+  "einleitung": "In Stabio sind die lokalen Regeln für Hunde in zwei Verordnungen des Gemeinderats (Municipio) festgelegt: der Ordinanza concernente la riscossione della tassa sui cani (Verordnung über die Erhebung der Hundesteuer) vom 10. Juni 2014, geändert mit Beschluss des Gemeinderats vom 19. Januar 2026, und der Ordinanza concernente l'area di svago cani (Verordnung über die Hundefreilaufzone) vom 13. Juni 2023. Die Angelegenheiten rund um Hunde führt die Gemeindepolizei.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 115 pro Hund und Jahr",
+      "text": "Die Gemeinde Stabio erhebt eine jährliche Steuer von CHF 115 für jeden im Hunderegister eingetragenen Hund mit Wohnsitz in Stabio. Der Betrag wurde mit Beschluss des Gemeinderats vom 19. Januar 2026 geändert. Steuerschuldner ist der Eigentümer des Hundes gemäss den Angaben im Hunderegister. Befreit sind die Eigentümer von Hunden unter drei Monaten, von Hunden, die vor dem 1. April gestorben sind, oder die den Hund nach dem 30. September übernommen haben. Die Rechnung ist innert 30 Tagen nach der Mitteilung zu bezahlen.",
+      "quellen": [
+        "ti_stabio_tassa"
+      ]
+    },
+    {
+      "titel": "Hundefreilaufzone",
+      "wert": "Dog Park eingezäunt, ohne Leine, feste Öffnungszeiten",
+      "text": "Der «Dog Park» in Stabio, auf der Parzelle Nr. 969, ist eine eingezäunte Grünfläche, in der sich Hunde unter der aktiven Aufsicht des Halters ohne Leine aufhalten dürfen. Die Zone dürfen nur Halter und Führer von Hunden benutzen, die in der Gemeinde wohnen oder sich dort aufhalten. Beim Eingang und beim Ausgang hältst du den Hund an der Leine. In der Zone kannst du ihm die Leine und auch den Maulkorb abnehmen, unter deiner Kontrolle und in deiner vollen Verantwortung. Hunde von Rassen, deren Aggressivität sich nicht leicht kontrollieren lässt, bleiben an der Leine und mit Maulkorb. Die Zone ist von Montag bis Samstag von 08.00 bis 22.00 Uhr und am Sonntag von 10.00 bis 22.00 Uhr geöffnet. Der Halter muss mindestens 16 Jahre alt sein oder von einem Erwachsenen begleitet werden. In der Zone sind unter anderem verboten: Lebensmittel und alkoholische Getränke, Picknicks und der Zutritt für Kinder, um sie als Spielplatz zu nutzen. Hunde mit ansteckenden oder übertragbaren Krankheiten dürfen nicht hinein. Stand der Verordnung: 13. Juni 2023.",
+      "quellen": [
+        "ti_stabio_dogpark"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "im Dog Park: einsammeln und den Behälter benutzen",
+      "text": "Im Dog Park musst du den Kot deines Hundes einsammeln und im dafür vorgesehenen Behälter ablegen.",
+      "quellen": [
+        "ti_stabio_dogpark"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 10'000 (Verordnung zum Dog Park)",
+      "text": "Wer gegen die Verordnung über die Hundefreilaufzone verstösst, wird mit einer Busse bis zu einem Höchstbetrag von CHF 10'000 bestraft, im Sinne der Artikel 145 ff. der Legge organica comunale (Gemeindeorganisationsgesetz). Die Aufsicht über die ordnungsgemässe Nutzung der Zone obliegt der Gemeindepolizei. Ergeben sich Umstände, die Personen, Tieren oder Sachen schaden könnten (Hygiene, Sicherheit, unsachgemässe Nutzung), schliesst der Gemeinderat die Zone sofort. Stand der Verordnung: 13. Juni 2023.",
+      "quellen": [
+        "ti_stabio_dogpark"
+      ]
+    }
+  ]
+}

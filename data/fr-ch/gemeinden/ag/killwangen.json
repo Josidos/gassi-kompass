@@ -1,0 +1,55 @@
+{
+  "id": "killwangen",
+  "kanton": "ag",
+  "bfs": 4030,
+  "uebersetzt_aus": "de",
+  "original": "17eff2815460",
+  "name": "Killwangen",
+  "ort": "Killwangen",
+  "in_ort": "à Killwangen",
+  "einleitung": "À Killwangen s'applique le Polizeireglement (règlement de police) des communes contractantes de la Regionalpolizei Wettingen-Limmattal (police régionale) du 1er janvier 2026. S'y ajoutent le «Codex für Hundehaltende» (code pour les détenteurs de chiens) de la commune et la Bau- und Nutzungsordnung (BNO, règlement de construction et d'affectation) avec des règles pour les zones de protection de la nature.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "installations scolaires et sportives, aires de jeux et espaces verts, établissements publics, cimetières",
+      "text": "Dans toutes les communes contractantes, donc aussi à Killwangen, vous devez impérativement tenir votre chien en laisse sur les installations scolaires et sportives, jardins d'enfants compris, sur les aires de jeux et les espaces verts publics, dans les établissements publics et dans les enceintes de cimetières. Il est en outre interdit de laisser courir les chiens sans surveillance. En forêt s'applique le droit de la chasse. Selon le Codex de la commune (sans date), vous tenez systématiquement votre chien en laisse du 1er avril au 31 juillet en forêt et à une distance de 50 m de la lisière. État du Polizeireglement: 1er janvier 2026.",
+      "quellen": [
+        "ag_killwangen_polizeireglement",
+        "ag_killwangen_codex"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "magasins d'alimentation, enceinte scolaire et des jardins d'enfants",
+      "text": "Il est interdit d'emmener des chiens dans les magasins d'alimentation, à l'exception des chiens d'aveugle. Selon le Codex für Hundehaltende de la commune (sans date), les chiens sont interdits dans l'enceinte du bâtiment scolaire et des jardins d'enfants; en revanche, sur le chemin à côté du bâtiment scolaire, parallèle au Schürweg, le chien peut être conduit, avec une laisse obligatoire stricte. Le Polizeireglement du 1er janvier 2026 exige la laisse sur les installations scolaires et sportives, jardins d'enfants compris, et ne dit rien d'une interdiction des chiens.",
+      "quellen": [
+        "ag_killwangen_polizeireglement",
+        "ag_killwangen_codex"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer de manière appropriée",
+      "text": "Vous veillez à ce que, en dehors des places spécialement aménagées, le terrain public et le terrain privé d'autrui ne soient pas souillés par votre animal, donc aussi par votre chien. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée. État du Polizeireglement: 1er janvier 2026.",
+      "quellen": [
+        "ag_killwangen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Zones de protection de la nature",
+      "wert": "interdiction de laisser courir librement les chiens",
+      "text": "Dans les zones de protection de la nature, il est interdit de laisser courir librement les chiens. Il y est aussi interdit de quitter les chemins. Cela figure dans la Bau- und Nutzungsordnung (BNO) que l'assemblée communale a adoptée le 25 septembre 2013 et que le Conseil d'État a approuvée le 12 février 2014.",
+      "quellen": [
+        "ag_killwangen_bno"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100",
+      "text": "La liste des amendes d'ordre relative au Polizeireglement indique CHF 100 pour le fait d'emmener des chiens dans des magasins d'alimentation et CHF 100 pour la violation de l'obligation de laisse dans des zones particulières. État du Polizeireglement: 1er janvier 2026.",
+      "quellen": [
+        "ag_killwangen_polizeireglement"
+      ]
+    }
+  ]
+}

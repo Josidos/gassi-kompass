@@ -1,0 +1,62 @@
+{
+  "id": "terre-di-pedemonte",
+  "kanton": "ti",
+  "bfs": 5396,
+  "uebersetzt_aus": "it",
+  "original": "f84730025e62",
+  "name": "Terre di Pedemonte",
+  "ort": "Terre di Pedemonte",
+  "in_ort": "in Terre di Pedemonte",
+  "einleitung": "In Terre di Pedemonte stehen die lokalen Regeln für Hunde in der Ordinanza municipale sulla custodia e la tassa dei cani (Verordnung des Gemeinderats über die Hundehaltung und die Hundesteuer), die der Gemeinderat (Municipio) am 12. Februar 2026 beschlossen hat. Zusätzlich gilt das Regolamento comunale (Gemeindereglement).",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 85 pro Hund und Jahr",
+      "text": "Alle Halter von Hunden über 3 Monaten zahlen ihrer Wohngemeinde für jeden Hund eine jährliche Steuer. Die Steuer beträgt CHF 85 für jeden steuerpflichtigen Hund und ist innert 15 Tagen ab dem Ausstellungsdatum zu bezahlen. Du bezahlst sie unter anderem nicht, wenn du den Hund nach dem 30. September des Berechnungsjahres erhalten hast oder wenn der Staatsrat dich befreit hat. Allfällige Einsprachen reichst du beim Gemeinderat ein, der eine formelle Verfügung erlässt. Verordnung vom 12. Februar 2026.",
+      "quellen": [
+        "ti_pedemonte_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "ständig, in Freizeitzonen max. 2 Meter",
+      "text": "Es ist absolut verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder eingezäunten Sportplätzen und in öffentlichen Parks und Gärten frei herumlaufen zu lassen. Hunde jeder Rasse und jeden Wesens sind deshalb ständig an der Leine zu führen, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Ausgenommen sind Freilaufzonen, die der Gemeinderat festlegen, abgrenzen und beschildern kann: Dort dürfen Hunde ohne Leine sein. In Freizeitzonen, einschliesslich der Bereiche entlang der Flüsse und der Fusswege, darfst du mit dem Hund eintreten, wenn du ihn an einer Leine von höchstens 2 Metern Länge führst. Ein gefährlicher oder aggressiver Hund muss einen Maulkorb tragen. Das Regolamento comunale sieht ausserdem die Leine auf öffentlichen Strassen vor.",
+      "quellen": [
+        "ti_pedemonte_ordinanza",
+        "ti_pedemonte_regolamento"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Spielfelder, Spielplätze, Friedhöfe",
+      "text": "Auf Spielfeldern, Spielplätzen und Friedhöfen ist es verboten, Hunde mitzubringen. Der Gemeinderat kann ausserdem jederzeit den Zutritt für Hunde, auch wenn sie an der Leine geführt werden, in bestimmten Zonen, Strassen, öffentlichen Parks oder Gärten verbieten, indem eine entsprechende Signalisation angebracht wird.",
+      "quellen": [
+        "ti_pedemonte_ordinanza"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort einsammeln, immer mit dem Material",
+      "text": "Den Kot, den dein Hund auf öffentlichem Grund oder auf Boden, der dem öffentlichen Verkehr offensteht, sowie auf landwirtschaftlich genutzten Wiesen oder Weiden hinterlässt, sammelst du sofort mit geeigneten Mitteln ein, zum Beispiel mit Plastikbeuteln. Du musst immer das nötige Material bei dir haben. Wo vorhanden, kannst du die Beutel der Gemeinde aus den Spendern verwenden. Den Kot, in Beutel verpackt, wirfst du in die dafür vorgesehenen Behälter oder, falls keine vorhanden sind, in die Abfallbehälter.",
+      "quellen": [
+        "ti_pedemonte_ordinanza"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 10'000",
+      "text": "Verstösse gegen die Verordnung werden mit Busse bis zu einem Höchstbetrag von CHF 10'000 bestraft. Der Gemeinderat bestraft insbesondere die Missachtung der Leinenpflicht und das Nichteinsammeln von Kot. Die Verordnung nennt keinen Betrag für die einzelnen Verstösse.",
+      "quellen": [
+        "ti_pedemonte_ordinanza"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Datenbank, Gemeindekanzlei",
+      "text": "Der Tod des Hundes ist der Datenbank innert 10 Tagen zu melden. Einen Hund aus einem anderen Kanton oder aus einem anderen Land meldest du nach einem Umzug sofort der Gemeinde. Gemeindekanzlei: piazza Don Gottardo Zurini 2, 6652 Tegna, Telefon 091 785 60 00.",
+      "quellen": [
+        "ti_pedemonte_ordinanza"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "pollegio",
+  "kanton": "ti",
+  "bfs": 5077,
+  "uebersetzt_aus": "it",
+  "original": "8bd65339f576",
+  "name": "Pollegio",
+  "ort": "Pollegio",
+  "in_ort": "in Pollegio",
+  "einleitung": "In Pollegio stehen die lokalen Regeln für Hunde in der Ordinanza municipale sulla custodia dei cani (Verordnung des Gemeinderats über die Hundehaltung) vom 3. Februar 2025, die rückwirkend ab dem 1. Januar 2025 in Kraft ist. Für den Spielplatz gilt die Verordnung vom 3. Juni 2024, für liegen gelassenen Abfall die Ordinanza sul littering (Verordnung über das Littering, Stand 1. Mai 2025).",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund und Jahr",
+      "text": "Die Jahressteuer für Hundehaltende mit Wohnsitz in Pollegio, deren Hund älter als 3 Monate ist, beträgt CHF 100. Für die Bestimmung der Wohngemeinde zählen die im Hunderegister eingetragenen Daten. So sieht es die Verordnung über die Hundehaltung vom 3. Februar 2025 vor.",
+      "quellen": [
+        "ti_pollegio_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "auf dem gesamten öffentlichen Grund, Spielplatz",
+      "text": "Es ist absolut verboten, Hunde unbeaufsichtigt auf dem gesamten öffentlichen Grund frei herumlaufen zu lassen. Hunde jeder Rasse und jeden Wesens sind deshalb ständig an der Leine zu führen. In den Parks, und damit auch auf dem Spielplatz von Pollegio, sind Hunde an der Leine zu führen und dürfen nicht in die Spielanlagen eindringen (Verordnung vom 3. Juni 2024). Gefährliche Hunde, also solche mit aggressivem Verhalten, hältst du immer an der Leine und mit Maulkorb, auf öffentlichem Grund ebenso wie auf privatem Grund, der dem öffentlichen Verkehr offensteht. Der Gemeinderat (Municipio) kann ausserdem den Zutritt für Hunde, auch an der Leine, in bestimmten Zonen, Strassen, öffentlichen Parks oder Gärten mittels Signalisation verbieten.",
+      "quellen": [
+        "ti_pollegio_ordinanza",
+        "ti_pollegio_parco"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort einsammeln, immer mit dem Material",
+      "text": "Den Kot, den dein Hund auf öffentlichem Grund oder auf Boden, der dem öffentlichen Verkehr offensteht, sowie auf landwirtschaftlich genutzten Wiesen oder Weiden hinterlässt, sammelst du sofort mit den geeignetsten Mitteln ein, zum Beispiel mit Plastikbeuteln oder einer Schaufel. Du musst immer das nötige Material bei dir haben. Wo vorhanden, kannst du die Beutel der Gemeinde aus den Spendern verwenden. Den Kot, in Beutel verpackt, wirfst du in die dafür vorgesehenen Behälter oder, falls keine vorhanden sind, in die Abfallbehälter. Auch die Ordinanza sul littering verpflichtet Personen, die Hunde und andere Tiere halten, den Kot in öffentlichen Räumen einzusammeln und angemessen zu entsorgen.",
+      "quellen": [
+        "ti_pollegio_ordinanza",
+        "ti_pollegio_littering"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 20'000, Leine CHF 100",
+      "text": "Verstösse gegen die Verordnung werden mit Busse bis zu einem Höchstbetrag von CHF 20'000 bestraft. Wenn du den Hund dort nicht an der Leine führst, wo es Pflicht ist, sieht der Gemeinderat eine Busse von CHF 100 vor. Beim Entlaufen des Hundes sieht der Gemeinderat zuerst eine Verwarnung vor, danach CHF 50. In allen Fällen beträgt der Mindestbetrag der Busse CHF 50.",
+      "quellen": [
+        "ti_pollegio_ordinanza"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Datenbank, Gemeindekanzlei",
+      "text": "Der Tod des Hundes ist der Datenbank innert 10 Tagen zu melden. Einen Hund aus einem anderen Kanton oder aus einem anderen Land meldest du nach einem Umzug sofort der Gemeinde. Gemeinde Pollegio: piazza Croce Bianca 36, 6742 Pollegio, Telefon +41 91 862 17 73.",
+      "quellen": [
+        "ti_pollegio_ordinanza",
+        "ti_pollegio_ordinanze"
+      ]
+    }
+  ]
+}

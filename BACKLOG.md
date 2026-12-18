@@ -169,7 +169,7 @@ Wortlaut in `handbuch/freigaben.md`, Eintrag vom 11.12.2026, 00:13 bis 00:21 Uhr
 
 ## 12. Alle Gemeinden der Schweiz (Ziel von Joss, 17.12.2026)
 
-Wortlaut in `handbuch/freigaben.md`. Stand 18.12.2026: 429 von 2112 Gemeinden haben eine Seite, 1683 fehlen. Das macht eine Sitzung mit Joss, nicht der automatische Lauf.
+Wortlaut in `handbuch/freigaben.md`. Stand 18.12.2026: 445 von 2112 Gemeinden haben eine Seite, 1667 fehlen. Das macht eine Sitzung mit Joss, nicht der automatische Lauf.
 
 1. [ ] Suche ohne Modell auf den offiziellen Websites (ausserhalb des Repositorys, robots.txt gilt): je Gemeinde die Seiten und PDF zu Hunden.
 2. [ ] Gemeinden mit mindestens drei belegten lokalen Angaben bekommen eine Seite, in Stapeln, mit Gegenprüfung und vier Sprachen.

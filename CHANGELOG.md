@@ -2,6 +2,16 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, Stapel 18
+
+- 8 weitere Gemeinden in vier Sprachen, jetzt 445: Niederdorf, Häfelfingen, Obersiggenthal, Oberrohrdorf, Killwangen, Stabio, Bedretto, Concise.
+- Zu wenig lokale Angaben: La Ferrière, Dotzigen, Granges-Paccot, Ruswil, Steg-Hohtenn, Vex, Evolène, Bergün Filisur (Verordnung nur für die frühere Gemeinde Bergün belegt), Plasselb, Pont-en-Ogoz und Attalens (Reglement ohne lesbaren Genehmigungsvermerk), Ins.
+
+## 2026-12-18: Alle Gemeinden, Stapel 17
+
+- 8 weitere Gemeinden in vier Sprachen, jetzt 437: Ormalingen, Blauen, Coldrerio, Comano, Pollegio, Terre di Pedemonte, Clos du Doubs, Jouxtens-Mézery.
+- Zu wenig lokale Angaben: Dully, Aclens, Savigny, Val Mara (Erlasse aus der Zeit vor der Fusion), Erlach, Rebstein, Châtillon (JU), Grône, Grosshöchstetten, Pomy, Croy, Fiez.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 15 und 16
 
 - 6 weitere Gemeinden in vier Sprachen, jetzt 429: Schöftland, Dintikon, Reitnau, Sils im Domleschg, Magliaso, Aranno.
@@ -31,17 +41,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - 6 weitere Gemeinden in vier Sprachen, jetzt 387: Pura, Renan (BE), Cureglia, Saxon, Manno, Echallens. Erstmals von Codex übersetzt, von Claude gelesen und vereinheitlicht.
 - Zu wenig lokale Angaben: Rüschlikon, Kirchlindach, Oberburg, Aegerten, Fraubrunnen, Balsthal, Valbroye, Valeyres-sous-Rances, Grono (nur alte Erlasse vor der Fusion), Tartegnin (Polizeireglement 2024 ohne Genehmigungsvermerk).
-
-## 2026-12-18: Alle Gemeinden, Stapel 7
-
-- 18 weitere Gemeinden in vier Sprachen, jetzt 381: Frick, Tegerfelden, Recherswil, Sisikon, Moiry, Rue, Gelterkinden, Onsernone, Agno, Neyruz (FR), Morbio Inferiore, Bösingen, Vallorbe, Ormont-Dessous, Zurzach, Mellikon, Fisibach, Rorbas.
-- Vallorbe: Gemeindeseite (30 Tage) und Polizeireglement 2011 (zwei Wochen) nennen verschiedene Meldefristen, beide stehen mit Quelle im Text.
-- Zurzibiet: neuere Fassung des Polizeireglements vom 28. Mai 2026 (Website Klingnau) noch abgleichen.
-- Zu wenig lokale Angaben: Romainmôtier-Envy, Ardon, Melchnau, Schwerzenbach, Fischenthal, Ursy, Laufenburg, Hittnau, Brügg, Mühleberg, Seftigen, Wichtrach, La Sagne, Le Cerneux-Péquignot.
-## 2026-12-18: Punktkarte der Schweiz (Sitzung, Auftrag «Seite wirkt fad»)
-
-- Neu: Startseiten mit einer Punktkarte der Schweiz aus dem Ortschaftenverzeichnis (swisstopo), jeder Kanton nach der Leine im Wald von heute eingefärbt; Kennzahlen gross. Kantons- und Gemeindeseiten am Bildschirm mit Lagekarte neben dem Titel. Neue Dateien `tools/punktkarte.py`, `assets/schweiz.js`, erzeugt `assets/schweiz.svg`.
-- Zwei Varianten gebaut, Joss wählte die ruhige ohne 3D («b»). Die Variante mit 3D beim Scrollen war gekippt schlechter lesbar.
-- Unabhängige Prüfung: freigeben mit Korrekturen, 8 Befunde behoben (unter anderem Obwalden als «je nach Gemeinde», Rost und Grün auch in der Punktgrösse verschieden, Dunkelmodus).
-- `<lastmod>` neu nur für die vier Startseiten. Bau, `tests/seiten.js` und `tests/tippflaechen.js` fehlerfrei.
 

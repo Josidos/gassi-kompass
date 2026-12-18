@@ -1,0 +1,44 @@
+{
+  "id": "stabio",
+  "kanton": "ti",
+  "bfs": 5266,
+  "name": "Stabio",
+  "ort": "Stabio",
+  "in_ort": "a Stabio",
+  "geprueft": "2026-12-18",
+  "einleitung": "A Stabio le regole locali per i cani sono fissate in due ordinanze municipali: l'Ordinanza concernente la riscossione della tassa sui cani del 10 giugno 2014, modificata con risoluzione municipale del 19 gennaio 2026, e l'Ordinanza concernente l'area di svago cani del 13 giugno 2023. Le pratiche relative ai cani le gestisce la polizia comunale.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 115 per cane e anno",
+      "text": "Il Comune di Stabio preleva una tassa annuale di CHF 115 per ogni cane registrato all'anagrafe canina con residenza a Stabio. L'importo è stato modificato con risoluzione municipale del 19 gennaio 2026. Debitore della tassa è il proprietario del cane secondo i dati dell'anagrafe canina. Sono esentati i proprietari di cani di età inferiore a tre mesi, di cani deceduti prima del 1° aprile o che sono entrati in possesso del cane dopo il 30 settembre. La fattura va pagata entro 30 giorni dalla notifica.",
+      "quellen": [
+        "ti_stabio_tassa"
+      ]
+    },
+    {
+      "titel": "Area svago cani",
+      "wert": "Dog Park recintato, senza guinzaglio, orari fissi",
+      "text": "Il «Dog Park» di Stabio, sul mappale n. 969, è un'area verde recintata dove i cani possono stare senza guinzaglio sotto la vigilanza attiva del detentore. L'area la possono usare solo i detentori e i conduttori di cani domiciliati o residenti nel Comune. All'entrata e all'uscita tieni il cane al guinzaglio. Dentro l'area puoi toglierglielo, anche la museruola, sotto il tuo controllo e la tua completa responsabilità. I cani di razze la cui aggressività non si controlla facilmente restano al guinzaglio e con la museruola. L'area è aperta dal lunedì al sabato dalle 08.00 alle 22.00 e la domenica dalle 10.00 alle 22.00. Il detentore deve avere almeno 16 anni o essere accompagnato da un adulto. Nell'area sono vietati, tra l'altro, alimenti e bibite alcoliche, il pic nic e l'entrata ai bambini per usarla come parco giochi. Non possono entrare cani con malattie infettive o contagiose. Stato dell'ordinanza: 13 giugno 2023.",
+      "quellen": [
+        "ti_stabio_dogpark"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "nel Dog Park: raccoglierli e usare il contenitore",
+      "text": "Nel Dog Park devi raccogliere gli escrementi del tuo cane e depositarli nell'apposito contenitore.",
+      "quellen": [
+        "ti_stabio_dogpark"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 10'000 (ordinanza sul Dog Park)",
+      "text": "Chi viola l'ordinanza sull'area di svago cani è punito con una multa fino a un importo massimo di CHF 10'000, ai sensi degli articoli 145 e seguenti della Legge organica comunale. La vigilanza sull'uso conforme dell'area spetta alla polizia comunale. Se emergono condizioni che potrebbero danneggiare persone, animali o cose (igiene, sicurezza, uso improprio), il Municipio chiude subito l'area. Stato dell'ordinanza: 13 giugno 2023.",
+      "quellen": [
+        "ti_stabio_dogpark"
+      ]
+    }
+  ]
+}

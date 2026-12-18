@@ -1,0 +1,55 @@
+{
+  "id": "killwangen",
+  "kanton": "ag",
+  "bfs": 4030,
+  "uebersetzt_aus": "de",
+  "original": "17eff2815460",
+  "name": "Killwangen",
+  "ort": "Killwangen",
+  "in_ort": "in Killwangen",
+  "einleitung": "In Killwangen, the Polizeireglement (police regulations) of the contracting municipalities of the Regionalpolizei Wettingen-Limmattal (regional police) of 1 January 2026 applies. The municipality's «Codex für Hundehaltende» (code for dog owners) and the Bau- und Nutzungsordnung (BNO, building and zoning regulations) with rules for nature conservation zones also apply.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "school and sports facilities, playgrounds and green spaces, licensed premises, cemetery grounds",
+      "text": "In all contracting municipalities, including Killwangen, you must keep your dog on a leash (lead) at school and sports facilities including kindergartens, on public playgrounds and green spaces, in licensed premises and on cemetery grounds. It is also prohibited to let dogs run around unsupervised. In the forest, hunting law applies. According to the municipality's Codex (undated), you keep your dog consistently on a leash from 1 April to 31 July in the forest and within 50 metres of the forest edge. Status of the Polizeireglement: 1 January 2026.",
+      "quellen": [
+        "ag_killwangen_polizeireglement",
+        "ag_killwangen_codex"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "food shops, school and kindergarten grounds",
+      "text": "Taking dogs into food shops is prohibited, except for guide dogs. According to the municipality's Codex für Hundehaltende (undated), dogs are banned from the school building and kindergarten grounds; on the path next to the school building, parallel to the Schürweg, the dog can however be led, with a strict leash requirement. The Polizeireglement of 1 January 2026 requires a leash at school and sports facilities including kindergartens and says nothing about a ban on dogs.",
+      "quellen": [
+        "ag_killwangen_polizeireglement",
+        "ag_killwangen_codex"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up and dispose of it properly",
+      "text": "You make sure that, outside specially equipped areas, public land and other people's private land are not soiled by your animal, including your dog. You are obliged to pick up the dog mess and dispose of it properly. Status of the Polizeireglement: 1 January 2026.",
+      "quellen": [
+        "ag_killwangen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Nature conservation zones",
+      "wert": "letting dogs run free is prohibited",
+      "text": "In the nature conservation zones, letting dogs run free is prohibited. Leaving the paths is also prohibited there. This is set out in the Bau- und Nutzungsordnung (BNO), which the municipal assembly adopted on 25 September 2013 and the cantonal government approved on 12 February 2014.",
+      "quellen": [
+        "ag_killwangen_bno"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100",
+      "text": "The list of fixed penalties for the Polizeireglement states CHF 100 for taking dogs into food shops and CHF 100 for breaching the leash requirement in particular areas. Status of the Polizeireglement: 1 January 2026.",
+      "quellen": [
+        "ag_killwangen_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "killwangen",
+  "kanton": "ag",
+  "bfs": 4030,
+  "name": "Killwangen",
+  "ort": "Killwangen",
+  "in_ort": "in Killwangen",
+  "geprueft": "2026-12-18",
+  "einleitung": "In Killwangen gilt das Polizeireglement der Vertragsgemeinden der Regionalpolizei Wettingen-Limmattal vom 1. Januar 2026. Dazu kommen der «Codex für Hundehaltende» der Gemeinde und die Bau- und Nutzungsordnung (BNO) mit Regeln für Naturschutzzonen.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Schul- und Sportanlagen, Spiel- und Grünflächen, Wirtschaftslokale, Friedhofareale",
+      "text": "In allen Vertragsgemeinden, also auch in Killwangen, musst du deinen Hund zwingend an der Leine führen auf Schul- und Sportanlagen inklusive Kindergärten, auf öffentlichen Spiel- und Grünflächen, in Wirtschaftslokalen und auf Friedhofarealen. Es ist ausserdem verboten, Hunde unbeaufsichtigt laufen zu lassen. Im Wald gilt das Jagdrecht. Laut dem Codex der Gemeinde (ohne Datum) führst du deinen Hund vom 1. April bis 31. Juli im Wald und in einem Abstand von 50 m zum Waldrand konsequent an der Leine. Stand des Polizeireglements: 1. Januar 2026.",
+      "quellen": [
+        "ag_killwangen_polizeireglement",
+        "ag_killwangen_codex"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Lebensmittelgeschäfte, Schul- und Kindergartenareal",
+      "text": "In Lebensmittelgeschäften ist das Mitführen von Hunden verboten, ausgenommen sind Blindenhunde. Auf dem Schulhaus- und Kindergartenareal gilt laut dem Codex für Hundehaltende der Gemeinde (ohne Datum) ein Hundeverbot, auf dem Weg neben dem Schulhaus, parallel zum Schürweg, darf der Hund dagegen geführt werden, mit strikter Leinenpflicht. Das Polizeireglement vom 1. Januar 2026 verlangt auf Schul- und Sportanlagen inklusive Kindergärten die Leine und sagt nichts von einem Hundeverbot.",
+      "quellen": [
+        "ag_killwangen_polizeireglement",
+        "ag_killwangen_codex"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und zweckmässig beseitigen",
+      "text": "Du sorgst dafür, dass ausserhalb besonders eingerichteter Plätze der öffentliche und fremde private Grund nicht durch dein Tier, also auch deinen Hund, verunreinigt wird. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu beseitigen. Stand des Polizeireglements: 1. Januar 2026.",
+      "quellen": [
+        "ag_killwangen_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Naturschutzzonen",
+      "wert": "freies Laufenlassen von Hunden verboten",
+      "text": "In den Naturschutzzonen ist das freie Laufenlassen von Hunden verboten. Verboten ist dort auch das Verlassen der Wege. Das steht in der Bau- und Nutzungsordnung (BNO), die die Gemeindeversammlung am 25. September 2013 beschlossen und der Regierungsrat am 12. Februar 2014 genehmigt hat.",
+      "quellen": [
+        "ag_killwangen_bno"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 100",
+      "text": "Die Ordnungsbussenliste zum Polizeireglement nennt CHF 100 für das Mitführen von Hunden in Lebensmittelgeschäften und CHF 100 für das Verletzen der Leinenpflicht in besonderen Bereichen. Stand des Polizeireglements: 1. Januar 2026.",
+      "quellen": [
+        "ag_killwangen_polizeireglement"
+      ]
+    }
+  ]
+}

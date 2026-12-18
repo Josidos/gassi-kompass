@@ -1,0 +1,64 @@
+{
+  "id": "blauen",
+  "kanton": "bl",
+  "bfs": 2781,
+  "uebersetzt_aus": "de",
+  "original": "94ca440c8f1f",
+  "name": "Blauen",
+  "ort": "Blauen",
+  "in_ort": "à Blauen",
+  "einleitung": "Blauen règle la détention des chiens dans le Reglement über die Hundehaltung (règlement sur la détention des chiens) du 1er janvier 1997, avec une annexe sur les émoluments du 4 décembre 2001. La commune informe en outre sur sa page «Hunde» (chiens).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien et par an",
+      "text": "Pour chaque chien, vous payez CHF 100 par an. C'est ce que prévoit l'annexe sur les émoluments que l'assemblée communale a adoptée le 4 décembre 2001. La comptabilité communale établit chaque année la facture de l'impôt sur les chiens. L'émolument est perçu par année civile, la première année au prorata jusqu'à la fin de l'année. En cas de changement de détenteur, de départ ou de mort du chien, il n'y a pas de remboursement.",
+      "quellen": [
+        "bl_blauen_gebuehren",
+        "bl_blauen_hunde",
+        "bl_blauen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "Blauen Weide pendant l'estivage, forêt",
+      "text": "Sur tout le territoire de la Blauen Weide, vous tenez votre chien en laisse pendant toute la période d'estivage. La laisse s'applique aussi sur ordre de la vétérinaire cantonale ou du vétérinaire cantonal. Dans les forêts et à la lisière, ainsi que de nuit en plein air, vous ne devez pas laisser votre chien courir librement sans surveillance.",
+      "quellen": [
+        "bl_blauen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière, préaux d'école, place de jeux pour enfants",
+      "text": "Les chiens n'ont pas accès au cimetière, aux préaux d'école ni à la place de jeux pour enfants. Le Conseil communal peut désigner d'autres places et lieux auxquels les chiens n'ont pas accès.",
+      "quellen": [
+        "bl_blauen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "éliminer les crottes",
+      "text": "Sur un terrain public ou privé, vous êtes tenu d'éliminer les crottes de votre chien.",
+      "quellen": [
+        "bl_blauen_hundereglement"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "en personne, dans les 14 jours, CHF 20",
+      "text": "Pour les détenteurs de chiens, une obligation légale d'annonce de 14 jours s'applique. Vous vous annoncez en personne et apportez la preuve de l'assurance responsabilité civile et le carnet de vaccination. L'émolument d'annonce est de CHF 20, une seule fois. Vous joignez l'Einwohnerkontrolle (contrôle des habitants) au 061 761 17 73.",
+      "quellen": [
+        "bl_blauen_hunde",
+        "bl_blauen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 1'000",
+      "text": "Quiconque viole le Hundereglement ou les dispositions cantonales sur la détention de chiens peut se voir infliger des peines allant jusqu'à CHF 1'000, à moins que le droit cantonal ne prime. La contravention par négligence au règlement est aussi punissable.",
+      "quellen": [
+        "bl_blauen_hundereglement"
+      ]
+    }
+  ]
+}
