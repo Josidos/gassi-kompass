@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2859,
   "uebersetzt_aus": "de",
-  "original": "b63253792274",
+  "original": "0966527a3acb",
   "name": "Rümlingen",
   "ort": "Rümlingen",
   "in_ort": "a Rümlingen",
@@ -28,9 +28,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "strade, bosco da aprile a luglio",
-      "text": "Devi tenere il tuo cane al guinzaglio lungo le strade molto trafficate e nelle altre piazze o località designate dal Gemeinderat (esecutivo comunale). Durante il periodo principale delle nascite della selvaggina e della nidificazione (da aprile a luglio) l'obbligo di guinzaglio vale per tutti i cani nel bosco e ai margini del bosco. Il Gemeinderat e, su disposizione, il veterinario cantonale o la veterinaria cantonale possono emanare ulteriori restrizioni.",
+      "text": "Devi tenere il tuo cane al guinzaglio lungo le strade molto trafficate e nelle altre piazze o località designate dal Gemeinderat (esecutivo comunale). Durante il periodo principale delle nascite della selvaggina e della nidificazione (da aprile a luglio) l'obbligo di guinzaglio vale per tutti i cani nel bosco e ai margini del bosco. Il Gemeinderat e, su disposizione, il veterinario cantonale o la veterinaria cantonale possono emanare ulteriori restrizioni. L'obbligo di guinzaglio nel bosco dal 1° aprile al 31 luglio vale in tutto il Cantone (Wildtier- und Jagdgesetz (legge sulla fauna selvatica e sulla caccia), § 12 cpv. 2).",
       "quellen": [
-        "bl_ruemlingen_hundereglement"
+        "bl_ruemlingen_hundereglement",
+        "bl_wjg"
       ]
     },
     {
@@ -44,9 +45,10 @@
     {
       "titel": "Escrementi",
       "wert": "raccoglierli, non abbandonare i sacchetti",
-      "text": "Hai l'obbligo di rimuovere gli escrementi del tuo cane sul suolo pubblico o su quello privato altrui. È vietato abbandonare i sacchetti per gli escrementi.",
+      "text": "Hai l'obbligo di rimuovere gli escrementi del tuo cane sul suolo pubblico o su quello privato altrui. È vietato abbandonare i sacchetti per gli escrementi. L'obbligo di raccogliere gli escrementi sul suolo pubblico e sui terreni agricoli vale in tutto il Cantone (Hundegesetz (legge sui cani), § 2 cpv. 6).",
       "quellen": [
-        "bl_ruemlingen_hundereglement"
+        "bl_ruemlingen_hundereglement",
+        "bl_hug"
       ]
     }
   ]

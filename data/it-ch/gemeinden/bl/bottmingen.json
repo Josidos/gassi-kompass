@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2767,
   "uebersetzt_aus": "de",
-  "original": "a41b3b80a7be",
+  "original": "c8869aa53aa5",
   "name": "Bottmingen",
   "ort": "Bottmingen",
   "in_ort": "a Bottmingen",
@@ -43,9 +43,10 @@
     {
       "titel": "Escrementi",
       "wert": "rimuovere gli escrementi",
-      "text": "Secondo il Hundereglement hai l'obbligo di rimuovere gli escrementi del tuo cane.",
+      "text": "Secondo il Hundereglement hai l'obbligo di rimuovere gli escrementi del tuo cane. L'obbligo di raccogliere gli escrementi sul suolo pubblico e sui terreni agricoli vale in tutto il Cantone (Hundegesetz (legge sui cani), § 2 cpv. 6).",
       "quellen": [
-        "bl_bottmingen_hundereglement"
+        "bl_bottmingen_hundereglement",
+        "bl_hug"
       ]
     },
     {

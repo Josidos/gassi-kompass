@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4074,
   "uebersetzt_aus": "de",
-  "original": "c1e99cf72df1",
+  "original": "7c99bde08ff5",
   "name": "Oberwil-Lieli",
   "ort": "Oberwil-Lieli",
   "in_ort": "in Oberwil-Lieli",
@@ -11,9 +11,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120 per dog and year",
-      "text": "The municipality is responsible for dog registration and for collecting the dog tax. The tax is payable for every dog over three months old. The municipality invoices the dog tax every year in May. The annual fee is CHF 120 per dog.",
+      "text": "The municipality is responsible for dog registration and for collecting the dog tax. The tax is payable for every dog over three months old. The municipality invoices the dog tax every year in May. The annual fee is CHF 120 per dog. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_oberwil_lieli_hundesteuer"
+        "ag_oberwil_lieli_hundesteuer",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

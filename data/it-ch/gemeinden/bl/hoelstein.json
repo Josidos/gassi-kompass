@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2886,
   "uebersetzt_aus": "de",
-  "original": "f8f48c7d09f7",
+  "original": "b9e42395e079",
   "name": "Hölstein",
   "ort": "Hölstein",
   "in_ort": "a Hölstein",
@@ -28,9 +28,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "strade molto trafficate, manifestazioni, bosco",
-      "text": "Il tuo cane va tenuto al guinzaglio lungo le strade molto trafficate, alle manifestazioni di ogni genere, nel bosco secondo il § 35 della Jagdgesetz (legge sulla caccia) e su ordine della veterinaria cantonale o del veterinario cantonale. Non puoi lasciarlo correre libero senza sorveglianza. Quando corre libero, non deve danneggiare i terreni coltivati né ledere gli interessi della protezione del bosco o della caccia.",
+      "text": "Il tuo cane va tenuto al guinzaglio lungo le strade molto trafficate, alle manifestazioni di ogni genere, nel bosco secondo il § 12 della Wildtier- und Jagdgesetz (legge sulla fauna selvatica e sulla caccia) e su ordine della veterinaria cantonale o del veterinario cantonale. Non puoi lasciarlo correre libero senza sorveglianza. Quando corre libero, non deve danneggiare i terreni coltivati né ledere gli interessi della protezione del bosco o della caccia.",
       "quellen": [
-        "bl_hoelstein_hundereglement"
+        "bl_hoelstein_hundereglement",
+        "bl_wjg"
       ]
     },
     {
@@ -44,9 +45,10 @@
     {
       "titel": "Escrementi",
       "wert": "rimuovere gli escrementi",
-      "text": "Hai l'obbligo di rimuovere gli escrementi del tuo cane sul suolo pubblico o sul suolo privato altrui. Fanno eccezione le toilette per cani.",
+      "text": "Hai l'obbligo di rimuovere gli escrementi del tuo cane sul suolo pubblico o sul suolo privato altrui. Fanno eccezione le toilette per cani. L'obbligo di raccogliere gli escrementi sul suolo pubblico e sui terreni agricoli vale in tutto il Cantone (Hundegesetz (legge sui cani), § 2 cpv. 6).",
       "quellen": [
-        "bl_hoelstein_hundereglement"
+        "bl_hoelstein_hundereglement",
+        "bl_hug"
       ]
     },
     {

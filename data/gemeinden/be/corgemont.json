@@ -3,7 +3,7 @@
   "kanton": "be",
   "bfs": 431,
   "uebersetzt_aus": "fr",
-  "original": "18e1063af4ed",
+  "original": "bc8f4bd496a3",
   "name": "Corgémont (BE)",
   "ort": "Corgémont",
   "in_ort": "in Corgémont",
@@ -11,9 +11,10 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 80 pro Jahr und Hund",
-      "text": "Die Hundetaxe wird ab einem Alter von 3 Monaten erhoben. Sie beträgt CHF 80 pro Jahr und Hund. Die Gemeinde schickt die Rechnung jedes Jahr direkt an die Hundehaltenden.",
+      "text": "Die Hundetaxe wird ab einem Alter von 6 Monaten erhoben. Sie beträgt CHF 80 pro Jahr und Hund. Die Gemeinde schickt die Rechnung jedes Jahr direkt an die Hundehaltenden. Diese Altersgrenze gilt im ganzen Kanton (loi cantonale sur les chiens (Hundegesetz), Art. 13 Abs. 2).",
       "quellen": [
-        "be_corgemont_chiens"
+        "be_corgemont_chiens",
+        "be_hug"
       ]
     },
     {

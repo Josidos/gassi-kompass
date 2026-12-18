@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4035,
   "uebersetzt_aus": "de",
-  "original": "854ee02fd667",
+  "original": "5b5399226cbb",
   "name": "Niederrohrdorf",
   "ort": "Niederrohrdorf",
   "in_ort": "a Niederrohrdorf",
@@ -12,9 +12,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120, fattura a maggio",
-      "text": "Il Comune fattura l'imposta sui cani a chi detiene un cane ogni anno a maggio. La tassa annuale per cane è di CHF 120. Sono esentati dalla tassa i cani in servizio, se lo dimostri, ad esempio i cani da valanga, da catastrofe e da ricerca su superficie, i cani di servizio dell'esercito, della guardia di confine e della polizia, i cani per ciechi e per persone con disabilità, i cani da protezione del bestiame e da conduzione del bestiame nonché i cani da traccia.",
+      "text": "Il Comune fattura l'imposta sui cani a chi detiene un cane ogni anno a maggio. La tassa annuale per cane è di CHF 120. Sono esentati dalla tassa i cani in servizio, se lo dimostri, ad esempio i cani da valanga, da catastrofe e da ricerca su superficie, i cani di servizio dell'esercito, della guardia di confine e della polizia, i cani per ciechi e per persone con disabilità, i cani da protezione del bestiame e da conduzione del bestiame nonché i cani da traccia. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_niederrohrdorf_onlineschalter"
+        "ag_niederrohrdorf_onlineschalter",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {
@@ -53,10 +55,11 @@
     {
       "titel": "Escrementi",
       "wert": "raccogliere e smaltire",
-      "text": "Devi raccogliere e smaltire gli escrementi del cane nelle zone abitate e agricole nonché sulle strade e sui sentieri. Altrimenti rischi una multa disciplinare di CHF 100. Il Polizeireglement richiede che il suolo pubblico e il suolo privato altrui non vengano sporcati. Hai l'obbligo di portare via gli escrementi del cane o di smaltirli negli appositi contenitori (§ 31).",
+      "text": "Devi raccogliere e smaltire gli escrementi del cane nelle zone abitate e agricole nonché sulle strade e sui sentieri. Altrimenti rischi una multa disciplinare di CHF 100. Il Polizeireglement richiede che il suolo pubblico e il suolo privato altrui non vengano sporcati. Hai l'obbligo di portare via gli escrementi del cane o di smaltirli negli appositi contenitori (§ 31). La multa disciplinare di CHF 100 per escrementi di cane lasciati sul posto vale in tutto il Cantone (Verordnung über das Ordnungsbussenverfahren (OBVV) (ordinanza sulla procedura delle multe disciplinari), allegato 1 n. 2.2).",
       "quellen": [
         "ag_niederrohrdorf_onlineschalter",
-        "ag_niederrohrdorf_polr"
+        "ag_niederrohrdorf_polr",
+        "ag_obvv"
       ]
     },
     {

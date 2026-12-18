@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4233,
   "uebersetzt_aus": "de",
-  "original": "049c1ef6bace",
+  "original": "2b86e916dcfa",
   "name": "Kallern",
   "ort": "Kallern",
   "in_ort": "à Kallern",
@@ -12,9 +12,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par chien et par année",
-      "text": "L'impôt sur les chiens est facturé chaque année aux détenteurs. L'émolument annuel par chien est de CHF 120.",
+      "text": "L'impôt sur les chiens est facturé chaque année aux détenteurs. L'émolument annuel par chien est de CHF 120. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_kallern_hundewesen"
+        "ag_kallern_hundewesen",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

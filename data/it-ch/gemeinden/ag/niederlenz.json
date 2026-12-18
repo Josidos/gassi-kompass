@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4204,
   "uebersetzt_aus": "de",
-  "original": "129cb2306324",
+  "original": "f107c3d2637e",
   "name": "Niederlenz",
   "ort": "Niederlenz",
   "in_ort": "a Niederlenz",
@@ -11,9 +11,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 all'anno, giorno di riferimento 30 aprile",
-      "text": "L'imposta sui cani è di CHF 120 all'anno per cane. Il Comune la riscuote in maggio, con il 30 aprile come giorno di riferimento.",
+      "text": "L'imposta sui cani è di CHF 120 all'anno per cane. Il Comune la riscuote in maggio, con il 30 aprile come giorno di riferimento. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_niederlenz_hundekontrolle"
+        "ag_niederlenz_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

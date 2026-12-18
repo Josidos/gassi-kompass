@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4047,
   "uebersetzt_aus": "de",
-  "original": "dc273fa64acb",
+  "original": "6729686d81c9",
   "name": "Würenlingen",
   "ort": "Würenlingen",
   "in_ort": "a Würenlingen",
@@ -11,9 +11,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 all'anno, riscossa in maggio",
-      "text": "Per un cane di età superiore a tre mesi paghi ogni anno un'imposta sui cani di CHF 120. Il Comune la riscuote in maggio. Se sostituisci il tuo cane dopo il pagamento o cambi Comune di domicilio all'interno del Cantone, per l'anno in corso non paghi più nulla.",
+      "text": "Per un cane di età superiore a tre mesi paghi ogni anno un'imposta sui cani di CHF 120. Il Comune la riscuote in maggio. Se sostituisci il tuo cane dopo il pagamento o cambi Comune di domicilio all'interno del Cantone, per l'anno in corso non paghi più nulla. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_wuerenlingen_hundehaltung"
+        "ag_wuerenlingen_hundehaltung",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

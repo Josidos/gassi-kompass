@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4074,
   "uebersetzt_aus": "de",
-  "original": "c1e99cf72df1",
+  "original": "7c99bde08ff5",
   "name": "Oberwil-Lieli",
   "ort": "Oberwil-Lieli",
   "in_ort": "a Oberwil-Lieli",
@@ -11,9 +11,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per cane e anno",
-      "text": "Il Comune è competente per il controllo dei cani e per la riscossione dell'imposta sui cani. L'imposta è dovuta per ogni cane di età superiore a tre mesi. Il Comune fattura l'imposta sui cani ogni anno a maggio. La tassa annuale è di CHF 120 per cane.",
+      "text": "Il Comune è competente per il controllo dei cani e per la riscossione dell'imposta sui cani. L'imposta è dovuta per ogni cane di età superiore a tre mesi. Il Comune fattura l'imposta sui cani ogni anno a maggio. La tassa annuale è di CHF 120 per cane. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_oberwil_lieli_hundesteuer"
+        "ag_oberwil_lieli_hundesteuer",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

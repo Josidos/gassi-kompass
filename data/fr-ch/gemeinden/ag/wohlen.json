@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4082,
   "uebersetzt_aus": "de",
-  "original": "9e3fc6b3565b",
+  "original": "3525b571bf7d",
   "name": "Wohlen",
   "ort": "Wohlen",
   "in_ort": "à Wohlen",
@@ -30,17 +30,20 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par chien et par an, échéance en mai",
-      "text": "L'impôt sur les chiens est de CHF 120 par an. Il arrive à échéance chaque année en mai.",
+      "text": "L'impôt sur les chiens est de CHF 120 par an. Il arrive à échéance chaque année en mai. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_wohlen_hundekontrolle"
+        "ag_wohlen_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {
       "titel": "Crottes de chien",
       "wert": "ramasser, amende d'ordre CHF 100",
-      "text": "Sur le domaine public, vous ramassez les crottes de votre chien et vous les éliminez de manière appropriée (Polizeireglement, § 26). La liste des amendes d'ordre du Polizeireglement indique CHF 100 pour cela.",
+      "text": "Sur le domaine public, vous ramassez les crottes de votre chien et vous les éliminez de manière appropriée (Polizeireglement, § 26). La liste des amendes d'ordre du Polizeireglement indique CHF 100 pour cela. L'amende d'ordre de CHF 100 pour des crottes de chien laissées sur place s'applique dans tout le canton (Verordnung über das Ordnungsbussenverfahren (OBVV) (ordonnance sur la procédure des amendes d'ordre), annexe 1 ch. 2.2).",
       "quellen": [
-        "ag_wohlen_polr"
+        "ag_wohlen_polr",
+        "ag_obvv"
       ]
     },
     {

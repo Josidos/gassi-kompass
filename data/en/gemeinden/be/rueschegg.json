@@ -3,7 +3,7 @@
   "kanton": "be",
   "bfs": 853,
   "uebersetzt_aus": "de",
-  "original": "8f4713f80f4d",
+  "original": "92958fe01367",
   "name": "Rüschegg",
   "ort": "Rüschegg",
   "in_ort": "in Rüschegg",
@@ -45,10 +45,11 @@
     },
     {
       "titel": "Fines",
-      "wert": "older information sheet: CHF 80 and CHF 100",
-      "text": "An older information sheet from the municipality names two fixed penalties under the cantonal fines ordinance of 1 June 2004. Leaving behind, throwing away or dumping dog mess costs CHF 80. Anyone who lets their dog run around free all the time can be fined CHF 100. This is an older status. Check the current amounts with the municipality.",
+      "wert": "fixed penalty CHF 100",
+      "text": "The Kantonale Ordnungsbussenverordnung (KOBV, Cantonal Fixed Penalty Ordinance) sets CHF 100 for dog mess left lying (Annex 1 item 11a) and CHF 100 for a dog allowed to run free unsupervised (Annex 1 item 7). These amounts apply throughout the canton. An older information sheet from the municipality still gives CHF 80 for dog mess under the fines ordinance of 2004. This is out of date.",
       "quellen": [
-        "be_rueschegg_merkblatt_2020"
+        "be_rueschegg_merkblatt_2020",
+        "be_kobv"
       ]
     }
   ]

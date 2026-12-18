@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4254,
   "uebersetzt_aus": "de",
-  "original": "9e2bd52591d3",
+  "original": "ecd5ad467b8c",
   "name": "Möhlin",
   "ort": "Möhlin",
   "in_ort": "in Möhlin",
@@ -13,9 +13,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par année canine",
-      "text": "La taxe des chiens se monte à CHF 120 pour l'année canine. Dans le canton d'Argovie, elle dure de mai à avril. Ce qui vaut en cas d'arrivée, de décès du chien et d'exonération de l'impôt sur les chiens figure dans la feuille d'information de la commune.",
+      "text": "La taxe des chiens se monte à CHF 120 pour l'année canine. Dans le canton d'Argovie, elle dure de mai à avril. Ce qui vaut en cas d'arrivée, de décès du chien et d'exonération de l'impôt sur les chiens figure dans la feuille d'information de la commune. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_moehlin_hundetaxe"
+        "ag_moehlin_hundetaxe",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

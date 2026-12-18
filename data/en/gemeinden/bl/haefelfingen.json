@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2847,
   "uebersetzt_aus": "de",
-  "original": "b5335b3c8303",
+  "original": "b9721bb80a07",
   "name": "Häfelfingen",
   "ort": "Häfelfingen",
   "in_ort": "in Häfelfingen",
@@ -36,9 +36,10 @@
     {
       "titel": "Dog mess",
       "wert": "remove dog mess",
-      "text": "On public land or other people's private land, you must remove your dog's mess.",
+      "text": "On public land or other people's private land, you must remove your dog's mess. The duty to pick up dog mess on public land and on agricultural land applies throughout the canton (Hundegesetz (Dog Act), § 2 para. 6).",
       "quellen": [
-        "bl_haefelfingen_hundereglement"
+        "bl_haefelfingen_hundereglement",
+        "bl_hug"
       ]
     },
     {

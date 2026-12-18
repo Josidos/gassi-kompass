@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2823,
   "uebersetzt_aus": "de",
-  "original": "49cc3b80120c",
+  "original": "154c78d82f5e",
   "name": "Bubendorf",
   "ort": "Bubendorf",
   "in_ort": "à Bubendorf",
@@ -30,10 +30,11 @@
     {
       "titel": "Laisse",
       "wert": "trottoirs, places, places de jeux, terrains scolaires, cimetière, forêt en été",
-      "text": "Selon le Hundereglement (en vigueur depuis le 1er janvier 2025), vous tenez votre chien en laisse sur les trottoirs et places fréquentés, dans la foule, lors de fêtes et sur les marchés, sur les places de jeux pour enfants ainsi que sur les terrains d'écoles enfantines et d'écoles, dans les réserves naturelles et au cimetière. Le Conseil communal peut prévoir des exceptions. Pendant la période principale de nidification et de mise bas (1er avril au 31 juillet), vous tenez votre chien en laisse en forêt et à proximité de la forêt. Le Merkblatt (état janvier 2025) indique pour la forêt une obligation générale de laisse d'avril à juin. Les chiens ne doivent pas courir librement sans surveillance. Si vous ne pouvez pas garder votre chien sous contrôle, vous le tenez en laisse.",
+      "text": "Selon le Hundereglement (en vigueur depuis le 1er janvier 2025), vous tenez votre chien en laisse sur les trottoirs et places fréquentés, dans la foule, lors de fêtes et sur les marchés, sur les places de jeux pour enfants ainsi que sur les terrains d'écoles enfantines et d'écoles, dans les réserves naturelles et au cimetière. Le Conseil communal peut prévoir des exceptions. Pendant la période principale de nidification et de mise bas (1er avril au 31 juillet), vous tenez votre chien en laisse en forêt et à proximité de la forêt. Les chiens ne doivent pas courir librement sans surveillance. Si vous ne pouvez pas garder votre chien sous contrôle, vous le tenez en laisse. La laisse obligatoire en forêt du 1er avril au 31 juillet s'applique dans tout le canton (Wildtier- und Jagdgesetz (loi sur la faune sauvage et la chasse), § 12 al. 2).",
       "quellen": [
         "bl_bubendorf_hundereglement",
-        "bl_bubendorf_merkblatt"
+        "bl_bubendorf_merkblatt",
+        "bl_wjg"
       ]
     },
     {
@@ -47,9 +48,10 @@
     {
       "titel": "Crottes de chien",
       "wert": "ramasser et éliminer de manière appropriée",
-      "text": "Selon le Hundereglement (en vigueur depuis le 1er janvier 2025), vous ramassez les crottes de votre chien dans l'espace accessible au public et sur les terres à usage agricole et vous les éliminez de manière appropriée.",
+      "text": "Selon le Hundereglement (en vigueur depuis le 1er janvier 2025), vous ramassez les crottes de votre chien dans l'espace accessible au public et sur les terres à usage agricole et vous les éliminez de manière appropriée. L'obligation de ramasser les crottes sur le domaine public et sur les terres agricoles s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 2 al. 6).",
       "quellen": [
-        "bl_bubendorf_hundereglement"
+        "bl_bubendorf_hundereglement",
+        "bl_hug"
       ]
     },
     {

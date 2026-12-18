@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4264,
   "uebersetzt_aus": "de",
-  "original": "2e54727d0440",
+  "original": "184f029ea427",
   "name": "Zuzgen",
   "ort": "Zuzgen",
   "in_ort": "à Zuzgen",
@@ -11,9 +11,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120",
-      "text": "Selon la notice de la commune (état au 1er janvier 2024), l'émolument pour l'impôt sur les chiens s'élève à CHF 120. Les factures sont envoyées chaque année au printemps.",
+      "text": "Selon la notice de la commune (état au 1er janvier 2024), l'émolument pour l'impôt sur les chiens s'élève à CHF 120. Les factures sont envoyées chaque année au printemps. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_zuzgen_merkblatt"
+        "ag_zuzgen_merkblatt",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

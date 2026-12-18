@@ -3,7 +3,7 @@
   "kanton": "zh",
   "bfs": 247,
   "uebersetzt_aus": "de",
-  "original": "29353a051109",
+  "original": "c315696aa24e",
   "name": "Schlieren",
   "ort": "Schlieren",
   "in_ort": "in Schlieren",
@@ -37,9 +37,10 @@
     {
       "titel": "No dogs allowed",
       "wert": "cemetery",
-      "text": "Bringing dogs into the cemetery is forbidden (Verordnung über das Friedhof- und Bestattungswesen (ordinance on cemeteries and burials) of 2016, § 29).",
+      "text": "Bringing dogs into the cemetery is forbidden (Verordnung über das Friedhof- und Bestattungswesen (ordinance on cemeteries and burials) of 2016, § 29). The ban on taking dogs into cemeteries or letting them run free there applies throughout the canton (Hundegesetz (Dog Act), § 10).",
       "quellen": [
-        "zh_schlieren_friedhof"
+        "zh_schlieren_friedhof",
+        "zh_hundeg"
       ]
     }
   ]

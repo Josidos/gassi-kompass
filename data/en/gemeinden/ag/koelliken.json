@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4276,
   "uebersetzt_aus": "de",
-  "original": "a77f0acba623",
+  "original": "d429c35a5aab",
   "name": "Kölliken",
   "ort": "Kölliken",
   "in_ort": "in Kölliken",
@@ -11,9 +11,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120 per dog, due in May",
-      "text": "The municipality charges the dog tax of CHF 120 by invoice. For all dogs registered in Kölliken on the reference date of 30 April, the tax falls due in May. If you move in after the reference date or get a dog after it, you pay the tax only in the following year.",
+      "text": "The municipality charges the dog tax of CHF 120 by invoice. For all dogs registered in Kölliken on the reference date of 30 April, the tax falls due in May. If you move in after the reference date or get a dog after it, you pay the tax only in the following year. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_koelliken_hundekontrolle"
+        "ag_koelliken_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

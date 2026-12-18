@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2863,
   "uebersetzt_aus": "de",
-  "original": "035a2d22b0d7",
+  "original": "4795efb0eac6",
   "name": "Tenniken",
   "ort": "Tenniken",
   "in_ort": "à Tenniken",
@@ -30,9 +30,10 @@
     {
       "titel": "Laisse",
       "wert": "zone d'habitation, forêt du 1er avril au 31 juillet",
-      "text": "Dans la zone d'habitation de Tenniken, vous tenez votre chien en laisse. Le Gemeinderat (conseil communal) peut prévoir des exceptions. En forêt et à proximité de la forêt, la laisse est obligatoire du 1er avril au 31 juillet. Vous ne devez pas laisser courir votre chien librement sans surveillance. État du règlement: 1er janvier 2024.",
+      "text": "Dans la zone d'habitation de Tenniken, vous tenez votre chien en laisse. Le Gemeinderat (conseil communal) peut prévoir des exceptions. En forêt et à proximité de la forêt, la laisse est obligatoire du 1er avril au 31 juillet. Vous ne devez pas laisser courir votre chien librement sans surveillance. État du règlement: 1er janvier 2024. La laisse obligatoire en forêt du 1er avril au 31 juillet s'applique dans tout le canton (Wildtier- und Jagdgesetz (loi sur la faune sauvage et la chasse), § 12 al. 2).",
       "quellen": [
-        "bl_tenniken_hundereglement"
+        "bl_tenniken_hundereglement",
+        "bl_wjg"
       ]
     },
     {
@@ -46,9 +47,10 @@
     {
       "titel": "Crottes de chien",
       "wert": "ramasser et éliminer correctement",
-      "text": "Dans l'espace accessible au public et sur les terres exploitées par l'agriculture, vous ramassez les crottes de votre chien et les éliminez correctement.",
+      "text": "Dans l'espace accessible au public et sur les terres exploitées par l'agriculture, vous ramassez les crottes de votre chien et les éliminez correctement. L'obligation de ramasser les crottes sur le domaine public et sur les terres agricoles s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 2 al. 6).",
       "quellen": [
-        "bl_tenniken_hundereglement"
+        "bl_tenniken_hundereglement",
+        "bl_hug"
       ]
     },
     {

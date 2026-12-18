@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4142,
   "uebersetzt_aus": "de",
-  "original": "f6f603dd16f0",
+  "original": "d8897cb24f63",
   "name": "Schlossrued",
   "ort": "Schlossrued",
   "in_ort": "a Schlossrued",
@@ -12,9 +12,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120, fatturata a maggio",
-      "text": "L'imposta sui cani ammonta a CHF 120. Il comune la fattura ogni anno a maggio ai detentori di cani. È determinante il 30 aprile: dove abiti quel giorno come detentrice o detentore di un cane, l'imposta viene riscossa per l'anno. Chi si trasferisce da altri Cantoni o dall'estero non deve pagare l'imposta sui cani per l'anno d'imposta in corso.",
+      "text": "L'imposta sui cani ammonta a CHF 120. Il comune la fattura ogni anno a maggio ai detentori di cani. È determinante il 30 aprile: dove abiti quel giorno come detentrice o detentore di un cane, l'imposta viene riscossa per l'anno. Chi si trasferisce da altri Cantoni o dall'estero non deve pagare l'imposta sui cani per l'anno d'imposta in corso. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_schlossrued_hundekontrolle"
+        "ag_schlossrued_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

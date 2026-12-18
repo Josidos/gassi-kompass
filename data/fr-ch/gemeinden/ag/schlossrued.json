@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4142,
   "uebersetzt_aus": "de",
-  "original": "f6f603dd16f0",
+  "original": "d8897cb24f63",
   "name": "Schlossrued",
   "ort": "Schlossrued",
   "in_ort": "à Schlossrued",
@@ -12,9 +12,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120, facturé en mai",
-      "text": "L'impôt sur les chiens s'élève à CHF 120. La commune le facture chaque année en mai aux détenteurs de chiens. Le 30 avril est déterminant: là où vous habitez ce jour-là en tant que détentrice ou détenteur de chien, l'impôt est perçu pour l'année. Les personnes qui arrivent d'autres cantons ou de l'étranger n'ont pas à payer d'impôt sur les chiens pour l'année d'imposition en cours.",
+      "text": "L'impôt sur les chiens s'élève à CHF 120. La commune le facture chaque année en mai aux détenteurs de chiens. Le 30 avril est déterminant: là où vous habitez ce jour-là en tant que détentrice ou détenteur de chien, l'impôt est perçu pour l'année. Les personnes qui arrivent d'autres cantons ou de l'étranger n'ont pas à payer d'impôt sur les chiens pour l'année d'imposition en cours. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_schlossrued_hundekontrolle"
+        "ag_schlossrued_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

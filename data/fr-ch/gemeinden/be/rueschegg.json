@@ -3,7 +3,7 @@
   "kanton": "be",
   "bfs": 853,
   "uebersetzt_aus": "de",
-  "original": "8f4713f80f4d",
+  "original": "92958fe01367",
   "name": "Rüschegg",
   "ort": "Rüschegg",
   "in_ort": "à Rüschegg",
@@ -45,10 +45,11 @@
     },
     {
       "titel": "Amendes",
-      "wert": "ancienne notice: CHF 80 et CHF 100",
-      "text": "Une ancienne notice de la commune mentionne deux amendes d'ordre selon l'ordonnance cantonale sur les amendes du 1er juin 2004. Laisser sur place, jeter ou déposer les crottes coûte CHF 80. Quiconque laisse son chien errer en permanence en liberté peut être puni de CHF 100. C'est un état plus ancien. Vérifiez les montants actuels auprès de la commune.",
+      "wert": "amende d'ordre CHF 100",
+      "text": "La Kantonale Ordnungsbussenverordnung (KOBV, ordonnance cantonale sur les amendes d'ordre) prévoit CHF 100 pour des crottes de chien laissées sur place (annexe 1 ch. 11a) et CHF 100 pour un chien laissé courir librement sans surveillance (annexe 1 ch. 7). Ces montants s'appliquent dans tout le canton. Une ancienne notice de la commune mentionne encore CHF 80 pour les crottes, selon l'ordonnance sur les amendes de 2004. Cet état est dépassé.",
       "quellen": [
-        "be_rueschegg_merkblatt_2020"
+        "be_rueschegg_merkblatt_2020",
+        "be_kobv"
       ]
     }
   ]

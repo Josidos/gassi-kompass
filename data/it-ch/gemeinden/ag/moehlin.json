@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4254,
   "uebersetzt_aus": "de",
-  "original": "9e2bd52591d3",
+  "original": "ecd5ad467b8c",
   "name": "Möhlin",
   "ort": "Möhlin",
   "in_ort": "in Möhlin",
@@ -13,9 +13,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per anno canino",
-      "text": "La tassa sui cani ammonta a CHF 120 per l'anno canino. Nel Cantone Argovia dura da maggio ad aprile. Ciò che vale in caso di trasferimento, di morte del cane e di esenzione dall'imposta sui cani è indicato nel foglio informativo del Comune.",
+      "text": "La tassa sui cani ammonta a CHF 120 per l'anno canino. Nel Cantone Argovia dura da maggio ad aprile. Ciò che vale in caso di trasferimento, di morte del cane e di esenzione dall'imposta sui cani è indicato nel foglio informativo del Comune. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_moehlin_hundetaxe"
+        "ag_moehlin_hundetaxe",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

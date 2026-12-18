@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4264,
   "uebersetzt_aus": "de",
-  "original": "2e54727d0440",
+  "original": "184f029ea427",
   "name": "Zuzgen",
   "ort": "Zuzgen",
   "in_ort": "a Zuzgen",
@@ -11,9 +11,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120",
-      "text": "Secondo il promemoria del Comune (stato al 1° gennaio 2024), la tassa per l'imposta sui cani ammonta a CHF 120. Le fatture vengono inviate ogni anno in primavera.",
+      "text": "Secondo il promemoria del Comune (stato al 1° gennaio 2024), la tassa per l'imposta sui cani ammonta a CHF 120. Le fatture vengono inviate ogni anno in primavera. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_zuzgen_merkblatt"
+        "ag_zuzgen_merkblatt",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

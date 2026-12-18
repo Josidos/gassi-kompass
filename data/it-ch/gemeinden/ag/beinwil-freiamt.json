@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4224,
   "uebersetzt_aus": "de",
-  "original": "8eccf52efe7f",
+  "original": "ef3795c44b1e",
   "name": "Beinwil (Freiamt)",
   "ort": "Beinwil (Freiamt)",
   "in_ort": "a Beinwil (Freiamt)",
@@ -11,9 +11,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120, fattura a inizio maggio",
-      "text": "L'imposta sui cani è di CHF 120. Il Comune ti invia la fattura direttamente a inizio maggio. Per questo non devi più recarti agli Einwohnerdienste (servizi agli abitanti).",
+      "text": "L'imposta sui cani è di CHF 120. Il Comune ti invia la fattura direttamente a inizio maggio. Per questo non devi più recarti agli Einwohnerdienste (servizi agli abitanti). L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_beinwil_hundekontrolle"
+        "ag_beinwil_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

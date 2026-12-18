@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4226,
   "uebersetzt_aus": "de",
-  "original": "a117e3aa0fac",
+  "original": "ae33a3ac492b",
   "name": "Besenbüren",
   "ort": "Besenbüren",
   "in_ort": "a Besenbüren",
@@ -12,9 +12,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120, data di riferimento 30 aprile",
-      "text": "Per i cani a partire dai 3 mesi devi pagare l'imposta sui cani. Ammonta a CHF 120. La data di riferimento è il 30 aprile. Per la riscossione è competente il comune di domicilio. Non ci sono più fatture pro rata né rimborsi. Per determinati cani, ad esempio i cani guida per ciechi o i cani da soccorso, nel Cantone Argovia vale un'esenzione fiscale.",
+      "text": "Per i cani a partire dai 3 mesi devi pagare l'imposta sui cani. Ammonta a CHF 120. La data di riferimento è il 30 aprile. Per la riscossione è competente il comune di domicilio. Non ci sono più fatture pro rata né rimborsi. Per determinati cani, ad esempio i cani guida per ciechi o i cani da soccorso, nel Cantone Argovia vale un'esenzione fiscale. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_besenbueren_hundekontrolle"
+        "ag_besenbueren_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

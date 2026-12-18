@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4074,
   "uebersetzt_aus": "de",
-  "original": "c1e99cf72df1",
+  "original": "7c99bde08ff5",
   "name": "Oberwil-Lieli",
   "ort": "Oberwil-Lieli",
   "in_ort": "à Oberwil-Lieli",
@@ -11,9 +11,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par chien et par an",
-      "text": "La commune est compétente pour le contrôle des chiens et la perception de l'impôt sur les chiens. L'impôt est dû pour chaque chien de plus de trois mois. La commune facture l'impôt sur les chiens chaque année en mai. L'émolument annuel est de CHF 120 par chien.",
+      "text": "La commune est compétente pour le contrôle des chiens et la perception de l'impôt sur les chiens. L'impôt est dû pour chaque chien de plus de trois mois. La commune facture l'impôt sur les chiens chaque année en mai. L'émolument annuel est de CHF 120 par chien. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_oberwil_lieli_hundesteuer"
+        "ag_oberwil_lieli_hundesteuer",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4121,
   "uebersetzt_aus": "de",
-  "original": "4c96aff6010b",
+  "original": "394652cce488",
   "name": "Villigen",
   "ort": "Villigen",
   "in_ort": "in Villigen",
@@ -12,9 +12,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120, reference date 30 April",
-      "text": "For a dog older than three months, you pay a dog tax, including for dogs from your own breeding. It is CHF 120 per dog. The Abteilung Finanzen (finance department) invoices it every year with 30 April as the reference date. There are no half taxes, either on the invoice or on repayment. Arrivals and departures during the year do not count.",
+      "text": "For a dog older than three months, you pay a dog tax, including for dogs from your own breeding. It is CHF 120 per dog. The Abteilung Finanzen (finance department) invoices it every year with 30 April as the reference date. There are no half taxes, either on the invoice or on repayment. Arrivals and departures during the year do not count. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_villigen_merkblatt"
+        "ag_villigen_merkblatt",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {
@@ -37,10 +39,11 @@
     {
       "titel": "Dog mess",
       "wert": "pick it up, Robidog bins",
-      "text": "Your animal must not soil public space. You are required to pick up the dog mess and dispose of it appropriately (Polizeireglement). In residential and agricultural areas and along streets and paths, you dispose of it in Robidog bins, according to the information sheet. Anyone who does not do so can be given a fixed penalty of CHF 100.",
+      "text": "Your animal must not soil public space. You are required to pick up the dog mess and dispose of it appropriately (Polizeireglement). In residential and agricultural areas and along streets and paths, you dispose of it in Robidog bins, according to the information sheet. Anyone who does not do so can be given a fixed penalty of CHF 100. The fixed penalty of CHF 100 for dog mess left lying applies throughout the canton (Verordnung über das Ordnungsbussenverfahren (OBVV) (Fixed Penalty Procedure Ordinance), Annex 1 item 2.2).",
       "quellen": [
         "ag_villigen_polizeireglement",
-        "ag_villigen_merkblatt"
+        "ag_villigen_merkblatt",
+        "ag_obvv"
       ]
     },
     {

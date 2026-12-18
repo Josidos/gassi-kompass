@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4276,
   "uebersetzt_aus": "de",
-  "original": "a77f0acba623",
+  "original": "d429c35a5aab",
   "name": "Kölliken",
   "ort": "Kölliken",
   "in_ort": "à Kölliken",
@@ -11,9 +11,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par chien, échéance en mai",
-      "text": "La commune perçoit l'impôt sur les chiens de CHF 120 au moyen d'une facture. Pour tous les chiens annoncés à Kölliken au jour déterminant du 30 avril, l'impôt est dû en mai. Si vous emménagez après le jour déterminant ou si vous acquérez un chien après cette date, vous ne payez l'impôt que l'année suivante.",
+      "text": "La commune perçoit l'impôt sur les chiens de CHF 120 au moyen d'une facture. Pour tous les chiens annoncés à Kölliken au jour déterminant du 30 avril, l'impôt est dû en mai. Si vous emménagez après le jour déterminant ou si vous acquérez un chien après cette date, vous ne payez l'impôt que l'année suivante. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_koelliken_hundekontrolle"
+        "ag_koelliken_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

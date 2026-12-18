@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4047,
   "uebersetzt_aus": "de",
-  "original": "dc273fa64acb",
+  "original": "6729686d81c9",
   "name": "Würenlingen",
   "ort": "Würenlingen",
   "in_ort": "à Würenlingen",
@@ -11,9 +11,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par an, perçu en mai",
-      "text": "Pour un chien de plus de trois mois, vous payez chaque année un impôt sur les chiens de CHF 120. La commune le perçoit en mai. Si vous remplacez votre chien après le paiement ou si vous changez de commune de domicile à l'intérieur du canton, vous ne payez plus rien pour l'année en cours.",
+      "text": "Pour un chien de plus de trois mois, vous payez chaque année un impôt sur les chiens de CHF 120. La commune le perçoit en mai. Si vous remplacez votre chien après le paiement ou si vous changez de commune de domicile à l'intérieur du canton, vous ne payez plus rien pour l'année en cours. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_wuerenlingen_hundehaltung"
+        "ag_wuerenlingen_hundehaltung",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4280,
   "uebersetzt_aus": "de",
-  "original": "93ebb04c0e92",
+  "original": "6d87c1e09d40",
   "name": "Oftringen",
   "ort": "Oftringen",
   "in_ort": "a Oftringen",
@@ -39,9 +39,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120, fattura in maggio",
-      "text": "Per ogni cane di età superiore a tre mesi paghi un'imposta sui cani di CHF 120. Gli Einwohnerdienste inviano la fattura ogni anno in maggio. Il giorno di riferimento è il 1° maggio. Annunci l'arrivo e la partenza del tuo cane sul sito del Comune. Se il tuo cane è esentato dall'imposta secondo il § 22 della Verordnung zum Hundegesetz (ordinanza sulla legge sui cani), presenti ogni anno i giustificativi agli Einwohnerdienste.",
+      "text": "Per ogni cane di età superiore a tre mesi paghi un'imposta sui cani di CHF 120. Gli Einwohnerdienste inviano la fattura ogni anno in maggio. Il giorno di riferimento è il 1° maggio. Annunci l'arrivo e la partenza del tuo cane sul sito del Comune. Se il tuo cane è esentato dall'imposta secondo il § 22 della Verordnung zum Hundegesetz (ordinanza sulla legge sui cani), presenti ogni anno i giustificativi agli Einwohnerdienste. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_oftringen_hundewesen"
+        "ag_oftringen_hundewesen",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4040,
   "uebersetzt_aus": "de",
-  "original": "9c9beca8aeda",
+  "original": "3470fbc3f14f",
   "name": "Spreitenbach",
   "ort": "Spreitenbach",
   "in_ort": "in Spreitenbach",
@@ -36,9 +36,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120 per dog, invoice in May",
-      "text": "The dog tax is CHF 120 per year for every dog over three months old, and is levied in May. If you get your dog between 1 May and 31 October, you pay CHF 120, and between 1 November and 30 April CHF 60. Working dogs are exempt from the tax.",
+      "text": "The dog tax is CHF 120 per year for every dog over three months old, and is levied in May. The reference date is 30 April. Working dogs are exempt from the tax. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_spreitenbach_einwohnerdienste"
+        "ag_spreitenbach_einwohnerdienste",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

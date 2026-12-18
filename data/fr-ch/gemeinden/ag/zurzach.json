@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4324,
   "uebersetzt_aus": "de",
-  "original": "5e6bcf2eb055",
+  "original": "242020aed022",
   "name": "Zurzach",
   "ort": "Zurzach",
   "in_ort": "à Zurzach",
@@ -12,9 +12,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120, facture en mai",
-      "text": "L'impôt sur les chiens est de CHF 120. La commune le facture chaque année en mai, pour la période de mai à avril de l'année suivante. Tous les chiens dès le troisième mois de vie sont assujettis à l'impôt.",
+      "text": "L'impôt sur les chiens est de CHF 120. La commune le facture chaque année en mai, pour la période de mai à avril de l'année suivante. Tous les chiens dès le troisième mois de vie sont assujettis à l'impôt. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_zurzach_hunde"
+        "ag_zurzach_hunde",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {
