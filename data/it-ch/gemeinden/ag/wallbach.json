@@ -1,0 +1,38 @@
+{
+  "id": "wallbach",
+  "kanton": "ag",
+  "bfs": 4261,
+  "uebersetzt_aus": "de",
+  "original": "cc755f691a72",
+  "name": "Wallbach",
+  "ort": "Wallbach",
+  "in_ort": "a Wallbach",
+  "einleitung": "Wallbach disciplina la detenzione di cani nel Polizeireglement (regolamento di polizia) comune dei Comuni della Regionalpolizei Unteres Fricktal (polizia regionale). Per il cimitero si applica inoltre il Friedhofreglement (regolamento del cimitero) del Comune.",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, vie, piazze, impianti, cimitero, bosco",
+      "text": "Non puoi lasciare correre il tuo cane senza sorveglianza. Devi tenerlo al guinzaglio sulle strade molto trafficate, sulle piste ciclabili e sui percorsi pedonali, sulle piazze, nel cimitero, negli impianti pubblici di gioco, sportivi e scolastici, nei parchi pubblici e nel bosco. Resta riservato il diritto di caccia. Stato del regolamento: 1° settembre 2026.",
+      "quellen": [
+        "ag_wallbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere gli escrementi",
+      "text": "Al di fuori delle aree appositamente attrezzate, il tuo cane non deve sporcare il suolo pubblico né il suolo privato altrui. Hai l'obbligo di raccogliere gli escrementi e di smaltirli in modo appropriato.",
+      "quellen": [
+        "ag_wallbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero",
+      "text": "Nel cimitero non puoi portare con te alcun cane. Il Friedhofreglement del Comune (approvato il 25 novembre 2019, in vigore dal 1° gennaio 2020) vieta espressamente di portare con sé cani. Il Polizeireglement comune impone l'obbligo di guinzaglio nel cimitero. Dove si applicano entrambe le regole, il divieto è la regola più restrittiva.",
+      "quellen": [
+        "ag_wallbach_friedhofreglement",
+        "ag_wallbach_polizeireglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "aarburg",
+  "kanton": "ag",
+  "bfs": 4271,
+  "name": "Aarburg",
+  "ort": "Aarburg",
+  "in_ort": "in Aarburg",
+  "geprueft": "2026-12-18",
+  "einleitung": "Aarburg regelt die Hundehaltung im gemeinsamen Polizeireglement der Vertragsgemeinden der Regionalpolizei Zofingen.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Wege, Plätze, Friedhof, Anlagen",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. An die Leine gehört er auf verkehrsreichen Strassen, auf Rad- und Gehwegen, auf Plätzen, auf dem Friedhof und in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen. Im Wald gilt das Jagdrecht. Das Reglement gilt seit 1. Juli 2014.",
+      "quellen": [
+        "ag_aarburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot einsammeln",
+      "text": "Dein Hund darf ausserhalb besonders eingerichteter Plätze öffentlichen und fremden privaten Grund nicht verunreinigen. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu beseitigen.",
+      "quellen": [
+        "ag_aarburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbusse CHF 100",
+      "text": "Führst du deinen Hund auf verkehrsreichen Strassen, im Friedhof oder auf Spiel-, Sport- und Schulanlagen nicht an der Leine, kostet das CHF 100. Gleich viel kostet eine Widerhandlung gegen die Vorschriften zur Tierhaltung. Stand des Ordnungsbussenkatalogs: 1. Januar 2020.",
+      "quellen": [
+        "ag_aarburg_polizeireglement"
+      ]
+    }
+  ]
+}

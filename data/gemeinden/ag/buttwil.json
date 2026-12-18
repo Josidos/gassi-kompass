@@ -1,0 +1,36 @@
+{
+  "id": "buttwil",
+  "kanton": "ag",
+  "bfs": 4230,
+  "name": "Buttwil",
+  "ort": "Buttwil",
+  "in_ort": "in Buttwil",
+  "geprueft": "2026-12-17",
+  "einleitung": "Buttwil regelt die Hundehaltung im gemeinsamen Polizeireglement der Vertragsgemeinden der Regionalpolizei Muri (Stand 9. August 2010). Für die Schul-, Sport- und Gemeindeanlagen gilt zusätzlich das Benützungsreglement der Gemeinde.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "verkehrsreiche Strassen, Plätze, Wald",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt laufen lassen. Auf verkehrsreichen Strassen, auf Plätzen und im Wald führst du ihn an der Leine. Die Bestimmungen des Jagdgesetzes bleiben vorbehalten. Stand des Polizeireglements: 9. August 2010.",
+      "quellen": [
+        "ag_buttwil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und entsorgen",
+      "text": "Du sorgst dafür, dass öffentlicher und privater Grund Dritter nicht durch deinen Hund verunreinigt wird. Den Kot sammelst du ein und entsorgst ihn zweckmässig. Stand des Polizeireglements: 9. August 2010.",
+      "quellen": [
+        "ag_buttwil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Turnhalle und Nebenräume, Spielwiesen, Grünanlagen",
+      "text": "Nach dem Benützungsreglement der Gemeinde ist untersagt, Hunde auf den Spielwiesen und den Grünanlagen laufen zu lassen und in die Turnhalle und die Nebenräume mitzunehmen. Das Reglement hat der Gemeinderat auf den 22. Juni 1998 in Kraft gesetzt.",
+      "quellen": [
+        "ag_buttwil_anlagen"
+      ]
+    }
+  ]
+}

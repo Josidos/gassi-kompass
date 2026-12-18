@@ -1,0 +1,54 @@
+{
+  "id": "sils-im-engadin-segl",
+  "kanton": "gr",
+  "bfs": 3789,
+  "name": "Sils im Engadin/Segl",
+  "ort": "Sils im Engadin/Segl",
+  "in_ort": "in Sils im Engadin/Segl",
+  "geprueft": "2026-12-17",
+  "einleitung": "Sils im Engadin/Segl regelt die Hundehaltung im Polizeigesetz der Gemeinde und im zugehörigen Ordnungsbussenkatalog. Die Hundesteuer nennt die Gemeinde auf ihrer Seite «Hunde».",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 107 pro Jahr",
+      "text": "Für jeden Hund, der älter als 3 Monate ist und auf dem Gemeindegebiet gehalten wird, zahlst du eine jährliche Hundesteuer von CHF 107. Die Gemeinde bittet neue Hundehalter, sich wegen der Hundesteuer bei der Gemeindekanzlei zu melden (Tel. 081 826 53 16).",
+      "quellen": [
+        "gr_silssegl_hunde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 10 Tagen bei der Gemeinde",
+      "text": "Das Halten eines Hundes, jeden Halterwechsel und jeden Tod eines Hundes meldest du der Gemeinde innerhalb von 10 Tagen (Polizeigesetz, Art. 15). Das Polizeigesetz hat die Gemeindeversammlung am 10. Dezember 2010 erlassen, zuletzt wurde es am 23. Juni 2023 teilrevidiert.",
+      "quellen": [
+        "gr_silssegl_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "kein Freilauf ohne Aufsicht",
+      "text": "Auf dem ganzen Gemeindegebiet ist untersagt, Hunde ohne Aufsicht frei laufen zu lassen (Polizeigesetz, Art. 15). Das Polizeigesetz hat die Gemeindeversammlung am 10. Dezember 2010 erlassen, zuletzt wurde es am 23. Juni 2023 teilrevidiert.",
+      "quellen": [
+        "gr_silssegl_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "auf dem ganzen Gemeindegebiet beseitigen",
+      "text": "Hundekot beseitigst du auf dem ganzen Gemeindegebiet, auf öffentlichem und privatem Grund, auf Wegen, Strassen, Wiesen und in Gärten unverzüglich und sachgerecht (Polizeigesetz, Art. 15). Die Gemeinde bittet ausserdem, die zahlreichen Hundekotboxen im Dorf zu benutzen.",
+      "quellen": [
+        "gr_silssegl_polizeigesetz",
+        "gr_silssegl_hunde"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 50 Aufsichtspflicht, CHF 100 Hundekot",
+      "text": "Missachtest du die Aufsichtspflicht über freilaufende Hunde, beträgt die Ordnungsbusse CHF 50. Lässt du Hundekot auf Wegen, Strassen, Wiesen oder Gärten liegen, beträgt sie CHF 100. Der Ordnungsbussenkatalog wurde am 29. Dezember 2010 erlassen und am 18. Dezember 2020, 25. April 2022 und 23. März 2023 revidiert.",
+      "quellen": [
+        "gr_silssegl_hunde",
+        "gr_silssegl_polizeigesetz"
+      ]
+    }
+  ]
+}

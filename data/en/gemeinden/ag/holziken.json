@@ -1,0 +1,46 @@
+{
+  "id": "holziken",
+  "kanton": "ag",
+  "bfs": 4136,
+  "uebersetzt_aus": "de",
+  "original": "a14d5ca31c18",
+  "name": "Holziken",
+  "ort": "Holziken",
+  "in_ort": "in Holziken",
+  "einleitung": "Holziken regulates dog keeping in the joint Polizeireglement (police regulations) of the contracting municipalities of the Regionalpolizei Zofingen (regional police). The municipality's Friedhofreglement (cemetery regulations) also applies to the cemetery.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "streets, paths, squares, cemetery, grounds",
+      "text": "You must not let your dog run unsupervised. Your dog must be on a leash (lead) on busy streets, on cycle paths and footpaths, on squares, in the cemetery and in public playgrounds, sports grounds, school grounds and parks. In the forest, hunting law applies. Status of the regulations: 1 July 2014.",
+      "quellen": [
+        "ag_holziken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up dog mess",
+      "text": "Except in specially designated places, your dog must not soil public land or other people's private land. You must pick up the dog mess and dispose of it appropriately.",
+      "quellen": [
+        "ag_holziken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "You must not take a dog into the cemetery. The municipality's Friedhofreglement, adopted on 24 June 2024 and in force since 1 August 2024, prohibits this. The joint Polizeireglement requires dogs to be kept on a leash in the cemetery. Where both rules apply, the ban is the stricter of the two.",
+      "quellen": [
+        "ag_holziken_friedhofreglement",
+        "ag_holziken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 100",
+      "text": "If you do not keep your dog on a leash on busy streets, in the cemetery or on playgrounds, sports grounds and school grounds, it costs CHF 100. A breach of the rules on keeping animals costs the same. Status of the fixed penalty catalogue: 1 July 2014.",
+      "quellen": [
+        "ag_holziken_polizeireglement"
+      ]
+    }
+  ]
+}

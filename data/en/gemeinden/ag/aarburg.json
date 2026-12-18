@@ -1,0 +1,37 @@
+{
+  "id": "aarburg",
+  "kanton": "ag",
+  "bfs": 4271,
+  "uebersetzt_aus": "de",
+  "original": "73f31ec182f9",
+  "name": "Aarburg",
+  "ort": "Aarburg",
+  "in_ort": "in Aarburg",
+  "einleitung": "Aarburg regulates dog keeping in the joint Polizeireglement (police regulations) of the contracting municipalities of the Regionalpolizei Zofingen (regional police).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "streets, paths, squares, cemetery, grounds",
+      "text": "You must not let your dog run unsupervised. Your dog must be on a leash (lead) on busy streets, on cycle paths and footpaths, on squares, in the cemetery and in public playgrounds, sports grounds, school grounds and parks. In the forest, hunting law applies. The regulations have been in force since 1 July 2014.",
+      "quellen": [
+        "ag_aarburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up dog mess",
+      "text": "Except in specially designated places, your dog must not soil public land or other people's private land. You must pick up the dog mess and dispose of it appropriately.",
+      "quellen": [
+        "ag_aarburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 100",
+      "text": "If you do not keep your dog on a leash on busy streets, in the cemetery or on playgrounds, sports grounds and school grounds, the fine is CHF 100. A breach of the rules on keeping animals costs the same. Status of the fixed penalty catalogue: 1 January 2020.",
+      "quellen": [
+        "ag_aarburg_polizeireglement"
+      ]
+    }
+  ]
+}

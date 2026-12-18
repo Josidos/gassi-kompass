@@ -1,0 +1,55 @@
+{
+  "id": "sils-im-engadin-segl",
+  "kanton": "gr",
+  "bfs": 3789,
+  "uebersetzt_aus": "de",
+  "original": "dca5aca5a022",
+  "name": "Sils im Engadin/Segl",
+  "ort": "Sils im Engadin/Segl",
+  "in_ort": "in Sils im Engadin/Segl",
+  "einleitung": "Sils im Engadin/Segl regulates dog keeping in the municipality's Polizeigesetz (Police Act) and the accompanying Ordnungsbussenkatalog (fixed penalty catalogue). The municipality lists the dog tax on its «Hunde» page.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 107 per year",
+      "text": "For every dog older than 3 months kept in the municipal area, you pay an annual dog tax of CHF 107. The municipality asks new dog owners to contact the Gemeindekanzlei (municipal office) about the dog tax (tel. 081 826 53 16).",
+      "quellen": [
+        "gr_silssegl_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipality within 10 days",
+      "text": "You report the keeping of a dog, every change of owner and every death of a dog to the municipality within 10 days (Polizeigesetz, Art. 15). The Gemeindeversammlung (municipal assembly) adopted the Polizeigesetz on 10 December 2010, and it was last partially revised on 23 June 2023.",
+      "quellen": [
+        "gr_silssegl_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Leash (lead)",
+      "wert": "no running free without supervision",
+      "text": "You must not let dogs run free without supervision anywhere in the municipal area (Polizeigesetz, Art. 15). The Gemeindeversammlung adopted the Polizeigesetz on 10 December 2010, and it was last partially revised on 23 June 2023.",
+      "quellen": [
+        "gr_silssegl_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick it up throughout the municipal area",
+      "text": "You remove dog mess immediately and properly throughout the municipal area, on public and private land, on paths, roads and meadows and in gardens (Polizeigesetz, Art. 15). The municipality also asks you to use the numerous dog waste bins in the village.",
+      "quellen": [
+        "gr_silssegl_polizeigesetz",
+        "gr_silssegl_hunde"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50 for failure to supervise, CHF 100 for dog mess",
+      "text": "If you fail to fulfil your duty to supervise dogs running free, the fixed penalty is CHF 50. If you leave dog mess on paths, roads or meadows or in gardens, it is CHF 100. The Ordnungsbussenkatalog was adopted on 29 December 2010 and revised on 18 December 2020, 25 April 2022 and 23 March 2023.",
+      "quellen": [
+        "gr_silssegl_hunde",
+        "gr_silssegl_polizeigesetz"
+      ]
+    }
+  ]
+}

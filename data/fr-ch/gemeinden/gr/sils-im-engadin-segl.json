@@ -1,0 +1,55 @@
+{
+  "id": "sils-im-engadin-segl",
+  "kanton": "gr",
+  "bfs": 3789,
+  "uebersetzt_aus": "de",
+  "original": "dca5aca5a022",
+  "name": "Sils im Engadin/Segl",
+  "ort": "Sils im Engadin/Segl",
+  "in_ort": "à Sils im Engadin/Segl",
+  "einleitung": "Sils im Engadin/Segl règle la détention de chiens dans le Polizeigesetz (loi de police) de la commune et dans l'Ordnungsbussenkatalog (catalogue des amendes d'ordre) qui s'y rapporte. La commune indique le montant de l'impôt sur les chiens sur sa page «Hunde».",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 107 par an",
+      "text": "Pour chaque chien âgé de plus de 3 mois et détenu sur le territoire communal, vous payez un impôt annuel sur les chiens de CHF 107. La commune prie les nouveaux détenteurs de chiens de s'annoncer auprès de la Gemeindekanzlei (chancellerie communale) pour l'impôt sur les chiens (tél. 081 826 53 16).",
+      "quellen": [
+        "gr_silssegl_hunde"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 10 jours auprès de la commune",
+      "text": "Vous annoncez à la commune la détention d'un chien, tout changement de détenteur et tout décès d'un chien dans les 10 jours (Polizeigesetz, art. 15). La Gemeindeversammlung (assemblée communale) a adopté le Polizeigesetz le 10 décembre 2010, et sa dernière révision partielle date du 23 juin 2023.",
+      "quellen": [
+        "gr_silssegl_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "pas de liberté sans surveillance",
+      "text": "Sur tout le territoire communal, il est interdit de laisser les chiens courir librement sans surveillance (Polizeigesetz, art. 15). La Gemeindeversammlung a adopté le Polizeigesetz le 10 décembre 2010, et sa dernière révision partielle date du 23 juin 2023.",
+      "quellen": [
+        "gr_silssegl_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à éliminer sur tout le territoire communal",
+      "text": "Sur tout le territoire communal, sur le domaine public et les terrains privés, sur les chemins, les routes, dans les prés et les jardins, vous éliminez les crottes de chien immédiatement et de manière appropriée (Polizeigesetz, art. 15). La commune vous prie également d'utiliser les nombreuses poubelles pour crottes de chien du village.",
+      "quellen": [
+        "gr_silssegl_polizeigesetz",
+        "gr_silssegl_hunde"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 50 pour le devoir de surveillance, CHF 100 pour les crottes de chien",
+      "text": "Si vous ne respectez pas le devoir de surveillance des chiens qui courent librement, l'amende d'ordre s'élève à CHF 50. Si vous laissez des crottes de chien sur les chemins, sur les routes, dans les prés ou les jardins, elle s'élève à CHF 100. L'Ordnungsbussenkatalog a été adopté le 29 décembre 2010 et révisé les 18 décembre 2020, 25 avril 2022 et 23 mars 2023.",
+      "quellen": [
+        "gr_silssegl_hunde",
+        "gr_silssegl_polizeigesetz"
+      ]
+    }
+  ]
+}

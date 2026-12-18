@@ -1,0 +1,36 @@
+{
+  "id": "ammerswil",
+  "kanton": "ag",
+  "bfs": 4191,
+  "name": "Ammerswil",
+  "ort": "Ammerswil",
+  "in_ort": "in Ammerswil",
+  "geprueft": "2026-12-18",
+  "einleitung": "Ammerswil regelt die Hundehaltung im gemeinsamen Polizeireglement der Gemeinden der Regionalpolizei Lenzburg. Für die Naturschutzzonen gilt zusätzlich die Bau- und Nutzungsordnung der Gemeinde.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Friedhof, Anlagen",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. An die Leine gehört er auf verkehrsreichen Strassen, auf Plätzen, im Friedhof, auf öffentlichen Spielplätzen, in Parkanlagen sowie in Sport- und Schulanlagen und an vergleichbaren Orten. Das Reglement nennt dabei namentlich den Seeuferweg Hallwilersee. Das Reglement gilt seit 1. April 2026.",
+      "quellen": [
+        "ag_ammerswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "nicht verunreinigen",
+      "text": "Als Hundehalterin oder Hundehalter sorgst du dafür, dass dein Hund ausserhalb besonders eingerichteter Plätze weder öffentlichen noch fremden privaten Grund verunreinigt.",
+      "quellen": [
+        "ag_ammerswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Naturschutzzonen",
+      "wert": "Hunde nicht frei laufen lassen",
+      "text": "In den Naturschutzzonen ist das freie Laufenlassen von Hunden verboten. Verboten ist dort auch das Verlassen der Wege. Die Bau- und Nutzungsordnung wurde am 5. Juni 2024 von der Gemeindeversammlung beschlossen und am 30. April 2025 vom Regierungsrat genehmigt.",
+      "quellen": [
+        "ag_ammerswil_bno"
+      ]
+    }
+  ]
+}

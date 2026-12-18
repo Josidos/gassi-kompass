@@ -2,6 +2,11 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, Stapel 24 bis 29
+
+- 22 weitere Gemeinden in vier Sprachen, jetzt 500: Känerkinden, Reigoldswil, Wintersingen, Rothenfluh, Cheseaux-Noréaz, Buttwil, Sils im Engadin/Segl, Bennwil, Zunzgen, Wallbach, Ammerswil, Holziken, Hölstein, Sorengo, Hemmiken, Gurtnellen, Les Verrières, Aarburg, Uerkheim, Remigen, Hausen (AG), Würenlos. Übersetzungen durch Codex, gelesen.
+- Zu wenig lokale Angaben: 82 Gemeinden, darunter Wenslingen (Inkraftsetzung unklar), Zeneggen, Schmerikon, Montcherand und Signy-Avenex (Genehmigungsdatum unlesbar), Meiringen, Altstätten, Oensingen, Bottmingen, Grandson. Stapel 29 ergab keine einzige Gemeinde: Die verbleibenden Reglemente liegen meist nur als Scan ohne Text vor.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 21 bis 23
 
 - 17 weitere Gemeinden in vier Sprachen, jetzt 478: Lavertezzo, Giornico, Leuggern, Tägerig, Zufikon, Rudolfstetten-Friedlisberg, Röschenz, Brislach, Wassen, Realp, Bottens, Vufflens-la-Ville, Yvorne, Safenwil, Berikon, Ennetbaden, Wittinsburg (Übersetzung durch Codex, gelesen).
@@ -36,9 +41,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - 10 weitere Gemeinden in vier Sprachen, jetzt 423: Dittingen, Luzein, Laténa, L'Isle, Fislisbach, Liedertswil, Thürnen, Rechthalten, Fräschels, Lungern.
 - Zu wenig lokale Angaben: Buch (SH), Homburg, Cugy (VD), Obergerlafingen, Neuendorf, Elsau, Ergisch, Bowil, Oberembrach, Bofflens, Vuarrens und Boussens (Reglement ohne lesbaren Genehmigungsvermerk), Suchy, Bercher, Saint-Gingolph, Rochefort, La Chaux-du-Milieu, Rubigen, Münchenwiler, Widnau, Balgach, Noble-Contrée.
-
-## 2026-12-18: Alle Gemeinden, Stapel 12
-
-- 4 weitere Gemeinden in vier Sprachen, jetzt 413: Niederrohrdorf, Saint-Martin (VS), Sainte-Croix, Ballens.
-- Zu wenig lokale Angaben: Bischofszell, Zollikon, Suhr, Forel (Lavaux), Oulens-sous-Echallens (Reglement ohne Genehmigungsvermerk), Urtenen-Schönbühl, Vico Morcote (eigene Ordinanza vom 26.02.2026 nicht im Text gefunden), Bussnang, Bottighofen, Egnach, Dottikon, Leuzigen.
 

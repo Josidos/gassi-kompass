@@ -1,0 +1,37 @@
+{
+  "id": "ammerswil",
+  "kanton": "ag",
+  "bfs": 4191,
+  "uebersetzt_aus": "de",
+  "original": "65134c0084cd",
+  "name": "Ammerswil",
+  "ort": "Ammerswil",
+  "in_ort": "à Ammerswil",
+  "einleitung": "Ammerswil règle la détention de chiens dans le Polizeireglement (règlement de police) commun des communes de la Regionalpolizei Lenzburg (police régionale). Dans les zones de protection de la nature, la Bau- und Nutzungsordnung (règlement sur les constructions et l'affectation du sol) de la commune s'applique en plus.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "rues, places, cimetière, installations",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Vous devez le tenir en laisse sur les rues très fréquentées, sur les places, au cimetière, sur les places de jeux publiques, dans les parcs ainsi que dans les installations sportives et scolaires et dans les lieux comparables. Le règlement mentionne notamment le Seeuferweg Hallwilersee (chemin longeant la rive du lac de Hallwil). Le règlement est en vigueur depuis le 1er avril 2026.",
+      "quellen": [
+        "ag_ammerswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ne pas souiller le sol",
+      "text": "En tant que détentrice ou détenteur de chien, vous veillez à ce que votre chien ne souille ni le sol public ni le sol privé d'autrui en dehors des places spécialement aménagées.",
+      "quellen": [
+        "ag_ammerswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Zones de protection de la nature",
+      "wert": "ne pas laisser les chiens courir en liberté",
+      "text": "Dans les zones de protection de la nature, il est interdit de laisser les chiens courir en liberté. Il y est également interdit de quitter les chemins. La Bau- und Nutzungsordnung a été adoptée le 5 juin 2024 par la Gemeindeversammlung (assemblée communale) et approuvée le 30 avril 2025 par le Regierungsrat (Conseil d'État).",
+      "quellen": [
+        "ag_ammerswil_bno"
+      ]
+    }
+  ]
+}

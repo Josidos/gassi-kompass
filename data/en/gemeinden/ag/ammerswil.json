@@ -1,0 +1,37 @@
+{
+  "id": "ammerswil",
+  "kanton": "ag",
+  "bfs": 4191,
+  "uebersetzt_aus": "de",
+  "original": "65134c0084cd",
+  "name": "Ammerswil",
+  "ort": "Ammerswil",
+  "in_ort": "in Ammerswil",
+  "einleitung": "Ammerswil regulates dog keeping in the joint Polizeireglement (police regulations) of the municipalities of the Regionalpolizei Lenzburg (regional police). The municipality's Bau- und Nutzungsordnung (building and land use regulations) also applies in nature conservation zones.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "streets, squares, cemetery, grounds",
+      "text": "You must not let your dog run unsupervised. You must keep your dog on a leash (lead) on busy streets, in squares, in the cemetery, in public playgrounds, in parks, on sports grounds and school grounds and in similar places. The regulations specifically mention the Seeuferweg Hallwilersee (lakeside path along Lake Hallwil). The regulations have been in force since 1 April 2026.",
+      "quellen": [
+        "ag_ammerswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "no soiling",
+      "text": "As a dog owner, you make sure that, except in specially equipped places, your dog does not soil public land or other people's private land.",
+      "quellen": [
+        "ag_ammerswil_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Nature conservation zones",
+      "wert": "do not let dogs run free",
+      "text": "You must not let dogs run free in nature conservation zones. You must not leave the paths there either. The Bau- und Nutzungsordnung was adopted by the Gemeindeversammlung (municipal assembly) on 5 June 2024 and approved by the Regierungsrat (cantonal government) on 30 April 2025.",
+      "quellen": [
+        "ag_ammerswil_bno"
+      ]
+    }
+  ]
+}

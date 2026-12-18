@@ -1,0 +1,46 @@
+{
+  "id": "holziken",
+  "kanton": "ag",
+  "bfs": 4136,
+  "uebersetzt_aus": "de",
+  "original": "a14d5ca31c18",
+  "name": "Holziken",
+  "ort": "Holziken",
+  "in_ort": "a Holziken",
+  "einleitung": "Holziken disciplina la detenzione di cani nel Polizeireglement (regolamento di polizia) comune dei Comuni convenzionati della Regionalpolizei Zofingen (polizia regionale). Per il cimitero si applica inoltre il Friedhofreglement (regolamento cimiteriale) del Comune.",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "strade, vie, piazze, cimitero, impianti",
+      "text": "Non puoi lasciare correre il tuo cane senza sorveglianza. Devi tenerlo al guinzaglio sulle strade molto trafficate, sulle piste ciclabili e sui marciapiedi, sulle piazze, nel cimitero e negli impianti pubblici di gioco, sportivi, scolastici e nei parchi pubblici. Nel bosco vale il diritto di caccia. Stato del regolamento: 1° luglio 2014.",
+      "quellen": [
+        "ag_holziken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "raccogliere gli escrementi",
+      "text": "Al di fuori delle aree appositamente attrezzate, il tuo cane non deve sporcare il suolo pubblico né il suolo privato altrui. Hai l'obbligo di raccogliere gli escrementi e di smaltirli in modo appropriato.",
+      "quellen": [
+        "ag_holziken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero",
+      "text": "Non puoi portare cani nel cimitero. Lo vieta il Friedhofreglement del Comune, approvato il 24 giugno 2024 e in vigore dal 1° agosto 2024. Il Polizeireglement comune impone l'obbligo di guinzaglio nel cimitero. Dove si applicano entrambe le regole, il divieto è la più severa.",
+      "quellen": [
+        "ag_holziken_friedhofreglement",
+        "ag_holziken_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "multa disciplinare CHF 100",
+      "text": "Se non tieni il tuo cane al guinzaglio sulle strade molto trafficate, nel cimitero o negli impianti di gioco, sportivi e scolastici, ti costa CHF 100. Costa altrettanto una violazione delle norme sulla detenzione di animali. Stato del catalogo delle multe disciplinari: 1° luglio 2014.",
+      "quellen": [
+        "ag_holziken_polizeireglement"
+      ]
+    }
+  ]
+}

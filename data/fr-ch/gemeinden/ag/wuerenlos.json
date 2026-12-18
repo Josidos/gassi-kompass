@@ -1,0 +1,45 @@
+{
+  "id": "wuerenlos",
+  "kanton": "ag",
+  "bfs": 4048,
+  "uebersetzt_aus": "de",
+  "original": "b0978c7bb7c5",
+  "name": "Würenlos",
+  "ort": "Würenlos",
+  "in_ort": "à Würenlos",
+  "einleitung": "Würenlos règle la détention de chiens dans le Polizeireglement (règlement de police) commun des communes contractantes de la Regionalpolizei Wettingen-Limmattal (police régionale).",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "écoles, installations sportives, aires de jeu et espaces verts, établissements publics, cimetières",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Vous devez impérativement le tenir en laisse dans les installations scolaires et sportives, y compris les écoles enfantines, sur les aires de jeu et les espaces verts publics, dans les établissements publics et dans l'enceinte des cimetières. En forêt, le droit de la chasse s'applique. Le règlement est en vigueur depuis le 1er janvier 2026.",
+      "quellen": [
+        "ag_wuerenlos_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "magasins d'alimentation",
+      "text": "Vous ne devez pas emmener de chien dans les magasins d'alimentation. Les chiens guides d'aveugles font exception.",
+      "quellen": [
+        "ag_wuerenlos_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser les crottes",
+      "text": "En dehors des places spécialement aménagées, votre chien ne doit pas souiller le sol public ni le sol privé d'autrui. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée.",
+      "quellen": [
+        "ag_wuerenlos_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende d'ordre CHF 100",
+      "text": "Si vous emmenez votre chien dans un magasin d'alimentation ou si vous ne respectez pas l'obligation de le tenir en laisse dans les zones particulières, chaque infraction coûte CHF 100. État de la liste des amendes: 1er janvier 2026.",
+      "quellen": [
+        "ag_wuerenlos_polizeireglement"
+      ]
+    }
+  ]
+}

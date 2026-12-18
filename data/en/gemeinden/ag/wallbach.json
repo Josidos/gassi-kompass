@@ -1,0 +1,38 @@
+{
+  "id": "wallbach",
+  "kanton": "ag",
+  "bfs": 4261,
+  "uebersetzt_aus": "de",
+  "original": "cc755f691a72",
+  "name": "Wallbach",
+  "ort": "Wallbach",
+  "in_ort": "in Wallbach",
+  "einleitung": "Wallbach regulates dog keeping in the joint Polizeireglement (police regulations) of the municipalities of the Regionalpolizei Unteres Fricktal (regional police). The municipality's Friedhofreglement (cemetery regulations) also applies to the cemetery.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "streets, paths, squares, grounds, cemetery, forest",
+      "text": "You must not let your dog run unsupervised. Your dog must be on a leash (lead) on busy streets, on cycle paths and footpaths, on squares, in the cemetery, in public playgrounds, sports grounds, school grounds and parks and in the forest. Hunting law still applies. Status of the regulations: 1 September 2026.",
+      "quellen": [
+        "ag_wallbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up dog mess",
+      "text": "Except in specially designated places, your dog must not soil public land or other people's private land. You must pick up the dog mess and dispose of it appropriately.",
+      "quellen": [
+        "ag_wallbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery",
+      "text": "You must not take a dog into the cemetery. The municipality's Friedhofreglement (approved on 25 November 2019, in force since 1 January 2020) expressly prohibits taking dogs into the cemetery. The joint Polizeireglement requires dogs to be kept on a leash in the cemetery. Where both rules apply, the ban is the stricter rule.",
+      "quellen": [
+        "ag_wallbach_friedhofreglement",
+        "ag_wallbach_polizeireglement"
+      ]
+    }
+  ]
+}

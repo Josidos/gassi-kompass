@@ -1,0 +1,44 @@
+{
+  "id": "wuerenlos",
+  "kanton": "ag",
+  "bfs": 4048,
+  "name": "Würenlos",
+  "ort": "Würenlos",
+  "in_ort": "in Würenlos",
+  "geprueft": "2026-12-18",
+  "einleitung": "Würenlos regelt die Hundehaltung im gemeinsamen Polizeireglement der Vertragsgemeinden der Regionalpolizei Wettingen-Limmattal.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Schulen, Sportanlagen, Spiel- und Grünflächen, Wirtschaftslokale, Friedhöfe",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. Zwingend an der Leine gehört er in Schul- und Sportanlagen samt Kindergärten, auf öffentlichen Spiel- und Grünflächen, in Wirtschaftslokalen und auf Friedhofarealen. Im Wald gilt das Jagdrecht. Das Reglement gilt seit 1. Januar 2026.",
+      "quellen": [
+        "ag_wuerenlos_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Lebensmittelgeschäfte",
+      "text": "In Lebensmittelgeschäfte darfst du keinen Hund mitnehmen. Ausgenommen sind Blindenhunde.",
+      "quellen": [
+        "ag_wuerenlos_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot einsammeln",
+      "text": "Dein Hund darf ausserhalb besonders eingerichteter Plätze öffentlichen und fremden privaten Grund nicht verunreinigen. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu beseitigen.",
+      "quellen": [
+        "ag_wuerenlos_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbusse CHF 100",
+      "text": "Nimmst du deinen Hund in ein Lebensmittelgeschäft mit oder verletzt du die Leinenpflicht in den besonderen Bereichen, kostet das je CHF 100. Stand der Bussenliste: 1. Januar 2026.",
+      "quellen": [
+        "ag_wuerenlos_polizeireglement"
+      ]
+    }
+  ]
+}

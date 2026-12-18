@@ -1,0 +1,38 @@
+{
+  "id": "wallbach",
+  "kanton": "ag",
+  "bfs": 4261,
+  "uebersetzt_aus": "de",
+  "original": "cc755f691a72",
+  "name": "Wallbach",
+  "ort": "Wallbach",
+  "in_ort": "à Wallbach",
+  "einleitung": "Wallbach règle la détention de chiens dans le Polizeireglement (règlement de police) commun des communes de la Regionalpolizei Unteres Fricktal (police régionale). Pour le cimetière, le Friedhofreglement (règlement du cimetière) de la commune s'applique également.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "rues, chemins, places, installations, cimetière, forêt",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Vous devez le tenir en laisse sur les rues très fréquentées, sur les pistes cyclables et les chemins piétonniers, sur les places, au cimetière, dans les installations publiques de jeu, de sport, scolaires et les parcs et en forêt. Le droit de la chasse demeure réservé. État du règlement: 1er septembre 2026.",
+      "quellen": [
+        "ag_wallbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser les crottes",
+      "text": "En dehors des places spécialement aménagées, votre chien ne doit pas souiller le sol public ni le sol privé d'autrui. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée.",
+      "quellen": [
+        "ag_wallbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière",
+      "text": "Vous ne devez pas entrer au cimetière avec un chien. Le Friedhofreglement de la commune (approuvé le 25 novembre 2019, en vigueur depuis le 1er janvier 2020) interdit expressément d'y emmener des chiens. Le Polizeireglement commun impose la laisse au cimetière. Là où les deux règles s'appliquent, l'interdiction est la plus stricte.",
+      "quellen": [
+        "ag_wallbach_friedhofreglement",
+        "ag_wallbach_polizeireglement"
+      ]
+    }
+  ]
+}

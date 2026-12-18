@@ -1,0 +1,37 @@
+{
+  "id": "aarburg",
+  "kanton": "ag",
+  "bfs": 4271,
+  "uebersetzt_aus": "de",
+  "original": "73f31ec182f9",
+  "name": "Aarburg",
+  "ort": "Aarburg",
+  "in_ort": "à Aarburg",
+  "einleitung": "Aarburg règle la détention de chiens dans le Polizeireglement (règlement de police) commun des communes contractantes de la Regionalpolizei Zofingen (police régionale).",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "rues, chemins, places, cimetière, installations",
+      "text": "Vous ne devez pas laisser votre chien courir sans surveillance. Il doit être tenu en laisse sur les rues très fréquentées, sur les pistes cyclables et les trottoirs, sur les places, au cimetière et dans les installations publiques de jeu, de sport, scolaires et les parcs. En forêt, le droit de la chasse s'applique. Le règlement est en vigueur depuis le 1er juillet 2014.",
+      "quellen": [
+        "ag_aarburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser les crottes",
+      "text": "En dehors des places spécialement aménagées, votre chien ne doit pas souiller le sol public ni le sol privé d'autrui. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée.",
+      "quellen": [
+        "ag_aarburg_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "amende d'ordre CHF 100",
+      "text": "Si vous ne tenez pas votre chien en laisse sur les rues très fréquentées, au cimetière ou sur les installations de jeu, de sport et scolaires, cela vous coûte CHF 100. Une infraction aux prescriptions sur la détention d'animaux coûte le même montant. État du catalogue des amendes d'ordre: 1er janvier 2020.",
+      "quellen": [
+        "ag_aarburg_polizeireglement"
+      ]
+    }
+  ]
+}

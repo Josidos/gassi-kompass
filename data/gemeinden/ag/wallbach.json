@@ -1,0 +1,37 @@
+{
+  "id": "wallbach",
+  "kanton": "ag",
+  "bfs": 4261,
+  "name": "Wallbach",
+  "ort": "Wallbach",
+  "in_ort": "in Wallbach",
+  "geprueft": "2026-12-18",
+  "einleitung": "Wallbach regelt die Hundehaltung im gemeinsamen Polizeireglement der Gemeinden der Regionalpolizei Unteres Fricktal. Für den Friedhof gilt zusätzlich das Friedhofreglement der Gemeinde.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Wege, Plätze, Anlagen, Friedhof, Wald",
+      "text": "Unbeaufsichtigt laufen lassen darfst du deinen Hund nicht. An die Leine gehört er auf verkehrsreichen Strassen, auf Rad- und Gehwegen, auf Plätzen, auf dem Friedhof, in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen und im Wald. Vorbehalten bleibt das Jagdrecht. Stand des Reglements: 1. September 2026.",
+      "quellen": [
+        "ag_wallbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot einsammeln",
+      "text": "Dein Hund darf ausserhalb besonders eingerichteter Plätze öffentlichen und fremden privaten Grund nicht verunreinigen. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu beseitigen.",
+      "quellen": [
+        "ag_wallbach_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof",
+      "text": "Auf dem Friedhof darfst du keinen Hund mitführen. Das Friedhofreglement der Gemeinde (genehmigt am 25. November 2019, in Kraft seit 1. Januar 2020) nennt das Mitführen von Hunden ausdrücklich als untersagt. Das gemeinsame Polizeireglement verlangt auf dem Friedhof die Leine. Wo beide Regeln gelten, ist das Verbot die strengere.",
+      "quellen": [
+        "ag_wallbach_friedhofreglement",
+        "ag_wallbach_polizeireglement"
+      ]
+    }
+  ]
+}
