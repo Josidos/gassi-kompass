@@ -1,7 +1,7 @@
 /* Gassi-Kompass: gemerkte Orte. Kennt keine Sprache, alle Texte kommen als data-Attribute aus build.py.
    Kantons- und Gemeindeseite: Knopf «Ort merken» neben dem Titel (button[data-merken], Kennung ohne Sprache wie «zh»
    oder «be/lyss»). Startseite: Abschnitt «Meine Orte» unter der Suche ([data-meine]), Namen und Ziele aus dem
-   Kantonsraster und dem Gemeindeverzeichnis derselben Seite.
+   Kantonsraster und aus einem kompakten Verzeichnis der Gemeinden im Abschnitt selbst.
    Gespeichert wird nur im Browser (localStorage, ein Schlüssel «gk-orte»: Liste der Kennungen, zuletzt gemerkt zuerst,
    höchstens 12). Nichts wird gesendet. Lässt sich nicht speichern, bleibt der Knopf versteckt. */
 (function () {
@@ -66,19 +66,20 @@
     var m = /^\/([a-z]{2}(?:\/[a-z0-9-]+)?)\/$/.exec(rest);
     return m && lang ? { k: m[1], l: lang } : null;
   }
-  /* Alle Seiten, die die Startseite verlinkt: Kantonsraster (Kantone) und Gemeindeverzeichnis (Gemeinden). */
+  /* Alle Seiten, die der Abschnitt nennen kann: Kantonsraster (Kantone) und Verzeichnis der Gemeinden. */
   var seiten = {};
   [].forEach.call(document.querySelectorAll(".raster a.dest"), function (a) {
     var z = zerlege(a.getAttribute("href")), n = a.querySelector(".dest-name");
     if (z && n && !seiten[z.k]) seiten[z.k] = { name: n.textContent, href: a.getAttribute("href"), l: z.l, sub: [T("kanton")] };
   });
-  [].forEach.call(document.querySelectorAll(".index > div"), function (zeile) {
-    var kt = zeile.querySelector("dt a");
-    [].forEach.call(zeile.querySelectorAll("dd a"), function (a) {
-      var z = zerlege(a.getAttribute("href"));
-      if (z && !seiten[z.k]) seiten[z.k] = { name: a.textContent, href: a.getAttribute("href"), l: z.l,
-        sub: [kt ? T("kt").replace("{name}", kt.textContent) : "", T("lokal")].filter(Boolean) };
-    });
+  /* Gemeinden: kompaktes Verzeichnis, das build.py in den Abschnitt schreibt: Kennung -> [Name, Sprache der Seite]. */
+  var daten = box.querySelector("script[data-meine-daten]"), gm = {};
+  try { gm = JSON.parse(daten ? daten.textContent : "{}"); } catch (e) { /* ungültig */ }
+  Object.keys(gm).forEach(function (k) {
+    if (seiten[k] || !gm[k] || typeof gm[k][0] !== "string") return;
+    var l = gm[k][1], kt = seiten[k.split("/")[0]];
+    seiten[k] = { name: gm[k][0], href: (praefixe[l] || "") + "/" + k + "/", l: l,
+      sub: [kt ? T("kt").replace("{name}", kt.name) : "", T("lokal")].filter(Boolean) };
   });
 
   function zeigeListe() {

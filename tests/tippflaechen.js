@@ -4,6 +4,7 @@
 //   damit auch die Einträge der Quellen gemessen werden.
 //   Die Karte der Hundezonen zeigt ihre Liste der Flächen zugeklappt: «|gruppe:leine» öffnet die Gruppe
 //   Leinenpflicht, «|suche:park» tippt ein Suchwort, damit die Einträge gemessen werden.
+//   «/|menue» öffnet das Menü der Kopfzeile, «/gemeinden/|filter» wählt im Verzeichnis den Kanton AG.
 //   «/|merken» misst die Startseite mit zwei gemerkten Orten (Abschnitt «Meine Orte»), «/|standort» nach «Standort
 //   verwenden» mit einem Standort in Lyss (Abschnitt «In deiner Nähe»).
 //   «/thema/hundesteuer/|gemeinden» öffnet alle Kantone im Abschnitt «Hundesteuer nach Gemeinde», damit die Links gemessen werden.
@@ -20,7 +21,7 @@ const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium, devices } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
 const TYP = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
-const MUSTER = ['/', '/|merken', '/|standort', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/hundesteuer/|gemeinden', '/fr-ch/thema/hundesteuer/|gemeinden', '/it-ch/thema/hundesteuer/|gemeinden', '/en/thema/hundesteuer/|gemeinden', '/thema/rassen/|rasse:rottweiler', '/thema/vermisst/', '/thema/reisen/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/', '/frage/', '/frage/|frage:Hundesteuer Bern', '/fr-ch/frage/|frage:laisse Lausanne', '/karte/|gk', '/fr-ch/karte/|gk'];
+const MUSTER = ['/', '/|menue', '/gemeinden/', '/gemeinden/|filter', '/thema/', '/fr-ch/gemeinden/', '/it-ch/thema/', '/en/gemeinden/', '/|merken', '/|standort', '/zh/', '/zh/zuerich/', '/zh/zuerich/karte/|gruppe:leine', '/zh/zuerich/karte/|suche:park', '/lu/luzern/', '/thema/hundesteuer/', '/thema/hundesteuer/|gemeinden', '/fr-ch/thema/hundesteuer/|gemeinden', '/it-ch/thema/hundesteuer/|gemeinden', '/en/thema/hundesteuer/|gemeinden', '/thema/rassen/|rasse:rottweiler', '/thema/vermisst/', '/thema/reisen/', '/vergleich/#zh-be', '/schweiz/', '/ueber/', '/quellen/', '/quellen/|be', '/fr-ch/', '/fr-ch/ge/', '/fr-ch/ge/geneve/', '/fr-ch/thema/hundesteuer/', '/fr-ch/quellen/|vd', '/it-ch/', '/it-ch/ti/', '/it-ch/ti/lugano/', '/it-ch/schweiz/', '/en/zh/zuerich/', '/frage/', '/frage/|frage:Hundesteuer Bern', '/fr-ch/frage/|frage:laisse Lausanne', '/karte/|gk', '/fr-ch/karte/|gk'];
 const FEHLER_UNTER = 28, HINWEIS_UNTER = 40;
 
 function datei(url) {
@@ -66,6 +67,13 @@ function datei(url) {
       await page.waitForTimeout(200);
       if (!(await page.$('.gk-treffer-k'))) fehler.push(`${s}: Die Suche der Gassi-Karte findet nichts.`);
       await page.evaluate(() => window.scrollTo(0, 0));
+    } else if (kanton === 'menue') {  // Kopfzeile: Menü auf dem Telefon geöffnet, damit die Punkte gemessen werden
+      await page.tap('.kopf-knopf');
+      await page.waitForTimeout(80);
+      if (await page.$eval('.menue', x => getComputedStyle(x).display === 'none')) fehler.push(`${s}: Das Menü öffnet sich nicht.`);
+    } else if (kanton === 'filter') {  // Verzeichnis /gemeinden/: ein Kanton gewählt
+      await page.tap('.gm-kt[data-kt="ag"]');
+      await page.waitForTimeout(80);
     } else if (kanton === 'gemeinden') {
       await page.evaluate(() => document.querySelectorAll('details[data-gemeinden]').forEach(d => { d.open = true; }));
       if (!(await page.$('section#gemeinden'))) fehler.push(`${s}: Der Abschnitt «Gemeinden» fehlt.`);
@@ -106,7 +114,11 @@ function datei(url) {
       const liste = [];
       for (const el of [...document.querySelectorAll('a[href], button, input, select, textarea, summary')].filter(sichtbar)) {
         if (el.classList.contains('skip')) continue;
-        const q = el.getBoundingClientRect();
+        let q = el.getBoundingClientRect();
+        // Ziele in einer waagrecht wischbaren Leiste (A-Z auf /gemeinden/) liegen ausserhalb des Bildes: erst ins Bild wischen, dann messen
+        if (el.getAttribute('aria-disabled') === 'true') continue;  // abgeblendet und nicht antippbar (Buchstabe ohne Gemeinde)
+        const wischt = (() => { for (let p = el.parentElement; p && p !== document.body; p = p.parentElement) { const st = getComputedStyle(p); if (/auto|scroll/.test(st.overflowX) && p.scrollWidth > p.clientWidth) return true; } return false; })();
+        if (wischt || q.left >= vw || q.right <= 0) { el.scrollIntoView({ block: 'nearest', inline: 'center' }); q = el.getBoundingClientRect(); }
         if (q.top > 29900) continue;
         const cx = Math.min(vw - 1, Math.max(0, q.left + Math.min(q.width / 2, 40))), cy = q.top + q.height / 2;
         let oben = 0, unten = 0;

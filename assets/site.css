@@ -17,7 +17,7 @@
   --focus:#2D5476;
   --sans:"Archivo","Helvetica Neue",Arial,sans-serif;
   --serif:"Source Serif 4",Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
-  --r:3px;
+  --r:3px;--kopf-h:56px;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
@@ -48,7 +48,7 @@
 
 /* Grundlagen */
 *{box-sizing:border-box}
-html{overflow-x:clip;accent-color:var(--note);caret-color:var(--ink);-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:color-mix(in srgb,var(--binding-3) 24%,transparent)}
+html{scroll-padding-top:calc(var(--kopf-h) + 8px);overflow-x:clip;accent-color:var(--note);caret-color:var(--ink);-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:color-mix(in srgb,var(--binding-3) 24%,transparent)}
 body{margin:0;overflow-x:clip;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.55;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
 ::selection{background:var(--binding);color:var(--on-binding)}
 a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent)}
@@ -76,7 +76,7 @@ th,.index dt,.index li,.topic-name,.foot nav,.lang,.sub,.group h3,.more summary,
 .top,.foot{position:relative;isolation:isolate}
 .top,.foot{-webkit-tap-highlight-color:color-mix(in srgb,var(--on-binding) 22%,transparent)}
 .top::before,.foot::before{content:"";position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:var(--binding)}
-.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:16px 0;color:var(--on-binding)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:4px 0 12px;color:var(--on-binding)}
 .top.mit-pfad{padding-bottom:0}
 .brand{display:inline-flex;align-items:baseline;gap:10px;color:var(--on-binding);text-decoration:none;font-weight:800;font-stretch:78%;font-size:1.32rem;letter-spacing:.005em;line-height:1}
 .brand::before{content:"";align-self:center;width:16px;height:15px;border-radius:1px;background:linear-gradient(90deg,var(--on-binding) 0 4px,transparent 4px 5px,var(--code) 5px)}
@@ -512,7 +512,7 @@ thead th a{text-underline-offset:2px}
 /* Telefon: Monatskürzel enger, Einband kompakter */
 @media (max-width:480px){
   .months{font-size:.7rem;font-stretch:70%}.months span{padding-left:1px}
-  .top{padding:12px 0}
+  .top{padding:2px 0 10px}
   .top.mit-pfad{padding-bottom:0}
   .crumbs{margin-top:6px;font-size:.84rem}
   .crumbs>a,.crumbs>[aria-current]{padding:6px 11px}
@@ -677,6 +677,107 @@ thead th a{text-underline-offset:2px}
   .index dt a{align-items:flex-end}
   .index ul{margin-top:-6px}
 }
+
+/* Kopfzeile (seit 18.12.2026): schlank, bleibt beim Scrollen oben. Marke, Suche und fünf Punkte; auf dem Telefon öffnet der
+   Knopf «Menü» die Punkte als Liste (assets/menue.js). Ohne Skript bleiben die Punkte sichtbar, html.js gibt es erst mit Skript. */
+.kopf{position:sticky;top:0;z-index:40;background:var(--binding);color:var(--on-binding);padding-top:env(safe-area-inset-top,0px);-webkit-tap-highlight-color:color-mix(in srgb,var(--on-binding) 22%,transparent)}
+.kopf-in{position:relative;max-width:1000px;margin:0 auto;min-height:var(--kopf-h);display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.kopf .brand{order:0;margin-right:auto;padding-block:14px;margin-block:-14px;font-size:1.2rem}
+.kopf-suche,.menue a,.kopf-knopf{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border-radius:var(--r);color:var(--on-binding);text-decoration:none;font-family:var(--sans);font-weight:680;font-stretch:90%;font-size:.95rem;line-height:1.1;white-space:nowrap}
+.kopf-suche{order:1}
+.menue{order:2;flex:0 1 auto}
+.menue ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:2px}
+.kopf-knopf{order:3;appearance:none;font:inherit;font-family:var(--sans);font-weight:680;font-stretch:90%;font-size:.95rem;background:transparent;border:1px solid var(--binding-3);cursor:pointer}
+.kopf-lupe{flex:none}
+.menue a[aria-current]{box-shadow:inset 0 -3px 0 var(--on-binding)}
+.menue .m-vermisst{background:var(--code);color:var(--on-code);margin-left:8px}
+.menue .m-vermisst[aria-current]{box-shadow:inset 0 -3px 0 var(--on-code)}
+@media (hover:hover) and (pointer:fine){.kopf-suche:hover,.menue a:hover,.kopf-knopf:hover{background:var(--binding-2)}.menue .m-vermisst:hover{background:var(--code);filter:brightness(1.12)}}
+.kopf-suche:active,.menue a:active,.kopf-knopf:active{background:var(--binding-2)}
+.kopf a:focus-visible,.kopf-knopf:focus-visible{outline:2px solid var(--on-binding);outline-offset:-2px;border-radius:var(--r)}
+.kopf-balken{position:relative;width:16px;height:2px;background:currentColor;border-radius:1px;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor;transition:box-shadow .15s ease,background .15s ease}
+.kopf-knopf[aria-expanded="true"] .kopf-balken{background:transparent;box-shadow:none}
+.kopf-knopf[aria-expanded="true"] .kopf-balken::before,.kopf-knopf[aria-expanded="true"] .kopf-balken::after{content:"";position:absolute;inset:0;background:currentColor;border-radius:1px;transform:rotate(45deg)}
+.kopf-knopf[aria-expanded="true"] .kopf-balken::after{transform:rotate(-45deg)}
+@media (max-width:760px){
+  :root{--kopf-h:52px}
+  .kopf-suche-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .kopf-suche{padding:0;width:44px;justify-content:center}
+  .menue{flex:1 0 100%;order:4}
+  .menue ul{flex-direction:column;align-items:stretch;gap:0;padding-bottom:8px}
+  .menue a{display:flex;min-height:48px;padding:0 4px;border-top:1px solid var(--binding-3);border-radius:0;font-size:1.05rem}
+  .menue .m-vermisst{margin:8px 0 0;justify-content:center;border-radius:var(--r);border-top:0}
+  html:not(.js) .kopf{position:static}
+  .js .kopf-knopf:not([hidden]){display:inline-flex}
+  .js .menue{display:none}
+  .js .kopf.offen .menue{display:block;max-height:calc(100vh - var(--kopf-h) - 12px);max-height:calc(100dvh - var(--kopf-h) - 12px);overflow-y:auto;overscroll-behavior:contain}
+  .kopf-knopf{padding:0 12px}
+}
+@media (min-width:761px){.kopf-knopf{display:none!important}}
+@media (min-width:761px) and (max-width:900px){.kopf-suche,.menue a{padding:0 8px;font-size:.9rem}.menue .m-vermisst{margin-left:4px}}
+
+/* «Nach oben»: erscheint nach rund anderthalb Bildschirmen, unten rechts, über der Home-Anzeige */
+.nach-oben{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:grid;place-items:center;width:48px;height:48px;padding:0;border:1px solid var(--binding-3);border-radius:50%;background:var(--binding);color:var(--on-binding);cursor:pointer;box-shadow:0 2px 10px rgb(22 32 26 / .3);-webkit-tap-highlight-color:transparent}
+@media (hover:hover) and (pointer:fine){.nach-oben:hover{background:var(--binding-2)}}
+.nach-oben:active{background:var(--binding-2)}
+.nach-oben:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+
+/* Startseite: vier Wege als Kacheln, Kantone und Themen kompakt */
+.kacheln{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kachel{display:grid;gap:3px;align-content:center;min-height:84px;padding:12px 14px;background:var(--sheet);border:1px solid var(--rule);border-top:3px solid var(--binding);border-radius:var(--r);text-decoration:none;color:var(--ink)}
+.kachel-name{font-family:var(--sans);font-weight:760;font-stretch:84%;font-size:1.1rem;line-height:1.15}
+.kachel-text{color:var(--ink-2);font-size:.86rem;line-height:1.3}
+@media (hover:hover) and (pointer:fine){.kachel:hover{border-color:var(--binding);background:var(--sunk)}}
+.kachel:active{background:var(--sunk)}
+.kachel:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.plates.raster.kompakt{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.plates.raster.kompakt .dest{min-height:48px;padding:6px 0}
+.plates.raster.kompakt .dest-code{width:36px;height:30px;font-size:.88rem}
+.plates.raster.kompakt .dest-name{font-size:.94rem}
+@media (max-width:559px){.plates.raster.kompakt .dest-sub{display:none}.plates.raster.kompakt .dest:has(.dest-sub) .dest-name{grid-row:1/3}}
+@media (min-width:560px){.plates.raster.kompakt{grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:0 24px}}
+@media (max-width:639px){
+  .topics.kompakt{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+  .topics.kompakt .topic{padding:8px 0;min-height:48px;align-content:center}
+  .topics.kompakt .topic-text{display:none}
+  .topics.kompakt .topic-name{font-size:.98rem}
+}
+
+/* Gemeindeverzeichnis /gemeinden/: Kantonsfilter, Buchstabenleiste (bleibt unter der Kopfzeile stehen), Liste nach Buchstaben */
+.gm{gap:14px;grid-template-columns:minmax(0,1fr)}
+.gm-filter{display:grid;gap:8px}
+.gm-label{margin:0;font-family:var(--sans);font-weight:700;font-size:.9rem;color:var(--ink-2)}
+.gm-kts{display:flex;flex-wrap:wrap;gap:6px}
+.gm-kt{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:44px;min-height:44px;padding:0 10px;border:1px solid var(--rule);border-radius:var(--r);background:var(--sheet);color:var(--ink);font-family:var(--sans);font-weight:720;font-stretch:88%;font-size:.95rem;text-decoration:none}
+.gm-kt.gm-alle{padding:0 14px}
+@media (hover:hover) and (pointer:fine){.gm-kt:hover{border-color:var(--binding);background:var(--sunk)}}
+.gm-kt:active{background:var(--sunk)}
+.gm-kt:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.gm-kt[aria-current]{background:var(--binding);border-color:var(--binding);color:var(--on-binding)}
+.gm-status{margin:0;min-height:1.4em}
+.az{position:sticky;top:calc(var(--kopf-h) + env(safe-area-inset-top,0px));z-index:20;isolation:isolate;padding:0}
+.az::before{content:"";position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:var(--paper);border-bottom:1px solid var(--rule)}
+.az-in{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+.az a,.az-leer{flex:none;display:inline-grid;place-items:center;min-width:44px;height:44px;font-family:var(--sans);font-weight:760;font-size:1rem}
+.az a{color:var(--ink);text-decoration:none}
+.az a[aria-disabled="true"],.az-leer{color:var(--rule);pointer-events:none}
+.az-leer{color:color-mix(in srgb,var(--ink-2) 55%,transparent)}
+.az a[aria-disabled="true"]{color:color-mix(in srgb,var(--ink-2) 55%,transparent)}
+@media (hover:hover) and (pointer:fine){.az a:hover{background:var(--sunk)}}
+.az a:active{background:var(--sunk)}
+.az a:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+.gm-liste{display:grid;gap:6px}
+.gm-gruppe{scroll-margin-top:52px}
+.gm-gruppe h2{font-size:1.5rem;padding:12px 0 4px;border-bottom:2px solid var(--ink)}
+.gm-gruppe ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 4px}
+.gm-gruppe li{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px 0 0;font-size:.97rem}
+.gm-gruppe li a{display:inline-flex;align-items:center;min-height:44px}
+.gm-gruppe .kz{font-family:var(--sans);font-weight:700;font-size:.72rem;color:var(--ink-2);letter-spacing:.03em}
+.gm-gruppe .lg{color:var(--ink-2);font-size:.8rem}
+@media (min-width:860px){.gm-gruppe ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}.gm-gruppe li{min-height:38px;padding:0}.gm-gruppe li a{min-height:38px}}
+@media (pointer:coarse){.gm-gruppe li,.gm-gruppe li a{min-height:44px}}
+
+@media print{.kopf,.nach-oben,.kacheln,.az,.gm-filter{display:none!important}}
 
 /* Druck (seit 28.11.2026): Eine Seite soll sich auf Papier zeigen lassen, zum Beispiel einem Amt. Helle Farben auch im
    dunklen Modus (sonst druckt helle Schrift auf weisses Papier), ohne Einband und ohne Bedienung, alle Zeilen offen

@@ -46,7 +46,7 @@ TAGE = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 TOENE = {"must", "none", "note", "free"}
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 MMTT = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$")
-RESERVIERT = {"assets", "data", "tests", "tools", "ueber", "schweiz", "thema", "quellen", "fr-ch", "it-ch", "en"}
+RESERVIERT = {"assets", "data", "tests", "tools", "ueber", "schweiz", "thema", "gemeinden", "quellen", "fr-ch", "it-ch", "en"}
 RESERVIERT |= {"vergleich"}  # Zwei Kantone vergleichen (seite_vergleich)
 RESERVIERT |= {"frage"}  # Frage stellen (seite_frage, Entwurf Chatbot)
 VERGLEICH = [("wald", "Leine im Wald"), ("haft", "Haftpflicht"), ("kurs", "Kurs"),
@@ -2583,8 +2583,11 @@ def meine_orte():
              "entfernen-label": m["entfernen_label"]}
     attrs.update({f"in-{l}": su[f"in-{l}"] for l in SPRACHEN})
     a = "".join(f' data-{k}="{e(v)}"' for k, v in attrs.items())
+    # Namen der Gemeinden (die Startseite führt seit dem 18. Dezember 2026 keine Gemeindeliste mehr): Kennung -> [Name, Sprache]
+    verz = {f'{g["kanton"]}/{g["id"]}': [g["ort"], lang] for lang, g in gemeinden_alle()}
+    roh = json.dumps(verz, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return (f'<div class="meine" data-meine{a} hidden><h2 class="such-h" id="meine-h">{m["h"]}</h2>'
-            '<ul class="meine-liste" aria-labelledby="meine-h"></ul></div>')
+            f'<ul class="meine-liste" aria-labelledby="meine-h"></ul><script type="application/json" data-meine-daten>{roh}</script></div>')
 
 
 # Suche auf den Seiten: gleichbedeutende Wörter je Sprache, normiert wie such_norm() (klein, ohne Akzente).
@@ -2859,7 +2862,7 @@ def kantonsraster():
         elif n:
             unter = S["n_gemeinden"][n > 1].format(n=n)
         teile.append(tafel(ziel[1], namen[kid], unter, klasse="ok", code=kid.upper()))
-    return f'<div class="plates small raster">{"".join(teile)}</div>'
+    return f'<div class="plates small raster kompakt">{"".join(teile)}</div>'
 
 
 def ortsindex(orte):
@@ -3026,7 +3029,7 @@ def themenkacheln():
         tt = S["themen"][t["id"]]
         teile.append(f'<a class="topic" href="{thema_pfad(t["id"])}"><span class="topic-name">{e(tt["name"])}</span>'
                      f'<span class="topic-text">{e(tt["kurz"])}</span></a>')
-    return f'<div class="topics">{"".join(teile)}</div>'
+    return f'<div class="topics kompakt">{"".join(teile)}</div>'
 
 
 def gemeindeverzeichnis():
@@ -3047,6 +3050,159 @@ def gemeindeverzeichnis():
         zeilen.append(f'<div><dt><a href="{k_ziel(kid)[1]}">{e(namen[kid])}</a></dt>'
                       f'<dd><ul>{"".join(links)}</ul></dd></div>')
     return f'<dl class="index">{"".join(zeilen)}</dl>'
+
+
+MENUE_SKRIPT = '<script src="/assets/menue.js" defer></script>\n'
+GM_SKRIPT = '<script src="/assets/gemeinden.js" defer></script>\n'
+LUPE = ('<svg class="kopf-lupe" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false">'
+        '<circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/>'
+        '<path d="M12.6 12.6 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>')
+PFEIL_OBEN = ('<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false">'
+              '<path d="M10 16V4M4.5 9.5 10 4l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.2" '
+              'stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
+def menue_punkte():
+    """Die Punkte des Hauptmenüs ausser der Suche: [(Schlüssel, Adresse, Text)]. Ein Punkt fehlt, wenn es sein Ziel in der
+    Sprache der Seite nicht gibt (Vergleich, Karte, Themenseite «vermisst»)."""
+    start, m = PRAEFIX[LANG] + "/", S["menue"]
+    punkte = [("orte", f"{start}gemeinden/", m["orte"]), ("themen", f"{start}thema/", m["themen"])]
+    if vergleich_da():
+        punkte.append(("vergleich", vergleich_pfad(), m["vergleich"]))
+    if gk_da():
+        punkte.append(("karte", gk_pfad(), m["karte"]))
+    if any(t["id"] == "vermisst" and thema_da(t) for t in THEMEN):
+        punkte.append(("vermisst", thema_pfad("vermisst"), m["vermisst"]))
+    return punkte
+
+
+def kopfzeile(pfad):
+    """Schlanke Kopfzeile, die beim Scrollen oben bleibt: Name, Suche und höchstens fünf weitere Punkte. Auf dem Telefon
+    öffnet der Knopf «Menü» die Punkte (assets/menue.js); ohne Skript bleiben sie sichtbar. pfad: Adresse der Seite,
+    für aria-current."""
+    start, m = PRAEFIX[LANG] + "/", S["menue"]
+    teile = []
+    for key, href, text in menue_punkte():
+        if pfad == href or (key == "themen" and pfad.startswith(href)):
+            cur = ' aria-current="page"' if pfad == href else ' aria-current="true"'
+        else:
+            cur = ""
+        teile.append(f'<li><a class="m-{key}" href="{href}"{cur}>{e(text)}</a></li>')
+    return (f'<header class="kopf"><div class="kopf-in">'
+            f'<a class="brand" href="{start}">Gassi-Kompass</a>'
+            f'<a class="kopf-suche" href="{start}#ortssuche">{LUPE}<span class="kopf-suche-t">{e(m["suche"])}</span></a>'
+            f'<button type="button" class="kopf-knopf" aria-expanded="false" aria-controls="menue" '
+            f'data-zu="{e(m["knopf_zu"])}" hidden><span class="kopf-knopf-t">{e(m["knopf"])}</span>'
+            '<span class="kopf-balken" aria-hidden="true"></span></button>'
+            f'<nav class="menue" id="menue" aria-label="{e(m["label"])}"><ul>{"".join(teile)}</ul></nav>'
+            '</div></header>\n')
+
+
+def nach_oben():
+    """Knopf unten rechts, erscheint erst nach etwas Scrollen (assets/menue.js)."""
+    t = e(S["menue"]["oben"])
+    return f'<button type="button" class="nach-oben" aria-label="{t}" title="{t}" hidden>{PFEIL_OBEN}</button>\n'
+
+
+def gemeinden_alle():
+    """Jede Gemeinde mit Seite einmal, in der Fassung der Sprache der Seite wenn möglich: [(Sprache, Gemeinde)]."""
+    da = {}
+    for lang in [LANG] + [l for l in SPRACHEN if l != LANG]:
+        for g in W[lang]["g"]:
+            da.setdefault(g["bfs"], (lang, g))
+    return sorted(da.values(), key=lambda x: (ohne_akzent(x[1]["ort"]), x[1]["kanton"]))
+
+
+def seite_gemeinden(Q):
+    """/gemeinden/: alle Gemeinden mit eigener Seite von A bis Z, mit Suche, Kantonsfilter und Buchstabenleiste.
+    Ohne Skript steht die ganze Liste da und die Kantonstafeln führen auf die Kantonsseiten. Mit Skript filtert
+    ein Kanton die Liste an Ort und Stelle, geteilt als /gemeinden/#ag (assets/gemeinden.js)."""
+    G, start = S["gm"], PRAEFIX[LANG] + "/"
+    pfad = f"{start}gemeinden/"
+    namen = KANTONSNAMEN[LANG]
+    alle = gemeinden_alle()
+    gruppen = {}
+    for lang, g in alle:
+        b = ohne_akzent(g["ort"])[:1].upper()
+        gruppen.setdefault(b if b.isalpha() else "#", []).append((lang, g))
+    buchstaben = sorted(gruppen, key=lambda b: (b == "#", b))
+    leiste = "".join(
+        (f'<a href="#b-{"x0" if b == "#" else b.lower()}">{b}</a>' if b in gruppen else f'<span class="az-leer" aria-hidden="true">{b}</span>')
+        for b in sorted({chr(c) for c in range(65, 91)} | set(gruppen), key=lambda b: (b == "#", b)))
+    teile = []
+    for b in buchstaben:
+        zeilen = []
+        for lang, g in gruppen[b]:
+            lg = "" if lang == LANG else f' <span class="lg">{S["sprache"][lang]}</span>'
+            hl = "" if lang == LANG else f' hreflang="{HTMLLANG[lang]}"'
+            zeilen.append(f'<li data-kt="{g["kanton"]}"><a href="{g_pfad(lang, g)}"{hl}>{e(g["ort"])}</a>'
+                          f'<span class="kz">{g["kanton"].upper()}</span>{lg}</li>')
+        bid = "x0" if b == "#" else b.lower()
+        teile.append(f'<section class="gm-gruppe" id="b-{bid}" aria-labelledby="h-{bid}"><h2 id="h-{bid}">{b}</h2>'
+                     f'<ul>{"".join(zeilen)}</ul></section>')
+    kts = [kid for kid in sorted((k for k in erfasste() if any(g["kanton"] == k for _, g in alle)),
+                                 key=lambda x: ohne_akzent(namen[x]))]
+    chips = "".join(f'<a class="gm-kt" href="{k_ziel(kid)[1]}" data-kt="{kid}">{kid.upper()}'
+                    f'<span class="sr"> {e(namen[kid])}</span></a>' for kid in kts)
+    nn = S["n_gemeinden"]
+    attrs = (f' data-eins="{e(nn[0])}" data-mehr="{e(nn[1])}" data-status="{e(G["status"])}" '
+             f'data-alle-kt="{e(G["alle"])}"')
+    inhalt = f"""<section class="hero">
+<h1>{e(G["h1"])}</h1>
+<p class="lede">{e(G["lede"])}</p>
+{suche()}
+</section>
+<section class="sec gm" data-gm{attrs}>
+<div class="gm-filter">
+<p class="gm-label" id="gm-kt-l">{e(G["kt"])}</p>
+<div class="gm-kts" role="group" aria-labelledby="gm-kt-l"><a class="gm-kt gm-alle" href="{pfad}" data-kt="" aria-current="true">{e(G["alle"])}</a>{chips}</div>
+<p class="search-status gm-status" role="status" data-gm-status>{nn[1].format(n=len(alle))}</p>
+</div>
+<nav class="az" aria-label="{e(G["az"])}"><div class="az-in">{leiste}</div></nav>
+<div class="gm-liste">{"".join(teile)}</div>
+</section>"""
+    return seite(pfad, G["titel"], G["beschr"], inhalt, [(S["start"], start), (G["krume"], pfad)],
+                 min(k["geprueft"] for k in W[LANG]["k"]), [], Q, alt={l: PRAEFIX[l] + "/gemeinden/" for l in startseiten()},
+                 skripte=GM_SKRIPT)
+
+
+def seite_themen(Q):
+    """/thema/: Übersicht aller Themenseiten in der Sprache der Seite, in drei Gruppen. Ein ruhendes Thema ohne Daten fehlt."""
+    H, start = S["hub"], PRAEFIX[LANG] + "/"
+    pfad = f"{start}thema/"
+    gruppen = [["leinenpflicht-wald", "wild", "reisen"],
+               ["anmeldung", "haftpflicht", "hundekurs", "hundesteuer", "rassen"],
+               ["vermisst", "aufgabe", "gewerbe"]]
+    da = {t["id"] for t in themen_da()}
+    teile = []
+    for name, ids in zip(H["gruppen"], gruppen):
+        karten = "".join(f'<a class="topic" href="{thema_pfad(i)}"><span class="topic-name">{e(S["themen"][i]["name"])}</span>'
+                         f'<span class="topic-text">{e(S["themen"][i]["kurz"])}</span></a>' for i in ids if i in da)
+        if karten:
+            teile.append(f'<section class="sec"><div class="sec-head"><h2>{e(name)}</h2></div>'
+                         f'<div class="topics">{karten}</div></section>')
+    rest = [t["id"] for t in themen_da() if not any(t["id"] in g for g in gruppen)]
+    assert not rest, f"Thema ohne Gruppe in der Themenübersicht: {rest}"
+    inhalt = (f'<section class="hero"><h1>{e(H["h1"])}</h1><p class="lede">{e(H["lede"])}</p></section>\n'
+              + "\n".join(teile))
+    return seite(pfad, H["titel"], H["beschr"], inhalt, [(S["start"], start), (H["krume"], pfad)],
+                 min(k["geprueft"] for k in W[LANG]["k"]), [], Q, alt={l: PRAEFIX[l] + "/thema/" for l in startseiten()})
+
+
+def start_kacheln(n_gemeinden):
+    """Startseite: vier grosse Wege (Orte, Themen, Vergleichen, Karte) als Kacheln unter der Suche."""
+    start, K = PRAEFIX[LANG] + "/", S["kacheln"]
+    G, H = S["gm"], S["hub"]
+    teile = [(f"{start}gemeinden/", G["kachel"], G["kachel_p"].format(n=S["n_gemeinden"][n_gemeinden > 1].format(n=n_gemeinden)), "gemeinden"),
+             (f"{start}thema/", H["kachel"], H["kachel_p"], "themen")]
+    if vergleich_da():
+        teile.append((vergleich_pfad(), K["vg"], K["vg_p"], "vergleichen"))
+    if gk_da():
+        teile.append((gk_pfad(), K["gk"], K["gk_p"], "karte"))
+    return (f'<nav class="kacheln" aria-label="{e(K["label"])}">'
+            + "".join(f'<a class="kachel" href="{h}"{" id=" + chr(34) + i + chr(34) if i == "gemeinden" else ""}>'
+                      f'<span class="kachel-name">{e(n)}</span><span class="kachel-text">{e(t)}</span></a>'
+                      for h, n, t, i in teile) + '</nav>')
 
 
 def seite(pfad, titel, beschr, inhalt, krumen, stand, benutzt, Q, index=True, alt=None, skripte=""):
@@ -3102,6 +3258,7 @@ def seite(pfad, titel, beschr, inhalt, krumen, stand, benutzt, Q, index=True, al
             name = f"{krumen[-2][0]}: {name}"
         for key in benutzt:
             ZITIERT.setdefault(LANG, {}).setdefault(key, []).append((pfad, name))
+    band = (f'<header class="top{" mit-pfad" if crumbs else ""}">{stempel}{crumbs}</header>' if stempel or crumbs else "")
     robots = "" if index else '<meta name="robots" content="noindex">\n'
     SUMMEN[pfad] = inhalt_summe(titel, beschr, inhalt, benutzt, Q)
     mail = f'<a href="mailto:{KONTAKT}?subject={quote(S["betreff"] + pfad)}">{KONTAKT}</a>'
@@ -3129,12 +3286,13 @@ def seite(pfad, titel, beschr, inhalt, krumen, stand, benutzt, Q, index=True, al
 <link rel="preload" href="/assets/fonts/sourceserif4.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#1E3B2C">
 <link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.className+=" js"</script>
 {ld}
 </head>
 <body>
 <a class="skip" href="#inhalt">{S["zum_inhalt"]}</a>
-<div class="wrap">
-<header class="top{" mit-pfad" if crumbs else ""}"><a class="brand" href="{start}">Gassi-Kompass</a>{stempel}{crumbs}</header>
+{kopfzeile(pfad)}<div class="wrap">
+{band}
 <main id="inhalt" tabindex="-1">
 {inhalt.replace("<!--KRUMEN-->", "")}
 </main>
@@ -3147,7 +3305,7 @@ def seite(pfad, titel, beschr, inhalt, krumen, stand, benutzt, Q, index=True, al
 </div>
 <script src="/assets/heute.js" defer></script>
 <script src="/assets/suche.js" defer></script>
-{skripte}</body>
+{MENUE_SKRIPT}{skripte}{nach_oben()}</body>
 </html>
 """
 
@@ -3181,6 +3339,98 @@ TEXTE["en"]["chkarte"] = {
     "ohne": "No fixed period", "p": "Cantonal rules. Municipalities may be stricter, signs on site take precedence.", "ort": "Depending on the municipality",
     "quelle": "Outline simplified from the swisstopo register of localities.",
 }
+
+
+# Menü im Kopf, Gemeindeverzeichnis, Themenübersicht und Kacheln der Startseite (Umbau vom 18. Dezember 2026, Wunsch von Joss:
+# weniger Scrollen). Keine Gedankenstriche, Schweizer Rechtschreibung.
+TEXTE["de"]["menue"] = {
+    "label": "Hauptmenü", "suche": "Suche", "orte": "Orte", "themen": "Themen", "vergleich": "Vergleichen",
+    "karte": "Karte", "vermisst": "Hund vermisst", "knopf": "Menü", "knopf_zu": "Menü schliessen", "oben": "Nach oben",
+}
+TEXTE["fr"]["menue"] = {
+    "label": "Menu principal", "suche": "Recherche", "orte": "Lieux", "themen": "Thèmes", "vergleich": "Comparer",
+    "karte": "Carte", "vermisst": "Chien perdu", "knopf": "Menu", "knopf_zu": "Fermer le menu", "oben": "Haut de page",
+}
+TEXTE["it"]["menue"] = {
+    "label": "Menu principale", "suche": "Cerca", "orte": "Luoghi", "themen": "Temi", "vergleich": "Confrontare",
+    "karte": "Mappa", "vermisst": "Cane smarrito", "knopf": "Menu", "knopf_zu": "Chiudi il menu", "oben": "Torna su",
+}
+TEXTE["en"]["menue"] = {
+    "label": "Main menu", "suche": "Search", "orte": "Places", "themen": "Topics", "vergleich": "Compare",
+    "karte": "Map", "vermisst": "Lost dog", "knopf": "Menu", "knopf_zu": "Close menu", "oben": "Back to top",
+}
+TEXTE["de"]["gm"] = {
+    "titel": "Alle Gemeinden mit Hunderegeln von A bis Z | Gassi-Kompass",
+    "beschr": "Alle Gemeinden mit lokalen Hunderegeln von A bis Z, nach Kanton filtern oder direkt suchen. Mit amtlicher Quelle zu jeder Angabe.",
+    "h1": "Alle Gemeinden", "krume": "Gemeinden",
+    "lede": "Für diese Gemeinden findest du zusätzlich lokale Angaben, zum Beispiel Hundetaxe, Leinenzonen oder Freilaufzonen. Für alle anderen gelten die Regeln des Kantons.",
+    "kt": "Nach Kanton filtern", "alle": "Alle Kantone", "az": "Nach Buchstabe springen", "status": "{kt}: {n}",
+    "kachel": "Alle Gemeinden", "kachel_p": "{n}, A bis Z.",
+}
+TEXTE["fr"]["gm"] = {
+    "titel": "Toutes les communes avec règles pour chiens, de A à Z | Gassi-Kompass",
+    "beschr": "Toutes les communes avec règles locales pour les chiens, de A à Z, à filtrer par canton ou à chercher directement. Avec la source officielle de chaque indication.",
+    "h1": "Toutes les communes", "krume": "Communes",
+    "lede": "Pour ces communes, vous trouvez en plus des indications locales, par exemple l'impôt sur les chiens, les lieux où la laisse est obligatoire ou les espaces de liberté. Pour toutes les autres, les règles du canton s'appliquent.",
+    "kt": "Filtrer par canton", "alle": "Tous les cantons", "az": "Aller à la lettre", "status": "{kt} : {n}",
+    "kachel": "Toutes les communes", "kachel_p": "{n}, de A à Z.",
+}
+TEXTE["it"]["gm"] = {
+    "titel": "Tutti i Comuni con regole per i cani, dalla A alla Z | Gassi-Kompass",
+    "beschr": "Tutti i Comuni con regole locali per i cani, dalla A alla Z, da filtrare per Cantone o da cercare direttamente. Con la fonte ufficiale per ogni indicazione.",
+    "h1": "Tutti i Comuni", "krume": "Comuni",
+    "lede": "Per questi Comuni trovi anche indicazioni locali, per esempio l'imposta sui cani, i luoghi con obbligo di guinzaglio o le aree di svago per cani. Per tutti gli altri valgono le regole del Cantone.",
+    "kt": "Filtra per Cantone", "alle": "Tutti i Cantoni", "az": "Vai alla lettera", "status": "{kt}: {n}",
+    "kachel": "Tutti i Comuni", "kachel_p": "{n}, dalla A alla Z.",
+}
+TEXTE["en"]["gm"] = {
+    "titel": "All municipalities with dog rules, A to Z | Gassi-Kompass",
+    "beschr": "All municipalities with local dog rules, A to Z. Filter by canton or search directly. With the official source for every piece of information.",
+    "h1": "All municipalities", "krume": "Municipalities",
+    "lede": "For these municipalities you will also find local information, for example dog tax, leash zones or off-leash areas. Everywhere else the rules of the canton apply.",
+    "kt": "Filter by canton", "alle": "All cantons", "az": "Jump to letter", "status": "{kt}: {n}",
+    "kachel": "All municipalities", "kachel_p": "{n}, A to Z.",
+}
+TEXTE["de"]["hub"] = {
+    "titel": "Themen für Hundehalter in der Schweiz, von Leinenpflicht bis Hundesteuer | Gassi-Kompass",
+    "beschr": "Alle Themen auf einen Blick: Leinenpflicht im Wald, Haftpflicht, Hundekurs, Hundesteuer, Rassen, Anmeldung und mehr, je Kanton verglichen.",
+    "h1": "Themen", "krume": "Themen",
+    "lede": "Jedes Thema Kanton für Kanton, dazu Reisen für die ganze Schweiz und Hilfe, wenn ein Hund vermisst wird.",
+    "gruppen": ["Unterwegs", "Pflichten und Kosten", "Besondere Fälle"],
+    "kachel": "Alle Themen", "kachel_p": "Leine, Haftpflicht, Steuer und mehr.",
+}
+TEXTE["fr"]["hub"] = {
+    "titel": "Thèmes pour chiens en Suisse, de la laisse à l'impôt | Gassi-Kompass",
+    "beschr": "Tous les thèmes en un coup d'œil : laisse en forêt, assurance responsabilité civile, cours, impôt sur les chiens, races, annonce et plus, comparés canton par canton.",
+    "h1": "Thèmes", "krume": "Thèmes",
+    "lede": "Chaque thème canton par canton, les voyages pour toute la Suisse et de l'aide lorsqu'un chien est perdu.",
+    "gruppen": ["En promenade", "Obligations et coûts", "Cas particuliers"],
+    "kachel": "Tous les thèmes", "kachel_p": "Laisse, assurance, impôt et plus.",
+}
+TEXTE["it"]["hub"] = {
+    "titel": "Temi per cani in Svizzera, dal guinzaglio all'imposta | Gassi-Kompass",
+    "beschr": "Tutti i temi a colpo d'occhio: guinzaglio nel bosco, responsabilità civile, corsi, imposta sui cani, razze, notifica e altro, confrontati Cantone per Cantone.",
+    "h1": "Temi", "krume": "Temi",
+    "lede": "Ogni tema Cantone per Cantone, i viaggi per tutta la Svizzera e un aiuto quando un cane è smarrito.",
+    "gruppen": ["In giro", "Obblighi e costi", "Casi particolari"],
+    "kachel": "Tutti i temi", "kachel_p": "Guinzaglio, assicurazione, imposta e altro.",
+}
+TEXTE["en"]["hub"] = {
+    "titel": "Dog topics in Switzerland, from leashes to dog tax | Gassi-Kompass",
+    "beschr": "All topics at a glance: leash rules in the forest, liability insurance, courses, dog tax, breeds, registration and more, compared canton by canton.",
+    "h1": "Topics", "krume": "Topics",
+    "lede": "Each topic canton by canton, travel for all of Switzerland and help when a dog is lost.",
+    "gruppen": ["Out and about", "Duties and costs", "Special cases"],
+    "kachel": "All topics", "kachel_p": "Leash, insurance, tax and more.",
+}
+TEXTE["de"]["kacheln"] = {"label": "Schnellzugriff", "vg": "Kantone vergleichen", "vg_p": "Zwei Kantone nebeneinander.",
+                          "gk": "Gassi-Karte", "gk_p": "Wald und Schutzgebiete."}
+TEXTE["fr"]["kacheln"] = {"label": "Accès rapide", "vg": "Comparer deux cantons", "vg_p": "Côte à côte, avant un déménagement.",
+                          "gk": "Carte des promenades", "gk_p": "Forêt et zones protégées."}
+TEXTE["it"]["kacheln"] = {"label": "Accesso rapido", "vg": "Confrontare due Cantoni", "vg_p": "Affiancati, prima di un trasloco.",
+                          "gk": "Mappa delle passeggiate", "gk_p": "Bosco e zone protette."}
+TEXTE["en"]["kacheln"] = {"label": "Quick access", "vg": "Compare two cantons", "vg_p": "Side by side, before a move.",
+                          "gk": "Dog walk map", "gk_p": "Forest and protected areas."}
 
 
 def ch_vorbereiten(orte):
@@ -3270,6 +3520,7 @@ def seite_start(Q):
 {suche(standort=True)}
 {frage_link()}
 {meine_orte()}
+{start_kacheln(gemeinden)}
 {ch_karte_start()}
 <p class="lede">{S["start_lede"]}</p>
 {hinweis_seite()}
@@ -3279,15 +3530,9 @@ def seite_start(Q):
 <div class="sec-head"><h2>{S["start_kt_h2"]}</h2><p>{S["start_kt_p"].format(schweiz=bpfad, in_sprache=in_sprache(bl))}</p></div>
 {kantonsraster()}
 </section>
-<section class="sec" id="gemeinden">
-<div class="sec-head"><h2>{S["start_gm_h2"]}</h2><p>{S["start_gm_p"]}</p></div>
-{gemeindeverzeichnis()}
-</section>
 <section class="sec" id="vergleich">
 <div class="sec-head"><h2>{S["start_vg_h2"]}</h2><p>{S["start_vg_p"]}</p></div>
 {themenkacheln()}
-{vergleich_kachel()}
-{gk_kachel()}
 </section>"""
     return seite(start, S["start_titel"], S["start_beschr"], inhalt, None, stand, [], Q, alt=startseiten(),
                  skripte=MERKEN + CH_SKRIPT)
@@ -3732,15 +3977,6 @@ def gk_umriss(zonen):
 def gk_grenze():
     """Landesgrenze aus swissBOUNDARIES3D (wegnetz/grenze.json, von tools/wegnetz.py), sonst nichts."""
     return ' data-grenze="/wegnetz/grenze.json"' if (ROOT / "wegnetz" / "grenze.json").exists() else ""
-
-
-def gk_kachel():
-    """Startseite: die Karte bei den Themen, als eigene Zeile wie der Kantonsvergleich."""
-    if not gk_da():
-        return ""
-    G = S["gk"]
-    return (f'<div class="topics vg-start"><a class="topic" href="{gk_pfad()}">'
-            f'<span class="topic-name">{e(G["h1"])}</span><span class="topic-text">{e(G["kachel"])}</span></a></div>')
 
 
 # Gassi-Planer auf der Gassi-Karte (Entwurf vom 18. Dezember 2026, Wunsch von Joss: Distanz, flach, Wald, Park oder
@@ -4850,15 +5086,6 @@ def vergleich_verweis(k, bei_umzug):
             f'{e(S["vergleich"]["link"])}</a></p>')
 
 
-def vergleich_kachel():
-    """Startseite: die Seite bei den Themen, als eigene Zeile unter den Thementafeln."""
-    if not vergleich_da():
-        return ""
-    v = S["vergleich"]
-    return (f'<div class="topics vg-start"><a class="topic" href="{vergleich_pfad()}">'
-            f'<span class="topic-name">{e(v["h1"])}</span><span class="topic-text">{e(v["kachel"])}</span></a></div>')
-
-
 def vergleich_zeilen(k):
     """Die sieben Zeilen eines Kantons: [Marke, Ton, Kurztext, Ziel auf der Kantonsseite, Vergleichswert].
     Vergleichswert nur bei VG_SICHER, sonst None (kein Vermerk möglich)."""
@@ -5529,6 +5756,13 @@ def baue(Q, orte):
         for t in themen_da():  # ein ruhendes Thema hat in dieser Sprache keine Seite
             schreibe(f'{start}thema/{t["id"]}/index.html', mit_suche(f'{start}thema/{t["id"]}/', "thema", seite_thema(t, Q)))
             urls.append((f'{start}thema/{t["id"]}/', aeltester))
+        sprache(lang)
+        schreibe(f"{start}thema/index.html", seite_themen(Q))  # Übersicht der Themenseiten (vorher 404)
+        urls.append((f"{start}thema/", aeltester))
+        schreibe(f"{start}gemeinden/index.html", seite_gemeinden(Q))  # alle Gemeinden von A bis Z
+        urls.append((f"{start}gemeinden/", aeltester))
+        if lang == "de":
+            schreibe(f"gemeinden/{MARKE}", "")
         if vergleich_da(lang):  # Zwei Kantone vergleichen: erst ab zwei Kantonen in dieser Sprache
             schreibe(f"{start}vergleich/index.html", mit_suche(f"{start}vergleich/", "ueber", seite_vergleich(Q)))
             urls.append((f"{start}vergleich/", aeltester))

@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Menü im Kopf, Gemeinden auf eigener Seite (Branch ux-menue-startseite)
+
+- Neu: feste Kopfzeile auf jeder Seite mit Suche, Orten, Themen, Vergleichen, Karte und «Hund vermisst», auf dem Telefon als Menü. Dazu ein Knopf «Nach oben». Vier Sprachen.
+- Neu: `/gemeinden/` (Suche, Kantonsfilter über `#ag`, Buchstabenleiste) und `/thema/` (Übersicht der Themenseiten, vorher 404), in allen Sprachen, mit Sitemap und hreflang.
+- Startseite ohne die lange Gemeindeliste: vier Kacheln, Kantone und Themen kompakt. Höhe auf dem Telefon von 13'475 auf rund 3'250 Pixel. Anker `#vergleich` bleibt.
+- Tests angepasst: `tests/seiten.js` (Startseite hat keine Gemeindeliste mehr, neue Prüfungen für Kopfzeile, `/gemeinden/`, `/thema/`), `tests/tippflaechen.js` (neue Muster).
+
 ## 2026-12-18: Alle Gemeinden, OCR und Stempel am Bild
 
 - 38 weitere Gemeinden in vier Sprachen, jetzt 553. Neu dank Texterkennung: Isenthal, Nuvilly, Mézières (FR), Haut-Intyamon, Vaulruz, Bas-Intyamon, Autigny, Belfaux, Prez, Grolley-Ponthaux, Courgevaux, Remaufens, Witterswil, Zwingen, Läufelfingen, Rümlingen, Albula/Alvra, Zillis-Reischen, Ferrera, Felsberg, Bever, Rossa, Soazza, Bossonnens.

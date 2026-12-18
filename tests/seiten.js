@@ -32,6 +32,8 @@ const http = require('http'), fs = require('fs'), path = require('path');
 const { execFileSync } = require('child_process');
 const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
+// NUR=<regulärer Ausdruck> beschränkt die Prüfung jeder Seite (Abschnitt «Jede Seite, schmal und breit») auf passende Adressen, zum Üben: NUR='^/(gemeinden|thema)/$' node tests/seiten.js. Ein voller Lauf braucht rund 30 Minuten.
+const NUR = process.env.NUR ? new RegExp(process.env.NUR) : null;
 const TYP = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain' };
 const lies = (...teile) => JSON.parse(fs.readFileSync(path.join(ROOT, ...teile), 'utf8'));
 // Sprachen in der Reihenfolge, in der die Suche ausweicht: [Sprache, Präfix der Adresse, Datenordner, lang im HTML]
@@ -132,7 +134,7 @@ function datei(url) {
   // Jede Seite, schmal und breit
   for (const breite of [390, 1280]) {
     const ctx = await browser.newContext({ viewport: { width: breite, height: 844 }, deviceScaleFactor: 1 });
-    for (const s of seiten) {
+    for (const s of seiten.filter(x => !NUR || NUR.test(x))) {
       const wo = `${s} (${breite} px)`;
       const page = await ctx.newPage();
       const meldungen = [];
@@ -154,6 +156,7 @@ function datei(url) {
         links: [...document.querySelectorAll('a[href^="/"], link[href^="/"], script[src^="/"]')].map(x => x.getAttribute('href') || x.getAttribute('src')),
         doppelt: (() => { const z = {}; for (const x of document.querySelectorAll('[id]')) z[x.id] = (z[x.id] || 0) + 1; return Object.keys(z).filter(i => z[i] > 1); })(),
         merken: [...document.querySelectorAll('button[data-merken]')].map(x => ({ k: x.getAttribute('data-merken'), sichtbar: !x.hidden && x.getAttribute('aria-pressed') === 'false' })),
+        menue: { kopf: document.querySelectorAll('header.kopf').length, punkte: [...document.querySelectorAll('header.kopf nav.menue a')].map(x => x.getAttribute('href')), suche: !!document.querySelector('header.kopf a.kopf-suche'), position: document.querySelector('header.kopf') ? getComputedStyle(document.querySelector('header.kopf')).position : '', oben: document.querySelectorAll('button.nach-oben').length },
         sprung: (() => { const a = document.body.firstElementChild; const h = a && a.matches('a.skip[href^="#"]') ? a.getAttribute('href').slice(1) : null; return { da: !!h, ziel: !!h && !!document.getElementById(h) }; })(),
         wald: [...document.querySelectorAll('[data-wald]')].map(x => ({ saison: x.getAttribute('data-saison'), gross: x.querySelector('[data-heute-gross]').className, heute: !!x.querySelector('.now'), datum: x.querySelector('[data-heute-datum]').textContent, ohneAuszug: !!x.querySelector('[data-heute-gross]').closest('[data-nosnippet]') && !!x.querySelector('[data-heute-text]').closest('[data-nosnippet]') && x.querySelector('[data-heute-datum]').hasAttribute('data-nosnippet') }))
       }));
@@ -181,6 +184,15 @@ function datei(url) {
         // Der Stand von heute darf nie als Auszug in Suchergebnissen stehen: Dort wäre er Tage später falsch.
         if (w.saison === '1' && !w.ohneAuszug) fehler.push(`${wo}: Tagesstatus der Tafel «Leine im Wald» ohne data-nosnippet`);
       }
+      // Kopfzeile auf jeder Seite (Umbau vom 18.12.2026): genau eine, fixiert, mit Suche und 3 bis 5 Punkten, darunter Orte und Themen
+      {
+        const pre = (SPRACHEN.find(x => x[1] && s.startsWith(x[1] + '/')) || SPRACHEN[0])[1];
+        if (info.menue.kopf !== 1 || info.menue.position !== 'sticky') fehler.push(`${wo}: Kopfzeile fehlt, ist doppelt oder nicht fixiert (${info.menue.kopf}, ${info.menue.position})`);
+        if (!info.menue.suche) fehler.push(`${wo}: Suche fehlt in der Kopfzeile`);
+        if (info.menue.punkte.length < 3 || info.menue.punkte.length > 5) fehler.push(`${wo}: ${info.menue.punkte.length} Punkte im Menü (soll: 3 bis 5, dazu die Suche)`);
+        for (const z of [pre + '/gemeinden/', pre + '/thema/']) if (!info.menue.punkte.includes(z)) fehler.push(`${wo}: Menüpunkt ${z} fehlt`);
+        if (info.menue.oben !== 1) fehler.push(`${wo}: ${info.menue.oben} Knöpfe «Nach oben» statt 1`);
+      }
       if (info.lang !== sollLang(s)) fehler.push(`${wo}: lang="${info.lang}" statt "${sollLang(s)}"`);
       if (info.hinweis !== uebersetzt.has(s)) fehler.push(`${wo}: ${info.hinweis ? 'trägt den Hinweis «Übersetzung», ist aber eine Originalfassung' : 'ist eine Übersetzung, der Hinweis fehlt'}`);
       if (breite === 390) {
@@ -188,12 +200,51 @@ function datei(url) {
         if (info.alt.length && !info.alt.some(a => a[0] === info.lang && a[1] === s)) fehler.push(`${s}: hreflang nennt die eigene Seite nicht`);
         for (const a of info.alt) if (!seiten.includes(a[1])) fehler.push(`${s}: hreflang ${a[0]} zeigt auf ${a[1]}, die Seite gibt es nicht`);
       }
-      const sprache = SPRACHEN.find(x => s.startsWith(x[1] + '/thema/'));
+      // Die Übersicht /thema/ (seit 18.12.2026) ist keine Themenseite: Sie hat keine Kantonszeilen, ihre Tafeln prüft der Block weiter unten.
+      const sprache = SPRACHEN.find(x => s.startsWith(x[1] + '/thema/') && s !== x[1] + '/thema/');
       if (s === (SPRACHEN.find(x => x[1] && s.startsWith(x[1] + '/')) || SPRACHEN[0])[1] + '/') {
-        const st = await page.evaluate(() => ({ kantone: document.querySelectorAll('.raster a').length, themen: document.querySelectorAll('.topics:not(.vg-start) a').length, gemeinden: document.querySelectorAll('.index a').length, tabellen: document.querySelectorAll('table').length }));
+        const st = await page.evaluate(() => ({ kantone: document.querySelectorAll('.raster a').length, themen: document.querySelectorAll('.topics:not(.vg-start) a').length, gemeinden: document.querySelectorAll('.index a').length, kacheln: document.querySelectorAll('nav.kacheln a').length, tabellen: document.querySelectorAll('table').length }));
         const sp0 = SPRACHEN.find(x => x[1] + '/' === s);
         const sollT = THEMEN_LISTE.filter(t => themaDa(t, sp0[2])).length;
-        if (st.kantone !== 26 || st.themen !== sollT || !st.gemeinden || st.tabellen) fehler.push(`${wo}: Startseite mit ${st.kantone} Kantonstafeln, ${st.themen} Thementafeln, ${st.gemeinden} Links im Gemeindeverzeichnis, ${st.tabellen} Tabellen (soll: 26, ${sollT}, mindestens 1, 0)`);
+        // Umbau vom 18.12.2026: Die lange Gemeindeliste liegt auf /gemeinden/, die Startseite führt vier Kacheln (Orte, Themen, Vergleichen, Karte)
+        if (st.kantone !== 26 || st.themen !== sollT || st.gemeinden || st.kacheln < 2 || st.tabellen) fehler.push(`${wo}: Startseite mit ${st.kantone} Kantonstafeln, ${st.themen} Thementafeln, ${st.gemeinden} Links einer Gemeindeliste, ${st.kacheln} Kacheln, ${st.tabellen} Tabellen (soll: 26, ${sollT}, 0, mindestens 2, 0)`);
+        if (!await page.evaluate(() => !!document.getElementById('vergleich') && !!document.getElementById('orte') && !!document.getElementById('gemeinden'))) fehler.push(`${wo}: Anker #vergleich, #orte oder #gemeinden fehlt auf der Startseite`);
+      }
+      // /gemeinden/: jede Gemeinde mit Seite in dieser Sprache steht einmal in der Liste, A-Z-Leiste und Kantonsfilter führen auf Ziele,
+      // der Filter über die Adresse (#ag) zeigt nur diesen Kanton und lässt sich wieder aufheben.
+      const gmSeite = /^(\/fr-ch|\/it-ch|\/en)?\/gemeinden\/$/.exec(s);
+      if (gmSeite) {
+        const pre = gmSeite[1] || '';
+        const soll = new Set(seiten.filter(x => new RegExp('^' + pre + '/[a-z]{2}/[a-z0-9-]+/$').test(x) && !/^\/en\//.test(x.slice(pre.length))).map(x => x.slice(pre.length))).size;
+        const gm = await page.evaluate(() => ({ links: [...document.querySelectorAll('.gm-gruppe li a')].map(a => a.getAttribute('href')), az: [...document.querySelectorAll('.az a')].map(a => a.getAttribute('href').slice(1)), chips: [...document.querySelectorAll('.gm-kt[data-kt]:not(.gm-alle)')].map(a => a.getAttribute('data-kt')), suche: !!document.getElementById('ortssuche'), lis: [...document.querySelectorAll('.gm-gruppe li')].map(l => l.getAttribute('data-kt')) }));
+        if (new Set(gm.links).size !== gm.links.length) fehler.push(`${wo}: Gemeinde doppelt in der Liste`);
+        if (!gm.links.length || gm.links.length < Math.min(soll, 1)) fehler.push(`${wo}: Liste ohne Gemeinden`);
+        if (pre === '' && gm.links.length !== soll) fehler.push(`${wo}: ${gm.links.length} Gemeinden in der Liste, ${soll} Seiten in der Sitemap`);
+        if (!gm.az.length || gm.az.some(i => !i.startsWith('b-'))) fehler.push(`${wo}: Buchstabenleiste ohne Ziele`);
+        if (!gm.suche) fehler.push(`${wo}: Suchfeld fehlt`);
+        if (gm.chips.length < 20) fehler.push(`${wo}: nur ${gm.chips.length} Kantonstafeln`);
+        if (breite === 390) {
+          const kt = gm.chips.includes('ag') ? 'ag' : gm.chips[0], erwartet = gm.lis.filter(x => x === kt).length;
+          await page.goto(basis + s + '#' + kt, { waitUntil: 'load' });
+          let n = await page.evaluate(() => [...document.querySelectorAll('.gm-gruppe li')].filter(l => !l.hidden).length);
+          if (n !== erwartet) fehler.push(`${wo}: Filter #${kt} zeigt ${n} statt ${erwartet} Gemeinden`);
+          await page.click(`.gm-kt[data-kt="${gm.chips.find(c => c !== kt)}"]`);
+          await page.waitForTimeout(100);
+          n = await page.evaluate(() => ({ n: [...document.querySelectorAll('.gm-gruppe li')].filter(l => !l.hidden).length, h: location.hash }));
+          if (n.n !== gm.lis.filter(x => x === n.h.slice(1)).length || !n.h) fehler.push(`${wo}: Klick auf Kantonstafel setzt den Filter nicht (${JSON.stringify(n)})`);
+          await page.click('.gm-alle');
+          await page.waitForTimeout(100);
+          n = await page.evaluate(() => [...document.querySelectorAll('.gm-gruppe li')].filter(l => !l.hidden).length);
+          if (n !== gm.lis.length) fehler.push(`${wo}: «Alle Kantone» zeigt ${n} statt ${gm.lis.length} Gemeinden`);
+        }
+      }
+      // /thema/: Übersicht mit einer Tafel je Themenseite der Sprache
+      const thSeite = /^(\/fr-ch|\/it-ch|\/en)?\/thema\/$/.exec(s);
+      if (thSeite) {
+        const sp1 = SPRACHEN.find(x => x[1] === (thSeite[1] || ''));
+        const sollT = THEMEN_LISTE.filter(t => themaDa(t, sp1[2])).length;
+        const n = await page.evaluate(() => document.querySelectorAll('main .topics a.topic').length);
+        if (n !== sollT) fehler.push(`${wo}: Themenübersicht mit ${n} Tafeln statt ${sollT}`);
       }
       const kt = s.match(/^(\/fr-ch|\/it-ch|\/en)?\/([a-z]{2})\/$/);
       if (kt) {
@@ -209,7 +260,7 @@ function datei(url) {
           // Zwei Kantone vergleichen: genau ein Link auf /vergleich/#<kt> in derselben Sprache, wenn es die Seite gibt
           const vgSoll = seiten.includes(`${kt[1] || ''}/vergleich/`) ? 1 : 0;
           const vgIst = await page.evaluate(h => document.querySelectorAll(`a[href="${h}"]`).length, `${kt[1] || ''}/vergleich/#${kt[2]}`);
-          const vgAlle = await page.evaluate(() => document.querySelectorAll('a[href*="/vergleich/"]').length);
+          const vgAlle = await page.evaluate(() => document.querySelectorAll('main a[href*="/vergleich/"]').length);  // ohne den Menüpunkt «Vergleichen» in der Kopfzeile
           if (vgIst !== vgSoll || vgAlle !== vgSoll) fehler.push(`${wo}: ${vgIst} Links auf den Vergleich mit diesem Kanton (alle: ${vgAlle}), soll ${vgSoll}`);
           const sollD = lies(...dir, 'kantone', kt[2] + '.json').durchsicht ? 1 : 0;
           const istD = await page.evaluate(() => document.querySelectorAll('[data-durchsicht]').length);

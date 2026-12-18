@@ -263,6 +263,9 @@ Fast eckig. Marken, Kennungs-Quadrate und Monatsleiste 2px, Tafeln, Felder und H
 ### Register-Reiter (Pfad)
 Der Pfad hängt als Reiter am Einband. Reiter in binding-2 mit heller Schrift, mindestens 38px hoch; Hover binding-3. Der aktuelle Reiter hat die Farbe des Papiers und dunkle Schrift und geht nahtlos in die Seite über.
 
+### Kopfzeile und «Nach oben»
+Seit dem 18. Dezember 2026. Eine schlanke Zeile im Moosgrün des Einbands (56px, auf dem Telefon 52px), die beim Scrollen oben bleibt: Name, Suche und fünf Punkte (Orte, Themen, Vergleichen, Karte, Hund vermisst). «Hund vermisst» ist als einziger Punkt gefüllt (Farbe `--code`), weil er ein Notfall ist. Der aktuelle Punkt trägt einen hellen Balken am Boden. Alle Ziele mindestens 44px, Fokus in on-binding. Auf dem Telefon bleiben Name, Lupe und Knopf «Menü»; der Knopf öffnet die Punkte als Liste mit 48px hohen Zeilen. Der Einband darunter trägt nur Prüfdatum, Sprachwahl und Pfad. «Nach oben» ist ein runder Knopf (48px) unten rechts in der Farbe des Einbands, sichtbar erst nach anderthalb Bildschirmen. Kacheln der Startseite: Papier mit Linie in Moosgrün oben, Name in Archivo schmal, ein kurzer Satz.
+
 ### Marken
 Kleine Stempel in Archivo 700, 0.74rem, Ecken 2px, Farbpaar aus Signalfarbe auf ihrem hellen Grund: Pflicht (Rost), frei (Blattgrün), Hinweis (Schieferblau), keine Pflicht (Stein).
 
