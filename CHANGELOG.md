@@ -2,6 +2,11 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, Stapel 12
+
+- 4 weitere Gemeinden in vier Sprachen, jetzt 413: Niederrohrdorf, Saint-Martin (VS), Sainte-Croix, Ballens.
+- Zu wenig lokale Angaben: Bischofszell, Zollikon, Suhr, Forel (Lavaux), Oulens-sous-Echallens (Reglement ohne Genehmigungsvermerk), Urtenen-Schönbühl, Vico Morcote (eigene Ordinanza vom 26.02.2026 nicht im Text gefunden), Bussnang, Bottighofen, Egnach, Dottikon, Leuzigen.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 10 und 11
 
 - 17 weitere Gemeinden in vier Sprachen, jetzt 409: Schwaderloch, Densbüren, Böztal, Eiken, Zuzgen, Cornol, Froideville, Lonay, Riaz, Boécourt, Pfeffingen, Diegten, Domleschg, Silvaplana, Stetten (AG), Pompaples, Vucherens.
@@ -44,11 +49,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Basse-Vendline: Bussen-Karte weggelassen, weil das Reglement der früheren Gemeinde Bonfol (2005) stammt und seine Geltung für die ganze Gemeinde unklar ist.
 - Zu wenig belegte lokale Angaben, keine Seite: Arbaz (VS, neues Polizeireglement erst Entwurf); Ermatingen, Steckborn, Lommis, Sommeri (TG); Erlenbach (ZH); Hemishofen (SH).
 - Versuch, die Übersetzungen über OmniRoute zu erstellen: 6 von 6 Aufträgen gescheitert (Anbieter mit 403 gesperrt oder Zeitüberschreitung). Übersetzt wie bisher mit Claude.
-
-## 2026-12-17, Nacht: Alle Gemeinden, Stapel 4
-
-- Neu, in allen vier Sprachen, 21 Gemeinden: Fiesch, Leytron (VS); Bois-d'Amont, Treyvaux, Siviriez (FR); Corbeyrier, Ogens, Borex, Essertines-sur-Rolle (VD); Schwarzenburg, Wilderswil, Hilterfingen, Laupen, Rüti bei Büren, Bühl, Zweisimmen (BE); Lantsch/Lenz (GR); Waldenburg, Seltisberg (BL); Herznach-Ueken (AG); Vezia (TI). Damit 314 Gemeinden.
-- Bühl, Siviriez und Waldenburg: heutiger Betrag der Hundetaxe nicht lesbar oder nicht veröffentlicht, nur der Rahmen aus dem Reglement steht in der Karte.
-- Herznach-Ueken: Polizeireglement Oberes Fricktal nach der Fassung auf der Website Kaisten (Stand 1. Juli 2023).
-- Zu wenig belegte lokale Angaben, keine Seite: Mont-Tramelan, Lütschental, Wangen an der Aare, Bönigen (BE); Gletterens (FR); Lignières (NE); Céligny, Vandoeuvres, Collex-Bossy (GE); Hohentannen (TG); Ottenbach (ZH). In Genf wiederholen die Gemeindeseiten meist das Kantonsrecht.
 

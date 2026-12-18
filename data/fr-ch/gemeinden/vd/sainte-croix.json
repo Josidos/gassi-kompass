@@ -1,0 +1,46 @@
+{
+  "id": "sainte-croix",
+  "kanton": "vd",
+  "bfs": 5568,
+  "name": "Sainte-Croix",
+  "ort": "Sainte-Croix",
+  "in_ort": "à Sainte-Croix",
+  "geprueft": "2026-12-18",
+  "einleitung": "Sainte-Croix règle la détention des chiens dans son règlement de police du 1er juillet 2011. Pour l'annonce des chiens, l'Office de la population est le service de contact.",
+  "karten": [
+    {
+      "titel": "Annonce",
+      "wert": "15 jours après l'acquisition",
+      "text": "Vous devez annoncer votre chien à la Police dans les 15 jours dès son acquisition ou dans les 90 jours dès sa naissance (règlement de police, art. 68). La page de la commune demande de déclarer à l'administration communale les chiens acquis ou reçus, nés en votre possession, vendus, décédés ou donnés. Le service de contact est l'Office de la population.",
+      "quellen": [
+        "vd_saintecroix_police",
+        "vd_saintecroix_recensement"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique en zone habitable, lieux accessibles au public",
+      "text": "Sur la voie publique en zone habitable ou dans un lieu accessible au public, vous tenez votre chien en laisse. La Municipalité détermine les autres lieux où les chiens doivent être tenus en laisse (règlement de police, art. 68). Stand du règlement: 1er juillet 2011.",
+      "quellen": [
+        "vd_saintecroix_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières et magasins d'alimentation",
+      "text": "Il est interdit d'introduire des chiens dans les cimetières et dans les magasins d'alimentation. Le règlement des cimetières précise qu'il est défendu d'y introduire des chiens, même tenus en laisse. La Municipalité détermine les autres lieux et locaux dont l'accès est interdit aux chiens (règlement de police, art. 68).",
+      "quellen": [
+        "vd_saintecroix_police",
+        "vd_saintecroix_cimetieres"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ne pas salir la voie publique",
+      "text": "Les détenteurs d'animaux doivent prendre toutes mesures utiles pour empêcher leur animal de salir la voie publique, notamment les trottoirs, les parcs et promenades publics (règlement de police, art. 67).",
+      "quellen": [
+        "vd_saintecroix_police"
+      ]
+    }
+  ]
+}

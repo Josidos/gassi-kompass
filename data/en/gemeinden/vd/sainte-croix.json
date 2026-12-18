@@ -1,0 +1,47 @@
+{
+  "id": "sainte-croix",
+  "kanton": "vd",
+  "bfs": 5568,
+  "uebersetzt_aus": "fr",
+  "original": "4ca6786955ac",
+  "name": "Sainte-Croix",
+  "ort": "Sainte-Croix",
+  "in_ort": "in Sainte-Croix",
+  "einleitung": "Sainte-Croix regulates dog keeping in its règlement de police (police regulations) of 1 July 2011. For registering dogs, the contact point is the Office de la population (population office).",
+  "karten": [
+    {
+      "titel": "Registration",
+      "wert": "15 days after acquiring the dog",
+      "text": "You must register your dog with the Police within 15 days of acquiring it or within 90 days of its birth (règlement de police, art. 68). The municipality's page asks you to report to the municipal administration dogs that are acquired or received, born in your possession, sold, deceased or given away. The contact point is the Office de la population (population office).",
+      "quellen": [
+        "vd_saintecroix_police",
+        "vd_saintecroix_recensement"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "public roads in residential zones, places open to the public",
+      "text": "On public roads in a residential zone or in a place open to the public, you keep your dog on a leash (lead). The municipal council (Municipalité) designates other places where dogs must be kept on a leash (règlement de police, art. 68). Status of the regulations: 1 July 2011.",
+      "quellen": [
+        "vd_saintecroix_police"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries and food shops",
+      "text": "Taking dogs into cemeteries and food shops is prohibited. The règlement des cimetières (cemetery regulations) states that it is forbidden to take dogs into them, even on a leash. The municipal council designates other places and premises where dogs are not allowed (règlement de police, art. 68).",
+      "quellen": [
+        "vd_saintecroix_police",
+        "vd_saintecroix_cimetieres"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil public roads",
+      "text": "Animal owners must take all appropriate measures to prevent their animal from soiling public roads, in particular pavements, public parks and promenades (règlement de police, art. 67).",
+      "quellen": [
+        "vd_saintecroix_police"
+      ]
+    }
+  ]
+}

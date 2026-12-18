@@ -1,0 +1,53 @@
+{
+  "id": "ballens",
+  "kanton": "vd",
+  "bfs": 5423,
+  "name": "Ballens",
+  "ort": "Ballens",
+  "in_ort": "à Ballens",
+  "geprueft": "2026-12-18",
+  "einleitung": "Ballens règle la détention des chiens dans son règlement général de police, adopté par le Conseil général le 13 juin 2022 et approuvé par le département le 6 juillet 2022.",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 50 par an",
+      "text": "L'impôt communal sur les chiens est de CHF 50 par année. S'y ajoute l'impôt cantonal de CHF 100 par année. Des réductions ou exonérations peuvent être accordées conformément au règlement du 6 juillet 2005 concernant la perception de l'impôt cantonal sur les chiens.",
+      "quellen": [
+        "vd_ballens_inscription"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à l'Office de la population",
+      "text": "Vous devez déclarer votre chien à l'Office de la population dans un délai de 15 jours dès son acquisition, en présentant le carnet de vaccination. Le règlement de police indique un délai de deux semaines pour annoncer la naissance, l'acquisition, la cession ou la mort de l'animal, ainsi que tout changement d'adresse (art. 84).",
+      "quellen": [
+        "vd_ballens_inscription",
+        "vd_ballens_police"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, écoles, commerces d'alimentation, marchés",
+      "text": "Vous devez prendre toutes mesures utiles pour empêcher votre animal de pénétrer dans les cimetières, les préaux et terrains scolaires, les commerces d'alimentation et les marchés (règlement de police, art. 83). La Municipalité peut définir d'autres lieux publics interdits aux chiens (art. 84).",
+      "quellen": [
+        "vd_ballens_police"
+      ]
+    },
+    {
+      "titel": "Crottes",
+      "wert": "ne pas salir la voie publique",
+      "text": "Vous devez prendre toutes mesures utiles pour empêcher votre animal de salir la voie publique, les trottoirs, les parcs et les promenades. Les détenteurs d'animaux qui ramassent immédiatement les souillures ne sont pas punissables (règlement de police, art. 83).",
+      "quellen": [
+        "vd_ballens_police"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 150 excréments, CHF 70 cimetière",
+      "text": "Sur le domaine public ou ses abords, déposer, répandre ou déverser des excréments humains ou animaux est puni d'une amende d'ordre de CHF 150. Introduire des chiens ou d'autres animaux dans un cimetière ou un columbarium est puni d'une amende d'ordre de CHF 70 (règlement de police, art. 11bis).",
+      "quellen": [
+        "vd_ballens_police"
+      ]
+    }
+  ]
+}
