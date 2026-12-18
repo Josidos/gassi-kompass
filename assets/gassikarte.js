@@ -22,10 +22,11 @@
   var eingabe = wurzel.querySelector('#gk-ort');
   var trefferListe = wurzel.querySelector('#gk-treffer');
   var ebenenBox = wurzel.querySelector('[data-gk-ebenen]');
+  var ansage = wurzel.querySelector('[data-gk-ansage]');
   var grundBox = wurzel.querySelector('[data-gk-gruende]');
   var ruhig = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var SCHWEIZ = [[45.75, 5.9], [47.86, 10.55]];
-  var karte = null, ladung = null, D = null, O = null, C = null, ebenen = {};
+  var karte = null, ladung = null, D = null, O = null, C = null, G = null, ebenen = {};
   var wache = null, ortPunkt = null, ortKreis = null, ort = null, ortGezeigt = false, letzter = '';
 
   function melde(text) { status.textContent = text; }
@@ -69,6 +70,29 @@
     return s.replace('.', T.km);
   }
 
+  // Landesgrenze (wegnetz/grenze.json, LV95): liegt der Punkt in der Schweiz? Ohne Datei gilt nur die Grenze von 15 km.
+  function nachLV95(lat, lon) {
+    var p = (lat * 3600 - 169028.66) / 10000, l = (lon * 3600 - 26782.5) / 10000;
+    return [2600072.37 + 211455.93 * l - 10938.51 * l * p - 0.36 * l * p * p - 44.54 * l * l * l,
+            1200147.07 + 308807.95 * p + 3745.25 * l * l + 76.63 * p * p - 194.56 * l * l * p + 119.79 * p * p * p];
+  }
+  function ringe(f) {
+    return f.map(function (r) { var e = r[0], n = r[1], aus = [e, n]; for (var i = 2; i < r.length; i += 2) { e += r[i]; n += r[i + 1]; aus.push(e, n); } return aus; });
+  }
+  function imRing(r, x, y) {
+    var drin = false;
+    for (var i = 0, j = r.length - 2; i < r.length; j = i, i += 2) {
+      var xi = r[i], yi = r[i + 1], xj = r[j], yj = r[j + 1];
+      if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) drin = !drin;
+    }
+    return drin;
+  }
+  function inDerSchweiz(lat, lon) {
+    if (!G) return true;
+    var p = nachLV95(lat, lon);
+    return G.some(function (f) { return imRing(f[0], p[0], p[1]) && !f.slice(1).some(function (loch) { return imRing(loch, p[0], p[1]); }); });
+  }
+
   function md(s, y) { var p = s.split('-'); return new Date(y, +p[0] - 1, +p[1]); }
 
   // Leine im Wald heute, wie assets/heute.js auf der Kantonsseite
@@ -106,7 +130,8 @@
     var amOrt = ort && karte.distance(mitte, ort.ll) <= Math.max(60, Math.min(ort.genau, 400));
     var n = naechster(mitte.lat, mitte.lng);
     // Neu zeichnen, wenn Ort, Standort, Entfernung oder Tag wechseln
-    var schluessel = n.i + '|' + amOrt + '|' + (n.km > 15 ? 'weit' : km(n.km)) + '|' + new Date().toDateString();
+    var aussen = n.i < 0 || n.km > 15 || !inDerSchweiz(mitte.lat, mitte.lng);
+    var schluessel = n.i + '|' + amOrt + '|' + (aussen ? 'weit' : km(n.km)) + '|' + new Date().toDateString();
     if (schluessel === letzter) return;
     letzter = schluessel;
     panel.textContent = '';
@@ -114,10 +139,11 @@
     var kopf = el('div', 'gk-kopf');
     kopf.appendChild(el('p', 'gk-wo', amOrt ? T.hier_ort : T.hier_mitte));
     panel.appendChild(kopf);
-    if (n.i < 0 || n.km > 15) { kopf.appendChild(el('p', null, T.ausland)); return; }
+    if (aussen) { kopf.appendChild(el('p', null, T.ausland)); ansage.textContent = T.ausland; return; }
     var kt = kantonVon(n.i), k = D.k[kt], gem = O.g[O.o[n.i][2]];
     kopf.appendChild(el('h3', null, ortName(n.i) + ' (' + kt.toUpperCase() + ')'));
     kopf.appendChild(el('p', 'gk-naechster', T.naechster.replace('{ort}', ortName(n.i)).replace('{km}', km(n.km))));
+    ansage.textContent = ortName(n.i) + ' (' + kt.toUpperCase() + ')';  // nur der Ort wird angesagt, nicht das ganze Panel
     var seiten = gem[2] || {}, gpfad = seiten[LANG], g = gpfad && D.g[gpfad];
     // Gemeinde zuerst: Ihre Regeln gehen weiter als die des Kantons
     var bg = block(g ? g.h : gem[0]);
@@ -218,9 +244,11 @@
     ladung = Promise.all([
       window.L ? null : hole('link', { rel: 'stylesheet', href: '/assets/karte/leaflet.css' }),
       window.L ? null : hole('script', { src: '/assets/karte/leaflet.js' }),
-      json('/assets/orte.json'), json('/assets/orte-koord.json'), json(wurzel.getAttribute('data-daten'))
+      json('/assets/orte.json'), json('/assets/orte-koord.json'), json(wurzel.getAttribute('data-daten')),
+      wurzel.getAttribute('data-grenze') ? json(wurzel.getAttribute('data-grenze')) : null
     ]).then(function (teile) {
       O = teile[2]; C = teile[3]; D = teile[4];
+      if (teile[5]) G = teile[5].f.map(ringe);
       if (O.v !== C.v || !C.c || C.c.length !== O.o.length * 2) throw new Error('stand');
       baue();
     }).catch(function () {
@@ -269,13 +297,18 @@
     var q = norm(eingabe.value);
     if (q.length < 2 || !O) return;
     var gesehen = {}, aus = [];
-    for (var i = 0; i < O.o.length && aus.length < 6; i++) {
+    for (var i = 0; i < O.o.length && aus.length < 60; i++) {
       var name = ortName(i), plz = String(O.o[i][1]);
       var passt = /^\d+$/.test(q) ? plz.indexOf(q) === 0 : norm(name).indexOf(q) === 0;
       var key = name + '|' + O.o[i][2];
       if (passt && !gesehen[key]) { gesehen[key] = 1; aus.push(i); }
     }
-    if (!aus.length) { trefferListe.appendChild(el('li', 'gk-leer', T.treffer_keine)); return; }
+    // Genauer Name zuerst («Bern» vor «Bernex»), dann kürzere Namen, sonst Reihenfolge der Postleitzahl
+    aus = aus.map(function (i, rang) { var n = norm(ortName(i)); return [n === q ? 0 : 1, n.length, rang, i]; })
+      .sort(function (x, y) { return x[0] - y[0] || x[1] - y[1] || x[2] - y[2]; })
+      .slice(0, 6).map(function (x) { return x[3]; });
+    if (!aus.length) { trefferListe.appendChild(el('li', 'gk-leer', T.treffer_keine)); ansage.textContent = T.treffer_keine; return; }
+    ansage.textContent = T.treffer.replace('{n}', aus.length);
     aus.forEach(function (i) {
       var li = el('li'), b = el('button', 'gk-treffer-k');
       b.type = 'button';

@@ -3309,7 +3309,8 @@ def seite_gemeinde(g, k, Q):
 GK_EBENEN = [  # (Schlüssel, Ebene auf wmts.geo.admin.ch, Endung, Deckkraft, Nachweis)
     ("wald", "ch.swisstopo.swisstlm3d-wald", "png", 0.45, "swisstopo"),
     ("gemeinden", "ch.swisstopo.swissboundaries3d-gemeinde-flaeche.fill", "png", 0.7, "swisstopo"),
-    ("wrz", "ch.bafu.wrz-wildruhezonen_portal", "png", 0.75, "BAFU, Kantone"),
+    # Wildruhezonen (ch.bafu.wrz-wildruhezonen_portal) nicht eingebunden: geocat.ch nennt für die Daten der Kantone
+    # keine Lizenz (geprüft am 18.12.2026). Die Seite verlinkt stattdessen die Karte des Bundes (GK_WRZ_KARTE).
     ("jagd", "ch.bafu.bundesinventare-jagdbanngebiete", "png", 0.65, "BAFU"),
     ("vogel", "ch.bafu.bundesinventare-vogelreservate", "png", 0.65, "BAFU"),
 ]
@@ -3321,7 +3322,7 @@ GK_GRUND = {  # Kartenhintergründe von swisstopo, alle frei mit «© swisstopo�
     "farbig": [{"u": W_.format("ch.swisstopo.pixelkarte-farbe", "jpeg"), "von": 8, "bis": 13, "o": 1},
                {"u": W_.format("ch.swisstopo.swisstlm3d-karte-farbe", "png"), "von": 14, "bis": 18, "o": 1}],
 }
-GK_LEGENDE_WRZ = "https://api3.geo.admin.ch/rest/services/api/MapServer/ch.bafu.wrz-wildruhezonen_portal/legend?lang="
+GK_WRZ_KARTE = "https://map.geo.admin.ch/?layers=ch.bafu.wrz-wildruhezonen_portal&lang="
 
 TEXTE["de"]["gk"] = {
     "pfad": "Gassi-Karte",
@@ -3335,18 +3336,19 @@ TEXTE["de"]["gk"] = {
     "standort_hinweis": "Dein Standort bleibt in deinem Browser. Die Seite speichert und sendet ihn nicht.",
     "suche_label": "Ort suchen", "suche_beispiel": "Ort oder Postleitzahl",
     "grund": "Kartenhintergrund", "grund_namen": {"luftbild": "Luftbild", "grau": "Grau", "farbig": "Farbig"},
+    "wrz_link": "Wildruhezonen auf der Karte des Bundes", "karte_h2": "Karte",
     "ebenen": "Ebenen",
     "ebene": {"wald": "Wald", "gemeinden": "Gemeindegrenzen", "wrz": "Wildruhezonen", "jagd": "Jagdbanngebiete", "vogel": "Vogelreservate"},
     "hinweis": "Die Karte fasst amtliche Regeln zusammen. Vor Ort gelten die Tafeln und die Signalisation.",
-    "nachweis": "Kartenbild, Luftbild, Wald und Gemeindegrenzen: © swisstopo. Wildruhezonen: BAFU und Kantone. Jagdbanngebiete und Vogelreservate: BAFU.",
+    "nachweis": "Kartenbild, Luftbild, Wald, Gemeindegrenzen und Wegnetz (swissTLM3D): © swisstopo. Jagdbanngebiete und Vogelreservate: BAFU.",
     "h2_lesen": "So liest du die Karte",
     "lesen": [("wald", "Wald: Ob und wann dein Hund dort an die Leine muss, legt der Kanton fest. Was an der gewählten Stelle gilt, steht unter der Karte."),
-              ("wrz", "Wildruhezonen: In rechtsverbindlichen Wildruhezonen darfst du nur auf den eingezeichneten Routen und Wegen gehen. In empfohlenen Zonen sind die Wege eine Empfehlung. Das BAFU sagt selbst, dass der Datensatz Lücken hat."),
+              ("wrz", "Wildruhezonen zeigt diese Karte nicht, sondern die Karte des Bundes. In rechtsverbindlichen Wildruhezonen darfst du nur auf den eingezeichneten Routen und Wegen gehen. In empfohlenen Zonen sind die Wege eine Empfehlung. Das BAFU sagt selbst, dass der Datensatz Lücken hat."),
               ("jagd", "Jagdbanngebiete und Vogelreservate des Bundes: {bund}"),
               ("gemeinden", "Gemeindegrenzen: Die Regeln unter der Karte gehören zum nächsten Ort. Nahe einer Grenze kann die Nachbargemeinde zuständig sein.")],
     "h3_grenzen": "Was die Karte nicht zeigt",
     "grenzen": ["Kantonale Naturschutzgebiete, Weiden mit Vieh und die Orte, an denen eine Gemeinde Leinenpflicht oder Hundeverbot verfügt hat. Solche Orte stehen als Liste bei Kanton und Gemeinde.",
-                "Hundezonen als Flächen gibt es nur für die Stadt Zürich: {zuerich}.",
+                "Hundezonen als Flächen. Für die Stadt Zürich gibt es dafür eine eigene Karte: {zuerich}.",
                 "Den genauen Verlauf jeder Grenze. Vor Ort gelten die Tafeln."],
     "zuerich": "Karte der Hundezonen in Zürich",
     "quelle_wrz": "Legende der Wildruhezonen (BAFU)",
@@ -3385,18 +3387,19 @@ TEXTE["fr"]["gk"] = {
     "standort_hinweis": "Ta position reste dans ton navigateur. La page ne l'enregistre pas et ne l'envoie pas.",
     "suche_label": "Chercher un lieu", "suche_beispiel": "Lieu ou numéro postal",
     "grund": "Fond de carte", "grund_namen": {"grau": "Gris", "farbig": "Couleur", "luftbild": "Photo aérienne"},
+    "wrz_link": "Zones de tranquillité sur la carte de la Confédération", "karte_h2": "Carte",
     "ebenen": "Couches",
     "ebene": {"wald": "Forêt", "gemeinden": "Limites communales", "wrz": "Zones de tranquillité", "jagd": "Districts francs", "vogel": "Réserves d'oiseaux"},
     "hinweis": "La carte résume des règles officielles. Sur place, les panneaux et la signalisation font foi.",
-    "nachweis": "Fond de carte, photo aérienne, forêt et limites communales : © swisstopo. Zones de tranquillité : OFEV et cantons. Districts francs et réserves d'oiseaux : OFEV.",
+    "nachweis": "Fond de carte, photo aérienne, forêt, limites communales et réseau de chemins (swissTLM3D) : © swisstopo. Districts francs et réserves d'oiseaux : OFEV.",
     "h2_lesen": "Comment lire la carte",
     "lesen": [("wald", "Forêt : le canton fixe si et quand ton chien doit y être en laisse. Ce qui s'applique à l'endroit choisi figure sous la carte."),
-              ("wrz", "Zones de tranquillité : dans les zones juridiquement contraignantes, tu ne peux emprunter que les itinéraires et chemins indiqués. Dans les zones recommandées, les chemins sont une recommandation. L'OFEV indique lui-même que les données présentent des lacunes."),
+              ("wrz", "Zones de tranquillité : cette carte ne les montre pas, la carte de la Confédération oui. Dans les zones juridiquement contraignantes, tu ne peux emprunter que les itinéraires et chemins indiqués. Dans les zones recommandées, les chemins sont une recommandation. L'OFEV indique lui-même que les données présentent des lacunes."),
               ("jagd", "Districts francs et réserves d'oiseaux de la Confédération : {bund}"),
               ("gemeinden", "Limites communales : les règles sous la carte sont celles du lieu le plus proche. Près d'une limite, la commune voisine peut être compétente.")],
     "h3_grenzen": "Ce que la carte ne montre pas",
     "grenzen": ["Les réserves naturelles cantonales, les pâturages avec du bétail et les lieux où une commune impose la laisse ou interdit les chiens. Ces lieux figurent en liste chez le canton et la commune.",
-                "Les zones pour chiens sous forme de surfaces n'existent que pour la ville de Zurich : {zuerich}.",
+                "Les zones pour chiens sous forme de surfaces. Pour la ville de Zurich, il existe une carte à part : {zuerich}.",
                 "Le tracé exact de chaque limite. Sur place, les panneaux font foi."],
     "zuerich": "carte des zones pour chiens à Zurich",
     "quelle_wrz": "Légende des zones de tranquillité (OFEV)",
@@ -3435,18 +3438,19 @@ TEXTE["it"]["gk"] = {
     "standort_hinweis": "La tua posizione resta nel tuo browser. La pagina non la salva e non la invia.",
     "suche_label": "Cerca un luogo", "suche_beispiel": "Luogo o numero postale",
     "grund": "Sfondo della mappa", "grund_namen": {"grau": "Grigio", "farbig": "A colori", "luftbild": "Foto aerea"},
+    "wrz_link": "Zone di quiete sulla mappa della Confederazione", "karte_h2": "Mappa",
     "ebenen": "Livelli",
     "ebene": {"wald": "Bosco", "gemeinden": "Confini comunali", "wrz": "Zone di quiete", "jagd": "Bandite federali", "vogel": "Riserve di uccelli"},
     "hinweis": "La mappa riassume regole ufficiali. Sul posto valgono i cartelli e la segnaletica.",
-    "nachweis": "Mappa di base, foto aerea, bosco e confini comunali: © swisstopo. Zone di quiete: UFAM e Cantoni. Bandite federali e riserve di uccelli: UFAM.",
+    "nachweis": "Mappa di base, foto aerea, bosco, confini comunali e rete di sentieri (swissTLM3D): © swisstopo. Bandite federali e riserve di uccelli: UFAM.",
     "h2_lesen": "Come leggere la mappa",
     "lesen": [("wald", "Bosco: è il Cantone a stabilire se e quando il cane deve stare al guinzaglio. Che cosa vale nel punto scelto è indicato sotto la mappa."),
-              ("wrz", "Zone di quiete: nelle zone giuridicamente vincolanti puoi percorrere solo gli itinerari e i sentieri segnati. Nelle zone raccomandate i sentieri sono una raccomandazione. L'UFAM stesso indica che i dati sono lacunosi."),
+              ("wrz", "Zone di quiete: questa mappa non le mostra, la mappa della Confederazione sì. Nelle zone giuridicamente vincolanti puoi percorrere solo gli itinerari e i sentieri segnati. Nelle zone raccomandate i sentieri sono una raccomandazione. L'UFAM stesso indica che i dati sono lacunosi."),
               ("jagd", "Bandite federali e riserve di uccelli della Confederazione: {bund}"),
               ("gemeinden", "Confini comunali: le regole sotto la mappa sono quelle del luogo più vicino. Vicino a un confine può essere competente il Comune vicino.")],
     "h3_grenzen": "Che cosa la mappa non mostra",
     "grenzen": ["Le riserve naturali cantonali, i pascoli con bestiame e i luoghi in cui un Comune impone il guinzaglio o vieta i cani. Questi luoghi sono elencati presso il Cantone e il Comune.",
-                "Le zone per cani come superfici esistono solo per la città di Zurigo: {zuerich}.",
+                "Le zone per cani come superfici. Per la città di Zurigo esiste una mappa a parte: {zuerich}.",
                 "Il tracciato esatto di ogni confine. Sul posto valgono i cartelli."],
     "zuerich": "mappa delle zone per cani a Zurigo",
     "quelle_wrz": "Legenda delle zone di quiete (UFAM)",
@@ -3485,18 +3489,19 @@ TEXTE["en"]["gk"] = {
     "standort_hinweis": "Your location stays in your browser. The page neither stores nor sends it.",
     "suche_label": "Search for a place", "suche_beispiel": "Place or postcode",
     "grund": "Background map", "grund_namen": {"grau": "Grey", "farbig": "Colour", "luftbild": "Aerial photo"},
+    "wrz_link": "Wildlife rest areas on the federal map", "karte_h2": "Map",
     "ebenen": "Layers",
     "ebene": {"wald": "Forest", "gemeinden": "Municipal borders", "wrz": "Wildlife rest areas", "jagd": "No-hunting areas", "vogel": "Bird reserves"},
     "hinweis": "The map summarises official rules. On site, the signs apply.",
-    "nachweis": "Base map, aerial photo, forest and municipal borders: © swisstopo. Wildlife rest areas: FOEN and cantons. No-hunting areas and bird reserves: FOEN.",
+    "nachweis": "Base map, aerial photo, forest, municipal borders and path network (swissTLM3D): © swisstopo. No-hunting areas and bird reserves: FOEN.",
     "h2_lesen": "How to read the map",
     "lesen": [("wald", "Forest: the canton decides whether and when your dog must be on a leash there. What applies at the chosen place is shown below the map."),
-              ("wrz", "Wildlife rest areas: in legally binding rest areas you may only use the routes and paths marked. In recommended areas the paths are a recommendation. The FOEN itself says that the data has gaps."),
+              ("wrz", "Wildlife rest areas: this map does not show them, the federal map does. In legally binding rest areas you may only use the routes and paths marked. In recommended areas the paths are a recommendation. The FOEN itself says that the data has gaps."),
               ("jagd", "Federal no-hunting areas and bird reserves: {bund}"),
               ("gemeinden", "Municipal borders: the rules below the map belong to the nearest place. Close to a border, the neighbouring municipality may be responsible.")],
     "h3_grenzen": "What the map does not show",
     "grenzen": ["Cantonal nature reserves, pastures with livestock and the places where a municipality requires a leash or bans dogs. Such places are listed on the canton and municipality pages.",
-                "Dog zones as areas only exist for the city of Zurich: {zuerich}.",
+                "Dog zones as areas. For the city of Zurich there is a separate map: {zuerich}.",
                 "The exact course of each border. On site, the signs apply."],
     "zuerich": "map of dog zones in Zurich",
     "quelle_wrz": "Legend of the wildlife rest areas (FOEN, in German)",
@@ -3578,6 +3583,11 @@ def gk_daten():
     bund, _ = gk_bund()
     return json.dumps({"k": kantone, "g": gemeinden, "b": bund, "lt": S["leine_h3"], "vt": S["verbot_h3"]},
                       ensure_ascii=False, separators=(",", ":"))
+
+
+def gk_grenze():
+    """Landesgrenze aus swissBOUNDARIES3D (wegnetz/grenze.json, von tools/wegnetz.py), sonst nichts."""
+    return ' data-grenze="/wegnetz/grenze.json"' if (ROOT / "wegnetz" / "grenze.json").exists() else ""
 
 
 def gk_kachel():
@@ -3752,11 +3762,11 @@ def seite_gassikarte(Q):
         satz = e(text.format(bund=bund))
         if key == "jagd" and bund_q:
             satz += qlinks(bund_q, Q, benutzt)
-        if key == "wrz":
-            # Kein .src: Die Legende ist keine Quelle aus data/quellen.json und gehört nicht ins Quellenverzeichnis
-            satz += (f'<br><a class="text-link" href="{GK_LEGENDE_WRZ}{"de" if LANG == "en" else LANG}" '
-                     f'target="_blank" rel="noopener">{e(G["quelle_wrz"])}</a>')
-        lesen.append(f'<li><span class="gk-muster {key}" aria-hidden="true"></span>{satz}</li>')
+        if key == "wrz":  # nicht auf der Karte: Link auf die Karte des Bundes, Quelle ist die Legende des BAFU
+            satz += (f'<br><a class="text-link" href="{GK_WRZ_KARTE}{"en" if LANG == "en" else LANG}" '
+                     f'target="_blank" rel="noopener">{e(G["wrz_link"])}</a>' + qlinks(["ch_bafu_wrz"], Q, benutzt))
+        muster = "" if key == "wrz" else f'<span class="gk-muster {key}" aria-hidden="true"></span>'
+        lesen.append(f'<li{" class=\"ohne\"" if key == "wrz" else ""}>{muster}{satz}</li>')
     grenzen = "".join(f"<li>{text.format(zuerich=zuerich) if '{zuerich}' in text else e(text)}</li>"
                       for text in G["grenzen"])
     js = dict(G["js"])
@@ -3765,8 +3775,10 @@ def seite_gassikarte(Q):
 <p class="lede">{e(G["lede"])}</p>
 {hinweis_seite()}
 </section>
-<section class="sec karte gk" data-gk data-stand="start" data-daten="{pfad}daten.json" data-konfig="{e(json.dumps(konfig))}" data-sprache="{LANG}" data-texte="{e(json.dumps(js, ensure_ascii=False))}">
+<section class="sec karte gk" data-gk data-stand="start" data-daten="{pfad}daten.json" data-konfig="{e(json.dumps(konfig))}" data-sprache="{LANG}"{gk_grenze()} data-texte="{e(json.dumps(js, ensure_ascii=False))}">
+<h2 class="sr">{e(G["karte_h2"])}</h2>
 <p class="gk-hinweis">{e(G["hinweis"])}</p>
+<p class="sr" data-gk-ansage aria-live="polite"></p>
 <div class="gk-suche" data-gk-suche hidden>
 <label for="gk-ort">{e(G["suche_label"])}</label>
 <input id="gk-ort" type="search" autocomplete="off" spellcheck="false" placeholder="{e(G["suche_beispiel"])}" aria-controls="gk-treffer">
@@ -3790,7 +3802,7 @@ def seite_gassikarte(Q):
 <fieldset class="karte-wahl gk-ebenen" data-gk-gruende hidden><legend class="gk-legende-t">{e(G["grund"])}</legend>{gruende}</fieldset>
 <fieldset class="karte-wahl gk-ebenen" data-gk-ebenen hidden><legend class="gk-legende-t">{e(G["ebenen"])}</legend>{ebenen}</fieldset>
 {gassiplan()}</div>
-<div class="gk-panel" data-gk-panel aria-live="polite" hidden></div>
+<div class="gk-panel" data-gk-panel hidden></div>
 </div>
 <p class="src">{e(G["nachweis"])}</p>
 </section>
@@ -4848,6 +4860,7 @@ def main():
     sammle({l: {art: [{k: v for k, v in d.items() if not k.startswith("_")} for d in welt[l][art]]
                     for art in ("k", "g")} | {"b": welt[l]["b"]} for l in SPRACHEN})
     benutzt.add("ch_swisstopo_orte")  # steht auf der Seite «Über diese Seite»
+    benutzt.add("ch_bafu_wrz")  # steht auf der Gassi-Karte (/karte/)
     benutzt.update(geo["quelle"] for geo in GEO.values())
     ZAHLEN["quellen"] = len(benutzt & set(quellen))
     unbenutzt = sorted(set(quellen) - benutzt)

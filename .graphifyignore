@@ -52,3 +52,8 @@ data/geo/
 data/lastmod.json
 # Arbeitskopien von Unteragenten
 /.claude/worktrees/
+# Gassi-Karte: erzeugte Seiten und das Wegnetz (131 MB Daten)
+/karte/
+/en/
+/wegnetz/
+/entwurf-karte/

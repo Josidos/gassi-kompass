@@ -98,7 +98,7 @@
   function kosten(k, vorwaerts, W, platt, benutzt) {
     var c = k.l;
     if (k.f & F.gross) c *= 3; else if (k.f & F.klein) c *= 1.35;
-    W.forEach(function (w) { c *= (k.f & F[w]) ? 0.6 : 1.15; });
+    W.forEach(function (w) { c *= (k.f & F[w]) ? 0.5 : 1.3; });
     if (platt) c += 14 * (vorwaerts ? k.auf : k.ab) + 6 * (vorwaerts ? k.ab : k.auf);
     if (benutzt && benutzt[k.j]) c *= 4;
     return c;
@@ -143,11 +143,30 @@
     return r;
   }
 
+  // Wegpunkt eines Rundgangs: in der Nähe des Zielpunkts, mit Wunsch lieber an einem Weg mit Wald, Park oder Wasser,
+  // nie an einer grossen Strasse
+  function wegpunkt(N, e, n, rad, W) {
+    var best = -1, bn = Infinity, r2 = rad * rad;
+    for (var i = 0; i < N.nb.length; i++) {
+      var liste = N.nb[i];
+      if (!liste.length) continue;
+      var de = N.kn[2 * i] - e, dn = N.kn[2 * i + 1] - n, d2 = de * de + dn * dn;
+      if (d2 > r2) continue;
+      var f = 0, gross = true;
+      for (var j = 0; j < liste.length; j++) { var k = N.kanten[liste[j]]; f |= k.f; if (!(k.f & F.gross)) gross = false; }
+      if (gross) continue;
+      var note = Math.sqrt(d2);
+      W.forEach(function (w) { if (!(f & F[w])) note += rad; });
+      if (note < bn) { bn = note; best = i; }
+    }
+    return best >= 0 ? best : naechsterKnoten(N, e, n).i;
+  }
+
   function rundgaenge(N, s, D, W, platt) {
     var aus = [], r = D / 3.6, e0 = N.kn[2 * s], n0 = N.kn[2 * s + 1];
     for (var w = 0; w < 8; w++) {
       var a = w * Math.PI / 4, b = a + Math.PI / 3;
-      var p1 = naechsterKnoten(N, e0 + r * Math.cos(a), n0 + r * Math.sin(a)).i, p2 = naechsterKnoten(N, e0 + r * Math.cos(b), n0 + r * Math.sin(b)).i;
+      var p1 = wegpunkt(N, e0 + r * Math.cos(a), n0 + r * Math.sin(a), r * 0.35, W), p2 = wegpunkt(N, e0 + r * Math.cos(b), n0 + r * Math.sin(b), r * 0.35, W);
       if (p1 < 0 || p2 < 0 || p1 === s || p2 === s || p1 === p2) continue;
       var benutzt = {}, alle = [], ok = true;
       [[s, p1], [p1, p2], [p2, s]].forEach(function (paar) {
@@ -160,7 +179,7 @@
       if (!ok) continue;
       var x = auswerten(N, s, alle), gut = 0;
       W.forEach(function (w2) { gut += x[w2] / x.l; });
-      x.note = Math.abs(x.l - D) / D * 2 + (platt ? (x.auf / x.l) * 20 : 0) - gut * 0.5 + x.gross / x.l;
+      x.note = Math.abs(x.l - D) / D * 2 + (platt ? (x.auf / x.l) * 20 : 0) - gut * 1.2 + x.gross / x.l * 2;
       aus.push(x);
     }
     return aus.sort(function (p, q) { return p.note - q.note; });
@@ -171,6 +190,8 @@
     if (linie) karte.removeLayer(linie);
     marken.forEach(function (m) { karte.removeLayer(m); }); marken = [];
     Object.keys(setzMarken).forEach(function (k) { karte.removeLayer(setzMarken[k]); }); setzMarken = {};
+    start = ziel = null;  // nach der Route beginnt die nächste wieder am Kreuz
+    [startKnopf, zielKnopf].forEach(function (k) { k.setAttribute('aria-pressed', 'false'); });
     var ll = [];
     for (var i = 0; i < r.pkt.length; i += 2) ll.push(nachWGS(r.pkt[i], r.pkt[i + 1]));
     linie = L.polyline(ll, { color: getComputedStyle(document.documentElement).getPropertyValue('--k-ort').trim() || '#2D5476', weight: 5, opacity: 0.9 }).addTo(karte);
@@ -237,12 +258,14 @@
     zielZeile.hidden = r;
   }
 
-  distanz.addEventListener('input', function () { distanzWert.textContent = distanz.value + ' km'; });
+  distanz.addEventListener('input', function () { distanzWert.textContent = String(distanz.value).replace('.', T.komma) + ' km'; });
   Array.prototype.forEach.call(box.querySelectorAll('[name="gp-art"]'), function (x) { x.addEventListener('change', zeigeArt); });
   // Start und Ziel: das Kreuz in der Kartenmitte. Ohne gesetzten Start beginnt die Route am Kreuz.
+  // Ein zweiter Druck hebt Start oder Ziel wieder auf
   function setze(welcher, knopf, farbe, text) {
     var karte = wurzel._karte, L = window.L, wo = karte.getCenter();
-    if (setzMarken[welcher]) karte.removeLayer(setzMarken[welcher]);
+    if (setzMarken[welcher]) { karte.removeLayer(setzMarken[welcher]); delete setzMarken[welcher]; }
+    if (knopf.getAttribute('aria-pressed') === 'true') { knopf.setAttribute('aria-pressed', 'false'); melde(''); return null; }
     setzMarken[welcher] = L.circleMarker(wo, { radius: 8, color: '#fff', weight: 2, fillColor: farbe, fillOpacity: 1, interactive: false }).addTo(karte);
     knopf.setAttribute('aria-pressed', 'true');
     melde(text);

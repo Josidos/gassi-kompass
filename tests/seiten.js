@@ -486,6 +486,18 @@ function datei(url) {
     await p.waitForTimeout(800);
     const amOrt = await p.evaluate(() => [document.querySelector('.gk-wo').textContent, JSON.parse(document.querySelector('[data-gk]').getAttribute('data-texte')).hier_ort]);
     if (amOrt[0] !== amOrt[1]) fehler.push(`${s}: Mit Standort in Lyss steht «${amOrt[0]}» statt «${amOrt[1]}»`);
+    // Gassi-Planer (nur mit wegnetz/index.json): Rundgang von 3 km bei Lyss, Ergebnis zwischen 2 und 5 km
+    if (fs.existsSync(path.join(ROOT, 'wegnetz', 'index.json'))) {
+      if (await p.isHidden('[data-gp]')) fehler.push(`${s}: Der Gassi-Planer erscheint nach dem Laden der Karte nicht`);
+      else {
+        await p.evaluate(() => document.querySelector('[data-gk]')._karte.setView([47.074, 7.306], 15, { animate: false }));
+        await p.fill('#gp-distanz', '3');
+        await p.click('[data-gp-planen]');
+        await p.waitForFunction(() => document.querySelector('[data-gp]').hasAttribute('data-gp-km'), null, { timeout: 20000 }).catch(() => {});
+        const m = Number(await p.getAttribute('[data-gp]', 'data-gp-km'));
+        if (!(m >= 2000 && m <= 5000)) fehler.push(`${s}: Der Gassi-Planer plant bei Lyss für 3 km eine Route von ${m} m`);
+      }
+    }
     const andere = fremd.filter(u => !u.startsWith(KACHELN));
     if (andere.length) fehler.push(`${s}: Die Gassi-Karte ruft ausser wmts.geo.admin.ch noch ab: ${andere[0]}`);
     if (!fremd.some(u => u.startsWith(KACHELN))) fehler.push(`${s}: Die Gassi-Karte hat keine Kartenbilder angefordert`);
