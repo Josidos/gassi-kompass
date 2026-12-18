@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4258,
   "uebersetzt_aus": "de",
-  "original": "cf3278c6e619",
+  "original": "07b01366975d",
   "name": "Rheinfelden",
   "ort": "Rheinfelden",
   "in_ort": "a Rheinfelden",
@@ -37,9 +37,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "fattura in maggio",
-      "text": "La Finanzverwaltung (amministrazione delle finanze) invia ogni anno in maggio la fattura dell'imposta sui cani. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16).",
+      "text": "La Finanzverwaltung (amministrazione delle finanze) invia ogni anno in maggio la fattura dell'imposta sui cani. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_rheinfelden_hund"
+        "ag_rheinfelden_hund",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

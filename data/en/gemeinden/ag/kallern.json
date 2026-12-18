@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4233,
   "uebersetzt_aus": "de",
-  "original": "eeaf609b46dc",
+  "original": "2b86e916dcfa",
   "name": "Kallern",
   "ort": "Kallern",
   "in_ort": "in Kallern",
@@ -12,9 +12,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120 per dog per year",
-      "text": "The dog tax is invoiced to dog owners every year. The annual fee per dog is CHF 120. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16).",
+      "text": "The dog tax is invoiced to dog owners every year. The annual fee per dog is CHF 120. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_kallern_hundewesen"
+        "ag_kallern_hundewesen",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

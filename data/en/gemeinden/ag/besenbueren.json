@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4226,
   "uebersetzt_aus": "de",
-  "original": "a117e3aa0fac",
+  "original": "ae33a3ac492b",
   "name": "Besenbüren",
   "ort": "Besenbüren",
   "in_ort": "in Besenbüren",
@@ -12,9 +12,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120, reference date 30 April",
-      "text": "You must pay the dog tax for dogs from 3 months of age. It is CHF 120. The reference date is 30 April. The municipality of residence is responsible for collecting it. There are no longer pro rata invoices or refunds. For certain dogs, for example guide dogs for the blind or rescue dogs, a tax exemption applies in the canton of Aargau.",
+      "text": "You must pay the dog tax for dogs from 3 months of age. It is CHF 120. The reference date is 30 April. The municipality of residence is responsible for collecting it. There are no longer pro rata invoices or refunds. For certain dogs, for example guide dogs for the blind or rescue dogs, a tax exemption applies in the canton of Aargau. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_besenbueren_hundekontrolle"
+        "ag_besenbueren_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

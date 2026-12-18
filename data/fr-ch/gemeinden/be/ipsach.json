@@ -3,7 +3,7 @@
   "kanton": "be",
   "bfs": 739,
   "uebersetzt_aus": "de",
-  "original": "7b9783582709",
+  "original": "204f19bb91a0",
   "name": "Ipsach",
   "ort": "Ipsach",
   "in_ort": "à Ipsach",
@@ -40,9 +40,10 @@
     {
       "titel": "Amendes",
       "wert": "soustraction de l'impôt sur les chiens jusqu'à CHF 5'000",
-      "text": "En cas de soustraction consommée ou tentée de l'impôt sur les chiens, une amende pouvant aller jusqu'à CHF 5'000 est prononcée selon le Hundetaxereglement. État du règlement: version 1.1, valable dès le 1er janvier 2019. L'amende jusqu'à CHF 5'000 pour soustraction de la taxe s'applique dans tout le canton (Hundegesetz (loi cantonale sur les chiens), art. 16).",
+      "text": "En cas de soustraction consommée ou tentée de l'impôt sur les chiens, une amende pouvant aller jusqu'à CHF 5'000 est prononcée selon le Hundetaxereglement. État du règlement: version 1.1, valable dès le 1er janvier 2019. L'amende jusqu'à CHF 5'000 pour soustraction de l'impôt sur les chiens s'applique dans tout le canton (Hundegesetz (loi cantonale sur les chiens), art. 16).",
       "quellen": [
-        "be_ipsach_hundetaxereglement"
+        "be_ipsach_hundetaxereglement",
+        "be_hug"
       ]
     }
   ]

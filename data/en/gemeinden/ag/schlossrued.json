@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4142,
   "uebersetzt_aus": "de",
-  "original": "f6f603dd16f0",
+  "original": "d8897cb24f63",
   "name": "Schlossrued",
   "ort": "Schlossrued",
   "in_ort": "in Schlossrued",
@@ -12,9 +12,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120, invoiced in May",
-      "text": "The dog tax is CHF 120. The municipality invoices dog owners every year in May. The decisive date is 30 April: the tax for the year is collected where you live on that day as a dog owner. People who move in from other cantons or from abroad do not have to pay a dog tax for the current tax year.",
+      "text": "The dog tax is CHF 120. The municipality invoices dog owners every year in May. The decisive date is 30 April: the tax for the year is collected where you live on that day as a dog owner. People who move in from other cantons or from abroad do not have to pay a dog tax for the current tax year. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_schlossrued_hundekontrolle"
+        "ag_schlossrued_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

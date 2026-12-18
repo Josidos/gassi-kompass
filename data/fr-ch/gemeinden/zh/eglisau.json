@@ -3,7 +3,7 @@
   "kanton": "zh",
   "bfs": 55,
   "uebersetzt_aus": "de",
-  "original": "47732d48e424",
+  "original": "8fd7cfa473ad",
   "name": "Commune d'Eglisau",
   "ort": "Eglisau",
   "in_ort": "à Eglisau",
@@ -29,9 +29,10 @@
     {
       "titel": "Accès interdit",
       "wert": "Salzhausplatz et Badiareal",
-      "text": "Sur le Salzhausplatz et le Badiareal, il est interdit d'amener des chiens. Vous ne pouvez y conduire votre chien en laisse que sur le chemin de gravier (Polizeiverordnung, art. 31). L'interdiction de mener des chiens dans les établissements de bains ou de les y laisser en liberté s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 10).",
+      "text": "Sur le Salzhausplatz et le Badiareal, il est interdit d'amener des chiens. Vous ne pouvez y conduire votre chien en laisse que sur le chemin de gravier (Polizeiverordnung, art. 31). Selon le droit cantonal, les chiens sont interdits dans les établissements de bains (Hundegesetz (loi sur les chiens), § 10 let. b). Sur le chemin de gravier du Badiareal, la commune autorise toutefois les chiens tenus en laisse.",
       "quellen": [
-        "zh_eglisau_polizeiverordnung"
+        "zh_eglisau_polizeiverordnung",
+        "zh_hundeg"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4040,
   "uebersetzt_aus": "de",
-  "original": "e3bc6d941d3d",
+  "original": "3470fbc3f14f",
   "name": "Spreitenbach",
   "ort": "Spreitenbach",
   "in_ort": "à Spreitenbach",
@@ -36,9 +36,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par chien, facture en mai",
-      "text": "L'impôt sur les chiens est de CHF 120 par an pour chaque chien de plus de trois mois et est perçu en mai. Si vous acquérez votre chien entre le 1er mai et le 31 octobre, vous payez CHF 120, entre le 1er novembre et le 30 avril CHF 60. Les chiens de travail sont exemptés de l'impôt. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16).",
+      "text": "L'impôt sur les chiens est de CHF 120 par an pour chaque chien de plus de trois mois et est perçu en mai. La date de référence est le 30 avril. Les chiens de travail sont exemptés de l'impôt. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_spreitenbach_einwohnerdienste"
+        "ag_spreitenbach_einwohnerdienste",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4044,
   "uebersetzt_aus": "de",
-  "original": "abaf71aa0790",
+  "original": "a8c770692eb9",
   "name": "Untersiggenthal",
   "ort": "Untersiggenthal",
   "in_ort": "a Untersiggenthal",
@@ -12,9 +12,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 all'anno, fattura a maggio",
-      "text": "L'imposta sui cani ammonta a CHF 120 all'anno. Ricevi la relativa fattura ogni anno a maggio. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16).",
+      "text": "L'imposta sui cani ammonta a CHF 120 all'anno. Ricevi la relativa fattura ogni anno a maggio. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_untersiggenthal_hundekontrolle"
+        "ag_untersiggenthal_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

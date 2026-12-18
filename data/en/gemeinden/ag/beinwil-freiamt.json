@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4224,
   "uebersetzt_aus": "de",
-  "original": "9017f68f1c5d",
+  "original": "ef3795c44b1e",
   "name": "Beinwil (Freiamt)",
   "ort": "Beinwil (Freiamt)",
   "in_ort": "in Beinwil (Freiamt)",
@@ -11,9 +11,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120, invoice at the start of May",
-      "text": "The dog tax is CHF 120. The municipality sends you the invoice directly at the start of May. You no longer need to go to the Einwohnerdienste (residents' registration office) for this. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16).",
+      "text": "The dog tax is CHF 120. The municipality sends you the invoice directly at the start of May. You no longer need to go to the Einwohnerdienste (residents' registration office) for this. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_beinwil_hundekontrolle"
+        "ag_beinwil_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4044,
   "uebersetzt_aus": "de",
-  "original": "abaf71aa0790",
+  "original": "a8c770692eb9",
   "name": "Untersiggenthal",
   "ort": "Untersiggenthal",
   "in_ort": "à Untersiggenthal",
@@ -12,9 +12,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par an, facture en mai",
-      "text": "L'impôt sur les chiens s'élève à CHF 120 par an. Vous recevez la facture chaque année en mai. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16).",
+      "text": "L'impôt sur les chiens s'élève à CHF 120 par an. Vous recevez la facture chaque année en mai. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_untersiggenthal_hundekontrolle"
+        "ag_untersiggenthal_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

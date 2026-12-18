@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4040,
   "uebersetzt_aus": "de",
-  "original": "e3bc6d941d3d",
+  "original": "3470fbc3f14f",
   "name": "Spreitenbach",
   "ort": "Spreitenbach",
   "in_ort": "a Spreitenbach",
@@ -36,9 +36,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per cane, fattura a maggio",
-      "text": "L'imposta sui cani è di CHF 120 all'anno per ogni cane di età superiore a tre mesi e viene riscossa a maggio. Se acquisti il tuo cane tra il 1° maggio e il 31 ottobre, paghi CHF 120, tra il 1° novembre e il 30 aprile CHF 60. I cani da lavoro sono esenti dall'imposta. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16).",
+      "text": "L'imposta sui cani è di CHF 120 all'anno per ogni cane di età superiore a tre mesi e viene riscossa a maggio. La data di riferimento è il 30 aprile. I cani da lavoro sono esenti dall'imposta. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_spreitenbach_einwohnerdienste"
+        "ag_spreitenbach_einwohnerdienste",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

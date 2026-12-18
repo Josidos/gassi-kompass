@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4194,
   "uebersetzt_aus": "de",
-  "original": "a5d87713f283",
+  "original": "509340a26498",
   "name": "Dintikon",
   "ort": "Dintikon",
   "in_ort": "in Dintikon",
@@ -12,9 +12,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120, invoice at the start of May",
-      "text": "The dog tax is CHF 120. The finance department (Abteilung Finanzen) invoices it every year at the start of May. All dogs from the age of three months must be registered, including those bred by their owners. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16).",
+      "text": "The dog tax is CHF 120. The finance department (Abteilung Finanzen) invoices it every year at the start of May. All dogs from the age of three months must be registered, including those bred by their owners. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_dintikon_tiere"
+        "ag_dintikon_tiere",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {
@@ -30,7 +32,8 @@
       "wert": "pick up dog mess, fixed penalty of CHF 100",
       "text": "Picking up dog mess in residential and farming areas and along roads and paths is compulsory. If you ignore this, you can be given a fixed penalty of CHF 100. Under the municipality's Polizeireglement, you must pick up animal droppings on public land and dispose of them properly. The fixed penalty of CHF 100 for dog mess left lying applies throughout the canton (Verordnung über das Ordnungsbussenverfahren (OBVV) (Fixed Penalty Procedure Ordinance), Annex 1 item 2.2).",
       "quellen": [
-        "ag_dintikon_tiere"
+        "ag_dintikon_tiere",
+        "ag_obvv"
       ]
     },
     {

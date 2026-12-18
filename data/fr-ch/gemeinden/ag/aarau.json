@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4001,
   "uebersetzt_aus": "de",
-  "original": "9b30e11115b8",
+  "original": "ea9eac85a895",
   "name": "Ville d'Aarau",
   "ort": "Aarau",
   "in_ort": "à Aarau",
@@ -46,8 +46,8 @@
     },
     {
       "titel": "Crottes de chien",
-      "wert": "ramasser, amende d'ordre CHF 100",
-      "text": "Vous veillez à ce que votre chien ne salisse ni le domaine public ni le terrain privé de tiers. Vous ramassez les crottes et les éliminez. L'amende d'ordre pour des crottes de chien laissées sur place est de CHF 100 et s'applique dans tout le canton (Verordnung über das Ordnungsbussenverfahren (OBVV) (ordonnance sur la procédure des amendes d'ordre), annexe 1 ch. 2.2).",
+      "wert": "ramasser, amende d'ordre CHF 40 (ville) et CHF 100 (canton)",
+      "text": "Vous veillez à ce que votre chien ne salisse ni le domaine public ni le terrain privé de tiers. Vous ramassez les crottes et les éliminez. La liste des amendes d'ordre de la Polizeiverordnung de la ville (en vigueur depuis le 1er janvier 2023) prévoit pour cela CHF 40. L'amende d'ordre cantonale pour des crottes de chien laissées sur place est de CHF 100 et s'applique dans tout le canton (Verordnung über das Ordnungsbussenverfahren (OBVV) (ordonnance sur la procédure des amendes d'ordre), annexe 1 ch. 2.2). Les sources mentionnent donc deux montants. Demandez à la ville lequel est appliqué.",
       "quellen": [
         "ag_aarau_polvo",
         "ag_obvv"

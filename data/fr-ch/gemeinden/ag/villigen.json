@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4121,
   "uebersetzt_aus": "de",
-  "original": "7b5506652b2c",
+  "original": "394652cce488",
   "name": "Villigen",
   "ort": "Villigen",
   "in_ort": "à Villigen",
@@ -12,9 +12,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120, jour de référence 30 avril",
-      "text": "Pour un chien de plus de trois mois, vous payez un impôt sur les chiens, y compris pour les chiens de votre propre élevage. Il s'élève à CHF 120 par chien. L'Abteilung Finanzen (service des finances) le facture chaque année avec le 30 avril comme jour de référence. Il n'y a pas de demi-impôt, ni à la facturation ni au remboursement. Les arrivées et les départs en cours d'année ne comptent pas. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16).",
+      "text": "Pour un chien de plus de trois mois, vous payez un impôt sur les chiens, y compris pour les chiens de votre propre élevage. Il s'élève à CHF 120 par chien. L'Abteilung Finanzen (service des finances) le facture chaque année avec le 30 avril comme jour de référence. Il n'y a pas de demi-impôt, ni à la facturation ni au remboursement. Les arrivées et les départs en cours d'année ne comptent pas. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_villigen_merkblatt"
+        "ag_villigen_merkblatt",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {
@@ -40,7 +42,8 @@
       "text": "L'espace public ne doit pas être souillé par votre animal. Vous êtes tenu de ramasser les crottes et de les éliminer de manière appropriée (Polizeireglement). Dans les zones d'habitation et agricoles ainsi que le long des rues et des chemins, vous les éliminez selon la notice dans des conteneurs Robidog. Qui ne le fait pas peut se voir infliger une amende d'ordre de CHF 100. L'amende d'ordre de CHF 100 pour des crottes de chien laissées sur place s'applique dans tout le canton (Verordnung über das Ordnungsbussenverfahren (OBVV) (ordonnance sur la procédure des amendes d'ordre), annexe 1 ch. 2.2).",
       "quellen": [
         "ag_villigen_polizeireglement",
-        "ag_villigen_merkblatt"
+        "ag_villigen_merkblatt",
+        "ag_obvv"
       ]
     },
     {

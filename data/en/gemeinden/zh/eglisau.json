@@ -3,7 +3,7 @@
   "kanton": "zh",
   "bfs": 55,
   "uebersetzt_aus": "de",
-  "original": "47732d48e424",
+  "original": "8fd7cfa473ad",
   "name": "Municipality of Eglisau",
   "ort": "Eglisau",
   "in_ort": "in Eglisau",
@@ -29,9 +29,10 @@
     {
       "titel": "No dogs allowed",
       "wert": "Salzhausplatz and Badiareal",
-      "text": "Bringing dogs onto the Salzhausplatz and the Badiareal is prohibited. You may only walk your dog there on a leash (lead) on the gravel path (Polizeiverordnung, art. 31). The ban on taking dogs into public baths or letting them run free there applies throughout the canton (Hundegesetz (Dog Act), § 10).",
+      "text": "Bringing dogs onto the Salzhausplatz and the Badiareal is prohibited. You may only walk your dog there on a leash (lead) on the gravel path (Polizeiverordnung, art. 31). Under cantonal law, dogs are banned in public baths (Hundegesetz (Dog Act), § 10 lit. b). On the gravel path of the Badiareal, however, the municipality allows dogs on a leash.",
       "quellen": [
-        "zh_eglisau_polizeiverordnung"
+        "zh_eglisau_polizeiverordnung",
+        "zh_hundeg"
       ]
     },
     {

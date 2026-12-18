@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4144,
   "uebersetzt_aus": "de",
-  "original": "eafd630bf8f4",
+  "original": "6e11b818862f",
   "name": "Schöftland",
   "ort": "Schöftland",
   "in_ort": "a Schöftland",
@@ -12,9 +12,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per cane, fattura a maggio",
-      "text": "La tassa per cane è di CHF 120. Viene riscossa ogni anno a maggio tramite fattura. Puoi pagare l'imposta prima, entro il 15 aprile, durante i normali orari di apertura degli sportelli presso l'ufficio ricezione al pianterreno del castello (Schloss), in contanti o con EC/Postcard. Per i cani che diventano soggetti a imposta dopo il 1° novembre fino al 30 aprile è dovuta solo metà della tassa. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16).",
+      "text": "La tassa per cane è di CHF 120. Viene riscossa ogni anno a maggio tramite fattura. Puoi pagare l'imposta prima, entro il 15 aprile, durante i normali orari di apertura degli sportelli presso l'ufficio ricezione al pianterreno del castello (Schloss), in contanti o con EC/Postcard. La data di riferimento è il 30 aprile. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_schoeftland_hundewesen"
+        "ag_schoeftland_hundewesen",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

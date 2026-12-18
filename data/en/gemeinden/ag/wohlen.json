@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4082,
   "uebersetzt_aus": "de",
-  "original": "cf0001f4bf6a",
+  "original": "3525b571bf7d",
   "name": "Wohlen",
   "ort": "Wohlen",
   "in_ort": "in Wohlen",
@@ -30,9 +30,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120 per dog and year, due in May",
-      "text": "The dog tax is CHF 120 per year. It falls due every year in May. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16).",
+      "text": "The dog tax is CHF 120 per year. It falls due every year in May. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_wohlen_hundekontrolle"
+        "ag_wohlen_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {
@@ -40,7 +42,8 @@
       "wert": "pick it up, fixed penalty CHF 100",
       "text": "On public land you pick up your dog's mess and dispose of it appropriately (Polizeireglement, § 26). The list of fixed penalties in the Polizeireglement states CHF 100 for this. The fixed penalty of CHF 100 for dog mess left lying applies throughout the canton (Verordnung über das Ordnungsbussenverfahren (OBVV) (Fixed Penalty Procedure Ordinance), Annex 1 item 2.2).",
       "quellen": [
-        "ag_wohlen_polr"
+        "ag_wohlen_polr",
+        "ag_obvv"
       ]
     },
     {

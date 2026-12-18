@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4001,
   "uebersetzt_aus": "de",
-  "original": "9b30e11115b8",
+  "original": "ea9eac85a895",
   "name": "City of Aarau",
   "ort": "Aarau",
   "in_ort": "in the city of Aarau",
@@ -46,8 +46,8 @@
     },
     {
       "titel": "Dog mess",
-      "wert": "pick it up, fixed penalty CHF 100",
-      "text": "You make sure that your dog does not soil public land or other people's private land. You pick up the dog mess and dispose of it. The fixed penalty for dog mess left lying is CHF 100 and applies throughout the canton (Verordnung über das Ordnungsbussenverfahren (OBVV) (Fixed Penalty Procedure Ordinance), Annex 1 item 2.2).",
+      "wert": "pick it up, fixed penalty CHF 40 (city) and CHF 100 (canton)",
+      "text": "You make sure that your dog does not soil public land or other people's private land. You pick up the dog mess and dispose of it. The list of fixed penalties in the city's Polizeiverordnung (in force since 1 January 2023) states CHF 40 for this. The cantonal fixed penalty for dog mess left lying is CHF 100 and applies throughout the canton (Verordnung über das Ordnungsbussenverfahren (OBVV) (Fixed Penalty Procedure Ordinance), Annex 1 item 2.2). The sources therefore give two amounts. Ask the city which one is applied.",
       "quellen": [
         "ag_aarau_polvo",
         "ag_obvv"

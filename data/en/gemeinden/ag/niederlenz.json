@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4204,
   "uebersetzt_aus": "de",
-  "original": "9257b9e24e56",
+  "original": "f107c3d2637e",
   "name": "Niederlenz",
   "ort": "Niederlenz",
   "in_ort": "in Niederlenz",
@@ -11,9 +11,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120 a year, reference date 30 April",
-      "text": "The dog tax is CHF 120 per year and dog. The municipality collects it in May, with 30 April as the reference date. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16).",
+      "text": "The dog tax is CHF 120 per year and dog. The municipality collects it in May, with 30 April as the reference date. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_niederlenz_hundekontrolle"
+        "ag_niederlenz_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {
