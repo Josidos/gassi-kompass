@@ -89,7 +89,7 @@ def erkunden(pfad):
         sp = spalten(con, n)
         print(f"\n== {n} ({anzahl} Objekte)\n   Spalten: {', '.join(sp)}")
         for s in sp:
-            if s.lower() in ("objektart", "wanderwege", "belagsart", "kunstbaute", "verkehrsbeschraenkung"):
+            if s.lower() in ("objektart", "wanderwege", "belagsart", "kunstbaute", "verkehrsbeschraenkung", "verlauf"):
                 werte = con.execute(f'SELECT "{s}", count(*) FROM "{n}" GROUP BY 1 ORDER BY 2 DESC LIMIT 40').fetchall()
                 print(f"   {s}: " + "; ".join(f"{w}={c}" for w, c in werte))
 
@@ -125,10 +125,12 @@ def bauen(pfad, ziel, gebiet=None):
         t_fl = ebene(con, "fliessgewaesser")
     except SystemExit:
         pass
-    if t_fl:  # nur Flüsse und Bäche mit Namen, keine Trockenrinnen und Leitungen
+    if t_fl:  # nur Flüsse und Bäche mit Namen und an der Oberfläche, keine Trockenrinnen, Leitungen, Eindolungen
         sfl = {x.lower(): x for x in spalten(con, t_fl)}
         wasser += [force_2d(from_wkb(b)) for _, b in lies(con, t_fl, gebiet=wgebiet,
-                   wo=f'"{sfl["objektart"]}" = \'Fliessgewaesser\' AND "{sfl["name"]}" IS NOT NULL') if b]
+                   wo=f'"{sfl["objektart"]}" = \'Fliessgewaesser\' AND "{sfl["name"]}" IS NOT NULL'
+                      f' AND lower(coalesce("{sfl["verlauf"]}", \'\')) NOT LIKE \'%unterirdisch%\''
+                      f' AND lower(coalesce("{sfl["verlauf"]}", \'\')) NOT LIKE \'%eingedolt%\'') if b]
     print(f"Wald {len(wald)}, Park {len(park)}, Wasser {len(wasser)} Objekte")
     baum = {k: (STRtree(v) if v else None, v) for k, v in (("wald", wald), ("park", park), ("wasser", wasser))}
 
