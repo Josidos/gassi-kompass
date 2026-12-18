@@ -1,0 +1,46 @@
+{
+  "id": "eglisau",
+  "kanton": "zh",
+  "bfs": 55,
+  "uebersetzt_aus": "de",
+  "original": "e0efa2ee113c",
+  "name": "Municipality of Eglisau",
+  "ort": "Eglisau",
+  "in_ort": "in Eglisau",
+  "einleitung": "In Eglisau, dog owners register their dog with the Geschäftskreis Bevölkerungsdienste & Sicherheit (population services and security department). Further rules are in the municipality's Polizeiverordnung (police ordinance) of 17 June 2021.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 130 per year",
+      "text": "The annual charge for dogs in Eglisau is CHF 130. You receive an invoice for it. You pay half of the charge if you take on the dog only after 30 June or if it only turns three months old after that date. If you give the dog away before 30 June or it dies, half is refunded.",
+      "quellen": [
+        "zh_eglisau_hunde",
+        "zh_eglisau_gebuehrentarif"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within ten days with the municipality",
+      "text": "You register your dog with the municipality of residence within ten days if it is older than three months. Registration is made in person at the counter of the Geschäftskreis Bevölkerungsdienste & Sicherheit or by e-mail to bevoelkerung@eglisau.ch. You also report a transfer to another person and the death of the dog within ten days.",
+      "quellen": [
+        "zh_eglisau_hunde"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "Salzhausplatz and Badiareal",
+      "text": "Bringing dogs onto the Salzhausplatz and the Badiareal is prohibited. You may only walk your dog there on a leash (lead) on the gravel path (Polizeiverordnung, art. 31).",
+      "quellen": [
+        "zh_eglisau_polizeiverordnung"
+      ]
+    },
+    {
+      "titel": "Farmland",
+      "wert": "no dogs running free in crops",
+      "text": "During the growing season, you must not let your dog run free in crops (Polizeiverordnung, art. 24).",
+      "quellen": [
+        "zh_eglisau_polizeiverordnung"
+      ]
+    }
+  ]
+}

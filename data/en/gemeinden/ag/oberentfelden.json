@@ -1,0 +1,37 @@
+{
+  "id": "oberentfelden",
+  "kanton": "ag",
+  "bfs": 4010,
+  "uebersetzt_aus": "de",
+  "original": "ae90e785f52f",
+  "name": "Municipality of Oberentfelden",
+  "ort": "Oberentfelden",
+  "in_ort": "in Oberentfelden",
+  "einleitung": "The rules on dogs are in the Polizeiverordnung (police ordinance), which Oberentfelden shares with other contracting municipalities.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "in built-up areas on streets and squares",
+      "text": "Within built-up areas, you keep your dog on a leash (lead) on streets and squares. You must not let it run around unsupervised. Anyone who does not comply is punished. Status of the ordinance: 1 January 2023.",
+      "quellen": [
+        "ag_oberentfelden_polvo"
+      ]
+    },
+    {
+      "titel": "Barking dogs",
+      "wert": "dogs that bark constantly",
+      "text": "You keep dogs that bark constantly inside the building. Anyone who does not do so is punished.",
+      "quellen": [
+        "ag_oberentfelden_polvo"
+      ]
+    },
+    {
+      "titel": "Allotment gardens",
+      "wert": "leash in the allotment gardens",
+      "text": "Keeping animals is prohibited in the municipality's allotment gardens (Bündten). You keep dogs on a leash there. The regulation came into force on 1 September 1999.",
+      "quellen": [
+        "ag_oberentfelden_pflanzgarten"
+      ]
+    }
+  ]
+}

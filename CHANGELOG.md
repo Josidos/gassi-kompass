@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-19: Oberentfelden, Eglisau, Bezeichnung «Version»
+
+- 2 weitere Gemeinden, jetzt 609: Oberentfelden, Eglisau. Prüfer strich die Kot-Karten (Kantonsrecht AG HuV § 7, ZH HuG § 13); Niederglatt zurückgestellt (Friedhof und Kot sind ZH-Kantonsrecht).
+- 18 FR/IT-Seiten schrieben «Stand:», jetzt «Version:» bzw. «Versione:»; Prüfsummen der 51 Übersetzungen nachgeführt (Prüfer: nur das Feld `original` geändert).
+- Übersetzungen durch Sonnet, OmniRoute-Zweitfassung (4 von 6 geliefert) ohne Abweichung.
+- Nicht gelungen: 33 weitere Kandidaten hatten zu wenig lokale Angaben.
+
 ## 2026-12-18 (nachts, 2): Grundsatz Inkrafttreten
 
 - 6 weitere Gemeinden, jetzt 607: Cudrefin, Ferreyres, Rances, Grandfontaine, Les Bois, Montfaucon.

@@ -1,0 +1,37 @@
+{
+  "id": "oberentfelden",
+  "kanton": "ag",
+  "bfs": 4010,
+  "uebersetzt_aus": "de",
+  "original": "ae90e785f52f",
+  "name": "Oberentfelden",
+  "ort": "Oberentfelden",
+  "in_ort": "a Oberentfelden",
+  "einleitung": "Le norme sui cani si trovano nella Polizeiverordnung (ordinanza di polizia), che Oberentfelden condivide con altri Comuni convenzionati.",
+  "karten": [
+    {
+      "titel": "Guinzaglio",
+      "wert": "nell'area edificata su strade e piazze",
+      "text": "Nell'area edificata tieni il tuo cane al guinzaglio su strade e piazze. Non devi lasciarlo correre senza sorveglianza. Chi non rispetta questa regola viene punito. Stato dell'ordinanza: 1° gennaio 2023.",
+      "quellen": [
+        "ag_oberentfelden_polvo"
+      ]
+    },
+    {
+      "titel": "Abbaiare",
+      "wert": "cani che abbaiano di continuo",
+      "text": "I cani che abbaiano di continuo li tieni all'interno dell'edificio. Chi non lo fa viene punito.",
+      "quellen": [
+        "ag_oberentfelden_polvo"
+      ]
+    },
+    {
+      "titel": "Orti",
+      "wert": "guinzaglio negli orti",
+      "text": "Negli orti del Comune (Bündten) la detenzione di animali è vietata. Qui tieni i cani al guinzaglio. Il regolamento è entrato in vigore il 1° settembre 1999.",
+      "quellen": [
+        "ag_oberentfelden_pflanzgarten"
+      ]
+    }
+  ]
+}
