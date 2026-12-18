@@ -1,0 +1,63 @@
+{
+  "id": "latena",
+  "kanton": "ne",
+  "bfs": 6513,
+  "uebersetzt_aus": "fr",
+  "original": "207c247227c6",
+  "name": "Laténa",
+  "ort": "Laténa",
+  "in_ort": "in Laténa",
+  "einleitung": "Laténa regelt die polizeilichen Vorschriften über Hunde in Kapitel 10 seines règlement de police (Polizeireglement, März 2025). Der Betrag der Steuer steht im règlement sur les taxes et émoluments communaux (Reglement über die Gemeindetaxen und Gebühren, Stand 18. März 2026). Die Seite «Chiens» (Hunde) der Gemeinde verweist auf diese Texte.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Jahr",
+      "text": "Die jährliche Steuer beträgt CHF 100 pro Hund. Sie umfasst den Anteil des Kantons, jenen der Gemeinde und die Registrierungskosten (RPTEC, Art. 62, vom 11. Dezember 2025, Stand 18. März 2026). Das Polizeireglement sieht für gewisse Hunde eine Befreiung vor, zum Beispiel für Hunde unter drei Monaten, Assistenzhunde und Polizeihunde (Art. 98). Die Steuer ist jährlich und unteilbar. Sie wird um die Hälfte ermässigt, wenn der Hund im ersten Halbjahr stirbt, und es ist keine Steuer geschuldet, wenn die Voraussetzungen im zweiten Halbjahr erfüllt sind (Art. 97).",
+      "quellen": [
+        "ne_latena_rptec",
+        "ne_latena_rpol"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "auf der Gemeindeverwaltung, Accueil de la population",
+      "text": "Wenn du in Laténa wohnst und einen Hund hältst, musst du ihn bei der Gemeinde anmelden und die jährliche Steuer bezahlen (Art. 96). Die Accueil de la population (Empfang der Bevölkerung) befindet sich an der Grand'Rue 35, 2072 Saint-Blaise (Tel. +41 32 886 65 20). Der Tierarzt setzt dem Hund vor dem Alter von 3 Monaten einen Mikrochip ein. Für die Registrierung in AMICUS gibst du deine Identifikationsnummer an.",
+      "quellen": [
+        "ne_latena_chiens",
+        "ne_latena_rpol"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Seeweg ganzjährig",
+      "text": "Auf dem Seeweg müssen deine Hunde das ganze Jahr über an der Leine geführt werden (Art. 102). Allgemein musst du deinen Hund jederzeit mit Stimme oder Geste unter Kontrolle haben. Sonst muss er an der Leine geführt werden. Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden (Art. 101). Es ist verboten, Hunde streunen oder stöbern zu lassen oder Wildtiere zu verfolgen oder zu jagen.",
+      "quellen": [
+        "ne_latena_rpol"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Strände, Ufer, Sport- und Spielplätze",
+      "text": "Vom 1. April bis 30. September ist der Zutritt für Hunde, ausser mit besonderer Bewilligung, in den Badezonen von La Ramée und Chalvaire (einschliesslich der Molen) sowie am Strand von La Tène und auf der Rasenfläche zwischen den Chalets und dem See verboten. In Hauterive und Saint-Blaise ist an den Ufern südlich der BLS-Linie, von der Rue de la Musinière bis zur westlichen Gemeindegrenze, die Anwesenheit von Hunden auf den Rasenflächen und an den Seeufern verboten. Nur die Fusswege dürfen benutzt werden, die Hunde sind dabei an der Leine zu führen. Einige Zonen bleiben zugänglich, zum Beispiel das Brachland südwestlich der Autobahn, ganzjährig und ohne Leine. Am Hauptstrand von Saint-Blaise sind Hunde vom 1. November bis 31. März an der Leine zugelassen und vom 1. April bis 31. Oktober verboten. Sport- und Spielplätze, Schulhausplätze, Rasenflächen und Blumenbeete sind für Hunde verboten (Art. 102). Die Gemeinde bringt in den Zonen mit besonderer Regelung Pläne an.",
+      "quellen": [
+        "ne_latena_rpol"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "nicht verschmutzen, reinigen",
+      "text": "Du sorgst dafür, dass dein Hund weder den öffentlichen Grund noch Wiesen, Weiden und Reben verschmutzt. Andernfalls ergreifst du alle zweckmässigen Massnahmen, um die Stelle zu reinigen. Die Gemeinde stellt die nötigen Mittel für das Einsammeln des Kots bereit (canisettes, Robidog). Zuwiderhandelnde werden im vereinfachten Anzeigeverfahren angezeigt (Art. 104).",
+      "quellen": [
+        "ne_latena_rpol"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 200, wenn die Steuer nicht bezahlt ist",
+      "text": "Hast du die Hundesteuer nicht innert der gesetzten Frist bezahlt, riskierst du eine Busse von CHF 200. Die Gemeinden sind für den Ausspruch der Sanktion zuständig (Polizeireglement, Art. 99).",
+      "quellen": [
+        "ne_latena_rpol"
+      ]
+    }
+  ]
+}

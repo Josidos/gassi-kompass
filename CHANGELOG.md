@@ -2,6 +2,11 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, Stapel 13 und 14
+
+- 10 weitere Gemeinden in vier Sprachen, jetzt 423: Dittingen, Luzein, Laténa, L'Isle, Fislisbach, Liedertswil, Thürnen, Rechthalten, Fräschels, Lungern.
+- Zu wenig lokale Angaben: Buch (SH), Homburg, Cugy (VD), Obergerlafingen, Neuendorf, Elsau, Ergisch, Bowil, Oberembrach, Bofflens, Vuarrens und Boussens (Reglement ohne lesbaren Genehmigungsvermerk), Suchy, Bercher, Saint-Gingolph, Rochefort, La Chaux-du-Milieu, Rubigen, Münchenwiler, Widnau, Balgach, Noble-Contrée.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 12
 
 - 4 weitere Gemeinden in vier Sprachen, jetzt 413: Niederrohrdorf, Saint-Martin (VS), Sainte-Croix, Ballens.
@@ -41,12 +46,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Ropraz: Leinenzeit im Wald aus dem Reglement 2004 (15. April bis 30. Juni) weggelassen, weil heute die längere Kantonsregel gilt.
 - Bubendorf, Hermenches: zwei Beträge mit Beleg (Merkblatt und Reglement, Seite der Gemeinde mit Betrag 2026).
 - Zu wenig belegte lokale Angaben, keine Seite: Saint-Prex, Essertines-sur-Yverdon, Chéserex, Saint-Livres (VD); Grimisuat (VS); Vinelz (BE); Oberhof, Gansingen (AG); Pfyn (TG).
-
-## 2026-12-18, Nacht: Alle Gemeinden, Stapel 5
-
-- Neu, in allen vier Sprachen, 26 Gemeinden: Konolfingen, Scheuren, Ipsach, Diemtigen, Cortébert, Bolligen, Lützelflüh (BE); Niederwil, Olsberg, Jonen, Schlossrued, Besenbüren, Oberwil-Lieli, Bözberg, Veltheim, Bünzen (AG); Chalais, Raron (VS); Gryon, Trey, Vich (VD); Courtepin, Cugy (FR); Basse-Vendline (JU); Les Ponts-de-Martel (NE); Airolo (TI). Damit 340 Gemeinden.
-- Zwei Beträge mit Beleg: Cugy (Website CHF 60, Reglement 2008 CHF 100), Oberwil-Lieli (Kot-Busse Website CHF 100, Polizeireglement 2010 CHF 50), Trey (Gemeinde CHF 50 und Kanton CHF 60).
-- Basse-Vendline: Bussen-Karte weggelassen, weil das Reglement der früheren Gemeinde Bonfol (2005) stammt und seine Geltung für die ganze Gemeinde unklar ist.
-- Zu wenig belegte lokale Angaben, keine Seite: Arbaz (VS, neues Polizeireglement erst Entwurf); Ermatingen, Steckborn, Lommis, Sommeri (TG); Erlenbach (ZH); Hemishofen (SH).
-- Versuch, die Übersetzungen über OmniRoute zu erstellen: 6 von 6 Aufträgen gescheitert (Anbieter mit 403 gesperrt oder Zeitüberschreitung). Übersetzt wie bisher mit Claude.
 

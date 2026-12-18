@@ -1,0 +1,62 @@
+{
+  "id": "fislisbach",
+  "kanton": "ag",
+  "bfs": 4027,
+  "uebersetzt_aus": "de",
+  "original": "8775071e657d",
+  "name": "Fislisbach",
+  "ort": "Fislisbach",
+  "in_ort": "in Fislisbach",
+  "einleitung": "In Fislisbach, the joint Polizeireglement (police regulations) of the municipalities of Bellikon, Fislisbach, Mägenwil, Mellingen, Niederrohrdorf, Oberrohrdorf, Remetschwil, Stetten, Tägerig and Wohlenschwil applies. The Einwohnerdienste (residents' registration office) are responsible for dog registration.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 per year, in May",
+      "text": "For a dog older than three months, you pay a dog tax of CHF 120 in Fislisbach every year. The municipality collects it in May each year. The tax pays for running the Robby-Dog bins (replacement, maintenance, emptying) and finances the disposal of dog mess.",
+      "quellen": [
+        "ag_fislisbach_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "Einwohnerdienste, changes within 10 days",
+      "text": "You report changes such as a change of owner or place of residence, a new dog, a change of address or the death of the dog to the Einwohnerdienste within 10 days, in person or by email. At the same time, you enter the change yourself in the AMICUS dog database. First-time owners are registered in AMICUS by the Einwohnerdienste. The Einwohnerdienste are on the raised ground floor of the municipal building at Badenerstrasse 30.",
+      "quellen": [
+        "ag_fislisbach_hundekontrolle",
+        "ag_fislisbach_einwohnerdienste"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "busy roads, school, sports and leisure facilities, playgrounds",
+      "text": "Letting dogs run around unsupervised is prohibited. On busy roads and squares, at school, sports and leisure facilities, on children's playgrounds and in the groundwater protection zones S1 and S2, your dog must be kept on a leash (lead). In the forest and at the forest edge, the higher-ranking cantonal hunting law applies. Status of the Polizeireglement: of 1 May 2009; the rules on leash and access have applied in this version since 1 November 2023.",
+      "quellen": [
+        "ag_fislisbach_polr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries and public buildings",
+      "text": "Taking dogs into cemeteries and public buildings is prohibited. Guide dogs, police dogs and assistance dogs are exempt. The municipal council can grant exceptions. Status of the Polizeireglement: of 1 May 2009; the rules on leash and access have applied in this version since 1 November 2023.",
+      "quellen": [
+        "ag_fislisbach_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "take it with you or dispose of it in bins",
+      "text": "You make sure that public land and other people's private land are not soiled. You take the dog mess with you or dispose of it in the bins provided. Status of the Polizeireglement: of 1 May 2009.",
+      "quellen": [
+        "ag_fislisbach_polr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fine, warning in minor cases",
+      "text": "Breaches of the Polizeireglement are punished with a fine. In minor cases, the fine may be waived and a warning given. If an offence is listed in the catalogue of fixed penalties (Ordnungsbussenkatalog) in the annex, the regional police (Regionalpolizei) can apply the fixed penalty procedure. Status of the Polizeireglement: of 1 May 2009.",
+      "quellen": [
+        "ag_fislisbach_polr"
+      ]
+    }
+  ]
+}

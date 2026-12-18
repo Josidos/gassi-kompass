@@ -1,0 +1,46 @@
+{
+  "id": "luzein",
+  "kanton": "gr",
+  "bfs": 3891,
+  "uebersetzt_aus": "de",
+  "original": "77982831ef79",
+  "name": "Luzein",
+  "ort": "Luzein",
+  "in_ort": "in Luzein",
+  "einleitung": "Luzein regulates dog keeping in the municipality's Polizeigesetz (Police Act) of 1 July 2022, which has applied since 1 December 2022. The dog tax and dog registration are on the municipality's «Hunde» (dogs) page.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 150, further dogs CHF 250",
+      "text": "A tax must be paid for every dog that is older than 3 months and kept in the municipality on 1 January. It is CHF 150 for the first dog and CHF 250 for each additional dog in the same household. Police dogs, avalanche dogs and guide dogs for the blind are exempt from the tax.",
+      "quellen": [
+        "gr_luzein_hunde"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "with the municipality, 10 days",
+      "text": "You report keeping a dog, every change of owner and the death of a dog to the municipality within 10 days (Polizeigesetz, art. 24). Dogs brought into the municipality during the year must be reported to the municipality within 14 days («Hunde» page, undated).",
+      "quellen": [
+        "gr_luzein_polizeigesetz",
+        "gr_luzein_hunde"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "residential area, wildlife quiet zones",
+      "text": "Letting dogs run free unsupervised is prohibited throughout the municipality. Your dog must be kept on a leash (lead) outside «gesichteter Bereiche» (as stated in the law) in the whole residential area, except in your own private area, and in the wildlife quiet zones (Wildruhezonen). Even outside these areas, you must make sure that your dog does not endanger or disturb people or animals in any way (Polizeigesetz, art. 24, in force since 1 December 2022).",
+      "quellen": [
+        "gr_luzein_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove immediately, everywhere",
+      "text": "You must remove dog mess immediately throughout the municipality, on public and on private land (Polizeigesetz, art. 24).",
+      "quellen": [
+        "gr_luzein_polizeigesetz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lisle",
+  "kanton": "vd",
+  "bfs": 5486,
+  "uebersetzt_aus": "fr",
+  "original": "d02d6952e668",
+  "name": "L'Isle",
+  "ort": "L'Isle",
+  "in_ort": "in L'Isle",
+  "einleitung": "L'Isle regulates animal policing in its règlement général de police (general police regulations), adopted by the Conseil communal (municipal parliament) on 30 March 2021 and approved by the department on 2 May 2021. Dogs are registered with the Office de la population (population office).",
+  "karten": [
+    {
+      "titel": "Registration",
+      "wert": "with the Office de la population, within 2 weeks",
+      "text": "You register your dog with the Office de la population within 2 weeks of acquiring it. The vaccination record or the dog's passport must be presented. Registration is also required if the dog is given away as a gift or dies. The registration form must be submitted to the Office de la population. If your dog is already registered, you do not need to re-register it at the start of each year. The municipal administration is at Rue du Château 7, 1148 L'Isle (tel. 021 864 40 70).",
+      "quellen": [
+        "vd_lisle_inscription"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, school playgrounds, school grounds, food shops",
+      "text": "You must take all appropriate measures to prevent your animal from entering cemeteries, school playgrounds and school grounds and food shops (règlement de police, art. 78). For taking a dog into a cemetery, the fixed penalty provided for is CHF 70.",
+      "quellen": [
+        "vd_lisle_police"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil, pick up immediately",
+      "text": "You must take all appropriate measures to prevent your animal from soiling public roads, pavements, parks and promenades. Animal owners who clean up the mess immediately are not liable to punishment (règlement de police, art. 78).",
+      "quellen": [
+        "vd_lisle_police"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 70 in a cemetery, CHF 150 for excrement",
+      "text": "The police regulations provide for fixed penalties. On public land or in its vicinity, depositing, spreading or pouring human or animal excrement costs CHF 150. Taking dogs or other animals into a cemetery or columbarium costs CHF 70.",
+      "quellen": [
+        "vd_lisle_police"
+      ]
+    }
+  ]
+}

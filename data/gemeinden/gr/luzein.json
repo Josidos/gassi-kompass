@@ -1,0 +1,45 @@
+{
+  "id": "luzein",
+  "kanton": "gr",
+  "name": "Luzein",
+  "ort": "Luzein",
+  "in_ort": "in Luzein",
+  "einleitung": "Luzein regelt die Hundehaltung im Polizeigesetz der Gemeinde vom 1. Juli 2022, das seit dem 1. Dezember 2022 gilt. Hundesteuer und Hunderegistrierung stehen auf der Seite «Hunde» der Gemeinde.",
+  "bfs": 3891,
+  "geprueft": "2026-12-18",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 150, weitere Hunde CHF 250",
+      "text": "Für jeden Hund, der älter als 3 Monate ist und am 1. Januar auf dem Gemeindegebiet gehalten wird, ist eine Steuer zu entrichten. Sie beträgt CHF 150 für den ersten Hund und CHF 250 für jeden weiteren Hund im gleichen Haushalt. Polizei-, Lawinen- und Blindenhunde sind steuerfrei.",
+      "quellen": [
+        "gr_luzein_hunde"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde melden, 10 Tage",
+      "text": "Das Halten von Hunden, jeden Halterwechsel und den Tod eines Hundes meldest du der Gemeinde innerhalb von 10 Tagen (Polizeigesetz, Art. 24). Hunde, die im Laufe des Jahres in die Gemeinde eingeführt werden, sind der Gemeinde innert 14 Tagen zu melden (Seite «Hunde», ohne Datum).",
+      "quellen": [
+        "gr_luzein_polizeigesetz",
+        "gr_luzein_hunde"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Wohngebiet, Wildruhezonen",
+      "text": "Auf dem ganzen Gemeindegebiet ist es untersagt, Hunde ohne Aufsicht frei laufen zu lassen. An die Leine gehört dein Hund ausserhalb «gesichteter Bereiche» (so im Gesetz) im gesamten Wohngebiet, ausser im eigenen privaten Bereich, und in den Wildruhezonen. Auch ausserhalb dieser Gebiete musst du sicherstellen, dass Mensch und Tier durch deinen Hund in keiner Weise gefährdet oder belästigt werden (Polizeigesetz, Art. 24, in Kraft seit 1. Dezember 2022).",
+      "quellen": [
+        "gr_luzein_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort beseitigen, überall",
+      "text": "Hundekot musst du auf dem gesamten Gemeindegebiet, auf öffentlichem und auf privatem Grund, unverzüglich beseitigen (Polizeigesetz, Art. 24).",
+      "quellen": [
+        "gr_luzein_polizeigesetz"
+      ]
+    }
+  ]
+}

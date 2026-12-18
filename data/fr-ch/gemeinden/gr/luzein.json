@@ -1,0 +1,46 @@
+{
+  "id": "luzein",
+  "kanton": "gr",
+  "bfs": 3891,
+  "uebersetzt_aus": "de",
+  "original": "77982831ef79",
+  "name": "Luzein",
+  "ort": "Luzein",
+  "in_ort": "à Luzein",
+  "einleitung": "Luzein règle la détention des chiens dans la Polizeigesetz (loi de police) de la commune du 1er juillet 2022, en vigueur depuis le 1er décembre 2022. L'impôt sur les chiens et l'enregistrement des chiens figurent sur la page «Hunde» (chiens) de la commune.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 150, chaque chien supplémentaire CHF 250",
+      "text": "Un impôt est dû pour chaque chien âgé de plus de 3 mois et détenu sur le territoire communal au 1er janvier. Il s'élève à CHF 150 pour le premier chien et à CHF 250 pour chaque chien supplémentaire du même ménage. Les chiens de police, d'avalanche et d'aveugle sont exonérés de l'impôt.",
+      "quellen": [
+        "gr_luzein_hunde"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la commune, dans les 10 jours",
+      "text": "Vous annoncez à la commune la détention d'un chien, tout changement de détenteur et la mort d'un chien dans un délai de 10 jours (Polizeigesetz, art. 24). Les chiens introduits dans la commune en cours d'année doivent être annoncés à la commune dans un délai de 14 jours (page «Hunde», sans date).",
+      "quellen": [
+        "gr_luzein_polizeigesetz",
+        "gr_luzein_hunde"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "zone d'habitation, zones de tranquillité pour la faune",
+      "text": "Sur tout le territoire communal, il est interdit de laisser les chiens courir librement sans surveillance. Votre chien doit être tenu en laisse en dehors des «gesichteter Bereiche» (ainsi dans la loi), dans toute la zone d'habitation, sauf dans votre propre domaine privé, et dans les zones de tranquillité pour la faune. Même en dehors de ces zones, vous devez veiller à ce que votre chien ne mette en danger ni ne dérange en aucune façon les personnes et les animaux (Polizeigesetz, art. 24, en vigueur depuis le 1er décembre 2022).",
+      "quellen": [
+        "gr_luzein_polizeigesetz"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "éliminer immédiatement, partout",
+      "text": "Vous devez éliminer sans délai les crottes de chien sur tout le territoire communal, sur terrain public comme sur terrain privé (Polizeigesetz, art. 24).",
+      "quellen": [
+        "gr_luzein_polizeigesetz"
+      ]
+    }
+  ]
+}

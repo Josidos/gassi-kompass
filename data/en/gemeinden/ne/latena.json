@@ -1,0 +1,63 @@
+{
+  "id": "latena",
+  "kanton": "ne",
+  "bfs": 6513,
+  "uebersetzt_aus": "fr",
+  "original": "207c247227c6",
+  "name": "Laténa",
+  "ort": "Laténa",
+  "in_ort": "in Laténa",
+  "einleitung": "Laténa regulates the policing of dogs in chapter 10 of its règlement de police (police regulations, March 2025). The amount of the tax is in the règlement sur les taxes et émoluments communaux (regulations on municipal taxes and fees, as at 18 March 2026). The municipality's «Chiens» (dogs) page refers to these texts.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per year",
+      "text": "The annual tax is CHF 100 per dog. It includes the canton's share, the municipality's share and the registration costs (RPTEC, art. 62, of 11 December 2025, as at 18 March 2026). The police regulations provide an exemption for certain dogs, for example dogs under three months old, assistance dogs and police dogs (art. 98). The tax is annual and indivisible. It is reduced by half if the dog dies during the first half of the year, and no tax is due if the conditions are met in the second half (art. 97).",
+      "quellen": [
+        "ne_latena_rptec",
+        "ne_latena_rpol"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal office, Accueil de la population",
+      "text": "If you live in Laténa and keep a dog, you must register it with the municipality and pay the annual tax (art. 96). The Accueil de la population (population reception desk) is at Grand'Rue 35, 2072 Saint-Blaise (tel. +41 32 886 65 20). The vet implants a microchip before the dog is 3 months old. For registration in AMICUS, you give your identification number.",
+      "quellen": [
+        "ne_latena_chiens",
+        "ne_latena_rpol"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "lake path all year",
+      "text": "On the lake path, your dogs must be kept on a leash (lead) all year (art. 102). More generally, you must be able to control your dog at all times by voice or gesture. Otherwise it must be kept on a leash. From 15 April to 30 June, dogs must be kept on a leash in the forest (art. 101). It is prohibited to let dogs stray, search for, chase or hunt wild animals.",
+      "quellen": [
+        "ne_latena_rpol"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "beaches, shores, sports grounds and playgrounds",
+      "text": "From 1 April to 30 September, dogs are not allowed, except with a special permit, in the bathing areas of La Ramée and Chalvaire (including the piers) or on La Tène beach and the grassed area between the chalets and the lake. In Hauterive and Saint-Blaise, on the shores south of the BLS line, from the Rue de la Musinière to the western boundary of the municipality, dogs are banned from the grassed areas and the lake shores. Only the footpaths may be used, with dogs on a leash. Some areas remain accessible, for example the waste ground south-west of the motorway, all year and without a leash. At the main beach in Saint-Blaise, dogs are allowed on a leash from 1 November to 31 March and banned from 1 April to 31 October. Sports grounds, playgrounds, school yards, grassed areas and flower beds are banned for dogs (art. 102). The municipality puts up maps in the areas subject to special rules.",
+      "quellen": [
+        "ne_latena_rpol"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "do not soil, clean up",
+      "text": "You make sure that your dog does not soil public land, or meadows, pastures and vineyards. Otherwise, you take all appropriate measures to clean the spot. The municipality provides the necessary means for collecting dog mess (canisettes, Robidog). Offenders are reported under the simplified reporting procedure (art. 104).",
+      "quellen": [
+        "ne_latena_rpol"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 200 if the tax is not paid",
+      "text": "If you have not paid the dog tax by the set deadline, you are liable to a fine of CHF 200. The municipalities are responsible for imposing the sanction (police regulations, art. 99).",
+      "quellen": [
+        "ne_latena_rpol"
+      ]
+    }
+  ]
+}
