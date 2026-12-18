@@ -1,0 +1,36 @@
+{
+  "id": "safenwil",
+  "kanton": "ag",
+  "bfs": 4283,
+  "name": "Safenwil",
+  "ort": "Safenwil",
+  "in_ort": "in Safenwil",
+  "geprueft": "2026-12-18",
+  "einleitung": "In Safenwil gilt das Polizeireglement der Vertragsgemeinden der Regionalpolizei Zofingen vom 1. Juli 2014. Der Ordnungsbussenkatalog dazu hat den Stand 1. Januar 2020.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Rad- und Gehwege, Plätze, Friedhof, Spiel-, Sport-, Schul- und Parkanlagen",
+      "text": "Nach dem Polizeireglement vom 1. Juli 2014 führst du deinen Hund auf verkehrsreichen Strassen, auf Rad- und Gehwegen sowie Plätzen, auf dem Friedhof und in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen an der Leine. Es ist verboten, Hunde unbeaufsichtigt laufen zu lassen. Im Wald gilt das Jagdrecht.",
+      "quellen": [
+        "ag_safenwil_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und zweckmässig beseitigen",
+      "text": "Nach dem Polizeireglement vom 1. Juli 2014 sorgst du als Tierhalter dafür, dass ausserhalb besonders eingerichteter Plätze der öffentliche und fremde private Grund nicht durch deinen Hund verunreinigt wird. Du bist verpflichtet, den Kot einzusammeln und zweckmässig zu beseitigen.",
+      "quellen": [
+        "ag_safenwil_polr"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "je CHF 100",
+      "text": "Der Ordnungsbussenkatalog (Stand 1. Januar 2020) nennt je CHF 100 für das Mitführen eines nicht an der Leine geführten Hundes auf verkehrsreichen Strassen, im Friedhof und auf Spiel-, Sport- und Schulanlagen sowie für die Verletzung der Aufnahme- und Entsorgungspflicht von Hundekot. Auf der Stelle zahlen oder per Bussenzettel ist möglich.",
+      "quellen": [
+        "ag_safenwil_polr"
+      ]
+    }
+  ]
+}

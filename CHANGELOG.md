@@ -2,6 +2,11 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-18: Alle Gemeinden, Stapel 21 bis 23
+
+- 17 weitere Gemeinden in vier Sprachen, jetzt 478: Lavertezzo, Giornico, Leuggern, Tägerig, Zufikon, Rudolfstetten-Friedlisberg, Röschenz, Brislach, Wassen, Realp, Bottens, Vufflens-la-Ville, Yvorne, Safenwil, Berikon, Ennetbaden, Wittinsburg (Übersetzung durch Codex, gelesen).
+- Zu wenig lokale Angaben: 39 Gemeinden, darunter Aigle und Chavannes-de-Bogis (Genehmigungsdatum unlesbar), La Brillaz, Hermance, Villmergen, Lindau, Russikon. Bei mehreren liegt das Reglement nur als Scan ohne Text vor.
+
 ## 2026-12-18: Alle Gemeinden, Stapel 20
 
 - 8 weitere Gemeinden in vier Sprachen, jetzt 461: Kaiseraugst, Hägglingen, Birmenstorf (AG), Fläsch, Roveredo (GR), Lauwil, Rickenbach (BL), Delley-Portalban.
@@ -36,9 +41,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 
 - 4 weitere Gemeinden in vier Sprachen, jetzt 413: Niederrohrdorf, Saint-Martin (VS), Sainte-Croix, Ballens.
 - Zu wenig lokale Angaben: Bischofszell, Zollikon, Suhr, Forel (Lavaux), Oulens-sous-Echallens (Reglement ohne Genehmigungsvermerk), Urtenen-Schönbühl, Vico Morcote (eigene Ordinanza vom 26.02.2026 nicht im Text gefunden), Bussnang, Bottighofen, Egnach, Dottikon, Leuzigen.
-
-## 2026-12-18: Alle Gemeinden, Stapel 10 und 11
-
-- 17 weitere Gemeinden in vier Sprachen, jetzt 409: Schwaderloch, Densbüren, Böztal, Eiken, Zuzgen, Cornol, Froideville, Lonay, Riaz, Boécourt, Pfeffingen, Diegten, Domleschg, Silvaplana, Stetten (AG), Pompaples, Vucherens.
-- Zu wenig lokale Angaben: Bougy-Villars, Bätterkinden, Hefenhofen, Hasle bei Burgdorf, Gebenstorf, Wileroltigen, Walliswil bei Niederbipp, Nidau, Randa, Vernayaz, Montagny (FR), Confignon, Dizy und Allaman (Reglement ohne lesbaren Genehmigungsvermerk), Champéry.
 

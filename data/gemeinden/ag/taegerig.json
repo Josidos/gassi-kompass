@@ -1,0 +1,37 @@
+{
+  "id": "taegerig",
+  "kanton": "ag",
+  "name": "Tägerig",
+  "ort": "Tägerig",
+  "in_ort": "in Tägerig",
+  "bfs": 4077,
+  "geprueft": "2026-12-18",
+  "einleitung": "In Tägerig gilt das Polizeireglement der Gemeinden Bellikon, Fislisbach, Mägenwil, Mellingen, Niederrohrdorf, Oberrohrdorf, Remetschwil, Stetten, Tägerig und Wohlenschwil vom 1. Mai 2009. Für den Friedhof gilt zusätzlich das Bestattungs- und Friedhofreglement, in Kraft seit 1. August 2004.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Wald, Schul-, Sport- und Freizeitanlagen, Spielplätze",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt laufen lassen. An die Leine gehört er auf verkehrsreichen Strassen und Plätzen, im Wald, auf Schul-, Sport- und Freizeitanlagen, auf Kinderspielplätzen und in den Grundwasserschutzzonen S1 und S2. Für den Wald bleiben Ausnahmen des Jagdrechts vorbehalten. Stand: Polizeireglement vom 1. Mai 2009.",
+      "quellen": [
+        "ag_taegerig_polr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe, öffentliche Gebäude",
+      "text": "Hunde mitzuführen ist in Friedhöfen und in öffentlichen Gebäuden verboten. Ausgenommen sind Blindenhunde, Polizeihunde und Hilfshunde «Le Copain». Der Gemeinderat kann Ausnahmen bewilligen. Auf den Grabfeldern ist das Mitführen von Hunden laut Bestattungs- und Friedhofreglement (in Kraft seit 1. August 2004) ebenfalls untersagt. Stand des Polizeireglements: 1. Mai 2009.",
+      "quellen": [
+        "ag_taegerig_polr",
+        "ag_taegerig_friedhof"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "mitnehmen oder im Behälter entsorgen",
+      "text": "Du musst dafür sorgen, dass der öffentliche und fremde private Grund nicht durch deinen Hund verunreinigt wird. Den Hundekot nimmst du mit oder entsorgst ihn in den dafür vorgesehenen Behältern. Stand des Reglements: 1. Mai 2009.",
+      "quellen": [
+        "ag_taegerig_polr"
+      ]
+    }
+  ]
+}

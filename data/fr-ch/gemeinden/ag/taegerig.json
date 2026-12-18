@@ -1,0 +1,38 @@
+{
+  "id": "taegerig",
+  "kanton": "ag",
+  "bfs": 4077,
+  "uebersetzt_aus": "de",
+  "original": "7e2c5cbc9f1d",
+  "name": "Tägerig",
+  "ort": "Tägerig",
+  "in_ort": "à Tägerig",
+  "einleitung": "À Tägerig s'applique le règlement de police (Polizeireglement) commun aux communes de Bellikon, Fislisbach, Mägenwil, Mellingen, Niederrohrdorf, Oberrohrdorf, Remetschwil, Stetten, Tägerig et Wohlenschwil du 1er mai 2009. Pour le cimetière s'applique en outre le Bestattungs- und Friedhofreglement (règlement sur les inhumations et les cimetières), en vigueur depuis le 1er août 2004.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "routes, places, forêt, installations scolaires, sportives et de loisirs, places de jeux",
+      "text": "Vous ne devez pas laisser courir votre chien sans surveillance. Il doit être tenu en laisse sur les routes et places à fort trafic, en forêt, sur les installations scolaires, sportives et de loisirs, sur les places de jeux pour enfants et dans les zones de protection des eaux souterraines S1 et S2. Pour la forêt, les exceptions du droit de la chasse sont réservées. État: Polizeireglement du 1er mai 2009.",
+      "quellen": [
+        "ag_taegerig_polr"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières, bâtiments publics",
+      "text": "Il est interdit d'emmener des chiens dans les cimetières et dans les bâtiments publics. Sont exceptés les chiens d'aveugle, les chiens de police et les chiens d'assistance «Le Copain». Le Conseil communal peut autoriser des exceptions. Sur les carrés de tombes, il est également interdit d'emmener des chiens selon le Bestattungs- und Friedhofreglement (en vigueur depuis le 1er août 2004). État du Polizeireglement: 1er mai 2009.",
+      "quellen": [
+        "ag_taegerig_polr",
+        "ag_taegerig_friedhof"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "emporter ou éliminer dans un conteneur",
+      "text": "Vous veillez à ce que le terrain public et le terrain privé d'autrui ne soient pas souillés par votre chien. Vous emportez les crottes de chien ou vous les éliminez dans les conteneurs prévus à cet effet. État du règlement: 1er mai 2009.",
+      "quellen": [
+        "ag_taegerig_polr"
+      ]
+    }
+  ]
+}

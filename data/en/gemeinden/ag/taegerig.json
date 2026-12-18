@@ -1,0 +1,38 @@
+{
+  "id": "taegerig",
+  "kanton": "ag",
+  "bfs": 4077,
+  "uebersetzt_aus": "de",
+  "original": "7e2c5cbc9f1d",
+  "name": "Tägerig",
+  "ort": "Tägerig",
+  "in_ort": "in Tägerig",
+  "einleitung": "In Tägerig, the joint Polizeireglement (police regulations) of the municipalities of Bellikon, Fislisbach, Mägenwil, Mellingen, Niederrohrdorf, Oberrohrdorf, Remetschwil, Stetten, Tägerig and Wohlenschwil of 1 May 2009 applies. For the cemetery, the Bestattungs- und Friedhofreglement (burial and cemetery regulations), in force since 1 August 2004, also applies.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "roads, squares, forest, school, sports and leisure facilities, playgrounds",
+      "text": "You must not let your dog run around unsupervised. It must be kept on a leash (lead) on busy roads and squares, in the forest, at school, sports and leisure facilities, on children's playgrounds and in the groundwater protection zones S1 and S2. For the forest, exceptions under hunting law still apply. Status: Polizeireglement of 1 May 2009.",
+      "quellen": [
+        "ag_taegerig_polr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemeteries, public buildings",
+      "text": "Taking dogs into cemeteries and public buildings is prohibited. Guide dogs, police dogs and assistance dogs «Le Copain» are exempt. The municipal council can grant exceptions. Taking dogs onto the burial plots is also prohibited according to the Bestattungs- und Friedhofreglement (in force since 1 August 2004). Status of the Polizeireglement: 1 May 2009.",
+      "quellen": [
+        "ag_taegerig_polr",
+        "ag_taegerig_friedhof"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "take it with you or dispose of it in a bin",
+      "text": "You make sure that public land and other people's private land are not soiled by your dog. You take the dog mess with you or dispose of it in the bins provided. Status of the regulations: 1 May 2009.",
+      "quellen": [
+        "ag_taegerig_polr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "berikon",
+  "kanton": "ag",
+  "bfs": 4062,
+  "uebersetzt_aus": "de",
+  "original": "c2bd6b3f8f9f",
+  "name": "Berikon",
+  "ort": "Berikon",
+  "in_ort": "in Berikon",
+  "einleitung": "In Berikon, the municipality's Polizeireglement (police regulations) applies. The municipal council adopted it on 7 December 2009 and partially revised it on 7 September 2026.",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "always on a leash: roads, forest, school grounds, cemetery, nature protection zones",
+      "text": "Under the Polizeireglement (adopted on 7 December 2009, partially revised on 7 September 2026), you always keep your dog on a leash (lead): on busy roads, paths and squares, in the forest and at the forest edge, on the entire school grounds including sports facilities and children's playgrounds, on the church and cemetery grounds and in nature protection zones. Letting dogs run around unsupervised is forbidden. The provisions of higher-ranking legislation, in particular hunting and nature protection legislation, still apply.",
+      "quellen": [
+        "ag_berikon_polr"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "pick up on the whole municipal territory",
+      "text": "Under the Polizeireglement (adopted on 7 December 2009, partially revised on 7 September 2026), you pick up your dog's mess on the entire municipal territory and dispose of it properly. This applies to public land and to the private land of third parties. The municipality makes sure there are enough places to dispose of dog mess.",
+      "quellen": [
+        "ag_berikon_polr"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 100 and CHF 50",
+      "text": "The annex to the Polizeireglement (approved by the municipal council on 7 December 2009) provides a fixed penalty of CHF 100 for letting a dog run around unsupervised and CHF 50 for disregarding the leash requirement.",
+      "quellen": [
+        "ag_berikon_polr"
+      ]
+    }
+  ]
+}

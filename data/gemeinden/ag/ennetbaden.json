@@ -1,0 +1,44 @@
+{
+  "id": "ennetbaden",
+  "kanton": "ag",
+  "bfs": 4026,
+  "name": "Ennetbaden",
+  "ort": "Ennetbaden",
+  "in_ort": "in Ennetbaden",
+  "geprueft": "2026-12-18",
+  "einleitung": "In Ennetbaden gilt das Polizeireglement der Gemeinden Baden, Birmenstorf, Ehrendingen, Ennetbaden, Freienwil, Gebenstorf, Obersiggenthal, Untersiggenthal und Würenlingen vom 1. Januar 2016. Hier gilt der Stand vom 1. Juli 2025.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Schul- und Sportanlagen, verkehrsreiche Strassen, Spiel- und Grünflächen, Wirtschaftslokale",
+      "text": "Nach dem Polizeireglement (Stand 1. Juli 2025) nimmst du deinen Hund im Bereich von Schul- und Sportanlagen, verkehrsreichen Strassen sowie öffentlichen Spiel- und Grünflächen und in Wirtschaftslokalen zwingend an die Leine. Es ist verboten, Hunde unbeaufsichtigt laufen zu lassen.",
+      "quellen": [
+        "ag_ennetbaden_polr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhöfe",
+      "text": "Nach dem Polizeireglement (Stand 1. Juli 2025) darfst du deinen Hund nicht auf Friedhöfe mitnehmen. Ausgenommen sind Blindenhunde und speziell ausgebildete Betreuungshunde.",
+      "quellen": [
+        "ag_ennetbaden_polr"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und in Behältern entsorgen",
+      "text": "Nach dem Polizeireglement (Stand 1. Juli 2025) sammelst du den Hundekot ein und entsorgst ihn in den dafür bestimmten Behältern.",
+      "quellen": [
+        "ag_ennetbaden_polr"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "je CHF 100",
+      "text": "Der Ordnungsbussenkatalog im Anhang zum Polizeireglement (Stand 1. Juli 2025) nennt je CHF 100 für das unbeaufsichtigte Laufenlassen eines Hundes und für das Versäubern von Hunden ohne Einsammeln des Hundekots.",
+      "quellen": [
+        "ag_ennetbaden_polr"
+      ]
+    }
+  ]
+}

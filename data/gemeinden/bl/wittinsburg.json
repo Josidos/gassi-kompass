@@ -1,0 +1,53 @@
+{
+  "id": "wittinsburg",
+  "kanton": "bl",
+  "bfs": 2867,
+  "name": "Wittinsburg",
+  "ort": "Wittinsburg",
+  "in_ort": "in Wittinsburg",
+  "geprueft": "2026-12-17",
+  "einleitung": "In Wittinsburg gilt das Reglement über die Hundehaltung vom 5. Dezember 2017. Die Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft hat es am 5. Februar 2018 genehmigt. Der Gebührentarif im Anhang gilt für das Jahr 2025.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 80 für den ersten Hund (Tarif 2025)",
+      "text": "Die Gemeinde erhebt eine Gebühr pro Haushalt und Jahr. Für das Jahr 2025 gilt: erster Hund CHF 80, zweiter Hund CHF 120, dritter Hund CHF 180. Für jeden weiteren Hund kommen 50 % dazu. Bei Halterwechsel, Wegzug oder Tod des Hundes gibt es keine Rückerstattung. Den Tarif legt die Gemeindeversammlung jährlich fest. Prüfe den Betrag für das laufende Jahr bei der Gemeinde.",
+      "quellen": [
+        "bl_wittinsburg_hundereglement",
+        "bl_wittinsburg_anhang"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 14 Tagen persönlich",
+      "text": "Die Erstanmeldung erfolgt persönlich innert 14 Tagen nach Zuzug oder Erwerb eines Hundes. Du legst dafür unter anderem einen Haftpflichtversicherungsnachweis vor. Jeder Hund muss mit einem Mikrochip gekennzeichnet sein.",
+      "quellen": [
+        "bl_wittinsburg_hundereglement"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Kulturland, Naturschutzgebiete, Setzzeit",
+      "text": "Du führst deinen Hund an der Leine an verkehrsreichen Strassen, auf Kulturland und in Naturschutzgebieten. Vom 1. April bis 31. Juli (Hauptsetz- und Brutzeit) gilt die Leinenpflicht im Wald, an Waldsäumen und im Feldgebiet für Hunde, die nicht unter Kontrolle gehalten werden können und die Wege verlassen. Sie gilt auch auf Anordnung der Kantonstierärztin oder des Kantonstierarztes und des Gemeinderates. Der Gemeinderat kann Plätze und Orte bezeichnen, an denen Hunde an der Leine geführt werden müssen.",
+      "quellen": [
+        "bl_wittinsburg_hundereglement"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Sportanlagen und Spielplätze im Schulareal",
+      "text": "Hunde haben keinen Zutritt auf die Sportanlagen und Spielplätze im Schulareal. Der Gemeinderat kann weitere Plätze und Orte bezeichnen, zu denen Hunde keinen Zutritt haben.",
+      "quellen": [
+        "bl_wittinsburg_hundereglement"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kot beseitigen, Kotsäcke nicht liegen lassen",
+      "text": "Du musst den Kot deines Hundes auf öffentlichem und auf fremdem, privatem Areal beseitigen. Es ist verboten, Kotsäcke liegen zu lassen.",
+      "quellen": [
+        "bl_wittinsburg_hundereglement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "giornico",
+  "kanton": "ti",
+  "bfs": 5073,
+  "uebersetzt_aus": "it",
+  "original": "18c8ed64eae4",
+  "name": "Giornico",
+  "ort": "Giornico",
+  "in_ort": "in Giornico",
+  "einleitung": "In Giornico stehen die Regeln für Hunde in der Ordinanza municipale concernente la custodia dei cani e l'incasso delle tasse (Verordnung des Gemeinderats (Municipio) über die Hundehaltung und den Einzug der Gebühren). Sie wurde vom 1. bis 31. März 2026 an der Gemeindetafel veröffentlicht und gilt seit dem 1. April 2026.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 85 pro Hund und Jahr",
+      "text": "Die Gemeinde erhebt eine jährliche Steuer von CHF 85 für jeden im Hunderegister eingetragenen Hund. Davon gehen CHF 25 an den Tierhilfefonds und CHF 40 an den Kanton. Die Steuer ist innert 30 Tagen nach der Mitteilung zu bezahlen. Sie ist unter anderem nicht geschuldet für Hunde unter 3 Monaten, für Hunde, die vor dem 1. April gestorben sind, und wenn du den Hund nach dem 30. September übernommen hast. Stand: Verordnung in Kraft seit dem 1. April 2026.",
+      "quellen": [
+        "ti_giornico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "Gemeindekanzlei, Tod innert 8 Tagen",
+      "text": "Wenn du zum ersten Mal einen Hund übernimmst, lässt du dich einmalig bei der Gemeindekanzlei deines Wohnorts registrieren. Die Registrierung dient dazu, deine genauen persönlichen Daten in das Hunderegister AMICUS einzutragen. Der Tod des Hundes ist dem Gemeinderat und der Datenbank AMICUS innert 8 Tagen zu melden. Stand: Verordnung in Kraft seit dem 1. April 2026.",
+      "quellen": [
+        "ti_giornico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Schulareale, Sportplätze, öffentliche Parks und Gärten",
+      "text": "Du darfst Hunde nicht unbeaufsichtigt frei herumlaufen lassen, auf öffentlichen Strassen, auf Plätzen, in Schularealen, auf offenen oder eingezäunten Sportplätzen und in öffentlichen Parks und Gärten. Hunde jeder Rasse sind ständig an der Leine zu führen. Ausgenommen sind, während des Einsatzes, die Hunde der Polizei, des Zolls und der Armee, Hunde für Menschen mit Behinderung, Rettungshunde und Jagdhunde. Stand: Verordnung in Kraft seit dem 1. April 2026.",
+      "quellen": [
+        "ti_giornico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "an jedem Ort einsammeln, Beutel in den Behälter",
+      "text": "Den Kot deines Hundes sammelst du an jedem Ort sofort ein, mit den am besten geeigneten Mitteln wie Plastikbeuteln oder einer Schaufel. Du musst dazu immer das nötige Material bei dir haben. Den Kot packst du in die Beutel und wirfst ihn in die dafür vorgesehenen Behälter oder, falls keine vorhanden sind, in die Abfallbehälter. Stand: Verordnung in Kraft seit dem 1. April 2026.",
+      "quellen": [
+        "ti_giornico_ordinanza"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "mindestens CHF 200 für nicht eingesammelten Kot",
+      "text": "Wenn du den Kot deines Hundes nicht einsammelst, beträgt die Mindestbusse CHF 200. Verstösse gegen die Verordnung werden mit Busse bestraft. Stand: Verordnung in Kraft seit dem 1. April 2026.",
+      "quellen": [
+        "ti_giornico_ordinanza"
+      ]
+    }
+  ]
+}

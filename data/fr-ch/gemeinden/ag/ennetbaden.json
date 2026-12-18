@@ -1,0 +1,45 @@
+{
+  "id": "ennetbaden",
+  "kanton": "ag",
+  "bfs": 4026,
+  "uebersetzt_aus": "de",
+  "original": "fd2bd1fe483d",
+  "name": "Ennetbaden",
+  "ort": "Ennetbaden",
+  "in_ort": "à Ennetbaden",
+  "einleitung": "À Ennetbaden s'applique le Polizeireglement (règlement de police) des communes de Baden, Birmenstorf, Ehrendingen, Ennetbaden, Freienwil, Gebenstorf, Obersiggenthal, Untersiggenthal et Würenlingen du 1er janvier 2016. Ici s'applique l'état au 1er juillet 2025.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "installations scolaires et sportives, routes, aires de jeux et espaces verts, établissements publics",
+      "text": "Selon le Polizeireglement (état au 1er juillet 2025), vous devez impérativement tenir votre chien en laisse dans le périmètre des installations scolaires et sportives, des routes à fort trafic ainsi que des aires de jeux et des espaces verts publics et dans les établissements publics. Il est interdit de laisser courir des chiens sans surveillance.",
+      "quellen": [
+        "ag_ennetbaden_polr"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetières",
+      "text": "Selon le Polizeireglement (état au 1er juillet 2025), vous ne devez pas emmener votre chien dans les cimetières. Sont exceptés les chiens d'aveugle et les chiens d'accompagnement spécialement formés.",
+      "quellen": [
+        "ag_ennetbaden_polr"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "ramasser et éliminer dans des conteneurs",
+      "text": "Selon le Polizeireglement (état au 1er juillet 2025), vous ramassez les crottes de chien et les éliminez dans les conteneurs prévus à cet effet.",
+      "quellen": [
+        "ag_ennetbaden_polr"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "CHF 100 chacune",
+      "text": "Le catalogue des amendes d'ordre figurant en annexe du Polizeireglement (état au 1er juillet 2025) prévoit CHF 100 chacune pour le fait de laisser courir un chien sans surveillance et pour le fait de laisser un chien faire ses besoins sans ramasser ses crottes.",
+      "quellen": [
+        "ag_ennetbaden_polr"
+      ]
+    }
+  ]
+}

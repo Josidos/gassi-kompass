@@ -1,0 +1,36 @@
+{
+  "id": "leuggern",
+  "kanton": "ag",
+  "name": "Leuggern",
+  "ort": "Leuggern",
+  "in_ort": "in Leuggern",
+  "bfs": 4313,
+  "geprueft": "2026-12-18",
+  "einleitung": "In Leuggern gilt das Polizeireglement der Gemeinden im Zurzibiet, in Kraft ab 1. Januar 2022. Für den Friedhof gilt das Bestattungs- und Friedhofreglement von Leuggern und Full-Reuenthal vom 22. Mai 2013.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Schul-, Sport- und Friedhofanlagen, Spiel- und Grünflächen, Kurparks, Wald",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt laufen lassen. Bei Begegnungen von Menschen und Tieren gehört er an die Leine, ausgenommen auf privatem Areal, das nicht öffentlich zugänglich ist. Bei Schul-, Sport- und Friedhofanlagen, auf öffentlichen Spiel- und Grünflächen und in Kurparks musst du ihn zwingend an die Leine nehmen. An Orten, die die Gemeinde bezeichnet, führst du ihn ebenfalls an der Leine. Im Wald und am Waldrand gilt die Leine vom 1. April bis 31. Juli. In der übrigen Zeit kannst du ihn auf Waldstrassen unter direkter Aufsicht ohne Leine führen. Stand des Reglements: 1. Januar 2022.",
+      "quellen": [
+        "ag_leuggern_polr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhofareal",
+      "text": "Im Friedhofareal ist das Mitführen und Laufenlassen von Hunden, Katzen und anderen Tieren untersagt. Das steht im Bestattungs- und Friedhofreglement von Leuggern und Full-Reuenthal, das die Gemeindeversammlung Leuggern am 22. Mai 2013 beschlossen hat.",
+      "quellen": [
+        "ag_leuggern_friedhof"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "einsammeln und im Behälter entsorgen",
+      "text": "Du musst den Kot deines Hundes einsammeln und in den dafür bestimmten Behältern entsorgen. Stand des Reglements: 1. Januar 2022.",
+      "quellen": [
+        "ag_leuggern_polr"
+      ]
+    }
+  ]
+}
