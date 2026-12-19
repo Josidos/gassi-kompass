@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4027,
   "uebersetzt_aus": "de",
-  "original": "8775071e657d",
+  "original": "d517410aef39",
   "name": "Fislisbach",
   "ort": "Fislisbach",
   "in_ort": "à Fislisbach",
@@ -12,9 +12,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par an, en mai",
-      "text": "Pour un chien de plus de trois mois, vous payez à Fislisbach chaque année un impôt sur les chiens de CHF 120. La commune le perçoit chaque année en mai. L'impôt sert à gérer les conteneurs Robby-Dog (remplacement, entretien, vidanges) et à financer l'élimination des crottes de chien.",
+      "text": "Pour un chien de plus de trois mois, vous payez à Fislisbach chaque année un impôt sur les chiens de CHF 120. La commune le perçoit chaque année en mai. L'impôt sert à gérer les conteneurs Robby-Dog (remplacement, entretien, vidanges) et à financer l'élimination des crottes de chien. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_fislisbach_hundekontrolle"
+        "ag_fislisbach_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

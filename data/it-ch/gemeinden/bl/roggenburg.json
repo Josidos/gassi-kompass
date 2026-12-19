@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2790,
   "uebersetzt_aus": "de",
-  "original": "b892ceecdc49",
+  "original": "dcabe0ccea3e",
   "name": "Roggenburg",
   "ort": "Roggenburg",
   "in_ort": "a Roggenburg",
@@ -27,9 +27,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "strade molto trafficate, marciapiedi e piazze, aree scolastiche, edifici pubblici, bosco",
-      "text": "Secondo il Hundereglement l'obbligo di guinzaglio vale sulle strade molto trafficate, sui marciapiedi e nelle piazze molto frequentati, in occasione di feste, alle manifestazioni pubbliche, negli edifici pubblici e nelle aree scolastiche. Nel bosco e ai margini del bosco vige un obbligo generale di guinzaglio dal 1° aprile al 31 luglio. Nel resto dell'anno l'obbligo vale per i cani che non possono essere tenuti sotto controllo e che si allontanano dai sentieri. Non puoi lasciare che i cani corrano liberi senza sorveglianza. Il Gemeinderat (esecutivo comunale) può imporre per un cane un obbligo di guinzaglio generale o limitato.",
+      "text": "Secondo il Hundereglement l'obbligo di guinzaglio vale sulle strade molto trafficate, sui marciapiedi e nelle piazze molto frequentati, in occasione di feste, alle manifestazioni pubbliche, negli edifici pubblici e nelle aree scolastiche. Nel bosco e ai margini del bosco vige un obbligo generale di guinzaglio dal 1° aprile al 31 luglio. Nel resto dell'anno l'obbligo vale per i cani che non possono essere tenuti sotto controllo e che si allontanano dai sentieri. Non puoi lasciare che i cani corrano liberi senza sorveglianza. Il Gemeinderat (esecutivo comunale) può imporre per un cane un obbligo di guinzaglio generale o limitato. L'obbligo di guinzaglio nel bosco dal 1° aprile al 31 luglio vale in tutto il Cantone (Wildtier- und Jagdgesetz (legge sulla fauna selvatica e sulla caccia), § 12 cpv. 2).",
       "quellen": [
-        "bl_roggenburg_hundereglement"
+        "bl_roggenburg_hundereglement",
+        "bl_wjg"
       ]
     },
     {
@@ -43,9 +44,10 @@
     {
       "titel": "Escrementi",
       "wert": "rimuovere gli escrementi, tranne nelle toilette per cani",
-      "text": "Secondo il Hundereglement hai l'obbligo di rimuovere gli escrementi del tuo cane sul suolo pubblico o sul suolo privato altrui. Fanno eccezione le toilette per cani.",
+      "text": "Secondo il Hundereglement hai l'obbligo di rimuovere gli escrementi del tuo cane sul suolo pubblico o sul suolo privato altrui. Fanno eccezione le toilette per cani. L'obbligo di raccogliere gli escrementi sul suolo pubblico e sui terreni agricoli vale in tutto il Cantone (Hundegesetz (legge sui cani), § 2 cpv. 6).",
       "quellen": [
-        "bl_roggenburg_hundereglement"
+        "bl_roggenburg_hundereglement",
+        "bl_hug"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2833,
   "uebersetzt_aus": "de",
-  "original": "42618ce54e5b",
+  "original": "a680fc947d50",
   "name": "Seltisberg",
   "ort": "Seltisberg",
   "in_ort": "à Seltisberg",
@@ -29,11 +29,12 @@
     {
       "titel": "Laisse",
       "wert": "routes, installations, forêt pendant la période de reproduction",
-      "text": "Vous tenez votre chien en laisse sur les routes à fort trafic ainsi que sur les terrains de sport, les aires de jeu et les terrains scolaires. Pendant la période principale de mise bas et de nidification, du 1er avril au 31 juillet, il doit être tenu en laisse sans exception en forêt et en lisière. Le reste du temps, l'obligation de laisse s'applique aux chiens que vous ne pouvez pas garder sous contrôle et qui quittent les chemins. Vous ne devez jamais laisser votre chien courir librement sans surveillance. Le Conseil communal peut désigner d'autres lieux soumis à l'obligation de laisse. État du règlement: 1er janvier 2016.",
+      "text": "Vous tenez votre chien en laisse sur les routes à fort trafic ainsi que sur les terrains de sport, les aires de jeu et les terrains scolaires. Pendant la période principale de mise bas et de nidification, du 1er avril au 31 juillet, il doit être tenu en laisse sans exception en forêt et en lisière. Le reste du temps, l'obligation de laisse s'applique aux chiens que vous ne pouvez pas garder sous contrôle et qui quittent les chemins. Vous ne devez jamais laisser votre chien courir librement sans surveillance. Le Conseil communal peut désigner d'autres lieux soumis à l'obligation de laisse. État du règlement: 1er janvier 2016. La laisse obligatoire en forêt du 1er avril au 31 juillet s'applique dans tout le canton (Wildtier- und Jagdgesetz (loi sur la faune sauvage et la chasse), § 12 al. 2).",
       "quellen": [
         "bl_seltisberg_hundereglement",
         "bl_seltisberg_hundewesen",
-        "bl_seltisberg_wildtiere"
+        "bl_seltisberg_wildtiere",
+        "bl_wjg"
       ]
     },
     {
@@ -47,19 +48,21 @@
     {
       "titel": "Crottes de chien",
       "wert": "ramasser et éliminer dans le Robidog",
-      "text": "Vous êtes tenu de ramasser les crottes de votre chien sur les terrains publics et sur les terrains privés appartenant à autrui. Vous éliminez les crottes ramassées dans les poubelles Robidog ou en privé. S'il n'y a pas de poubelles Robidog, vous jetez les sachets dans les poubelles publiques ou les éliminez en privé. Laisser des sachets de crottes sur place est interdit. État du règlement: 1er janvier 2016.",
+      "text": "Vous êtes tenu de ramasser les crottes de votre chien sur les terrains publics et sur les terrains privés appartenant à autrui. Vous éliminez les crottes ramassées dans les poubelles Robidog ou en privé. S'il n'y a pas de poubelles Robidog, vous jetez les sachets dans les poubelles publiques ou les éliminez en privé. Laisser des sachets de crottes sur place est interdit. État du règlement: 1er janvier 2016. L'obligation de ramasser les crottes sur le domaine public et sur les terres agricoles s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 2 al. 6).",
       "quellen": [
         "bl_seltisberg_hundereglement",
-        "bl_seltisberg_hundewesen"
+        "bl_seltisberg_hundewesen",
+        "bl_hug"
       ]
     },
     {
       "titel": "Amendes",
       "wert": "amende jusqu'au montant maximal de la loi sur les communes",
-      "text": "Quiconque enfreint intentionnellement ou par négligence le Hundereglement ou une décision fondée sur celui-ci est puni par le Conseil communal d'une amende allant jusqu'au montant maximal prévu au § 46a du Gemeindegesetz (loi sur les communes). Les sources ne mentionnent pas le montant. Quiconque ne respecte pas l'obligation de laisse en forêt ou en lisière du 1er avril au 31 juillet enfreint le § 38 de la loi cantonale sur la chasse. Cela peut entraîner une amende et une dénonciation auprès du Ministère public.",
+      "text": "Quiconque enfreint intentionnellement ou par négligence le Hundereglement ou une décision fondée sur celui-ci est puni par le Conseil communal d'une amende allant jusqu'au montant maximal prévu au § 46a du Gemeindegesetz (loi sur les communes). Les sources ne mentionnent pas le montant. Quiconque ne respecte pas l'obligation de laisse en forêt ou en lisière du 1er avril au 31 juillet enfreint le § 12 de la loi cantonale sur la faune sauvage et la chasse (Wildtier- und Jagdgesetz). Cela peut entraîner une amende et une dénonciation auprès du Ministère public.",
       "quellen": [
         "bl_seltisberg_hundereglement",
-        "bl_seltisberg_wildtiere"
+        "bl_seltisberg_wildtiere",
+        "bl_wjg"
       ]
     }
   ]

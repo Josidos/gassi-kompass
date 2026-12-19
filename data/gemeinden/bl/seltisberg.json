@@ -28,11 +28,12 @@
     {
       "titel": "Leine",
       "wert": "Strassen, Anlagen, Wald in der Brutzeit",
-      "text": "An der Leine führst du deinen Hund an verkehrsreichen Strassen sowie auf Sportplätzen, Spielplätzen und Schularealen. Während der Hauptsetz- und Brutzeit, vom 1. April bis 31. Juli, gehört er im Wald und an Waldsäumen ausnahmslos an die Leine. In der übrigen Zeit gilt die Leinenpflicht für Hunde, die du nicht unter Kontrolle halten kannst und die die Wege verlassen. Unbeaufsichtigt frei laufen lassen darfst du deinen Hund nie. Der Gemeinderat kann weitere Orte mit Leinenpflicht bezeichnen. Stand des Reglements: 1. Januar 2016.",
+      "text": "An der Leine führst du deinen Hund an verkehrsreichen Strassen sowie auf Sportplätzen, Spielplätzen und Schularealen. Während der Hauptsetz- und Brutzeit, vom 1. April bis 31. Juli, gehört er im Wald und an Waldsäumen ausnahmslos an die Leine. In der übrigen Zeit gilt die Leinenpflicht für Hunde, die du nicht unter Kontrolle halten kannst und die die Wege verlassen. Unbeaufsichtigt frei laufen lassen darfst du deinen Hund nie. Der Gemeinderat kann weitere Orte mit Leinenpflicht bezeichnen. Stand des Reglements: 1. Januar 2016. Die Leinenpflicht im Wald vom 1. April bis 31. Juli gilt im ganzen Kanton (Wildtier- und Jagdgesetz § 12 Abs. 2).",
       "quellen": [
         "bl_seltisberg_hundereglement",
         "bl_seltisberg_hundewesen",
-        "bl_seltisberg_wildtiere"
+        "bl_seltisberg_wildtiere",
+        "bl_wjg"
       ]
     },
     {
@@ -46,19 +47,21 @@
     {
       "titel": "Hundekot",
       "wert": "aufnehmen und im Robidog entsorgen",
-      "text": "Du bist verpflichtet, den Kot deines Hundes auf öffentlichem und auf fremdem privatem Areal zu beseitigen. Den aufgenommenen Kot entsorgst du in den Robidog-Abfallkübeln oder privat. Sind keine Robidog-Kübel vorhanden, wirfst du die Kotsäcke in die öffentlichen Abfallkübel oder entsorgst sie privat. Kotsäcke liegen lassen ist verboten. Stand des Reglements: 1. Januar 2016.",
+      "text": "Du bist verpflichtet, den Kot deines Hundes auf öffentlichem und auf fremdem privatem Areal zu beseitigen. Den aufgenommenen Kot entsorgst du in den Robidog-Abfallkübeln oder privat. Sind keine Robidog-Kübel vorhanden, wirfst du die Kotsäcke in die öffentlichen Abfallkübel oder entsorgst sie privat. Kotsäcke liegen lassen ist verboten. Stand des Reglements: 1. Januar 2016. Die Pflicht, den Kot auf öffentlichem Grund und auf landwirtschaftlich genutztem Land aufzunehmen, gilt im ganzen Kanton (Hundegesetz § 2 Abs. 6).",
       "quellen": [
         "bl_seltisberg_hundereglement",
-        "bl_seltisberg_hundewesen"
+        "bl_seltisberg_hundewesen",
+        "bl_hug"
       ]
     },
     {
       "titel": "Bussen",
       "wert": "Busse bis zum Maximalbetrag des Gemeindegesetzes",
-      "text": "Wer vorsätzlich oder fahrlässig gegen das Hundereglement oder eine darauf gestützte Verfügung verstösst, wird vom Gemeinderat mit einer Busse bis zum Maximalbetrag nach § 46a des Gemeindegesetzes bestraft. Den Betrag nennen die Quellen nicht. Wer im Wald oder an Waldsäumen vom 1. April bis 31. Juli die Leinenpflicht nicht einhält, verstösst gegen § 38 des kantonalen Jagdgesetzes. Das kann zu einer Busse und zur Anzeige bei der Staatsanwaltschaft führen.",
+      "text": "Wer vorsätzlich oder fahrlässig gegen das Hundereglement oder eine darauf gestützte Verfügung verstösst, wird vom Gemeinderat mit einer Busse bis zum Maximalbetrag nach § 46a des Gemeindegesetzes bestraft. Den Betrag nennen die Quellen nicht. Wer im Wald oder an Waldsäumen vom 1. April bis 31. Juli die Leinenpflicht nicht einhält, verstösst gegen § 12 des kantonalen Wildtier- und Jagdgesetzes. Das kann zu einer Busse und zur Anzeige bei der Staatsanwaltschaft führen.",
       "quellen": [
         "bl_seltisberg_hundereglement",
-        "bl_seltisberg_wildtiere"
+        "bl_seltisberg_wildtiere",
+        "bl_wjg"
       ]
     }
   ]

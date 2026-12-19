@@ -3,7 +3,7 @@
   "kanton": "be",
   "bfs": 401,
   "uebersetzt_aus": "de",
-  "original": "9dbb2ee5afc1",
+  "original": "f6a66c54ce64",
   "name": "Aefligen (BE)",
   "ort": "Aefligen",
   "in_ort": "a Aefligen",
@@ -19,9 +19,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "sul suolo pubblico mai libero e incustodito, negli impianti al guinzaglio",
-      "text": "Sul suolo pubblico non devi lasciare il tuo cane libero e incustodito. Negli impianti accessibili al pubblico, ad esempio nell'area scolastica e nei campi sportivi e parchi giochi per bambini, devi tenerlo al guinzaglio. La fonte è il Gemeindepolizeireglement del 24 maggio 2005.",
+      "text": "Sul suolo pubblico non devi lasciare il tuo cane libero e incustodito. Negli impianti accessibili al pubblico, ad esempio nell'area scolastica e nei campi sportivi e parchi giochi per bambini, devi tenerlo al guinzaglio. La fonte è il Gemeindepolizeireglement del 24 maggio 2005. In tutto il Cantone vale l'obbligo di guinzaglio, tra l'altro, in assenza di controllo, nelle scuole, sui campi da gioco e sportivi pubblici, sui mezzi pubblici, alle stazioni e alle fermate e sui pascoli con bestiame (Hundegesetz (legge cantonale sui cani), art. 7 cpv. 1).",
       "quellen": [
-        "be_aefligen_polizeireglement"
+        "be_aefligen_polizeireglement",
+        "be_hug"
       ]
     },
     {
@@ -35,9 +36,10 @@
     {
       "titel": "Multe",
       "wert": "Escrementi lasciati sul posto: CHF 100",
-      "text": "L'elenco delle multe del Gemeindepolizeireglement indica CHF 100 per gli escrementi del cane lasciati sul posto.",
+      "text": "L'elenco delle multe del Gemeindepolizeireglement indica CHF 100 per gli escrementi del cane lasciati sul posto. La multa disciplinare di CHF 100 per escrementi di cane lasciati sul posto vale in tutto il Cantone (Kantonale Ordnungsbussenverordnung (KOBV) (ordinanza cantonale sulle multe disciplinari), allegato 1 n. 11a).",
       "quellen": [
-        "be_aefligen_polizeireglement"
+        "be_aefligen_polizeireglement",
+        "be_kobv"
       ]
     }
   ]

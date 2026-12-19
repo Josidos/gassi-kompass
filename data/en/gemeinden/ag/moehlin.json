@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4254,
   "uebersetzt_aus": "de",
-  "original": "9e2bd52591d3",
+  "original": "ecd5ad467b8c",
   "name": "Möhlin",
   "ort": "Möhlin",
   "in_ort": "in Möhlin",
@@ -13,9 +13,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120 per dog year",
-      "text": "The dog tax is CHF 120 for the dog year. In the canton of Aargau, it runs from May to April. What applies on moving in, on the death of the dog and on exemption from the dog tax is in the municipality's information sheet.",
+      "text": "The dog tax is CHF 120 for the dog year. In the canton of Aargau, it runs from May to April. What applies on moving in, on the death of the dog and on exemption from the dog tax is in the municipality's information sheet. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_moehlin_hundetaxe"
+        "ag_moehlin_hundetaxe",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

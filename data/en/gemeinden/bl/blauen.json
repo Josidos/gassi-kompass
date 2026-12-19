@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2781,
   "uebersetzt_aus": "de",
-  "original": "94ca440c8f1f",
+  "original": "fddde30ed304",
   "name": "Blauen",
   "ort": "Blauen",
   "in_ort": "in Blauen",
@@ -38,9 +38,10 @@
     {
       "titel": "Dog mess",
       "wert": "remove dog mess",
-      "text": "On public or private land, you must remove your dog's mess.",
+      "text": "On public or private land, you must remove your dog's mess. The duty to pick up dog mess on public land and on agricultural land applies throughout the canton (Hundegesetz (Dog Act), § 2 para. 6).",
       "quellen": [
-        "bl_blauen_hundereglement"
+        "bl_blauen_hundereglement",
+        "bl_hug"
       ]
     },
     {

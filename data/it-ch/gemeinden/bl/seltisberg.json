@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2833,
   "uebersetzt_aus": "de",
-  "original": "42618ce54e5b",
+  "original": "a680fc947d50",
   "name": "Seltisberg",
   "ort": "Seltisberg",
   "in_ort": "a Seltisberg",
@@ -29,11 +29,12 @@
     {
       "titel": "Guinzaglio",
       "wert": "strade, impianti, bosco nel periodo di riproduzione",
-      "text": "Tieni il tuo cane al guinzaglio sulle strade molto trafficate nonché nei campi sportivi, nei parchi giochi e nelle aree scolastiche. Durante il periodo principale di parto e nidificazione, dal 1° aprile al 31 luglio, nel bosco e ai margini del bosco deve stare al guinzaglio senza eccezioni. Nel resto del tempo l'obbligo di guinzaglio vale per i cani che non puoi tenere sotto controllo e che lasciano i sentieri. Non devi mai lasciare correre libero il tuo cane senza sorveglianza. L'esecutivo comunale può designare altri luoghi con obbligo di guinzaglio. Stato del regolamento: 1° gennaio 2016.",
+      "text": "Tieni il tuo cane al guinzaglio sulle strade molto trafficate nonché nei campi sportivi, nei parchi giochi e nelle aree scolastiche. Durante il periodo principale di parto e nidificazione, dal 1° aprile al 31 luglio, nel bosco e ai margini del bosco deve stare al guinzaglio senza eccezioni. Nel resto del tempo l'obbligo di guinzaglio vale per i cani che non puoi tenere sotto controllo e che lasciano i sentieri. Non devi mai lasciare correre libero il tuo cane senza sorveglianza. L'esecutivo comunale può designare altri luoghi con obbligo di guinzaglio. Stato del regolamento: 1° gennaio 2016. L'obbligo di guinzaglio nel bosco dal 1° aprile al 31 luglio vale in tutto il Cantone (Wildtier- und Jagdgesetz (legge sulla fauna selvatica e sulla caccia), § 12 cpv. 2).",
       "quellen": [
         "bl_seltisberg_hundereglement",
         "bl_seltisberg_hundewesen",
-        "bl_seltisberg_wildtiere"
+        "bl_seltisberg_wildtiere",
+        "bl_wjg"
       ]
     },
     {
@@ -47,19 +48,21 @@
     {
       "titel": "Escrementi",
       "wert": "raccogliere e smaltire nel Robidog",
-      "text": "Sei tenuto a raccogliere gli escrementi del tuo cane su suolo pubblico e su suolo privato altrui. Smaltisci gli escrementi raccolti nei cestini Robidog o privatamente. Se non ci sono cestini Robidog, getti i sacchetti nei cestini pubblici o li smaltisci privatamente. È vietato lasciare in giro i sacchetti. Stato del regolamento: 1° gennaio 2016.",
+      "text": "Sei tenuto a raccogliere gli escrementi del tuo cane su suolo pubblico e su suolo privato altrui. Smaltisci gli escrementi raccolti nei cestini Robidog o privatamente. Se non ci sono cestini Robidog, getti i sacchetti nei cestini pubblici o li smaltisci privatamente. È vietato lasciare in giro i sacchetti. Stato del regolamento: 1° gennaio 2016. L'obbligo di raccogliere gli escrementi sul suolo pubblico e sui terreni agricoli vale in tutto il Cantone (Hundegesetz (legge sui cani), § 2 cpv. 6).",
       "quellen": [
         "bl_seltisberg_hundereglement",
-        "bl_seltisberg_hundewesen"
+        "bl_seltisberg_hundewesen",
+        "bl_hug"
       ]
     },
     {
       "titel": "Multe",
       "wert": "multa fino all'importo massimo della legge sui comuni",
-      "text": "Chi viola intenzionalmente o per negligenza il Hundereglement o una disposizione fondata su di esso è punito dall'esecutivo comunale con una multa fino all'importo massimo previsto dal § 46a del Gemeindegesetz (legge sui comuni). Le fonti non indicano l'importo. Chi nel bosco o ai margini del bosco, dal 1° aprile al 31 luglio, non rispetta l'obbligo di guinzaglio viola il § 38 della legge cantonale sulla caccia. Ciò può comportare una multa e una denuncia al Ministero pubblico.",
+      "text": "Chi viola intenzionalmente o per negligenza il Hundereglement o una disposizione fondata su di esso è punito dall'esecutivo comunale con una multa fino all'importo massimo previsto dal § 46a del Gemeindegesetz (legge sui comuni). Le fonti non indicano l'importo. Chi nel bosco o ai margini del bosco, dal 1° aprile al 31 luglio, non rispetta l'obbligo di guinzaglio viola il § 12 della legge cantonale sulla fauna selvatica e sulla caccia (Wildtier- und Jagdgesetz). Ciò può comportare una multa e una denuncia al Ministero pubblico.",
       "quellen": [
         "bl_seltisberg_hundereglement",
-        "bl_seltisberg_wildtiere"
+        "bl_seltisberg_wildtiere",
+        "bl_wjg"
       ]
     }
   ]

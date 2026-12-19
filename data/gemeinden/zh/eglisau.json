@@ -1,0 +1,46 @@
+{
+  "id": "eglisau",
+  "kanton": "zh",
+  "bfs": 55,
+  "name": "Eglisau",
+  "ort": "Eglisau",
+  "in_ort": "in Eglisau",
+  "geprueft": "2026-12-19",
+  "einleitung": "In Eglisau melden Hundehaltende ihren Hund beim Geschäftskreis Bevölkerungsdienste & Sicherheit an. Weitere Regeln stehen in der Polizeiverordnung der Gemeinde vom 17. Juni 2021.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 130 pro Jahr",
+      "text": "Die jährliche Abgabe für Hunde beträgt in Eglisau CHF 130. Du bekommst dafür eine Rechnung. Die Hälfte der Abgabe zahlst du, wenn du den Hund erst nach dem 30. Juni übernimmst oder er erst dann drei Monate alt wird. Gibst du den Hund vor dem 30. Juni ab oder stirbt er, wird die Hälfte zurückerstattet.",
+      "quellen": [
+        "zh_eglisau_hunde",
+        "zh_eglisau_gebuehrentarif"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert zehn Tagen bei der Gemeinde",
+      "text": "Du meldest deinen Hund, wenn er älter als drei Monate ist, innert zehn Tagen bei der Wohnsitzgemeinde an. Die Meldung geht persönlich am Schalter des Geschäftskreises Bevölkerungsdienste & Sicherheit oder per E-Mail an bevoelkerung@eglisau.ch. Übernahme durch eine andere Person und Tod des Hundes meldest du ebenfalls innert zehn Tagen.",
+      "quellen": [
+        "zh_eglisau_hunde"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Salzhausplatz und Badiareal",
+      "text": "Auf dem Salzhausplatz und dem Badiareal ist es verboten, Hunde mitzuführen. An der Leine darfst du deinen Hund dort nur auf dem Kiesweg führen (Polizeiverordnung, Art. 31). Nach kantonalem Recht sind Hunde in Badeanstalten verboten (Hundegesetz § 10 lit. b). Auf dem Kiesweg des Badiareals erlaubt die Gemeinde jedoch angeleinte Hunde.",
+      "quellen": [
+        "zh_eglisau_polizeiverordnung",
+        "zh_hundeg"
+      ]
+    },
+    {
+      "titel": "Kulturland",
+      "wert": "keine freilaufenden Hunde in Kulturen",
+      "text": "Während der Vegetationszeit darfst du deinen Hund nicht frei in Kulturen laufen lassen (Polizeiverordnung, Art. 24).",
+      "quellen": [
+        "zh_eglisau_polizeiverordnung"
+      ]
+    }
+  ]
+}

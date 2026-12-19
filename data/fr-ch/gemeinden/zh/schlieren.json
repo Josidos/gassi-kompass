@@ -3,7 +3,7 @@
   "kanton": "zh",
   "bfs": 247,
   "uebersetzt_aus": "de",
-  "original": "29353a051109",
+  "original": "c315696aa24e",
   "name": "Schlieren",
   "ort": "Schlieren",
   "in_ort": "à Schlieren",
@@ -37,9 +37,10 @@
     {
       "titel": "Accès interdit",
       "wert": "cimetière",
-      "text": "Au cimetière, il est interdit d'emmener des chiens (Verordnung über das Friedhof- und Bestattungswesen de 2016, § 29).",
+      "text": "Au cimetière, il est interdit d'emmener des chiens (Verordnung über das Friedhof- und Bestattungswesen de 2016, § 29). L'interdiction de mener des chiens dans les cimetières ou de les y laisser en liberté s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 10).",
       "quellen": [
-        "zh_schlieren_friedhof"
+        "zh_schlieren_friedhof",
+        "zh_hundeg"
       ]
     }
   ]

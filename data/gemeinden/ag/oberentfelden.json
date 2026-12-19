@@ -1,0 +1,36 @@
+{
+  "id": "oberentfelden",
+  "kanton": "ag",
+  "bfs": 4010,
+  "name": "Oberentfelden",
+  "ort": "Oberentfelden",
+  "in_ort": "in Oberentfelden",
+  "geprueft": "2026-12-19",
+  "einleitung": "Die Hundevorschriften stehen in der Polizeiverordnung, die Oberentfelden mit weiteren Vertragsgemeinden teilt.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "in überbautem Gebiet auf Strassen und Plätzen",
+      "text": "Innerhalb von überbautem Gebiet führst du deinen Hund auf Strassen und Plätzen an der Leine. Du darfst ihn nicht unbeaufsichtigt laufen lassen. Wer sich nicht daran hält, wird bestraft. Stand der Verordnung: 1. Januar 2023.",
+      "quellen": [
+        "ag_oberentfelden_polvo"
+      ]
+    },
+    {
+      "titel": "Bellen",
+      "wert": "Hunde, die andauernd bellen",
+      "text": "Hunde, die andauernd bellen, hältst du im Gebäudeinnern. Wer das nicht tut, wird bestraft.",
+      "quellen": [
+        "ag_oberentfelden_polvo"
+      ]
+    },
+    {
+      "titel": "Pflanzgärten",
+      "wert": "Leine in den Pflanzgärten",
+      "text": "In den Pflanzgärten der Gemeinde (Bündten) ist die Haltung von Tieren verboten. Hunde führst du dort an der Leine. Das Reglement trat am 1. September 1999 in Kraft.",
+      "quellen": [
+        "ag_oberentfelden_pflanzgarten"
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2781,
   "uebersetzt_aus": "de",
-  "original": "94ca440c8f1f",
+  "original": "fddde30ed304",
   "name": "Blauen",
   "ort": "Blauen",
   "in_ort": "à Blauen",
@@ -38,9 +38,10 @@
     {
       "titel": "Crottes de chien",
       "wert": "éliminer les crottes",
-      "text": "Sur un terrain public ou privé, vous êtes tenu d'éliminer les crottes de votre chien.",
+      "text": "Sur un terrain public ou privé, vous êtes tenu d'éliminer les crottes de votre chien. L'obligation de ramasser les crottes sur le domaine public et sur les terres agricoles s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 2 al. 6).",
       "quellen": [
-        "bl_blauen_hundereglement"
+        "bl_blauen_hundereglement",
+        "bl_hug"
       ]
     },
     {

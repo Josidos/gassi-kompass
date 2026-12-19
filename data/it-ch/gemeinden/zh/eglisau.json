@@ -1,0 +1,47 @@
+{
+  "id": "eglisau",
+  "kanton": "zh",
+  "bfs": 55,
+  "uebersetzt_aus": "de",
+  "original": "8fd7cfa473ad",
+  "name": "Comune di Eglisau",
+  "ort": "Eglisau",
+  "in_ort": "a Eglisau",
+  "einleitung": "A Eglisau chi detiene un cane lo notifica al Geschäftskreis Bevölkerungsdienste & Sicherheit (settore Servizi alla popolazione e sicurezza). Altre regole si trovano nella Polizeiverordnung (ordinanza di polizia) del Comune del 17 giugno 2021.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 130 all'anno",
+      "text": "La tassa annuale per i cani a Eglisau ammonta a CHF 130. Per questa ricevi una fattura. Paghi la metà della tassa se prendi a carico il cane solo dopo il 30 giugno o se compie tre mesi solo dopo tale data. Se cedi il cane prima del 30 giugno o se muore, la metà viene rimborsata.",
+      "quellen": [
+        "zh_eglisau_hunde",
+        "zh_eglisau_gebuehrentarif"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro dieci giorni al Comune",
+      "text": "Notifichi il tuo cane, se ha più di tre mesi, entro dieci giorni al Comune di domicilio. La notifica avviene di persona allo sportello del Geschäftskreis Bevölkerungsdienste & Sicherheit oppure per e-mail a bevoelkerung@eglisau.ch. Anche la presa a carico da parte di un'altra persona e la morte del cane le notifichi entro dieci giorni.",
+      "quellen": [
+        "zh_eglisau_hunde"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "Salzhausplatz e Badiareal",
+      "text": "Sul Salzhausplatz e sul Badiareal è vietato portare con sé i cani. Qui puoi condurre il tuo cane al guinzaglio solo sul sentiero ghiaiato (Polizeiverordnung, art. 31). Secondo il diritto cantonale i cani sono vietati negli stabilimenti balneari (Hundegesetz (legge sui cani), § 10 lett. b). Sul sentiero ghiaiato del Badiareal il Comune consente tuttavia i cani tenuti al guinzaglio.",
+      "quellen": [
+        "zh_eglisau_polizeiverordnung",
+        "zh_hundeg"
+      ]
+    },
+    {
+      "titel": "Terreno coltivo",
+      "wert": "nessun cane senza guinzaglio nelle colture",
+      "text": "Durante il periodo vegetativo non devi lasciare correre il tuo cane liberamente nelle colture (Polizeiverordnung, art. 24).",
+      "quellen": [
+        "zh_eglisau_polizeiverordnung"
+      ]
+    }
+  ]
+}

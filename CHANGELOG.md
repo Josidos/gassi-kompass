@@ -9,6 +9,19 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Gemeindeseite: Die lokalen Regeln sind Zeilen zum Aufklappen direkt unter dem Titel (die Kopfliste «Auf einen Blick» ist damit verschmolzen, die Anker `#lokal-N` und `#freilauf` öffnen die Zeile). «Leine und Zutritt im Kanton» kurz, «Kein Zutritt» zugeklappt. «Weitere Orte im Kanton» zugeklappt mit Filterfeld.
 - Höhe auf dem Telefon (375 px): /vd/ 14'953 auf rund 5'050 Pixel, /zh/ 11'134 auf 4'520, Corbières 7'274 auf 3'390, Meilen 5'809 auf 3'270.
 - Neue Beschriftungen (`ux3`, `sprung.mehr`) in vier Sprachen, keine Übersetzungsdatei geändert. Tests angepasst (`tests/seiten.js`: Pflichten als Zeilen, Sprungleiste fest, Gemeindelinks und Filter, Anker öffnen Zeilen, lokale Regeln).
+## 2026-12-19: Kantonsrecht gekennzeichnet, sachliche Fehler korrigiert
+
+- Nach zwei Prüfer-Audits (ZH/AG, BL/BE): 114 Originaldateien in 113 Gemeinden geändert, 452 Dateien mit Übersetzungen, Prüfsummen nachgeführt.
+- Kantonsrecht als solches gekennzeichnet (BL Waldleine und Kot, BE Art. 5, 7, 16, AG Hundetaxe CHF 120 und Kotbusse CHF 100, ZH § 10). Keine Karte und keine Seite entfernt.
+- Sachlich korrigiert: Wittinsburg, Bennwil, Bubendorf (Waldleine 1.4. bis 31.7.), Hölstein und Seltisberg (Zitat Wildtier- und Jagdgesetz § 12), Taxe ab 6 Monaten (Bühl, Rüti bei Büren, Corgemont, Péry-La Heutte, Belprahon), Rüschegg (Kotbusse CHF 100), Interlaken (Kartentitel), Thalwil (Befreiung statt Ermässigung), Aarau (Kotbusse CHF 100).
+- Prüfer-Korrekturen: Halbtaxe in Spreitenbach und Schöftland gestrichen (seit 1.3.2024 aufgehoben), Quellen (be_hug, be_kobv, bl_hug, bl_wjg, zh_hundeg, ag_hug, ag_huv, ag_obvv) bei jeder Karte mit Kantonssatz ergänzt, AG-Taxe mit Hundegesetz § 16 Abs. 2 und Hundeverordnung § 21 Abs. 2 (dazu Besenbüren, Möhlin, Schlossrued, Würenlingen), Aarau nennt CHF 40 und CHF 100, Eglisau ohne Widerspruch, Wortliste Taxhinterziehung.
+
+## 2026-12-19: Oberentfelden, Eglisau, Bezeichnung «Version»
+
+- 2 weitere Gemeinden, jetzt 609: Oberentfelden, Eglisau. Prüfer strich die Kot-Karten (Kantonsrecht AG HuV § 7, ZH HuG § 13); Niederglatt zurückgestellt (Friedhof und Kot sind ZH-Kantonsrecht).
+- 18 FR/IT-Seiten schrieben «Stand:», jetzt «Version:» bzw. «Versione:»; Prüfsummen der 51 Übersetzungen nachgeführt (Prüfer: nur das Feld `original` geändert).
+- Übersetzungen durch Sonnet, OmniRoute-Zweitfassung (4 von 6 geliefert) ohne Abweichung.
+- Nicht gelungen: 33 weitere Kandidaten hatten zu wenig lokale Angaben.
 
 ## 2026-12-18 (nachts, 2): Grundsatz Inkrafttreten
 
@@ -47,19 +60,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Neu: gescannte Reglemente ohne Text werden mit Tesseract (deu, fra, ita) gelesen, Werkzeug `alle-gemeinden/ocr.py` im Arbeitsordner, robots.txt wie beim Abholdienst. 200 Gemeinden mit «zu wenig» und Scans geprüft, bei 70 brauchbarer Hundetext.
 - 15 weitere Gemeinden in vier Sprachen, jetzt 515: Montagny (FR), Cheyres-Châbles, Vuisternens-devant-Romont, Cressier (FR), Dotzigen, Bottmingen, Roggenburg, Rorschacherberg, Cugnasco-Gerra, Vernate, Val Mara, Arnex-sur-Nyon, Saint-Cergue, Bogis-Bossey, Soyhières. Zitate wörtlich aus dem OCR-Text. Übersetzungen durch Codex, Zahlen in 32 von 45 Dateien gegen eine zweite Fassung von OmniRoute abgeglichen, ohne Abweichung (13 Aufträge abgewiesen, Anbieter Groq antwortete 403).
 - Strenge Regel für VD, FR, JU: Genehmigungsvermerk nur mit Tag, Monat und Jahr. Deshalb weiter zu wenig: Billens-Hennens, Echarlens, Chénens, Matran, Mont-Vully, Pont-la-Ville (Jahr als «2097» gelesen), Forel (Lavaux), Vufflens-le-Château, Vaulion, Corcelles-le-Jorat, Bourrignon, Ederswiler. Rivaz: spätere Änderungen unlesbar. Ardon: Médaille hängt an der Steuer.
-
-## 2026-12-18: Alle Gemeinden, Stapel 24 bis 29
-
-- 22 weitere Gemeinden in vier Sprachen, jetzt 500: Känerkinden, Reigoldswil, Wintersingen, Rothenfluh, Cheseaux-Noréaz, Buttwil, Sils im Engadin/Segl, Bennwil, Zunzgen, Wallbach, Ammerswil, Holziken, Hölstein, Sorengo, Hemmiken, Gurtnellen, Les Verrières, Aarburg, Uerkheim, Remigen, Hausen (AG), Würenlos. Übersetzungen durch Codex, gelesen.
-- Zu wenig lokale Angaben: 82 Gemeinden, darunter Wenslingen (Inkraftsetzung unklar), Zeneggen, Schmerikon, Montcherand und Signy-Avenex (Genehmigungsdatum unlesbar), Meiringen, Altstätten, Oensingen, Bottmingen, Grandson. Stapel 29 ergab keine einzige Gemeinde: Die verbleibenden Reglemente liegen meist nur als Scan ohne Text vor.
-
-## 2026-12-18: Alle Gemeinden, Stapel 21 bis 23
-
-- 17 weitere Gemeinden in vier Sprachen, jetzt 478: Lavertezzo, Giornico, Leuggern, Tägerig, Zufikon, Rudolfstetten-Friedlisberg, Röschenz, Brislach, Wassen, Realp, Bottens, Vufflens-la-Ville, Yvorne, Safenwil, Berikon, Ennetbaden, Wittinsburg (Übersetzung durch Codex, gelesen).
-- Zu wenig lokale Angaben: 39 Gemeinden, darunter Aigle und Chavannes-de-Bogis (Genehmigungsdatum unlesbar), La Brillaz, Hermance, Villmergen, Lindau, Russikon. Bei mehreren liegt das Reglement nur als Scan ohne Text vor.
-
-## 2026-12-18: Alle Gemeinden, Stapel 20
-
-- 8 weitere Gemeinden in vier Sprachen, jetzt 461: Kaiseraugst, Hägglingen, Birmenstorf (AG), Fläsch, Roveredo (GR), Lauwil, Rickenbach (BL), Delley-Portalban.
-- Zu wenig lokale Angaben: Holderbank (AG), Vaz/Obervaz, Langnau am Albis, Russin, Rossinière, Vullierens, Villars-Sainte-Croix, Moudon und Faoug (Reglement ohne Genehmigungsvermerk), Rivaz, Sullens, Damphreux-Lugnez (Genehmigungsvermerk leer).
 

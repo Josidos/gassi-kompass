@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4233,
   "uebersetzt_aus": "de",
-  "original": "049c1ef6bace",
+  "original": "2b86e916dcfa",
   "name": "Kallern",
   "ort": "Kallern",
   "in_ort": "a Kallern",
@@ -12,9 +12,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per cane e per anno",
-      "text": "L'imposta sui cani viene fatturata ogni anno ai detentori. La tassa annuale per cane è di CHF 120.",
+      "text": "L'imposta sui cani viene fatturata ogni anno ai detentori. La tassa annuale per cane è di CHF 120. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_kallern_hundewesen"
+        "ag_kallern_hundewesen",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

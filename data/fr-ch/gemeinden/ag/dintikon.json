@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4194,
   "uebersetzt_aus": "de",
-  "original": "9e6bb6841e37",
+  "original": "509340a26498",
   "name": "Dintikon",
   "ort": "Dintikon",
   "in_ort": "à Dintikon",
@@ -12,9 +12,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120, facture début mai",
-      "text": "L'impôt sur les chiens est de CHF 120. Le service des finances (Abteilung Finanzen) le facture chaque année début mai. Tous les chiens dès le troisième mois de vie sont soumis à l'annonce, y compris ceux issus d'un élevage personnel.",
+      "text": "L'impôt sur les chiens est de CHF 120. Le service des finances (Abteilung Finanzen) le facture chaque année début mai. Tous les chiens dès le troisième mois de vie sont soumis à l'annonce, y compris ceux issus d'un élevage personnel. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_dintikon_tiere"
+        "ag_dintikon_tiere",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {
@@ -28,9 +30,10 @@
     {
       "titel": "Crottes de chien",
       "wert": "ramasser les crottes, amende d'ordre CHF 100",
-      "text": "Le ramassage des crottes dans les zones d'habitation et agricoles ainsi que le long des routes et des chemins est obligatoire. En cas de non-respect, vous pouvez être sanctionné d'une amende d'ordre de CHF 100. Selon le Polizeireglement de la commune, vous êtes tenu, sur le domaine public, de ramasser les crottes d'animaux et de les éliminer de manière appropriée.",
+      "text": "Le ramassage des crottes dans les zones d'habitation et agricoles ainsi que le long des routes et des chemins est obligatoire. En cas de non-respect, vous pouvez être sanctionné d'une amende d'ordre de CHF 100. Selon le Polizeireglement de la commune, vous êtes tenu, sur le domaine public, de ramasser les crottes d'animaux et de les éliminer de manière appropriée. L'amende d'ordre de CHF 100 pour des crottes de chien laissées sur place s'applique dans tout le canton (Verordnung über das Ordnungsbussenverfahren (OBVV) (ordonnance sur la procédure des amendes d'ordre), annexe 1 ch. 2.2).",
       "quellen": [
-        "ag_dintikon_tiere"
+        "ag_dintikon_tiere",
+        "ag_obvv"
       ]
     },
     {

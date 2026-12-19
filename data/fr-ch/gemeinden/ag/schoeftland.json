@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4144,
   "uebersetzt_aus": "de",
-  "original": "a38ee76c6cdd",
+  "original": "6e11b818862f",
   "name": "Schöftland",
   "ort": "Schöftland",
   "in_ort": "à Schöftland",
@@ -12,9 +12,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par chien, facture en mai",
-      "text": "L'émolument par chien est de CHF 120. Il est perçu chaque année en mai par facture. Vous pouvez payer la taxe auparavant, jusqu'au 15 avril, pendant les heures d'ouverture ordinaires des guichets, au bureau de réception au rez-de-chaussée du château (Schloss), en espèces ou par EC/Postcard. Pour les chiens qui deviennent assujettis à la taxe après le 1er novembre jusqu'au 30 avril, seul le demi-émolument est dû.",
+      "text": "L'émolument par chien est de CHF 120. Il est perçu chaque année en mai par facture. Vous pouvez payer la taxe auparavant, jusqu'au 15 avril, pendant les heures d'ouverture ordinaires des guichets, au bureau de réception au rez-de-chaussée du château (Schloss), en espèces ou par EC/Postcard. La date de référence est le 30 avril. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_schoeftland_hundewesen"
+        "ag_schoeftland_hundewesen",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4082,
   "uebersetzt_aus": "de",
-  "original": "9e3fc6b3565b",
+  "original": "3525b571bf7d",
   "name": "Wohlen",
   "ort": "Wohlen",
   "in_ort": "a Wohlen",
@@ -30,17 +30,20 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per cane e anno, scadenza a maggio",
-      "text": "L'imposta sui cani è di CHF 120 all'anno. Scade ogni anno a maggio.",
+      "text": "L'imposta sui cani è di CHF 120 all'anno. Scade ogni anno a maggio. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_wohlen_hundekontrolle"
+        "ag_wohlen_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {
       "titel": "Escrementi",
       "wert": "da raccogliere, multa disciplinare CHF 100",
-      "text": "Sul suolo pubblico raccogli gli escrementi del tuo cane e li smaltisci in modo appropriato (Polizeireglement, § 26). L'elenco delle multe disciplinari del Polizeireglement indica CHF 100 per questo.",
+      "text": "Sul suolo pubblico raccogli gli escrementi del tuo cane e li smaltisci in modo appropriato (Polizeireglement, § 26). L'elenco delle multe disciplinari del Polizeireglement indica CHF 100 per questo. La multa disciplinare di CHF 100 per escrementi di cane lasciati sul posto vale in tutto il Cantone (Verordnung über das Ordnungsbussenverfahren (OBVV) (ordinanza sulla procedura delle multe disciplinari), allegato 1 n. 2.2).",
       "quellen": [
-        "ag_wohlen_polr"
+        "ag_wohlen_polr",
+        "ag_obvv"
       ]
     },
     {

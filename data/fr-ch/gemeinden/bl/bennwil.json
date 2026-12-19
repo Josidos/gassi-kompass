@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2882,
   "uebersetzt_aus": "de",
-  "original": "e414d59e567c",
+  "original": "160a60ab7eda",
   "name": "Bennwil",
   "ort": "Bennwil",
   "in_ort": "à Bennwil",
@@ -19,10 +19,11 @@
     },
     {
       "titel": "Laisse",
-      "wert": "manifestations, réserves naturelles, forêt d'avril à juin",
-      "text": "Vous ne devez pas laisser votre chien courir librement sans surveillance. Vous le tenez en laisse lors de manifestations et dans les réserves naturelles. Pendant la principale période de mise bas et de nidification (d'avril à juin), tous les chiens doivent être tenus en laisse en forêt et en lisière de forêt. Le Gemeinderat (Conseil communal) peut édicter d'autres restrictions. État: Hundereglement, modification approuvée le 14 juillet 2011.",
+      "wert": "manifestations, réserves naturelles, forêt du 1er avril au 31 juillet",
+      "text": "Vous ne devez pas laisser votre chien courir librement sans surveillance. Vous le tenez en laisse lors de manifestations et dans les réserves naturelles. Pendant la principale période de mise bas et de nidification (du 1er avril au 31 juillet), tous les chiens doivent être tenus en laisse en forêt et en lisière de forêt. Le Gemeinderat (Conseil communal) peut édicter d'autres restrictions. État: Hundereglement, modification approuvée le 14 juillet 2011. La laisse obligatoire en forêt du 1er avril au 31 juillet s'applique dans tout le canton (Wildtier- und Jagdgesetz (loi sur la faune sauvage et la chasse), § 12 al. 2).",
       "quellen": [
-        "bl_bennwil_hundereglement"
+        "bl_bennwil_hundereglement",
+        "bl_wjg"
       ]
     },
     {
@@ -36,9 +37,10 @@
     {
       "titel": "Crottes de chien",
       "wert": "ramasser les crottes, ne pas laisser traîner les sachets à crottes",
-      "text": "Vous ramassez les crottes de votre chien sur le domaine public et sur les terrains privés d'autrui. Vous ne devez pas laisser traîner les sachets à crottes.",
+      "text": "Vous ramassez les crottes de votre chien sur le domaine public et sur les terrains privés d'autrui. Vous ne devez pas laisser traîner les sachets à crottes. L'obligation de ramasser les crottes sur le domaine public et sur les terres agricoles s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 2 al. 6).",
       "quellen": [
-        "bl_bennwil_hundereglement"
+        "bl_bennwil_hundereglement",
+        "bl_hug"
       ]
     },
     {

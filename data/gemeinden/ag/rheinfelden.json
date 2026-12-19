@@ -36,9 +36,11 @@
     {
       "titel": "Hundetaxe",
       "wert": "Rechnung im Mai",
-      "text": "Die Rechnung für die Hundetaxe verschickt die Finanzverwaltung jeweils im Mai.",
+      "text": "Die Rechnung für die Hundetaxe verschickt die Finanzverwaltung jeweils im Mai. Der Betrag von CHF 120 gilt im ganzen Kanton Aargau (Hundegesetz § 16 Abs. 2, Hundeverordnung § 21 Abs. 2).",
       "quellen": [
-        "ag_rheinfelden_hund"
+        "ag_rheinfelden_hund",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4124,
   "uebersetzt_aus": "de",
-  "original": "9358a66730d0",
+  "original": "2a4ef765a94e",
   "name": "Bözberg",
   "ort": "Bözberg",
   "in_ort": "a Bözberg",
@@ -11,9 +11,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 all'anno",
-      "text": "L'imposta sui cani è di CHF 120 all'anno. Il Comune invia la fattura ogni anno a fine maggio. Vale per il periodo dal 1° maggio al 30 aprile.",
+      "text": "L'imposta sui cani è di CHF 120 all'anno. Il Comune invia la fattura ogni anno a fine maggio. Vale per il periodo dal 1° maggio al 30 aprile. L'importo di CHF 120 vale in tutto il Cantone Argovia (Hundegesetz (legge sui cani), § 16 cpv. 2, Hundeverordnung (ordinanza sui cani), § 21 cpv. 2).",
       "quellen": [
-        "ag_boezberg_hundewesen"
+        "ag_boezberg_hundewesen",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

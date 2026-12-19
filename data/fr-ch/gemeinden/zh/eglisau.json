@@ -1,0 +1,47 @@
+{
+  "id": "eglisau",
+  "kanton": "zh",
+  "bfs": 55,
+  "uebersetzt_aus": "de",
+  "original": "8fd7cfa473ad",
+  "name": "Commune d'Eglisau",
+  "ort": "Eglisau",
+  "in_ort": "à Eglisau",
+  "einleitung": "À Eglisau, les détenteurs de chiens annoncent leur chien au Geschäftskreis Bevölkerungsdienste & Sicherheit (secteur Services à la population et sécurité). D'autres règles figurent dans la Polizeiverordnung (ordonnance de police) de la commune du 17 juin 2021.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 130 par an",
+      "text": "La redevance annuelle pour les chiens s'élève à CHF 130 à Eglisau. Vous recevez une facture. Vous payez la moitié de la redevance si vous prenez le chien en charge seulement après le 30 juin ou s'il n'atteint l'âge de trois mois qu'à ce moment-là. Si vous cédez le chien avant le 30 juin ou s'il meurt, la moitié est remboursée.",
+      "quellen": [
+        "zh_eglisau_hunde",
+        "zh_eglisau_gebuehrentarif"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les dix jours à la commune",
+      "text": "Vous annoncez votre chien à la commune de domicile dans les dix jours, s'il a plus de trois mois. L'annonce se fait en personne au guichet du Geschäftskreis Bevölkerungsdienste & Sicherheit ou par e-mail à bevoelkerung@eglisau.ch. Vous annoncez également dans les dix jours la prise en charge par une autre personne et la mort du chien.",
+      "quellen": [
+        "zh_eglisau_hunde"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "Salzhausplatz et Badiareal",
+      "text": "Sur le Salzhausplatz et le Badiareal, il est interdit d'amener des chiens. Vous ne pouvez y conduire votre chien en laisse que sur le chemin de gravier (Polizeiverordnung, art. 31). Selon le droit cantonal, les chiens sont interdits dans les établissements de bains (Hundegesetz (loi sur les chiens), § 10 let. b). Sur le chemin de gravier du Badiareal, la commune autorise toutefois les chiens tenus en laisse.",
+      "quellen": [
+        "zh_eglisau_polizeiverordnung",
+        "zh_hundeg"
+      ]
+    },
+    {
+      "titel": "Terres cultivées",
+      "wert": "pas de chiens en liberté dans les cultures",
+      "text": "Pendant la période de végétation, vous ne devez pas laisser votre chien courir librement dans les cultures (Polizeiverordnung, art. 24).",
+      "quellen": [
+        "zh_eglisau_polizeiverordnung"
+      ]
+    }
+  ]
+}

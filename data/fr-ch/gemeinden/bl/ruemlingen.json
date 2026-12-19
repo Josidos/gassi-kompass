@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2859,
   "uebersetzt_aus": "de",
-  "original": "b63253792274",
+  "original": "0966527a3acb",
   "name": "Rümlingen",
   "ort": "Rümlingen",
   "in_ort": "à Rümlingen",
@@ -28,9 +28,10 @@
     {
       "titel": "Laisse",
       "wert": "routes, forêt d'avril à juillet",
-      "text": "Vous devez tenir votre chien en laisse le long des routes très fréquentées et sur les autres places ou dans les autres lieux désignés par le Gemeinderat (Conseil communal). Pendant la période principale de mise bas et de nidification (avril à juillet), la laisse est obligatoire pour tous les chiens en forêt et en lisière de forêt. Le Conseil communal et, sur ordre, le ou la vétérinaire cantonal peuvent édicter d'autres restrictions.",
+      "text": "Vous devez tenir votre chien en laisse le long des routes très fréquentées et sur les autres places ou dans les autres lieux désignés par le Gemeinderat (Conseil communal). Pendant la période principale de mise bas et de nidification (avril à juillet), la laisse est obligatoire pour tous les chiens en forêt et en lisière de forêt. Le Conseil communal et, sur ordre, le ou la vétérinaire cantonal peuvent édicter d'autres restrictions. La laisse obligatoire en forêt du 1er avril au 31 juillet s'applique dans tout le canton (Wildtier- und Jagdgesetz (loi sur la faune sauvage et la chasse), § 12 al. 2).",
       "quellen": [
-        "bl_ruemlingen_hundereglement"
+        "bl_ruemlingen_hundereglement",
+        "bl_wjg"
       ]
     },
     {
@@ -44,9 +45,10 @@
     {
       "titel": "Crottes de chien",
       "wert": "ramasser, ne pas laisser traîner les sachets à crottes",
-      "text": "Vous avez l'obligation de ramasser les crottes de votre chien sur le domaine public ou sur les terrains privés d'autrui. Il est interdit de laisser traîner les sachets à crottes.",
+      "text": "Vous avez l'obligation de ramasser les crottes de votre chien sur le domaine public ou sur les terrains privés d'autrui. Il est interdit de laisser traîner les sachets à crottes. L'obligation de ramasser les crottes sur le domaine public et sur les terres agricoles s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 2 al. 6).",
       "quellen": [
-        "bl_ruemlingen_hundereglement"
+        "bl_ruemlingen_hundereglement",
+        "bl_hug"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2829,
   "uebersetzt_aus": "de",
-  "original": "7b596176d4d0",
+  "original": "f9c1a538bb9b",
   "name": "Ville de Liestal",
   "ort": "Liestal",
   "in_ort": "à Liestal",
@@ -32,9 +32,10 @@
     {
       "titel": "Laisse",
       "wert": "installations, rues à fort trafic, gares, arrêts",
-      "text": "Vous devez tenir votre chien en laisse: dans les bâtiments et installations publics, le long des rues à fort trafic, dans les transports publics, dans les gares et aux arrêts. En forêt et en lisière, la laisse est obligatoire du 1er avril au 31 juillet, et toute l'année dans les zones de tranquillité pour la faune. S'y ajoutent les lieux où les usages entrent en conflit, si le Stadtrat (exécutif de la ville) y a signalé la laisse obligatoire.",
+      "text": "Vous devez tenir votre chien en laisse: dans les bâtiments et installations publics, le long des rues à fort trafic, dans les transports publics, dans les gares et aux arrêts. En forêt et en lisière, la laisse est obligatoire du 1er avril au 31 juillet, et toute l'année dans les zones de tranquillité pour la faune. S'y ajoutent les lieux où les usages entrent en conflit, si le Stadtrat (exécutif de la ville) y a signalé la laisse obligatoire. La laisse obligatoire en forêt du 1er avril au 31 juillet et dans les zones de tranquillité pour la faune s'applique dans tout le canton (Wildtier- und Jagdgesetz (loi sur la faune sauvage et la chasse), § 12 al. 2 et § 9 al. 3).",
       "quellen": [
-        "bl_liestal_polizeireglement"
+        "bl_liestal_polizeireglement",
+        "bl_wjg"
       ]
     },
     {
@@ -48,9 +49,10 @@
     {
       "titel": "Crottes",
       "wert": "ramasser et jeter dans un Robidog",
-      "text": "Si votre chien fait ses besoins sur un terrain public ou sur un terrain privé appartenant à autrui, vous devez ramasser les crottes. Vous les jetez dans un Robidog, dans une autre poubelle publique ou avec les ordures ménagères.",
+      "text": "Si votre chien fait ses besoins sur un terrain public ou sur un terrain privé appartenant à autrui, vous devez ramasser les crottes. Vous les jetez dans un Robidog, dans une autre poubelle publique ou avec les ordures ménagères. L'obligation de ramasser les crottes sur le domaine public et sur les terres agricoles s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 2 al. 6).",
       "quellen": [
-        "bl_liestal_polizeireglement"
+        "bl_liestal_polizeireglement",
+        "bl_hug"
       ]
     },
     {

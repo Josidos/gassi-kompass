@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2765,
   "uebersetzt_aus": "de",
-  "original": "a9c4e91f1ceb",
+  "original": "2920991baf78",
   "name": "Binningen",
   "ort": "Binningen",
   "in_ort": "à Binningen",
@@ -13,9 +13,10 @@
     {
       "titel": "Laisse",
       "wert": "routes à fort trafic, chemins très fréquentés, animaux au pâturage",
-      "text": "Vous tenez votre chien en laisse sur les routes à fort trafic, sur les chemins très fréquentés et à proximité d'animaux au pâturage. Si vous ne pouvez pas le garder sous contrôle, la laisse est obligatoire partout. Pendant la période principale de mise bas et de nidification, d'avril à juillet, tous les chiens doivent être tenus en laisse dans la forêt et en lisière. Le Gemeinderat peut décider d'autres restrictions et détermine les zones où les chiens doivent être tenus en laisse (Reglement, § 4).",
+      "text": "Vous tenez votre chien en laisse sur les routes à fort trafic, sur les chemins très fréquentés et à proximité d'animaux au pâturage. Si vous ne pouvez pas le garder sous contrôle, la laisse est obligatoire partout. Pendant la période principale de mise bas et de nidification, d'avril à juillet, tous les chiens doivent être tenus en laisse dans la forêt et en lisière. Le Gemeinderat peut décider d'autres restrictions et détermine les zones où les chiens doivent être tenus en laisse (Reglement, § 4). La laisse obligatoire en forêt du 1er avril au 31 juillet s'applique dans tout le canton (Wildtier- und Jagdgesetz (loi sur la faune sauvage et la chasse), § 12 al. 2).",
       "quellen": [
-        "bl_binningen_hundereglement"
+        "bl_binningen_hundereglement",
+        "bl_wjg"
       ]
     },
     {
@@ -29,9 +30,10 @@
     {
       "titel": "Crottes de chien",
       "wert": "éliminer et jeter correctement",
-      "text": "Vous éliminez les crottes de votre chien sur les surfaces publiques et sur les terrains privés d'autrui et vous les jetez correctement. Les toilettes pour chiens font exception (Reglement, § 6).",
+      "text": "Vous éliminez les crottes de votre chien sur les surfaces publiques et sur les terrains privés d'autrui et vous les jetez correctement. Les toilettes pour chiens font exception (Reglement, § 6). L'obligation de ramasser les crottes sur le domaine public et sur les terres agricoles s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 2 al. 6).",
       "quellen": [
-        "bl_binningen_hundereglement"
+        "bl_binningen_hundereglement",
+        "bl_hug"
       ]
     },
     {

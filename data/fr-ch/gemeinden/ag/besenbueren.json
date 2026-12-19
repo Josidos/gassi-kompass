@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4226,
   "uebersetzt_aus": "de",
-  "original": "a117e3aa0fac",
+  "original": "ae33a3ac492b",
   "name": "Besenbüren",
   "ort": "Besenbüren",
   "in_ort": "à Besenbüren",
@@ -12,9 +12,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120, date de référence 30 avril",
-      "text": "Pour les chiens à partir de 3 mois, vous devez payer l'impôt sur les chiens. Il s'élève à CHF 120. La date de référence est le 30 avril. La commune de domicile est compétente pour la perception. Il n'y a plus de factures au prorata ni de remboursements. Pour certains chiens, par exemple les chiens d'aveugles ou les chiens de sauvetage, une exonération fiscale s'applique dans le canton d'Argovie.",
+      "text": "Pour les chiens à partir de 3 mois, vous devez payer l'impôt sur les chiens. Il s'élève à CHF 120. La date de référence est le 30 avril. La commune de domicile est compétente pour la perception. Il n'y a plus de factures au prorata ni de remboursements. Pour certains chiens, par exemple les chiens d'aveugles ou les chiens de sauvetage, une exonération fiscale s'applique dans le canton d'Argovie. Le montant de CHF 120 s'applique dans tout le canton d'Argovie (Hundegesetz (loi sur les chiens), § 16 al. 2, Hundeverordnung (ordonnance sur les chiens), § 21 al. 2).",
       "quellen": [
-        "ag_besenbueren_hundekontrolle"
+        "ag_besenbueren_hundekontrolle",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

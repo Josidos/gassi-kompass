@@ -1,0 +1,37 @@
+{
+  "id": "oberentfelden",
+  "kanton": "ag",
+  "bfs": 4010,
+  "uebersetzt_aus": "de",
+  "original": "ae90e785f52f",
+  "name": "Oberentfelden",
+  "ort": "Oberentfelden",
+  "in_ort": "à Oberentfelden",
+  "einleitung": "Les prescriptions sur les chiens figurent dans la Polizeiverordnung (ordonnance de police), qu'Oberentfelden partage avec d'autres communes contractantes.",
+  "karten": [
+    {
+      "titel": "Laisse",
+      "wert": "dans les zones bâties, sur les rues et les places",
+      "text": "Dans les zones bâties, vous tenez votre chien en laisse sur les rues et les places. Vous ne devez pas le laisser courir sans surveillance. Quiconque ne respecte pas cette règle est puni. État de l'ordonnance: 1er janvier 2023.",
+      "quellen": [
+        "ag_oberentfelden_polvo"
+      ]
+    },
+    {
+      "titel": "Aboiements",
+      "wert": "chiens qui aboient en permanence",
+      "text": "Vous gardez à l'intérieur du bâtiment les chiens qui aboient en permanence. Quiconque ne le fait pas est puni.",
+      "quellen": [
+        "ag_oberentfelden_polvo"
+      ]
+    },
+    {
+      "titel": "Jardins potagers",
+      "wert": "laisse dans les jardins potagers",
+      "text": "Dans les jardins potagers de la commune (Bündten), la détention d'animaux est interdite. Vous y tenez les chiens en laisse. Le règlement est entré en vigueur le 1er septembre 1999.",
+      "quellen": [
+        "ag_oberentfelden_pflanzgarten"
+      ]
+    }
+  ]
+}

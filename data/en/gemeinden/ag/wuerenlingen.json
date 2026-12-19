@@ -3,7 +3,7 @@
   "kanton": "ag",
   "bfs": 4047,
   "uebersetzt_aus": "de",
-  "original": "dc273fa64acb",
+  "original": "6729686d81c9",
   "name": "Würenlingen",
   "ort": "Würenlingen",
   "in_ort": "in Würenlingen",
@@ -11,9 +11,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120 a year, collected in May",
-      "text": "For a dog older than three months, you pay a dog tax of CHF 120 every year. The municipality collects it in May. If you replace your dog after paying, or move to another municipality within the canton, you pay nothing more for the current year.",
+      "text": "For a dog older than three months, you pay a dog tax of CHF 120 every year. The municipality collects it in May. If you replace your dog after paying, or move to another municipality within the canton, you pay nothing more for the current year. The amount of CHF 120 applies throughout the canton of Aargau (Hundegesetz (Dog Act), § 16 para. 2, Hundeverordnung (Dog Ordinance), § 21 para. 2).",
       "quellen": [
-        "ag_wuerenlingen_hundehaltung"
+        "ag_wuerenlingen_hundehaltung",
+        "ag_hug",
+        "ag_huv"
       ]
     },
     {

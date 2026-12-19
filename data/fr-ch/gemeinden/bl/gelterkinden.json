@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2846,
   "uebersetzt_aus": "de",
-  "original": "5c6072c9e213",
+  "original": "9c25518a161a",
   "name": "Gelterkinden",
   "ort": "Gelterkinden",
   "in_ort": "à Gelterkinden",
@@ -40,9 +40,10 @@
     {
       "titel": "Crottes de chien",
       "wert": "ramasser et éliminer correctement",
-      "text": "En tant que détenteur de chien, vous devez ramasser les crottes de vos chiens sur les terrains publics ou privés d'autrui et les éliminer correctement.",
+      "text": "En tant que détenteur de chien, vous devez ramasser les crottes de vos chiens sur les terrains publics ou privés d'autrui et les éliminer correctement. L'obligation de ramasser les crottes sur le domaine public et sur les terres agricoles s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 2 al. 6).",
       "quellen": [
-        "bl_gelterkinden_hundereglement"
+        "bl_gelterkinden_hundereglement",
+        "bl_hug"
       ]
     }
   ]

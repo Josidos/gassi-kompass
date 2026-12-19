@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2886,
   "uebersetzt_aus": "de",
-  "original": "f8f48c7d09f7",
+  "original": "b9e42395e079",
   "name": "Hölstein",
   "ort": "Hölstein",
   "in_ort": "in Hölstein",
@@ -28,9 +28,10 @@
     {
       "titel": "Leash",
       "wert": "busy roads, events, forest",
-      "text": "Your dog must be on a leash (lead) along busy roads, at events of all kinds, in the forest under § 35 of the Jagdgesetz (Hunting Act) and when ordered by the cantonal vet. You must not let your dog run free unsupervised. When running free, your dog must neither damage cultivated land nor interfere with forest protection or hunting interests.",
+      "text": "Your dog must be on a leash (lead) along busy roads, at events of all kinds, in the forest under § 12 of the Wildtier- und Jagdgesetz (Wildlife and Hunting Act) and when ordered by the cantonal vet. You must not let your dog run free unsupervised. When running free, your dog must neither damage cultivated land nor interfere with forest protection or hunting interests.",
       "quellen": [
-        "bl_hoelstein_hundereglement"
+        "bl_hoelstein_hundereglement",
+        "bl_wjg"
       ]
     },
     {
@@ -44,9 +45,10 @@
     {
       "titel": "Dog mess",
       "wert": "pick up dog mess",
-      "text": "You must pick up your dog's mess on public land or other people's private land. Dog toilets are exempt.",
+      "text": "You must pick up your dog's mess on public land or other people's private land. Dog toilets are exempt. The duty to pick up dog mess on public land and on agricultural land applies throughout the canton (Hundegesetz (Dog Act), § 2 para. 6).",
       "quellen": [
-        "bl_hoelstein_hundereglement"
+        "bl_hoelstein_hundereglement",
+        "bl_hug"
       ]
     },
     {

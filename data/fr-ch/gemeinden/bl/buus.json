@@ -3,7 +3,7 @@
   "kanton": "bl",
   "bfs": 2844,
   "uebersetzt_aus": "de",
-  "original": "af29faef61d0",
+  "original": "047dd595db99",
   "name": "Buus",
   "ort": "Buus",
   "in_ort": "à Buus",
@@ -44,9 +44,10 @@
     {
       "titel": "Crottes de chien",
       "wert": "éliminer, utiliser Robidog",
-      "text": "Vous êtes tenu d'éliminer les crottes de chien. Pour cela, vous utilisez les installations Robidog que la commune met à disposition.",
+      "text": "Vous êtes tenu d'éliminer les crottes de chien. Pour cela, vous utilisez les installations Robidog que la commune met à disposition. L'obligation de ramasser les crottes sur le domaine public et sur les terres agricoles s'applique dans tout le canton (Hundegesetz (loi sur les chiens), § 2 al. 6).",
       "quellen": [
-        "bl_buus_hundereglement"
+        "bl_buus_hundereglement",
+        "bl_hug"
       ]
     },
     {
