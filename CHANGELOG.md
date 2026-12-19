@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-19: Audit-Korrekturen aller Kantone, drei neue Gemeinden
+
+- Nachgeprüft: alle 609 Gemeindeseiten gegen die Gesetzestexte (Audit je Kantonsgruppe, Prüfer opus, je höchstens 2 Runden).
+- Geändert: In den Karten ist Kantonsrecht jetzt mit genauem Artikel zitiert und vom Gemeinderecht getrennt (VD, GE, TI, GR, FR, NE, JU, VS, LU, SG, SO, TG, GL). FR: Bussenrahmen nach LCo Art. 84 Abs. 2 (neue Quelle `fr_lco`). Zuchwil nennt nur noch den belegten Betrag CHF 65. VS fr: amtliche Abkürzung LALPA.
+- Neu: Andwil (SG), Laax und Jenaz (GR) in vier Sprachen. 612 Gemeinden.
+- Nicht gelungen: Winznau und Hofstetten-Flüh (nur 2 lokale Angaben). Bernex und Onex unverändert (robots.txt sperrt ClaudeBot, Handprüfung Joss).
+
 ## 2026-12-19: Kantons- und Gemeindeseiten kürzer (Branch ux-kanton-gemeinde)
 
 - Kantonsseite (alle Sprachen): feste, waagrecht wischbare Sprungleiste unter dem Titel (Leine, Gemeinden, Pflichten, Neu einen Hund, Mehr). Die sechs Pflichten sind Zeilen zum Aufklappen mit dem bisherigen ausführlichen Text und den Quellen; die zweite, ausführliche Kartenliste entfällt. «Neu einen Hund» ist eine Checkliste mit Link auf die Pflicht (der Anker öffnet sie, `assets/aufklappen.js`). Vermisst, Beruf, Wild und Weide, Besondere Aufgabe stehen zugeklappt unter «Weiteres» mit Titel und erstem Satz, der Umzugshinweis als Zeile bei den Pflichten, die Themenliste zugeklappt. Leine und Verbot zeigen zwei Punkte, der Rest steht hinter «Weitere N Punkte anzeigen».
