@@ -54,8 +54,3 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - 15 weitere Gemeinden in vier Sprachen, jetzt 515: Montagny (FR), Cheyres-Châbles, Vuisternens-devant-Romont, Cressier (FR), Dotzigen, Bottmingen, Roggenburg, Rorschacherberg, Cugnasco-Gerra, Vernate, Val Mara, Arnex-sur-Nyon, Saint-Cergue, Bogis-Bossey, Soyhières. Zitate wörtlich aus dem OCR-Text. Übersetzungen durch Codex, Zahlen in 32 von 45 Dateien gegen eine zweite Fassung von OmniRoute abgeglichen, ohne Abweichung (13 Aufträge abgewiesen, Anbieter Groq antwortete 403).
 - Strenge Regel für VD, FR, JU: Genehmigungsvermerk nur mit Tag, Monat und Jahr. Deshalb weiter zu wenig: Billens-Hennens, Echarlens, Chénens, Matran, Mont-Vully, Pont-la-Ville (Jahr als «2097» gelesen), Forel (Lavaux), Vufflens-le-Château, Vaulion, Corcelles-le-Jorat, Bourrignon, Ederswiler. Rivaz: spätere Änderungen unlesbar. Ardon: Médaille hängt an der Steuer.
 
-## 2026-12-18: Alle Gemeinden, Stapel 24 bis 29
-
-- 22 weitere Gemeinden in vier Sprachen, jetzt 500: Känerkinden, Reigoldswil, Wintersingen, Rothenfluh, Cheseaux-Noréaz, Buttwil, Sils im Engadin/Segl, Bennwil, Zunzgen, Wallbach, Ammerswil, Holziken, Hölstein, Sorengo, Hemmiken, Gurtnellen, Les Verrières, Aarburg, Uerkheim, Remigen, Hausen (AG), Würenlos. Übersetzungen durch Codex, gelesen.
-- Zu wenig lokale Angaben: 82 Gemeinden, darunter Wenslingen (Inkraftsetzung unklar), Zeneggen, Schmerikon, Montcherand und Signy-Avenex (Genehmigungsdatum unlesbar), Meiringen, Altstätten, Oensingen, Bottmingen, Grandson. Stapel 29 ergab keine einzige Gemeinde: Die verbleibenden Reglemente liegen meist nur als Scan ohne Text vor.
-
