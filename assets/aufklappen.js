@@ -21,4 +21,9 @@
   }
   auf();
   window.addEventListener('hashchange', auf);
+  // Gleicher Anker ein zweites Mal angeklickt: kein hashchange, die Zeile soll trotzdem wieder aufgehen.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (a && a.getAttribute('href') === location.hash) setTimeout(auf, 0);
+  });
 })();

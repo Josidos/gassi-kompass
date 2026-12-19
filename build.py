@@ -3463,7 +3463,7 @@ TEXTE["en"]["ux3"] = {
     "themen_auf": "Show all {n} topics",
     "rest": "Show {n} more points",
     "mehr_h2": "More topics {im}",
-    "filter": "Search a municipality", "alle": "Show all {n}", "leer": "No municipality with that name.",
+    "filter": "Search for a municipality", "alle": "Show all {n}", "leer": "No municipality with that name.",
 }
 for _l, _w in (("de", "Mehr"), ("fr", "Plus"), ("it", "Altro"), ("en", "More")):
     TEXTE[_l]["sprung"]["mehr"] = _w
