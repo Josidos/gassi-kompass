@@ -2,6 +2,12 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-19 (Lauf 08:23): Stichprobe, Link-Prüfung abgebrochen
+
+- Link-Prüfung vom 18.12.2026 (Nr. 50277534885): von GitHub nach 20 Minuten abgebrochen («The operation was canceled»), kein Ergebnis. Vermutlich Zeitgrenze des Jobs bei 1827 Quellen. Nicht selbst ausgelöst; Joss entscheiden lassen (Zeitgrenze oder Aufteilung in `.github/workflows/quellen.yml`).
+- Nachgeprüft (nur Angaben, `geprueft` nicht gesetzt, weil nicht jede Quelle der Datei abgerufen): Arbon (Taxe CHF 100 / CHF 150, Leinenorte, Anmeldung bei den Einwohnerdiensten) und Volketswil (CHF 180, Kantonsanteil CHF 30, halbe Abgabe nach 30. Juni) stimmen mit den Seiten der Gemeinden überein, keine Änderung.
+- Abholdienst: nichts «BEREIT», Vorrat ohne offene Gemeinde. Bern und Schwyz weiter ROBOTS/FEHLER. Keine neuen Seiten, Daten unverändert.
+
 ## 2026-12-19: Audit-Korrekturen aller Kantone, drei neue Gemeinden
 
 - Nachgeprüft: alle 609 Gemeindeseiten gegen die Gesetzestexte (Audit je Kantonsgruppe, Prüfer opus, je höchstens 2 Runden).
