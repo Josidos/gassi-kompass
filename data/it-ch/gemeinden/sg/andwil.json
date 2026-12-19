@@ -1,0 +1,44 @@
+{
+  "id": "andwil",
+  "kanton": "sg",
+  "bfs": 3441,
+  "uebersetzt_aus": "de",
+  "original": "8a69a9bd9b8b",
+  "name": "Andwil (SG)",
+  "ort": "Andwil",
+  "in_ort": "a Andwil",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 100 per cane",
+      "text": "La tassa per ogni cane è di CHF 100. Tutti i cani con più di tre mesi devono essere notificati.",
+      "quellen": [
+        "sg_andwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso l'ufficio di controllo dei cani del Comune",
+      "text": "Annunciati all'ufficio di controllo dei cani (Hundekontrollstelle) per essere registrato come detentore di cani nella banca dati AMICUS. Tutti i cani con più di tre mesi devono essere notificati. Se non hai più il cane, basta una breve comunicazione all'ufficio di controllo dei cani e alla banca dati AMICUS. Anche le modifiche le comunichi all'ufficio di controllo dei cani e ad AMICUS. Sulla pagina del Comune l'ufficio controllo abitanti (Einwohneramt) è indicato con il numero 058 258 33 50.",
+      "quellen": [
+        "sg_andwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Zone di protezione della natura",
+      "wert": "nell'area protetta Andwilermoos",
+      "text": "Nell'area protetta Andwilermoos devi tenere il cane al guinzaglio. L'ordinanza di protezione (Schutzverordnung) vale per la zona cerchiata in rosso sulla mappa, di proprietà dell'Ortsgemeinde Andwil (comune patriziale). Stato: l'esecutivo comunale (Gemeinderat) ha emanato l'ordinanza di protezione il 10 dicembre 1979. Il dipartimento dell'economia del Canton San Gallo (Volkswirtschaftsdepartement) l'ha approvata il 18 maggio 1981 ed è entrata in vigore con l'approvazione.",
+      "quellen": [
+        "sg_andwil_schutzverordnung"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "area protetta ristretta Andwilermoos",
+      "text": "Nell'area protetta ristretta dell'Andwilermoos, cerchiata in blu sulla mappa, i cani non possono entrare. Le persone possono camminare solo sui sentieri segnalati. Stato: l'esecutivo comunale (Gemeinderat) ha emanato l'ordinanza di protezione il 10 dicembre 1979. Il dipartimento dell'economia del Canton San Gallo (Volkswirtschaftsdepartement) l'ha approvata il 18 maggio 1981 ed è entrata in vigore con l'approvazione.",
+      "quellen": [
+        "sg_andwil_schutzverordnung"
+      ]
+    }
+  ]
+}

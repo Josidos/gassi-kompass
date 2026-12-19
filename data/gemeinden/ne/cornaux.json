@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6451,
   "uebersetzt_aus": "fr",
-  "original": "da8fedeae3d8",
+  "original": "9622970e7fcb",
   "name": "Cornaux",
   "ort": "Cornaux",
   "in_ort": "in Cornaux",
@@ -12,10 +12,11 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 120 pro Hund und Jahr",
-      "text": "Die Hundetaxe beträgt CHF 120. Dieser Betrag enthält den Anteil der Taxe für den Staat sowie die Kosten für die Registrierung und die Halsbandmarke. Erwirbst du im Lauf des Jahres einen Hund, zahlst du die ganze Taxe, wenn der Erwerb vor dem 1. Juli erfolgt, und die halbe Taxe, wenn er nach dem 30. Juni erfolgt. Nichts ist geschuldet, wenn der bisherige Halter die Taxe für das Jahr schon bezahlt hat oder wenn der Hund aus einer anderen Neuenburger Gemeinde stammt, in der die Taxe schon bezahlt wurde. Stirbt dein Hund im ersten Halbjahr, wird die Taxe um die Hälfte ermässigt. Für einen Hund, der nach dem 31. Januar abgegeben wird oder nach dem 30. Juni stirbt, wird nichts zurückerstattet.",
+      "text": "Die Hundetaxe beträgt CHF 120. Dieser Betrag enthält den Anteil der Taxe für den Staat sowie die Kosten für die Registrierung und die Halsbandmarke. Wenn du im Lauf des Jahres einen Hund erwirbst, bezahlst du die ganze Taxe, wenn die Zahlungspflicht vor dem 1. Juli entsteht. Entsteht sie nach dem 30. Juni, ist für das Jahr keine Taxe geschuldet (LChiens, Art. 5 Abs. 3). Nichts ist geschuldet, wenn der bisherige Halter die Taxe für das Jahr schon bezahlt hat oder wenn der Hund aus einer anderen Neuenburger Gemeinde stammt, in der die Taxe schon bezahlt wurde. Stirbt dein Hund im ersten Halbjahr, wird die Taxe um die Hälfte ermässigt. Für einen Hund, der nach dem 31. Januar abgegeben wird oder nach dem 30. Juni stirbt, wird nichts zurückerstattet. Die Halbierung der Taxe bei Tod im ersten Halbjahr gilt im ganzen Kanton (LChiens, Art. 5 Abs. 2).",
       "quellen": [
         "ne_cornaux_ateal",
-        "ne_cornaux_police"
+        "ne_cornaux_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -29,9 +30,11 @@
     {
       "titel": "Leine",
       "wert": "im Wald vom 15. April bis 30. Juni, bei fehlender Kontrolle, bissige Hunde",
-      "text": "Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Das ganze Jahr musst du deinen Hund jederzeit mit Stimme oder Geste kontrollieren können. Sonst muss er an der Leine geführt werden. Es ist verboten, deinen Hund streunen zu lassen oder wilde Tiere verfolgen oder jagen zu lassen. Bissige Hunde müssen an der Leine geführt werden und einen Maulkorb tragen. Während der Läufigkeit müssen Hündinnen eingesperrt oder an der Leine geführt werden.",
+      "text": "Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Das ganze Jahr musst du deinen Hund jederzeit mit Stimme oder Geste kontrollieren können. Sonst muss er an der Leine geführt werden. Es ist verboten, deinen Hund streunen zu lassen oder wilde Tiere verfolgen oder jagen zu lassen. Bissige Hunde müssen an der Leine geführt werden und einen Maulkorb tragen. Während der Läufigkeit müssen Hündinnen eingesperrt oder an der Leine geführt werden. Die Leinenpflicht im Wald vom 15. April bis 30. Juni gilt im ganzen Kanton (LFS, Art. 21 Abs. 4). Diese Regel gilt im ganzen Kanton: Du musst deinen Hund mit Stimme oder Geste kontrollieren können, sonst gehört er an die Leine (LChiens, Art. 12).",
       "quellen": [
-        "ne_cornaux_police"
+        "ne_cornaux_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -46,9 +49,10 @@
     {
       "titel": "Hundekot",
       "wert": "nicht auf öffentlichem Grund",
-      "text": "Du sorgst dafür, dass dein Hund den öffentlichen Grund nicht verschmutzt. Andernfalls triffst du alle zweckmässigen Massnahmen, um die Stelle wieder zu reinigen. Die Höhe der Busse legt der Gemeinderat (Conseil communal) mit einem Beschluss fest. Wenn das Bellen deines Hundes die Nachbarn stört, wirst du aufgefordert, die nötigen Massnahmen zu ergreifen, damit es aufhört.",
+      "text": "Du sorgst dafür, dass dein Hund den öffentlichen Grund nicht verschmutzt. Andernfalls triffst du alle zweckmässigen Massnahmen, um die Stelle wieder zu reinigen. Die Höhe der Busse legt der Gemeinderat (Conseil communal) mit einem Beschluss fest. Wenn das Bellen deines Hundes die Nachbarn stört, wirst du aufgefordert, die nötigen Massnahmen zu ergreifen, damit es aufhört. Die Regel zum Bellen gilt im ganzen Kanton (LChiens, Art. 13). Die Regel zur Verschmutzung gilt im ganzen Kanton (LChiens, Art. 14).",
       "quellen": [
-        "ne_cornaux_police"
+        "ne_cornaux_police",
+        "ne_lchiens"
       ]
     },
     {

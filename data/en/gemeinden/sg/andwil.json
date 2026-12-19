@@ -1,0 +1,44 @@
+{
+  "id": "andwil",
+  "kanton": "sg",
+  "bfs": 3441,
+  "uebersetzt_aus": "de",
+  "original": "8a69a9bd9b8b",
+  "name": "Andwil (SG)",
+  "ort": "Andwil",
+  "in_ort": "in Andwil",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 100 per dog",
+      "text": "The fee for each dog is CHF 100. All dogs older than three months must be registered.",
+      "quellen": [
+        "sg_andwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal dog registration office",
+      "text": "Register with the dog registration office (Hundekontrollstelle) so that you are entered as a dog owner in the AMICUS dog database. All dogs older than three months must be registered. If you no longer have the dog, a short notice to the dog registration office and to the AMICUS dog database is enough. You also report changes to the dog registration office and to AMICUS. On the municipality's page, the residents' registration office (Einwohneramt) is listed with the number 058 258 33 50.",
+      "quellen": [
+        "sg_andwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Nature conservation zones",
+      "wert": "in the Andwilermoos protected area",
+      "text": "In the Andwilermoos protected area you must keep your dog on a lead. The protection ordinance (Schutzverordnung) applies to the area outlined in red on the plan, which belongs to the Ortsgemeinde Andwil (citizens' municipality). Status: The Gemeinderat (municipal council) issued the protection ordinance on 10 December 1979. The Volkswirtschaftsdepartement (department of economic affairs) of the canton of St Gallen approved it on 18 May 1981, and it came into force with the approval.",
+      "quellen": [
+        "sg_andwil_schutzverordnung"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "inner protected area of the Andwilermoos",
+      "text": "Dogs are not allowed in the inner protected area of the Andwilermoos, which is outlined in blue on the plan. People may walk there only on the marked paths. Status: The Gemeinderat (municipal council) issued the protection ordinance on 10 December 1979. The Volkswirtschaftsdepartement (department of economic affairs) of the canton of St Gallen approved it on 18 May 1981, and it came into force with the approval.",
+      "quellen": [
+        "sg_andwil_schutzverordnung"
+      ]
+    }
+  ]
+}

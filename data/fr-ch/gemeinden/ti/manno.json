@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5194,
   "uebersetzt_aus": "it",
-  "original": "66554810f300",
+  "original": "f683f82f5eb9",
   "name": "Manno",
   "ort": "Manno",
   "in_ort": "à Manno",
@@ -21,10 +21,12 @@
     {
       "titel": "Laisse",
       "wert": "rues, places, espaces scolaires, terrains de sport, parcs",
-      "text": "Il est interdit de laisser votre chien vagabonder sans laisse sur les voies publiques, sur les places, dans les espaces scolaires, sur les terrains de sport ouverts ou clôturés, dans les parcs et jardins publics et en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Vous devez en outre prendre toutes les précautions nécessaires pour que votre chien ne puisse pas vous échapper ni nuire à des personnes ou à d'autres animaux. Dans les zones périphériques ou en pleine campagne, vous devez le surveiller constamment, le rappeler et, si nécessaire, le mettre en laisse. Peuvent faire exception, pendant leur intervention, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens d'assistance aux personnes handicapées et les chiens de chasse. État de l'ordonnance: 2 février 2026.",
+      "text": "Il est interdit de laisser votre chien vagabonder sans laisse sur les voies publiques, sur les places, dans les espaces scolaires, sur les terrains de sport ouverts ou clôturés, dans les parcs et jardins publics et en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Vous devez en outre prendre toutes les précautions nécessaires pour que votre chien ne puisse pas vous échapper ni nuire à des personnes ou à d'autres animaux. Dans les zones périphériques ou en pleine campagne, vous devez le surveiller constamment, le rappeler et, si nécessaire, le mettre en laisse. Peuvent faire exception, pendant leur intervention, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens d'assistance aux personnes handicapées et les chiens de chasse. État de l'ordonnance: 2 février 2026. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7).",
       "quellen": [
         "ti_manno_ordinanza",
-        "ti_manno_comunicato"
+        "ti_manno_comunicato",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -55,9 +57,10 @@
     {
       "titel": "Amendes",
       "wert": "jusqu'à CHF 20'000",
-      "text": "Les infractions à l'ordonnance sont punies d'une amende pouvant aller jusqu'à CHF 20'000. La Municipalité sanctionne en particulier le non-respect de l'obligation de tenir le chien en laisse, le fait de ne pas ramasser les crottes et l'accès aux zones interdites. Le montant de l'amende pour chaque infraction est fixé dans l'annexe du Regolamento sui cani (règlement sur les chiens).",
+      "text": "Les infractions à l'ordonnance sont punies d'une amende pouvant aller jusqu'à CHF 20'000. La Municipalité sanctionne en particulier le non-respect de l'obligation de tenir le chien en laisse, le fait de ne pas ramasser les crottes et l'accès aux zones interdites. Le montant de l'amende pour chaque infraction est fixé dans l'annexe du Regolamento sui cani (règlement sur les chiens). Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
-        "ti_manno_ordinanza"
+        "ti_manno_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {

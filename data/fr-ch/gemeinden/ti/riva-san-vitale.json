@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5263,
   "uebersetzt_aus": "it",
-  "original": "6ae5e0601bb2",
+  "original": "fdc4118c0452",
   "name": "Riva San Vitale",
   "ort": "Riva San Vitale",
   "in_ort": "à Riva San Vitale",
@@ -21,9 +21,10 @@
     {
       "titel": "Laisse",
       "wert": "en permanence, sur les rues, les places et dans les parcs",
-      "text": "Il est absolument interdit de laisser votre chien vagabonder sans surveillance sur les rues et places publiques, dans les aires scolaires, sur les terrains de sport ouverts ou clôturés, dans les parcs et jardins publics et dans les aires ouvertes au public. Le chien, de quelque race et caractère que ce soit, doit donc être tenu en laisse en permanence, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Les chiens d'une race soumise à restrictions ne peuvent être conduits qu'individuellement. Le Municipio (exécutif communal) peut interdire en tout temps l'accès aux chiens, même en laisse, dans certaines zones au moyen d'une signalisation (art. 9).",
+      "text": "Il est absolument interdit de laisser votre chien vagabonder sans surveillance sur les rues et places publiques, dans les aires scolaires, sur les terrains de sport ouverts ou clôturés, dans les parcs et jardins publics et dans les aires ouvertes au public. Le chien, de quelque race et caractère que ce soit, doit donc être tenu en laisse en permanence, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Les chiens d'une race soumise à restrictions ne peuvent être conduits qu'individuellement. Le Municipio (exécutif communal) peut interdire en tout temps l'accès aux chiens, même en laisse, dans certaines zones au moyen d'une signalisation (art. 9). L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). L'obligation de ne conduire qu'individuellement les chiens de races soumises à des restrictions vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 5).",
       "quellen": [
-        "ti_rivasanvitale_ordinanza"
+        "ti_rivasanvitale_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -45,17 +46,20 @@
     {
       "titel": "Assurance",
       "wert": "responsabilité civile, au moins 3 millions",
-      "text": "Chaque propriétaire doit conclure une assurance responsabilité civile pour les dommages causés par le chien, avec une couverture d'au moins 3 millions de francs. Si vous confiez le chien à une autre personne, habituellement ou occasionnellement, la couverture doit valoir aussi pour elle (art. 2).",
+      "text": "Chaque propriétaire doit conclure une assurance responsabilité civile pour les dommages causés par le chien, avec une couverture d'au moins 3 millions de francs. Si vous confiez le chien à une autre personne, habituellement ou occasionnellement, la couverture doit valoir aussi pour elle (art. 2). L'obligation d'avoir une assurance responsabilité civile couvrant au moins CHF 3 mio vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 5; Regolamento sui cani (règlement sur les chiens), art. 6).",
       "quellen": [
-        "ti_rivasanvitale_ordinanza"
+        "ti_rivasanvitale_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Fuite et mort du chien",
       "wert": "fuite : immédiatement à la police, mort : dans les 10 jours à AMICUS",
-      "text": "Si votre chien s'échappe, vous l'annoncez immédiatement à la police communale et cantonale. La mort du chien doit être annoncée à AMICUS dans les 10 jours (art. 8 et 14).",
+      "text": "Si votre chien s'échappe, vous l'annoncez immédiatement à la police communale et cantonale. La mort du chien doit être annoncée à AMICUS dans les 10 jours (art. 8 et 14). L'obligation de signaler immédiatement la fuite du chien vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 3).",
       "quellen": [
-        "ti_rivasanvitale_ordinanza"
+        "ti_rivasanvitale_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {

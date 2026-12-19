@@ -19,9 +19,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "nei luoghi frequentati",
-      "text": "È vietato lasciar vagare i cani incustoditi sulle pubbliche vie, piazze, aree scolastiche, campi sportivi, parchi e giardini pubblici. In particolare nei luoghi frequentati dal pubblico o da altri animali il tuo cane va tenuto costantemente al guinzaglio. Il Municipio può vietare l'accesso ai cani, anche al guinzaglio, in determinate zone, strade, parchi o giardini pubblici con una segnaletica.",
+      "text": "È vietato lasciar vagare i cani incustoditi sulle pubbliche vie, piazze, aree scolastiche, campi sportivi, parchi e giardini pubblici. In particolare nei luoghi frequentati dal pubblico o da altri animali il tuo cane va tenuto costantemente al guinzaglio. Il Municipio può vietare l'accesso ai cani, anche al guinzaglio, in determinate zone, strade, parchi o giardini pubblici con una segnaletica. La regola del guinzaglio nei luoghi frequentati dal pubblico o da altri animali vale in tutto il Cantone (Legge sui cani, art. 7 cpv. 4).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -35,17 +36,19 @@
     {
       "titel": "Notifica",
       "wert": "al Comune",
-      "text": "Se arrivi a Muralto da un altro Cantone o da un altro Paese con il tuo cane, lo notifichi subito al Comune. Se il cane scappa, lo segnali subito agli organi di polizia cantonali e comunali.",
+      "text": "Se arrivi a Muralto da un altro Cantone o da un altro Paese con il tuo cane, lo notifichi subito al Comune. Se il cane scappa, lo segnali subito agli organi di polizia cantonali e comunali. L'obbligo di segnalare subito la fuga del cane vale in tutto il Cantone (Legge sui cani, art. 7 cpv. 3).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     },
     {
       "titel": "Multe",
       "wert": "da CHF 200 a CHF 20 000",
-      "text": "Le infrazioni all'ordinanza sui cani sono punite con una multa fino a CHF 20 000. Per le infrazioni elencate nell'ordinanza la multa minima è di CHF 200: tra queste il cane senza guinzaglio, la fuga del cane, gli escrementi non raccolti e l'accesso alle aree vietate.",
+      "text": "Le infrazioni all'ordinanza sui cani sono punite con una multa fino a CHF 20 000. Per le infrazioni elencate nell'ordinanza la multa minima è di CHF 200: tra queste il cane senza guinzaglio, la fuga del cane, gli escrementi non raccolti e l'accesso alle aree vietate. Il massimo di CHF 20'000 vale in tutto il Cantone (Legge sui cani, art. 21).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     }
   ]

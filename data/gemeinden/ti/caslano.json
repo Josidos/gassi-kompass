@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5171,
   "uebersetzt_aus": "it",
-  "original": "5f7da8634e93",
+  "original": "66ba40fa0cbf",
   "name": "Caslano",
   "ort": "Caslano",
   "in_ort": "in Caslano",
@@ -13,19 +13,21 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 125 pro Hund und Jahr",
-      "text": "Die Gemeinde erhebt eine Jahrestaxe von CHF 125 für jeden im Hunderegister eingetragenen Hund mit Wohnsitz in Caslano. Sie wird von der Eigentümerin oder vom Eigentümer des Hundes bezahlt, innert 30 Tagen nach der Mitteilung. Du zahlst die Taxe nicht für einen Hund unter 3 Monaten, für einen Hund, der vor dem 1. April gestorben ist, oder wenn du den Hund nach dem 30. September übernommen hast. Ist der Hund vor dem 1. April gestorben, kannst du die Rückerstattung der bezahlten Taxe verlangen.",
+      "text": "Die Gemeinde erhebt eine Jahrestaxe von CHF 125 für jeden im Hunderegister eingetragenen Hund mit Wohnsitz in Caslano. Sie wird von der Eigentümerin oder vom Eigentümer des Hundes bezahlt, innert 30 Tagen nach der Mitteilung. Du zahlst die Taxe nicht für einen Hund unter 3 Monaten, für einen Hund, der vor dem 1. April gestorben ist, oder wenn du den Hund nach dem 30. September übernommen hast. Ist der Hund vor dem 1. April gestorben, kannst du die Rückerstattung der bezahlten Taxe verlangen. Die Befreiung für Hunde, die vor dem 1. April gestorben sind oder nach dem 30. September übernommen wurden, gilt im ganzen Kanton (Regolamento sui cani, Art. 5).",
       "quellen": [
-        "ti_caslano_ordinanza_cani"
+        "ti_caslano_ordinanza_cani",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Leine",
       "wert": "ständig, auch auf der Piazza Lago und auf dem Weg am Sassalto",
-      "text": "Es ist verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, Sportplätzen und in öffentlichen Parks und Anlagen herumstreunen zu lassen. Hunde jeder Rasse und jeden Wesens gehören ständig an die Leine, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. In abgegrenzten und signalisierten Freilaufzonen darf der Hund ohne Leine sein. Auf der Piazza Lago und auf dem Weg rund um den Monte Sassalto gehören Hunde zwingend an die Leine, und du musst den Kot sofort entfernen. Stand der Verordnungen für die Piazza Lago und den Sassalto: 2004 und 2006.",
+      "text": "Es ist verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, Sportplätzen und in öffentlichen Parks und Anlagen herumstreunen zu lassen. Hunde jeder Rasse und jeden Wesens gehören ständig an die Leine, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. In abgegrenzten und signalisierten Freilaufzonen darf der Hund ohne Leine sein. Auf der Piazza Lago und auf dem Weg rund um den Monte Sassalto gehören Hunde zwingend an die Leine, und du musst den Kot sofort entfernen. Stand der Verordnungen für die Piazza Lago und den Sassalto: 2004 und 2006. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4).",
       "quellen": [
         "ti_caslano_ordinanza_cani",
         "ti_caslano_piazza_lago",
-        "ti_caslano_sassalto"
+        "ti_caslano_sassalto",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -41,11 +43,12 @@
     {
       "titel": "Bussen",
       "wert": "bis CHF 10'000",
-      "text": "Verstösse gegen die Hundeverordnung werden mit einer Busse bis CHF 10'000 bestraft, zum Beispiel wenn der Hund nicht an der Leine ist, wegläuft oder in verbotene Zonen gelangt. Nimmst du den Kot nicht auf, beträgt die Busse mindestens CHF 100. Auf der Piazza Lago und auf dem Weg rund um den Monte Sassalto beträgt die Busse CHF 50 bis CHF 2000.",
+      "text": "Verstösse gegen die Hundeverordnung werden mit einer Busse bis CHF 10'000 bestraft, zum Beispiel wenn der Hund nicht an der Leine ist, wegläuft oder in verbotene Zonen gelangt. Die Verordnung vom 19. Mai 2014 nennt für nicht eingesammelten Kot eine Mindestbusse von CHF 100. Seit 1. Januar 2026 beträgt die kantonale Ordnungsbusse CHF 200 (Regolamento sui cani, Anhang). Auf der Piazza Lago und auf dem Weg rund um den Monte Sassalto beträgt die Busse CHF 50 bis CHF 2000.",
       "quellen": [
         "ti_caslano_ordinanza_cani",
         "ti_caslano_piazza_lago",
-        "ti_caslano_sassalto"
+        "ti_caslano_sassalto",
+        "ti_rcani"
       ]
     }
   ]

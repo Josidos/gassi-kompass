@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2183,
   "uebersetzt_aus": "fr",
-  "original": "cf89b01f2ebf",
+  "original": "a3ac792b3f95",
   "name": "Corminboeuf",
   "ort": "Corminboeuf",
   "in_ort": "in Corminboeuf",
@@ -29,11 +29,12 @@
     {
       "titel": "Leine",
       "wert": "Spielplätze, Sport, Dorfzentrum, Wald",
-      "text": "Dein Hund muss in der Umgebung von und auf Spielplätzen, in der Umgebung von und auf Sportplätzen und Sportanlagen der Gemeinde sowie im Dorfzentrum und in den Wohnquartieren zwingend an der Leine geführt werden. Im Wald muss er vom 1. April bis 15. Juli an der Leine geführt werden. Die Vorschriften über die Naturschutzgebiete bleiben vorbehalten. Du darfst deinen Hund nicht auf dem Gemeindegebiet streunen lassen. Das allgemeine Polizeireglement, auf der Website der Gemeinde veröffentlicht, sagt zudem, dass Hunde auf öffentlichem Grund an der Leine geführt werden müssen. Stand des Reglements: 3. Oktober 2018.",
+      "text": "Dein Hund muss in der Umgebung von und auf Spielplätzen, in der Umgebung von und auf Sportplätzen und Sportanlagen der Gemeinde sowie im Dorfzentrum und in den Wohnquartieren zwingend an der Leine geführt werden. Im Wald muss er vom 1. April bis 15. Juli an der Leine geführt werden. Die Vorschriften über die Naturschutzgebiete bleiben vorbehalten. Du darfst deinen Hund nicht auf dem Gemeindegebiet streunen lassen. Das allgemeine Polizeireglement, auf der Website der Gemeinde veröffentlicht, sagt zudem, dass Hunde auf öffentlichem Grund an der Leine geführt werden müssen. Stand des Reglements: 3. Oktober 2018. Die Leinenpflicht im Wald vom 1. April bis 15. Juli gilt im ganzen Kanton (RDCh, Art. 26 Abs. 1).",
       "quellen": [
         "fr_corminboeuf_chiens",
         "fr_corminboeuf_reglements",
-        "fr_corminboeuf_police"
+        "fr_corminboeuf_police",
+        "fr_rdch"
       ]
     },
     {
@@ -56,10 +57,11 @@
     {
       "titel": "Bussen",
       "wert": "CHF 20 bis CHF 1'000",
-      "text": "Eine Widerhandlung gegen das Verbot, deinen Hund streunen zu lassen, gegen die Regeln über die verbotenen Orte und die Leine oder gegen die Pflicht, den Kot aufzunehmen, wird je nach Schwere des Falls mit einer Busse von CHF 20 bis CHF 1'000 bestraft. Der Gemeinderat spricht sie per Strafbefehl aus. Du kannst innert zehn Tagen ab der Zustellung schriftlich Einsprache erheben. Auch die Hinterziehung der Hundesteuer wird mit einer Busse von CHF 20 bis CHF 1'000 bestraft, zusätzlich zur Steuer. Stand des Reglements: 3. Oktober 2018.",
+      "text": "Eine Widerhandlung gegen das Verbot, deinen Hund streunen zu lassen, gegen die Regeln über die verbotenen Orte und die Leine oder gegen die Pflicht, den Kot aufzunehmen, wird je nach Schwere des Falls mit einer Busse von CHF 20 bis CHF 1'000 bestraft. Der Gemeinderat spricht sie per Strafbefehl aus. Du kannst innert zehn Tagen ab der Zustellung schriftlich Einsprache erheben. Auch die Hinterziehung der Hundesteuer wird mit einer Busse von CHF 20 bis CHF 1'000 bestraft, zusätzlich zur Steuer. Stand des Reglements: 3. Oktober 2018. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
         "fr_corminboeuf_chiens",
-        "fr_corminboeuf_reglements"
+        "fr_corminboeuf_reglements",
+        "fr_lco"
       ]
     }
   ]

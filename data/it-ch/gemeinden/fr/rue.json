@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2097,
   "uebersetzt_aus": "fr",
-  "original": "83318fa1e590",
+  "original": "8589cbbb7364",
   "name": "Rue",
   "ort": "Rue",
   "in_ort": "a Rue",
@@ -28,9 +28,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "giardini pubblici, cimiteri, dintorni dei campi sportivi e dei quartieri residenziali",
-      "text": "Tieni obbligatoriamente il tuo cane al guinzaglio nei giardini pubblici e ornamentali, nei cimiteri, intorno ai campi sportivi, nonché nei quartieri residenziali e nelle loro vicinanze. Dal 1° aprile al 15 luglio i cani devono essere tenuti al guinzaglio anche nel bosco. Queste restrizioni non si applicano ai cani d'aiuto né ai cani impiegati negli interventi elencati nella legge cantonale.",
+      "text": "Tieni obbligatoriamente il tuo cane al guinzaglio nei giardini pubblici e ornamentali, nei cimiteri, intorno ai campi sportivi, nonché nei quartieri residenziali e nelle loro vicinanze. Dal 1° aprile al 15 luglio i cani devono essere tenuti al guinzaglio anche nel bosco. Queste restrizioni non si applicano ai cani d'aiuto né ai cani impiegati negli interventi elencati nella legge cantonale. L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
-        "fr_rue_reglement_chiens"
+        "fr_rue_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -52,9 +53,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a CHF 1'000",
-      "text": "L'esecutivo comunale può infliggere, secondo la gravità del caso, una multa da CHF 20 a CHF 1'000 in caso di contravvenzione al divieto di lasciar vagare il proprio cane sul territorio comunale, alle norme sugli spazi vietati ai cani e sul guinzaglio o a quelle sulle sporcizie.",
+      "text": "L'esecutivo comunale può infliggere, secondo la gravità del caso, una multa da CHF 20 a CHF 1'000 in caso di contravvenzione al divieto di lasciar vagare il proprio cane sul territorio comunale, alle norme sugli spazi vietati ai cani e sul guinzaglio o a quelle sulle sporcizie. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_rue_reglement_chiens"
+        "fr_rue_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6808,
   "uebersetzt_aus": "fr",
-  "original": "a60c29a42bde",
+  "original": "3e76bdb731d5",
   "name": "Clos du Doubs",
   "ort": "Clos du Doubs",
   "in_ort": "in Clos du Doubs",
@@ -12,9 +12,10 @@
     {
       "titel": "Leash",
       "wert": "public roads, areas open to the public",
-      "text": "You must not let your dog roam on public land. Every dog must be kept on a leash (lead) on public roads, in areas open to the public and on private land accessible to the public. Away from public roads, you must keep your dog under control at all times. The provisions on hunting and the protection of game still apply. Regulations of 3 February 2011.",
+      "text": "You must not let your dog roam on public land. Every dog must be kept on a leash (lead) on public roads, in areas open to the public and on private land accessible to the public. Away from public roads, you must keep your dog under control at all times. The provisions on hunting and the protection of game still apply. Regulations of 3 February 2011. For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
-        "ju_closdudoubs_reglement"
+        "ju_closdudoubs_reglement",
+        "ju_ochasse"
       ]
     },
     {
@@ -44,9 +45,10 @@
     {
       "titel": "Registration",
       "wert": "with the municipal administration, within 30 days",
-      "text": "You register with the municipal administration within 30 days of the day you took possession of the dog, so that it is entered in the municipal register. If you have just moved to the municipality, you report the dog when you register with the Contrôle des habitants (residents' registration office). You also inform the municipal administration when you stop keeping a dog (death, sale, gift). Municipal secretariat: PO Box 117, 2882 Saint-Ursanne, telephone 032 461 31 28.",
+      "text": "You register with the municipal administration within 30 days of the day you took possession of the dog, so that it is entered in the municipal register. If you have just moved to the municipality, you report the dog when you register with the Contrôle des habitants (residents' registration office). You also inform the municipal administration when you stop keeping a dog (death, sale, gift). Municipal secretariat: PO Box 117, 2882 Saint-Ursanne, telephone 032 461 31 28. The 30-day deadline for registering a dog applies throughout the canton (RSJU 645.1, art. 5 para. 1).",
       "quellen": [
-        "ju_closdudoubs_reglement"
+        "ju_closdudoubs_reglement",
+        "ju_rsju_taxe"
       ]
     }
   ]

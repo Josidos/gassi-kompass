@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6711,
   "uebersetzt_aus": "fr",
-  "original": "f0755e9da8af",
+  "original": "299a56499a50",
   "name": "Delémont",
   "ort": "Delémont",
   "in_ort": "in Delémont",
@@ -13,17 +13,19 @@
     {
       "titel": "Dog tax",
       "wert": "set with the budget",
-      "text": "In Delémont, the dog tax is due for dogs older than three months on 1 May. The Conseil de Ville sets the amount every year with the budget. Assistance dogs and dogs used in a public service are exempt. If you replace a dog during the year, you do not pay a new tax before the next official due date, but you have the new dog identified and report it to the municipal administration. Anyone who does not register their dog or does not pay the tax can be charged a penalty tax of up to twice the annual tax.",
+      "text": "In Delémont, the dog tax is due for dogs older than three months on 1 May. The Conseil de Ville sets the amount every year with the budget. Assistance dogs and dogs used in a public service are exempt. If you replace a dog during the year, you do not pay a new tax before the next official due date, but you have the new dog identified and report it to the municipal administration. Anyone who does not register their dog or does not pay the tax can be charged a penalty tax of up to twice the annual tax. The punitive tax of up to twice the annual tax applies throughout the canton (RSJU 645.1, art. 11). The 1 May cut-off date and the minimum age of three months apply throughout the canton (RSJU 645.1, art. 4).",
       "quellen": [
-        "ju_delemont_chiens"
+        "ju_delemont_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Leash",
       "wert": "public roads and spaces open to the public",
-      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep it under control at all times; the rules on hunting and game protection still apply. You do not let your dog roam on public land.",
+      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep it under control at all times; the rules on hunting and game protection still apply. You do not let your dog roam on public land. For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
-        "ju_delemont_chiens"
+        "ju_delemont_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -37,9 +39,10 @@
     {
       "titel": "Registration",
       "wert": "at the municipal administration within 30 days",
-      "text": "You register your dog at the municipal administration within 30 days of becoming its owner and you go there with it to have it entered in the municipal register. If you arrive in the municipality with a dog, you report it when you register at the residents' registration office (contrôle des habitants). You also inform the municipal administration when you no longer keep the dog, for example after its death, a sale or a gift.",
+      "text": "You register your dog at the municipal administration within 30 days of becoming its owner and you go there with it to have it entered in the municipal register. If you arrive in the municipality with a dog, you report it when you register at the residents' registration office (contrôle des habitants). You also inform the municipal administration when you no longer keep the dog, for example after its death, a sale or a gift. The 30-day deadline for registering a dog applies throughout the canton (RSJU 645.1, art. 5 para. 1).",
       "quellen": [
-        "ju_delemont_chiens"
+        "ju_delemont_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2325,
   "uebersetzt_aus": "fr",
-  "original": "7209ccffc66d",
+  "original": "56ec87b2c006",
   "name": "Châtel-Saint-Denis",
   "ort": "Châtel-Saint-Denis",
   "in_ort": "a Châtel-Saint-Denis",
@@ -23,11 +23,12 @@
     {
       "titel": "Guinzaglio",
       "wert": "centro città, quartieri abitati, parcours Vita",
-      "text": "Il guinzaglio è obbligatorio in centro città, nei quartieri abitati e sul parcours Vita. I cani d'assistenza e i cani impiegati negli interventi elencati dalla legge cantonale non sono interessati. Nel bosco il guinzaglio è obbligatorio dal 1° aprile al 15 luglio. Sono riservate le prescrizioni relative alle riserve naturali. Versione del regolamento: 2021.",
+      "text": "Il guinzaglio è obbligatorio in centro città, nei quartieri abitati e sul parcours Vita. I cani d'assistenza e i cani impiegati negli interventi elencati dalla legge cantonale non sono interessati. Nel bosco il guinzaglio è obbligatorio dal 1° aprile al 15 luglio. Sono riservate le prescrizioni relative alle riserve naturali. Versione del regolamento: 2021. L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
         "fr_chatelstdenis_regles",
         "fr_chatelstdenis_chiens",
-        "fr_chatelstdenis_reglements"
+        "fr_chatelstdenis_reglements",
+        "fr_rdch"
       ]
     },
     {
@@ -51,9 +52,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a CHF 1000",
-      "text": "Le infrazioni alle regole sui cani vaganti, sui luoghi vietati ai cani e su quelli in cui il guinzaglio è obbligatorio stabiliti dal Conseil communal e sull'insudiciamento sono punite, secondo la gravità del caso, con una multa da CHF 20 a CHF 1000. Il Conseil communal la pronuncia con decreto d'accusa. Puoi fare opposizione per scritto presso il Conseil communal entro dieci giorni dalla sua notificazione. Raccogli gli escrementi del tuo cane e li getti negli impianti comunali previsti a tale scopo. Versione del regolamento: 2021.",
+      "text": "Le infrazioni alle regole sui cani vaganti, sui luoghi vietati ai cani e su quelli in cui il guinzaglio è obbligatorio stabiliti dal Conseil communal e sull'insudiciamento sono punite, secondo la gravità del caso, con una multa da CHF 20 a CHF 1000. Il Conseil communal la pronuncia con decreto d'accusa. Puoi fare opposizione per scritto presso il Conseil communal entro dieci giorni dalla sua notificazione. Raccogli gli escrementi del tuo cane e li getti negli impianti comunali previsti a tale scopo. Versione del regolamento: 2021. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_chatelstdenis_chiens"
+        "fr_chatelstdenis_chiens",
+        "fr_lco"
       ]
     }
   ]

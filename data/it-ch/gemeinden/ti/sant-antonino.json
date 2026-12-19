@@ -12,17 +12,20 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 110 per cane e anno",
-      "text": "A Sant'Antonino la tassa sui cani è di CHF 110 all'anno per cane. L'importo comprende CHF 65 di quota cantonale. Non la paghi se il cane ha meno di 3 mesi, se il cane è morto prima del 1° aprile o se sei entrato in possesso del cane dopo il 30 settembre. Dopo un cambiamento di domicilio o di proprietà del cane non la paghi se provi di averla già pagata nel Comune di provenienza. Non si calcolano tasse pro rata. Stato dell'ordinanza: in vigore dal 15 maggio 2026.",
+      "text": "A Sant'Antonino la tassa sui cani è di CHF 110 all'anno per cane. L'importo comprende CHF 65 di quota cantonale. Non la paghi se il cane ha meno di 3 mesi, se il cane è morto prima del 1° aprile o se sei entrato in possesso del cane dopo il 30 settembre. Dopo un cambiamento di domicilio o di proprietà del cane non la paghi se provi di averla già pagata nel Comune di provenienza. Non si calcolano tasse pro rata. Stato dell'ordinanza: in vigore dal 15 maggio 2026. Le esenzioni per i cani morti prima del 1° aprile o ottenuti dopo il 30 settembre valgono in tutto il Cantone (Regolamento sui cani, art. 5).",
       "quellen": [
-        "ti_santantonino_ordinanza"
+        "ti_santantonino_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Guinzaglio",
       "wert": "vie, piazze, scuole, campi sportivi, parchi",
-      "text": "È assolutamente vietato lasciare vagare il tuo cane incustodito sulle vie e piazze pubbliche, nelle aree scolastiche, nei campi sportivi aperti o cintati e nei parchi e giardini pubblici. Il cane, di qualsiasi razza e indole, va quindi tenuto costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Nelle zone periferiche o in aperta campagna devi sorvegliarlo costantemente, richiamarlo e, se opportuno, metterlo al guinzaglio. Possono fare eccezione, durante il loro impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della polizia, delle Guardie di confine e dell'esercito, i cani per i disabili e i cani da caccia.",
+      "text": "È assolutamente vietato lasciare vagare il tuo cane incustodito sulle vie e piazze pubbliche, nelle aree scolastiche, nei campi sportivi aperti o cintati e nei parchi e giardini pubblici. Il cane, di qualsiasi razza e indole, va quindi tenuto costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Nelle zone periferiche o in aperta campagna devi sorvegliarlo costantemente, richiamarlo e, se opportuno, metterlo al guinzaglio. Possono fare eccezione, durante il loro impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della polizia, delle Guardie di confine e dell'esercito, i cani per i disabili e i cani da caccia. La regola del guinzaglio nei luoghi frequentati dal pubblico o da altri animali vale in tutto il Cantone (Legge sui cani, art. 7 cpv. 4). Queste eccezioni per i cani impiegati nel loro ramo d'utilità valgono in tutto il Cantone (Regolamento sui cani, art. 7).",
       "quellen": [
-        "ti_santantonino_ordinanza"
+        "ti_santantonino_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -52,9 +55,10 @@
     {
       "titel": "Multe",
       "wert": "fino a CHF 20'000",
-      "text": "Chi viola l'ordinanza rischia una multa fino a CHF 20'000. Il Municipio infligge le multe disciplinari in base all'allegato del Regolamento cantonale sui cani. Per le infrazioni non coperte da quell'allegato l'importo minimo della multa è di CHF 100. Stato dell'ordinanza: in vigore dal 15 maggio 2026.",
+      "text": "Chi viola l'ordinanza rischia una multa fino a CHF 20'000. Il Municipio infligge le multe disciplinari in base all'allegato del Regolamento cantonale sui cani. Per le infrazioni non coperte da quell'allegato l'importo minimo della multa è di CHF 100. Stato dell'ordinanza: in vigore dal 15 maggio 2026. Il massimo di CHF 20'000 vale in tutto il Cantone (Legge sui cani, art. 21).",
       "quellen": [
-        "ti_santantonino_ordinanza"
+        "ti_santantonino_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

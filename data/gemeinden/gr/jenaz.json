@@ -1,0 +1,44 @@
+{
+  "id": "jenaz",
+  "kanton": "gr",
+  "bfs": 3863,
+  "name": "Jenaz (GR)",
+  "ort": "Jenaz",
+  "in_ort": "in Jenaz",
+  "geprueft": "2026-12-19",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 120 für den ersten, CHF 240 für den zweiten, CHF 420 für jeden weiteren Hund",
+      "text": "In Jenaz beträgt die Hundesteuer pro Jahr CHF 120 für den ersten Hund, CHF 240 für den zweiten Hund und CHF 420 für jeden weiteren Hund im selben Haushalt. Der Gemeindevorstand kann diese Ansätze der Teuerung anpassen. Die Steuer gilt für jeden Hund, der älter als drei Monate ist. Wird der Hund nicht das ganze Jahr in der Gemeinde gehalten, schuldest du die Steuer pro rata für den vollen Monat. Stand: Das Steuergesetz hat die Gemeindeversammlung am 27. November 2023 angenommen, es trat am 1. Januar 2024 in Kraft.",
+      "quellen": [
+        "gr_jenaz_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 30 Tagen bei der Gemeinde",
+      "text": "Als Hundehalter bist du steuerpflichtig und musst deine Tiere der Gemeinde innert 30 Tagen melden. Stand: Das Steuergesetz hat die Gemeindeversammlung am 27. November 2023 angenommen, es trat am 1. Januar 2024 in Kraft.",
+      "quellen": [
+        "gr_jenaz_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Anlagen bei Mehrzweckhalle, Verwaltungsgebäude und Schulanlagen",
+      "text": "Auf der gesamten Anlage der Mehrzweckhalle, des Verwaltungsgebäudes und der Schulanlagen, einschliesslich der Aussenanlagen, musst du deinen Hund an der Leine führen. Stand: Die Verordnung hat der Gemeindevorstand am 20. März 2023 erlassen.",
+      "quellen": [
+        "gr_jenaz_liegenschaften"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "öffentliche Innenräume der Gemeindeanlagen, Friedhof",
+      "text": "In den öffentlichen Innenräumen der Mehrzweckhalle, des Verwaltungsgebäudes und der Schulanlagen ist das Mitbringen von Tieren nicht erlaubt, also auch von Hunden. Auf den Friedhof darfst du keine Hunde mitführen. Stand: Die Verordnung hat der Gemeindevorstand am 20. März 2023 erlassen. Das Friedhofgesetz trat nach der Annahme durch die Gemeindeversammlung vom 5. Dezember 2022 in Kraft.",
+      "quellen": [
+        "gr_jenaz_liegenschaften",
+        "gr_jenaz_friedhof"
+      ]
+    }
+  ]
+}

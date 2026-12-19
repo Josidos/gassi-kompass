@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5205,
   "uebersetzt_aus": "it",
-  "original": "c62db840aaf3",
+  "original": "d28fc817f304",
   "name": "Muzzano",
   "ort": "Muzzano",
   "in_ort": "in Muzzano",
@@ -20,9 +20,11 @@
     {
       "titel": "Leine",
       "wert": "auf Strassen, Plätzen, in Parks und Schularealen",
-      "text": "Es ist strikt verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Gärten herumstreunen zu lassen. Hunde jeder Rasse und jedes Wesens müssen deshalb ständig an der Leine geführt werden, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Ausgenommen sind im Einsatz die Herdenschutz- und Hütehunde, die Rettungshunde, die Hunde der Polizei, der Grenzwache und der Armee, die Hunde für Menschen mit Behinderung und die Jagdhunde. In Randzonen oder auf offenem Land musst du deinen Hund ständig beaufsichtigen und ihn, wenn nötig, zurückrufen und an die Leine nehmen.",
+      "text": "Es ist strikt verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Gärten herumstreunen zu lassen. Hunde jeder Rasse und jedes Wesens müssen deshalb ständig an der Leine geführt werden, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Ausgenommen sind im Einsatz die Herdenschutz- und Hütehunde, die Rettungshunde, die Hunde der Polizei, der Grenzwache und der Armee, die Hunde für Menschen mit Behinderung und die Jagdhunde. In Randzonen oder auf offenem Land musst du deinen Hund ständig beaufsichtigen und ihn, wenn nötig, zurückrufen und an die Leine nehmen. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_muzzano_custodia"
+        "ti_muzzano_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -35,10 +37,11 @@
     },
     {
       "titel": "Hundekot",
-      "wert": "aufnehmen, Mindestbusse CHF 100",
-      "text": "Du musst den Kot, den dein Hund auf öffentlichem oder öffentlich zugänglichem Boden sowie auf landwirtschaftlich genutzten Wiesen oder Weiden hinterlässt, sofort mit den geeignetsten Mitteln (Plastikbeutel, Schaufel usw.) aufnehmen. Dafür musst du das nötige Material immer dabeihaben. Für das Nichtaufnehmen des Kots beträgt die Mindestbusse CHF 100.",
+      "wert": "aufnehmen, kantonale Ordnungsbusse CHF 200",
+      "text": "Du musst den Kot, den dein Hund auf öffentlichem oder öffentlich zugänglichem Boden sowie auf landwirtschaftlich genutzten Wiesen oder Weiden hinterlässt, sofort mit den geeignetsten Mitteln (Plastikbeutel, Schaufel usw.) aufnehmen. Dafür musst du das nötige Material immer dabeihaben. Die Verordnung vom 22. April 2010 nennt für nicht eingesammelten Kot eine Mindestbusse von CHF 100. Seit 1. Januar 2026 beträgt die kantonale Ordnungsbusse CHF 200 (Regolamento sui cani, Anhang).",
       "quellen": [
-        "ti_muzzano_custodia"
+        "ti_muzzano_custodia",
+        "ti_rcani"
       ]
     }
   ]

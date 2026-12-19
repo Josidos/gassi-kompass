@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6458,
   "uebersetzt_aus": "fr",
-  "original": "aa255ba14da7",
+  "original": "a08cd0c72d66",
   "name": "Stadt Neuenburg",
   "ort": "Neuenburg",
   "in_ort": "in der Stadt Neuenburg",
@@ -63,12 +63,14 @@
     {
       "titel": "Leine",
       "wert": "Fussgängerzonen, Parks, öffentliche Gärten",
-      "text": "Leinenpflicht gilt in allen Fussgängerzonen, in den Parks und in den öffentlichen Gärten. Der Beschluss des Conseil communal vom 15. Juni 2020 nennt auch die Wege der Jeunes-Rives. Ausgenommen sind die Freilaufzonen, die dieser Beschluss festlegt: Dort darf dein Hund frei laufen, du musst ihn aber dauernd unter Kontrolle haben. Du nimmst ihn an die Leine, wenn eine andere Person jeden Kontakt vermeiden will. Sonst musst du deinen Hund jederzeit mit der Stimme oder mit Zeichen kontrollieren können. Wenn nicht, gehört er an die Leine. Im Wald gilt die Leinenpflicht vom 15. April bis 30. Juni. Stand des Faltblatts: 2022.",
+      "text": "Leinenpflicht gilt in allen Fussgängerzonen, in den Parks und in den öffentlichen Gärten. Der Beschluss des Conseil communal vom 15. Juni 2020 nennt auch die Wege der Jeunes-Rives. Ausgenommen sind die Freilaufzonen, die dieser Beschluss festlegt: Dort darf dein Hund frei laufen, du musst ihn aber dauernd unter Kontrolle haben. Du nimmst ihn an die Leine, wenn eine andere Person jeden Kontakt vermeiden will. Sonst musst du deinen Hund jederzeit mit der Stimme oder mit Zeichen kontrollieren können. Wenn nicht, gehört er an die Leine. Im Wald gilt die Leinenpflicht vom 15. April bis 30. Juni. Stand des Faltblatts: 2022. Die Leinenpflicht im Wald vom 15. April bis 30. Juni gilt im ganzen Kanton (LFS, Art. 21 Abs. 4). Diese Regel gilt im ganzen Kanton: Du musst deinen Hund mit Stimme oder Geste kontrollieren können, sonst gehört er an die Leine (LChiens, Art. 12).",
       "quellen": [
         "ne_ville_police",
         "ne_ville_arrete",
         "ne_ville_chien",
-        "ne_ville_avoir"
+        "ne_ville_avoir",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5239,
   "uebersetzt_aus": "it",
-  "original": "d7ebab78a344",
+  "original": "14da8b8f86e7",
   "name": "Tresa",
   "ort": "Tresa",
   "in_ort": "in Tresa",
@@ -20,9 +20,11 @@
     {
       "titel": "Leash",
       "wert": "on roads, squares, in parks and school grounds",
-      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times, particularly in places frequented by the public or other animals. Exceptions are, while working, livestock guardian and herding dogs, rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs. The municipal council (Municipio) can define marked-out and signposted off-leash areas: dogs may be off the leash there.",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times, particularly in places frequented by the public or other animals. Exceptions are, while working, livestock guardian and herding dogs, rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs. The municipal council (Municipio) can define marked-out and signposted off-leash areas: dogs may be off the leash there. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7).",
       "quellen": [
-        "ti_tresa_ordinanza"
+        "ti_tresa_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -43,10 +45,11 @@
     },
     {
       "titel": "Fines",
-      "wert": "from CHF 100 for the leash requirement",
-      "text": "The ordinance sets these fines: failing to keep the dog on a leash CHF 100 (CHF 150 for a repeat offence); failing to pick up dog mess CHF 150 (repeat offence CHF 200); the dog running away CHF 50 (repeat offence CHF 100).",
+      "wert": "leash CHF 100 (ordinance), CHF 80 (cantonal fine)",
+      "text": "The ordinance of 1 June 2026 sets these fines: failing to keep the dog on a leash CHF 100 (CHF 150 for a repeat offence); failing to pick up dog mess CHF 150 (repeat offence CHF 200); the dog running away CHF 50 (repeat offence CHF 100). The cantonal fixed penalties in force since 1 January 2026 (Regolamento sui cani (cantonal Dog Regulation), annex) give different amounts: leash CHF 80, dog mess not picked up CHF 200, failing to prevent an escape CHF 200, escape not reported CHF 100. The sources do not show which amount applies in an individual case.",
       "quellen": [
-        "ti_tresa_ordinanza"
+        "ti_tresa_ordinanza",
+        "ti_rcani"
       ]
     }
   ]

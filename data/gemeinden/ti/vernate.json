@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5230,
   "uebersetzt_aus": "it",
-  "original": "774e94c6b4da",
+  "original": "a76b0ebfc4f3",
   "name": "Vernate",
   "ort": "Vernate",
   "in_ort": "in Vernate",
@@ -20,9 +20,11 @@
     {
       "titel": "Leine",
       "wert": "ständig, für Hunde jeder Rasse",
-      "text": "Es ist streng verboten, deinen Hund auf öffentlichen Strassen, auf Plätzen, auf Schularealen, auf offenen oder eingezäunten Sportplätzen und in öffentlichen Parks und Gärten unbeaufsichtigt umherstreunen zu lassen. Unabhängig von Rasse und Wesen musst du deinen Hund deshalb ständig an der Leine führen, insbesondere an Orten, die Menschen oder andere Tiere aufsuchen. In den Randgebieten oder auf freiem Feld musst du ihn ständig beaufsichtigen. Auch dort musst du alle nötigen Vorkehrungen treffen, damit er anderen Menschen oder Tieren weder schaden noch sie belästigen kann, insbesondere durch Aufsicht, Rückruf und, falls nötig, die Leine. Während ihres Einsatzes können Herdenschutz- und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderungen und Jagdhunde ausgenommen sein. Stand der Verordnung: 1. Januar 2010.",
+      "text": "Es ist streng verboten, deinen Hund auf öffentlichen Strassen, auf Plätzen, auf Schularealen, auf offenen oder eingezäunten Sportplätzen und in öffentlichen Parks und Gärten unbeaufsichtigt umherstreunen zu lassen. Unabhängig von Rasse und Wesen musst du deinen Hund deshalb ständig an der Leine führen, insbesondere an Orten, die Menschen oder andere Tiere aufsuchen. In den Randgebieten oder auf freiem Feld musst du ihn ständig beaufsichtigen. Auch dort musst du alle nötigen Vorkehrungen treffen, damit er anderen Menschen oder Tieren weder schaden noch sie belästigen kann, insbesondere durch Aufsicht, Rückruf und, falls nötig, die Leine. Während ihres Einsatzes können Herdenschutz- und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderungen und Jagdhunde ausgenommen sein. Stand der Verordnung: 1. Januar 2010. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_vernate_custodia"
+        "ti_vernate_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -44,17 +46,19 @@
     {
       "titel": "Gefährliche Hunde",
       "wert": "Leine und Maulkorb",
-      "text": "Als gefährlich gelten Hunde, die aggressives Verhalten zeigen, insbesondere solche, die einen Menschen oder andere Tiere körperlich verletzt haben oder zu verletzen drohten. Diese Hunde musst du sowohl auf öffentlichem Grund als auch auf dem öffentlichen Verkehr zugänglichem Privatgrund immer an der Leine und mit Maulkorb führen. Stand der Verordnung: 1. Januar 2010.",
+      "text": "Als gefährlich gelten Hunde, die aggressives Verhalten zeigen, insbesondere solche, die einen Menschen oder andere Tiere körperlich verletzt haben oder zu verletzen drohten. Diese Hunde musst du sowohl auf öffentlichem Grund als auch auf dem öffentlichen Verkehr zugänglichem Privatgrund immer an der Leine und mit Maulkorb führen. Stand der Verordnung: 1. Januar 2010. Die Pflicht zu Leine und Maulkorb für gefährliche Hunde gilt im ganzen Kanton (Legge sui cani, Art. 15 Abs. 2).",
       "quellen": [
-        "ti_vernate_custodia"
+        "ti_vernate_custodia",
+        "ti_lcani_rl"
       ]
     },
     {
       "titel": "Bussen",
       "wert": "bis CHF 20'000",
-      "text": "Verstösse gegen die Verordnung über die Hundehaltung werden mit einer Busse von höchstens CHF 20'000 bestraft. Der Gemeinderat bestraft insbesondere Verstösse gegen die Leinenpflicht und das Nichteinsammeln von Hundekot. Wenn du den Kot nicht einsammelst, beträgt die Busse mindestens CHF 250. Stand der Verordnung: 1. Januar 2010.",
+      "text": "Verstösse gegen die Verordnung über die Hundehaltung werden mit einer Busse von höchstens CHF 20'000 bestraft. Der Gemeinderat bestraft insbesondere Verstösse gegen die Leinenpflicht und das Nichteinsammeln von Hundekot. Wenn du den Kot nicht einsammelst, beträgt die Busse mindestens CHF 250. Stand der Verordnung: 1. Januar 2010. Der Höchstbetrag von CHF 20'000 gilt im ganzen Kanton (Legge sui cani, Art. 21).",
       "quellen": [
-        "ti_vernate_custodia"
+        "ti_vernate_custodia",
+        "ti_lcani_rl"
       ]
     }
   ]

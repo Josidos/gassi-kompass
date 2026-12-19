@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5113,
   "uebersetzt_aus": "it",
-  "original": "c00f6451fe21",
+  "original": "8019ab88b199",
   "name": "Locarno",
   "ort": "Locarno",
   "in_ort": "à Locarno",
@@ -21,9 +21,11 @@
     {
       "titel": "Laisse",
       "wert": "toujours, sauf dans les espaces de liberté",
-      "text": "Votre chien, quelle que soit sa race, doit être tenu en laisse en tout temps et en permanence. Il est interdit de le laisser vagabonder sans surveillance sur les rues et places publiques, dans les parcs et les places de jeux, dans les jardins publics et dans les zones alluviales. Sans laisse, il peut se trouver dans les espaces de liberté pour chiens délimités et signalés. Les chiens qui montrent un comportement agressif, en particulier ceux qui ont blessé ou menacé de blesser une personne ou d'autres animaux, sont considérés comme dangereux: ils doivent toujours être tenus en laisse et muselés, sur le domaine public et sur le domaine privé ouvert à la circulation publique. Tout comportement de votre chien qui pourrait le rendre dangereux doit être annoncé au Municipio. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite du bétail, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse.",
+      "text": "Votre chien, quelle que soit sa race, doit être tenu en laisse en tout temps et en permanence. Il est interdit de le laisser vagabonder sans surveillance sur les rues et places publiques, dans les parcs et les places de jeux, dans les jardins publics et dans les zones alluviales. Sans laisse, il peut se trouver dans les espaces de liberté pour chiens délimités et signalés. Les chiens qui montrent un comportement agressif, en particulier ceux qui ont blessé ou menacé de blesser une personne ou d'autres animaux, sont considérés comme dangereux: ils doivent toujours être tenus en laisse et muselés, sur le domaine public et sur le domaine privé ouvert à la circulation publique. Tout comportement de votre chien qui pourrait le rendre dangereux doit être annoncé au Municipio. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite du bétail, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7). L'obligation de laisse et de muselière pour les chiens dangereux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 15 al. 2).",
       "quellen": [
-        "ti_locarno_ordinanza"
+        "ti_locarno_ordinanza",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -55,9 +57,10 @@
     {
       "titel": "Amendes",
       "wert": "au moins CHF 200 pour l'accès aux zones interdites",
-      "text": "Les infractions à l'ordonnance communale sont punies d'une amende jusqu'à CHF 20 000. Pour les cas sans amende d'ordre selon le Regolamento cantonale sui cani (règlement cantonal sur les chiens), le Municipio applique des amendes minimales: accès aux zones interdites CHF 200 (en cas de récidive CHF 300), trouble de la tranquillité CHF 100 (en cas de récidive CHF 200). À la première infraction, le Municipio peut aussi se limiter à un avertissement. Votre chien ne doit pas troubler la tranquillité durant la nuit.",
+      "text": "Les infractions à l'ordonnance communale sont punies d'une amende jusqu'à CHF 20 000. Pour les cas sans amende d'ordre selon le Regolamento cantonale sui cani (règlement cantonal sur les chiens), le Municipio applique des amendes minimales: accès aux zones interdites CHF 200 (en cas de récidive CHF 300), trouble de la tranquillité CHF 100 (en cas de récidive CHF 200). À la première infraction, le Municipio peut aussi se limiter à un avertissement. Votre chien ne doit pas troubler la tranquillité durant la nuit. Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
-        "ti_locarno_ordinanza"
+        "ti_locarno_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

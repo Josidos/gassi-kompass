@@ -1,0 +1,44 @@
+{
+  "id": "andwil",
+  "kanton": "sg",
+  "bfs": 3441,
+  "uebersetzt_aus": "de",
+  "original": "8a69a9bd9b8b",
+  "name": "Andwil (SG)",
+  "ort": "Andwil",
+  "in_ort": "à Andwil",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 100 par chien",
+      "text": "La taxe pour chaque chien s'élève à CHF 100. Tous les chiens de plus de trois mois doivent être annoncés.",
+      "quellen": [
+        "sg_andwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "auprès du contrôle des chiens de la commune",
+      "text": "Annoncez-vous auprès du contrôle des chiens (Hundekontrollstelle) afin d'être enregistré comme détenteur de chien dans la base de données AMICUS. Tous les chiens de plus de trois mois doivent être annoncés. Si vous n'avez plus le chien, un bref avis au contrôle des chiens et à la base de données AMICUS suffit. Vous annoncez également les changements au contrôle des chiens et à AMICUS. Sur la page de la commune, le contrôle des habitants (Einwohneramt) figure avec le numéro 058 258 33 50.",
+      "quellen": [
+        "sg_andwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Zones de protection de la nature",
+      "wert": "dans la zone protégée Andwilermoos",
+      "text": "Dans la zone protégée Andwilermoos, vous devez tenir votre chien en laisse. L'ordonnance de protection (Schutzverordnung) s'applique au périmètre entouré de rouge sur le plan, qui appartient à l'Ortsgemeinde Andwil (commune bourgeoise). État: Le Gemeinderat (Conseil communal) a édicté l'ordonnance de protection le 10 décembre 1979. Le département de l'économie du canton de Saint-Gall (Volkswirtschaftsdepartement) l'a approuvée le 18 mai 1981 et elle est entrée en vigueur avec l'approbation.",
+      "quellen": [
+        "sg_andwil_schutzverordnung"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "zone protégée restreinte Andwilermoos",
+      "text": "Les chiens n'ont pas accès à la zone protégée restreinte de l'Andwilermoos, entourée de bleu sur le plan. Les personnes ne peuvent y marcher que sur les chemins balisés. État: Le Gemeinderat (Conseil communal) a édicté l'ordonnance de protection le 10 décembre 1979. Le département de l'économie du canton de Saint-Gall (Volkswirtschaftsdepartement) l'a approuvée le 18 mai 1981 et elle est entrée en vigueur avec l'approbation.",
+      "quellen": [
+        "sg_andwil_schutzverordnung"
+      ]
+    }
+  ]
+}

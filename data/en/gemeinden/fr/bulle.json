@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2125,
   "uebersetzt_aus": "fr",
-  "original": "c169575b3fc5",
+  "original": "e3976aa5cc06",
   "name": "City of Bulle",
   "ort": "Bulle",
   "in_ort": "in the city of Bulle",
@@ -21,9 +21,10 @@
     {
       "titel": "Leash",
       "wert": "town centre, residential areas, playgrounds and sports grounds",
-      "text": "A leash is compulsory on playgrounds, in public gardens and ornamental gardens, in the town centre and in residential areas and on sports grounds. In the forest, a leash is compulsory from 1 April to 15 July. The rules on nature reserves remain unaffected. Assistance dogs are not affected.",
+      "text": "A leash is compulsory on playgrounds, in public gardens and ornamental gardens, in the town centre and in residential areas and on sports grounds. In the forest, a leash is compulsory from 1 April to 15 July. The rules on nature reserves remain unaffected. Assistance dogs are not affected. The leash requirement in forests from 1 April to 15 July applies throughout the canton (RDCh, art. 26 para. 1).",
       "quellen": [
-        "fr_bulle_chiens"
+        "fr_bulle_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -45,9 +46,10 @@
     {
       "titel": "Fines",
       "wert": "CHF 20 to CHF 1000",
-      "text": "Offences against the rules on the leash, the banned places and fouling are punished by a fine of CHF 20 to CHF 1000, imposed by the municipal council. You can object in writing within ten days. You pick up your dog's droppings and throw them into the municipal facilities provided for this purpose.",
+      "text": "Offences against the rules on the leash, the banned places and fouling are punished by a fine of CHF 20 to CHF 1000, imposed by the municipal council. You can object in writing within ten days. You pick up your dog's droppings and throw them into the municipal facilities provided for this purpose. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_bulle_chiens"
+        "fr_bulle_chiens",
+        "fr_lco"
       ]
     }
   ]

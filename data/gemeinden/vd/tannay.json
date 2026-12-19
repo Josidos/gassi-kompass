@@ -3,7 +3,7 @@
   "kanton": "vd",
   "bfs": 5729,
   "uebersetzt_aus": "fr",
-  "original": "c42d2ef15ad0",
+  "original": "212ba5a0e14a",
   "name": "Tannay",
   "ort": "Tannay",
   "in_ort": "in Tannay",
@@ -43,9 +43,10 @@
     {
       "titel": "Halsband",
       "wert": "Name und Wohnort des Eigentümers",
-      "text": "Dein Hund muss ein Halsband tragen, auf dem Name und Wohnort seines Eigentümers stehen. Jeder Hund, der ohne Halsband oder ohne Mikrochip angetroffen wird, wird eingefangen und ins offizielle Tierheim gebracht (règlement de police vom 30.06.2010).",
+      "text": "Dein Hund muss ein Halsband tragen, auf dem Name und Wohnort seines Eigentümers stehen. Der Kanton verlangt ein Halsband oder eine Marke mit Name und Kontaktangaben der Halterin oder des Halters (Règlement d'application de la loi sur la police des chiens, RLPolC, Art. 3 Abs. 1). Jeder Hund, der ohne Halsband oder ohne Mikrochip angetroffen wird, wird eingefangen und ins offizielle Tierheim gebracht (règlement de police vom 30.06.2010).",
       "quellen": [
-        "vd_tannay_police"
+        "vd_tannay_police",
+        "vd_rlpolc"
       ]
     }
   ]

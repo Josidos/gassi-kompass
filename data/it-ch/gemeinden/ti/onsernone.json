@@ -11,17 +11,20 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 100 per cane e anno",
-      "text": "Per ogni cane che detieni paghi una tassa annuale di CHF 100. L'importo comprende la quota cantonale di CHF 65. La tassa va pagata entro 30 giorni dalla notifica. Non esistono tasse pro rata tempore. Sono esonerati i detentori di cani deceduti prima del 1° aprile e i detentori entrati in possesso di un cane dopo il 30 settembre.",
+      "text": "Per ogni cane che detieni paghi una tassa annuale di CHF 100. L'importo comprende la quota cantonale di CHF 65. La tassa va pagata entro 30 giorni dalla notifica. Non esistono tasse pro rata tempore. Sono esonerati i detentori di cani deceduti prima del 1° aprile e i detentori entrati in possesso di un cane dopo il 30 settembre. Le esenzioni per i cani morti prima del 1° aprile o ottenuti dopo il 30 settembre valgono in tutto il Cantone (Regolamento sui cani, art. 5).",
       "quellen": [
-        "ti_onsernone_ordinanza"
+        "ti_onsernone_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Guinzaglio",
       "wert": "costantemente, in particolare dove c'è pubblico o altri animali",
-      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, nelle piazze, nelle aree scolastiche, nei campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza e indole devono quindi essere tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Possono fare eccezione, durante il loro impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della polizia, delle guardie di confine e dell'esercito, i cani per i disabili e quelli da caccia. Il Municipio può definire aree di svago riservate ai cani, delimitate e segnalate, dove i cani possono essere privi di guinzaglio. In zone periferiche o in aperta campagna devi sorvegliare costantemente il tuo cane.",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, nelle piazze, nelle aree scolastiche, nei campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani di qualsiasi razza e indole devono quindi essere tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. Possono fare eccezione, durante il loro impiego, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della polizia, delle guardie di confine e dell'esercito, i cani per i disabili e quelli da caccia. Il Municipio può definire aree di svago riservate ai cani, delimitate e segnalate, dove i cani possono essere privi di guinzaglio. In zone periferiche o in aperta campagna devi sorvegliare costantemente il tuo cane. La regola del guinzaglio nei luoghi frequentati dal pubblico o da altri animali vale in tutto il Cantone (Legge sui cani, art. 7 cpv. 4). Queste eccezioni per i cani impiegati nel loro ramo d'utilità valgono in tutto il Cantone (Regolamento sui cani, art. 7).",
       "quellen": [
-        "ti_onsernone_ordinanza"
+        "ti_onsernone_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -43,9 +46,10 @@
     {
       "titel": "Multe",
       "wert": "fino a CHF 20'000",
-      "text": "Le infrazioni all'ordinanza sono punite con una multa fino a un importo massimo di CHF 20'000. Sono passibili di sanzione, tra l'altro, il mancato obbligo di tenuta al guinzaglio, la fuga del cane, il mancato uso della museruola, la mancata raccolta degli escrementi e il disturbo della quiete. Per la mancata raccolta degli escrementi e il deposito non conforme dei sacchetti la multa è di almeno CHF 200. Per le altre infrazioni elencate l'importo minimo, ove non previsto, è di CHF 500.",
+      "text": "Le infrazioni all'ordinanza sono punite con una multa fino a un importo massimo di CHF 20'000. Sono passibili di sanzione, tra l'altro, il mancato obbligo di tenuta al guinzaglio, la fuga del cane, il mancato uso della museruola, la mancata raccolta degli escrementi e il disturbo della quiete. Per la mancata raccolta degli escrementi e il deposito non conforme dei sacchetti la multa è di almeno CHF 200. Per le altre infrazioni elencate l'importo minimo, ove non previsto, è di CHF 500. Il massimo di CHF 20'000 vale in tutto il Cantone (Legge sui cani, art. 21).",
       "quellen": [
-        "ti_onsernone_ordinanza"
+        "ti_onsernone_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

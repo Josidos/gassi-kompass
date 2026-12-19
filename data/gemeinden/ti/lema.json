@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5395,
   "uebersetzt_aus": "it",
-  "original": "c05eb98be828",
+  "original": "97350fec7795",
   "name": "Lema",
   "ort": "Lema",
   "in_ort": "in Lema",
@@ -19,9 +19,11 @@
     {
       "titel": "Leine",
       "wert": "an Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden",
-      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen sowie in öffentlichen Parks und Gärten streunen zu lassen. An Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden, musst du den Hund an der Leine führen. Ausgenommen sein können im Einsatz zum Beispiel Herdenschutz- und Hütehunde, Rettungshunde, Polizeihunde und Hunde für Menschen mit Behinderung.",
+      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen sowie in öffentlichen Parks und Gärten streunen zu lassen. An Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden, musst du den Hund an der Leine führen. Ausgenommen sein können im Einsatz zum Beispiel Herdenschutz- und Hütehunde, Rettungshunde, Polizeihunde und Hunde für Menschen mit Behinderung. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_lema_custodia"
+        "ti_lema_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -43,10 +45,11 @@
     },
     {
       "titel": "Bussen",
-      "wert": "mindestens CHF 100 für nicht eingesammelten Kot",
-      "text": "Der Gemeinderat bestraft unter anderem das Fehlen der Leine und den nicht eingesammelten Kot. Für nicht eingesammelten Kot beträgt die Mindestbusse CHF 100.",
+      "wert": "nicht eingesammelter Kot: CHF 200 (kantonale Busse)",
+      "text": "Der Gemeinderat bestraft unter anderem das Fehlen der Leine und den nicht eingesammelten Kot. Die Verordnung vom 26. Januar 2026 nennt für nicht eingesammelten Kot eine Mindestbusse von CHF 100. Seit 1. Januar 2026 beträgt die kantonale Ordnungsbusse CHF 200 (Regolamento sui cani, Anhang).",
       "quellen": [
-        "ti_lema_custodia"
+        "ti_lema_custodia",
+        "ti_rcani"
       ]
     }
   ]

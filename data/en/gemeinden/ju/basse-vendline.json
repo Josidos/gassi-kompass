@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6812,
   "uebersetzt_aus": "fr",
-  "original": "8b7d8227329a",
+  "original": "4d2efd600137",
   "name": "Basse-Vendline",
   "ort": "Basse-Vendline",
   "in_ort": "in Basse-Vendline",
@@ -12,11 +12,12 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 60 per dog (2026 budget)",
-      "text": "The «Quotité et taxes» (tax rate and taxes) table in the 2026 budget gives a dog tax of CHF 60 per dog. Only owners of dogs older than three months on 1 May are subject to the tax. No tax is charged for assistance dogs and dogs assigned to a public service. If you do not meet your duty to report your dogs or to pay the tax, a punitive tax of up to twice the annual tax amount can be charged.",
+      "text": "The «Quotité et taxes» (tax rate and taxes) table in the 2026 budget gives a dog tax of CHF 60 per dog. Only owners of dogs older than three months on 1 May are subject to the tax. No tax is charged for assistance dogs and dogs assigned to a public service. If you do not meet your duty to report your dogs or to pay the tax, a punitive tax of up to twice the annual tax amount can be charged. The punitive tax of up to twice the annual tax applies throughout the canton (RSJU 645.1, art. 11). The 1 May cut-off date and the minimum age of three months apply throughout the canton (RSJU 645.1, art. 4).",
       "quellen": [
         "ju_basse_vendline_taxes2026",
         "ju_basse_vendline_animaux",
-        "ju_basse_vendline_reglement"
+        "ju_basse_vendline_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -30,10 +31,11 @@
     {
       "titel": "Leash",
       "wert": "public roads and spaces open to the public",
-      "text": "It is prohibited to let your dog roam on public land. Every dog must be kept on a leash (lead) on public roads, in spaces open to the public and on private land accessible to the public. Away from public roads, you keep your dog under control at all times, and the provisions on hunting and the protection of game still apply.",
+      "text": "It is prohibited to let your dog roam on public land. Every dog must be kept on a leash (lead) on public roads, in spaces open to the public and on private land accessible to the public. Away from public roads, you keep your dog under control at all times, and the provisions on hunting and the protection of game still apply. For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
         "ju_basse_vendline_animaux",
-        "ju_basse_vendline_reglement"
+        "ju_basse_vendline_reglement",
+        "ju_ochasse"
       ]
     },
     {

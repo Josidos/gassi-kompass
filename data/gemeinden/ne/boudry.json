@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6404,
   "uebersetzt_aus": "fr",
-  "original": "db16fd3213ea",
+  "original": "b5cd0bfe41dd",
   "name": "Boudry",
   "ort": "Boudry",
   "in_ort": "in Boudry",
@@ -12,12 +12,13 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 100 pro Hund und Jahr",
-      "text": "Die Gemeinde stellt eine jährliche Taxe von CHF 100 pro Hund in Rechnung. Die Höhe legt ein Beschluss des Conseil général vom 21. Januar 2005 fest, auf den der arrêté communal sur les taxes et émoluments (Gemeindebeschluss über die Taxen und Gebühren) vom 12. Mai 2025 verweist. Nach dem Polizeireglement meldest du deine Hunde jedes Jahr vom 1. bis 31. Januar bei der Gemeindeverwaltung an. Wenn du im Lauf des Jahres einen Hund erwirbst, bezahlst du die ganze Taxe vor dem 1. Juli und die halbe Taxe nach dem 30. Juni. Es ist nichts geschuldet, wenn der bisherige Halter die Taxe des Jahres schon bezahlt hat. Die Taxe wird halbiert, wenn dein Hund im ersten Halbjahr stirbt.",
+      "text": "Die Gemeinde stellt eine jährliche Taxe von CHF 100 pro Hund in Rechnung. Die Höhe legt ein Beschluss des Conseil général vom 21. Januar 2005 fest, auf den der arrêté communal sur les taxes et émoluments (Gemeindebeschluss über die Taxen und Gebühren) vom 12. Mai 2025 verweist. Nach dem Polizeireglement meldest du deine Hunde jedes Jahr vom 1. bis 31. Januar bei der Gemeindeverwaltung an. Wenn du im Lauf des Jahres einen Hund erwirbst, bezahlst du die ganze Taxe, wenn die Zahlungspflicht vor dem 1. Juli entsteht. Entsteht sie nach dem 30. Juni, ist für das Jahr keine Taxe geschuldet (LChiens, Art. 5 Abs. 3). Es ist nichts geschuldet, wenn der bisherige Halter die Taxe des Jahres schon bezahlt hat. Die Taxe wird halbiert, wenn dein Hund im ersten Halbjahr stirbt. Die Halbierung der Taxe bei Tod im ersten Halbjahr gilt im ganzen Kanton (LChiens, Art. 5 Abs. 2).",
       "quellen": [
         "ne_boudry_emoluments",
         "ne_boudry_taxechiens",
         "ne_boudry_police",
-        "ne_boudry_chiens"
+        "ne_boudry_chiens",
+        "ne_lchiens"
       ]
     },
     {
@@ -31,9 +32,11 @@
     {
       "titel": "Leine",
       "wert": "wenn nicht beherrscht, im Wald vom 15. April bis 30. Juni, bissige Hunde",
-      "text": "Du darfst deinen Hund nicht herumstreunen, stöbern, Wildtiere verfolgen oder jagen lassen. Du musst ihn jederzeit mit Stimme oder Geste beherrschen können. Sonst muss er an der Leine geführt werden. Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Bissige Hunde (chiens hargneux) müssen an der Leine geführt werden und einen Maulkorb tragen. Während der Läufigkeit müssen Hündinnen eingesperrt sein oder an der Leine geführt werden. Fassung des Polizeireglements: 1987, Kapitel über die Hunde 1998 und 2002 geändert.",
+      "text": "Du darfst deinen Hund nicht herumstreunen, stöbern, Wildtiere verfolgen oder jagen lassen. Du musst ihn jederzeit mit Stimme oder Geste beherrschen können. Sonst muss er an der Leine geführt werden. Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Bissige Hunde (chiens hargneux) müssen an der Leine geführt werden und einen Maulkorb tragen. Während der Läufigkeit müssen Hündinnen eingesperrt sein oder an der Leine geführt werden. Fassung des Polizeireglements: 1987, Kapitel über die Hunde 1998 und 2002 geändert. Die Leinenpflicht im Wald vom 15. April bis 30. Juni gilt im ganzen Kanton (LFS, Art. 21 Abs. 4). Diese Regel gilt im ganzen Kanton: Du musst deinen Hund mit Stimme oder Geste kontrollieren können, sonst gehört er an die Leine (LChiens, Art. 12).",
       "quellen": [
-        "ne_boudry_police"
+        "ne_boudry_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {

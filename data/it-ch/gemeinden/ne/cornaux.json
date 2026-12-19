@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6451,
   "uebersetzt_aus": "fr",
-  "original": "da8fedeae3d8",
+  "original": "9622970e7fcb",
   "name": "Cornaux",
   "ort": "Cornaux",
   "in_ort": "a Cornaux",
@@ -12,10 +12,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per cane all'anno",
-      "text": "La tassa sui cani ammonta a CHF 120. Questo importo comprende la quota di tassa dovuta allo Stato e le spese di registrazione e di medaglietta per il collare. Se prendi un cane nel corso dell'anno, paghi l'intera tassa se l'acquisto avviene prima del 1° luglio e metà tassa se avviene dopo il 30 giugno. Non è dovuto nulla se il precedente detentore ha già pagato la tassa dell'anno o se il cane proviene da un altro Comune neocastellano in cui la tassa è già stata pagata. Se il tuo cane muore nel corso del primo semestre, la tassa è ridotta della metà. Non è previsto alcun rimborso per un cane ceduto dopo il 31 gennaio o morto dopo il 30 giugno.",
+      "text": "La tassa sui cani ammonta a CHF 120. Questo importo comprende la quota di tassa dovuta allo Stato e le spese di registrazione e di medaglietta per il collare. Se prendi un cane nel corso dell'anno, paghi l'intera tassa se l'obbligo di pagare sorge prima del 1° luglio. Se sorge dopo il 30 giugno, per l'anno non è dovuta alcuna tassa (LChiens, art. 5 cpv. 3). Non è dovuto nulla se il precedente detentore ha già pagato la tassa dell'anno o se il cane proviene da un altro Comune neocastellano in cui la tassa è già stata pagata. Se il tuo cane muore nel corso del primo semestre, la tassa è ridotta della metà. Non è previsto alcun rimborso per un cane ceduto dopo il 31 gennaio o morto dopo il 30 giugno. La riduzione della tassa a metà in caso di morte nel primo semestre vale in tutto il Cantone (LChiens, art. 5 cpv. 2).",
       "quellen": [
         "ne_cornaux_ateal",
-        "ne_cornaux_police"
+        "ne_cornaux_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -29,9 +30,11 @@
     {
       "titel": "Guinzaglio",
       "wert": "nel bosco dal 15 aprile al 30 giugno, senza controllo, cani aggressivi",
-      "text": "Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco. Tutto l'anno devi poter controllare il tuo cane in ogni momento con la voce o con un gesto. Altrimenti deve essere tenuto al guinzaglio. È vietato lasciare vagare il tuo cane o lasciargli inseguire o cacciare animali selvatici. I cani aggressivi devono essere tenuti al guinzaglio e portare la museruola. Durante il calore le femmine devono essere rinchiuse o tenute al guinzaglio.",
+      "text": "Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco. Tutto l'anno devi poter controllare il tuo cane in ogni momento con la voce o con un gesto. Altrimenti deve essere tenuto al guinzaglio. È vietato lasciare vagare il tuo cane o lasciargli inseguire o cacciare animali selvatici. I cani aggressivi devono essere tenuti al guinzaglio e portare la museruola. Durante il calore le femmine devono essere rinchiuse o tenute al guinzaglio. L'obbligo del guinzaglio nel bosco dal 15 aprile al 30 giugno vale in tutto il Cantone (LFS, art. 21 cpv. 4). Questa regola vale in tutto il Cantone: devi poter controllare il tuo cane con la voce o con un gesto, altrimenti va tenuto al guinzaglio (LChiens, art. 12).",
       "quellen": [
-        "ne_cornaux_police"
+        "ne_cornaux_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -46,9 +49,10 @@
     {
       "titel": "Escrementi",
       "wert": "non sul suolo pubblico",
-      "text": "Ti assicuri che il tuo cane non sporchi il suolo pubblico. Altrimenti prendi tutte le misure utili per pulire il luogo. L'importo della multa è fissato da un decreto del Conseil communal (esecutivo comunale). Se l'abbaiare del tuo cane disturba i vicini, sei invitato a prendere le misure necessarie per farlo cessare.",
+      "text": "Ti assicuri che il tuo cane non sporchi il suolo pubblico. Altrimenti prendi tutte le misure utili per pulire il luogo. L'importo della multa è fissato da un decreto del Conseil communal (esecutivo comunale). Se l'abbaiare del tuo cane disturba i vicini, sei invitato a prendere le misure necessarie per farlo cessare. La regola sull'abbaiare vale in tutto il Cantone (LChiens, art. 13). La regola sull'insudiciamento vale in tutto il Cantone (LChiens, art. 14).",
       "quellen": [
-        "ne_cornaux_police"
+        "ne_cornaux_police",
+        "ne_lchiens"
       ]
     },
     {

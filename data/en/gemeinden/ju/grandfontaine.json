@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6792,
   "uebersetzt_aus": "fr",
-  "original": "9c34534abe20",
+  "original": "60c32a344227",
   "name": "Grandfontaine",
   "ort": "Grandfontaine",
   "in_ort": "in Grandfontaine",
@@ -19,9 +19,10 @@
     {
       "titel": "Leash",
       "wert": "public road and spaces open to the public",
-      "text": "Every dog must be kept on a leash (lead) on the public road, in spaces open to the public and on private land accessible to the public. You must not let your dog roam on public land. Away from the public road, you keep your dog under control at all times; the rules on hunting and the protection of game still apply. Version of the regulation: regulation of 2005.",
+      "text": "Every dog must be kept on a leash (lead) on the public road, in spaces open to the public and on private land accessible to the public. You must not let your dog roam on public land. Away from the public road, you keep your dog under control at all times; the rules on hunting and the protection of game still apply. Version of the regulation: regulation of 2005. For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
-        "ju_grandfontaine_chiens"
+        "ju_grandfontaine_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -43,9 +44,10 @@
     {
       "titel": "Registration",
       "wert": "municipal administration, within 30 days",
-      "text": "You register with the municipal administration within 30 days of the day you get the dog, to enter it in the municipal register. You also inform the municipal administration when you stop keeping a dog (death, sale, gift, etc.).",
+      "text": "You register with the municipal administration within 30 days of the day you get the dog, to enter it in the municipal register. You also inform the municipal administration when you stop keeping a dog (death, sale, gift, etc.). The 30-day deadline for registering a dog applies throughout the canton (RSJU 645.1, art. 5 para. 1).",
       "quellen": [
-        "ju_grandfontaine_chiens"
+        "ju_grandfontaine_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5136,
   "uebersetzt_aus": "it",
-  "original": "0ef11af24f81",
+  "original": "b5bf65f743bf",
   "name": "Onsernone",
   "ort": "Onsernone",
   "in_ort": "à Onsernone",
@@ -12,17 +12,20 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 100 par chien et par an",
-      "text": "Pour chaque chien que vous détenez, vous payez une taxe annuelle de CHF 100. Ce montant comprend la part cantonale de CHF 65. La taxe doit être payée dans un délai de 30 jours à compter de la notification. Il n'existe pas de taxes au prorata (pro rata tempore). Sont exemptés les détenteurs dont le chien est mort avant le 1er avril et les détenteurs qui sont entrés en possession d'un chien après le 30 septembre.",
+      "text": "Pour chaque chien que vous détenez, vous payez une taxe annuelle de CHF 100. Ce montant comprend la part cantonale de CHF 65. La taxe doit être payée dans un délai de 30 jours à compter de la notification. Il n'existe pas de taxes au prorata (pro rata tempore). Sont exemptés les détenteurs dont le chien est mort avant le 1er avril et les détenteurs qui sont entrés en possession d'un chien après le 30 septembre. L'exemption pour les chiens morts avant le 1er avril ou obtenus après le 30 septembre vaut dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 5).",
       "quellen": [
-        "ti_onsernone_ordinanza"
+        "ti_onsernone_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Laisse",
       "wert": "constamment, en particulier là où il y a du public ou d'autres animaux",
-      "text": "Il est absolument interdit de laisser errer des chiens sans surveillance sur les voies publiques, les places, dans les zones scolaires, les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent donc être tenus constamment en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite du bétail, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. La Municipalité peut définir des espaces de liberté réservés aux chiens, délimités et signalés, où les chiens peuvent être sans laisse. Dans les zones périphériques ou en pleine campagne, vous devez surveiller constamment votre chien.",
+      "text": "Il est absolument interdit de laisser errer des chiens sans surveillance sur les voies publiques, les places, dans les zones scolaires, les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent donc être tenus constamment en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite du bétail, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. La Municipalité peut définir des espaces de liberté réservés aux chiens, délimités et signalés, où les chiens peuvent être sans laisse. Dans les zones périphériques ou en pleine campagne, vous devez surveiller constamment votre chien. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7).",
       "quellen": [
-        "ti_onsernone_ordinanza"
+        "ti_onsernone_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -44,9 +47,10 @@
     {
       "titel": "Amendes",
       "wert": "jusqu'à CHF 20'000",
-      "text": "Les infractions à l'ordonnance sont punies d'une amende allant jusqu'à un montant maximal de CHF 20'000. Sont notamment passibles de sanction le non-respect de l'obligation de tenir en laisse, la fuite du chien, le non-port de la muselière, le fait de ne pas ramasser les crottes et le trouble de la tranquillité. Pour le fait de ne pas ramasser les crottes et le dépôt non conforme des sacs, l'amende est d'au moins CHF 200. Pour les autres infractions énumérées, le montant minimal, lorsqu'il n'est pas prévu, est de CHF 500.",
+      "text": "Les infractions à l'ordonnance sont punies d'une amende allant jusqu'à un montant maximal de CHF 20'000. Sont notamment passibles de sanction le non-respect de l'obligation de tenir en laisse, la fuite du chien, le non-port de la muselière, le fait de ne pas ramasser les crottes et le trouble de la tranquillité. Pour le fait de ne pas ramasser les crottes et le dépôt non conforme des sacs, l'amende est d'au moins CHF 200. Pour les autres infractions énumérées, le montant minimal, lorsqu'il n'est pas prévu, est de CHF 500. Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
-        "ti_onsernone_ordinanza"
+        "ti_onsernone_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

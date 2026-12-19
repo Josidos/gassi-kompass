@@ -1,0 +1,45 @@
+{
+  "id": "jenaz",
+  "kanton": "gr",
+  "bfs": 3863,
+  "uebersetzt_aus": "de",
+  "original": "bfa4abfe9f44",
+  "name": "Jenaz (GR)",
+  "ort": "Jenaz",
+  "in_ort": "a Jenaz",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 120 per il primo cane, CHF 240 per il secondo, CHF 420 per ogni cane in più",
+      "text": "A Jenaz l'imposta sui cani è di CHF 120 all'anno per il primo cane, CHF 240 per il secondo cane e CHF 420 per ogni cane in più nella stessa economia domestica. Il Gemeindevorstand (esecutivo comunale) può adeguare questi importi al rincaro. L'imposta vale per ogni cane con più di tre mesi. Se il cane non è tenuto nel Comune per tutto l'anno, devi l'imposta pro rata per i mesi interi. Stato: l'assemblea comunale ha approvato lo Steuergesetz (legge tributaria) il 27 novembre 2023; è entrato in vigore il 1° gennaio 2024.",
+      "quellen": [
+        "gr_jenaz_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "entro 30 giorni presso il Comune",
+      "text": "Come detentore di cani sei soggetto all'imposta e devi notificare i tuoi animali al Comune entro 30 giorni. Stato: l'assemblea comunale ha approvato lo Steuergesetz (legge tributaria) il 27 novembre 2023; è entrato in vigore il 1° gennaio 2024.",
+      "quellen": [
+        "gr_jenaz_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "impianti della sala polivalente, dell'edificio amministrativo e delle scuole",
+      "text": "In tutto il complesso della sala polivalente, dell'edificio amministrativo e delle scuole, comprese le aree esterne, devi tenere il cane al guinzaglio. Stato: il Gemeindevorstand (esecutivo comunale) ha emanato l'ordinanza il 20 marzo 2023.",
+      "quellen": [
+        "gr_jenaz_liegenschaften"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "spazi interni pubblici degli impianti comunali, cimitero",
+      "text": "Negli spazi interni pubblici della sala polivalente, dell'edificio amministrativo e delle scuole non è permesso portare animali, quindi nemmeno cani. Nel cimitero non puoi portare cani. Stato: il Gemeindevorstand (esecutivo comunale) ha emanato l'ordinanza il 20 marzo 2023. Il Friedhofgesetz (legge sui cimiteri) è entrato in vigore dopo l'approvazione dell'assemblea comunale del 5 dicembre 2022.",
+      "quellen": [
+        "gr_jenaz_liegenschaften",
+        "gr_jenaz_friedhof"
+      ]
+    }
+  ]
+}

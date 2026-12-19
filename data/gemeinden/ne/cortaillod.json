@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6408,
   "uebersetzt_aus": "fr",
-  "original": "7318c88c7cbb",
+  "original": "f7e0fbb0fed7",
   "name": "Cortaillod",
   "ort": "Cortaillod",
   "in_ort": "in Cortaillod",
@@ -13,10 +13,11 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 120 pro Hund und Jahr",
-      "text": "Die jährliche Taxe beträgt CHF 120 pro Hund. Dieser Betrag enthält den Anteil der Taxe für den Staat sowie die Kosten für die Registrierung. Die Taxe ist jährlich und unteilbar. Sie wird um die Hälfte ermässigt, wenn der Hund im ersten Halbjahr stirbt: Die Gemeinde erstattet die Hälfte der Taxe zurück, wenn der Tod bis zum 30. Juni eintritt. Für einen Hund, der aus einer anderen Neuenburger Gemeinde zuzieht und für den die Taxe schon bezahlt wurde, ist die Taxe nicht geschuldet. Hunde unter drei Monaten, Assistenzhunde, vom Bund unterstützte Herdenschutzhunde und weitere im Reglement aufgezählte Hunde sind befreit. Bezahlst du nicht fristgerecht, wirst du aufgefordert, es innert acht Tagen zu tun.",
+      "text": "Die jährliche Taxe beträgt CHF 120 pro Hund. Dieser Betrag enthält den Anteil der Taxe für den Staat sowie die Kosten für die Registrierung. Die Taxe ist jährlich und unteilbar. Sie wird um die Hälfte ermässigt, wenn der Hund im ersten Halbjahr stirbt: Die Gemeinde erstattet die Hälfte der Taxe zurück, wenn der Tod bis zum 30. Juni eintritt. Für einen Hund, der aus einer anderen Neuenburger Gemeinde zuzieht und für den die Taxe schon bezahlt wurde, ist die Taxe nicht geschuldet. Hunde unter drei Monaten, Assistenzhunde, vom Bund unterstützte Herdenschutzhunde und weitere im Reglement aufgezählte Hunde sind befreit. Bezahlst du nicht fristgerecht, wirst du aufgefordert, es innert acht Tagen zu tun. Die Halbierung der Taxe bei Tod im ersten Halbjahr gilt im ganzen Kanton (LChiens, Art. 5 Abs. 2).",
       "quellen": [
         "ne_cortaillod_chiens",
-        "ne_cortaillod_police"
+        "ne_cortaillod_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -31,11 +32,12 @@
     {
       "titel": "Leine",
       "wert": "auf dem Sentier du Lac, bei fehlender Kontrolle",
-      "text": "Auf dem Sentier du Lac, dem Fussweg am Ufer des Neuenburgersees auf dem Gebiet von Cortaillod, müssen Hunde an der Leine geführt werden, um die wild lebenden Tiere zu schützen. Die betroffene Strecke steht auf dem Plan, der Teil des Beschlusses vom 28. Juli 2025 ist. Anderswo musst du deinen Hund jederzeit mit Stimme oder Geste kontrollieren können. Sonst muss er an der Leine geführt werden. Es ist verboten, deinen Hund streunen, stöbern oder wilde Tiere verfolgen oder jagen zu lassen.",
+      "text": "Auf dem Sentier du Lac, dem Fussweg am Ufer des Neuenburgersees auf dem Gebiet von Cortaillod, müssen Hunde an der Leine geführt werden, um die wild lebenden Tiere zu schützen. Die betroffene Strecke steht auf dem Plan, der Teil des Beschlusses vom 28. Juli 2025 ist. Anderswo musst du deinen Hund jederzeit mit Stimme oder Geste kontrollieren können. Sonst muss er an der Leine geführt werden. Es ist verboten, deinen Hund streunen, stöbern oder wilde Tiere verfolgen oder jagen zu lassen. Diese Regel gilt im ganzen Kanton: Du musst deinen Hund mit Stimme oder Geste kontrollieren können, sonst gehört er an die Leine (LChiens, Art. 12).",
       "quellen": [
         "ne_cortaillod_sentier",
         "ne_cortaillod_chiens",
-        "ne_cortaillod_police"
+        "ne_cortaillod_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -50,9 +52,10 @@
     {
       "titel": "Hundekot",
       "wert": "öffentlicher Grund, Wiesen, Weiden, Reben",
-      "text": "Du sorgst dafür, dass dein Hund den öffentlichen Grund, die Wiesen, die Weiden sowie Reb- und Landwirtschaftsland nicht verschmutzt. Andernfalls triffst du alle zweckmässigen Massnahmen, um die Stelle wieder zu reinigen. Wenn das Bellen deines Hundes die Nachbarn stört, ergreifst du die nötigen Massnahmen, damit es aufhört.",
+      "text": "Du sorgst dafür, dass dein Hund den öffentlichen Grund, die Wiesen, die Weiden sowie Reb- und Landwirtschaftsland nicht verschmutzt. Andernfalls triffst du alle zweckmässigen Massnahmen, um die Stelle wieder zu reinigen. Wenn das Bellen deines Hundes die Nachbarn stört, ergreifst du die nötigen Massnahmen, damit es aufhört. Die Regel zum Bellen gilt im ganzen Kanton (LChiens, Art. 13). Die Regel zur Verschmutzung gilt im ganzen Kanton (LChiens, Art. 14).",
       "quellen": [
-        "ne_cortaillod_police"
+        "ne_cortaillod_police",
+        "ne_lchiens"
       ]
     },
     {

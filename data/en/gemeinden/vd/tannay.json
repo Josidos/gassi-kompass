@@ -3,7 +3,7 @@
   "kanton": "vd",
   "bfs": 5729,
   "uebersetzt_aus": "fr",
-  "original": "c42d2ef15ad0",
+  "original": "212ba5a0e14a",
   "name": "Tannay",
   "ort": "Tannay",
   "in_ort": "in Tannay",
@@ -43,9 +43,10 @@
     {
       "titel": "Collar",
       "wert": "owner's name and home address",
-      "text": "Your dog must wear a collar showing its owner's name and home address. Any dog found without a collar or without a microchip is seized and taken to the official pound (règlement de police of 30.06.2010).",
+      "text": "Your dog must wear a collar showing its owner's name and home address. The canton requires a collar or tag with the keeper's name and contact details (Règlement d'application de la loi sur la police des chiens (cantonal dog police regulation), RLPolC, Art. 3 para. 1). Any dog found without a collar or without a microchip is seized and taken to the official pound (règlement de police of 30.06.2010).",
       "quellen": [
-        "vd_tannay_police"
+        "vd_tannay_police",
+        "vd_rlpolc"
       ]
     }
   ]

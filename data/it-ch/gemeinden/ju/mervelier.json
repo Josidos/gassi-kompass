@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6715,
   "uebersetzt_aus": "fr",
-  "original": "4df4d6b3a9f7",
+  "original": "d2b0c14a08b0",
   "name": "Mervelier",
   "ort": "Mervelier",
   "in_ort": "a Mervelier",
@@ -11,26 +11,29 @@
     {
       "titel": "Tassa sui cani",
       "wert": "CHF 50 in paese (fino a 2 cani)",
-      "text": "A Mervelier, in paese la tassa sui cani è di CHF 50 per cane fino a 2 cani e di CHF 70 dal terzo in poi. Nelle fattorie è di CHF 50. Sono soggetti alla tassa i detentori di cani che al 1° maggio hanno più di tre mesi. Per i cani d'assistenza e i cani adibiti a un servizio pubblico non si riscuote alcuna tassa. L'Assemblée communale (assemblea comunale) fissa l'importo insieme al preventivo annuale. Gli importi provengono dalla pagina «Taxes communales» (tasse comunali), senza data.",
+      "text": "A Mervelier, in paese la tassa sui cani è di CHF 50 per cane fino a 2 cani e di CHF 70 dal terzo in poi. Nelle fattorie è di CHF 50. Sono soggetti alla tassa i detentori di cani che al 1° maggio hanno più di tre mesi. Per i cani d'assistenza e i cani adibiti a un servizio pubblico non si riscuote alcuna tassa. L'Assemblée communale (assemblea comunale) fissa l'importo insieme al preventivo annuale. Gli importi provengono dalla pagina «Taxes communales» (tasse comunali), senza data. La scadenza del 1° maggio e l'età minima di tre mesi valgono in tutto il Cantone (RSJU 645.1, art. 4).",
       "quellen": [
         "ju_mervelier_taxes",
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Notifica",
       "wert": "entro 30 giorni",
-      "text": "Devi annunciare il tuo cane all'amministrazione comunale entro 30 giorni dal giorno in cui ne entri in possesso, per iscriverlo nel registro comunale. Presentati con il tuo cane all'amministrazione comunale. Se prendi domicilio a Mervelier, segnali il tuo cane al momento dell'iscrizione presso il contrôle des habitants (controllo abitanti). Informa l'amministrazione anche quando cessi di detenere un cane (morte, vendita, donazione).",
+      "text": "Devi annunciare il tuo cane all'amministrazione comunale entro 30 giorni dal giorno in cui ne entri in possesso, per iscriverlo nel registro comunale. Presentati con il tuo cane all'amministrazione comunale. Se prendi domicilio a Mervelier, segnali il tuo cane al momento dell'iscrizione presso il contrôle des habitants (controllo abitanti). Informa l'amministrazione anche quando cessi di detenere un cane (morte, vendita, donazione). Il termine di 30 giorni per annunciare un cane vale in tutto il Cantone (RSJU 645.1, art. 5 cpv. 1).",
       "quellen": [
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Guinzaglio",
       "wert": "via pubblica e luoghi aperti al pubblico",
-      "text": "A Mervelier il tuo cane va tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e nelle proprietà private accessibili al pubblico. Non devi lasciarlo vagare sul suolo pubblico. Fuori dalla via pubblica lo tieni sempre sotto controllo. Restano salve le disposizioni sulla caccia e sulla protezione della selvaggina. Regolamento del 4 dicembre 2002.",
+      "text": "A Mervelier il tuo cane va tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e nelle proprietà private accessibili al pubblico. Non devi lasciarlo vagare sul suolo pubblico. Fuori dalla via pubblica lo tieni sempre sotto controllo. Restano salve le disposizioni sulla caccia e sulla protezione della selvaggina. Regolamento del 4 dicembre 2002. Per il bosco il Cantone prevede la stessa regola: il cane deve poter essere controllato in permanenza, altrimenti va tenuto al guinzaglio (ordinanza sulla caccia, RSJU 922.111, art. 40 cpv. 3).",
       "quellen": [
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_ochasse"
       ]
     },
     {
@@ -52,9 +55,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 50 a CHF 1'000",
-      "text": "In caso di violazione accertata delle disposizioni del capitolo «Ordre public» (ordine pubblico), il conseil communal (esecutivo comunale) può infliggere al detentore responsabile una multa da CHF 50 a CHF 1'000. Se non annunci il tuo cane o non paghi la tassa, la tassa repressiva può raggiungere al massimo il doppio della tassa annuale. Regolamento del 4 dicembre 2002.",
+      "text": "In caso di violazione accertata delle disposizioni del capitolo «Ordre public» (ordine pubblico), il conseil communal (esecutivo comunale) può infliggere al detentore responsabile una multa da CHF 50 a CHF 1'000. Se non annunci il tuo cane o non paghi la tassa, la tassa repressiva può raggiungere al massimo il doppio della tassa annuale. Regolamento del 4 dicembre 2002. La tassa repressiva fino al doppio della tassa annuale vale in tutto il Cantone (RSJU 645.1, art. 11).",
       "quellen": [
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_rsju_taxe"
       ]
     }
   ]

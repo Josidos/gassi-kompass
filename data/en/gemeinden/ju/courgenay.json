@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6784,
   "uebersetzt_aus": "fr",
-  "original": "4b5babcca600",
+  "original": "59b128c6ebaa",
   "name": "Courgenay",
   "ort": "Courgenay",
   "in_ort": "in Courgenay",
@@ -13,9 +13,10 @@
     {
       "titel": "Leash",
       "wert": "public roads and spaces open to the public",
-      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land (art. 15 of the regulation).",
+      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land (art. 15 of the regulation). For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
-        "ju_courgenay_reglement"
+        "ju_courgenay_reglement",
+        "ju_ochasse"
       ]
     },
     {
@@ -29,19 +30,21 @@
     {
       "titel": "Registration",
       "wert": "within 30 days at the municipal administration",
-      "text": "If you acquire a dog, including an additional dog, you register at the municipal administration within 30 days to have it entered in the municipal register. If you arrive in the municipality with a dog, you report it when you register at the residents' registration office (contrôle des habitants). You also inform the municipality when you stop keeping a dog (art. 1). According to the municipality's «Chiens» (dogs) page, any change of owner or address must be reported to AMICUS within 10 days.",
+      "text": "If you acquire a dog, including an additional dog, you register at the municipal administration within 30 days to have it entered in the municipal register. If you arrive in the municipality with a dog, you report it when you register at the residents' registration office (contrôle des habitants). You also inform the municipality when you stop keeping a dog (art. 1). According to the municipality's «Chiens» (dogs) page, any change of owner or address must be reported to AMICUS within 10 days. The 30-day deadline for registering a dog applies throughout the canton (RSJU 645.1, art. 5 para. 1).",
       "quellen": [
         "ju_courgenay_reglement",
-        "ju_courgenay_chiens"
+        "ju_courgenay_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Dog tax",
       "wert": "CHF 45 in the village, CHF 35 outside the village",
-      "text": "According to the table of municipal fees, the dog tax is CHF 45 for the village and CHF 35 outside the village. Only dogs older than three months on 1 May are subject to the tax. Assistance dogs and dogs used in a public service are exempt. If you do not register your dog or do not pay the tax, a penalty tax can reach twice the annual tax (art. 5 and 7 of the regulation).",
+      "text": "According to the table of municipal fees, the dog tax is CHF 45 for the village and CHF 35 outside the village. Only dogs older than three months on 1 May are subject to the tax. Assistance dogs and dogs used in a public service are exempt. If you do not register your dog or do not pay the tax, a penalty tax can reach twice the annual tax (art. 5 and 7 of the regulation). The punitive tax of up to twice the annual tax applies throughout the canton (RSJU 645.1, art. 11). The 1 May cut-off date and the minimum age of three months apply throughout the canton (RSJU 645.1, art. 4).",
       "quellen": [
         "ju_courgenay_taxes",
-        "ju_courgenay_reglement"
+        "ju_courgenay_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {

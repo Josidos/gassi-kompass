@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5242,
   "uebersetzt_aus": "it",
-  "original": "26290bd6be36",
+  "original": "4bf6eb1288d2",
   "name": "Balerna",
   "ort": "Balerna",
   "in_ort": "in Balerna",
@@ -20,9 +20,11 @@
     {
       "titel": "Leash",
       "wert": "on roads, squares, in parks and school grounds",
-      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times, particularly in places frequented by the public or other animals. Exceptions are, while working, livestock guardian and herding dogs, rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs. The municipal council can define marked-out and signposted off-leash areas: dogs may be off the leash there.",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times, particularly in places frequented by the public or other animals. Exceptions are, while working, livestock guardian and herding dogs, rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs. The municipal council can define marked-out and signposted off-leash areas: dogs may be off the leash there. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7).",
       "quellen": [
-        "ti_balerna_cani"
+        "ti_balerna_cani",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -35,10 +37,11 @@
     },
     {
       "titel": "Dog mess",
-      "wert": "pick it up, minimum fine CHF 50",
-      "text": "You must immediately pick up the dog mess your dog leaves on public land or land open to public traffic, using the most appropriate means (plastic bags, shovel, etc.), as well as in meadows or pastures used for farming. You must therefore always carry the necessary equipment. The minimum fine for failing to pick up dog mess is CHF 50.",
+      "wert": "pick it up, cantonal fixed penalty CHF 200",
+      "text": "You must immediately pick up the dog mess your dog leaves on public land or land open to public traffic, using the most appropriate means (plastic bags, shovel, etc.), as well as in meadows or pastures used for farming. You must therefore always carry the necessary equipment. The municipal ordinance of 2015 sets a minimum fine of CHF 50 for dog mess not picked up. Since 1 January 2026 the cantonal fixed penalty is CHF 200 (Regolamento sui cani (cantonal Dog Regulation), annex).",
       "quellen": [
-        "ti_balerna_cani"
+        "ti_balerna_cani",
+        "ti_rcani"
       ]
     },
     {

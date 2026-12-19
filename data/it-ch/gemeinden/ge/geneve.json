@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6621,
   "uebersetzt_aus": "fr",
-  "original": "e694bf1ffae2",
+  "original": "a1900fcf69e3",
   "name": "Città di Ginevra",
   "ort": "Ginevra",
   "in_ort": "a Ginevra",
@@ -31,17 +31,19 @@
     {
       "titel": "Guinzaglio",
       "wert": "ovunque nello spazio pubblico",
-      "text": "Nelle strade, sulle piazze, sui lungolago e sulle passeggiate come pure nei parchi in cui i cani sono ammessi, il tuo cane è tenuto al guinzaglio. Può essere slegato solo nelle aree di svago per cani. Ne resti responsabile e non lo lasci mai solo.",
+      "text": "Nelle strade, sulle piazze, sui lungolago e sulle passeggiate come pure nei parchi in cui i cani sono ammessi, il tuo cane è tenuto al guinzaglio. Può essere slegato solo nelle aree di svago per cani. Ne resti responsabile e non lo lasci mai solo. Nelle località, sulle vie pubbliche aperte al traffico e nelle passeggiate, nei giardini e nei parchi pubblici l'obbligo di guinzaglio vale in tutto il cantone (règlement d'application de la loi sur les chiens, RChiens, art. 14 lett. a e b).",
       "quellen": [
-        "ge_ville_lieux"
+        "ge_ville_lieux",
+        "ge_rchiens"
       ]
     },
     {
       "titel": "Accesso vietato",
       "wert": "12 parchi e ogni luogo segnalato",
-      "text": "La Città vieta ai cani, anche al guinzaglio: Jardin de la Paix, parc Liotard, parc Bourgogne, parc des Délices, Jardin botanique, île Rousseau, sentier des Saules, parc Gourgas, parc Baud-Bovy, promenade du Pin, terrasse Agrippa-d'Aubigné, plage des Eaux-Vives. Il parc Liotard figura anche nell'elenco delle aree di svago recintate. Sono inoltre vietati: i prati dei parchi, le aiuole fiorite e le piantagioni delle passeggiate, i parchi giochi per bambini e le piscine per bambini, le scuole e i cortili scolastici, i cimiteri e gli edifici religiosi, i bagni, le spiagge e le piscine pubbliche, compresa la jetée des Pâquis (molo), le sale di spettacolo, gli istituti ospedalieri e i locali di vendita di derrate alimentari, le riserve naturali e forestali, da ottobre a marzo le rive e l'acqua della riserva di uccelli (rada e Rodano), nonché ogni luogo in cui una segnaletica lo vieta.",
+      "text": "La Città vieta ai cani, anche al guinzaglio: Jardin de la Paix, parc Liotard, parc Bourgogne, parc des Délices, Jardin botanique, île Rousseau, sentier des Saules, parc Gourgas, parc Baud-Bovy, promenade du Pin, terrasse Agrippa-d'Aubigné, plage des Eaux-Vives. Il parc Liotard figura anche nell'elenco delle aree di svago recintate. Sono inoltre vietati: i prati dei parchi, le aiuole fiorite e le piantagioni delle passeggiate, i parchi giochi per bambini e le piscine per bambini, le scuole e i cortili scolastici, i cimiteri e gli edifici religiosi, i bagni, le spiagge e le piscine pubbliche, compresa la jetée des Pâquis (molo), le sale di spettacolo, gli istituti ospedalieri e i locali di vendita di derrate alimentari, le riserve naturali e forestali, da ottobre a marzo le rive e l'acqua della riserva di uccelli (rada e Rodano), nonché ogni luogo in cui una segnaletica lo vieta. I divieti elencati dopo «Sono inoltre vietati» valgono in tutto il cantone (RChiens, art. 13 cpv. 1).",
       "quellen": [
-        "ge_ville_lieux"
+        "ge_ville_lieux",
+        "ge_rchiens"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2173,
   "uebersetzt_aus": "fr",
-  "original": "b5a754a2755d",
+  "original": "db42daba203c",
   "name": "Autigny",
   "ort": "Autigny",
   "in_ort": "in Autigny",
@@ -28,9 +28,10 @@
     {
       "titel": "Leash",
       "wert": "residential areas, around municipal buildings, forest from 1 April to 15 July",
-      "text": "You must keep your dog on a leash (lead) in residential areas and around municipal buildings. From 1 April to 15 July, a leash is also compulsory in the forest. The rules on nature reserves still apply. Version of the regulations: 15 December 2009, in force from 24 February 2010.",
+      "text": "You must keep your dog on a leash (lead) in residential areas and around municipal buildings. From 1 April to 15 July, a leash is also compulsory in the forest. The rules on nature reserves still apply. Version of the regulations: 15 December 2009, in force from 24 February 2010. The leash requirement in forests from 1 April to 15 July applies throughout the canton (RDCh, art. 26 para. 1).",
       "quellen": [
-        "fr_autigny_reglement_chiens"
+        "fr_autigny_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -52,15 +53,16 @@
     {
       "titel": "Fines",
       "wert": "CHF 20 to CHF 1'000",
-      "text": "If you let your dog stray, fail to observe the bans on dogs in certain places or the leash requirement, or fail to pick up your dog's mess, the conseil communal (municipal council) can impose a fine of CHF 20 to CHF 1'000 by summary penalty order, depending on the seriousness of the case.",
+      "text": "If you let your dog stray, fail to observe the bans on dogs in certain places or the leash requirement, or fail to pick up your dog's mess, the conseil communal (municipal council) can impose a fine of CHF 20 to CHF 1'000 by summary penalty order, depending on the seriousness of the case. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_autigny_reglement_chiens"
+        "fr_autigny_reglement_chiens",
+        "fr_lco"
       ]
     },
     {
       "titel": "Registration",
       "wert": "at the contrôle des habitants (residents' registration office)",
-      "text": "You report any changes concerning your dog's registration in the ANIS database to the municipality's contrôle des habitants.",
+      "text": "You report any changes concerning your dog's registration in the AMICUS (the regulations still call it ANIS) database to the municipality's contrôle des habitants.",
       "quellen": [
         "fr_autigny_reglement_chiens"
       ]

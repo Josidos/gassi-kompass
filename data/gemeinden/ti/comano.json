@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5176,
   "uebersetzt_aus": "it",
-  "original": "6272af075df0",
+  "original": "a40e9da82c7f",
   "name": "Comano",
   "ort": "Comano",
   "in_ort": "in Comano",
@@ -12,17 +12,20 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 120 pro Hund und Jahr",
-      "text": "Für jeden Hund wird eine Jahressteuer von CHF 120 erhoben. Davon gehen CHF 40 an den Kanton und CHF 25 an den Tierhilfefonds. Die Steuern werden jedes Jahr bis Ende Februar ausgestellt und du bezahlst sie innert 30 Tagen nach der Mitteilung. Du bezahlst die Steuer unter anderem nicht, wenn der Hund jünger als 3 Monate ist (geboren nach dem 1. Oktober), wenn er vor dem 1. April des Berechnungsjahres gestorben ist oder wenn du ihn nach dem 30. September erhalten hast. Der Betrag gilt für das ganze Jahr 2026 und für die folgenden Jahre, sofern nicht weitere Änderungen erfolgen.",
+      "text": "Für jeden Hund wird eine Jahressteuer von CHF 120 erhoben. Davon gehen CHF 40 an den Kanton und CHF 25 an den Tierhilfefonds. Die Steuern werden jedes Jahr bis Ende Februar ausgestellt und du bezahlst sie innert 30 Tagen nach der Mitteilung. Du bezahlst die Steuer unter anderem nicht, wenn der Hund jünger als 3 Monate ist (geboren nach dem 1. Oktober), wenn er vor dem 1. April des Berechnungsjahres gestorben ist oder wenn du ihn nach dem 30. September erhalten hast. Der Betrag gilt für das ganze Jahr 2026 und für die folgenden Jahre, sofern nicht weitere Änderungen erfolgen. Die Befreiung für Hunde, die vor dem 1. April gestorben sind oder nach dem 30. September übernommen wurden, gilt im ganzen Kanton (Regolamento sui cani, Art. 5).",
       "quellen": [
-        "ti_comano_ordinanza"
+        "ti_comano_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Leine",
       "wert": "ständig, für Hunde jeder Rasse",
-      "text": "Es ist absolut verboten, Hunde auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder eingezäunten Sportanlagen sowie in öffentlichen Parks und Gärten frei herumlaufen zu lassen, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Hunde jeder Rasse und jeden Wesens sind deshalb ständig an der Leine zu führen. Gefährliche Hunde, also solche mit aggressivem Verhalten, hältst du immer an der Leine und mit Maulkorb, auf öffentlichem Grund ebenso wie auf privatem Grund, der dem öffentlichen Verkehr offensteht. In Randzonen oder auf offenem Land musst du den Hund ständig beaufsichtigen. Ausnahmen können, während des Einsatzes, Herdenschutz- und Hirtenhunde, Rettungshunde, die Hunde der Polizeiorgane, des Grenzwachtkorps und der Armee, Hunde für Menschen mit Behinderung und Jagdhunde bilden.",
+      "text": "Es ist absolut verboten, Hunde auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder eingezäunten Sportanlagen sowie in öffentlichen Parks und Gärten frei herumlaufen zu lassen, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Hunde jeder Rasse und jeden Wesens sind deshalb ständig an der Leine zu führen. Gefährliche Hunde, also solche mit aggressivem Verhalten, hältst du immer an der Leine und mit Maulkorb, auf öffentlichem Grund ebenso wie auf privatem Grund, der dem öffentlichen Verkehr offensteht. In Randzonen oder auf offenem Land musst du den Hund ständig beaufsichtigen. Ausnahmen können, während des Einsatzes, Herdenschutz- und Hirtenhunde, Rettungshunde, die Hunde der Polizeiorgane, des Grenzwachtkorps und der Armee, Hunde für Menschen mit Behinderung und Jagdhunde bilden. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7). Die Pflicht zu Leine und Maulkorb für gefährliche Hunde gilt im ganzen Kanton (Legge sui cani, Art. 15 Abs. 2).",
       "quellen": [
-        "ti_comano_ordinanza"
+        "ti_comano_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {

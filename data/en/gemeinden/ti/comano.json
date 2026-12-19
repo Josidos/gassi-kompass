@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5176,
   "uebersetzt_aus": "it",
-  "original": "6272af075df0",
+  "original": "a40e9da82c7f",
   "name": "Comano",
   "ort": "Comano",
   "in_ort": "in Comano",
@@ -12,17 +12,20 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 120 per dog and year",
-      "text": "An annual tax of CHF 120 is levied for every dog. Of this, CHF 40 goes to the canton and CHF 25 to the animal relief fund. The taxes are issued by the end of February each year and you pay them within 30 days of notification. Among other cases, you do not pay the tax if the dog is under 3 months old (born after 1 October), if it died before 1 April of the calculation year or if you got it after 30 September. The amount applies for the whole of 2026 and for the following years, unless further changes are made.",
+      "text": "An annual tax of CHF 120 is levied for every dog. Of this, CHF 40 goes to the canton and CHF 25 to the animal relief fund. The taxes are issued by the end of February each year and you pay them within 30 days of notification. Among other cases, you do not pay the tax if the dog is under 3 months old (born after 1 October), if it died before 1 April of the calculation year or if you got it after 30 September. The amount applies for the whole of 2026 and for the following years, unless further changes are made. The exemption for dogs that died before 1 April or were acquired after 30 September applies throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 5).",
       "quellen": [
-        "ti_comano_ordinanza"
+        "ti_comano_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Leash",
       "wert": "at all times, for dogs of every breed",
-      "text": "It is absolutely forbidden to let dogs roam on public roads, squares, school areas, open or fenced sports facilities and in public parks and gardens, in particular in places frequented by the public or by other animals. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times. Dangerous dogs, that is, those with aggressive behaviour, you always keep on a leash and muzzled, on public land as well as on private land open to public traffic. In outlying areas or in open country you must supervise the dog at all times. Exceptions can be made, while on duty, for livestock guardian and herding dogs, search and rescue dogs, those of the police, the border guard and the army, dogs for people with disabilities and hunting dogs.",
+      "text": "It is absolutely forbidden to let dogs roam on public roads, squares, school areas, open or fenced sports facilities and in public parks and gardens, in particular in places frequented by the public or by other animals. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times. Dangerous dogs, that is, those with aggressive behaviour, you always keep on a leash and muzzled, on public land as well as on private land open to public traffic. In outlying areas or in open country you must supervise the dog at all times. Exceptions can be made, while on duty, for livestock guardian and herding dogs, search and rescue dogs, those of the police, the border guard and the army, dogs for people with disabilities and hunting dogs. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7). The duty to use a leash and muzzle for dangerous dogs applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 15 para. 2).",
       "quellen": [
-        "ti_comano_ordinanza"
+        "ti_comano_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {

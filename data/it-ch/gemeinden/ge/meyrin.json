@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6630,
   "uebersetzt_aus": "fr",
-  "original": "7d2e1900b965",
+  "original": "9a382a56de94",
   "name": "Città di Meyrin",
   "ort": "Meyrin",
   "in_ort": "a Meyrin",
@@ -28,9 +28,10 @@
     {
       "titel": "Notifica",
       "wert": "contrassegno al Guichet Multiservice",
-      "text": "Ritiri il contrassegno (médaille) tutto l'anno al Guichet Multiservice (sportello), rue des Boudines 2. Presenti la conferma di registrazione in AMICUS, l'attestato dell'assicurazione di responsabilità civile per detentori di cani dell'anno in corso e il libretto delle vaccinazioni con una vaccinazione contro la rabbia valida. Il tuo cane porta al collare una targhetta con nome, indirizzo e telefono di chi lo detiene. La sostituzione di un contrassegno perso costa CHF 20.",
+      "text": "Ritiri il contrassegno (médaille) tutto l'anno al Guichet Multiservice (sportello), rue des Boudines 2. Presenti la conferma di registrazione in AMICUS, l'attestato dell'assicurazione di responsabilità civile per detentori di cani dell'anno in corso e il libretto delle vaccinazioni con una vaccinazione contro la rabbia valida. Il tuo cane porta al collare una targhetta con nome, indirizzo e telefono di chi lo detiene. La sostituzione di un contrassegno perso costa CHF 20. Questo importo di CHF 20 vale in tutto il cantone (règlement d'application de la loi sur les chiens, RChiens, art. 9 cpv. 6).",
       "quellen": [
-        "ge_meyrin_medailles"
+        "ge_meyrin_medailles",
+        "ge_rchiens"
       ]
     },
     {

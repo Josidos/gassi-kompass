@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5187,
   "uebersetzt_aus": "it",
-  "original": "4b79775e6037",
+  "original": "b74270fcf097",
   "name": "Gravesano",
   "ort": "Gravesano",
   "in_ort": "à Gravesano",
@@ -28,9 +28,11 @@
     {
       "titel": "Laisse",
       "wert": "voies publiques, places, zones scolaires, terrains de sport, parcs et jardins publics",
-      "text": "Il est absolument interdit de laisser vagabonder les chiens sans surveillance sur les voies publiques, sur les places, dans les zones scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens doivent donc être tenus en permanence en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Les chiens dangereux doivent toujours avoir une laisse et une muselière, sur le domaine public comme sur le terrain privé ouvert à la circulation publique. Font exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. Dans les zones périphériques ou en pleine campagne, vous surveillez le chien en permanence et, si nécessaire, vous utilisez la laisse. État: ordonnance du 15 juillet 2014.",
+      "text": "Il est absolument interdit de laisser vagabonder les chiens sans surveillance sur les voies publiques, sur les places, dans les zones scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens doivent donc être tenus en permanence en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Les chiens dangereux doivent toujours avoir une laisse et une muselière, sur le domaine public comme sur le terrain privé ouvert à la circulation publique. Font exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. Dans les zones périphériques ou en pleine campagne, vous surveillez le chien en permanence et, si nécessaire, vous utilisez la laisse. État: ordonnance du 15 juillet 2014. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7). L'obligation de laisse et de muselière pour les chiens dangereux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 15 al. 2).",
       "quellen": [
-        "ti_gravesano_custodia"
+        "ti_gravesano_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -52,10 +54,12 @@
     },
     {
       "titel": "Amendes",
-      "wert": "jusqu'à CHF 20'000, crottes dès CHF 100",
-      "text": "Les infractions à l'ordonnance sur la garde des chiens sont punies d'une amende pouvant aller jusqu'à CHF 20'000. Si les crottes ne sont pas ramassées, le montant minimal de l'amende est de CHF 100. La Municipalité punit en particulier le non-respect de l'obligation de tenir le chien en laisse, la fugue du chien, le défaut de port de la muselière et l'accès aux zones interdites. État: ordonnance du 15 juillet 2014.",
+      "wert": "jusqu'à CHF 20'000, crottes CHF 200 (amende cantonale)",
+      "text": "Les infractions à l'ordonnance sur la garde des chiens sont punies d'une amende pouvant aller jusqu'à CHF 20'000. L'ordonnance communale du 15 juillet 2014 indique pour les excréments non ramassés une amende minimale de CHF 100. Depuis le 1er janvier 2026, l'amende d'ordre cantonale est de CHF 200 (Regolamento sui cani (règlement sur les chiens), annexe). La Municipalité punit en particulier le non-respect de l'obligation de tenir le chien en laisse, la fugue du chien, le défaut de port de la muselière et l'accès aux zones interdites. État: ordonnance du 15 juillet 2014. Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
-        "ti_gravesano_custodia"
+        "ti_gravesano_custodia",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     }
   ]

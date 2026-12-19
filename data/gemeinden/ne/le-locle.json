@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6436,
   "uebersetzt_aus": "fr",
-  "original": "58e20411ccbc",
+  "original": "b0557bc4bd9c",
   "name": "Le Locle",
   "ort": "Locle",
   "in_ort": "in Le Locle",
@@ -13,18 +13,20 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 120 pro Hund und Jahr",
-      "text": "Die Gemeinde erhebt für jeden Hund, der auf ihrem Gebiet gehalten wird, eine jährliche Taxe von CHF 120. Dieser Betrag schliesst den Anteil des Staates ein. Für Hunde von Landwirten ist die Taxe auf CHF 60 reduziert. Dieser Tarif gilt nur für einen Hund: Jeder weitere Hund wird mit CHF 120 besteuert. Die Taxe wird reduziert, wenn der Hund im Lauf des 1. Semesters stirbt. Es ist keine Taxe geschuldet, wenn dein Hund im Lauf des 2. Semesters taxpflichtig wird. Befreit sind insbesondere Hunde unter sechs Monaten und Hunde, die seit weniger als drei Monaten auf dem Gemeindegebiet gehalten werden. Für Wachhunde bei abgelegenen Wohnhäusern kann die Gemeinde eine reduzierte oder pauschale Taxe oder eine Befreiung vorsehen. Wenn du die Taxe nicht bezahlst, beträgt die Verwaltungsbusse seit dem 1. Januar 2026 CHF 60, laut einem Beschluss des Conseil communal (Gemeinderat) vom 17. Dezember 2025. Fassung des Beschlusses: 2021.",
+      "text": "Die Gemeinde erhebt für jeden Hund, der auf ihrem Gebiet gehalten wird, eine jährliche Taxe von CHF 120. Dieser Betrag schliesst den Anteil des Staates ein. Für Hunde von Landwirten ist die Taxe auf CHF 60 reduziert. Dieser Tarif gilt nur für einen Hund: Jeder weitere Hund wird mit CHF 120 besteuert. Die Taxe wird reduziert, wenn der Hund im Lauf des 1. Semesters stirbt. Es ist keine Taxe geschuldet, wenn dein Hund im Lauf des 2. Semesters taxpflichtig wird. Befreit sind insbesondere Hunde unter drei Monaten und Hunde, die seit weniger als drei Monaten auf dem Gemeindegebiet gehalten werden. Für Wachhunde bei abgelegenen Wohnhäusern kann die Gemeinde eine reduzierte oder pauschale Taxe oder eine Befreiung vorsehen. Wenn du die Taxe nicht bezahlst, beträgt die Verwaltungsbusse seit dem 1. Januar 2026 CHF 60, laut einem Beschluss des Conseil communal (Gemeinderat) vom 17. Dezember 2025. Fassung des Beschlusses: 2021.",
       "quellen": [
         "ne_lelocle_taxe",
-        "ne_lelocle_amende"
+        "ne_lelocle_amende",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Leine",
       "wert": "öffentliche Strassen und Wege, Promenaden und öffentliche Parks, öffentlich zugängliche Orte",
-      "text": "Auf öffentlichen Strassen und Wegen, in Promenaden und öffentlichen Parks oder an öffentlich zugänglichen Orten musst du deinen Hund an der Leine führen. Ausserdem musst du deinen Hund jederzeit mit Stimme oder Geste beherrschen können. Sonst muss er an der Leine geführt werden. Wenn du einen Hund in der Nähe der öffentlichen Strasse angebunden hältst, sorgst du dafür, dass er die Passanten nicht erschreckt. Der Conseil communal (Gemeinderat) bestimmt die öffentlichen Orte und Räume, zu denen Hunde keinen Zutritt haben. Assistenzhunde sind eine Ausnahme. Du sorgst dafür, dass dein Hund den öffentlichen Grund, die Wiesen und die Weiden nicht verschmutzt. Sonst machst du die Stelle sauber. Die Gemeinde stellt dir die nötigen Mittel zum Einsammeln des Kots (canisettes, robidog) zur Verfügung. Fassung des Reglements: 2024.",
+      "text": "Auf öffentlichen Strassen und Wegen, in Promenaden und öffentlichen Parks oder an öffentlich zugänglichen Orten musst du deinen Hund an der Leine führen. Ausserdem musst du deinen Hund jederzeit mit Stimme oder Geste beherrschen können. Sonst muss er an der Leine geführt werden. Wenn du einen Hund in der Nähe der öffentlichen Strasse angebunden hältst, sorgst du dafür, dass er die Passanten nicht erschreckt. Der Conseil communal (Gemeinderat) bestimmt die öffentlichen Orte und Räume, zu denen Hunde keinen Zutritt haben. Assistenzhunde sind eine Ausnahme. Du sorgst dafür, dass dein Hund den öffentlichen Grund, die Wiesen und die Weiden nicht verschmutzt. Sonst machst du die Stelle sauber. Die Gemeinde stellt dir die nötigen Mittel zum Einsammeln des Kots (canisettes, robidog) zur Verfügung. Fassung des Reglements: 2024. Diese Regel gilt im ganzen Kanton: Du musst deinen Hund mit Stimme oder Geste kontrollieren können, sonst gehört er an die Leine (LChiens, Art. 12). Die Regel zur Verschmutzung gilt im ganzen Kanton (LChiens, Art. 14).",
       "quellen": [
-        "ne_lelocle_police"
+        "ne_lelocle_police",
+        "ne_lchiens"
       ]
     },
     {

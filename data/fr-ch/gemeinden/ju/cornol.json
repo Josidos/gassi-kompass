@@ -18,11 +18,12 @@
     {
       "titel": "Annonce",
       "wert": "dans les 30 jours à l'administration communale",
-      "text": "Tout détenteur de chien domicilié dans la commune doit s'annoncer à l'administration communale dans les 30 jours à compter du jour où il est entré en possession du chien, pour l'inscription au registre communal. Vous devez aussi annoncer quand vous cessez de détenir un chien (mort, vente, donation). Contrôle des habitants: 032 462 25 88. Règlement du 7 juillet 2003.",
+      "text": "Tout détenteur de chien domicilié dans la commune doit s'annoncer à l'administration communale dans les 30 jours à compter du jour où il est entré en possession du chien, pour l'inscription au registre communal. Vous devez aussi annoncer quand vous cessez de détenir un chien (mort, vente, donation). Contrôle des habitants: 032 462 25 88. Règlement du 7 juillet 2003. Le délai de 30 jours pour annoncer un chien vaut dans tout le canton (RSJU 645.1, art. 5 al. 1).",
       "quellen": [
         "ju_cornol_reglement",
         "ju_cornol_annonce",
-        "ju_cornol_reglement_seite"
+        "ju_cornol_reglement_seite",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -53,9 +54,10 @@
     {
       "titel": "Amendes",
       "wert": "CHF 50 à CHF 1'000",
-      "text": "En cas de violation avérée des règles sur l'ordre public, le conseil communal peut prononcer une amende de CHF 50 à CHF 1'000 contre le détenteur fautif. Pour un défaut d'annonce ou de paiement de la taxe, il peut infliger une taxe répressive d'au plus le double de la taxe annuelle.",
+      "text": "En cas de violation avérée des règles sur l'ordre public, le conseil communal peut prononcer une amende de CHF 50 à CHF 1'000 contre le détenteur fautif. Pour un défaut d'annonce ou de paiement de la taxe, il peut infliger une taxe répressive d'au plus le double de la taxe annuelle. La taxe répressive jusqu'au double de la taxe annuelle vaut dans tout le canton (RSJU 645.1, art. 11).",
       "quellen": [
-        "ju_cornol_reglement"
+        "ju_cornol_reglement",
+        "ju_rsju_taxe"
       ]
     }
   ]

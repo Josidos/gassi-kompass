@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5010,
   "uebersetzt_aus": "it",
-  "original": "43fde51b65eb",
+  "original": "ce4b7db35b9e",
   "name": "Lumino",
   "ort": "Lumino",
   "in_ort": "à Lumino",
@@ -21,9 +21,11 @@
     {
       "titel": "Laisse",
       "wert": "en permanence dans la zone habitée",
-      "text": "Il est absolument interdit de laisser votre chien vagabonder sans surveillance dans la zone habitée de Lumino. Le chien, quelles que soient sa race et son caractère, doit donc être tenu en permanence en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les zones périphériques ou en pleine campagne, vous devez le surveiller en permanence, le rappeler et, si c'est opportun, le mettre en laisse. Pour les chiens de races soumises à des restrictions, la laisse est obligatoire dans tous les cas. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse.",
+      "text": "Il est absolument interdit de laisser votre chien vagabonder sans surveillance dans la zone habitée de Lumino. Le chien, quelles que soient sa race et son caractère, doit donc être tenu en permanence en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les zones périphériques ou en pleine campagne, vous devez le surveiller en permanence, le rappeler et, si c'est opportun, le mettre en laisse. Pour les chiens de races soumises à des restrictions, la laisse est obligatoire dans tous les cas. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7).",
       "quellen": [
-        "ti_lumino_ordinanza"
+        "ti_lumino_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -52,10 +54,11 @@
     },
     {
       "titel": "Amendes",
-      "wert": "de CHF 100 à CHF 10'000",
-      "text": "Qui enfreint l'ordonnance risque une amende allant jusqu'à CHF 10'000. Le montant minimal de l'amende est de CHF 100. Le Municipio punit en particulier le non-respect de l'obligation de laisse, le fait de ne pas ramasser les crottes et l'accès aux zones interdites. État de l'ordonnance: résolution du Municipio du 19 janvier 2026.",
+      "wert": "jusqu'à CHF 10'000, crottes CHF 200 (amende cantonale)",
+      "text": "Qui enfreint l'ordonnance risque une amende allant jusqu'à CHF 10'000. L'ordonnance communale du 19 janvier 2026 indique pour les excréments non ramassés une amende minimale de CHF 100. Depuis le 1er janvier 2026, l'amende d'ordre cantonale est de CHF 200 (Regolamento sui cani (règlement sur les chiens), annexe). Le Municipio punit en particulier le non-respect de l'obligation de laisse, le fait de ne pas ramasser les crottes et l'accès aux zones interdites. État de l'ordonnance: résolution du Municipio du 19 janvier 2026.",
       "quellen": [
-        "ti_lumino_ordinanza"
+        "ti_lumino_ordinanza",
+        "ti_rcani"
       ]
     }
   ]

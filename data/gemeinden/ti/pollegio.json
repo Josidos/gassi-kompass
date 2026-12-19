@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5077,
   "uebersetzt_aus": "it",
-  "original": "8bd65339f576",
+  "original": "f8ad1f791148",
   "name": "Pollegio",
   "ort": "Pollegio",
   "in_ort": "in Pollegio",
@@ -20,10 +20,11 @@
     {
       "titel": "Leine",
       "wert": "auf dem gesamten öffentlichen Grund, Spielplatz",
-      "text": "Es ist absolut verboten, Hunde unbeaufsichtigt auf dem gesamten öffentlichen Grund frei herumlaufen zu lassen. Hunde jeder Rasse und jeden Wesens sind deshalb ständig an der Leine zu führen. In den Parks, und damit auch auf dem Spielplatz von Pollegio, sind Hunde an der Leine zu führen und dürfen nicht in die Spielanlagen eindringen (Verordnung vom 3. Juni 2024). Gefährliche Hunde, also solche mit aggressivem Verhalten, hältst du immer an der Leine und mit Maulkorb, auf öffentlichem Grund ebenso wie auf privatem Grund, der dem öffentlichen Verkehr offensteht. Der Gemeinderat (Municipio) kann ausserdem den Zutritt für Hunde, auch an der Leine, in bestimmten Zonen, Strassen, öffentlichen Parks oder Gärten mittels Signalisation verbieten.",
+      "text": "Es ist absolut verboten, Hunde unbeaufsichtigt auf dem gesamten öffentlichen Grund frei herumlaufen zu lassen. Hunde jeder Rasse und jeden Wesens sind deshalb ständig an der Leine zu führen. In den Parks, und damit auch auf dem Spielplatz von Pollegio, sind Hunde an der Leine zu führen und dürfen nicht in die Spielanlagen eindringen (Verordnung vom 3. Juni 2024). Gefährliche Hunde, also solche mit aggressivem Verhalten, hältst du immer an der Leine und mit Maulkorb, auf öffentlichem Grund ebenso wie auf privatem Grund, der dem öffentlichen Verkehr offensteht. Der Gemeinderat (Municipio) kann ausserdem den Zutritt für Hunde, auch an der Leine, in bestimmten Zonen, Strassen, öffentlichen Parks oder Gärten mittels Signalisation verbieten. Die Pflicht zu Leine und Maulkorb für gefährliche Hunde gilt im ganzen Kanton (Legge sui cani, Art. 15 Abs. 2).",
       "quellen": [
         "ti_pollegio_ordinanza",
-        "ti_pollegio_parco"
+        "ti_pollegio_parco",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -37,10 +38,12 @@
     },
     {
       "titel": "Bussen",
-      "wert": "bis CHF 20'000, Leine CHF 100",
-      "text": "Verstösse gegen die Verordnung werden mit Busse bis zu einem Höchstbetrag von CHF 20'000 bestraft. Wenn du den Hund dort nicht an der Leine führst, wo es Pflicht ist, sieht der Gemeinderat eine Busse von CHF 100 vor. Beim Entlaufen des Hundes sieht der Gemeinderat zuerst eine Verwarnung vor, danach CHF 50. In allen Fällen beträgt der Mindestbetrag der Busse CHF 50.",
+      "wert": "bis CHF 20'000, Leine: kantonale Busse CHF 80",
+      "text": "Verstösse gegen die Verordnung werden mit Busse bis zu einem Höchstbetrag von CHF 20'000 bestraft. Die Verordnung der Gemeinde vom 3. Februar 2025 nennt für die Leinenpflicht eine Busse von CHF 100, beim Entlaufen des Hundes zuerst eine Verwarnung, danach CHF 50, und in allen Fällen einen Mindestbetrag von CHF 50. Seit 1. Januar 2026 gelten die kantonalen Ordnungsbussen (Regolamento sui cani, Anhang): Leinenpflicht CHF 80, nicht gemeldetes Entlaufen CHF 100, nicht eingesammelter Kot CHF 200. Der Höchstbetrag von CHF 20'000 gilt im ganzen Kanton (Legge sui cani, Art. 21).",
       "quellen": [
-        "ti_pollegio_ordinanza"
+        "ti_pollegio_ordinanza",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     },
     {

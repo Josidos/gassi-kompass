@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5113,
   "uebersetzt_aus": "it",
-  "original": "c00f6451fe21",
+  "original": "8019ab88b199",
   "name": "Locarno",
   "ort": "Locarno",
   "in_ort": "in Locarno",
@@ -21,9 +21,11 @@
     {
       "titel": "Leash",
       "wert": "always, except in the off-leash areas",
-      "text": "Your dog, of any breed, must be kept on a leash always and at all times. It is forbidden to let it roam unattended on public streets and squares, in parks and playgrounds, in public gardens and in the floodplain areas. It may be off the leash in the marked-out and signposted off-leash areas for dogs. Dogs that show aggressive behaviour, in particular those that have injured or threatened to injure a person or other animals, are considered dangerous: they must always be kept on a leash and muzzled, on public ground and on private ground open to public traffic. Any behaviour of your dog that could make it dangerous must be reported to the Municipio. The following may be exempt while working: livestock protection and herding dogs, rescue dogs, police dogs, border guard and army dogs, dogs for people with disabilities and hunting dogs.",
+      "text": "Your dog, of any breed, must be kept on a leash always and at all times. It is forbidden to let it roam unattended on public streets and squares, in parks and playgrounds, in public gardens and in the floodplain areas. It may be off the leash in the marked-out and signposted off-leash areas for dogs. Dogs that show aggressive behaviour, in particular those that have injured or threatened to injure a person or other animals, are considered dangerous: they must always be kept on a leash and muzzled, on public ground and on private ground open to public traffic. Any behaviour of your dog that could make it dangerous must be reported to the Municipio. The following may be exempt while working: livestock protection and herding dogs, rescue dogs, police dogs, border guard and army dogs, dogs for people with disabilities and hunting dogs. These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7). The duty to use a leash and muzzle for dangerous dogs applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 15 para. 2).",
       "quellen": [
-        "ti_locarno_ordinanza"
+        "ti_locarno_ordinanza",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -55,9 +57,10 @@
     {
       "titel": "Fines",
       "wert": "at least CHF 200 for entering banned areas",
-      "text": "Infringements of the municipal ordinance are punished with a fine of up to CHF 20 000. For cases without a fixed penalty under the cantonal Regolamento sui cani (Dog Regulation), the Municipio applies minimum fines: entering banned areas CHF 200 (CHF 300 for a repeat offence), disturbing the peace CHF 100 (CHF 200 for a repeat offence). For a first infringement, the Municipio may also limit itself to a warning. Your dog must not disturb the peace at night.",
+      "text": "Infringements of the municipal ordinance are punished with a fine of up to CHF 20 000. For cases without a fixed penalty under the cantonal Regolamento sui cani (Dog Regulation), the Municipio applies minimum fines: entering banned areas CHF 200 (CHF 300 for a repeat offence), disturbing the peace CHF 100 (CHF 200 for a repeat offence). For a first infringement, the Municipio may also limit itself to a warning. Your dog must not disturb the peace at night. The maximum of CHF 20'000 applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 21).",
       "quellen": [
-        "ti_locarno_ordinanza"
+        "ti_locarno_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

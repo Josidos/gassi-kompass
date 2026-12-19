@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6800,
   "uebersetzt_aus": "fr",
-  "original": "ceee262e4c50",
+  "original": "ede2d02f6812",
   "name": "Porrentruy",
   "ort": "Porrentruy",
   "in_ort": "in Porrentruy",
@@ -13,10 +13,11 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 100 pro Hund",
-      "text": "Laut Budget 2026, vom Conseil de ville am 13. November 2025 genehmigt, beträgt die Taxe CHF 100 pro Hund. Die Taxe zahlt nur, wer am 1. Mai einen Hund hält, der älter als drei Monate ist.",
+      "text": "Laut Budget 2026, vom Conseil de ville am 13. November 2025 genehmigt, beträgt die Taxe CHF 100 pro Hund. Die Taxe zahlt nur, wer am 1. Mai einen Hund hält, der älter als drei Monate ist. Der Stichtag 1. Mai und das Mindestalter von drei Monaten gelten im ganzen Kanton (RSJU 645.1, Art. 4).",
       "quellen": [
         "ju_porrentruy_budget",
-        "ju_porrentruy_chiens"
+        "ju_porrentruy_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -38,9 +39,10 @@
     {
       "titel": "Anmeldung",
       "wert": "bei der Gemeindeverwaltung innert 30 Tagen",
-      "text": "Du meldest deinen Hund innert 30 Tagen nach der Übernahme bei der Gemeindeverwaltung an. Du gibst die Haltung des Hundes auch an, wenn du dich bei der Einwohnerkontrolle anmeldest. Stand des Reglements: 2003.",
+      "text": "Du meldest deinen Hund innert 30 Tagen nach der Übernahme bei der Gemeindeverwaltung an. Du gibst die Haltung des Hundes auch an, wenn du dich bei der Einwohnerkontrolle anmeldest. Stand des Reglements: 2003. Die Frist von 30 Tagen für die Anmeldung eines Hundes gilt im ganzen Kanton (RSJU 645.1, Art. 5 Abs. 1).",
       "quellen": [
-        "ju_porrentruy_chiens"
+        "ju_porrentruy_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

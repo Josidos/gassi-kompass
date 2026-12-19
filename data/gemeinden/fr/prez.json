@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2237,
   "uebersetzt_aus": "fr",
-  "original": "d2a39f2e3b20",
+  "original": "3989f61ee938",
   "name": "Prez",
   "ort": "Prez",
   "in_ort": "in Prez",
@@ -28,33 +28,38 @@
     {
       "titel": "Leine",
       "wert": "Spielplätze, Sportplätze, Friedhöfe, Wald",
-      "text": "Auf Spielplätzen, auf Sportplätzen und auf Friedhöfen musst du deinen Hund an der Leine führen. Vom 1. April bis zum 15. Juli gilt die Leinenpflicht auch im Wald. Die Vorschriften über Naturschutzgebiete bleiben vorbehalten. Stand des Reglements: verabschiedet am 14. Dezember 2020, genehmigt im Mai 2021.",
+      "text": "Auf Spielplätzen, auf Sportplätzen und auf Friedhöfen musst du deinen Hund an der Leine führen. Vom 1. April bis zum 15. Juli gilt die Leinenpflicht auch im Wald. Die Vorschriften über Naturschutzgebiete bleiben vorbehalten. Stand des Reglements: verabschiedet am 14. Dezember 2020, genehmigt im Mai 2021. Die Leinenpflicht im Wald vom 1. April bis 15. Juli gilt im ganzen Kanton (RDCh, Art. 26 Abs. 1).",
       "quellen": [
-        "fr_prez_reglement_chiens"
+        "fr_prez_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
       "titel": "Hundekot",
       "wert": "einsammeln und entsorgen",
-      "text": "Dein Hund darf weder öffentlichen Grund noch fremden Privatgrund verschmutzen. Du sammelst seinen Kot ein und entsorgst ihn in den dafür vorgesehenen Einrichtungen der Gemeinde.",
+      "text": "Dein Hund darf weder öffentlichen Grund noch fremden Privatgrund verschmutzen. Du sammelst seinen Kot ein und entsorgst ihn in den dafür vorgesehenen Einrichtungen der Gemeinde. Die Pflicht, den Kot aufzunehmen, gilt im ganzen Kanton (LDCh, Art. 37; RDCh, Art. 24).",
       "quellen": [
-        "fr_prez_reglement_chiens"
+        "fr_prez_reglement_chiens",
+        "fr_ldch",
+        "fr_rdch"
       ]
     },
     {
       "titel": "Streunende Hunde",
       "wert": "Streunenlassen verboten",
-      "text": "Du darfst deinen Hund auf dem Gemeindegebiet nicht streunen lassen.",
+      "text": "Du darfst deinen Hund auf dem Gemeindegebiet nicht streunen lassen. Kantonal gilt: Du musst deinen Hund jederzeit unter Kontrolle haben (LDCh, Art. 35 Abs. 2).",
       "quellen": [
-        "fr_prez_reglement_chiens"
+        "fr_prez_reglement_chiens",
+        "fr_ldch"
       ]
     },
     {
       "titel": "Bussen",
       "wert": "CHF 20 bis CHF 1'000",
-      "text": "Wenn du deinen Hund streunen lässt, die Zutrittsverbote oder die Leinenpflicht missachtest oder seinen Kot nicht einsammelst, kann dir der Gemeinderat je nach Schwere des Falls per Strafbefehl eine Busse von CHF 20 bis CHF 1'000 auferlegen.",
+      "text": "Wenn du deinen Hund streunen lässt, die Zutrittsverbote oder die Leinenpflicht missachtest oder seinen Kot nicht einsammelst, kann dir der Gemeinderat je nach Schwere des Falls per Strafbefehl eine Busse von CHF 20 bis CHF 1'000 auferlegen. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
-        "fr_prez_reglement_chiens"
+        "fr_prez_reglement_chiens",
+        "fr_lco"
       ]
     },
     {

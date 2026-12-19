@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6612,
   "uebersetzt_aus": "fr",
-  "original": "a49bf711d2ef",
+  "original": "2be072192a83",
   "name": "Chêne-Bougeries",
   "ort": "Chêne-Bougeries",
   "in_ort": "in Chêne-Bougeries",
@@ -20,9 +20,10 @@
     {
       "titel": "No dogs allowed",
       "wert": "lawns, school yards, playgrounds, fountains, ponds",
-      "text": "Your dog is strictly banned from the lawns, flower beds and plantings of the municipality's parks, promenades, public gardens and green spaces. It also has no access to school yards and playgrounds, or to fountains, basins and ponds. Version of the regulations: 2023.",
+      "text": "Your dog is strictly banned from the lawns, flower beds and plantings of the municipality's parks, promenades, public gardens and green spaces. It also has no access to school yards and playgrounds, or to fountains, basins and ponds. Version of the regulations: 2023. For lawns, flower beds and plantings, school yards and playgrounds the ban applies throughout the canton (Règlement d'application de la loi sur les chiens (cantonal dog regulation), RChiens, Art. 13 para. 1 let. e, h and i); fountains, basins and ponds are mentioned only by the municipality's regulations.",
       "quellen": [
-        "ge_chenebougeries_parcs"
+        "ge_chenebougeries_parcs",
+        "ge_rchiens"
       ]
     },
     {

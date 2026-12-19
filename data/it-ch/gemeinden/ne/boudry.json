@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6404,
   "uebersetzt_aus": "fr",
-  "original": "db16fd3213ea",
+  "original": "b5cd0bfe41dd",
   "name": "Boudry",
   "ort": "Boudry",
   "in_ort": "a Boudry",
@@ -12,12 +12,13 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 100 per cane all'anno",
-      "text": "Il Comune fattura una tassa annuale di CHF 100 per cane. L'importo è fissato da un decreto del Conseil général del 21 gennaio 2005, a cui rinvia l'arrêté communal sur les taxes et émoluments (decreto comunale sulle tasse e sugli emolumenti) del 12 maggio 2025. Secondo il regolamento di polizia, dichiari i tuoi cani ogni anno dal 1° al 31 gennaio all'amministrazione comunale. Se acquisti un cane nel corso dell'anno, paghi la tassa intera prima del 1° luglio e la metà della tassa dopo il 30 giugno. Non è dovuto nulla se il precedente detentore ha già pagato la tassa dell'anno. La tassa è ridotta della metà se il tuo cane muore nel corso del primo semestre.",
+      "text": "Il Comune fattura una tassa annuale di CHF 100 per cane. L'importo è fissato da un decreto del Conseil général del 21 gennaio 2005, a cui rinvia l'arrêté communal sur les taxes et émoluments (decreto comunale sulle tasse e sugli emolumenti) del 12 maggio 2025. Secondo il regolamento di polizia, dichiari i tuoi cani ogni anno dal 1° al 31 gennaio all'amministrazione comunale. Se prendi un cane nel corso dell'anno, paghi l'intera tassa se l'obbligo di pagare sorge prima del 1° luglio. Se sorge dopo il 30 giugno, per l'anno non è dovuta alcuna tassa (LChiens, art. 5 cpv. 3). Non è dovuto nulla se il precedente detentore ha già pagato la tassa dell'anno. La tassa è ridotta della metà se il tuo cane muore nel corso del primo semestre. La riduzione della tassa a metà in caso di morte nel primo semestre vale in tutto il Cantone (LChiens, art. 5 cpv. 2).",
       "quellen": [
         "ne_boudry_emoluments",
         "ne_boudry_taxechiens",
         "ne_boudry_police",
-        "ne_boudry_chiens"
+        "ne_boudry_chiens",
+        "ne_lchiens"
       ]
     },
     {
@@ -31,9 +32,11 @@
     {
       "titel": "Guinzaglio",
       "wert": "se non controllato, nel bosco dal 15 aprile al 30 giugno, cani mordaci",
-      "text": "Non devi lasciare che il tuo cane vagabondi, vada in cerca di selvaggina, insegua o cacci animali selvatici. Devi poterlo controllare in ogni momento con la voce o con un gesto. Altrimenti deve essere tenuto al guinzaglio. Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco. I cani mordaci (chiens hargneux) devono essere tenuti al guinzaglio e portare la museruola. Durante il calore le cagne devono essere rinchiuse o tenute al guinzaglio. Versione del regolamento di polizia: 1987, capitolo sui cani modificato nel 1998 e nel 2002.",
+      "text": "Non devi lasciare che il tuo cane vagabondi, vada in cerca di selvaggina, insegua o cacci animali selvatici. Devi poterlo controllare in ogni momento con la voce o con un gesto. Altrimenti deve essere tenuto al guinzaglio. Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco. I cani mordaci (chiens hargneux) devono essere tenuti al guinzaglio e portare la museruola. Durante il calore le cagne devono essere rinchiuse o tenute al guinzaglio. Versione del regolamento di polizia: 1987, capitolo sui cani modificato nel 1998 e nel 2002. L'obbligo del guinzaglio nel bosco dal 15 aprile al 30 giugno vale in tutto il Cantone (LFS, art. 21 cpv. 4). Questa regola vale in tutto il Cantone: devi poter controllare il tuo cane con la voce o con un gesto, altrimenti va tenuto al guinzaglio (LChiens, art. 12).",
       "quellen": [
-        "ne_boudry_police"
+        "ne_boudry_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {

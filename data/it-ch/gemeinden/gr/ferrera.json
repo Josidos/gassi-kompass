@@ -3,7 +3,7 @@
   "kanton": "gr",
   "bfs": 3713,
   "uebersetzt_aus": "de",
-  "original": "01abdc980005",
+  "original": "6813e8bfbd3b",
   "name": "Ferrera",
   "ort": "Ferrera",
   "in_ort": "a Ferrera",
@@ -11,9 +11,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "nell'area del villaggio",
-      "text": "Nell'area del villaggio tieni il tuo cane al guinzaglio. Sono esclusi da questo obbligo i cani da conduzione del bestiame e i cani da pastore. Al di fuori dell'area del villaggio si applicano per analogia le disposizioni del kantonales Jagdgesetz (legge cantonale sulla caccia). Stato della Polizeiverordnung (ordinanza di polizia): adottata dall'assemblea comunale il 28 marzo 2008.",
+      "text": "Nell'area del villaggio tieni il tuo cane al guinzaglio. Sono esclusi da questo obbligo i cani da conduzione del bestiame e i cani da pastore. Al di fuori dell'area del villaggio l'ordinanza di polizia rinvia alla legge cantonale sulla caccia (kantonales Jagdgesetz), le cui disposizioni si applicano per analogia. Questa legge cantonale però non prevede un obbligo di guinzaglio per i cani (l'art. 27 cpv. 2 consente solo restrizioni di accesso nelle zone di rifugio della fauna selvatica); non indica quindi dove il guinzaglio sia obbligatorio fuori dal villaggio. Stato della Polizeiverordnung (ordinanza di polizia): adottata dall'assemblea comunale il 28 marzo 2008.",
       "quellen": [
-        "gr_ferrera_polizeiverordnung"
+        "gr_ferrera_polizeiverordnung",
+        "gr_jagdg"
       ]
     },
     {

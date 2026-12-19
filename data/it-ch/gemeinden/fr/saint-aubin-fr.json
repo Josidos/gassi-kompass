@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2041,
   "uebersetzt_aus": "fr",
-  "original": "7db783afd6e2",
+  "original": "0b61622da36f",
   "name": "Saint-Aubin (FR)",
   "ort": "Saint-Aubin",
   "in_ort": "a Saint-Aubin",
@@ -44,9 +44,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a 1'000",
-      "text": "Secondo il regolamento di polizia (adottato il 15 dicembre 2008), le infrazioni al regolamento sono punite con una multa da CHF 20 a 1'000.",
+      "text": "Secondo il regolamento di polizia (adottato il 15 dicembre 2008), le infrazioni al regolamento sono punite con una multa da CHF 20 a 1'000. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_saintaubin_police"
+        "fr_saintaubin_police",
+        "fr_lco"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6436,
   "uebersetzt_aus": "fr",
-  "original": "58e20411ccbc",
+  "original": "b0557bc4bd9c",
   "name": "Le Locle",
   "ort": "Locle",
   "in_ort": "a Le Locle",
@@ -13,18 +13,20 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per cane e per anno",
-      "text": "Il comune riscuote una tassa annuale di CHF 120 per ogni cane detenuto sul suo territorio. Questo importo comprende la quota dovuta al Cantone. Per i cani degli agricoltori la tassa è ridotta a CHF 60. Questa tariffa vale solo per un cane: ogni cane supplementare è tassato CHF 120. La tassa è ridotta se il cane muore nel corso del 1° semestre. Non è dovuta alcuna tassa se il tuo cane diventa imponibile nel corso del 2° semestre. Sono esentati in particolare i cani di età inferiore a sei mesi e i cani detenuti sul territorio comunale da meno di tre mesi. Per i cani da guardia delle abitazioni isolate il comune può prevedere una tassa ridotta o forfettaria oppure un'esenzione. Se non paghi la tassa, la multa amministrativa ammonta a CHF 60 dal 1° gennaio 2026, secondo un decreto del Conseil communal (Municipio) del 17 dicembre 2025. Versione del decreto: 2021.",
+      "text": "Il comune riscuote una tassa annuale di CHF 120 per ogni cane detenuto sul suo territorio. Questo importo comprende la quota dovuta al Cantone. Per i cani degli agricoltori la tassa è ridotta a CHF 60. Questa tariffa vale solo per un cane: ogni cane supplementare è tassato CHF 120. La tassa è ridotta se il cane muore nel corso del 1° semestre. Non è dovuta alcuna tassa se il tuo cane diventa imponibile nel corso del 2° semestre. Sono esentati in particolare i cani di età inferiore a tre mesi e i cani detenuti sul territorio comunale da meno di tre mesi. Per i cani da guardia delle abitazioni isolate il comune può prevedere una tassa ridotta o forfettaria oppure un'esenzione. Se non paghi la tassa, la multa amministrativa ammonta a CHF 60 dal 1° gennaio 2026, secondo un decreto del Conseil communal (Municipio) del 17 dicembre 2025. Versione del decreto: 2021.",
       "quellen": [
         "ne_lelocle_taxe",
-        "ne_lelocle_amende"
+        "ne_lelocle_amende",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Guinzaglio",
       "wert": "strade e sentieri pubblici, passeggiate e parchi pubblici, luoghi accessibili al pubblico",
-      "text": "Sulle strade e sui sentieri pubblici, nelle passeggiate e nei parchi pubblici o nei luoghi accessibili al pubblico devi tenere il tuo cane al guinzaglio. Inoltre devi poter controllare il tuo cane in ogni momento con la voce o con il gesto. Altrimenti deve essere tenuto al guinzaglio. Se tieni un cane legato vicino alla strada pubblica, ti assicuri che non spaventi i passanti. Il Conseil communal (consiglio comunale) stabilisce i luoghi e i locali pubblici vietati ai cani. I cani d'assistenza fanno eccezione. Ti assicuri che il tuo cane non sporchi il suolo pubblico, i prati e i pascoli. Altrimenti pulisci il posto. Il comune mette a tua disposizione i mezzi necessari per raccogliere gli escrementi (canisettes, robidog). Versione del regolamento: 2024.",
+      "text": "Sulle strade e sui sentieri pubblici, nelle passeggiate e nei parchi pubblici o nei luoghi accessibili al pubblico devi tenere il tuo cane al guinzaglio. Inoltre devi poter controllare il tuo cane in ogni momento con la voce o con il gesto. Altrimenti deve essere tenuto al guinzaglio. Se tieni un cane legato vicino alla strada pubblica, ti assicuri che non spaventi i passanti. Il Conseil communal (consiglio comunale) stabilisce i luoghi e i locali pubblici vietati ai cani. I cani d'assistenza fanno eccezione. Ti assicuri che il tuo cane non sporchi il suolo pubblico, i prati e i pascoli. Altrimenti pulisci il posto. Il comune mette a tua disposizione i mezzi necessari per raccogliere gli escrementi (canisettes, robidog). Versione del regolamento: 2024. Questa regola vale in tutto il Cantone: devi poter controllare il tuo cane con la voce o con un gesto, altrimenti va tenuto al guinzaglio (LChiens, art. 12). La regola sull'insudiciamento vale in tutto il Cantone (LChiens, art. 14).",
       "quellen": [
-        "ne_lelocle_police"
+        "ne_lelocle_police",
+        "ne_lchiens"
       ]
     },
     {

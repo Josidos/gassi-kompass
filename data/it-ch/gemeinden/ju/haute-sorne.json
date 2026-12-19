@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6729,
   "uebersetzt_aus": "fr",
-  "original": "701b81a6ff10",
+  "original": "e2308f42fc4e",
   "name": "Haute-Sorne",
   "ort": "Haute-Sorne",
   "in_ort": "a Haute-Sorne",
@@ -13,9 +13,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "via pubblica e spazi aperti al pubblico",
-      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Altrove tieni il tuo cane costantemente sotto controllo, fatte salve le norme sulla caccia e sulla protezione della selvaggina. Non devi lasciare che il tuo cane vagabondi sul suolo pubblico.",
+      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Altrove tieni il tuo cane costantemente sotto controllo, fatte salve le norme sulla caccia e sulla protezione della selvaggina. Non devi lasciare che il tuo cane vagabondi sul suolo pubblico. Per il bosco il Cantone prevede la stessa regola: il cane deve poter essere controllato in permanenza, altrimenti va tenuto al guinzaglio (ordinanza sulla caccia, RSJU 922.111, art. 40 cpv. 3).",
       "quellen": [
-        "ju_hautesorne_chiens"
+        "ju_hautesorne_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -37,9 +38,10 @@
     {
       "titel": "Imposta sui cani",
       "wert": "cani di età superiore a tre mesi al 1° maggio",
-      "text": "Chi è domiciliato nel Comune e detiene uno o più cani paga la tassa. Vi sono soggetti soltanto i cani di età superiore a tre mesi al 1° maggio. I cani di aiuto alla vita e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa fino alla prossima scadenza, ma devi annunciarlo.",
+      "text": "Chi è domiciliato nel Comune e detiene uno o più cani paga la tassa. Vi sono soggetti soltanto i cani di età superiore a tre mesi al 1° maggio. I cani di aiuto alla vita e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa fino alla prossima scadenza, ma devi annunciarlo. La scadenza del 1° maggio e l'età minima di tre mesi valgono in tutto il Cantone (RSJU 645.1, art. 4).",
       "quellen": [
-        "ju_hautesorne_chiens"
+        "ju_hautesorne_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

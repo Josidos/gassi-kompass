@@ -11,10 +11,11 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par chien et par an",
-      "text": "La taxe des chiens se monte à CHF 120. Ce montant comprend la part de la taxe due à l'Etat ainsi que les frais d'enregistrement et de marque au collier. Si vous acquérez un chien en cours d'année, vous payez la taxe entière si l'acquisition a lieu avant le 1er juillet et la demi-taxe si elle a lieu après le 30 juin. Rien n'est dû si l'ancien détenteur a déjà payé la taxe de l'année ou si le chien vient d'une autre commune neuchâteloise où la taxe a déjà été payée. Si votre chien meurt au cours du premier semestre, la taxe est réduite de moitié. Aucune restitution n'a lieu pour un chien cédé après le 31 janvier ou mort après le 30 juin.",
+      "text": "La taxe des chiens se monte à CHF 120. Ce montant comprend la part de la taxe due à l'Etat ainsi que les frais d'enregistrement et de marque au collier. Si vous acquérez un chien en cours d'année, vous payez la taxe entière si l'obligation de payer naît avant le 1er juillet. Si elle naît après le 30 juin, aucune taxe n'est due pour l'année (LChiens, art. 5 al. 3). Rien n'est dû si l'ancien détenteur a déjà payé la taxe de l'année ou si le chien vient d'une autre commune neuchâteloise où la taxe a déjà été payée. Si votre chien meurt au cours du premier semestre, la taxe est réduite de moitié. Aucune restitution n'a lieu pour un chien cédé après le 31 janvier ou mort après le 30 juin. La réduction de moitié de la taxe en cas de décès au premier semestre vaut dans tout le canton (LChiens, art. 5 al. 2).",
       "quellen": [
         "ne_cornaux_ateal",
-        "ne_cornaux_police"
+        "ne_cornaux_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -28,9 +29,11 @@
     {
       "titel": "Laisse",
       "wert": "en forêt du 15 avril au 30 juin, à défaut de maîtrise, chiens hargneux",
-      "text": "Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt. Toute l'année, vous devez pouvoir maîtriser votre chien à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Il est interdit de laisser votre chien errer, poursuivre ou chasser des animaux sauvages. Les chiens hargneux doivent être tenus en laisse et munis d'une muselière. Pendant le temps du rut, les chiennes doivent être enfermées ou tenues en laisse.",
+      "text": "Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt. Toute l'année, vous devez pouvoir maîtriser votre chien à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Il est interdit de laisser votre chien errer, poursuivre ou chasser des animaux sauvages. Les chiens hargneux doivent être tenus en laisse et munis d'une muselière. Pendant le temps du rut, les chiennes doivent être enfermées ou tenues en laisse. L'obligation de laisse en forêt du 15 avril au 30 juin vaut dans tout le canton (LFS, art. 21 al. 4). Cette règle vaut dans tout le canton: vous devez pouvoir maîtriser votre chien par la voix ou le geste, sinon le tenir en laisse (LChiens, art. 12).",
       "quellen": [
-        "ne_cornaux_police"
+        "ne_cornaux_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -45,9 +48,10 @@
     {
       "titel": "Crottes de chien",
       "wert": "pas sur le domaine public",
-      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public. Sinon, vous prenez toutes les mesures utiles pour rendre l'endroit propre. Le montant de l'amende est fixé par arrêté du Conseil communal. Si les aboiements de votre chien incommodent les voisins, vous êtes invité à prendre les mesures nécessaires pour les faire cesser.",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public. Sinon, vous prenez toutes les mesures utiles pour rendre l'endroit propre. Le montant de l'amende est fixé par arrêté du Conseil communal. Si les aboiements de votre chien incommodent les voisins, vous êtes invité à prendre les mesures nécessaires pour les faire cesser. La règle sur les aboiements vaut dans tout le canton (LChiens, art. 13). La règle sur les souillures vaut dans tout le canton (LChiens, art. 14).",
       "quellen": [
-        "ne_cornaux_police"
+        "ne_cornaux_police",
+        "ne_lchiens"
       ]
     },
     {

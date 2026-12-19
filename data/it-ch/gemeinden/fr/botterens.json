@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2123,
   "uebersetzt_aus": "fr",
-  "original": "1cfe4bdea5e9",
+  "original": "ba9d5e9a7618",
   "name": "Botterens",
   "ort": "Botterens",
   "in_ort": "a Botterens",
@@ -20,9 +20,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "centro del villaggio, sentiero del Lac de la Gruyère, bosco",
-      "text": "Tieni il tuo cane al guinzaglio nel centro del villaggio e sul sentiero del Lac de la Gruyère. Dal 1° aprile al 15 luglio lo tieni al guinzaglio anche nel bosco. Restano salve le prescrizioni relative alle riserve naturali. È vietato lasciare vagare il tuo cane sul territorio comunale.",
+      "text": "Tieni il tuo cane al guinzaglio nel centro del villaggio e sul sentiero del Lac de la Gruyère. Dal 1° aprile al 15 luglio lo tieni al guinzaglio anche nel bosco. Restano salve le prescrizioni relative alle riserve naturali. È vietato lasciare vagare il tuo cane sul territorio comunale. L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
-        "fr_botterens_reglement_chiens"
+        "fr_botterens_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -36,9 +37,10 @@
     {
       "titel": "Multe",
       "wert": "da 20 a 1'000 franchi",
-      "text": "Le violazioni del divieto di lasciare vagare il proprio cane (art. 4 cpv. 2), dell'obbligo di guinzaglio (art. 7) e della norma sull'imbrattamento (art. 9) sono passibili, a seconda della gravità del caso, di una multa da 20 a 1'000 franchi, inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta sui cani è passibile, oltre all'imposta, di una multa da 20 a 1'000 franchi.",
+      "text": "Le violazioni del divieto di lasciare vagare il proprio cane (art. 4 cpv. 2), dell'obbligo di guinzaglio (art. 7) e della norma sull'imbrattamento (art. 9) sono passibili, a seconda della gravità del caso, di una multa da 20 a 1'000 franchi, inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta sui cani è passibile, oltre all'imposta, di una multa da 20 a 1'000 franchi. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_botterens_reglement_chiens"
+        "fr_botterens_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

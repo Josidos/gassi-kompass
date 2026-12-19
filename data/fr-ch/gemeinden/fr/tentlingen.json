@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2307,
   "uebersetzt_aus": "de",
-  "original": "e4e7603abff7",
+  "original": "f5b27569b663",
   "name": "Tentlingen",
   "ort": "Tentlingen",
   "in_ort": "à Tentlingen",
@@ -28,9 +28,10 @@
     {
       "titel": "Laisse",
       "wert": "places de jeux, forêt du 1er avril au 15 juillet",
-      "text": "Votre chien doit être tenu en laisse sur les places de jeux accessibles au public. En forêt, vous le tenez en laisse du 1er avril au 15 juillet. Les prescriptions sur les réserves naturelles sont réservées. Il n'y a pas de zones interdites aux chiens dans l'espace public à Tentlingen. Vous ne devez pas laisser votre chien vagabonder sur le territoire communal.",
+      "text": "Votre chien doit être tenu en laisse sur les places de jeux accessibles au public. En forêt, vous le tenez en laisse du 1er avril au 15 juillet. Les prescriptions sur les réserves naturelles sont réservées. Il n'y a pas de zones interdites aux chiens dans l'espace public à Tentlingen. Vous ne devez pas laisser votre chien vagabonder sur le territoire communal. L'obligation de laisse en forêt du 1er avril au 15 juillet vaut dans tout le canton (RDCh, art. 26 al. 1).",
       "quellen": [
-        "fr_tentlingen_reglement"
+        "fr_tentlingen_reglement",
+        "fr_rdch"
       ]
     },
     {
@@ -44,9 +45,10 @@
     {
       "titel": "Amendes",
       "wert": "CHF 20 à CHF 1'000",
-      "text": "En cas d'infraction à l'article 4 alinéa 2 (laisser vagabonder), à l'article 7 (laisse obligatoire sur les places de jeux) et à l'article 9 (souillure), le Conseil communal prononce, selon la gravité du cas, une amende de CHF 20 à CHF 1'000 par ordonnance pénale. Quiconque soustrait l'impôt sur les chiens paie, en plus de l'impôt, une telle amende. Vous pouvez faire opposition par écrit auprès du Conseil communal contre l'ordonnance pénale dans un délai de 30 jours.",
+      "text": "En cas d'infraction à l'article 4 alinéa 2 (laisser vagabonder), à l'article 7 (laisse obligatoire sur les places de jeux) et à l'article 9 (souillure), le Conseil communal prononce, selon la gravité du cas, une amende de CHF 20 à CHF 1'000 par ordonnance pénale. Quiconque soustrait l'impôt sur les chiens paie, en plus de l'impôt, une telle amende. Vous pouvez faire opposition par écrit auprès du Conseil communal contre l'ordonnance pénale dans un délai de 30 jours. La loi cantonale sur les communes permet aux règlements communaux de prévoir des amendes de CHF 20 à 1000 (LCo, art. 84 al. 2).",
       "quellen": [
-        "fr_tentlingen_reglement"
+        "fr_tentlingen_reglement",
+        "fr_lco"
       ]
     }
   ]

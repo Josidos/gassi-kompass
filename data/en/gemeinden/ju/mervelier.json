@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6715,
   "uebersetzt_aus": "fr",
-  "original": "4df4d6b3a9f7",
+  "original": "d2b0c14a08b0",
   "name": "Mervelier",
   "ort": "Mervelier",
   "in_ort": "in Mervelier",
@@ -11,26 +11,29 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 50 in the village (up to 2 dogs)",
-      "text": "In Mervelier, the dog tax in the village is CHF 50 per dog for up to 2 dogs and CHF 70 from the third dog onwards. On farms, it is CHF 50. Owners of dogs older than three months on 1 May are liable for the tax. No tax is charged for assistance dogs and dogs assigned to a public service. The Assemblée communale (municipal assembly) sets the amount as part of the annual budget. The amounts come from the undated page «Taxes communales».",
+      "text": "In Mervelier, the dog tax in the village is CHF 50 per dog for up to 2 dogs and CHF 70 from the third dog onwards. On farms, it is CHF 50. Owners of dogs older than three months on 1 May are liable for the tax. No tax is charged for assistance dogs and dogs assigned to a public service. The Assemblée communale (municipal assembly) sets the amount as part of the annual budget. The amounts come from the undated page «Taxes communales». The 1 May cut-off date and the minimum age of three months apply throughout the canton (RSJU 645.1, art. 4).",
       "quellen": [
         "ju_mervelier_taxes",
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Registration",
       "wert": "within 30 days",
-      "text": "You must report your dog to the administration communale (municipal administration) within 30 days of the day you take possession of it so that it can be entered in the municipal register. Go to the municipal administration with your dog. If you move to Mervelier, you report your dog when you register with the contrôle des habitants (residents' registration office). Also inform the municipal administration when you stop keeping a dog (death, sale, gift).",
+      "text": "You must report your dog to the administration communale (municipal administration) within 30 days of the day you take possession of it so that it can be entered in the municipal register. Go to the municipal administration with your dog. If you move to Mervelier, you report your dog when you register with the contrôle des habitants (residents' registration office). Also inform the municipal administration when you stop keeping a dog (death, sale, gift). The 30-day deadline for registering a dog applies throughout the canton (RSJU 645.1, art. 5 para. 1).",
       "quellen": [
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Leash",
       "wert": "public roads and places open to the public",
-      "text": "In Mervelier, your dog must be kept on a leash (lead) on public roads, in areas open to the public and on private land accessible to the public. You must not let it roam on public land. Away from public roads, you keep it under control at all times. The rules on hunting and the protection of game still apply. Regulations of 4 December 2002.",
+      "text": "In Mervelier, your dog must be kept on a leash (lead) on public roads, in areas open to the public and on private land accessible to the public. You must not let it roam on public land. Away from public roads, you keep it under control at all times. The rules on hunting and the protection of game still apply. Regulations of 4 December 2002. For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_ochasse"
       ]
     },
     {
@@ -52,9 +55,10 @@
     {
       "titel": "Fines",
       "wert": "CHF 50 to CHF 1'000",
-      "text": "If a breach of the rules in the chapter «Ordre public» (Public order) is established, the conseil communal (municipal council) can impose a fine of CHF 50 to CHF 1'000 on the owner at fault. If you do not register your dog or pay the tax, a penalty tax can amount to a maximum of twice the annual tax. Regulations of 4 December 2002.",
+      "text": "If a breach of the rules in the chapter «Ordre public» (Public order) is established, the conseil communal (municipal council) can impose a fine of CHF 50 to CHF 1'000 on the owner at fault. If you do not register your dog or pay the tax, a penalty tax can amount to a maximum of twice the annual tax. Regulations of 4 December 2002. The punitive tax of up to twice the annual tax applies throughout the canton (RSJU 645.1, art. 11).",
       "quellen": [
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_rsju_taxe"
       ]
     }
   ]

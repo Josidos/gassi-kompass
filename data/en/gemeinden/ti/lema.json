@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5395,
   "uebersetzt_aus": "it",
-  "original": "c05eb98be828",
+  "original": "97350fec7795",
   "name": "Lema",
   "ort": "Lema",
   "in_ort": "in Lema",
@@ -19,9 +19,11 @@
     {
       "titel": "Leash",
       "wert": "in places frequented by the public or other animals",
-      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. In places frequented by the public or other animals, you must keep your dog on a leash (lead). Exceptions may be, while working, for example livestock guardian and herding dogs, rescue dogs, police dogs and dogs for people with disabilities.",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. In places frequented by the public or other animals, you must keep your dog on a leash (lead). Exceptions may be, while working, for example livestock guardian and herding dogs, rescue dogs, police dogs and dogs for people with disabilities. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7).",
       "quellen": [
-        "ti_lema_custodia"
+        "ti_lema_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -43,10 +45,11 @@
     },
     {
       "titel": "Fines",
-      "wert": "at least CHF 100 for failing to pick up dog mess",
-      "text": "The municipal council punishes, among other things, failing to keep a dog on a leash and failing to pick up dog mess. The minimum fine for failing to pick up dog mess is CHF 100.",
+      "wert": "dog mess not picked up: CHF 200 (cantonal fine)",
+      "text": "The municipal council punishes, among other things, failing to keep a dog on a leash and failing to pick up dog mess. The municipal ordinance of 26 January 2026 sets a minimum fine of CHF 100 for dog mess not picked up. Since 1 January 2026 the cantonal fixed penalty is CHF 200 (Regolamento sui cani (cantonal Dog Regulation), annex).",
       "quellen": [
-        "ti_lema_custodia"
+        "ti_lema_custodia",
+        "ti_rcani"
       ]
     }
   ]

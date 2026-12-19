@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5194,
   "uebersetzt_aus": "it",
-  "original": "66554810f300",
+  "original": "f683f82f5eb9",
   "name": "Manno",
   "ort": "Manno",
   "in_ort": "in Manno",
@@ -21,10 +21,12 @@
     {
       "titel": "Leine",
       "wert": "Strassen, Plätze, Schulareale, Sportplätze, Parks",
-      "text": "Du darfst deinen Hund auf öffentlichen Strassen, auf Plätzen, auf Schularealen, auf offenen oder eingezäunten Sportplätzen, in öffentlichen Parks und Gärten und insbesondere an Orten, die von der Öffentlichkeit oder anderen Tieren aufgesucht werden, nicht ohne Leine umherlaufen lassen. Du musst zudem alle nötigen Vorkehrungen treffen, damit dir dein Hund nicht entwischen oder Menschen oder anderen Tieren Schaden zufügen kann. In Randgebieten oder auf freiem Feld musst du ihn ständig beaufsichtigen, zurückrufen und, wenn nötig, an die Leine nehmen. Für Herdenschutzhunde und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderungen und Jagdhunde können während ihres Einsatzes Ausnahmen gelten. Stand der Verordnung: 2. Februar 2026.",
+      "text": "Du darfst deinen Hund auf öffentlichen Strassen, auf Plätzen, auf Schularealen, auf offenen oder eingezäunten Sportplätzen, in öffentlichen Parks und Gärten und insbesondere an Orten, die von der Öffentlichkeit oder anderen Tieren aufgesucht werden, nicht ohne Leine umherlaufen lassen. Du musst zudem alle nötigen Vorkehrungen treffen, damit dir dein Hund nicht entwischen oder Menschen oder anderen Tieren Schaden zufügen kann. In Randgebieten oder auf freiem Feld musst du ihn ständig beaufsichtigen, zurückrufen und, wenn nötig, an die Leine nehmen. Für Herdenschutzhunde und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderungen und Jagdhunde können während ihres Einsatzes Ausnahmen gelten. Stand der Verordnung: 2. Februar 2026. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
         "ti_manno_ordinanza",
-        "ti_manno_comunicato"
+        "ti_manno_comunicato",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -55,9 +57,10 @@
     {
       "titel": "Bussen",
       "wert": "bis zu CHF 20'000",
-      "text": "Verstösse gegen die Verordnung werden mit einer Busse von bis zu CHF 20'000 bestraft. Der Gemeinderat bestraft insbesondere Verstösse gegen die Leinenpflicht, das Nichteinsammeln von Kot und das Betreten verbotener Bereiche. Die Höhe der Busse für die einzelnen Verstösse ist im Anhang des Regolamento sui cani (Hundereglement) festgelegt.",
+      "text": "Verstösse gegen die Verordnung werden mit einer Busse von bis zu CHF 20'000 bestraft. Der Gemeinderat bestraft insbesondere Verstösse gegen die Leinenpflicht, das Nichteinsammeln von Kot und das Betreten verbotener Bereiche. Die Höhe der Busse für die einzelnen Verstösse ist im Anhang des Regolamento sui cani (Hundereglement) festgelegt. Der Höchstbetrag von CHF 20'000 gilt im ganzen Kanton (Legge sui cani, Art. 21).",
       "quellen": [
-        "ti_manno_ordinanza"
+        "ti_manno_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {

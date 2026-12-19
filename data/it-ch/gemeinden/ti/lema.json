@@ -18,9 +18,11 @@
     {
       "titel": "Guinzaglio",
       "wert": "nei luoghi frequentati dal pubblico o da altri animali",
-      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, piazze, areali scolastici, campi sportivi aperti o cintati e nei parchi e giardini pubblici. Nei luoghi frequentati dal pubblico o da altri animali devi tenere il cane al guinzaglio. Possono fare eccezione, durante l'impiego, ad esempio i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della polizia e i cani per i disabili.",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, piazze, areali scolastici, campi sportivi aperti o cintati e nei parchi e giardini pubblici. Nei luoghi frequentati dal pubblico o da altri animali devi tenere il cane al guinzaglio. Possono fare eccezione, durante l'impiego, ad esempio i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della polizia e i cani per i disabili. La regola del guinzaglio nei luoghi frequentati dal pubblico o da altri animali vale in tutto il Cantone (Legge sui cani, art. 7 cpv. 4). Queste eccezioni per i cani impiegati nel loro ramo d'utilità valgono in tutto il Cantone (Regolamento sui cani, art. 7).",
       "quellen": [
-        "ti_lema_custodia"
+        "ti_lema_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -42,10 +44,11 @@
     },
     {
       "titel": "Multe",
-      "wert": "almeno CHF 100 per escrementi non raccolti",
-      "text": "Il Municipio punisce tra l'altro la mancata tenuta al guinzaglio e la mancata raccolta degli escrementi. Per gli escrementi non raccolti la multa minima è di CHF 100.",
+      "wert": "escrementi non raccolti: CHF 200 (multa cantonale)",
+      "text": "Il Municipio punisce tra l'altro la mancata tenuta al guinzaglio e la mancata raccolta degli escrementi. L'ordinanza comunale del 26 gennaio 2026 indica per gli escrementi non raccolti una multa minima di CHF 100. Dal 1° gennaio 2026 la multa disciplinare cantonale è di CHF 200 (Regolamento sui cani, allegato).",
       "quellen": [
-        "ti_lema_custodia"
+        "ti_lema_custodia",
+        "ti_rcani"
       ]
     }
   ]

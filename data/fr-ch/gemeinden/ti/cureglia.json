@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5180,
   "uebersetzt_aus": "it",
-  "original": "6b07fd158d8f",
+  "original": "d603a9c75fba",
   "name": "Cureglia",
   "ort": "Cureglia",
   "in_ort": "à Cureglia",
@@ -21,10 +21,12 @@
     {
       "titel": "Laisse",
       "wert": "en permanence, voies, places, terrains de sport, parcs",
-      "text": "Il est strictement interdit de laisser votre chien errer sans surveillance sur les voies publiques, sur les places, dans les enceintes scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Votre chien, quels que soient sa race et son caractère, doit donc être tenu constamment en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les zones périphériques ou en rase campagne, vous devez le surveiller constamment, le rappeler et, si nécessaire, le mettre en laisse. Peuvent faire exception, pendant leur intervention, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, des Guardie di confine (gardes-frontière) et de l'armée, les chiens d'assistance aux personnes handicapées et les chiens de chasse. État de l'ordonnance: 16 mars 2010.",
+      "text": "Il est strictement interdit de laisser votre chien errer sans surveillance sur les voies publiques, sur les places, dans les enceintes scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Votre chien, quels que soient sa race et son caractère, doit donc être tenu constamment en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les zones périphériques ou en rase campagne, vous devez le surveiller constamment, le rappeler et, si nécessaire, le mettre en laisse. Peuvent faire exception, pendant leur intervention, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, des Guardie di confine (gardes-frontière) et de l'armée, les chiens d'assistance aux personnes handicapées et les chiens de chasse. État de l'ordonnance: 16 mars 2010. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7).",
       "quellen": [
         "ti_cureglia_custodia",
-        "ti_cureglia_detentori"
+        "ti_cureglia_detentori",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -49,10 +51,11 @@
     {
       "titel": "Amendes",
       "wert": "jusqu'à CHF 20'000",
-      "text": "Les infractions à l'ordonnance sur la garde des chiens sont punies d'une amende pouvant aller jusqu'à CHF 20'000. La Municipalité sanctionne en particulier le non-respect de l'obligation de tenir les chiens en laisse, le défaut de ramassage des crottes et l'accès aux zones interdites. Pour les infractions à l'ordonnance sur les parcs et l'enceinte scolaire, l'amende peut aller jusqu'à CHF 10'000.",
+      "text": "Les infractions à l'ordonnance sur la garde des chiens sont punies d'une amende pouvant aller jusqu'à CHF 20'000. La Municipalité sanctionne en particulier le non-respect de l'obligation de tenir les chiens en laisse, le défaut de ramassage des crottes et l'accès aux zones interdites. Pour les infractions à l'ordonnance sur les parcs et l'enceinte scolaire, l'amende peut aller jusqu'à CHF 10'000. Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
         "ti_cureglia_custodia",
-        "ti_cureglia_parchi"
+        "ti_cureglia_parchi",
+        "ti_lcani_rl"
       ]
     }
   ]

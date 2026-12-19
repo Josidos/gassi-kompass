@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2237,
   "uebersetzt_aus": "fr",
-  "original": "d2a39f2e3b20",
+  "original": "3989f61ee938",
   "name": "Prez",
   "ort": "Prez",
   "in_ort": "in Prez",
@@ -28,33 +28,38 @@
     {
       "titel": "Leash",
       "wert": "playgrounds, sports grounds, cemeteries, forest",
-      "text": "You must keep your dog on a leash (lead) in playgrounds, on sports grounds and in cemeteries. From 1 April to 15 July, dogs must also be kept on a leash in the forest. The rules on nature reserves still apply. Version of the regulations: adopted on 14 December 2020, approved in May 2021.",
+      "text": "You must keep your dog on a leash (lead) in playgrounds, on sports grounds and in cemeteries. From 1 April to 15 July, dogs must also be kept on a leash in the forest. The rules on nature reserves still apply. Version of the regulations: adopted on 14 December 2020, approved in May 2021. The leash requirement in forests from 1 April to 15 July applies throughout the canton (RDCh, art. 26 para. 1).",
       "quellen": [
-        "fr_prez_reglement_chiens"
+        "fr_prez_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
       "titel": "Dog mess",
       "wert": "pick it up and dispose of it",
-      "text": "Your dog must not soil public land or other people's private land. You pick up the dog mess and dispose of it in the municipal facilities provided for this purpose.",
+      "text": "Your dog must not soil public land or other people's private land. You pick up the dog mess and dispose of it in the municipal facilities provided for this purpose. The duty to pick up dog waste applies throughout the canton (LDCh, art. 37; RDCh, art. 24).",
       "quellen": [
-        "fr_prez_reglement_chiens"
+        "fr_prez_reglement_chiens",
+        "fr_ldch",
+        "fr_rdch"
       ]
     },
     {
       "titel": "Stray dogs",
       "wert": "letting your dog stray is prohibited",
-      "text": "You must not let your dog stray within the municipality.",
+      "text": "You must not let your dog stray within the municipality. Under cantonal law, you must keep your dog under control at all times (LDCh, art. 35 para. 2).",
       "quellen": [
-        "fr_prez_reglement_chiens"
+        "fr_prez_reglement_chiens",
+        "fr_ldch"
       ]
     },
     {
       "titel": "Fines",
       "wert": "CHF 20 to CHF 1'000",
-      "text": "If you let your dog stray, fail to observe the rules on where dogs are prohibited or the leash requirement, or fail to pick up your dog's mess, the Conseil communal (municipal council) can impose a fine of CHF 20 to CHF 1'000 by summary penalty order, depending on the seriousness of the case.",
+      "text": "If you let your dog stray, fail to observe the rules on where dogs are prohibited or the leash requirement, or fail to pick up your dog's mess, the Conseil communal (municipal council) can impose a fine of CHF 20 to CHF 1'000 by summary penalty order, depending on the seriousness of the case. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_prez_reglement_chiens"
+        "fr_prez_reglement_chiens",
+        "fr_lco"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2211,
   "uebersetzt_aus": "fr",
-  "original": "6ee577f9079c",
+  "original": "774936bd8240",
   "name": "Neyruz (FR)",
   "ort": "Neyruz",
   "in_ort": "a Neyruz",
@@ -27,9 +27,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "aree giochi pubbliche, quartieri residenziali, bosco dal 1° aprile al 15 luglio",
-      "text": "Tieni obbligatoriamente il tuo cane al guinzaglio su tutte le aree giochi pubbliche e nei quartieri residenziali. Inoltre i cani devono essere tenuti al guinzaglio nel bosco dal 1° aprile al 15 luglio compreso. Sono fatte salve le prescrizioni relative alle riserve naturali.",
+      "text": "Tieni obbligatoriamente il tuo cane al guinzaglio su tutte le aree giochi pubbliche e nei quartieri residenziali. Inoltre i cani devono essere tenuti al guinzaglio nel bosco dal 1° aprile al 15 luglio compreso. Sono fatte salve le prescrizioni relative alle riserve naturali. L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
-        "fr_neyruz_reglement_chiens"
+        "fr_neyruz_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -51,9 +52,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a CHF 1'000",
-      "text": "L'esecutivo comunale può infliggere, secondo la gravità del caso, una multa da CHF 20 a CHF 1'000 in caso di contravvenzione al divieto di lasciar vagare il proprio cane sul territorio comunale, alle norme sugli spazi vietati ai cani e sul guinzaglio o a quelle sulle sporcizie.",
+      "text": "L'esecutivo comunale può infliggere, secondo la gravità del caso, una multa da CHF 20 a CHF 1'000 in caso di contravvenzione al divieto di lasciar vagare il proprio cane sul territorio comunale, alle norme sugli spazi vietati ai cani e sul guinzaglio o a quelle sulle sporcizie. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_neyruz_reglement_chiens"
+        "fr_neyruz_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

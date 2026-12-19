@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6628,
   "uebersetzt_aus": "fr",
-  "original": "bb691dfa8250",
+  "original": "9125b4ff9ce5",
   "name": "Città di Lancy",
   "ort": "Lancy",
   "in_ort": "a Lancy",
@@ -21,17 +21,20 @@
     {
       "titel": "Guinzaglio",
       "wert": "in città in ogni occasione",
-      "text": "In città tieni il tuo cane al guinzaglio in ogni occasione. Nel bosco o in campagna tieni il tuo cane costantemente sotto controllo visivo e sei in grado di dominarlo in ogni momento. Fuori dalla sfera privata, i cani qualificati come pericolosi sono tenuti al guinzaglio e portano la museruola. Raccogli gli escrementi ovunque.",
+      "text": "In città tieni il tuo cane al guinzaglio in ogni occasione. Nel bosco il guinzaglio è obbligatorio dal 1° aprile al 15 luglio e in ogni momento in cui non hai il pieno controllo del cane; vale in tutto il cantone (règlement d'application de la loi sur les chiens, RChiens, art. 14 lett. f). In campagna tieni il tuo cane costantemente sotto controllo visivo e sei in grado di dominarlo in ogni momento. Fuori dalla sfera privata, i cani qualificati come pericolosi sono tenuti al guinzaglio e portano la museruola; per i cani elencati vale in tutto il cantone (loi sur les chiens, LChiens, art. 24). Raccogli gli escrementi ovunque.",
       "quellen": [
-        "ge_lancy_chiens"
+        "ge_lancy_chiens",
+        "ge_rchiens",
+        "ge_lchiens"
       ]
     },
     {
       "titel": "Accesso vietato",
       "wert": "cortili scolastici, impianti sportivi, edifici",
-      "text": "La Città vieta l'accesso dei cani ad alcuni luoghi, per esempio i cortili scolastici, gli impianti sportivi e gli edifici.",
+      "text": "La Città vieta l'accesso dei cani ad alcuni luoghi, per esempio i cortili scolastici, gli impianti sportivi e gli edifici. Per le scuole e i loro cortili il divieto vale in tutto il cantone (RChiens, art. 13 cpv. 1 lett. e).",
       "quellen": [
-        "ge_lancy_chiens"
+        "ge_lancy_chiens",
+        "ge_rchiens"
       ]
     },
     {

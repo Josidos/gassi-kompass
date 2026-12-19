@@ -3,7 +3,7 @@
   "kanton": "vd",
   "bfs": 5586,
   "uebersetzt_aus": "fr",
-  "original": "a8c995ffc394",
+  "original": "256a6aaa00b0",
   "name": "City of Lausanne",
   "ort": "Lausanne",
   "in_ort": "in Lausanne",
@@ -30,9 +30,10 @@
     {
       "titel": "Leash",
       "wert": "according to the signs, off-leash areas in parks",
-      "text": "Most parks and almost all districts have areas for dogs to run free. The city's map distinguishes three types of zones: leash (lead), leash depending on the season, dogs banned. It is indicative, only the official signs are authoritative. The leash requirement from 1 April to 15 July also applies in the forests in the city, at the forest edge and in the adjoining meadows.",
+      "text": "Most parks and almost all districts have areas for dogs to run free. The city's map distinguishes three types of zones: leash (lead), leash depending on the season, dogs banned. It is indicative, only the official signs are authoritative. The leash requirement from 1 April to 15 July also applies in the forests in the city, at the forest edge and in the adjoining meadows. The leash requirement in the forest from 1 April to 15 July applies throughout the canton (Règlement d'application de la loi sur la faune (cantonal wildlife regulation), RLFaune, Art. 7b).",
       "quellen": [
-        "vd_lausanne_zones"
+        "vd_lausanne_zones",
+        "vd_rlfaune"
       ]
     }
   ]

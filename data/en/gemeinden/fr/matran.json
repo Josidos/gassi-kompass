@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2208,
   "uebersetzt_aus": "fr",
-  "original": "b9b877e1438e",
+  "original": "443d2335d954",
   "name": "Matran",
   "ort": "Matran",
   "in_ort": "in Matran",
@@ -28,9 +28,10 @@
     {
       "titel": "Leash",
       "wert": "residential areas, around municipal buildings, sports grounds, playgrounds",
-      "text": "Under the municipal regulations, your dog must be kept on a leash (lead) in residential areas, around municipal buildings, in the spectator areas of sports grounds and in the vicinity of children's playgrounds. From 1 April to 15 July, the regulations also require dogs to be kept on a leash in the forest.",
+      "text": "Under the municipal regulations, your dog must be kept on a leash (lead) in residential areas, around municipal buildings, in the spectator areas of sports grounds and in the vicinity of children's playgrounds. From 1 April to 15 July, the regulations also require dogs to be kept on a leash in the forest. The leash requirement in forests from 1 April to 15 July applies throughout the canton (RDCh, art. 26 para. 1).",
       "quellen": [
-        "fr_matran_reglement_chiens"
+        "fr_matran_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -52,9 +53,10 @@
     {
       "titel": "Fines",
       "wert": "CHF 20 to 1'000",
-      "text": "Under the municipal regulations, breaches of the ban on letting your dog roam, the rules on prohibited areas and leashes and the rules on fouling are punishable, depending on the seriousness of the case, by a fine of CHF 20 to 1'000 imposed by the conseil communal (municipal council). Evading municipal dog tax is punishable by a fine of CHF 20 to 1'000 in addition to the tax.",
+      "text": "Under the municipal regulations, breaches of the ban on letting your dog roam, the rules on prohibited areas and leashes and the rules on fouling are punishable, depending on the seriousness of the case, by a fine of CHF 20 to 1'000 imposed by the conseil communal (municipal council). Evading municipal dog tax is punishable by a fine of CHF 20 to 1'000 in addition to the tax. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_matran_reglement_chiens"
+        "fr_matran_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

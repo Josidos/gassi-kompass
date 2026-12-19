@@ -27,9 +27,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "nei luoghi frequentati dal pubblico",
-      "text": "Non puoi lasciare vagare il tuo cane incustodito su vie pubbliche, piazze, aree scolastiche, campi sportivi e in parchi e giardini pubblici. Nei luoghi frequentati dal pubblico o da altri animali tieni il cane costantemente al guinzaglio, di qualsiasi razza. Il Comune non prevede aree di svago riservate ai cani. In campagna aperta e nei boschi sorvegli il cane costantemente: se necessario usi il guinzaglio. Stato: ordinanza del 27 gennaio 2026.",
+      "text": "Non puoi lasciare vagare il tuo cane incustodito su vie pubbliche, piazze, aree scolastiche, campi sportivi e in parchi e giardini pubblici. Nei luoghi frequentati dal pubblico o da altri animali tieni il cane costantemente al guinzaglio, di qualsiasi razza. Il Comune non prevede aree di svago riservate ai cani. In campagna aperta e nei boschi sorvegli il cane costantemente: se necessario usi il guinzaglio. Stato: ordinanza del 27 gennaio 2026. La regola del guinzaglio nei luoghi frequentati dal pubblico o da altri animali vale in tutto il Cantone (Legge sui cani, art. 7 cpv. 4).",
       "quellen": [
-        "ti_airolo_ordinanza_cani"
+        "ti_airolo_ordinanza_cani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -51,9 +52,11 @@
     {
       "titel": "Multe",
       "wert": "fino a CHF 20'000",
-      "text": "Le infrazioni all'ordinanza sono punite con una multa fino a un massimo di CHF 20'000. Il Municipio punisce in particolare le infrazioni elencate nell'allegato al Regolamento sui cani con multe disciplinari. Gli importi dell'allegato non abbiamo potuto leggerli nel documento.",
+      "text": "Le infrazioni all'ordinanza sono punite con una multa fino a un massimo di CHF 20'000. Il Municipio punisce in particolare le infrazioni elencate nell'allegato al Regolamento sui cani con multe disciplinari. Gli importi sono quelli delle multe disciplinari cantonali (allegato al Regolamento sui cani, in vigore dal 1° gennaio 2026): guinzaglio CHF 80, fuga del cane non annunciata CHF 100, escrementi non raccolti CHF 200. Il massimo di CHF 20'000 vale in tutto il Cantone (Legge sui cani, art. 21).",
       "quellen": [
-        "ti_airolo_ordinanza_cani"
+        "ti_airolo_ordinanza_cani",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     }
   ]

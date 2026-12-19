@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5061,
   "uebersetzt_aus": "it",
-  "original": "51ef57a6f2fa",
+  "original": "318f2d008051",
   "name": "Airolo",
   "ort": "Airolo",
   "in_ort": "in Airolo",
@@ -28,9 +28,10 @@
     {
       "titel": "Leine",
       "wert": "an Orten mit Publikum",
-      "text": "Du darfst deinen Hund nicht unbeaufsichtigt auf öffentlichen Strassen, Plätzen, in Schularealen, auf Sportplätzen sowie in öffentlichen Parks und Gärten herumstreunen lassen. An Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, führst du den Hund ständig an der Leine, egal welcher Rasse. Die Gemeinde sieht keine für Hunde reservierten Freilaufzonen vor. In freier Landschaft und im Wald beaufsichtigst du den Hund ständig: Wenn nötig, benützt du die Leine. Stand: Verordnung vom 27. Januar 2026.",
+      "text": "Du darfst deinen Hund nicht unbeaufsichtigt auf öffentlichen Strassen, Plätzen, in Schularealen, auf Sportplätzen sowie in öffentlichen Parks und Gärten herumstreunen lassen. An Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, führst du den Hund ständig an der Leine, egal welcher Rasse. Die Gemeinde sieht keine für Hunde reservierten Freilaufzonen vor. In freier Landschaft und im Wald beaufsichtigst du den Hund ständig: Wenn nötig, benützt du die Leine. Stand: Verordnung vom 27. Januar 2026. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4).",
       "quellen": [
-        "ti_airolo_ordinanza_cani"
+        "ti_airolo_ordinanza_cani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -52,9 +53,11 @@
     {
       "titel": "Bussen",
       "wert": "bis CHF 20'000",
-      "text": "Verstösse gegen die Verordnung werden mit einer Busse bis höchstens CHF 20'000 bestraft. Der Gemeinderat bestraft insbesondere die im Anhang zum Regolamento sui cani (Hundereglement) aufgeführten Verstösse mit Ordnungsbussen. Die Beträge des Anhangs konnten wir im Dokument nicht lesen.",
+      "text": "Verstösse gegen die Verordnung werden mit einer Busse bis höchstens CHF 20'000 bestraft. Der Gemeinderat bestraft insbesondere die im Anhang zum Regolamento sui cani (Hundereglement) aufgeführten Verstösse mit Ordnungsbussen. Die Beträge sind die der kantonalen Ordnungsbussen (Anhang zum Regolamento sui cani, seit 1. Januar 2026): Leinenpflicht CHF 80, nicht gemeldetes Entlaufen CHF 100, nicht eingesammelter Kot CHF 200. Der Höchstbetrag von CHF 20'000 gilt im ganzen Kanton (Legge sui cani, Art. 21).",
       "quellen": [
-        "ti_airolo_ordinanza_cani"
+        "ti_airolo_ordinanza_cani",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     }
   ]

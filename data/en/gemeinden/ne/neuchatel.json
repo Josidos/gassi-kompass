@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6458,
   "uebersetzt_aus": "fr",
-  "original": "aa255ba14da7",
+  "original": "a08cd0c72d66",
   "name": "City of Neuchâtel",
   "ort": "Neuchâtel",
   "in_ort": "in the city of Neuchâtel",
@@ -63,12 +63,14 @@
     {
       "titel": "Leash",
       "wert": "pedestrian zones, parks, public gardens",
-      "text": "A leash is compulsory in all pedestrian zones, in parks and in public gardens. The decree of the Conseil communal of 15 June 2020 also mentions the avenues of the Jeunes-Rives. Exceptions are the off-leash areas for dogs that this decree defines: your dog may be let off the leash there, but you keep it under control at all times. You put it back on the leash if another person wants to avoid any contact. Elsewhere, you must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. In the forest, a leash is compulsory from 15 April to 30 June. Version of the leaflet: 2022.",
+      "text": "A leash is compulsory in all pedestrian zones, in parks and in public gardens. The decree of the Conseil communal of 15 June 2020 also mentions the avenues of the Jeunes-Rives. Exceptions are the off-leash areas for dogs that this decree defines: your dog may be let off the leash there, but you keep it under control at all times. You put it back on the leash if another person wants to avoid any contact. Elsewhere, you must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. In the forest, a leash is compulsory from 15 April to 30 June. Version of the leaflet: 2022. The leash requirement in forests from 15 April to 30 June applies throughout the canton (LFS, art. 21 para. 4). This rule applies throughout the canton: you must be able to control your dog by voice or gesture, otherwise it must be kept on a leash (LChiens, art. 12).",
       "quellen": [
         "ne_ville_police",
         "ne_ville_arrete",
         "ne_ville_chien",
-        "ne_ville_avoir"
+        "ne_ville_avoir",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {

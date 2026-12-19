@@ -3,18 +3,19 @@
   "kanton": "vd",
   "bfs": 5827,
   "uebersetzt_aus": "fr",
-  "original": "aa80fbc23736",
+  "original": "7996f469a963",
   "name": "Trey",
   "ort": "Trey",
   "in_ort": "in Trey",
   "karten": [
     {
       "titel": "Hundetaxe",
-      "wert": "CHF 50 für die Gemeinde, CHF 60 für den Kanton",
-      "text": "Die Hundetaxe ist der Gemeinde Trey (CHF 50 pro Hund) und dem Kanton (CHF 60 pro Hund) geschuldet. Auf ihrer Steuerseite nennt die Gemeinde eine Hundesteuer von CHF 50 pro Jahr.",
+      "wert": "CHF 50 für die Gemeinde, CHF 100 für den Kanton",
+      "text": "Die Hundetaxe ist der Gemeinde Trey (CHF 50 pro Hund) und dem Kanton (CHF 100 pro Hund, inklusive Eintragung) geschuldet. Auf ihrer Steuerseite nennt die Gemeinde eine Hundesteuer von CHF 50 pro Jahr.",
       "quellen": [
         "vd_trey_impots_chiens",
-        "vd_trey_impots"
+        "vd_trey_impots",
+        "vd_impot"
       ]
     },
     {

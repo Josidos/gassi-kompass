@@ -10,15 +10,17 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 75 per cane e anno",
-      "text": "Il Municipio preleva ogni anno dai proprietari una tassa di CHF 75 per ogni cane (art. 3a, introdotto con risoluzione municipale del 12 maggio 2014). La fatturazione avviene di regola con termine di pagamento al 28 febbraio di ogni anno, sulla base dei dati della banca dati ANIS al 15 gennaio precedente. Per i cani nati o introdotti nel corso dell'anno la fatturazione avviene al momento in cui si creano le condizioni per l'assoggettamento. Sono esentati i proprietari di cani di età inferiore a tre mesi, di cani deceduti prima del 1° aprile o entrati in possesso del cane dopo il 30 settembre.",
+      "text": "Il Municipio preleva ogni anno dai proprietari una tassa di CHF 75 per ogni cane (art. 3a, introdotto con risoluzione municipale del 12 maggio 2014). La fatturazione avviene di regola con termine di pagamento al 28 febbraio di ogni anno, sulla base dei dati della banca dati AMICUS (nell'ordinanza ancora chiamata ANIS) al 15 gennaio precedente. Per i cani nati o introdotti nel corso dell'anno la fatturazione avviene al momento in cui si creano le condizioni per l'assoggettamento. Sono esentati i proprietari di cani di età inferiore a tre mesi, di cani deceduti prima del 1° aprile o entrati in possesso del cane dopo il 30 settembre. Stato dell'importo: art. 3a del 2014; non risulta una versione più recente dell'ordinanza. Dal 1° gennaio 2026 la legge cantonale lascia ai Comuni una forbice di CHF 75-125 (Legge sui cani, art. 4). Le esenzioni per i cani morti prima del 1° aprile o ottenuti dopo il 30 settembre valgono in tutto il Cantone (Regolamento sui cani, art. 5).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Notifica",
       "wert": "banca dati, microchip, morte entro 10 giorni",
-      "text": "I cani devono essere iscritti alla banca dati secondo le prescrizioni federali. Devono essere muniti di microchip e della medaglietta cantonale di riconoscimento. I cani provenienti da altri Cantoni o da altri Paesi a seguito di trasferimento del proprietario vanno notificati immediatamente al Comune. La morte dell'animale deve essere annunciata dal proprietario alla banca dati ANIS entro 10 giorni. L'Amministrazione comunale di Morbio Inferiore risponde al numero 091 695 46 10.",
+      "text": "I cani devono essere iscritti alla banca dati secondo le prescrizioni federali. Devono essere muniti di microchip e della medaglietta cantonale di riconoscimento. I cani provenienti da altri Cantoni o da altri Paesi a seguito di trasferimento del proprietario vanno notificati immediatamente al Comune. La morte dell'animale deve essere annunciata dal proprietario alla banca dati AMICUS (nell'ordinanza ancora chiamata ANIS) entro 10 giorni. L'Amministrazione comunale di Morbio Inferiore risponde al numero 091 695 46 10.",
       "quellen": [
         "ti_morbioinferiore_ordinanza",
         "ti_morbioinferiore_cani"
@@ -27,9 +29,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "sempre, su tutto il territorio comunale",
-      "text": "I cani di qualsiasi taglia devono essere costantemente tenuti al guinzaglio su tutto il comprensorio comunale (art. 9). È proibito lasciar vagare cani incustoditi sull'area pubblica o sull'area privata aperta al pubblico transito. Fanno eccezione, durante l'impiego nel loro specifico ramo d'utilità, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della Polizia, delle Guardie di Confine e dell'Esercito, i cani per i disabili e quelli da caccia. Il Municipio può definire aree di svago riservate ai cani, delimitate e segnalate: lì i cani possono stare senza guinzaglio.",
+      "text": "I cani di qualsiasi taglia devono essere costantemente tenuti al guinzaglio su tutto il comprensorio comunale (art. 9). È proibito lasciar vagare cani incustoditi sull'area pubblica o sull'area privata aperta al pubblico transito. Fanno eccezione, durante l'impiego nel loro specifico ramo d'utilità, i cani da protezione e conduzione del bestiame, i cani da soccorso, i cani della Polizia, delle Guardie di Confine e dell'Esercito, i cani per i disabili e quelli da caccia. Il Municipio può definire aree di svago riservate ai cani, delimitate e segnalate: lì i cani possono stare senza guinzaglio. Queste eccezioni per i cani impiegati nel loro ramo d'utilità valgono in tutto il Cantone (Regolamento sui cani, art. 7).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_rcani"
       ]
     },
     {
@@ -51,9 +54,10 @@
     {
       "titel": "Multe",
       "wert": "fino a CHF 20'000",
-      "text": "Le infrazioni all'ordinanza sono punite con la multa fino a un importo massimo di CHF 20'000, secondo la legge cantonale sui cani. Il Municipio infligge le multe sulla base di importi minimi fissati nell'ordinanza, tra l'altro per il mancato rispetto dell'obbligo di tenuta al guinzaglio, la mancata raccolta degli escrementi e l'accesso alle aree vietate. Il Municipio può aumentare gli importi in presenza di circostanze aggravanti.",
+      "text": "Le infrazioni all'ordinanza sono punite con la multa fino a un importo massimo di CHF 20'000, secondo la legge cantonale sui cani. Il Municipio infligge le multe sulla base di importi minimi fissati nell'ordinanza, tra l'altro per il mancato rispetto dell'obbligo di tenuta al guinzaglio, la mancata raccolta degli escrementi e l'accesso alle aree vietate. Il Municipio può aumentare gli importi in presenza di circostanze aggravanti. Il massimo di CHF 20'000 vale in tutto il Cantone (Legge sui cani, art. 21).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

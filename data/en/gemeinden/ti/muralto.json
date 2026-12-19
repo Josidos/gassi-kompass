@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5120,
   "uebersetzt_aus": "it",
-  "original": "ce51e99ed195",
+  "original": "9d9cf69bc06b",
   "name": "Muralto",
   "ort": "Muralto",
   "in_ort": "in Muralto",
@@ -20,9 +20,10 @@
     {
       "titel": "Leash",
       "wert": "in places frequented by people",
-      "text": "It is forbidden to let dogs roam unattended on public streets, squares, school grounds, sports grounds, parks and public gardens. In particular in places frequented by the public or by other animals, your dog must be kept on a leash (lead) at all times. The Municipio may ban dogs, even on a leash, from certain zones, streets, parks or public gardens by means of signs.",
+      "text": "It is forbidden to let dogs roam unattended on public streets, squares, school grounds, sports grounds, parks and public gardens. In particular in places frequented by the public or by other animals, your dog must be kept on a leash (lead) at all times. The Municipio may ban dogs, even on a leash, from certain zones, streets, parks or public gardens by means of signs. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -36,17 +37,19 @@
     {
       "titel": "Registration",
       "wert": "to the municipality",
-      "text": "If you arrive in Muralto from another canton or another country with your dog, you notify the municipality immediately. If the dog runs away, you report it immediately to the cantonal and municipal police.",
+      "text": "If you arrive in Muralto from another canton or another country with your dog, you notify the municipality immediately. If the dog runs away, you report it immediately to the cantonal and municipal police. The duty to report a dog's escape immediately applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 3).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     },
     {
       "titel": "Fines",
       "wert": "from CHF 200 to CHF 20 000",
-      "text": "Infringements of the dog ordinance are punished with a fine of up to CHF 20 000. For the infringements listed in the ordinance, the minimum fine is CHF 200: these include a dog without a leash, a dog running away, dog mess not picked up and entering banned areas.",
+      "text": "Infringements of the dog ordinance are punished with a fine of up to CHF 20 000. For the infringements listed in the ordinance, the minimum fine is CHF 200: these include a dog without a leash, a dog running away, dog mess not picked up and entering banned areas. The maximum of CHF 20'000 applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 21).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     }
   ]

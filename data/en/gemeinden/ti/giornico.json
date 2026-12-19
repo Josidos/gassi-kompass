@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5073,
   "uebersetzt_aus": "it",
-  "original": "eddfa8df885e",
+  "original": "2eca10a5b46e",
   "name": "Giornico",
   "ort": "Giornico",
   "in_ort": "in Giornico",
@@ -12,9 +12,10 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 85 per dog per year",
-      "text": "The municipality levies an annual tax of CHF 85 for every dog entered in the dog register. Of this, CHF 25 goes to the animal relief fund and CHF 40 to the canton. The tax must be paid within 30 days of notification. It is not due, among other cases, for dogs under 3 months old, for dogs that died before 1 April, and if you took on the dog after 30 September. Status: ordinance in force since 1 April 2026.",
+      "text": "The municipality levies an annual tax of CHF 85 for every dog entered in the dog register. Of this, CHF 25 goes to the animal relief fund and CHF 40 to the canton. The tax must be paid within 30 days of notification. It is not due, among other cases, for dogs under 3 months old, for dogs that died before 1 April, and if you took on the dog after 30 September. Status: ordinance in force since 1 April 2026. The exemption for dogs that died before 1 April or were acquired after 30 September applies throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 5).",
       "quellen": [
-        "ti_giornico_ordinanza"
+        "ti_giornico_ordinanza",
+        "ti_rcani"
       ]
     },
     {
@@ -28,9 +29,10 @@
     {
       "titel": "Leash",
       "wert": "roads, squares, school areas, sports grounds, public parks and gardens",
-      "text": "You must not let dogs roam unsupervised on public roads, in squares, in school areas, on open or fenced sports grounds and in public parks and gardens. Dogs of any breed must be kept on a leash (lead) at all times. Exceptions are, while on duty, the dogs of the police, customs and the army, dogs for people with disabilities, search and rescue dogs and hunting dogs. Status: ordinance in force since 1 April 2026.",
+      "text": "You must not let dogs roam unsupervised on public roads, in squares, in school areas, on open or fenced sports grounds and in public parks and gardens. Dogs of any breed must be kept on a leash (lead) at all times. Exceptions are, while on duty, the dogs of the police, customs and the army, dogs for people with disabilities, search and rescue dogs and hunting dogs. Status: ordinance in force since 1 April 2026. These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7).",
       "quellen": [
-        "ti_giornico_ordinanza"
+        "ti_giornico_ordinanza",
+        "ti_rcani"
       ]
     },
     {

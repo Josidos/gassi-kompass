@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6757,
   "uebersetzt_aus": "fr",
-  "original": "fc985833a70f",
+  "original": "920f1ba48c79",
   "name": "Saignelégier",
   "ort": "Saignelégier",
   "in_ort": "in Saignelégier",
@@ -13,9 +13,10 @@
     {
       "titel": "Leine",
       "wert": "öffentliche Strassen und öffentlich zugängliche Orte",
-      "text": "Dein Hund muss auf öffentlichen Strassen, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind, an der Leine geführt werden. Ausserhalb der öffentlichen Strassen hast du deinen Hund ständig unter Kontrolle, unter Vorbehalt der Vorschriften über die Jagd und den Wildschutz. Du darfst deinen Hund nicht auf öffentlichem Grund herumstreunen lassen (Art. 15).",
+      "text": "Dein Hund muss auf öffentlichen Strassen, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind, an der Leine geführt werden. Ausserhalb der öffentlichen Strassen hast du deinen Hund ständig unter Kontrolle, unter Vorbehalt der Vorschriften über die Jagd und den Wildschutz. Du darfst deinen Hund nicht auf öffentlichem Grund herumstreunen lassen (Art. 15). Für den Wald gilt kantonal dieselbe Regel: Der Hund muss ständig beherrschbar sein, sonst ist er an die Leine zu nehmen (Jagdverordnung, RSJU 922.111, Art. 40 Abs. 3).",
       "quellen": [
-        "ju_saignelegier_reglement"
+        "ju_saignelegier_reglement",
+        "ju_ochasse"
       ]
     },
     {
@@ -29,18 +30,20 @@
     {
       "titel": "Anmeldung",
       "wert": "innert 30 Tagen bei der Administration communale",
-      "text": "Wenn du einen Hund erwirbst, auch einen zusätzlichen, meldest du dich innert 30 Tagen bei der Administration communale (Gemeindeverwaltung) und stellst dich mit deinem Hund für die Eintragung im Gemeinderegister vor. Wenn du mit einem Hund in die Gemeinde ziehst, gibst du ihn bei deiner Anmeldung beim Contrôle des habitants (Einwohnerkontrolle) an. Du informierst die Administration communale auch, wenn du keinen Hund mehr hältst, zum Beispiel nach seinem Tod, einem Verkauf oder einer Schenkung (Art. 1 und 3).",
+      "text": "Wenn du einen Hund erwirbst, auch einen zusätzlichen, meldest du dich innert 30 Tagen bei der Administration communale (Gemeindeverwaltung) und stellst dich mit deinem Hund für die Eintragung im Gemeinderegister vor. Wenn du mit einem Hund in die Gemeinde ziehst, gibst du ihn bei deiner Anmeldung beim Contrôle des habitants (Einwohnerkontrolle) an. Du informierst die Administration communale auch, wenn du keinen Hund mehr hältst, zum Beispiel nach seinem Tod, einem Verkauf oder einer Schenkung (Art. 1 und 3). Die Frist von 30 Tagen für die Anmeldung eines Hundes gilt im ganzen Kanton (RSJU 645.1, Art. 5 Abs. 1).",
       "quellen": [
-        "ju_saignelegier_reglement"
+        "ju_saignelegier_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Hundetaxe",
       "wert": "CHF 100 im Jahr 2026",
-      "text": "Das Blatt «Quotité et taxes 2026» der Gemeinde legt die Hundetaxe auf CHF 100 fest (landwirtschaftliche Betriebe und andere). Wer in der Gemeinde wohnt und einen Hund hält, bezahlt die Taxe, wenn der Hund am 1. Mai älter als drei Monate ist. Lebenshilfehunde und Hunde im Dienst der öffentlichen Hand sind davon befreit. Wenn du im Lauf des Jahres einen Hund ersetzt, bezahlst du bis zur nächsten Fälligkeit keine neue Taxe, meldest aber den neuen Hund an. Wenn du deinen Hund nicht anmeldest oder die Taxe nicht bezahlst, kann eine Strafgebühr bis zum Doppelten der Jahrestaxe betragen (Art. 5 und 7 des Reglements).",
+      "text": "Das Blatt «Quotité et taxes 2026» der Gemeinde legt die Hundetaxe auf CHF 100 fest (landwirtschaftliche Betriebe und andere). Wer in der Gemeinde wohnt und einen Hund hält, bezahlt die Taxe, wenn der Hund am 1. Mai älter als drei Monate ist. Lebenshilfehunde und Hunde im Dienst der öffentlichen Hand sind davon befreit. Wenn du im Lauf des Jahres einen Hund ersetzt, bezahlst du bis zur nächsten Fälligkeit keine neue Taxe, meldest aber den neuen Hund an. Wenn du deinen Hund nicht anmeldest oder die Taxe nicht bezahlst, kann eine Strafgebühr bis zum Doppelten der Jahrestaxe betragen (Art. 5 und 7 des Reglements). Die Strafsteuer bis zum Doppelten der Jahrestaxe gilt im ganzen Kanton (RSJU 645.1, Art. 11). Der Stichtag 1. Mai und das Mindestalter von drei Monaten gelten im ganzen Kanton (RSJU 645.1, Art. 4).",
       "quellen": [
         "ju_saignelegier_taxes",
-        "ju_saignelegier_reglement"
+        "ju_saignelegier_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {

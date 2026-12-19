@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6785,
   "uebersetzt_aus": "fr",
-  "original": "576cedef06d1",
+  "original": "37147744693e",
   "name": "Courtedoux",
   "ort": "Courtedoux",
   "in_ort": "in Courtedoux",
@@ -12,26 +12,29 @@
     {
       "titel": "Dog tax",
       "wert": "amount set every year by the municipal assembly",
-      "text": "Anyone living in the municipality who keeps one or more dogs pays the tax. Only owners of dogs older than three months on 1 May are subject to it. There is no tax for assistance dogs and dogs assigned to a public service. The municipal assembly sets the amount with the annual budget; it does not appear in the regulations. If you do not register your dog or do not pay the tax, a punitive tax can be imposed on you, at most double the annual tax. Regulations of 12 June 2003.",
+      "text": "Anyone living in the municipality who keeps one or more dogs pays the tax. Only owners of dogs older than three months on 1 May are subject to it. There is no tax for assistance dogs and dogs assigned to a public service. The municipal assembly sets the amount with the annual budget; it does not appear in the regulations. If you do not register your dog or do not pay the tax, a punitive tax can be imposed on you, at most double the annual tax. Regulations of 12 June 2003. The punitive tax of up to twice the annual tax applies throughout the canton (RSJU 645.1, art. 11). The 1 May cut-off date and the minimum age of three months apply throughout the canton (RSJU 645.1, art. 4).",
       "quellen": [
-        "ju_courtedoux_reglement"
+        "ju_courtedoux_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Registration",
       "wert": "within 30 days, at the municipal administration",
-      "text": "You register your dog with the municipal administration within 30 days from the day you take it over, and you appear in person with the dog. If you move into the municipality, you report the dog when you register with the residents' registration office (contrôle des habitants). You also inform the municipality when you no longer have the dog (death, sale, giving away). You can go to the municipal secretariat or use the virtual counter, section «population».",
+      "text": "You register your dog with the municipal administration within 30 days from the day you take it over, and you appear in person with the dog. If you move into the municipality, you report the dog when you register with the residents' registration office (contrôle des habitants). You also inform the municipality when you no longer have the dog (death, sale, giving away). You can go to the municipal secretariat or use the virtual counter, section «population». The 30-day deadline for registering a dog applies throughout the canton (RSJU 645.1, art. 5 para. 1).",
       "quellen": [
         "ju_courtedoux_chiens",
-        "ju_courtedoux_reglement"
+        "ju_courtedoux_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Leash",
       "wert": "on public roads and in spaces open to the public",
-      "text": "Your dog must be on a leash (lead) on public roads, in spaces open to the public and on private land that is open to the public. It is forbidden to let it roam on public land. Away from public roads, you keep your dog under control at all times; the rules on hunting and game protection still apply. Regulations of 12 June 2003.",
+      "text": "Your dog must be on a leash (lead) on public roads, in spaces open to the public and on private land that is open to the public. It is forbidden to let it roam on public land. Away from public roads, you keep your dog under control at all times; the rules on hunting and game protection still apply. Regulations of 12 June 2003. For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
-        "ju_courtedoux_reglement"
+        "ju_courtedoux_reglement",
+        "ju_ochasse"
       ]
     },
     {

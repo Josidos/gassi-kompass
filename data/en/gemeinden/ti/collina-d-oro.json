@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5236,
   "uebersetzt_aus": "it",
-  "original": "bc308c8ff4be",
+  "original": "5331d37cc5e0",
   "name": "Collina d'Oro",
   "ort": "Collina d'Oro",
   "in_ort": "in Collina d'Oro",
@@ -13,17 +13,19 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 100 per dog and year",
-      "text": "The municipality levies an annual tax of CHF 100 for each dog registered in the dog register with residence in Collina d'Oro. The registered owner is liable for it. You receive an invoice and pay it in a single instalment within 30 days. You can contest the amount at the Municipio within the same period. You do not pay the tax if the dog died before 1 April or if you took possession of it after 30 September of the tax year (art. 15). The amount applies for 2026 and the following years (art. 19).",
+      "text": "The municipality levies an annual tax of CHF 100 for each dog registered in the dog register with residence in Collina d'Oro. The registered owner is liable for it. You receive an invoice and pay it in a single instalment within 30 days. You can contest the amount at the Municipio within the same period. You do not pay the tax if the dog died before 1 April or if you took possession of it after 30 September of the tax year (art. 15). The amount applies for 2026 and the following years (art. 19). The exemption for dogs that died before 1 April or were acquired after 30 September applies throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 5).",
       "quellen": [
-        "ti_collinadoro_ordinanza"
+        "ti_collinadoro_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Leash",
       "wert": "at all times, on streets, in squares and in parks",
-      "text": "It is forbidden to let dogs roam on public streets and squares, in school areas, in open or fenced sports areas and in public parks and gardens. So dogs of any breed and temperament must be kept on a leash at all times. Dogs of a restricted breed may only be walked one at a time. The Municipio may ban dogs, even on a leash, from certain zones by means of signs (art. 9).",
+      "text": "It is forbidden to let dogs roam on public streets and squares, in school areas, in open or fenced sports areas and in public parks and gardens. So dogs of any breed and temperament must be kept on a leash at all times. Dogs of a restricted breed may only be walked one at a time. The Municipio may ban dogs, even on a leash, from certain zones by means of signs (art. 9). The duty to walk dogs of restricted breeds one at a time applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 5).",
       "quellen": [
-        "ti_collinadoro_ordinanza"
+        "ti_collinadoro_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -45,9 +47,10 @@
     {
       "titel": "Dog escaping or dying",
       "wert": "escape: tell the police immediately, death: database within 10 days",
-      "text": "If your dog runs away, you report it immediately to the municipal or cantonal police (art. 8). The death of the dog must be reported to the database within 10 days. The carcass must be handed over to the Centro di raccolta regionale (regional collection centre) or to an authorised cremation centre. A single small animal, up to 10 kg, you may bury on private land (art. 14).",
+      "text": "If your dog runs away, you report it immediately to the municipal or cantonal police (art. 8). The death of the dog must be reported to the database within 10 days. The carcass must be handed over to the Centro di raccolta regionale (regional collection centre) or to an authorised cremation centre. A single small animal, up to 10 kg, you may bury on private land (art. 14). The duty to report a dog's escape immediately applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 3).",
       "quellen": [
-        "ti_collinadoro_ordinanza"
+        "ti_collinadoro_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {

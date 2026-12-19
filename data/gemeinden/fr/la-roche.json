@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2149,
   "uebersetzt_aus": "fr",
-  "original": "a1b9a5b4b5cd",
+  "original": "ff67f12e1231",
   "name": "La Roche",
   "ort": "La Roche",
   "in_ort": "in La Roche",
@@ -20,7 +20,7 @@
     {
       "titel": "Änderungen melden",
       "wert": "bei der contrôle des habitants (Einwohnerkontrolle)",
-      "text": "Jede Änderung, die den Eintrag deines Hundes in der Datenbank ANIS betrifft, meldest du der Einwohnerkontrolle der Gemeinde. Stand: Reglement vom 13. Mai 2013.",
+      "text": "Jede Änderung, die den Eintrag deines Hundes in der Datenbank AMICUS (das Reglement nennt sie noch ANIS) betrifft, meldest du der Einwohnerkontrolle der Gemeinde. Stand: Reglement vom 13. Mai 2013.",
       "quellen": [
         "fr_laroche_reglement_chiens"
       ]
@@ -52,9 +52,10 @@
     {
       "titel": "Bussen",
       "wert": "CHF 20 bis 1'000",
-      "text": "Bei einem Verstoss gegen die Vorschriften über das Streunen von Hunden, über Orte mit Zutrittsverbot oder Leinenpflicht und über Verschmutzungen kann der Gemeinderat je nach Schwere des Falls eine Busse von CHF 20 bis 1'000 verhängen. Wer die Hundesteuer hinterzieht, kann zusätzlich zur Steuer mit einer Busse von CHF 20 bis 1'000 bestraft werden. Stand: Reglement vom 13. Mai 2013.",
+      "text": "Bei einem Verstoss gegen die Vorschriften über das Streunen von Hunden, über Orte mit Zutrittsverbot oder Leinenpflicht und über Verschmutzungen kann der Gemeinderat je nach Schwere des Falls eine Busse von CHF 20 bis 1'000 verhängen. Wer die Hundesteuer hinterzieht, kann zusätzlich zur Steuer mit einer Busse von CHF 20 bis 1'000 bestraft werden. Stand: Reglement vom 13. Mai 2013. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
-        "fr_laroche_reglement_chiens"
+        "fr_laroche_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

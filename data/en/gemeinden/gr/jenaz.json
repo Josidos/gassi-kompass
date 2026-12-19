@@ -1,0 +1,45 @@
+{
+  "id": "jenaz",
+  "kanton": "gr",
+  "bfs": 3863,
+  "uebersetzt_aus": "de",
+  "original": "bfa4abfe9f44",
+  "name": "Jenaz (GR)",
+  "ort": "Jenaz",
+  "in_ort": "in Jenaz",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 for the first dog, CHF 240 for the second, CHF 420 for each additional dog",
+      "text": "In Jenaz the dog tax is CHF 120 per year for the first dog, CHF 240 for the second dog and CHF 420 for each additional dog in the same household. The Gemeindevorstand (municipal council) can adjust these rates for inflation. The tax applies to every dog older than three months. If the dog is not kept in the municipality for the whole year, you owe the tax pro rata for full months. Status: The municipal assembly adopted the Steuergesetz (tax law) on 27 November 2023, and it came into force on 1 January 2024.",
+      "quellen": [
+        "gr_jenaz_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 30 days at the municipality",
+      "text": "As a dog owner you are liable to pay tax and must register your animals with the municipality within 30 days. Status: The municipal assembly adopted the Steuergesetz (tax law) on 27 November 2023, and it came into force on 1 January 2024.",
+      "quellen": [
+        "gr_jenaz_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "grounds of the multipurpose hall, the administration building and the school grounds",
+      "text": "Throughout the grounds of the multipurpose hall, the administration building and the school grounds, including the outdoor areas, you must keep your dog on a lead. Status: The Gemeindevorstand (municipal council) issued the ordinance on 20 March 2023.",
+      "quellen": [
+        "gr_jenaz_liegenschaften"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "public indoor areas of the municipal facilities, cemetery",
+      "text": "Bringing animals into the public indoor areas of the multipurpose hall, the administration building and the school grounds is not allowed, so this includes dogs. You must not take dogs into the cemetery. Status: The Gemeindevorstand (municipal council) issued the ordinance on 20 March 2023. The Friedhofgesetz (cemetery law) came into force after the municipal assembly adopted it on 5 December 2022.",
+      "quellen": [
+        "gr_jenaz_liegenschaften",
+        "gr_jenaz_friedhof"
+      ]
+    }
+  ]
+}

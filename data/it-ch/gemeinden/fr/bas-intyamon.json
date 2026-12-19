@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2162,
   "uebersetzt_aus": "fr",
-  "original": "10167cf27bc7",
+  "original": "e284a0b1ec30",
   "name": "Bas-Intyamon",
   "ort": "Bas-Intyamon",
   "in_ort": "a Bas-Intyamon",
@@ -21,9 +21,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "nel bosco dal 1° aprile al 15 luglio",
-      "text": "Dal 1° aprile al 15 luglio tieni il tuo cane al guinzaglio nel bosco. Restano salve le prescrizioni sulle riserve naturali. Versione del regolamento: 20 aprile 2010, in vigore dal 26 maggio 2010.",
+      "text": "Dal 1° aprile al 15 luglio tieni il tuo cane al guinzaglio nel bosco. Restano salve le prescrizioni sulle riserve naturali. Versione del regolamento: 20 aprile 2010, in vigore dal 26 maggio 2010. L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
-        "fr_bas_intyamon_reglement_chiens"
+        "fr_bas_intyamon_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -45,15 +46,16 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a CHF 1'000",
-      "text": "Se lasci vagare il tuo cane o se non raccogli i suoi escrementi, il conseil communal (esecutivo comunale) può infliggerti, a seconda della gravità del caso, una multa da CHF 20 a CHF 1'000 mediante decreto d'accusa.",
+      "text": "Se lasci vagare il tuo cane o se non raccogli i suoi escrementi, il conseil communal (esecutivo comunale) può infliggerti, a seconda della gravità del caso, una multa da CHF 20 a CHF 1'000 mediante decreto d'accusa. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_bas_intyamon_reglement_chiens"
+        "fr_bas_intyamon_reglement_chiens",
+        "fr_lco"
       ]
     },
     {
       "titel": "Notifica",
       "wert": "presso il contrôle des habitants (controllo abitanti)",
-      "text": "Annunci al contrôle des habitants del Comune ogni modifica riguardante l'iscrizione del tuo cane nella banca dati ANIS.",
+      "text": "Annunci al contrôle des habitants del Comune ogni modifica riguardante l'iscrizione del tuo cane nella banca dati AMICUS (il regolamento la chiama ancora ANIS).",
       "quellen": [
         "fr_bas_intyamon_reglement_chiens"
       ]

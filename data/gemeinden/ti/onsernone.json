@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5136,
   "uebersetzt_aus": "it",
-  "original": "0ef11af24f81",
+  "original": "b5bf65f743bf",
   "name": "Onsernone",
   "ort": "Onsernone",
   "in_ort": "in Onsernone",
@@ -12,17 +12,20 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 100 pro Hund und Jahr",
-      "text": "Für jeden Hund, den du hältst, zahlst du eine jährliche Gebühr von CHF 100. Der Betrag enthält den Kantonsanteil von CHF 65. Die Gebühr ist innert 30 Tagen ab der Mitteilung zu bezahlen. Anteilsmässige Gebühren (pro rata tempore) gibt es nicht. Befreit sind Hundehaltende, deren Hund vor dem 1. April gestorben ist, sowie Hundehaltende, die einen Hund erst nach dem 30. September erhalten haben.",
+      "text": "Für jeden Hund, den du hältst, zahlst du eine jährliche Gebühr von CHF 100. Der Betrag enthält den Kantonsanteil von CHF 65. Die Gebühr ist innert 30 Tagen ab der Mitteilung zu bezahlen. Anteilsmässige Gebühren (pro rata tempore) gibt es nicht. Befreit sind Hundehaltende, deren Hund vor dem 1. April gestorben ist, sowie Hundehaltende, die einen Hund erst nach dem 30. September erhalten haben. Die Befreiung für Hunde, die vor dem 1. April gestorben sind oder nach dem 30. September übernommen wurden, gilt im ganzen Kanton (Regolamento sui cani, Art. 5).",
       "quellen": [
-        "ti_onsernone_ordinanza"
+        "ti_onsernone_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Leine",
       "wert": "ständig, besonders wo Publikum oder andere Tiere sind",
-      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, auf Plätzen, in Schularealen, auf offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Gärten herumstreunen zu lassen. Hunde jeder Rasse und jeden Charakters sind deshalb ständig an der Leine zu führen, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Ausnahmen sind während ihres Einsatzes möglich bei Herdenschutz- und Hütehunden, Rettungshunden, Hunden der Polizei, der Grenzwache und der Armee, Hunden für Behinderte und Jagdhunden. Der Gemeinderat (Municipio) kann Freilaufzonen für Hunde festlegen, die abgegrenzt und gekennzeichnet sind und in denen die Hunde ohne Leine sein dürfen. In Randzonen oder auf freiem Feld musst du deinen Hund ständig beaufsichtigen.",
+      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, auf Plätzen, in Schularealen, auf offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Gärten herumstreunen zu lassen. Hunde jeder Rasse und jeden Charakters sind deshalb ständig an der Leine zu führen, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Ausnahmen sind während ihres Einsatzes möglich bei Herdenschutz- und Hütehunden, Rettungshunden, Hunden der Polizei, der Grenzwache und der Armee, Hunden für Behinderte und Jagdhunden. Der Gemeinderat (Municipio) kann Freilaufzonen für Hunde festlegen, die abgegrenzt und gekennzeichnet sind und in denen die Hunde ohne Leine sein dürfen. In Randzonen oder auf freiem Feld musst du deinen Hund ständig beaufsichtigen. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_onsernone_ordinanza"
+        "ti_onsernone_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -44,9 +47,10 @@
     {
       "titel": "Bussen",
       "wert": "bis CHF 20'000",
-      "text": "Verstösse gegen die Verordnung werden mit einer Busse bis höchstens CHF 20'000 bestraft. Strafbar sind unter anderem die Verletzung der Leinenpflicht, das Weglaufen des Hundes, das Nichtverwenden des Maulkorbs, das Nichtaufnehmen des Kots und die Störung der Ruhe. Für das Nichtaufnehmen des Kots und das nicht korrekte Deponieren der Säcke beträgt die Busse mindestens CHF 200. Für die übrigen aufgeführten Verstösse beträgt der Mindestbetrag, wo nicht vorgesehen, CHF 500.",
+      "text": "Verstösse gegen die Verordnung werden mit einer Busse bis höchstens CHF 20'000 bestraft. Strafbar sind unter anderem die Verletzung der Leinenpflicht, das Weglaufen des Hundes, das Nichtverwenden des Maulkorbs, das Nichtaufnehmen des Kots und die Störung der Ruhe. Für das Nichtaufnehmen des Kots und das nicht korrekte Deponieren der Säcke beträgt die Busse mindestens CHF 200. Für die übrigen aufgeführten Verstösse beträgt der Mindestbetrag, wo nicht vorgesehen, CHF 500. Der Höchstbetrag von CHF 20'000 gilt im ganzen Kanton (Legge sui cani, Art. 21).",
       "quellen": [
-        "ti_onsernone_ordinanza"
+        "ti_onsernone_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

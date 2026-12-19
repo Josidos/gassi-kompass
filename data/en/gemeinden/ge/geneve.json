@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6621,
   "uebersetzt_aus": "fr",
-  "original": "e694bf1ffae2",
+  "original": "a1900fcf69e3",
   "name": "City of Geneva",
   "ort": "Geneva",
   "in_ort": "in the city of Geneva",
@@ -31,17 +31,19 @@
     {
       "titel": "Leash",
       "wert": "everywhere in public space",
-      "text": "In streets, squares, quays and promenades, and in parks where dogs are allowed, your dog is kept on a leash. It may be let off the leash only in the off-leash areas. You remain responsible for it and never leave it alone.",
+      "text": "In streets, squares, quays and promenades, and in parks where dogs are allowed, your dog is kept on a leash. It may be let off the leash only in the off-leash areas. You remain responsible for it and never leave it alone. In built-up areas, on public roads open to traffic and in public promenades, gardens and parks the leash requirement applies throughout the canton (Règlement d'application de la loi sur les chiens (cantonal dog regulation), RChiens, Art. 14 let. a and b).",
       "quellen": [
-        "ge_ville_lieux"
+        "ge_ville_lieux",
+        "ge_rchiens"
       ]
     },
     {
       "titel": "No dogs allowed",
       "wert": "12 parks and any signed place",
-      "text": "The city bans dogs, even on a leash, from: Jardin de la Paix, parc Liotard, parc Bourgogne, parc des Délices, Jardin botanique, île Rousseau, sentier des Saules, parc Gourgas, parc Baud-Bovy, promenade du Pin, terrasse Agrippa-d'Aubigné, plage des Eaux-Vives. The parc Liotard is also on the list of fenced off-leash areas. Also banned are: the lawns of the parks, the flower beds and plantings of the promenades, children's playgrounds and paddling pools, schools and school yards, cemeteries and religious buildings, public baths, beaches and swimming pools, including the jetée des Pâquis, performance venues, hospitals and premises selling food, nature and forest reserves, the banks and water of the bird reserve (rade and Rhône) from October to March, and any place where a sign forbids it.",
+      "text": "The city bans dogs, even on a leash, from: Jardin de la Paix, parc Liotard, parc Bourgogne, parc des Délices, Jardin botanique, île Rousseau, sentier des Saules, parc Gourgas, parc Baud-Bovy, promenade du Pin, terrasse Agrippa-d'Aubigné, plage des Eaux-Vives. The parc Liotard is also on the list of fenced off-leash areas. Also banned are: the lawns of the parks, the flower beds and plantings of the promenades, children's playgrounds and paddling pools, schools and school yards, cemeteries and religious buildings, public baths, beaches and swimming pools, including the jetée des Pâquis, performance venues, hospitals and premises selling food, nature and forest reserves, the banks and water of the bird reserve (rade and Rhône) from October to March, and any place where a sign forbids it. The bans listed after «Also banned are» apply throughout the canton (RChiens, Art. 13 para. 1).",
       "quellen": [
-        "ge_ville_lieux"
+        "ge_ville_lieux",
+        "ge_rchiens"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5077,
   "uebersetzt_aus": "it",
-  "original": "8bd65339f576",
+  "original": "f8ad1f791148",
   "name": "Pollegio",
   "ort": "Pollegio",
   "in_ort": "à Pollegio",
@@ -20,10 +20,11 @@
     {
       "titel": "Laisse",
       "wert": "sur l'ensemble du domaine public, place de jeux",
-      "text": "Il est absolument interdit de laisser vagabonder des chiens sans surveillance sur l'ensemble du domaine public. Les chiens de toute race et de tout caractère doivent donc être tenus en permanence en laisse. Dans les parcs, et donc aussi sur la place de jeux de Pollegio, les chiens doivent être tenus en laisse et ne doivent pas pénétrer dans les installations de jeu (ordonnance du 3 juin 2024). Les chiens dangereux, c'est-à-dire au comportement agressif, vous les tenez toujours en laisse et avec une muselière, sur le domaine public comme sur le terrain privé ouvert à la circulation publique. La Municipalité (Municipio) peut en outre interdire l'accès des chiens, même en laisse, dans certaines zones, rues, parcs ou jardins publics au moyen d'une signalisation.",
+      "text": "Il est absolument interdit de laisser vagabonder des chiens sans surveillance sur l'ensemble du domaine public. Les chiens de toute race et de tout caractère doivent donc être tenus en permanence en laisse. Dans les parcs, et donc aussi sur la place de jeux de Pollegio, les chiens doivent être tenus en laisse et ne doivent pas pénétrer dans les installations de jeu (ordonnance du 3 juin 2024). Les chiens dangereux, c'est-à-dire au comportement agressif, vous les tenez toujours en laisse et avec une muselière, sur le domaine public comme sur le terrain privé ouvert à la circulation publique. La Municipalité (Municipio) peut en outre interdire l'accès des chiens, même en laisse, dans certaines zones, rues, parcs ou jardins publics au moyen d'une signalisation. L'obligation de laisse et de muselière pour les chiens dangereux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 15 al. 2).",
       "quellen": [
         "ti_pollegio_ordinanza",
-        "ti_pollegio_parco"
+        "ti_pollegio_parco",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -37,10 +38,12 @@
     },
     {
       "titel": "Amendes",
-      "wert": "jusqu'à CHF 20'000, laisse CHF 100",
-      "text": "Les infractions à l'ordonnance sont punies d'une amende dont le montant maximal est de CHF 20'000. Si vous ne tenez pas le chien en laisse là où c'est obligatoire, la Municipalité prévoit une amende de CHF 100. Pour la fugue du chien, la Municipalité prévoit d'abord un avertissement, puis CHF 50. Dans tous les cas, le montant minimal de l'amende est de CHF 50.",
+      "wert": "jusqu'à CHF 20'000, laisse: amende cantonale CHF 80",
+      "text": "Les infractions à l'ordonnance sont punies d'une amende dont le montant maximal est de CHF 20'000. L'ordonnance communale du 3 février 2025 indique pour l'obligation de laisse une amende de CHF 100, pour la fugue du chien d'abord un avertissement, puis CHF 50, et dans tous les cas un montant minimal de CHF 50. Depuis le 1er janvier 2026, les amendes d'ordre cantonales sont (Regolamento sui cani (règlement sur les chiens), annexe): laisse CHF 80, fugue du chien non annoncée CHF 100, excréments non ramassés CHF 200. Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
-        "ti_pollegio_ordinanza"
+        "ti_pollegio_ordinanza",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     },
     {

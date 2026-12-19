@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5236,
   "uebersetzt_aus": "it",
-  "original": "bc308c8ff4be",
+  "original": "5331d37cc5e0",
   "name": "Collina d'Oro",
   "ort": "Collina d'Oro",
   "in_ort": "à Collina d'Oro",
@@ -13,17 +13,19 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 100 par chien et par an",
-      "text": "La commune perçoit une taxe annuelle de CHF 100 pour chaque chien enregistré au registre canin avec domicile à Collina d'Oro. Le débiteur est le propriétaire enregistré. Vous recevez une facture et la payez en une seule fois dans les 30 jours. Vous pouvez contester le montant auprès du Municipio dans le même délai. Vous ne payez pas la taxe si le chien est mort avant le 1er avril ou si vous en avez pris possession après le 30 septembre de l'année de calcul (art. 15). Le montant est valable pour 2026 et les années suivantes (art. 19).",
+      "text": "La commune perçoit une taxe annuelle de CHF 100 pour chaque chien enregistré au registre canin avec domicile à Collina d'Oro. Le débiteur est le propriétaire enregistré. Vous recevez une facture et la payez en une seule fois dans les 30 jours. Vous pouvez contester le montant auprès du Municipio dans le même délai. Vous ne payez pas la taxe si le chien est mort avant le 1er avril ou si vous en avez pris possession après le 30 septembre de l'année de calcul (art. 15). Le montant est valable pour 2026 et les années suivantes (art. 19). L'exemption pour les chiens morts avant le 1er avril ou obtenus après le 30 septembre vaut dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 5).",
       "quellen": [
-        "ti_collinadoro_ordinanza"
+        "ti_collinadoro_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Laisse",
       "wert": "en permanence, sur les rues, les places et dans les parcs",
-      "text": "Il est interdit de laisser vagabonder des chiens sur les rues et places publiques, dans les aires scolaires, sur les installations sportives ouvertes ou clôturées et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent donc être tenus en permanence en laisse. Les chiens d'une race soumise à restriction ne peuvent être conduits qu'individuellement. Le Municipio peut interdire l'accès aux chiens, même en laisse, dans certaines zones au moyen d'une signalisation (art. 9).",
+      "text": "Il est interdit de laisser vagabonder des chiens sur les rues et places publiques, dans les aires scolaires, sur les installations sportives ouvertes ou clôturées et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent donc être tenus en permanence en laisse. Les chiens d'une race soumise à restriction ne peuvent être conduits qu'individuellement. Le Municipio peut interdire l'accès aux chiens, même en laisse, dans certaines zones au moyen d'une signalisation (art. 9). L'obligation de ne conduire qu'individuellement les chiens de races soumises à des restrictions vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 5).",
       "quellen": [
-        "ti_collinadoro_ordinanza"
+        "ti_collinadoro_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -45,9 +47,10 @@
     {
       "titel": "Fuite et mort du chien",
       "wert": "fuite : immédiatement à la police, mort : dans les 10 jours à la banque de données",
-      "text": "Si votre chien s'échappe, vous le signalez immédiatement à la police communale ou cantonale (art. 8). La mort du chien doit être annoncée à la banque de données dans les 10 jours. La dépouille doit être remise au Centro di raccolta regionale (centre de collecte régional) ou à un centre de crémation autorisé. Un animal isolé de petite taille, jusqu'à 10 kg, vous pouvez l'enterrer sur un terrain privé (art. 14).",
+      "text": "Si votre chien s'échappe, vous le signalez immédiatement à la police communale ou cantonale (art. 8). La mort du chien doit être annoncée à la banque de données dans les 10 jours. La dépouille doit être remise au Centro di raccolta regionale (centre de collecte régional) ou à un centre de crémation autorisé. Un animal isolé de petite taille, jusqu'à 10 kg, vous pouvez l'enterrer sur un terrain privé (art. 14). L'obligation de signaler immédiatement la fuite du chien vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 3).",
       "quellen": [
-        "ti_collinadoro_ordinanza"
+        "ti_collinadoro_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {

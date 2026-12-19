@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6630,
   "uebersetzt_aus": "fr",
-  "original": "7d2e1900b965",
+  "original": "9a382a56de94",
   "name": "City of Meyrin",
   "ort": "Meyrin",
   "in_ort": "in the city of Meyrin",
@@ -28,9 +28,10 @@
     {
       "titel": "Registration",
       "wert": "dog tag at the Guichet Multiservice",
-      "text": "You collect the dog tag (médaille) all year at the Guichet Multiservice, rue des Boudines 2. You present the confirmation of registration in AMICUS, the liability insurance certificate for dog owners for the current year and the vaccination record with a valid rabies vaccination. Your dog wears a plate on its collar with the owner's name, address and telephone number. A lost dog tag costs CHF 20 to replace.",
+      "text": "You collect the dog tag (médaille) all year at the Guichet Multiservice, rue des Boudines 2. You present the confirmation of registration in AMICUS, the liability insurance certificate for dog owners for the current year and the vaccination record with a valid rabies vaccination. Your dog wears a plate on its collar with the owner's name, address and telephone number. A lost dog tag costs CHF 20 to replace. This amount of CHF 20 applies throughout the canton (Règlement d'application de la loi sur les chiens (cantonal dog regulation), RChiens, Art. 9 para. 6).",
       "quellen": [
-        "ge_meyrin_medailles"
+        "ge_meyrin_medailles",
+        "ge_rchiens"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5206,
   "uebersetzt_aus": "it",
-  "original": "1ebea0e412ed",
+  "original": "975841c05f95",
   "name": "Neggio",
   "ort": "Neggio",
   "in_ort": "à Neggio",
@@ -13,7 +13,7 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 115 par chien et par an",
-      "text": "Si vous habitez à Neggio, la commune perçoit un impôt annuel de CHF 115 pour chaque chien enregistré dans AMICUS avec domicile à Neggio. Le débiteur, c'est vous, en tant que détenteur enregistré dans AMICUS. Vous ne payez pas l'impôt pour un chien de moins de 3 mois, ni si vous êtes entré en possession du chien après le 1er octobre. En cas de changement de domicile, vous êtes exonéré si vous présentez le justificatif de paiement de l'impôt dans une autre commune suisse. État de l'ordonnance: en vigueur depuis le 1er janvier 2026.",
+      "text": "Si vous habitez à Neggio, la commune perçoit un impôt annuel de CHF 115 pour chaque chien enregistré dans AMICUS avec domicile à Neggio. Le débiteur, c'est vous, en tant que détenteur enregistré dans AMICUS. Vous ne payez pas l'impôt pour un chien de moins de 3 mois, ni si vous êtes entré en possession du chien après le 30 septembre. En cas de changement de domicile, vous êtes exonéré si vous présentez le justificatif de paiement de l'impôt dans une autre commune suisse. État de l'ordonnance: en vigueur depuis le 1er janvier 2026.",
       "quellen": [
         "ti_neggio_ordinanza"
       ]
@@ -21,9 +21,11 @@
     {
       "titel": "Laisse",
       "wert": "rues, places, écoles, terrains de sport, parcs",
-      "text": "Il est absolument interdit de laisser votre chien vagabonder sans surveillance sur les rues et places publiques, dans les zones scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Le chien, quelles que soient sa race et son caractère, doit donc être tenu en permanence en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les zones périphériques ou en pleine campagne, vous devez le surveiller en permanence, le rappeler et, si nécessaire, le mettre en laisse. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse.",
+      "text": "Il est absolument interdit de laisser votre chien vagabonder sans surveillance sur les rues et places publiques, dans les zones scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Le chien, quelles que soient sa race et son caractère, doit donc être tenu en permanence en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les zones périphériques ou en pleine campagne, vous devez le surveiller en permanence, le rappeler et, si nécessaire, le mettre en laisse. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7).",
       "quellen": [
-        "ti_neggio_ordinanza"
+        "ti_neggio_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {

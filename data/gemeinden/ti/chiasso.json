@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5250,
   "uebersetzt_aus": "it",
-  "original": "678167406228",
+  "original": "675157d65fed",
   "name": "Chiasso",
   "ort": "Chiasso",
   "in_ort": "in Chiasso",
@@ -13,9 +13,10 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 115 pro Hund und Jahr",
-      "text": "Das Municipio erhebt eine Jahrestaxe von CHF 115 für jeden in AMICUS registrierten Hund über 3 Monate, wenn der Eigentümer in Chiasso wohnt. Du zahlst die Taxe nicht, wenn der Hund vor dem 1. April gestorben ist oder wenn du ihn nach dem 30. September des Berechnungsjahres übernommen hast. Die Taxe wird einmal im Jahr erhoben: Massgebend ist der Eintrag in der Datenbank zum Zeitpunkt der Rechnungsstellung (Art. 5).",
+      "text": "Das Municipio erhebt eine Jahrestaxe von CHF 115 für jeden in AMICUS registrierten Hund über 3 Monate, wenn der Eigentümer in Chiasso wohnt. Du zahlst die Taxe nicht, wenn der Hund vor dem 1. April gestorben ist oder wenn du ihn nach dem 30. September des Berechnungsjahres übernommen hast. Die Taxe wird einmal im Jahr erhoben: Massgebend ist der Eintrag in der Datenbank zum Zeitpunkt der Rechnungsstellung (Art. 5). Die Befreiung für Hunde, die vor dem 1. April gestorben sind oder nach dem 30. September übernommen wurden, gilt im ganzen Kanton (Regolamento sui cani, Art. 5).",
       "quellen": [
-        "ti_chiasso_ordinanza"
+        "ti_chiasso_ordinanza",
+        "ti_rcani"
       ]
     },
     {
@@ -30,9 +31,11 @@
     {
       "titel": "Leine",
       "wert": "ständig, auf dem ganzen Gemeindegebiet",
-      "text": "Hunde jeder Grösse gehören auf dem ganzen Gemeindegebiet ständig an die Leine. Es ist verboten, Hunde unbeaufsichtigt auf öffentlichem Grund oder auf privatem Grund, der dem öffentlichen Verkehr offensteht, herumstreunen zu lassen. Hunde einer Rasse mit Einschränkungen dürfen nur einzeln geführt werden. Ausgenommen sind im Einsatz Herdenschutzhunde, Rettungshunde, Polizeihunde, Hunde der Grenzwache, der Armee, Behindertenhunde und Jagdhunde (Art. 9).",
+      "text": "Hunde jeder Grösse gehören auf dem ganzen Gemeindegebiet ständig an die Leine. Es ist verboten, Hunde unbeaufsichtigt auf öffentlichem Grund oder auf privatem Grund, der dem öffentlichen Verkehr offensteht, herumstreunen zu lassen. Hunde einer Rasse mit Einschränkungen dürfen nur einzeln geführt werden. Ausgenommen sind im Einsatz Herdenschutzhunde, Rettungshunde, Polizeihunde, Hunde der Grenzwache, der Armee, Behindertenhunde und Jagdhunde (Art. 9). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7). Die Pflicht, Hunde mit Rassenauflagen nur einzeln zu führen, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 5).",
       "quellen": [
-        "ti_chiasso_ordinanza"
+        "ti_chiasso_ordinanza",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5061,
   "uebersetzt_aus": "it",
-  "original": "51ef57a6f2fa",
+  "original": "318f2d008051",
   "name": "Airolo",
   "ort": "Airolo",
   "in_ort": "in Airolo",
@@ -28,9 +28,10 @@
     {
       "titel": "Leash",
       "wert": "in places visited by the public",
-      "text": "You must not let your dog roam unsupervised on public roads, in squares, on school grounds, on sports grounds and in public parks and gardens. In places visited by the public or by other animals, you keep your dog on a leash (lead) at all times, whatever its breed. The municipality does not provide off-leash areas reserved for dogs. In open countryside and in the forest you supervise your dog at all times: if necessary, you use the leash. Status: ordinance of 27 January 2026.",
+      "text": "You must not let your dog roam unsupervised on public roads, in squares, on school grounds, on sports grounds and in public parks and gardens. In places visited by the public or by other animals, you keep your dog on a leash (lead) at all times, whatever its breed. The municipality does not provide off-leash areas reserved for dogs. In open countryside and in the forest you supervise your dog at all times: if necessary, you use the leash. Status: ordinance of 27 January 2026. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4).",
       "quellen": [
-        "ti_airolo_ordinanza_cani"
+        "ti_airolo_ordinanza_cani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -52,9 +53,11 @@
     {
       "titel": "Fines",
       "wert": "up to CHF 20'000",
-      "text": "Breaches of the ordinance are punished with a fine of up to a maximum of CHF 20'000. The municipal council punishes in particular the breaches listed in the annex to the Regolamento sui cani (dog regulations) with fixed penalties. We could not read the amounts in the annex in the document.",
+      "text": "Breaches of the ordinance are punished with a fine of up to a maximum of CHF 20'000. The municipal council punishes in particular the breaches listed in the annex to the Regolamento sui cani (dog regulations) with fixed penalties. The amounts are those of the cantonal fixed penalties (annex to the Regolamento sui cani (cantonal Dog Regulation), in force since 1 January 2026): leash CHF 80, dog escape not reported CHF 100, dog mess not picked up CHF 200. The maximum of CHF 20'000 applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 21).",
       "quellen": [
-        "ti_airolo_ordinanza_cani"
+        "ti_airolo_ordinanza_cani",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     }
   ]

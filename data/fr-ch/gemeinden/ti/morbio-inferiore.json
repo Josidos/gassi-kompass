@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5257,
   "uebersetzt_aus": "it",
-  "original": "fcb3850398d3",
+  "original": "66df1929497a",
   "name": "Morbio Inferiore",
   "ort": "Morbio Inferiore",
   "in_ort": "à Morbio Inferiore",
@@ -11,15 +11,17 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 75 par chien et par an",
-      "text": "La Municipalité perçoit chaque année auprès des propriétaires une taxe de CHF 75 par chien (art. 3a, introduit par résolution municipale du 12 mai 2014). La facturation a lieu en règle générale avec un délai de paiement au 28 février de chaque année, sur la base des données de la banque de données ANIS au 15 janvier précédent. Pour les chiens nés ou introduits en cours d'année, la facturation a lieu au moment où les conditions de l'assujettissement sont réunies. Sont exemptés les propriétaires de chiens de moins de trois mois, de chiens décédés avant le 1er avril, ou ayant pris possession du chien après le 30 septembre.",
+      "text": "La Municipalité perçoit chaque année auprès des propriétaires une taxe de CHF 75 par chien (art. 3a, introduit par résolution municipale du 12 mai 2014). La facturation a lieu en règle générale avec un délai de paiement au 28 février de chaque année, sur la base des données de la banque de données AMICUS (encore appelée ANIS dans l'ordonnance) au 15 janvier précédent. Pour les chiens nés ou introduits en cours d'année, la facturation a lieu au moment où les conditions de l'assujettissement sont réunies. Sont exemptés les propriétaires de chiens de moins de trois mois, de chiens décédés avant le 1er avril, ou ayant pris possession du chien après le 30 septembre. État du montant: art. 3a de 2014; aucune version plus récente de l'ordonnance n'apparaît. Depuis le 1er janvier 2026, la loi cantonale laisse aux communes une marge de CHF 75 à 125 (Legge sui cani (loi sur les chiens), art. 4). L'exemption pour les chiens morts avant le 1er avril ou obtenus après le 30 septembre vaut dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 5).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Annonce",
       "wert": "banque de données, puce électronique, décès dans les 10 jours",
-      "text": "Les chiens doivent être inscrits dans la banque de données conformément aux prescriptions fédérales. Ils doivent être munis d'une puce électronique et de la médaille cantonale de reconnaissance. Les chiens provenant d'autres cantons ou d'autres pays à la suite du déménagement du propriétaire doivent être annoncés immédiatement à la commune. Le décès de l'animal doit être annoncé par le propriétaire à la banque de données ANIS dans les 10 jours. L'administration communale de Morbio Inferiore répond au numéro 091 695 46 10.",
+      "text": "Les chiens doivent être inscrits dans la banque de données conformément aux prescriptions fédérales. Ils doivent être munis d'une puce électronique et de la médaille cantonale de reconnaissance. Les chiens provenant d'autres cantons ou d'autres pays à la suite du déménagement du propriétaire doivent être annoncés immédiatement à la commune. Le décès de l'animal doit être annoncé par le propriétaire à la banque de données AMICUS (encore appelée ANIS dans l'ordonnance) dans les 10 jours. L'administration communale de Morbio Inferiore répond au numéro 091 695 46 10.",
       "quellen": [
         "ti_morbioinferiore_ordinanza",
         "ti_morbioinferiore_cani"
@@ -28,9 +30,10 @@
     {
       "titel": "Laisse",
       "wert": "toujours, sur tout le territoire communal",
-      "text": "Les chiens de toute taille doivent être constamment tenus en laisse sur tout le territoire communal (art. 9). Il est interdit de laisser errer des chiens sans surveillance sur le domaine public ou sur le domaine privé ouvert au passage du public. Font exception, pendant leur engagement dans leur domaine d'utilité spécifique, les chiens de protection et de conduite du bétail, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. La Municipalité peut définir des espaces de liberté réservés aux chiens, délimités et signalés : les chiens peuvent y être sans laisse.",
+      "text": "Les chiens de toute taille doivent être constamment tenus en laisse sur tout le territoire communal (art. 9). Il est interdit de laisser errer des chiens sans surveillance sur le domaine public ou sur le domaine privé ouvert au passage du public. Font exception, pendant leur engagement dans leur domaine d'utilité spécifique, les chiens de protection et de conduite du bétail, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. La Municipalité peut définir des espaces de liberté réservés aux chiens, délimités et signalés : les chiens peuvent y être sans laisse. Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_rcani"
       ]
     },
     {
@@ -52,9 +55,10 @@
     {
       "titel": "Amendes",
       "wert": "jusqu'à CHF 20'000",
-      "text": "Les infractions à l'ordonnance sont punies d'une amende allant jusqu'à un montant maximal de CHF 20'000, selon la loi cantonale sur les chiens. La Municipalité inflige les amendes sur la base de montants minimaux fixés dans l'ordonnance, notamment pour le non-respect de l'obligation de tenir en laisse, le fait de ne pas ramasser les crottes et l'accès aux zones interdites. La Municipalité peut augmenter les montants en présence de circonstances aggravantes.",
+      "text": "Les infractions à l'ordonnance sont punies d'une amende allant jusqu'à un montant maximal de CHF 20'000, selon la loi cantonale sur les chiens. La Municipalité inflige les amendes sur la base de montants minimaux fixés dans l'ordonnance, notamment pour le non-respect de l'obligation de tenir en laisse, le fait de ne pas ramasser les crottes et l'accès aux zones interdites. La Municipalité peut augmenter les montants en présence de circonstances aggravantes. Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

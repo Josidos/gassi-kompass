@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6711,
   "uebersetzt_aus": "fr",
-  "original": "f0755e9da8af",
+  "original": "299a56499a50",
   "name": "Delémont",
   "ort": "Delémont",
   "in_ort": "a Delémont",
@@ -13,17 +13,19 @@
     {
       "titel": "Imposta sui cani",
       "wert": "fissata con il preventivo",
-      "text": "A Delémont la tassa sui cani è dovuta per i cani di età superiore a tre mesi al 1° maggio. Il Conseil de Ville ne fissa l'importo ogni anno con il preventivo. I cani di assistenza e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa prima della prossima scadenza ufficiale, ma fai identificare il nuovo cane e lo annunci all'administration communale (amministrazione comunale). Chi non annuncia il proprio cane o non paga la tassa può incorrere in una tassa punitiva fino al doppio della tassa annuale.",
+      "text": "A Delémont la tassa sui cani è dovuta per i cani di età superiore a tre mesi al 1° maggio. Il Conseil de Ville ne fissa l'importo ogni anno con il preventivo. I cani di assistenza e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa prima della prossima scadenza ufficiale, ma fai identificare il nuovo cane e lo annunci all'administration communale (amministrazione comunale). Chi non annuncia il proprio cane o non paga la tassa può incorrere in una tassa punitiva fino al doppio della tassa annuale. La tassa repressiva fino al doppio della tassa annuale vale in tutto il Cantone (RSJU 645.1, art. 11). La scadenza del 1° maggio e l'età minima di tre mesi valgono in tutto il Cantone (RSJU 645.1, art. 4).",
       "quellen": [
-        "ju_delemont_chiens"
+        "ju_delemont_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Guinzaglio",
       "wert": "via pubblica e spazi aperti al pubblico",
-      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Fuori dalla via pubblica lo tieni sempre sotto controllo, restano riservate le norme sulla caccia e sulla protezione della selvaggina. Non lasci vagare il tuo cane sul suolo pubblico.",
+      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Fuori dalla via pubblica lo tieni sempre sotto controllo, restano riservate le norme sulla caccia e sulla protezione della selvaggina. Non lasci vagare il tuo cane sul suolo pubblico. Per il bosco il Cantone prevede la stessa regola: il cane deve poter essere controllato in permanenza, altrimenti va tenuto al guinzaglio (ordinanza sulla caccia, RSJU 922.111, art. 40 cpv. 3).",
       "quellen": [
-        "ju_delemont_chiens"
+        "ju_delemont_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -37,9 +39,10 @@
     {
       "titel": "Notifica",
       "wert": "all'administration communale entro 30 giorni",
-      "text": "Annunci il tuo cane all'administration communale entro 30 giorni da quando ne sei diventato detentore e ti presenti con lui per l'iscrizione nel registro comunale. Se arrivi nel Comune con un cane, lo segnali al momento della registrazione al contrôle des habitants (controllo abitanti). Informi l'administration communale anche quando non detieni più il cane, per esempio dopo la sua morte, una vendita o una donazione.",
+      "text": "Annunci il tuo cane all'administration communale entro 30 giorni da quando ne sei diventato detentore e ti presenti con lui per l'iscrizione nel registro comunale. Se arrivi nel Comune con un cane, lo segnali al momento della registrazione al contrôle des habitants (controllo abitanti). Informi l'administration communale anche quando non detieni più il cane, per esempio dopo la sua morte, una vendita o una donazione. Il termine di 30 giorni per annunciare un cane vale in tutto il Cantone (RSJU 645.1, art. 5 cpv. 1).",
       "quellen": [
-        "ju_delemont_chiens"
+        "ju_delemont_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

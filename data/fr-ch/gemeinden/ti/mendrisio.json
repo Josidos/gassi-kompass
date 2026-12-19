@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5254,
   "uebersetzt_aus": "it",
-  "original": "302a30d33e5a",
+  "original": "f8476d7cc06a",
   "name": "Ville de Mendrisio",
   "ort": "Mendrisio",
   "in_ort": "à Mendrisio",
@@ -13,17 +13,19 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 115 par chien et par an (2026 : CHF 95)",
-      "text": "Vous payez une taxe annuelle de CHF 115 pour chaque chien enregistré dans la banque de données centrale à partir du troisième mois d'âge. Sur ce montant, CHF 25 vont au Fonds de secours pour les animaux, CHF 40 au canton et CHF 50 à la commune. Pour 2026, la taxe est de CHF 95. Vous la payez en une seule fois dans les 30 jours suivant la notification. Les contestations doivent être présentées au Municipio (exécutif communal) dans les 15 jours. Vous ne payez pas la taxe si le chien est mort avant le 1er avril ou si vous l'avez pris après le 30 septembre, ni dans les autres cas énumérés à l'art. 21 (art. 21 et 23).",
+      "text": "Vous payez une taxe annuelle de CHF 115 pour chaque chien enregistré dans la banque de données centrale à partir du troisième mois d'âge. Sur ce montant, CHF 25 vont au Fonds de secours pour les animaux, CHF 40 au canton et CHF 50 à la commune. Pour 2026, la taxe est de CHF 95. Vous la payez en une seule fois dans les 30 jours suivant la notification. Les contestations doivent être présentées au Municipio (exécutif communal) dans les 15 jours. Vous ne payez pas la taxe si le chien est mort avant le 1er avril ou si vous l'avez pris après le 30 septembre, ni dans les autres cas énumérés à l'art. 21 (art. 21 et 23). L'exemption pour les chiens morts avant le 1er avril ou obtenus après le 30 septembre vaut dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 5).",
       "quellen": [
-        "ti_mendrisio_omcani"
+        "ti_mendrisio_omcani",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Laisse",
       "wert": "sur les rues, les places et dans les parcs",
-      "text": "Il est interdit de laisser votre chien vagabonder sans surveillance sur les rues et places publiques, dans les aires scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Le chien, de quelque race et caractère que ce soit, doit donc être tenu en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Les chiens de races soumises à restrictions ne peuvent être conduits qu'individuellement. Le Municipio (exécutif communal) peut interdire en tout temps l'accès aux chiens, même en laisse, dans certaines zones au moyen d'une signalisation (art. 11).",
+      "text": "Il est interdit de laisser votre chien vagabonder sans surveillance sur les rues et places publiques, dans les aires scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Le chien, de quelque race et caractère que ce soit, doit donc être tenu en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Les chiens de races soumises à restrictions ne peuvent être conduits qu'individuellement. Le Municipio (exécutif communal) peut interdire en tout temps l'accès aux chiens, même en laisse, dans certaines zones au moyen d'une signalisation (art. 11). L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). L'obligation de ne conduire qu'individuellement les chiens de races soumises à des restrictions vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 5).",
       "quellen": [
-        "ti_mendrisio_omcani"
+        "ti_mendrisio_omcani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -45,9 +47,11 @@
     {
       "titel": "Annonce et assurance",
       "wert": "au service communal compétent",
-      "text": "Vous vous annoncez au service communal compétent pour l'enregistrement dans la banque de données. Lors de l'enregistrement, s'il s'agit de votre premier chien, vous devez avoir suivi le cours de base, et vous devez avoir une assurance responsabilité civile avec une couverture d'au moins CHF 3'000'000. Si vous arrivez d'un autre canton ou d'un autre pays avec un chien d'une race soumise à restrictions, vous l'annoncez dans les 30 jours. La mort du chien doit être annoncée dans AMICUS dans les 10 jours et communiquée au service compétent (art. 3, 5, 8 et 20).",
+      "text": "Vous vous annoncez au service communal compétent pour l'enregistrement dans la banque de données. Lors de l'enregistrement, s'il s'agit de votre premier chien, vous devez avoir suivi le cours de base, et vous devez avoir une assurance responsabilité civile avec une couverture d'au moins CHF 3'000'000. Si vous arrivez d'un autre canton ou d'un autre pays avec un chien d'une race soumise à restrictions, vous l'annoncez dans les 30 jours. La mort du chien doit être annoncée dans AMICUS dans les 10 jours et communiquée au service compétent (art. 3, 5, 8 et 20). L'obligation de suivre le cours de base et d'avoir une assurance responsabilité civile lors de l'enregistrement vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 5 et 11a; Regolamento sui cani (règlement sur les chiens), art. 3 et 6).",
       "quellen": [
-        "ti_mendrisio_omcani"
+        "ti_mendrisio_omcani",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {

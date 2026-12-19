@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6628,
   "uebersetzt_aus": "fr",
-  "original": "bb691dfa8250",
+  "original": "9125b4ff9ce5",
   "name": "City of Lancy",
   "ort": "Lancy",
   "in_ort": "in the city of Lancy",
@@ -21,17 +21,20 @@
     {
       "titel": "Leash",
       "wert": "in town on every occasion",
-      "text": "In town, you keep your dog on a leash on every occasion. In the forest or in the countryside, you keep your dog under permanent visual control and are able to control it at all times. Outside the private sphere, dogs classed as dangerous are kept on a leash and muzzled. You pick up the droppings everywhere.",
+      "text": "In town, you keep your dog on a leash on every occasion. In the forest, a leash is required from 1 April to 15 July, and at any time when you do not have strict control of your dog; this applies throughout the canton (Règlement d'application de la loi sur les chiens (cantonal dog regulation), RChiens, Art. 14 let. f). In the countryside, you keep your dog under permanent visual control and are able to control it at all times. Outside the private sphere, dogs classed as dangerous are kept on a leash and muzzled; for listed dogs this applies throughout the canton (Loi sur les chiens (cantonal Dog Act), LChiens, Art. 24). You pick up the droppings everywhere.",
       "quellen": [
-        "ge_lancy_chiens"
+        "ge_lancy_chiens",
+        "ge_rchiens",
+        "ge_lchiens"
       ]
     },
     {
       "titel": "No dogs allowed",
       "wert": "school yards, sports sites, buildings",
-      "text": "The city bans dogs from certain places, for example school yards, sports sites and buildings.",
+      "text": "The city bans dogs from certain places, for example school yards, sports sites and buildings. For schools and their playgrounds the ban applies throughout the canton (RChiens, Art. 13 para. 1 let. e).",
       "quellen": [
-        "ge_lancy_chiens"
+        "ge_lancy_chiens",
+        "ge_rchiens"
       ]
     },
     {

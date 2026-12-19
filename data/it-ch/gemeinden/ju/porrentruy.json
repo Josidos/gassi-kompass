@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6800,
   "uebersetzt_aus": "fr",
-  "original": "ceee262e4c50",
+  "original": "ede2d02f6812",
   "name": "Porrentruy",
   "ort": "Porrentruy",
   "in_ort": "a Porrentruy",
@@ -13,10 +13,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 100 per cane",
-      "text": "Secondo il preventivo 2026, approvato dal Conseil de ville il 13 novembre 2025, la tassa è di CHF 100 per cane. Sono soggetti alla tassa solo i detentori di cani di età superiore a tre mesi al 1° maggio.",
+      "text": "Secondo il preventivo 2026, approvato dal Conseil de ville il 13 novembre 2025, la tassa è di CHF 100 per cane. Sono soggetti alla tassa solo i detentori di cani di età superiore a tre mesi al 1° maggio. La scadenza del 1° maggio e l'età minima di tre mesi valgono in tutto il Cantone (RSJU 645.1, art. 4).",
       "quellen": [
         "ju_porrentruy_budget",
-        "ju_porrentruy_chiens"
+        "ju_porrentruy_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -38,9 +39,10 @@
     {
       "titel": "Notifica",
       "wert": "all'amministrazione comunale entro 30 giorni",
-      "text": "Annunci il tuo cane all'amministrazione comunale entro 30 giorni dalla presa a carico. Segnali la detenzione del cane anche quando ti registri al controllo abitanti. Stato del regolamento: 2003.",
+      "text": "Annunci il tuo cane all'amministrazione comunale entro 30 giorni dalla presa a carico. Segnali la detenzione del cane anche quando ti registri al controllo abitanti. Stato del regolamento: 2003. Il termine di 30 giorni per annunciare un cane vale in tutto il Cantone (RSJU 645.1, art. 5 cpv. 1).",
       "quellen": [
-        "ju_porrentruy_chiens"
+        "ju_porrentruy_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

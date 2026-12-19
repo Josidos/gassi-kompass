@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6645,
   "uebersetzt_aus": "fr",
-  "original": "af5c37b09c4f",
+  "original": "1ab6756b8ed3",
   "name": "Veyrier",
   "ort": "Veyrier",
   "in_ort": "in Veyrier",
@@ -12,19 +12,21 @@
     {
       "titel": "Dog tax",
       "wert": "100 additional centimes, dog tag free of charge",
-      "text": "On top of the cantonal tax, the municipality levies additional centimes (centimes additionnels): 100 centimes, that is 100% of the cantonal tax, every year from 2021 to 2025 according to the table of the cantonal tax administration. For a first dog, that meant CHF 50 more. The dog tag is handed over to you free of charge at the town hall. If it is lost or destroyed, you get a new one at the town hall for CHF 20.",
+      "text": "On top of the cantonal tax, the municipality levies additional centimes (centimes additionnels): 100 centimes, that is 100% of the cantonal tax, every year from 2021 to 2025 according to the table of the cantonal tax administration. For a first dog, that meant CHF 50 more. The dog tag is handed over to you free of charge at the town hall. If it is lost or destroyed, you get a new one at the town hall for CHF 20. The CHF 20 amount for a lost dog tag applies throughout the canton (Règlement d'application de la loi sur les chiens (cantonal dog regulation), RChiens, Art. 9 para. 6).",
       "quellen": [
         "ge_impot_centimes",
         "ge_impot_calcul",
-        "ge_veyrier_regles"
+        "ge_veyrier_regles",
+        "ge_rchiens"
       ]
     },
     {
       "titel": "Leash",
       "wert": "at all times on public roads",
-      "text": "According to the municipality, your dog must be kept on a leash at all times on public roads. You prevent it from fouling public land, crops and natural areas, and you pick up its dog mess.",
+      "text": "According to the municipality, your dog must be kept on a leash at all times on public roads. In built-up areas and on public roads open to traffic the leash requirement applies throughout the canton (RChiens, Art. 14 let. a). You prevent it from fouling public land, crops and natural areas, and you pick up its dog mess.",
       "quellen": [
-        "ge_veyrier_regles"
+        "ge_veyrier_regles",
+        "ge_rchiens"
       ]
     },
     {

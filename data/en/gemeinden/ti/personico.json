@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5076,
   "uebersetzt_aus": "it",
-  "original": "b40419906ee1",
+  "original": "8bba82e14ccc",
   "name": "Personico",
   "ort": "Personico",
   "in_ort": "in Personico",
@@ -20,9 +20,11 @@
     {
       "titel": "Leash",
       "wert": "always, for dogs of every breed",
-      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, in squares, school grounds, open or fenced sports fields and public parks or gardens. Dogs of every breed and temperament must be kept on a leash (lead) at all times, especially in places visited by the public or by other animals. Exceptions, while on duty, are livestock guardian and herding dogs, search and rescue dogs, police, border guard and army dogs, dogs for people with disabilities and hunting dogs.",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, in squares, school grounds, open or fenced sports fields and public parks or gardens. Dogs of every breed and temperament must be kept on a leash (lead) at all times, especially in places visited by the public or by other animals. Exceptions, while on duty, are livestock guardian and herding dogs, search and rescue dogs, police, border guard and army dogs, dogs for people with disabilities and hunting dogs. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7).",
       "quellen": [
-        "ti_personico_cani"
+        "ti_personico_cani",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2162,
   "uebersetzt_aus": "fr",
-  "original": "10167cf27bc7",
+  "original": "e284a0b1ec30",
   "name": "Bas-Intyamon",
   "ort": "Bas-Intyamon",
   "in_ort": "in Bas-Intyamon",
@@ -21,9 +21,10 @@
     {
       "titel": "Leash",
       "wert": "in the forest from 1 April to 15 July",
-      "text": "From 1 April to 15 July, you keep your dog on a leash (lead) in the forest. The rules on nature reserves still apply. Version of the regulations: 20 April 2010, in force from 26 May 2010.",
+      "text": "From 1 April to 15 July, you keep your dog on a leash (lead) in the forest. The rules on nature reserves still apply. Version of the regulations: 20 April 2010, in force from 26 May 2010. The leash requirement in forests from 1 April to 15 July applies throughout the canton (RDCh, art. 26 para. 1).",
       "quellen": [
-        "fr_bas_intyamon_reglement_chiens"
+        "fr_bas_intyamon_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -45,15 +46,16 @@
     {
       "titel": "Fines",
       "wert": "CHF 20 to CHF 1'000",
-      "text": "If you let your dog stray or fail to pick up its mess, the Conseil communal (municipal council) can impose a fine of CHF 20 to CHF 1'000 by summary penalty order, depending on the seriousness of the case.",
+      "text": "If you let your dog stray or fail to pick up its mess, the Conseil communal (municipal council) can impose a fine of CHF 20 to CHF 1'000 by summary penalty order, depending on the seriousness of the case. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_bas_intyamon_reglement_chiens"
+        "fr_bas_intyamon_reglement_chiens",
+        "fr_lco"
       ]
     },
     {
       "titel": "Registration",
       "wert": "at the Contrôle des habitants (residents' registration office)",
-      "text": "You report any changes concerning your dog's registration in the ANIS database to the municipality's Contrôle des habitants.",
+      "text": "You report any changes concerning your dog's registration in the AMICUS (the regulations still call it ANIS) database to the municipality's Contrôle des habitants.",
       "quellen": [
         "fr_bas_intyamon_reglement_chiens"
       ]

@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2096,
   "uebersetzt_aus": "fr",
-  "original": "19558e8be36c",
+  "original": "2a61cd41ddf0",
   "name": "Romont (FR)",
   "ort": "Romont",
   "in_ort": "a Romont",
@@ -19,8 +19,8 @@
     },
     {
       "titel": "Notifica delle modifiche",
-      "wert": "ANIS, entro quindici giorni",
-      "text": "Entro quindici giorni annunci alla banca dati ANIS qualsiasi modifica riguardante la registrazione del tuo cane. Versione: regolamento adottato dal conseil général l'8 ottobre 2009.",
+      "wert": "AMICUS, entro quindici giorni",
+      "text": "Entro quindici giorni annunci alla banca dati AMICUS (il regolamento la chiama ancora ANIS) qualsiasi modifica riguardante la registrazione del tuo cane. Versione: regolamento adottato dal conseil général l'8 ottobre 2009.",
       "quellen": [
         "fr_romont_reglement_chiens"
       ]
@@ -52,9 +52,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a 1'000",
-      "text": "Una violazione delle norme sul vagabondaggio dei cani, sui luoghi in cui vige il divieto di accesso o l'obbligo di guinzaglio e sull'imbrattamento è passibile, a seconda della gravità del caso, di una multa da CHF 20 a 1'000 inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta sui cani è passibile, oltre al pagamento dell'imposta, di una multa da CHF 20 a 1'000. Versione: regolamento adottato dal conseil général l'8 ottobre 2009.",
+      "text": "Una violazione delle norme sul vagabondaggio dei cani, sui luoghi in cui vige il divieto di accesso o l'obbligo di guinzaglio e sull'imbrattamento è passibile, a seconda della gravità del caso, di una multa da CHF 20 a 1'000 inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta sui cani è passibile, oltre al pagamento dell'imposta, di una multa da CHF 20 a 1'000. Versione: regolamento adottato dal conseil général l'8 ottobre 2009. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_romont_reglement_chiens"
+        "fr_romont_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

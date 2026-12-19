@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5120,
   "uebersetzt_aus": "it",
-  "original": "ce51e99ed195",
+  "original": "9d9cf69bc06b",
   "name": "Muralto",
   "ort": "Muralto",
   "in_ort": "in Muralto",
@@ -20,9 +20,10 @@
     {
       "titel": "Leine",
       "wert": "an Orten mit Publikum",
-      "text": "Es ist verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, Sportplätzen, in öffentlichen Parks und Gärten herumstreunen zu lassen. Besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gehört dein Hund ständig an die Leine. Das Municipio kann Hunden mit einer Beschilderung den Zutritt, auch an der Leine, in bestimmten Zonen, Strassen, öffentlichen Parks oder Gärten verbieten.",
+      "text": "Es ist verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, Sportplätzen, in öffentlichen Parks und Gärten herumstreunen zu lassen. Besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gehört dein Hund ständig an die Leine. Das Municipio kann Hunden mit einer Beschilderung den Zutritt, auch an der Leine, in bestimmten Zonen, Strassen, öffentlichen Parks oder Gärten verbieten. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -36,17 +37,19 @@
     {
       "titel": "Anmeldung",
       "wert": "bei der Gemeinde",
-      "text": "Wenn du mit deinem Hund aus einem anderen Kanton oder aus einem anderen Land nach Muralto ziehst, meldest du ihn sofort der Gemeinde. Läuft der Hund weg, meldest du es sofort den kantonalen und kommunalen Polizeiorganen.",
+      "text": "Wenn du mit deinem Hund aus einem anderen Kanton oder aus einem anderen Land nach Muralto ziehst, meldest du ihn sofort der Gemeinde. Läuft der Hund weg, meldest du es sofort den kantonalen und kommunalen Polizeiorganen. Die Pflicht, das Entlaufen des Hundes sofort zu melden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 3).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     },
     {
       "titel": "Bussen",
       "wert": "CHF 200 bis CHF 20'000",
-      "text": "Verstösse gegen die Hundeverordnung werden mit einer Busse bis CHF 20'000 bestraft. Für die in der Verordnung aufgeführten Verstösse beträgt die Mindestbusse CHF 200: darunter der Hund ohne Leine, das Weglaufen des Hundes, nicht aufgenommener Kot und der Zutritt zu verbotenen Bereichen.",
+      "text": "Verstösse gegen die Hundeverordnung werden mit einer Busse bis CHF 20'000 bestraft. Für die in der Verordnung aufgeführten Verstösse beträgt die Mindestbusse CHF 200: darunter der Hund ohne Leine, das Weglaufen des Hundes, nicht aufgenommener Kot und der Zutritt zu verbotenen Bereichen. Der Höchstbetrag von CHF 20'000 gilt im ganzen Kanton (Legge sui cani, Art. 21).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     }
   ]

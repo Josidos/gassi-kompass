@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2306,
   "uebersetzt_aus": "de",
-  "original": "cf2f41e654b1",
+  "original": "4da46c3e1ad6",
   "name": "Tafers",
   "ort": "Tafers",
   "in_ort": "a Tafers",
@@ -12,9 +12,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "marciapiedi, piazze pubbliche, parchi giochi, aree scolastiche, cimiteri",
-      "text": "Tieni il cane al guinzaglio sul marciapiede e sulle piazze pubbliche, nei parchi giochi accessibili al pubblico, nelle aree scolastiche pubbliche e nei cimiteri. Sono esclusi i cani di assistenza, i cani del progetto di prevenzione delle morsicature e i cani impiegati secondo l'articolo 30 capoverso 2 della legge cantonale sulla detenzione di cani. Nel bosco l'obbligo di guinzaglio vale dal 1° aprile al 15 luglio. Per le riserve naturali restano riservate prescrizioni particolari (regolamento, art. 7 e 8).",
+      "text": "Tieni il cane al guinzaglio sul marciapiede e sulle piazze pubbliche, nei parchi giochi accessibili al pubblico, nelle aree scolastiche pubbliche e nei cimiteri. Sono esclusi i cani di assistenza, i cani del progetto di prevenzione delle morsicature e i cani impiegati secondo l'articolo 30 capoverso 2 della legge cantonale sulla detenzione di cani. Nel bosco l'obbligo di guinzaglio vale dal 1° aprile al 15 luglio. Per le riserve naturali restano riservate prescrizioni particolari (regolamento, art. 7 e 8). L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
-        "fr_tafers_hundereglement"
+        "fr_tafers_hundereglement",
+        "fr_rdch"
       ]
     },
     {
@@ -44,9 +45,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a CHF 1000",
-      "text": "Se lasci vagare il tuo cane, non rispetti l'obbligo di guinzaglio su marciapiedi, piazze, parchi giochi, aree scolastiche o cimiteri, oppure non rimuovi gli escrementi del tuo cane, il Gemeinderat (consiglio comunale) pronuncia, secondo la gravità del caso, una multa da CHF 20 a CHF 1000 con decreto penale. Smaltisci gli escrementi negli appositi impianti del Comune. Se eludi l'imposta comunale sui cani, all'imposta si aggiunge una multa dello stesso ordine. Contro il decreto penale puoi presentare opposizione scritta al Gemeinderat entro 10 giorni (regolamento, art. 9, 14 e 15).",
+      "text": "Se lasci vagare il tuo cane, non rispetti l'obbligo di guinzaglio su marciapiedi, piazze, parchi giochi, aree scolastiche o cimiteri, oppure non rimuovi gli escrementi del tuo cane, il Gemeinderat (consiglio comunale) pronuncia, secondo la gravità del caso, una multa da CHF 20 a CHF 1000 con decreto penale. Smaltisci gli escrementi negli appositi impianti del Comune. Se eludi l'imposta comunale sui cani, all'imposta si aggiunge una multa dello stesso ordine. Contro il decreto penale puoi presentare opposizione scritta al Gemeinderat entro 10 giorni (regolamento, art. 9, 14 e 15). La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_tafers_hundereglement"
+        "fr_tafers_hundereglement",
+        "fr_lco"
       ]
     }
   ]

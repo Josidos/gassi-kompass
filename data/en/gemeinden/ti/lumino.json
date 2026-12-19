@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5010,
   "uebersetzt_aus": "it",
-  "original": "43fde51b65eb",
+  "original": "ce4b7db35b9e",
   "name": "Lumino",
   "ort": "Lumino",
   "in_ort": "in Lumino",
@@ -21,9 +21,11 @@
     {
       "titel": "Leash",
       "wert": "at all times in the built-up area",
-      "text": "It is strictly forbidden to let your dog roam unsupervised in the built-up area of Lumino. A dog of any breed and temperament must therefore be kept on a leash at all times, especially in places frequented by the public or by other animals. In outlying areas or open countryside you must supervise it at all times, call it back and, if appropriate, put it on a leash. For dogs of breeds subject to restrictions, the leash is compulsory in every case. Exceptions may apply, while they are working, to livestock guardian and herding dogs, search and rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs.",
+      "text": "It is strictly forbidden to let your dog roam unsupervised in the built-up area of Lumino. A dog of any breed and temperament must therefore be kept on a leash at all times, especially in places frequented by the public or by other animals. In outlying areas or open countryside you must supervise it at all times, call it back and, if appropriate, put it on a leash. For dogs of breeds subject to restrictions, the leash is compulsory in every case. Exceptions may apply, while they are working, to livestock guardian and herding dogs, search and rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7).",
       "quellen": [
-        "ti_lumino_ordinanza"
+        "ti_lumino_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -52,10 +54,11 @@
     },
     {
       "titel": "Fines",
-      "wert": "from CHF 100 to CHF 10'000",
-      "text": "Anyone who breaks the ordinance risks a fine of up to CHF 10'000. The minimum fine is CHF 100. The Municipio punishes in particular failure to comply with the leash requirement, failure to pick up dog mess and entry into prohibited areas. Status of the ordinance: resolution of the Municipio of 19 January 2026.",
+      "wert": "up to CHF 10'000, dog mess CHF 200 (cantonal fine)",
+      "text": "Anyone who breaks the ordinance risks a fine of up to CHF 10'000. The municipal ordinance of 19 January 2026 sets a minimum fine of CHF 100 for dog mess not picked up. Since 1 January 2026 the cantonal fixed penalty is CHF 200 (Regolamento sui cani (cantonal Dog Regulation), annex). The Municipio punishes in particular failure to comply with the leash requirement, failure to pick up dog mess and entry into prohibited areas. Status of the ordinance: resolution of the Municipio of 19 January 2026.",
       "quellen": [
-        "ti_lumino_ordinanza"
+        "ti_lumino_ordinanza",
+        "ti_rcani"
       ]
     }
   ]

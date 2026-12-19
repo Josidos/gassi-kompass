@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5257,
   "uebersetzt_aus": "it",
-  "original": "fcb3850398d3",
+  "original": "66df1929497a",
   "name": "Morbio Inferiore",
   "ort": "Morbio Inferiore",
   "in_ort": "in Morbio Inferiore",
@@ -11,15 +11,17 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 75 per dog per year",
-      "text": "The municipal council (Municipio) charges owners a fee of CHF 75 per dog every year (Art. 3a, introduced by municipal resolution of 12 May 2014). Invoices are usually issued with a payment deadline of 28 February each year, based on the ANIS database data as at the previous 15 January. For dogs born or brought in during the year, the invoice is issued when the conditions for liability arise. Exempt are owners of dogs under three months old, owners of dogs that died before 1 April, or owners who took possession of the dog after 30 September.",
+      "text": "The municipal council (Municipio) charges owners a fee of CHF 75 per dog every year (Art. 3a, introduced by municipal resolution of 12 May 2014). Invoices are usually issued with a payment deadline of 28 February each year, based on the AMICUS database data (still called ANIS in the ordinance) as at the previous 15 January. For dogs born or brought in during the year, the invoice is issued when the conditions for liability arise. Exempt are owners of dogs under three months old, owners of dogs that died before 1 April, or owners who took possession of the dog after 30 September. Status of the amount: Art. 3a of 2014; no more recent version of the ordinance appears. Since 1 January 2026 the cantonal act leaves municipalities a range of CHF 75 to 125 (Legge sui cani (cantonal Dog Act), Art. 4). The exemption for dogs that died before 1 April or were acquired after 30 September applies throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 5).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Registration",
       "wert": "database, microchip, death within 10 days",
-      "text": "Dogs must be entered in the database in accordance with federal rules. They must have a microchip and the cantonal dog tag (medaglietta cantonale di riconoscimento). Dogs coming from other cantons or other countries following the owner's move must be reported to the municipality immediately. The owner must report the animal's death to the ANIS database within 10 days. The municipal administration of Morbio Inferiore can be reached on 091 695 46 10.",
+      "text": "Dogs must be entered in the database in accordance with federal rules. They must have a microchip and the cantonal dog tag (medaglietta cantonale di riconoscimento). Dogs coming from other cantons or other countries following the owner's move must be reported to the municipality immediately. The owner must report the animal's death to the AMICUS database (still called ANIS in the ordinance) within 10 days. The municipal administration of Morbio Inferiore can be reached on 091 695 46 10.",
       "quellen": [
         "ti_morbioinferiore_ordinanza",
         "ti_morbioinferiore_cani"
@@ -28,9 +30,10 @@
     {
       "titel": "Leash",
       "wert": "at all times, throughout the municipality",
-      "text": "Dogs of any size must be kept on a leash (lead) at all times throughout the municipality (Art. 9). It is forbidden to let dogs roam unsupervised on public land or on private land open to public traffic. Exceptions apply, while they are working in their specific field of use, to livestock guardian and herding dogs, rescue dogs, dogs of the police, the border guard and the army, dogs for disabled people and hunting dogs. The municipal council may designate off-leash areas reserved for dogs, marked out and signposted: dogs may be off the leash there.",
+      "text": "Dogs of any size must be kept on a leash (lead) at all times throughout the municipality (Art. 9). It is forbidden to let dogs roam unsupervised on public land or on private land open to public traffic. Exceptions apply, while they are working in their specific field of use, to livestock guardian and herding dogs, rescue dogs, dogs of the police, the border guard and the army, dogs for disabled people and hunting dogs. The municipal council may designate off-leash areas reserved for dogs, marked out and signposted: dogs may be off the leash there. These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_rcani"
       ]
     },
     {
@@ -52,9 +55,10 @@
     {
       "titel": "Fines",
       "wert": "up to CHF 20'000",
-      "text": "Breaches of the ordinance are punished with a fine of up to a maximum of CHF 20'000, under the cantonal dog act. The municipal council imposes fines on the basis of minimum amounts set in the ordinance, among other things for failing to keep a dog on a leash, failing to pick up dog mess and entering banned areas. The municipal council may increase the amounts where there are aggravating circumstances.",
+      "text": "Breaches of the ordinance are punished with a fine of up to a maximum of CHF 20'000, under the cantonal dog act. The municipal council imposes fines on the basis of minimum amounts set in the ordinance, among other things for failing to keep a dog on a leash, failing to pick up dog mess and entering banned areas. The municipal council may increase the amounts where there are aggravating circumstances. The maximum of CHF 20'000 applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 21).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

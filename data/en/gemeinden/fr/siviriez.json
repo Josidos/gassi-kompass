@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2099,
   "uebersetzt_aus": "fr",
-  "original": "d89ea811faa2",
+  "original": "5aa8b43ddbad",
   "name": "Siviriez",
   "ort": "Siviriez",
   "in_ort": "in Siviriez",
@@ -20,17 +20,20 @@
     {
       "titel": "Dog mess",
       "wert": "pick it up and put it in a Robidog",
-      "text": "According to the municipal regulations on keeping and taxing dogs, you must pick up your dog's mess and put it in a Robidog. It is forbidden to soil public land, in particular to let your dog soil pavements, playgrounds and public walkways. Many Robidog bins are installed in the municipality.",
+      "text": "According to the municipal regulations on keeping and taxing dogs, you must pick up your dog's mess and put it in a Robidog. It is forbidden to soil public land, in particular to let your dog soil pavements, playgrounds and public walkways. Many Robidog bins are installed in the municipality. The duty to pick up dog waste applies throughout the canton (LDCh, art. 37; RDCh, art. 24).",
       "quellen": [
-        "fr_siviriez_chiens"
+        "fr_siviriez_chiens",
+        "fr_ldch",
+        "fr_rdch"
       ]
     },
     {
       "titel": "Stray dogs",
       "wert": "letting a dog roam is forbidden",
-      "text": "According to the municipal regulations on keeping and taxing dogs, you must not let your dog roam on municipal territory. Your dog must also not harm farms, livestock, pets or wild fauna and flora.",
+      "text": "According to the municipal regulations on keeping and taxing dogs, you must not let your dog roam on municipal territory. Your dog must also not harm farms, livestock, pets or wild fauna and flora. Under cantonal law, you must keep your dog under control at all times (LDCh, art. 35 para. 2).",
       "quellen": [
-        "fr_siviriez_chiens"
+        "fr_siviriez_chiens",
+        "fr_ldch"
       ]
     },
     {

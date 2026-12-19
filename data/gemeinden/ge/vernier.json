@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6643,
   "uebersetzt_aus": "fr",
-  "original": "1a8c57b9cc1a",
+  "original": "5be73c4ab26c",
   "name": "Stadt Vernier",
   "ort": "Vernier",
   "in_ort": "in Vernier",
@@ -49,17 +49,19 @@
     {
       "titel": "Leine",
       "wert": "jederzeit, ausser in Freilaufzonen",
-      "text": "Dein Hund ist jederzeit an der Leine zu führen, ausser in den Freilaufzonen. Im Bois-des-Frères gilt vom 1. April bis 15. Juli jedes Jahres Leinenpflicht zum Schutz der Wildtiere. Auch in den Freilaufzonen nimmst du den Kot auf.",
+      "text": "Dein Hund ist jederzeit an der Leine zu führen, ausser in den Freilaufzonen. Im Bois-des-Frères gilt vom 1. April bis 15. Juli jedes Jahres Leinenpflicht zum Schutz der Wildtiere; im Wald gilt das im ganzen Kanton (Règlement d'application de la loi sur les chiens, RChiens, Art. 14 lit. f). Auch in den Freilaufzonen nimmst du den Kot auf.",
       "quellen": [
-        "ge_vernier_chiens"
+        "ge_vernier_chiens",
+        "ge_rchiens"
       ]
     },
     {
       "titel": "Kein Zutritt",
       "wert": "Parks, Rasen, Schulen, Spielplätze",
-      "text": "Hunde sind nicht zugelassen auf Planschbecken und Spielplätzen, in Schulen und auf Pausenplätzen, auf Friedhöfen, in Tierparks und Naturschutzgebieten, in Kirchen und ihren Nebengebäuden, in Veranstaltungssälen, in Spitälern, auf Plätzen, in öffentlichen Bädern und in Lebensmittelgeschäften. Ebenfalls verboten sind Rasen, Blumenbeete, Pflanzungen, Gärten und öffentliche Parks sowie landwirtschaftliche Kulturen.",
+      "text": "Hunde sind nicht zugelassen auf Planschbecken und Spielplätzen, in Schulen und auf Pausenplätzen, auf Friedhöfen, in Tierparks und Naturschutzgebieten, in Kirchen und ihren Nebengebäuden, in Veranstaltungssälen, in Spitälern, auf den Plätzen, in öffentlichen Bädern und in Lebensmittelgeschäften. Ebenfalls verboten sind Rasen, Blumenbeete, Pflanzungen, Gärten und öffentliche Parks sowie landwirtschaftliche Kulturen. Die meisten dieser Verbote gelten im ganzen Kanton (RChiens, Art. 13 Abs. 1); nicht dort stehen die Tierparks, die Plätze sowie Gärten und öffentliche Parks allgemein (der Kanton verbietet nur deren Rasen, Beete und Pflanzungen, Bst. i, und Parks, die per Beschluss bezeichnet sind, Bst. j).",
       "quellen": [
-        "ge_vernier_chiens"
+        "ge_vernier_chiens",
+        "ge_rchiens"
       ]
     },
     {

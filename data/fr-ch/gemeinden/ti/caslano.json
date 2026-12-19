@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5171,
   "uebersetzt_aus": "it",
-  "original": "5f7da8634e93",
+  "original": "66ba40fa0cbf",
   "name": "Caslano",
   "ort": "Caslano",
   "in_ort": "à Caslano",
@@ -13,19 +13,21 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 125 par chien et par an",
-      "text": "La commune perçoit une taxe annuelle de CHF 125 pour chaque chien enregistré dans le registre des chiens avec résidence à Caslano. Elle est payée par le propriétaire du chien, dans les 30 jours suivant la notification. Vous ne payez pas la taxe pour un chien de moins de 3 mois, pour un chien mort avant le 1er avril ou si vous avez pris possession du chien après le 30 septembre. Si le chien est mort avant le 1er avril, vous pouvez demander le remboursement de la taxe payée.",
+      "text": "La commune perçoit une taxe annuelle de CHF 125 pour chaque chien enregistré dans le registre des chiens avec résidence à Caslano. Elle est payée par le propriétaire du chien, dans les 30 jours suivant la notification. Vous ne payez pas la taxe pour un chien de moins de 3 mois, pour un chien mort avant le 1er avril ou si vous avez pris possession du chien après le 30 septembre. Si le chien est mort avant le 1er avril, vous pouvez demander le remboursement de la taxe payée. L'exemption pour les chiens morts avant le 1er avril ou obtenus après le 30 septembre vaut dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 5).",
       "quellen": [
-        "ti_caslano_ordinanza_cani"
+        "ti_caslano_ordinanza_cani",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Laisse",
       "wert": "en permanence, aussi sur la Piazza Lago et sur le sentier du Sassalto",
-      "text": "Il est interdit de laisser vagabonder des chiens sans surveillance sur les rues, places, aires scolaires, terrains de sport et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent être tenus en permanence en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les espaces de liberté pour chiens délimités et signalés, le chien peut être sans laisse. Sur la Piazza Lago et sur le sentier autour du Monte Sassalto, les chiens doivent impérativement être tenus en laisse et vous devez ramasser immédiatement les crottes. État des ordonnances de la Piazza Lago et du Sassalto: 2004 et 2006.",
+      "text": "Il est interdit de laisser vagabonder des chiens sans surveillance sur les rues, places, aires scolaires, terrains de sport et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent être tenus en permanence en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les espaces de liberté pour chiens délimités et signalés, le chien peut être sans laisse. Sur la Piazza Lago et sur le sentier autour du Monte Sassalto, les chiens doivent impérativement être tenus en laisse et vous devez ramasser immédiatement les crottes. État des ordonnances de la Piazza Lago et du Sassalto: 2004 et 2006. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4).",
       "quellen": [
         "ti_caslano_ordinanza_cani",
         "ti_caslano_piazza_lago",
-        "ti_caslano_sassalto"
+        "ti_caslano_sassalto",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -41,11 +43,12 @@
     {
       "titel": "Amendes",
       "wert": "jusqu'à CHF 10 000",
-      "text": "Les infractions à l'ordonnance sur les chiens sont punies d'une amende jusqu'à CHF 10 000, par exemple si le chien n'est pas en laisse, s'il s'échappe ou s'il entre dans des zones interdites. Si vous ne ramassez pas les crottes, l'amende est d'au moins CHF 100. Sur la Piazza Lago et sur le sentier autour du Monte Sassalto, l'amende va de CHF 50 à CHF 2000.",
+      "text": "Les infractions à l'ordonnance sur les chiens sont punies d'une amende jusqu'à CHF 10 000, par exemple si le chien n'est pas en laisse, s'il s'échappe ou s'il entre dans des zones interdites. L'ordonnance communale du 19 mai 2014 indique pour les excréments non ramassés une amende minimale de CHF 100. Depuis le 1er janvier 2026, l'amende d'ordre cantonale est de CHF 200 (Regolamento sui cani (règlement sur les chiens), annexe). Sur la Piazza Lago et sur le sentier autour du Monte Sassalto, l'amende va de CHF 50 à CHF 2000.",
       "quellen": [
         "ti_caslano_ordinanza_cani",
         "ti_caslano_piazza_lago",
-        "ti_caslano_sassalto"
+        "ti_caslano_sassalto",
+        "ti_rcani"
       ]
     }
   ]

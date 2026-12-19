@@ -1,0 +1,43 @@
+{
+  "id": "andwil",
+  "kanton": "sg",
+  "bfs": 3441,
+  "name": "Andwil (SG)",
+  "ort": "Andwil",
+  "in_ort": "in Andwil",
+  "geprueft": "2026-12-19",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 100 pro Hund",
+      "text": "Die Taxe für jeden Hund beträgt CHF 100. Alle Hunde, die mehr als drei Monate alt sind, müssen gemeldet werden.",
+      "quellen": [
+        "sg_andwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Hundekontrollstelle der Gemeinde",
+      "text": "Melde dich bei der Hundekontrollstelle, damit du in der AMICUS Hundedatenbank als Hundehalter erfasst wirst. Alle Hunde, die mehr als drei Monate alt sind, müssen gemeldet werden. Wenn du den Hund nicht mehr hast, genügt eine kurze Mitteilung an die Hundekontrollstelle sowie an die AMICUS Hundedatenbank. Änderungen meldest du ebenfalls der Hundekontrollstelle und AMICUS. Auf der Seite der Gemeinde ist das Einwohneramt mit der Nummer 058 258 33 50 aufgeführt.",
+      "quellen": [
+        "sg_andwil_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Naturschutzzonen",
+      "wert": "im Schutzgebiet Andwilermoos",
+      "text": "Im Schutzgebiet Andwilermoos musst du deinen Hund an der Leine führen. Die Schutzverordnung gilt für das im Plan rot umrandete Gebiet im Eigentum der Ortsgemeinde Andwil. Stand: Der Gemeinderat hat die Schutzverordnung am 10. Dezember 1979 erlassen. Das Volkswirtschaftsdepartement des Kantons St. Gallen hat sie am 18. Mai 1981 genehmigt, mit der Genehmigung trat sie in Kraft.",
+      "quellen": [
+        "sg_andwil_schutzverordnung"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "engeres Schutzgebiet Andwilermoos",
+      "text": "Im engeren Schutzgebiet des Andwilermoos, das im Plan blau umrandet ist, haben Hunde keinen Zutritt. Menschen dürfen dort nur auf den markierten Wegen gehen. Stand: Der Gemeinderat hat die Schutzverordnung am 10. Dezember 1979 erlassen. Das Volkswirtschaftsdepartement des Kantons St. Gallen hat sie am 18. Mai 1981 genehmigt, mit der Genehmigung trat sie in Kraft.",
+      "quellen": [
+        "sg_andwil_schutzverordnung"
+      ]
+    }
+  ]
+}

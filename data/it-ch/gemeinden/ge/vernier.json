@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6643,
   "uebersetzt_aus": "fr",
-  "original": "1a8c57b9cc1a",
+  "original": "5be73c4ab26c",
   "name": "Città di Vernier",
   "ort": "Vernier",
   "in_ort": "a Vernier",
@@ -49,17 +49,19 @@
     {
       "titel": "Guinzaglio",
       "wert": "in ogni momento, fuori dalle aree di svago",
-      "text": "Il tuo cane è tenuto al guinzaglio in ogni momento, salvo nelle aree di svago per cani. Nel Bois-des-Frères vale l'obbligo di guinzaglio dal 1° aprile al 15 luglio di ogni anno per proteggere la fauna. Anche nelle aree di svago raccogli gli escrementi.",
+      "text": "Il tuo cane è tenuto al guinzaglio in ogni momento, salvo nelle aree di svago per cani. Nel Bois-des-Frères vale l'obbligo di guinzaglio dal 1° aprile al 15 luglio di ogni anno per proteggere la fauna; nel bosco vale in tutto il cantone (règlement d'application de la loi sur les chiens, RChiens, art. 14 lett. f). Anche nelle aree di svago raccogli gli escrementi.",
       "quellen": [
-        "ge_vernier_chiens"
+        "ge_vernier_chiens",
+        "ge_rchiens"
       ]
     },
     {
       "titel": "Accesso vietato",
       "wert": "parchi, prati, scuole, parchi giochi",
-      "text": "I cani non sono ammessi nelle piscine per bambini e nei parchi giochi, nelle scuole e nei cortili scolastici, nei cimiteri, nei parchi faunistici e nelle riserve naturali, negli edifici religiosi e nelle loro dipendenze, nelle sale di spettacolo, negli ospedali, sulle piazze, nelle piscine pubbliche e nei negozi di generi alimentari. Sono inoltre vietati i prati, le aiuole, le piantagioni, i giardini e i parchi pubblici come pure le colture agricole.",
+      "text": "I cani non sono ammessi nelle piscine per bambini e nei parchi giochi, nelle scuole e nei cortili scolastici, nei cimiteri, nei parchi faunistici e nelle riserve naturali, negli edifici religiosi e nelle loro dipendenze, nelle sale di spettacolo, negli ospedali, sulle piazze, nelle piscine pubbliche e nei negozi di generi alimentari. Sono inoltre vietati i prati, le aiuole, le piantagioni, i giardini e i parchi pubblici come pure le colture agricole. La maggior parte di questi divieti vale in tutto il cantone (RChiens, art. 13 cpv. 1); non vi figurano i parchi faunistici, le piazze né i giardini e parchi pubblici in generale (il cantone vieta solo i loro prati, aiuole e piantagioni, lett. i, e i parchi designati con decreto, lett. j).",
       "quellen": [
-        "ge_vernier_chiens"
+        "ge_vernier_chiens",
+        "ge_rchiens"
       ]
     },
     {

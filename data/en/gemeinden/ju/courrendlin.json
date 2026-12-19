@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6708,
   "uebersetzt_aus": "fr",
-  "original": "e2b096c9b82e",
+  "original": "0e2ae71d4b25",
   "name": "Courrendlin",
   "ort": "Courrendlin",
   "in_ort": "in Courrendlin",
@@ -13,9 +13,10 @@
     {
       "titel": "Leash",
       "wert": "public roads and spaces open to the public",
-      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land (art. 15 of the regulation).",
+      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land (art. 15 of the regulation). For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
-        "ju_courrendlin_reglement"
+        "ju_courrendlin_reglement",
+        "ju_ochasse"
       ]
     },
     {

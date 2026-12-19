@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6645,
   "uebersetzt_aus": "fr",
-  "original": "af5c37b09c4f",
+  "original": "1ab6756b8ed3",
   "name": "Veyrier",
   "ort": "Veyrier",
   "in_ort": "in Veyrier",
@@ -12,19 +12,21 @@
     {
       "titel": "Hundesteuer",
       "wert": "100 centimes additionnels, Marke kostenlos",
-      "text": "Zusätzlich zur kantonalen Steuer erhebt die Gemeinde centimes additionnels (Gemeindezuschläge): 100 centimes, also 100 % der kantonalen Steuer, jedes Jahr von 2021 bis 2025 laut Tabelle der kantonalen Steuerverwaltung. Für einen ersten Hund waren das CHF 50 mehr. Die Marke bekommst du kostenlos im Gemeindehaus. Bei Verlust oder Zerstörung erhältst du dort für CHF 20 eine neue.",
+      "text": "Zusätzlich zur kantonalen Steuer erhebt die Gemeinde centimes additionnels (Gemeindezuschläge): 100 centimes, also 100 % der kantonalen Steuer, jedes Jahr von 2021 bis 2025 laut Tabelle der kantonalen Steuerverwaltung. Für einen ersten Hund waren das CHF 50 mehr. Die Marke bekommst du kostenlos im Gemeindehaus. Bei Verlust oder Zerstörung erhältst du dort für CHF 20 eine neue. Der Betrag von CHF 20 für eine verlorene Marke gilt im ganzen Kanton (Règlement d'application de la loi sur les chiens, RChiens, Art. 9 Abs. 6).",
       "quellen": [
         "ge_impot_centimes",
         "ge_impot_calcul",
-        "ge_veyrier_regles"
+        "ge_veyrier_regles",
+        "ge_rchiens"
       ]
     },
     {
       "titel": "Leine",
       "wert": "jederzeit auf öffentlichen Strassen und Wegen",
-      "text": "Laut Gemeinde musst du deinen Hund auf öffentlichen Strassen und Wegen jederzeit an der Leine führen. Du verhinderst, dass er den öffentlichen Grund, die Kulturen und die Naturräume verschmutzt, und du sammelst seinen Kot ein.",
+      "text": "Laut Gemeinde musst du deinen Hund auf öffentlichen Strassen und Wegen jederzeit an der Leine führen. In Ortschaften und auf den für den Verkehr offenen öffentlichen Strassen gilt die Leinenpflicht im ganzen Kanton (RChiens, Art. 14 lit. a). Du verhinderst, dass er den öffentlichen Grund, die Kulturen und die Naturräume verschmutzt, und du sammelst seinen Kot ein.",
       "quellen": [
-        "ge_veyrier_regles"
+        "ge_veyrier_regles",
+        "ge_rchiens"
       ]
     },
     {

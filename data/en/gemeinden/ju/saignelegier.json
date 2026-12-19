@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6757,
   "uebersetzt_aus": "fr",
-  "original": "fc985833a70f",
+  "original": "920f1ba48c79",
   "name": "Saignelégier",
   "ort": "Saignelégier",
   "in_ort": "in Saignelégier",
@@ -13,9 +13,10 @@
     {
       "titel": "Leash",
       "wert": "public roads and spaces open to the public",
-      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land (art. 15).",
+      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land (art. 15). For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
-        "ju_saignelegier_reglement"
+        "ju_saignelegier_reglement",
+        "ju_ochasse"
       ]
     },
     {
@@ -29,18 +30,20 @@
     {
       "titel": "Registration",
       "wert": "within 30 days at the municipal administration",
-      "text": "If you acquire a dog, including an additional dog, you register at the municipal administration within 30 days and you go there with your dog to have it entered in the municipal register. If you arrive in the municipality with a dog, you report it when you register at the residents' registration office (contrôle des habitants). You also inform the municipal administration when you stop keeping a dog, for example after its death, a sale or a gift (art. 1 and 3).",
+      "text": "If you acquire a dog, including an additional dog, you register at the municipal administration within 30 days and you go there with your dog to have it entered in the municipal register. If you arrive in the municipality with a dog, you report it when you register at the residents' registration office (contrôle des habitants). You also inform the municipal administration when you stop keeping a dog, for example after its death, a sale or a gift (art. 1 and 3). The 30-day deadline for registering a dog applies throughout the canton (RSJU 645.1, art. 5 para. 1).",
       "quellen": [
-        "ju_saignelegier_reglement"
+        "ju_saignelegier_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Dog tax",
       "wert": "CHF 100 in 2026",
-      "text": "The municipality's table «Quotité et taxes 2026» (rates and fees) sets the dog tax at CHF 100 (farms and others). Anyone living in the municipality who keeps a dog pays the tax, if the dog is more than three months old on 1 May. Assistance dogs and dogs used in a public service are exempt. If you replace a dog during the year, you do not pay a new tax before the next due date, but you report the new dog. If you do not register your dog or do not pay the tax, a penalty tax can reach twice the annual tax (art. 5 and 7 of the regulation).",
+      "text": "The municipality's table «Quotité et taxes 2026» (rates and fees) sets the dog tax at CHF 100 (farms and others). Anyone living in the municipality who keeps a dog pays the tax, if the dog is more than three months old on 1 May. Assistance dogs and dogs used in a public service are exempt. If you replace a dog during the year, you do not pay a new tax before the next due date, but you report the new dog. If you do not register your dog or do not pay the tax, a penalty tax can reach twice the annual tax (art. 5 and 7 of the regulation). The punitive tax of up to twice the annual tax applies throughout the canton (RSJU 645.1, art. 11). The 1 May cut-off date and the minimum age of three months apply throughout the canton (RSJU 645.1, art. 4).",
       "quellen": [
         "ju_saignelegier_taxes",
-        "ju_saignelegier_reglement"
+        "ju_saignelegier_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {

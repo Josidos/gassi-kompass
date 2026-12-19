@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5251,
   "uebersetzt_aus": "it",
-  "original": "2390e5aae596",
+  "original": "a3f64b1e858a",
   "name": "Coldrerio",
   "ort": "Coldrerio",
   "in_ort": "in Coldrerio",
@@ -20,9 +20,11 @@
     {
       "titel": "Leine",
       "wert": "ständig, für Hunde jeder Rasse",
-      "text": "Es ist absolut verboten, deinen Hund unbeaufsichtigt auf öffentlichen Strassen, auf Plätzen, in Schularealen, auf offenen oder eingezäunten Sportplätzen und in öffentlichen Parks und Gärten frei herumlaufen zu lassen. Der Hund, gleich welcher Rasse und welchen Wesens, ist deshalb ständig an der Leine zu führen, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Gefährliche Hunde, also solche mit aggressivem Verhalten, hältst du immer an der Leine und mit Maulkorb, auf öffentlichem Grund ebenso wie auf privatem Grund, der dem öffentlichen Verkehr offensteht. In Randzonen oder auf offenem Land musst du den Hund ständig beaufsichtigen. Ausnahmen können, während des Einsatzes, Herdenschutz- und Hirtenhunde, Rettungshunde, Hunde der Polizei, des Grenzwachtkorps und der Armee, Hunde für Menschen mit Behinderung und Jagdhunde bilden.",
+      "text": "Es ist absolut verboten, deinen Hund unbeaufsichtigt auf öffentlichen Strassen, auf Plätzen, in Schularealen, auf offenen oder eingezäunten Sportplätzen und in öffentlichen Parks und Gärten frei herumlaufen zu lassen. Der Hund, gleich welcher Rasse und welchen Wesens, ist deshalb ständig an der Leine zu führen, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Gefährliche Hunde, also solche mit aggressivem Verhalten, hältst du immer an der Leine und mit Maulkorb, auf öffentlichem Grund ebenso wie auf privatem Grund, der dem öffentlichen Verkehr offensteht. In Randzonen oder auf offenem Land musst du den Hund ständig beaufsichtigen. Ausnahmen können, während des Einsatzes, Herdenschutz- und Hirtenhunde, Rettungshunde, Hunde der Polizei, des Grenzwachtkorps und der Armee, Hunde für Menschen mit Behinderung und Jagdhunde bilden. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7). Die Pflicht zu Leine und Maulkorb für gefährliche Hunde gilt im ganzen Kanton (Legge sui cani, Art. 15 Abs. 2).",
       "quellen": [
-        "ti_coldrerio_ordinanza"
+        "ti_coldrerio_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -44,9 +46,10 @@
     {
       "titel": "Bussen",
       "wert": "bis CHF 20'000, Hundekot ab CHF 250",
-      "text": "Verstösse gegen die Verordnung werden mit Busse bis zu einem Höchstbetrag von CHF 20'000 bestraft. Wird der Kot nicht eingesammelt, beträgt der Mindestbetrag der Busse CHF 250. Der Gemeinderat bestraft insbesondere auch das Nichttragen des Maulkorbs, das Entlaufen des Hundes, die Störung der Ruhe und den Zutritt zu verbotenen Bereichen.",
+      "text": "Verstösse gegen die Verordnung werden mit Busse bis zu einem Höchstbetrag von CHF 20'000 bestraft. Wird der Kot nicht eingesammelt, beträgt der Mindestbetrag der Busse CHF 250. Der Gemeinderat bestraft insbesondere auch das Nichttragen des Maulkorbs, das Entlaufen des Hundes, die Störung der Ruhe und den Zutritt zu verbotenen Bereichen. Der Höchstbetrag von CHF 20'000 gilt im ganzen Kanton (Legge sui cani, Art. 21).",
       "quellen": [
-        "ti_coldrerio_ordinanza"
+        "ti_coldrerio_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {

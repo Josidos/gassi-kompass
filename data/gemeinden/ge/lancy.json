@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6628,
   "uebersetzt_aus": "fr",
-  "original": "bb691dfa8250",
+  "original": "9125b4ff9ce5",
   "name": "Stadt Lancy",
   "ort": "Lancy",
   "in_ort": "in Lancy",
@@ -21,17 +21,20 @@
     {
       "titel": "Leine",
       "wert": "in der Stadt in jedem Fall",
-      "text": "In der Stadt führst du deinen Hund in jedem Fall an der Leine. Im Wald oder auf dem Land behältst du deinen Hund ständig im Blick und kannst ihn jederzeit unter Kontrolle bringen. Ausserhalb des privaten Bereichs sind als gefährlich eingestufte Hunde an der Leine zu führen und tragen einen Maulkorb. Du nimmst den Kot überall auf.",
+      "text": "In der Stadt führst du deinen Hund in jedem Fall an der Leine. Im Wald gilt Leinenpflicht vom 1. April bis 15. Juli und jederzeit, wenn du deinen Hund nicht strikt unter Kontrolle hast; das gilt im ganzen Kanton (Règlement d'application de la loi sur les chiens, RChiens, Art. 14 lit. f). Auf dem Land behältst du deinen Hund ständig im Blick und kannst ihn jederzeit unter Kontrolle bringen. Ausserhalb des privaten Bereichs sind als gefährlich eingestufte Hunde an der Leine zu führen und tragen einen Maulkorb; für Listenhunde gilt das im ganzen Kanton (Loi sur les chiens, LChiens, Art. 24). Du nimmst den Kot überall auf.",
       "quellen": [
-        "ge_lancy_chiens"
+        "ge_lancy_chiens",
+        "ge_rchiens",
+        "ge_lchiens"
       ]
     },
     {
       "titel": "Kein Zutritt",
       "wert": "Pausenplätze, Sportanlagen, Gebäude",
-      "text": "Die Stadt verbietet Hunden den Zutritt zu bestimmten Orten, zum Beispiel zu Pausenplätzen, Sportanlagen und Gebäuden.",
+      "text": "Die Stadt verbietet Hunden den Zutritt zu bestimmten Orten, zum Beispiel zu Pausenplätzen, Sportanlagen und Gebäuden. Für Schulen und ihre Pausenplätze gilt das Verbot im ganzen Kanton (RChiens, Art. 13 Abs. 1 lit. e).",
       "quellen": [
-        "ge_lancy_chiens"
+        "ge_lancy_chiens",
+        "ge_rchiens"
       ]
     },
     {

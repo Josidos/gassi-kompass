@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6643,
   "uebersetzt_aus": "fr",
-  "original": "1a8c57b9cc1a",
+  "original": "5be73c4ab26c",
   "name": "City of Vernier",
   "ort": "Vernier",
   "in_ort": "in the city of Vernier",
@@ -49,17 +49,19 @@
     {
       "titel": "Leash",
       "wert": "at all times, outside off-leash areas",
-      "text": "Your dog is kept on a leash at all times, except in the off-leash areas. In the Bois-des-Frères, a leash is compulsory from 1 April to 15 July each year to protect wildlife. In the off-leash areas too, you pick up the droppings.",
+      "text": "Your dog is kept on a leash at all times, except in the off-leash areas. In the Bois-des-Frères, a leash is compulsory from 1 April to 15 July each year to protect wildlife; in the forest this applies throughout the canton (Règlement d'application de la loi sur les chiens (cantonal dog regulation), RChiens, Art. 14 let. f). In the off-leash areas too, you pick up the droppings.",
       "quellen": [
-        "ge_vernier_chiens"
+        "ge_vernier_chiens",
+        "ge_rchiens"
       ]
     },
     {
       "titel": "No dogs allowed",
       "wert": "parks, lawns, schools, playgrounds",
-      "text": "Dogs are not allowed in paddling pools and playgrounds, in schools and school yards, cemeteries, animal parks and nature reserves, religious buildings and their grounds, performance venues, hospitals, on squares, in public swimming pools and in premises selling food. Lawns, flower beds, plantings, gardens and public parks are also banned, as are agricultural crops.",
+      "text": "Dogs are not allowed in paddling pools and playgrounds, in schools and school yards, cemeteries, animal parks and nature reserves, religious buildings and their grounds, performance venues, hospitals, on public squares, in public swimming pools and in premises selling food. Lawns, flower beds, plantings, gardens and public parks are also banned, as are agricultural crops. Most of these bans apply throughout the canton (RChiens, Art. 13 para. 1); not listed there are the animal parks, public squares, or gardens and public parks in general (the canton only bans their lawns, flower beds and plantings, let. i, and parks designated by order, let. j).",
       "quellen": [
-        "ge_vernier_chiens"
+        "ge_vernier_chiens",
+        "ge_rchiens"
       ]
     },
     {

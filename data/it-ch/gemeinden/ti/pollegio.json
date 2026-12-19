@@ -19,10 +19,11 @@
     {
       "titel": "Guinzaglio",
       "wert": "sull'intero suolo pubblico, parco giochi",
-      "text": "È assolutamente vietato lasciare vagare cani incustoditi sull'intero suolo pubblico. I cani di qualsiasi razza ed indole vanno quindi tenuti costantemente al guinzaglio. Nei parchi, e quindi anche nel parco giochi di Pollegio, i cani vanno tenuti al guinzaglio e non devono invadere le infrastrutture da gioco (ordinanza del 3 giugno 2024). I cani pericolosi, cioè con comportamento aggressivo, tieni sempre al guinzaglio e con la museruola, sull'area pubblica come sull'area privata aperta al pubblico transito. Il Municipio può inoltre proibire l'accesso ai cani, anche al guinzaglio, in determinate zone, strade, parchi o giardini pubblici mediante segnaletica.",
+      "text": "È assolutamente vietato lasciare vagare cani incustoditi sull'intero suolo pubblico. I cani di qualsiasi razza ed indole vanno quindi tenuti costantemente al guinzaglio. Nei parchi, e quindi anche nel parco giochi di Pollegio, i cani vanno tenuti al guinzaglio e non devono invadere le infrastrutture da gioco (ordinanza del 3 giugno 2024). I cani pericolosi, cioè con comportamento aggressivo, tieni sempre al guinzaglio e con la museruola, sull'area pubblica come sull'area privata aperta al pubblico transito. Il Municipio può inoltre proibire l'accesso ai cani, anche al guinzaglio, in determinate zone, strade, parchi o giardini pubblici mediante segnaletica. L'obbligo di guinzaglio e museruola per i cani pericolosi vale in tutto il Cantone (Legge sui cani, art. 15 cpv. 2).",
       "quellen": [
         "ti_pollegio_ordinanza",
-        "ti_pollegio_parco"
+        "ti_pollegio_parco",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -36,10 +37,12 @@
     },
     {
       "titel": "Multe",
-      "wert": "fino a CHF 20'000, guinzaglio CHF 100",
-      "text": "Le infrazioni all'ordinanza sono punite con la multa fino a un importo massimo di CHF 20'000. Se non tieni il cane al guinzaglio dove è obbligatorio, il Municipio prevede una multa di CHF 100. Per la fuga del cane il Municipio prevede prima un ammonimento, poi CHF 50. In tutti i casi l'importo minimo della multa è di CHF 50.",
+      "wert": "fino a CHF 20'000; guinzaglio: multa cantonale CHF 80",
+      "text": "Le infrazioni all'ordinanza sono punite con la multa fino a un importo massimo di CHF 20'000. L'ordinanza comunale del 3 febbraio 2025 indica per il guinzaglio una multa di CHF 100, per la fuga del cane prima un ammonimento, poi CHF 50, e in tutti i casi un importo minimo di CHF 50. Dal 1° gennaio 2026 le multe disciplinari cantonali sono (Regolamento sui cani, allegato): guinzaglio CHF 80, fuga del cane non annunciata CHF 100, escrementi non raccolti CHF 200. Il massimo di CHF 20'000 vale in tutto il Cantone (Legge sui cani, art. 21).",
       "quellen": [
-        "ti_pollegio_ordinanza"
+        "ti_pollegio_ordinanza",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     },
     {

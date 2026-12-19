@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2307,
   "uebersetzt_aus": "de",
-  "original": "e4e7603abff7",
+  "original": "f5b27569b663",
   "name": "Tentlingen",
   "ort": "Tentlingen",
   "in_ort": "a Tentlingen",
@@ -28,9 +28,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "parchi giochi, bosco dal 1° aprile al 15 luglio",
-      "text": "Il tuo cane va tenuto al guinzaglio nei parchi giochi accessibili al pubblico. Nel bosco lo tieni al guinzaglio dal 1° aprile al 15 luglio. Le disposizioni sulle riserve naturali restano riservate. Nello spazio pubblico a Tentlingen non ci sono zone vietate ai cani. Non puoi lasciare vagare il tuo cane sul territorio comunale.",
+      "text": "Il tuo cane va tenuto al guinzaglio nei parchi giochi accessibili al pubblico. Nel bosco lo tieni al guinzaglio dal 1° aprile al 15 luglio. Le disposizioni sulle riserve naturali restano riservate. Nello spazio pubblico a Tentlingen non ci sono zone vietate ai cani. Non puoi lasciare vagare il tuo cane sul territorio comunale. L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
-        "fr_tentlingen_reglement"
+        "fr_tentlingen_reglement",
+        "fr_rdch"
       ]
     },
     {
@@ -44,9 +45,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a CHF 1'000",
-      "text": "In caso di violazioni dell'articolo 4 capoverso 2 (lasciar vagare), dell'articolo 7 (obbligo di guinzaglio nei parchi giochi) e dell'articolo 9 (imbrattamento), l'esecutivo comunale pronuncia, secondo la gravità del caso, una multa da CHF 20 a CHF 1'000 mediante decreto d'accusa. Chi evade l'imposta sui cani paga, oltre all'imposta, una tale multa. Contro il decreto d'accusa puoi presentare opposizione scritta all'esecutivo comunale entro 30 giorni.",
+      "text": "In caso di violazioni dell'articolo 4 capoverso 2 (lasciar vagare), dell'articolo 7 (obbligo di guinzaglio nei parchi giochi) e dell'articolo 9 (imbrattamento), l'esecutivo comunale pronuncia, secondo la gravità del caso, una multa da CHF 20 a CHF 1'000 mediante decreto d'accusa. Chi evade l'imposta sui cani paga, oltre all'imposta, una tale multa. Contro il decreto d'accusa puoi presentare opposizione scritta all'esecutivo comunale entro 30 giorni. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_tentlingen_reglement"
+        "fr_tentlingen_reglement",
+        "fr_lco"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5227,
   "uebersetzt_aus": "it",
-  "original": "04279ebcaa6f",
+  "original": "6ae9a96a5326",
   "name": "Torricella-Taverne",
   "ort": "Torricella-Taverne",
   "in_ort": "à Torricella-Taverne",
@@ -20,9 +20,11 @@
     {
       "titel": "Laisse",
       "wert": "sur les rues, places, parcs et zones scolaires",
-      "text": "Il est interdit de laisser vagabonder des chiens sans surveillance sur les voies publiques, places, zones scolaires, terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent donc être tenus constamment en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Font exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. Dans les zones périphériques ou en pleine campagne, par exemple sur les digues du fleuve Vedeggio, vous devez exercer une surveillance constante sur le chien et, si opportun, utiliser la laisse. Une attention particulière est demandée aux piétons et aux cyclistes.",
+      "text": "Il est interdit de laisser vagabonder des chiens sans surveillance sur les voies publiques, places, zones scolaires, terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent donc être tenus constamment en laisse, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Font exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. Dans les zones périphériques ou en pleine campagne, par exemple sur les digues du fleuve Vedeggio, vous devez exercer une surveillance constante sur le chien et, si opportun, utiliser la laisse. Une attention particulière est demandée aux piétons et aux cyclistes. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7).",
       "quellen": [
-        "ti_torricella_custodia"
+        "ti_torricella_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -43,10 +45,11 @@
     },
     {
       "titel": "Crottes de chien",
-      "wert": "à ramasser, amende minimale CHF 150",
-      "text": "Vous devez ramasser immédiatement, avec les moyens les plus appropriés (sacs en plastique, pelle, etc.), les crottes laissées par votre chien sur le sol public ou ouvert au public, ainsi que dans les prés ou pâturages utilisés à des fins agricoles. Pour cela, vous devez toujours avoir avec vous le matériel nécessaire. Si les crottes ne sont pas ramassées, le montant minimal de l'amende est de CHF 150.",
+      "wert": "à ramasser, amende d'ordre cantonale CHF 200",
+      "text": "Vous devez ramasser immédiatement, avec les moyens les plus appropriés (sacs en plastique, pelle, etc.), les crottes laissées par votre chien sur le sol public ou ouvert au public, ainsi que dans les prés ou pâturages utilisés à des fins agricoles. Pour cela, vous devez toujours avoir avec vous le matériel nécessaire. L'ordonnance communale du 25 octobre 2021 indique pour les excréments non ramassés une amende minimale de CHF 150. Depuis le 1er janvier 2026, l'amende d'ordre cantonale est de CHF 200 (Regolamento sui cani (règlement sur les chiens), annexe).",
       "quellen": [
-        "ti_torricella_custodia"
+        "ti_torricella_custodia",
+        "ti_rcani"
       ]
     }
   ]

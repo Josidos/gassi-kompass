@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6452,
   "uebersetzt_aus": "fr",
-  "original": "1dd29b5f934b",
+  "original": "87aceaee7189",
   "name": "Cressier",
   "ort": "Cressier",
   "in_ort": "in Cressier",
@@ -12,11 +12,12 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 100 pro Hund und Jahr",
-      "text": "Alle Hundehaltenden zahlen für jeden Hund eine jährliche Taxe von CHF 100. Diese Taxe enthält den Anteil der Taxe für den Staat sowie die Kosten für die Registrierung. Stirbt dein Hund, erstattet die Gemeinde die Hälfte der Jahrestaxe zurück, wenn der Tod bis zum 30. Juni eintritt. Nach dem Polizeireglement zahlst du, wenn du im Lauf des Jahres einen Hund erwirbst, vor dem 1. Juli die ganze Taxe und nach dem 30. Juni die halbe Taxe. Nichts ist geschuldet, wenn der bisherige Halter die Taxe für das Jahr schon bezahlt hat oder wenn der Hund aus einer anderen Neuenburger Gemeinde stammt, in der die Taxe schon bezahlt wurde. Fassung des Polizeireglements: 2008.",
+      "text": "Alle Hundehaltenden zahlen für jeden Hund eine jährliche Taxe von CHF 100. Diese Taxe enthält den Anteil der Taxe für den Staat sowie die Kosten für die Registrierung. Stirbt dein Hund, erstattet die Gemeinde die Hälfte der Jahrestaxe zurück, wenn der Tod bis zum 30. Juni eintritt. Wenn du im Lauf des Jahres einen Hund erwirbst, bezahlst du die ganze Taxe, wenn die Zahlungspflicht vor dem 1. Juli entsteht. Entsteht sie nach dem 30. Juni, ist für das Jahr keine Taxe geschuldet (LChiens, Art. 5 Abs. 3). Nichts ist geschuldet, wenn der bisherige Halter die Taxe für das Jahr schon bezahlt hat oder wenn der Hund aus einer anderen Neuenburger Gemeinde stammt, in der die Taxe schon bezahlt wurde. Fassung des Polizeireglements: 2008. Die Halbierung der Taxe bei Tod im ersten Halbjahr gilt im ganzen Kanton (LChiens, Art. 5 Abs. 2).",
       "quellen": [
         "ne_cressier_taxe",
         "ne_cressier_chiens",
-        "ne_cressier_police"
+        "ne_cressier_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -31,17 +32,20 @@
     {
       "titel": "Leine",
       "wert": "im Wald vom 15. April bis 30. Juni, bei fehlender Kontrolle, bissige Hunde",
-      "text": "Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Das ganze Jahr musst du deinen Hund jederzeit mit Stimme oder Geste kontrollieren können. Sonst muss er an der Leine geführt werden. Es ist verboten, deinen Hund streunen zu lassen oder wilde Tiere verfolgen oder jagen zu lassen. Bissige Hunde müssen an der Leine geführt werden und einen Maulkorb tragen. Während der Läufigkeit müssen Hündinnen eingesperrt oder an der Leine geführt werden. Ein Hund, dessen Halter diese Regeln nicht einhält, kann beschlagnahmt und in Verwahrung (fourrière) genommen werden. Fassung des Polizeireglements: 2008.",
+      "text": "Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Das ganze Jahr musst du deinen Hund jederzeit mit Stimme oder Geste kontrollieren können. Sonst muss er an der Leine geführt werden. Es ist verboten, deinen Hund streunen zu lassen oder wilde Tiere verfolgen oder jagen zu lassen. Bissige Hunde müssen an der Leine geführt werden und einen Maulkorb tragen. Während der Läufigkeit müssen Hündinnen eingesperrt oder an der Leine geführt werden. Ein Hund, dessen Halter diese Regeln nicht einhält, kann beschlagnahmt und in Verwahrung (fourrière) genommen werden. Fassung des Polizeireglements: 2008. Die Leinenpflicht im Wald vom 15. April bis 30. Juni gilt im ganzen Kanton (LFS, Art. 21 Abs. 4). Diese Regel gilt im ganzen Kanton: Du musst deinen Hund mit Stimme oder Geste kontrollieren können, sonst gehört er an die Leine (LChiens, Art. 12).",
       "quellen": [
-        "ne_cressier_police"
+        "ne_cressier_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Hundekot",
       "wert": "nicht auf öffentlichem Grund",
-      "text": "Du sorgst dafür, dass dein Hund den öffentlichen Grund nicht verschmutzt. Andernfalls triffst du alle zweckmässigen Massnahmen, um die Stelle wieder zu reinigen. Die Höhe der Busse legt der Gemeinderat (Conseil communal) mit einem Beschluss fest. Wenn das Bellen deines Hundes die Nachbarn stört, wirst du aufgefordert, die nötigen Massnahmen zu ergreifen, damit es aufhört. Fassung des Polizeireglements: 2008.",
+      "text": "Du sorgst dafür, dass dein Hund den öffentlichen Grund nicht verschmutzt. Andernfalls triffst du alle zweckmässigen Massnahmen, um die Stelle wieder zu reinigen. Die Höhe der Busse legt der Gemeinderat (Conseil communal) mit einem Beschluss fest. Wenn das Bellen deines Hundes die Nachbarn stört, wirst du aufgefordert, die nötigen Massnahmen zu ergreifen, damit es aufhört. Fassung des Polizeireglements: 2008. Die Regel zum Bellen gilt im ganzen Kanton (LChiens, Art. 13). Die Regel zur Verschmutzung gilt im ganzen Kanton (LChiens, Art. 14).",
       "quellen": [
-        "ne_cressier_police"
+        "ne_cressier_police",
+        "ne_lchiens"
       ]
     }
   ]

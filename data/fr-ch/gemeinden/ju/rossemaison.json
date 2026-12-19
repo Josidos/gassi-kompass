@@ -11,9 +11,10 @@
     {
       "titel": "Annonce",
       "wert": "à l'administration communale, dans les 30 jours",
-      "text": "Vous vous annoncez à l'administration communale dans les 30 jours à compter du jour où vous êtes entré en possession du chien, pour l'inscrire au registre communal. Si vous prenez domicile dans la commune, vous signalez la détention de votre chien lors de votre enregistrement au contrôle des habitants. Vous informez aussi l'administration communale quand vous cessez de détenir un chien (mort, vente, donation, etc.). Si vous n'annoncez pas votre chien ou ne payez pas la taxe, vous pouvez vous voir infliger une taxe répressive d'au maximum le double du montant de la taxe annuelle (règlement du 30 septembre 2003).",
+      "text": "Vous vous annoncez à l'administration communale dans les 30 jours à compter du jour où vous êtes entré en possession du chien, pour l'inscrire au registre communal. Si vous prenez domicile dans la commune, vous signalez la détention de votre chien lors de votre enregistrement au contrôle des habitants. Vous informez aussi l'administration communale quand vous cessez de détenir un chien (mort, vente, donation, etc.). Si vous n'annoncez pas votre chien ou ne payez pas la taxe, vous pouvez vous voir infliger une taxe répressive d'au maximum le double du montant de la taxe annuelle (règlement du 30 septembre 2003). La taxe répressive jusqu'au double de la taxe annuelle vaut dans tout le canton (RSJU 645.1, art. 11). Le délai de 30 jours pour annoncer un chien vaut dans tout le canton (RSJU 645.1, art. 5 al. 1).",
       "quellen": [
-        "fr_rossemaison_chiens"
+        "ju_rossemaison_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -21,15 +22,16 @@
       "wert": "places de jeux, pataugeoires, cimetières, complexes scolaires",
       "text": "Les chiens sont interdits dans les emplacements de jeux pour enfants, dans les pataugeoires, dans les cimetières et dans les complexes scolaires. Seule exception: les chiens pour personnes handicapées tenus en laisse. Les chiens ne sont pas autorisés dans les commerces de denrées alimentaires, les laboratoires, cuisines et locaux à usage public. Ils peuvent accéder aux bars, cafés et restaurants avec l'accord du tenancier (règlement du 30 septembre 2003).",
       "quellen": [
-        "fr_rossemaison_chiens"
+        "ju_rossemaison_chiens"
       ]
     },
     {
       "titel": "Laisse",
       "wert": "voie publique et espaces ouverts au public",
-      "text": "Tout chien doit être tenu en laisse sur la voie publique, dans les espaces ouverts au public ainsi que sur les domaines privés accessibles au public. Il est interdit de laisser votre chien vagabonder sur le domaine public. Hors voie publique, vous tenez votre chien en permanence sous contrôle; les dispositions sur l'exercice de la chasse et la protection du gibier sont réservées (règlement du 30 septembre 2003).",
+      "text": "Tout chien doit être tenu en laisse sur la voie publique, dans les espaces ouverts au public ainsi que sur les domaines privés accessibles au public. Il est interdit de laisser votre chien vagabonder sur le domaine public. Hors voie publique, vous tenez votre chien en permanence sous contrôle; les dispositions sur l'exercice de la chasse et la protection du gibier sont réservées (règlement du 30 septembre 2003). Pour la forêt, le canton prévoit la même règle: le chien doit pouvoir être maîtrisé en permanence, sinon il doit être tenu en laisse (ordonnance sur la chasse, RSJU 922.111, art. 40 al. 3).",
       "quellen": [
-        "fr_rossemaison_chiens"
+        "ju_rossemaison_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -37,7 +39,7 @@
       "wert": "éliminer les excréments sur la voie publique",
       "text": "Vous prenez des mesures pour que votre chien ne souille pas la voie publique, notamment les trottoirs et les banquettes herbeuses, ainsi que les propriétés privées. Vous éliminez les excréments que votre chien laisse sur la voie publique (règlement du 30 septembre 2003).",
       "quellen": [
-        "fr_rossemaison_chiens"
+        "ju_rossemaison_chiens"
       ]
     },
     {
@@ -45,7 +47,7 @@
       "wert": "CHF 50 à CHF 1'000",
       "text": "En cas de violation avérée des règles du chapitre «Ordre public» du règlement, le conseil communal peut prononcer une amende de CHF 50 à CHF 1'000 contre le détenteur fautif. Ce chapitre contient notamment les règles sur le contrôle du chien, la laisse, les lieux interdits, les excréments et la tranquillité publique (règlement du 30 septembre 2003).",
       "quellen": [
-        "fr_rossemaison_chiens"
+        "ju_rossemaison_chiens"
       ]
     }
   ]

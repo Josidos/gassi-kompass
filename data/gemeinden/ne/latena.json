@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6513,
   "uebersetzt_aus": "fr",
-  "original": "207c247227c6",
+  "original": "18eacabb13e0",
   "name": "Laténa",
   "ort": "Laténa",
   "in_ort": "in Laténa",
@@ -12,10 +12,11 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 100 pro Jahr",
-      "text": "Die jährliche Steuer beträgt CHF 100 pro Hund. Sie umfasst den Anteil des Kantons, jenen der Gemeinde und die Registrierungskosten (RPTEC, Art. 62, vom 11. Dezember 2025, Stand 18. März 2026). Das Polizeireglement sieht für gewisse Hunde eine Befreiung vor, zum Beispiel für Hunde unter drei Monaten, Assistenzhunde und Polizeihunde (Art. 98). Die Steuer ist jährlich und unteilbar. Sie wird um die Hälfte ermässigt, wenn der Hund im ersten Halbjahr stirbt, und es ist keine Steuer geschuldet, wenn die Voraussetzungen im zweiten Halbjahr erfüllt sind (Art. 97).",
+      "text": "Die jährliche Steuer beträgt CHF 100 pro Hund. Sie umfasst den Anteil des Kantons, jenen der Gemeinde und die Registrierungskosten (RPTEC, Art. 62, vom 11. Dezember 2025, Stand 18. März 2026). Das Polizeireglement sieht für gewisse Hunde eine Befreiung vor, zum Beispiel für Hunde unter drei Monaten, Assistenzhunde und Polizeihunde (Art. 98). Die Steuer ist jährlich und unteilbar. Sie wird um die Hälfte ermässigt, wenn der Hund im ersten Halbjahr stirbt, und es ist keine Steuer geschuldet, wenn die Voraussetzungen im zweiten Halbjahr erfüllt sind (Art. 97). Die Halbierung der Taxe bei Tod im ersten Halbjahr gilt im ganzen Kanton (LChiens, Art. 5 Abs. 2).",
       "quellen": [
         "ne_latena_rptec",
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lchiens"
       ]
     },
     {
@@ -30,9 +31,11 @@
     {
       "titel": "Leine",
       "wert": "Seeweg ganzjährig",
-      "text": "Auf dem Seeweg müssen deine Hunde das ganze Jahr über an der Leine geführt werden (Art. 102). Allgemein musst du deinen Hund jederzeit mit Stimme oder Geste unter Kontrolle haben. Sonst muss er an der Leine geführt werden. Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden (Art. 101). Es ist verboten, Hunde streunen oder stöbern zu lassen oder Wildtiere zu verfolgen oder zu jagen.",
+      "text": "Auf dem Seeweg müssen deine Hunde das ganze Jahr über an der Leine geführt werden (Art. 102). Allgemein musst du deinen Hund jederzeit mit Stimme oder Geste unter Kontrolle haben. Sonst muss er an der Leine geführt werden. Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden (Art. 101). Es ist verboten, Hunde streunen oder stöbern zu lassen oder Wildtiere zu verfolgen oder zu jagen. Die Leinenpflicht im Wald vom 15. April bis 30. Juni gilt im ganzen Kanton (LFS, Art. 21 Abs. 4). Diese Regel gilt im ganzen Kanton: Du musst deinen Hund mit Stimme oder Geste kontrollieren können, sonst gehört er an die Leine (LChiens, Art. 12).",
       "quellen": [
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -46,9 +49,10 @@
     {
       "titel": "Hundekot",
       "wert": "nicht verschmutzen, reinigen",
-      "text": "Du sorgst dafür, dass dein Hund weder den öffentlichen Grund noch Wiesen, Weiden und Reben verschmutzt. Andernfalls ergreifst du alle zweckmässigen Massnahmen, um die Stelle zu reinigen. Die Gemeinde stellt die nötigen Mittel für das Einsammeln des Kots bereit (canisettes, Robidog). Zuwiderhandelnde werden im vereinfachten Anzeigeverfahren angezeigt (Art. 104).",
+      "text": "Du sorgst dafür, dass dein Hund weder den öffentlichen Grund noch Wiesen, Weiden und Reben verschmutzt. Andernfalls ergreifst du alle zweckmässigen Massnahmen, um die Stelle zu reinigen. Die Gemeinde stellt die nötigen Mittel für das Einsammeln des Kots bereit (canisettes, Robidog). Zuwiderhandelnde werden im vereinfachten Anzeigeverfahren angezeigt (Art. 104). Die Regel zur Verschmutzung gilt im ganzen Kanton (LChiens, Art. 14).",
       "quellen": [
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lchiens"
       ]
     },
     {

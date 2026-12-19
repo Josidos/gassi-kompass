@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2125,
   "uebersetzt_aus": "fr",
-  "original": "c169575b3fc5",
+  "original": "e3976aa5cc06",
   "name": "Stadt Bulle",
   "ort": "Bulle",
   "in_ort": "in Bulle",
@@ -21,9 +21,10 @@
     {
       "titel": "Leine",
       "wert": "Stadtzentrum, Wohnquartiere, Spiel- und Sportplätze",
-      "text": "Leinenpflicht gilt auf Spielplätzen, in öffentlichen Gärten und Ziergärten, im Stadtzentrum und in den Wohnquartieren sowie auf Sportplätzen. Im Wald gilt Leinenpflicht vom 1. April bis 15. Juli. Die Vorschriften für Naturschutzgebiete bleiben vorbehalten. Für Assistenzhunde gilt das nicht.",
+      "text": "Leinenpflicht gilt auf Spielplätzen, in öffentlichen Gärten und Ziergärten, im Stadtzentrum und in den Wohnquartieren sowie auf Sportplätzen. Im Wald gilt Leinenpflicht vom 1. April bis 15. Juli. Die Vorschriften für Naturschutzgebiete bleiben vorbehalten. Für Assistenzhunde gilt das nicht. Die Leinenpflicht im Wald vom 1. April bis 15. Juli gilt im ganzen Kanton (RDCh, Art. 26 Abs. 1).",
       "quellen": [
-        "fr_bulle_chiens"
+        "fr_bulle_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -45,9 +46,10 @@
     {
       "titel": "Bussen",
       "wert": "CHF 20 bis CHF 1000",
-      "text": "Verstösse gegen die Regeln zur Leine, zu den verbotenen Orten und zur Verschmutzung werden mit einer Busse von CHF 20 bis CHF 1000 bestraft, die der Gemeinderat ausspricht. Du kannst innert zehn Tagen schriftlich Einsprache erheben. Du nimmst den Kot deines Hundes auf und entsorgst ihn in den dafür vorgesehenen Einrichtungen der Gemeinde.",
+      "text": "Verstösse gegen die Regeln zur Leine, zu den verbotenen Orten und zur Verschmutzung werden mit einer Busse von CHF 20 bis CHF 1000 bestraft, die der Gemeinderat ausspricht. Du kannst innert zehn Tagen schriftlich Einsprache erheben. Du nimmst den Kot deines Hundes auf und entsorgst ihn in den dafür vorgesehenen Einrichtungen der Gemeinde. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
-        "fr_bulle_chiens"
+        "fr_bulle_chiens",
+        "fr_lco"
       ]
     }
   ]

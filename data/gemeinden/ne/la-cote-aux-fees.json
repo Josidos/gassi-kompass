@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6504,
   "uebersetzt_aus": "fr",
-  "original": "89bdf9a3332e",
+  "original": "5868a59d47db",
   "name": "La Côte-aux-Fées",
   "ort": "La Côte-aux-Fées",
   "in_ort": "in La Côte-aux-Fées",
@@ -27,9 +27,11 @@
     {
       "titel": "Leine",
       "wert": "Kontrolle per Stimme oder Geste, sonst an der Leine",
-      "text": "In La Côte-aux-Fées musst du deinen Hund jederzeit mit Stimme oder Geste beherrschen können, sonst muss er an der Leine geführt werden. In unmittelbarer Nähe der Schulen und im Wald müssen Hunde vom 15. April bis 30. Juni an der Leine geführt werden. Es ist verboten, Hunde streunen, betteln, wilde Tiere verfolgen oder jagen zu lassen. Erinnerung der Gemeinde vom 28. August 2026.",
+      "text": "In La Côte-aux-Fées musst du deinen Hund jederzeit mit Stimme oder Geste beherrschen können, sonst muss er an der Leine geführt werden. In unmittelbarer Nähe der Schulen und im Wald müssen Hunde vom 15. April bis 30. Juni an der Leine geführt werden. Es ist verboten, Hunde streunen, betteln, wilde Tiere verfolgen oder jagen zu lassen. Erinnerung der Gemeinde vom 28. August 2026. Die Leinenpflicht im Wald vom 15. April bis 30. Juni gilt im ganzen Kanton (LFS, Art. 21 Abs. 4). Diese Regel gilt im ganzen Kanton: Du musst deinen Hund mit Stimme oder Geste kontrollieren können, sonst gehört er an die Leine (LChiens, Art. 12).",
       "quellen": [
-        "ne_lacotefees_rappels"
+        "ne_lacotefees_rappels",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -43,9 +45,10 @@
     {
       "titel": "Hundekot",
       "wert": "öffentlicher Grund muss sauber bleiben",
-      "text": "Achte darauf, dass dein Hund den öffentlichen Grund nicht verschmutzt. Falls er ihn verschmutzt, musst du alle nötigen Massnahmen treffen, um die Stelle zu reinigen. Erinnerung der Gemeinde vom 28. August 2026.",
+      "text": "Achte darauf, dass dein Hund den öffentlichen Grund nicht verschmutzt. Falls er ihn verschmutzt, musst du alle nötigen Massnahmen treffen, um die Stelle zu reinigen. Erinnerung der Gemeinde vom 28. August 2026. Die Regel zur Verschmutzung gilt im ganzen Kanton (LChiens, Art. 14).",
       "quellen": [
-        "ne_lacotefees_rappels"
+        "ne_lacotefees_rappels",
+        "ne_lchiens"
       ]
     }
   ]

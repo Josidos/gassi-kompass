@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6630,
   "uebersetzt_aus": "fr",
-  "original": "7d2e1900b965",
+  "original": "9a382a56de94",
   "name": "Stadt Meyrin",
   "ort": "Meyrin",
   "in_ort": "in Meyrin",
@@ -28,9 +28,10 @@
     {
       "titel": "Anmeldung",
       "wert": "Marke am Guichet Multiservice",
-      "text": "Du holst die Marke das ganze Jahr am Guichet Multiservice (Schalter), rue des Boudines 2. Du legst die Bestätigung der Registrierung in AMICUS vor, die Bestätigung der Haftpflichtversicherung für Hundehaltende des laufenden Jahres und den Impfausweis mit gültiger Tollwutimpfung. Dein Hund trägt am Halsband ein Schild mit Name, Adresse und Telefonnummer der Halterin oder des Halters. Der Ersatz einer verlorenen Marke kostet CHF 20.",
+      "text": "Du holst die Marke das ganze Jahr am Guichet Multiservice (Schalter), rue des Boudines 2. Du legst die Bestätigung der Registrierung in AMICUS vor, die Bestätigung der Haftpflichtversicherung für Hundehaltende des laufenden Jahres und den Impfausweis mit gültiger Tollwutimpfung. Dein Hund trägt am Halsband ein Schild mit Name, Adresse und Telefonnummer der Halterin oder des Halters. Der Ersatz einer verlorenen Marke kostet CHF 20. Dieser Betrag von CHF 20 gilt im ganzen Kanton (Règlement d'application de la loi sur les chiens, RChiens, Art. 9 Abs. 6).",
       "quellen": [
-        "ge_meyrin_medailles"
+        "ge_meyrin_medailles",
+        "ge_rchiens"
       ]
     },
     {

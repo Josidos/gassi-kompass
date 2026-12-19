@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5073,
   "uebersetzt_aus": "it",
-  "original": "eddfa8df885e",
+  "original": "2eca10a5b46e",
   "name": "Giornico",
   "ort": "Giornico",
   "in_ort": "à Giornico",
@@ -12,9 +12,10 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 85 par chien et par an",
-      "text": "La commune perçoit un impôt annuel de CHF 85 pour chaque chien enregistré au registre des chiens. Sur ce montant, CHF 25 vont au fonds de secours aux animaux et CHF 40 au canton. L'impôt doit être payé dans les 30 jours suivant la notification. Il n'est pas dû, entre autres, pour les chiens de moins de 3 mois, pour les chiens morts avant le 1er avril et si vous avez pris le chien après le 30 septembre. État: ordonnance en vigueur depuis le 1er avril 2026.",
+      "text": "La commune perçoit un impôt annuel de CHF 85 pour chaque chien enregistré au registre des chiens. Sur ce montant, CHF 25 vont au fonds de secours aux animaux et CHF 40 au canton. L'impôt doit être payé dans les 30 jours suivant la notification. Il n'est pas dû, entre autres, pour les chiens de moins de 3 mois, pour les chiens morts avant le 1er avril et si vous avez pris le chien après le 30 septembre. État: ordonnance en vigueur depuis le 1er avril 2026. L'exemption pour les chiens morts avant le 1er avril ou obtenus après le 30 septembre vaut dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 5).",
       "quellen": [
-        "ti_giornico_ordinanza"
+        "ti_giornico_ordinanza",
+        "ti_rcani"
       ]
     },
     {
@@ -28,9 +29,10 @@
     {
       "titel": "Laisse",
       "wert": "voies publiques, places, zones scolaires, terrains de sport, parcs et jardins publics",
-      "text": "Vous ne devez pas laisser vagabonder les chiens sans surveillance sur les voies publiques, sur les places, dans les zones scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race doivent être tenus en permanence en laisse. Font exception, pendant leur engagement, les chiens des organes de police, des douanes et de l'armée, les chiens pour personnes handicapées, les chiens de sauvetage et les chiens de chasse. État: ordonnance en vigueur depuis le 1er avril 2026.",
+      "text": "Vous ne devez pas laisser vagabonder les chiens sans surveillance sur les voies publiques, sur les places, dans les zones scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race doivent être tenus en permanence en laisse. Font exception, pendant leur engagement, les chiens des organes de police, des douanes et de l'armée, les chiens pour personnes handicapées, les chiens de sauvetage et les chiens de chasse. État: ordonnance en vigueur depuis le 1er avril 2026. Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7).",
       "quellen": [
-        "ti_giornico_ordinanza"
+        "ti_giornico_ordinanza",
+        "ti_rcani"
       ]
     },
     {

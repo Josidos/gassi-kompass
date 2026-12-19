@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2208,
   "uebersetzt_aus": "fr",
-  "original": "b9b877e1438e",
+  "original": "443d2335d954",
   "name": "Matran",
   "ort": "Matran",
   "in_ort": "a Matran",
@@ -28,9 +28,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "quartieri residenziali, dintorni degli edifici comunali, impianti sportivi, parchi giochi",
-      "text": "Secondo il regolamento comunale, devi tenere il tuo cane al guinzaglio nei quartieri residenziali, nei dintorni degli edifici comunali, nelle aree riservate agli spettatori degli impianti sportivi e nelle vicinanze dei parchi giochi per bambini. Dal 1° aprile al 15 luglio il regolamento prevede l'obbligo di guinzaglio anche nel bosco.",
+      "text": "Secondo il regolamento comunale, devi tenere il tuo cane al guinzaglio nei quartieri residenziali, nei dintorni degli edifici comunali, nelle aree riservate agli spettatori degli impianti sportivi e nelle vicinanze dei parchi giochi per bambini. Dal 1° aprile al 15 luglio il regolamento prevede l'obbligo di guinzaglio anche nel bosco. L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
-        "fr_matran_reglement_chiens"
+        "fr_matran_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -52,9 +53,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a 1'000",
-      "text": "Secondo il regolamento comunale, le violazioni del divieto di lasciare vagare il proprio cane, delle norme sulle aree vietate e sul guinzaglio e di quelle sull'imbrattamento sono passibili, a seconda della gravità del caso, di una multa da CHF 20 a 1'000 inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta comunale sui cani è passibile, oltre al pagamento dell'imposta, di una multa da CHF 20 a 1'000.",
+      "text": "Secondo il regolamento comunale, le violazioni del divieto di lasciare vagare il proprio cane, delle norme sulle aree vietate e sul guinzaglio e di quelle sull'imbrattamento sono passibili, a seconda della gravità del caso, di una multa da CHF 20 a 1'000 inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta comunale sui cani è passibile, oltre al pagamento dell'imposta, di una multa da CHF 20 a 1'000. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_matran_reglement_chiens"
+        "fr_matran_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

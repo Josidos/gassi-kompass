@@ -3,18 +3,19 @@
   "kanton": "vd",
   "bfs": 5827,
   "uebersetzt_aus": "fr",
-  "original": "aa80fbc23736",
+  "original": "7996f469a963",
   "name": "Trey",
   "ort": "Trey",
   "in_ort": "a Trey",
   "karten": [
     {
       "titel": "Tassa sui cani",
-      "wert": "CHF 50 per il Comune, CHF 60 per il Cantone",
-      "text": "La tassa sui cani è dovuta al Comune di Trey (CHF 50 per cane) e al Cantone (CHF 60 per cane). Sulla sua pagina delle imposte il Comune indica un'imposta sui cani di CHF 50 all'anno.",
+      "wert": "CHF 50 per il Comune, CHF 100 per il Cantone",
+      "text": "La tassa sui cani è dovuta al Comune di Trey (CHF 50 per cane) e al Cantone (CHF 100 per cane, iscrizione compresa). Sulla sua pagina delle imposte il Comune indica un'imposta sui cani di CHF 50 all'anno.",
       "quellen": [
         "vd_trey_impots_chiens",
-        "vd_trey_impots"
+        "vd_trey_impots",
+        "vd_impot"
       ]
     },
     {

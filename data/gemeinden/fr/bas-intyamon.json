@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2162,
   "uebersetzt_aus": "fr",
-  "original": "10167cf27bc7",
+  "original": "e284a0b1ec30",
   "name": "Bas-Intyamon",
   "ort": "Bas-Intyamon",
   "in_ort": "in Bas-Intyamon",
@@ -21,9 +21,10 @@
     {
       "titel": "Leine",
       "wert": "im Wald vom 1. April bis 15. Juli",
-      "text": "Vom 1. April bis 15. Juli führst du deinen Hund im Wald an der Leine. Die Vorschriften über Naturschutzgebiete bleiben vorbehalten. Stand des Reglements: 20. April 2010, in Kraft seit dem 26. Mai 2010.",
+      "text": "Vom 1. April bis 15. Juli führst du deinen Hund im Wald an der Leine. Die Vorschriften über Naturschutzgebiete bleiben vorbehalten. Stand des Reglements: 20. April 2010, in Kraft seit dem 26. Mai 2010. Die Leinenpflicht im Wald vom 1. April bis 15. Juli gilt im ganzen Kanton (RDCh, Art. 26 Abs. 1).",
       "quellen": [
-        "fr_bas_intyamon_reglement_chiens"
+        "fr_bas_intyamon_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -45,15 +46,16 @@
     {
       "titel": "Bussen",
       "wert": "von CHF 20 bis CHF 1'000",
-      "text": "Wenn du deinen Hund streunen lässt oder seinen Kot nicht einsammelst, kann dir der Gemeinderat je nach Schwere des Falls mit einem Strafbefehl eine Busse von CHF 20 bis CHF 1'000 auferlegen.",
+      "text": "Wenn du deinen Hund streunen lässt oder seinen Kot nicht einsammelst, kann dir der Gemeinderat je nach Schwere des Falls mit einem Strafbefehl eine Busse von CHF 20 bis CHF 1'000 auferlegen. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
-        "fr_bas_intyamon_reglement_chiens"
+        "fr_bas_intyamon_reglement_chiens",
+        "fr_lco"
       ]
     },
     {
       "titel": "Anmeldung",
       "wert": "bei der Einwohnerkontrolle",
-      "text": "Du meldest dem contrôle des habitants (Einwohnerkontrolle) der Gemeinde jede Änderung, die den Eintrag deines Hundes in der Datenbank ANIS betrifft.",
+      "text": "Du meldest dem contrôle des habitants (Einwohnerkontrolle) der Gemeinde jede Änderung, die den Eintrag deines Hundes in der Datenbank AMICUS (das Reglement nennt sie noch ANIS) betrifft.",
       "quellen": [
         "fr_bas_intyamon_reglement_chiens"
       ]

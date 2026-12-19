@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2041,
   "uebersetzt_aus": "fr",
-  "original": "7db783afd6e2",
+  "original": "0b61622da36f",
   "name": "Saint-Aubin (FR)",
   "ort": "Saint-Aubin",
   "in_ort": "in Saint-Aubin",
@@ -44,9 +44,10 @@
     {
       "titel": "Bussen",
       "wert": "CHF 20 bis 1'000",
-      "text": "Nach dem Polizeireglement (angenommen am 15. Dezember 2008) werden Verstösse gegen das Reglement mit einer Busse von CHF 20 bis 1'000 geahndet.",
+      "text": "Nach dem Polizeireglement (angenommen am 15. Dezember 2008) werden Verstösse gegen das Reglement mit einer Busse von CHF 20 bis 1'000 geahndet. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
-        "fr_saintaubin_police"
+        "fr_saintaubin_police",
+        "fr_lco"
       ]
     }
   ]

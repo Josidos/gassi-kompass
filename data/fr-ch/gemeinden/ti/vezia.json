@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5231,
   "uebersetzt_aus": "it",
-  "original": "eff92dc34b75",
+  "original": "5d2dd527700e",
   "name": "Vezia",
   "ort": "Vezia",
   "in_ort": "à Vezia",
@@ -12,25 +12,30 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 100 par chien et par an",
-      "text": "À Vezia, chaque propriétaire de chien paie une taxe annuelle pour chaque chien détenu. Le montant est de CHF 100 par an pour chaque animal. Ce montant comprend la part cantonale de CHF 40 et CHF 25 pour le Fondo soccorso animali (fonds de secours aux animaux). Le montant a été modifié par décision de la Municipalité du 2 février 2026. La taxe est notifiée aux détenteurs et payable dans un délai de 30 jours. Elle n'est pas calculée au prorata. Vous ne payez pas la taxe si le chien a moins de 3 mois, s'il est mort avant le 1er avril, si vous l'avez pris après le 30 septembre ou si, après un déménagement ou un changement de propriétaire, vous pouvez prouver avoir déjà payé la taxe de l'année en cours dans la commune d'origine. La Municipalité peut prévoir des exemptions dans des cas particuliers.",
+      "text": "À Vezia, chaque propriétaire de chien paie une taxe annuelle pour chaque chien détenu. Le montant est de CHF 100 par an pour chaque animal. Ce montant comprend la part cantonale de CHF 40 et CHF 25 pour le Fondo soccorso animali (fonds de secours aux animaux). Le montant a été modifié par décision de la Municipalité du 2 février 2026. La taxe est notifiée aux détenteurs et payable dans un délai de 30 jours. Elle n'est pas calculée au prorata. Vous ne payez pas la taxe si le chien a moins de 3 mois, s'il est mort avant le 1er avril, si vous l'avez pris après le 30 septembre ou si, après un déménagement ou un changement de propriétaire, vous pouvez prouver avoir déjà payé la taxe de l'année en cours dans la commune d'origine. La Municipalité peut prévoir des exemptions dans des cas particuliers. L'exemption pour les chiens morts avant le 1er avril ou obtenus après le 30 septembre vaut dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 5).",
       "quellen": [
-        "ti_vezia_ordinanza"
+        "ti_vezia_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Annonce",
       "wert": "inscription dans AMICUS, puce électronique",
-      "text": "Les chiens doivent être inscrits dans la base de données AMICUS conformément aux prescriptions fédérales et porter une puce électronique. Si, après un déménagement, vous arrivez avec un chien d'un autre canton ou d'un autre pays, vous l'annoncez immédiatement à la commune. La mort du chien doit être annoncée à la commune par AMICUS dans un délai de 10 jours. Chaque propriétaire doit avoir une assurance responsabilité civile avec une couverture minimale de 3 millions de francs.",
+      "text": "Les chiens doivent être inscrits dans la base de données AMICUS conformément aux prescriptions fédérales et porter une puce électronique. Si, après un déménagement, vous arrivez avec un chien d'un autre canton ou d'un autre pays, vous l'annoncez immédiatement à la commune. La mort du chien doit être annoncée à la commune par AMICUS dans un délai de 10 jours. Chaque propriétaire doit avoir une assurance responsabilité civile avec une couverture minimale de 3 millions de francs. L'obligation d'avoir une assurance responsabilité civile couvrant au moins CHF 3 mio vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 5; Regolamento sui cani (règlement sur les chiens), art. 6).",
       "quellen": [
-        "ti_vezia_ordinanza"
+        "ti_vezia_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Laisse",
       "wert": "rues, places, écoles, terrains de sport, parcs",
-      "text": "Il est absolument interdit de laisser un chien errer sans surveillance sur les voies publiques, les places, dans les zones scolaires, les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent être tenus constamment en laisse dans les lieux fréquentés par le public ou par d'autres animaux. Dans les forêts, les zones périphériques et en pleine campagne, vous devez surveiller constamment votre chien. Vous devez en outre éviter qu'il puisse nuire à d'autres personnes ou animaux ou les importuner, par la surveillance, le rappel et, si opportun, la laisse. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite du bétail, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse.",
+      "text": "Il est absolument interdit de laisser un chien errer sans surveillance sur les voies publiques, les places, dans les zones scolaires, les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent être tenus constamment en laisse dans les lieux fréquentés par le public ou par d'autres animaux. Dans les forêts, les zones périphériques et en pleine campagne, vous devez surveiller constamment votre chien. Vous devez en outre éviter qu'il puisse nuire à d'autres personnes ou animaux ou les importuner, par la surveillance, le rappel et, si opportun, la laisse. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite du bétail, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7).",
       "quellen": [
-        "ti_vezia_ordinanza"
+        "ti_vezia_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {

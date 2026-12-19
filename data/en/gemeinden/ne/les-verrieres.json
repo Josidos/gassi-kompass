@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6511,
   "uebersetzt_aus": "fr",
-  "original": "957a1f7d69dd",
+  "original": "c7425dfa4cc7",
   "name": "Les Verrières",
   "ort": "Les Verrières",
   "in_ort": "in Les Verrières",
@@ -12,9 +12,11 @@
     {
       "titel": "Leash",
       "wert": "public gardens, near schools",
-      "text": "Your dog must be kept on a leash (lead) in public gardens and in the immediate vicinity of schools. From 15 April to 30 June, dogs must also be kept on a leash in the forest. You must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. Female dogs in heat must be confined or kept on a leash. Aggressive dogs must be kept on a leash or wear a muzzle. You must not let your dogs roam, search for, chase or hunt wild animals. Version of the regulations: approved by the Conseil d'Etat on 17 February 2014.",
+      "text": "Your dog must be kept on a leash (lead) in public gardens and in the immediate vicinity of schools. From 15 April to 30 June, dogs must also be kept on a leash in the forest. You must be able to control your dog at all times by voice or gesture. Otherwise, it must be kept on a leash. Female dogs in heat must be confined or kept on a leash. Aggressive dogs must be kept on a leash or wear a muzzle. You must not let your dogs roam, search for, chase or hunt wild animals. Version of the regulations: approved by the Conseil d'Etat on 17 February 2014. The leash requirement in forests from 15 April to 30 June applies throughout the canton (LFS, art. 21 para. 4). This rule applies throughout the canton: you must be able to control your dog by voice or gesture, otherwise it must be kept on a leash (LChiens, art. 12).",
       "quellen": [
-        "ne_lesverrieres_police"
+        "ne_lesverrieres_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -28,17 +30,19 @@
     {
       "titel": "Dog mess",
       "wert": "public gardens and playgrounds",
-      "text": "You must prevent your dog from relieving itself in municipal public gardens and in play areas reserved for children. Elsewhere, you make sure that your dog does not soil public land. If it does, you take all appropriate measures to clean the area. Version of the regulations: approved by the Conseil d'Etat on 17 February 2014.",
+      "text": "You must prevent your dog from relieving itself in municipal public gardens and in play areas reserved for children. Elsewhere, you make sure that your dog does not soil public land. If it does, you take all appropriate measures to clean the area. Version of the regulations: approved by the Conseil d'Etat on 17 February 2014. The rule on fouling applies throughout the canton (LChiens, art. 14).",
       "quellen": [
-        "ne_lesverrieres_police"
+        "ne_lesverrieres_police",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Registration",
       "wert": "at the bureau communal (municipal office)",
-      "text": "If you keep one or more dogs, you must register them with the bureau communal and pay a tax, the terms of which are set by the Conseil communal (municipal council). If you acquire a dog before 1 July, you owe the full tax. After 30 June, you owe half the tax. Version of the regulations: approved by the Conseil d'Etat on 17 February 2014.",
+      "text": "If you keep one or more dogs, you must register them with the bureau communal and pay a tax, the terms of which are set by the Conseil communal (municipal council). If you acquire a dog before 1 July, you owe the full tax. If the obligation to pay arises after 30 June, no tax is due for that year (LChiens, art. 5 para. 3). Version of the regulations: approved by the Conseil d'Etat on 17 February 2014.",
       "quellen": [
-        "ne_lesverrieres_police"
+        "ne_lesverrieres_police",
+        "ne_lchiens"
       ]
     }
   ]

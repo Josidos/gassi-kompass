@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2325,
   "uebersetzt_aus": "fr",
-  "original": "7209ccffc66d",
+  "original": "56ec87b2c006",
   "name": "Châtel-Saint-Denis",
   "ort": "Châtel-Saint-Denis",
   "in_ort": "in Châtel-Saint-Denis",
@@ -23,11 +23,12 @@
     {
       "titel": "Leash",
       "wert": "town centre, residential areas, Vita course",
-      "text": "A leash is compulsory in the town centre, in residential areas and on the Vita course. Assistance dogs and dogs used in the operations listed in cantonal law are not affected. In the forest, a leash is compulsory from 1 April to 15 July. The rules on nature reserves remain unaffected. Version of the regulations: 2021.",
+      "text": "A leash is compulsory in the town centre, in residential areas and on the Vita course. Assistance dogs and dogs used in the operations listed in cantonal law are not affected. In the forest, a leash is compulsory from 1 April to 15 July. The rules on nature reserves remain unaffected. Version of the regulations: 2021. The leash requirement in forests from 1 April to 15 July applies throughout the canton (RDCh, art. 26 para. 1).",
       "quellen": [
         "fr_chatelstdenis_regles",
         "fr_chatelstdenis_chiens",
-        "fr_chatelstdenis_reglements"
+        "fr_chatelstdenis_reglements",
+        "fr_rdch"
       ]
     },
     {
@@ -51,9 +52,10 @@
     {
       "titel": "Fines",
       "wert": "CHF 20 to CHF 1000",
-      "text": "Offences against the rules on stray dogs, on the places where dogs are banned and where a leash is required as set by the Conseil communal, and on fouling are punished, depending on the seriousness of the case, by a fine of CHF 20 to CHF 1000. The Conseil communal imposes it by penal order. You can object in writing to the Conseil communal within ten days of notification. You pick up your dog's droppings and throw them into the municipal facilities provided for this purpose. Version of the regulations: 2021.",
+      "text": "Offences against the rules on stray dogs, on the places where dogs are banned and where a leash is required as set by the Conseil communal, and on fouling are punished, depending on the seriousness of the case, by a fine of CHF 20 to CHF 1000. The Conseil communal imposes it by penal order. You can object in writing to the Conseil communal within ten days of notification. You pick up your dog's droppings and throw them into the municipal facilities provided for this purpose. Version of the regulations: 2021. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_chatelstdenis_chiens"
+        "fr_chatelstdenis_chiens",
+        "fr_lco"
       ]
     }
   ]

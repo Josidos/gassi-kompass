@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2173,
   "uebersetzt_aus": "fr",
-  "original": "b5a754a2755d",
+  "original": "db42daba203c",
   "name": "Autigny",
   "ort": "Autigny",
   "in_ort": "in Autigny",
@@ -28,9 +28,10 @@
     {
       "titel": "Leine",
       "wert": "Wohnquartiere, Umgebung der Gemeindegebäude, Wald vom 1. April bis 15. Juli",
-      "text": "In Wohnquartieren und in der Umgebung der Gemeindegebäude musst du deinen Hund an der Leine führen. Vom 1. April bis 15. Juli gilt die Leinenpflicht auch im Wald. Die Vorschriften über die Naturschutzgebiete bleiben vorbehalten. Stand des Reglements: 15. Dezember 2009, in Kraft seit dem 24. Februar 2010.",
+      "text": "In Wohnquartieren und in der Umgebung der Gemeindegebäude musst du deinen Hund an der Leine führen. Vom 1. April bis 15. Juli gilt die Leinenpflicht auch im Wald. Die Vorschriften über die Naturschutzgebiete bleiben vorbehalten. Stand des Reglements: 15. Dezember 2009, in Kraft seit dem 24. Februar 2010. Die Leinenpflicht im Wald vom 1. April bis 15. Juli gilt im ganzen Kanton (RDCh, Art. 26 Abs. 1).",
       "quellen": [
-        "fr_autigny_reglement_chiens"
+        "fr_autigny_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -52,15 +53,16 @@
     {
       "titel": "Bussen",
       "wert": "CHF 20 bis CHF 1'000",
-      "text": "Wenn du deinen Hund streunen lässt, die Zutrittsverbote oder die Leinenpflicht missachtest oder seinen Kot nicht einsammelst, kann dir der Conseil communal (Gemeinderat) je nach Schwere des Falls mit einem Strafbefehl eine Busse von CHF 20 bis CHF 1'000 auferlegen.",
+      "text": "Wenn du deinen Hund streunen lässt, die Zutrittsverbote oder die Leinenpflicht missachtest oder seinen Kot nicht einsammelst, kann dir der Conseil communal (Gemeinderat) je nach Schwere des Falls mit einem Strafbefehl eine Busse von CHF 20 bis CHF 1'000 auferlegen. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
-        "fr_autigny_reglement_chiens"
+        "fr_autigny_reglement_chiens",
+        "fr_lco"
       ]
     },
     {
       "titel": "Anmeldung",
       "wert": "bei der Einwohnerkontrolle",
-      "text": "Du meldest dem Contrôle des habitants (Einwohnerkontrolle) der Gemeinde jede Änderung, die den Eintrag deines Hundes in der Datenbank ANIS betrifft.",
+      "text": "Du meldest dem Contrôle des habitants (Einwohnerkontrolle) der Gemeinde jede Änderung, die den Eintrag deines Hundes in der Datenbank AMICUS (das Reglement nennt sie noch ANIS) betrifft.",
       "quellen": [
         "fr_autigny_reglement_chiens"
       ]

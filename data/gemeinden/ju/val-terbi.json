@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6730,
   "uebersetzt_aus": "fr",
-  "original": "83ee7bffc401",
+  "original": "6e71c69d1690",
   "name": "Val Terbi",
   "ort": "Val Terbi",
   "in_ort": "in Val Terbi",
@@ -13,9 +13,10 @@
     {
       "titel": "Leine",
       "wert": "öffentliche Strasse und öffentlich zugängliche Räume",
-      "text": "Dein Hund muss auf der öffentlichen Strasse, in öffentlich zugänglichen Räumen und auf privaten, öffentlich zugänglichen Grundstücken an der Leine geführt werden. Ausserhalb der öffentlichen Strasse hältst du deinen Hund ständig unter Kontrolle, unter Vorbehalt der Vorschriften über die Jagd und den Wildschutz. Es ist verboten, deinen Hund auf öffentlichem Grund herumstreunen zu lassen. Du entfernst den Kot, den dein Hund auf der öffentlichen Strasse hinterlässt.",
+      "text": "Dein Hund muss auf der öffentlichen Strasse, in öffentlich zugänglichen Räumen und auf privaten, öffentlich zugänglichen Grundstücken an der Leine geführt werden. Ausserhalb der öffentlichen Strasse hältst du deinen Hund ständig unter Kontrolle, unter Vorbehalt der Vorschriften über die Jagd und den Wildschutz. Es ist verboten, deinen Hund auf öffentlichem Grund herumstreunen zu lassen. Du entfernst den Kot, den dein Hund auf der öffentlichen Strasse hinterlässt. Für den Wald gilt kantonal dieselbe Regel: Der Hund muss ständig beherrschbar sein, sonst ist er an die Leine zu nehmen (Jagdverordnung, RSJU 922.111, Art. 40 Abs. 3).",
       "quellen": [
-        "ju_valterbi_chiens"
+        "ju_valterbi_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -38,9 +39,10 @@
     {
       "titel": "Hundetaxe",
       "wert": "Betrag mit dem Jahresbudget festgelegt",
-      "text": "Wer in der Gemeinde wohnt und einen oder mehrere Hunde hält, zahlt die Taxe. Der Conseil général legt ihre Höhe bei der Genehmigung des Jahresbudgets fest. Nur Hunde, die am 1. Mai älter als drei Monate sind, unterliegen der Taxe. Assistenzhunde und Hunde, die einem öffentlichen Dienst zugeteilt sind, sind davon befreit. Wenn du deinen Hund nicht anmeldest oder die Taxe nicht zahlst, kann eine Strafgebühr höchstens das Doppelte der Jahrestaxe betragen.",
+      "text": "Wer in der Gemeinde wohnt und einen oder mehrere Hunde hält, zahlt die Taxe. Der Conseil général legt ihre Höhe bei der Genehmigung des Jahresbudgets fest. Nur Hunde, die am 1. Mai älter als drei Monate sind, unterliegen der Taxe. Assistenzhunde und Hunde, die einem öffentlichen Dienst zugeteilt sind, sind davon befreit. Wenn du deinen Hund nicht anmeldest oder die Taxe nicht zahlst, kann eine Strafgebühr höchstens das Doppelte der Jahrestaxe betragen. Die Strafsteuer bis zum Doppelten der Jahrestaxe gilt im ganzen Kanton (RSJU 645.1, Art. 11). Der Stichtag 1. Mai und das Mindestalter von drei Monaten gelten im ganzen Kanton (RSJU 645.1, Art. 4).",
       "quellen": [
-        "ju_valterbi_chiens"
+        "ju_valterbi_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

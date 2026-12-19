@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6721,
   "uebersetzt_aus": "fr",
-  "original": "0f8d86c173a4",
+  "original": "29cd9893bce8",
   "name": "Rossemaison",
   "ort": "Rossemaison",
   "in_ort": "a Rossemaison",
@@ -12,9 +12,10 @@
     {
       "titel": "Notifica",
       "wert": "all'amministrazione comunale, entro 30 giorni",
-      "text": "Notifichi il tuo cane all'amministrazione comunale entro 30 giorni dal giorno in cui sei entrato in possesso del cane, per l'iscrizione nel registro comunale. Se ti trasferisci nel Comune, segnali la detenzione del tuo cane al momento della registrazione presso il Contrôle des habitants (controllo abitanti). Informi l'amministrazione comunale anche quando smetti di detenere un cane (morte, vendita, donazione, ecc.). Se non notifichi il tuo cane o non paghi l'imposta, può esserti inflitta una tassa repressiva fino a un massimo del doppio dell'importo dell'imposta annua (regolamento del 30 settembre 2003).",
+      "text": "Notifichi il tuo cane all'amministrazione comunale entro 30 giorni dal giorno in cui sei entrato in possesso del cane, per l'iscrizione nel registro comunale. Se ti trasferisci nel Comune, segnali la detenzione del tuo cane al momento della registrazione presso il Contrôle des habitants (controllo abitanti). Informi l'amministrazione comunale anche quando smetti di detenere un cane (morte, vendita, donazione, ecc.). Se non notifichi il tuo cane o non paghi l'imposta, può esserti inflitta una tassa repressiva fino a un massimo del doppio dell'importo dell'imposta annua (regolamento del 30 settembre 2003). La tassa repressiva fino al doppio della tassa annuale vale in tutto il Cantone (RSJU 645.1, art. 11). Il termine di 30 giorni per annunciare un cane vale in tutto il Cantone (RSJU 645.1, art. 5 cpv. 1).",
       "quellen": [
-        "fr_rossemaison_chiens"
+        "ju_rossemaison_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -22,15 +23,16 @@
       "wert": "aree giochi, piscine per bambini, cimiteri, scuole",
       "text": "I cani sono vietati nelle aree giochi per bambini, nelle piscine per bambini, nei cimiteri e nei complessi scolastici. Fanno eccezione soltanto i cani per persone con disabilità tenuti al guinzaglio. I cani non sono ammessi nei negozi di generi alimentari, nei laboratori, nelle cucine e nei locali a uso pubblico. Possono entrare in bar, caffè e ristoranti con il consenso del gestore (regolamento del 30 settembre 2003).",
       "quellen": [
-        "fr_rossemaison_chiens"
+        "ju_rossemaison_chiens"
       ]
     },
     {
       "titel": "Guinzaglio",
       "wert": "via pubblica, spazi aperti al pubblico",
-      "text": "Ogni cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico nonché sui terreni privati accessibili al pubblico. Non devi lasciare vagare il tuo cane sul suolo pubblico. Fuori dalla via pubblica devi tenere il tuo cane sempre sotto controllo. Le disposizioni sulla caccia e sulla protezione della selvaggina restano riservate (regolamento del 30 settembre 2003).",
+      "text": "Ogni cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico nonché sui terreni privati accessibili al pubblico. Non devi lasciare vagare il tuo cane sul suolo pubblico. Fuori dalla via pubblica devi tenere il tuo cane sempre sotto controllo. Le disposizioni sulla caccia e sulla protezione della selvaggina restano riservate (regolamento del 30 settembre 2003). Per il bosco il Cantone prevede la stessa regola: il cane deve poter essere controllato in permanenza, altrimenti va tenuto al guinzaglio (ordinanza sulla caccia, RSJU 922.111, art. 40 cpv. 3).",
       "quellen": [
-        "fr_rossemaison_chiens"
+        "ju_rossemaison_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -38,7 +40,7 @@
       "wert": "eliminare gli escrementi sulla via pubblica",
       "text": "Prendi misure affinché il tuo cane non sporchi la via pubblica, in particolare i marciapiedi e le banchine erbose, e le proprietà private. Elimini gli escrementi che il tuo cane lascia sulla via pubblica (regolamento del 30 settembre 2003).",
       "quellen": [
-        "fr_rossemaison_chiens"
+        "ju_rossemaison_chiens"
       ]
     },
     {
@@ -46,7 +48,7 @@
       "wert": "da CHF 50 a CHF 1'000",
       "text": "In caso di violazione accertata delle regole del capitolo «Ordre public» (ordine pubblico) del regolamento, il Consiglio comunale può pronunciare una multa da CHF 50 a CHF 1'000 contro il detentore inadempiente. Questo capitolo contiene in particolare le regole sul controllo del cane, sul guinzaglio, sui luoghi vietati, sugli escrementi e sulla quiete pubblica (regolamento del 30 settembre 2003).",
       "quellen": [
-        "fr_rossemaison_chiens"
+        "ju_rossemaison_chiens"
       ]
     }
   ]

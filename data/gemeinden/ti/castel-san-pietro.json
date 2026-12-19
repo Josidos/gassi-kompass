@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5249,
   "uebersetzt_aus": "it",
-  "original": "3c04aa7d064e",
+  "original": "f3caa84e9630",
   "name": "Castel San Pietro",
   "ort": "Castel San Pietro",
   "in_ort": "in Castel San Pietro",
@@ -20,9 +20,11 @@
     {
       "titel": "Leine",
       "wert": "auf Strassen, Plätzen, in Parks und auf Schularealen",
-      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen sowie in öffentlichen Parks und Gärten streunen zu lassen. Hunde jeder Rasse, Grösse und jeden Wesens müssen deshalb ständig an der Leine geführt werden, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden. Ausgenommen sind im Einsatz Herdenschutz- und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderung sowie Jagdhunde. Der Gemeinderat (Municipio) kann abgegrenzte und beschilderte Freilaufzonen festlegen: Dort dürfen Hunde ohne Leine sein.",
+      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen sowie in öffentlichen Parks und Gärten streunen zu lassen. Hunde jeder Rasse, Grösse und jeden Wesens müssen deshalb ständig an der Leine geführt werden, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden. Ausgenommen sind im Einsatz Herdenschutz- und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderung sowie Jagdhunde. Der Gemeinderat (Municipio) kann abgegrenzte und beschilderte Freilaufzonen festlegen: Dort dürfen Hunde ohne Leine sein. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_castelsanpietro_ordinanza"
+        "ti_castelsanpietro_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -44,9 +46,11 @@
     {
       "titel": "Anmeldung bei der Gemeinde",
       "wert": "Pflicht für Hundehaltende",
-      "text": "Hundehaltende müssen den Hund bei der Gemeinde anmelden. Wer zum ersten Mal einen Hund hält, muss nachweisen, dass er den Grundkurs für die Hundehaltung besucht und eine Haftpflichtversicherung mit einer Mindestsumme von drei Millionen Franken abgeschlossen hat.",
+      "text": "Hundehaltende müssen den Hund bei der Gemeinde anmelden. Wer zum ersten Mal einen Hund hält, muss nachweisen, dass er den Grundkurs für die Hundehaltung besucht und eine Haftpflichtversicherung mit einer Mindestsumme von drei Millionen Franken abgeschlossen hat. Die Pflicht zu Grundkurs und Haftpflichtversicherung bei der Anmeldung gilt im ganzen Kanton (Legge sui cani, Art. 5 und 11a; Regolamento sui cani, Art. 3 und 6).",
       "quellen": [
-        "ti_castelsanpietro_ordinanza"
+        "ti_castelsanpietro_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     }
   ]

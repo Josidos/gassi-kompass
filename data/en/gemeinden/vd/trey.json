@@ -3,18 +3,19 @@
   "kanton": "vd",
   "bfs": 5827,
   "uebersetzt_aus": "fr",
-  "original": "aa80fbc23736",
+  "original": "7996f469a963",
   "name": "Trey",
   "ort": "Trey",
   "in_ort": "in Trey",
   "karten": [
     {
       "titel": "Dog tax",
-      "wert": "CHF 50 for the municipality, CHF 60 for the canton",
-      "text": "The dog tax is owed to the municipality of Trey (CHF 50 per dog) and to the canton (CHF 60 per dog). On its tax page the municipality gives a dog tax of CHF 50 per year.",
+      "wert": "CHF 50 for the municipality, CHF 100 for the canton",
+      "text": "The dog tax is owed to the municipality of Trey (CHF 50 per dog) and to the canton (CHF 100 per dog, registration included). On its tax page the municipality gives a dog tax of CHF 50 per year.",
       "quellen": [
         "vd_trey_impots_chiens",
-        "vd_trey_impots"
+        "vd_trey_impots",
+        "vd_impot"
       ]
     },
     {

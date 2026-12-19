@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5324,
   "uebersetzt_aus": "it",
-  "original": "9c3f33db446b",
+  "original": "157cf0c351f0",
   "name": "Avegno Gordevio",
   "ort": "Avegno Gordevio",
   "in_ort": "in Avegno Gordevio",
@@ -19,9 +19,11 @@
     {
       "titel": "Leine",
       "wert": "auf öffentlichen Strassen, Plätzen und in Parks",
-      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen sowie in öffentlichen Parks und Gärten streunen zu lassen. Hunde jeder Rasse und jeden Wesens müssen ständig an der Leine geführt werden, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden. Ausgenommen sind im Einsatz zum Beispiel Herdenschutz- und Hütehunde, Rettungshunde, Polizeihunde und Hunde für Menschen mit Behinderung.",
+      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen sowie in öffentlichen Parks und Gärten streunen zu lassen. Hunde jeder Rasse und jeden Wesens müssen ständig an der Leine geführt werden, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden. Ausgenommen sind im Einsatz zum Beispiel Herdenschutz- und Hütehunde, Rettungshunde, Polizeihunde und Hunde für Menschen mit Behinderung. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_avegnogordevio_custodia"
+        "ti_avegnogordevio_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {

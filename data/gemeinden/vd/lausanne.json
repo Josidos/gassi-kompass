@@ -3,7 +3,7 @@
   "kanton": "vd",
   "bfs": 5586,
   "uebersetzt_aus": "fr",
-  "original": "a8c995ffc394",
+  "original": "256a6aaa00b0",
   "name": "Stadt Lausanne",
   "ort": "Lausanne",
   "in_ort": "in Lausanne",
@@ -30,9 +30,10 @@
     {
       "titel": "Leine",
       "wert": "gemäss Schildern, Freilaufzonen in den Parks",
-      "text": "Die meisten Parks und fast alle Quartiere haben Freilaufzonen für Hunde. Die Karte der Stadt unterscheidet drei Arten von Zonen: an der Leine, je nach Jahreszeit an der Leine, für Hunde verboten. Sie dient nur zur Orientierung, massgebend sind allein die amtlichen Schilder. Die Leinenpflicht vom 1. April bis 15. Juli gilt auch in den Wäldern der Stadt, am Waldrand und auf den angrenzenden Wiesen.",
+      "text": "Die meisten Parks und fast alle Quartiere haben Freilaufzonen für Hunde. Die Karte der Stadt unterscheidet drei Arten von Zonen: an der Leine, je nach Jahreszeit an der Leine, für Hunde verboten. Sie dient nur zur Orientierung, massgebend sind allein die amtlichen Schilder. Die Leinenpflicht vom 1. April bis 15. Juli gilt auch in den Wäldern der Stadt, am Waldrand und auf den angrenzenden Wiesen. Die Leinenpflicht im Wald vom 1. April bis 15. Juli gilt im ganzen Kanton (Règlement d'application de la loi sur la faune, RLFaune, Art. 7b).",
       "quellen": [
-        "vd_lausanne_zones"
+        "vd_lausanne_zones",
+        "vd_rlfaune"
       ]
     }
   ]

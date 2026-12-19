@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6452,
   "uebersetzt_aus": "fr",
-  "original": "1dd29b5f934b",
+  "original": "87aceaee7189",
   "name": "Cressier",
   "ort": "Cressier",
   "in_ort": "a Cressier",
@@ -12,11 +12,12 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 100 per cane all'anno",
-      "text": "Tutti i detentori di cani pagano una tassa annuale di CHF 100 per ogni cane. Questa tassa comprende la quota dovuta allo Stato e le spese di registrazione. Se il tuo cane muore, il Comune rimborsa metà della tassa annuale se il decesso avviene entro il 30 giugno. Secondo il regolamento di polizia, se prendi un cane nel corso dell'anno, paghi l'intera tassa prima del 1° luglio e metà tassa dopo il 30 giugno. Non è dovuto nulla se il precedente detentore ha già pagato la tassa dell'anno o se il cane proviene da un altro Comune neocastellano in cui la tassa è già stata pagata. Versione del regolamento di polizia: 2008.",
+      "text": "Tutti i detentori di cani pagano una tassa annuale di CHF 100 per ogni cane. Questa tassa comprende la quota dovuta allo Stato e le spese di registrazione. Se il tuo cane muore, il Comune rimborsa metà della tassa annuale se il decesso avviene entro il 30 giugno. Se prendi un cane nel corso dell'anno, paghi l'intera tassa se l'obbligo di pagare sorge prima del 1° luglio. Se sorge dopo il 30 giugno, per l'anno non è dovuta alcuna tassa (LChiens, art. 5 cpv. 3). Non è dovuto nulla se il precedente detentore ha già pagato la tassa dell'anno o se il cane proviene da un altro Comune neocastellano in cui la tassa è già stata pagata. Versione del regolamento di polizia: 2008. La riduzione della tassa a metà in caso di morte nel primo semestre vale in tutto il Cantone (LChiens, art. 5 cpv. 2).",
       "quellen": [
         "ne_cressier_taxe",
         "ne_cressier_chiens",
-        "ne_cressier_police"
+        "ne_cressier_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -31,17 +32,20 @@
     {
       "titel": "Guinzaglio",
       "wert": "nel bosco dal 15 aprile al 30 giugno, senza controllo, cani aggressivi",
-      "text": "Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco. Tutto l'anno devi poter controllare il tuo cane in ogni momento con la voce o con un gesto. Altrimenti deve essere tenuto al guinzaglio. È vietato lasciare vagare il tuo cane o lasciargli inseguire o cacciare animali selvatici. I cani aggressivi devono essere tenuti al guinzaglio e portare la museruola. Durante il calore le femmine devono essere rinchiuse o tenute al guinzaglio. Un cane il cui detentore non rispetta queste regole può essere sequestrato e messo in custodia (fourrière). Versione del regolamento di polizia: 2008.",
+      "text": "Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco. Tutto l'anno devi poter controllare il tuo cane in ogni momento con la voce o con un gesto. Altrimenti deve essere tenuto al guinzaglio. È vietato lasciare vagare il tuo cane o lasciargli inseguire o cacciare animali selvatici. I cani aggressivi devono essere tenuti al guinzaglio e portare la museruola. Durante il calore le femmine devono essere rinchiuse o tenute al guinzaglio. Un cane il cui detentore non rispetta queste regole può essere sequestrato e messo in custodia (fourrière). Versione del regolamento di polizia: 2008. L'obbligo del guinzaglio nel bosco dal 15 aprile al 30 giugno vale in tutto il Cantone (LFS, art. 21 cpv. 4). Questa regola vale in tutto il Cantone: devi poter controllare il tuo cane con la voce o con un gesto, altrimenti va tenuto al guinzaglio (LChiens, art. 12).",
       "quellen": [
-        "ne_cressier_police"
+        "ne_cressier_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Escrementi",
       "wert": "non sul suolo pubblico",
-      "text": "Ti assicuri che il tuo cane non sporchi il suolo pubblico. Altrimenti prendi tutte le misure utili per pulire il luogo. L'importo della multa è fissato da un decreto del Conseil communal (esecutivo comunale). Se l'abbaiare del tuo cane disturba i vicini, sei invitato a prendere le misure necessarie per farlo cessare. Versione del regolamento di polizia: 2008.",
+      "text": "Ti assicuri che il tuo cane non sporchi il suolo pubblico. Altrimenti prendi tutte le misure utili per pulire il luogo. L'importo della multa è fissato da un decreto del Conseil communal (esecutivo comunale). Se l'abbaiare del tuo cane disturba i vicini, sei invitato a prendere le misure necessarie per farlo cessare. Versione del regolamento di polizia: 2008. La regola sull'abbaiare vale in tutto il Cantone (LChiens, art. 13). La regola sull'insudiciamento vale in tutto il Cantone (LChiens, art. 14).",
       "quellen": [
-        "ne_cressier_police"
+        "ne_cressier_police",
+        "ne_lchiens"
       ]
     }
   ]

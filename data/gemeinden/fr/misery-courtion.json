@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2272,
   "uebersetzt_aus": "fr",
-  "original": "2c53682bdd36",
+  "original": "7f635fc1a7f8",
   "name": "Misery-Courtion",
   "ort": "Misery-Courtion",
   "in_ort": "in Misery-Courtion",
@@ -29,10 +29,11 @@
     {
       "titel": "Leine",
       "wert": "Wohnquartiere, Spiel- und Sportplätze, Wald",
-      "text": "In Wohnquartieren und auf Spiel- und Sportplätzen führst du deinen Hund an der Leine. Vom 1. April bis 15. Juli führst du ihn auch im Wald an der Leine. Die Vorschriften für Naturschutzgebiete bleiben vorbehalten. Du darfst deinen Hund auf dem Gemeindegebiet nicht streunen lassen. An den genannten Orten in der Gemeinde gilt die Leinenpflicht weder für Assistenzhunde noch für Hunde, die bei den in Art. 30 Abs. 2 LDCh (Gesetz über die Hundehaltung) aufgeführten Einsätzen eingesetzt werden.",
+      "text": "In Wohnquartieren und auf Spiel- und Sportplätzen führst du deinen Hund an der Leine. Vom 1. April bis 15. Juli führst du ihn auch im Wald an der Leine. Die Vorschriften für Naturschutzgebiete bleiben vorbehalten. Du darfst deinen Hund auf dem Gemeindegebiet nicht streunen lassen. An den genannten Orten in der Gemeinde gilt die Leinenpflicht weder für Assistenzhunde noch für Hunde, die bei den in Art. 30 Abs. 2 LDCh (Gesetz über die Hundehaltung) aufgeführten Einsätzen eingesetzt werden. Die Leinenpflicht im Wald vom 1. April bis 15. Juli gilt im ganzen Kanton (RDCh, Art. 26 Abs. 1).",
       "quellen": [
         "fr_miserycourtion_reglement_chiens",
-        "fr_miserycourtion_forets"
+        "fr_miserycourtion_forets",
+        "fr_rdch"
       ]
     },
     {
@@ -54,9 +55,10 @@
     {
       "titel": "Bussen",
       "wert": "20 bis 1'000 Franken",
-      "text": "Bei Verstössen gegen das Verbot, den Hund streunen zu lassen (Art. 4 Abs. 2), gegen die Vorschriften über Zutrittsverbote und Leinenpflicht (Art. 7) und gegen die Vorschrift über Verschmutzungen (Art. 9) kann der Gemeinderat je nach Schwere des Falls eine Busse von 20 bis 1'000 Franken verhängen. Wer die Hundesteuer hinterzieht, kann zusätzlich zur Steuer mit einer Busse von 20 bis 1'000 Franken bestraft werden.",
+      "text": "Bei Verstössen gegen das Verbot, den Hund streunen zu lassen (Art. 4 Abs. 2), gegen die Vorschriften über Zutrittsverbote und Leinenpflicht (Art. 7) und gegen die Vorschrift über Verschmutzungen (Art. 9) kann der Gemeinderat je nach Schwere des Falls eine Busse von 20 bis 1'000 Franken verhängen. Wer die Hundesteuer hinterzieht, kann zusätzlich zur Steuer mit einer Busse von 20 bis 1'000 Franken bestraft werden. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
-        "fr_miserycourtion_reglement_chiens"
+        "fr_miserycourtion_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

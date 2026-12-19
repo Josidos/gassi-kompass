@@ -3,7 +3,7 @@
   "kanton": "vd",
   "bfs": 5586,
   "uebersetzt_aus": "fr",
-  "original": "a8c995ffc394",
+  "original": "256a6aaa00b0",
   "name": "Città di Losanna",
   "ort": "Losanna",
   "in_ort": "a Losanna",
@@ -30,9 +30,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "secondo la segnaletica, aree di svago nei parchi",
-      "text": "La maggior parte dei parchi e quasi tutti i quartieri dispongono di aree di svago per cani. La carta della Città distingue tre tipi di zone: al guinzaglio, al guinzaglio secondo la stagione, vietato ai cani. È indicativa, fa stato solo la segnaletica ufficiale. L'obbligo di guinzaglio dal 1° aprile al 15 luglio vale anche nei boschi in città, al margine del bosco e nei prati adiacenti.",
+      "text": "La maggior parte dei parchi e quasi tutti i quartieri dispongono di aree di svago per cani. La carta della Città distingue tre tipi di zone: al guinzaglio, al guinzaglio secondo la stagione, vietato ai cani. È indicativa, fa stato solo la segnaletica ufficiale. L'obbligo di guinzaglio dal 1° aprile al 15 luglio vale anche nei boschi in città, al margine del bosco e nei prati adiacenti. L'obbligo di guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il cantone (règlement d'application de la loi sur la faune, RLFaune, art. 7b).",
       "quellen": [
-        "vd_lausanne_zones"
+        "vd_lausanne_zones",
+        "vd_rlfaune"
       ]
     }
   ]

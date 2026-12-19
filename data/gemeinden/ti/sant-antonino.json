@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5017,
   "uebersetzt_aus": "it",
-  "original": "629f9bcefe41",
+  "original": "51821ac53835",
   "name": "Sant'Antonino",
   "ort": "Sant'Antonino",
   "in_ort": "in Sant'Antonino",
@@ -13,17 +13,20 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 110 pro Hund und Jahr",
-      "text": "In Sant'Antonino beträgt die Hundesteuer CHF 110 pro Jahr und Hund. Der Betrag umfasst CHF 65 Kantonsanteil. Du bezahlst sie nicht, wenn der Hund jünger als 3 Monate ist, wenn der Hund vor dem 1. April gestorben ist oder wenn du den Hund nach dem 30. September erhalten hast. Nach einem Wechsel des Wohnorts oder des Eigentums am Hund bezahlst du sie nicht, wenn du nachweist, dass du sie schon in der Herkunftsgemeinde bezahlt hast. Es werden keine anteilsmässigen Steuern berechnet. Stand der Verordnung: in Kraft seit 15. Mai 2026.",
+      "text": "In Sant'Antonino beträgt die Hundesteuer CHF 110 pro Jahr und Hund. Der Betrag umfasst CHF 65 Kantonsanteil. Du bezahlst sie nicht, wenn der Hund jünger als 3 Monate ist, wenn der Hund vor dem 1. April gestorben ist oder wenn du den Hund nach dem 30. September erhalten hast. Nach einem Wechsel des Wohnorts oder des Eigentums am Hund bezahlst du sie nicht, wenn du nachweist, dass du sie schon in der Herkunftsgemeinde bezahlt hast. Es werden keine anteilsmässigen Steuern berechnet. Stand der Verordnung: in Kraft seit 15. Mai 2026. Die Befreiung für Hunde, die vor dem 1. April gestorben sind oder nach dem 30. September übernommen wurden, gilt im ganzen Kanton (Regolamento sui cani, Art. 5).",
       "quellen": [
-        "ti_santantonino_ordinanza"
+        "ti_santantonino_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Leine",
       "wert": "Strassen, Plätze, Schulen, Sportplätze, Parks",
-      "text": "Es ist strikt verboten, deinen Hund unbeaufsichtigt auf öffentlichen Strassen und Plätzen, auf Schularealen, auf offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Anlagen frei herumlaufen zu lassen. Der Hund, gleich welcher Rasse und welchen Wesens, gehört deshalb ständig an die Leine, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. In Randgebieten oder auf offenem Land musst du ihn ständig beaufsichtigen, zurückrufen und, wenn angebracht, an die Leine nehmen. Ausnahmen können während ihres Einsatzes die Herdenschutz- und Hütehunde, die Rettungshunde, die Hunde der Polizei, des Grenzwachtkorps und der Armee, die Hunde für Menschen mit Behinderungen und die Jagdhunde sein.",
+      "text": "Es ist strikt verboten, deinen Hund unbeaufsichtigt auf öffentlichen Strassen und Plätzen, auf Schularealen, auf offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Anlagen frei herumlaufen zu lassen. Der Hund, gleich welcher Rasse und welchen Wesens, gehört deshalb ständig an die Leine, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. In Randgebieten oder auf offenem Land musst du ihn ständig beaufsichtigen, zurückrufen und, wenn angebracht, an die Leine nehmen. Ausnahmen können während ihres Einsatzes die Herdenschutz- und Hütehunde, die Rettungshunde, die Hunde der Polizei, des Grenzwachtkorps und der Armee, die Hunde für Menschen mit Behinderungen und die Jagdhunde sein. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_santantonino_ordinanza"
+        "ti_santantonino_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -53,9 +56,10 @@
     {
       "titel": "Bussen",
       "wert": "bis CHF 20'000",
-      "text": "Wer gegen die Verordnung verstösst, riskiert eine Busse bis CHF 20'000. Das Municipio verhängt Ordnungsbussen gestützt auf den Anhang des kantonalen Hundereglements. Für Verstösse, die dieser Anhang nicht erfasst, beträgt der Mindestbetrag der Busse CHF 100. Stand der Verordnung: in Kraft seit 15. Mai 2026.",
+      "text": "Wer gegen die Verordnung verstösst, riskiert eine Busse bis CHF 20'000. Das Municipio verhängt Ordnungsbussen gestützt auf den Anhang des kantonalen Hundereglements. Für Verstösse, die dieser Anhang nicht erfasst, beträgt der Mindestbetrag der Busse CHF 100. Stand der Verordnung: in Kraft seit 15. Mai 2026. Der Höchstbetrag von CHF 20'000 gilt im ganzen Kanton (Legge sui cani, Art. 21).",
       "quellen": [
-        "ti_santantonino_ordinanza"
+        "ti_santantonino_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

@@ -11,12 +11,13 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 100 par chien et par an",
-      "text": "La Commune facture une taxe annuelle de CHF 100 par chien. Le montant est fixé par un arrêté du Conseil général du 21 janvier 2005, auquel renvoie l'arrêté communal sur les taxes et émoluments du 12 mai 2025. Selon le règlement de police, vous déclarez vos chiens chaque année du 1er au 31 janvier à l'administration communale. Si vous acquérez un chien en cours d'année, vous payez la taxe entière avant le 1er juillet et la demi-taxe après le 30 juin. Rien n'est dû si l'ancien détenteur a déjà payé la taxe de l'année. La taxe est réduite de moitié si votre chien meurt au cours du premier semestre.",
+      "text": "La Commune facture une taxe annuelle de CHF 100 par chien. Le montant est fixé par un arrêté du Conseil général du 21 janvier 2005, auquel renvoie l'arrêté communal sur les taxes et émoluments du 12 mai 2025. Selon le règlement de police, vous déclarez vos chiens chaque année du 1er au 31 janvier à l'administration communale. Si vous acquérez un chien en cours d'année, vous payez la taxe entière si l'obligation de payer naît avant le 1er juillet. Si elle naît après le 30 juin, aucune taxe n'est due pour l'année (LChiens, art. 5 al. 3). Rien n'est dû si l'ancien détenteur a déjà payé la taxe de l'année. La taxe est réduite de moitié si votre chien meurt au cours du premier semestre. La réduction de moitié de la taxe en cas de décès au premier semestre vaut dans tout le canton (LChiens, art. 5 al. 2).",
       "quellen": [
         "ne_boudry_emoluments",
         "ne_boudry_taxechiens",
         "ne_boudry_police",
-        "ne_boudry_chiens"
+        "ne_boudry_chiens",
+        "ne_lchiens"
       ]
     },
     {
@@ -30,9 +31,11 @@
     {
       "titel": "Laisse",
       "wert": "à défaut de maîtrise, en forêt du 15 avril au 30 juin, chiens hargneux",
-      "text": "Il est interdit de laisser votre chien errer, quêter, poursuivre ou chasser des animaux sauvages. Vous devez pouvoir le maîtriser à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt. Les chiens hargneux doivent être tenus en laisse et munis d'une muselière. Pendant leurs chaleurs, les chiennes doivent être enfermées ou tenues en laisse. Version du règlement de police: 1987, chapitre sur les chiens modifié en 1998 et en 2002.",
+      "text": "Il est interdit de laisser votre chien errer, quêter, poursuivre ou chasser des animaux sauvages. Vous devez pouvoir le maîtriser à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt. Les chiens hargneux doivent être tenus en laisse et munis d'une muselière. Pendant leurs chaleurs, les chiennes doivent être enfermées ou tenues en laisse. Version du règlement de police: 1987, chapitre sur les chiens modifié en 1998 et en 2002. L'obligation de laisse en forêt du 15 avril au 30 juin vaut dans tout le canton (LFS, art. 21 al. 4). Cette règle vaut dans tout le canton: vous devez pouvoir maîtriser votre chien par la voix ou le geste, sinon le tenir en laisse (LChiens, art. 12).",
       "quellen": [
-        "ne_boudry_police"
+        "ne_boudry_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {

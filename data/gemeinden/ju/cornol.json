@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6782,
   "uebersetzt_aus": "fr",
-  "original": "341ccced3a6b",
+  "original": "567905ea60b9",
   "name": "Cornol",
   "ort": "Cornol",
   "in_ort": "in Cornol",
@@ -19,11 +19,12 @@
     {
       "titel": "Anmeldung",
       "wert": "innert 30 Tagen bei der Gemeindeverwaltung",
-      "text": "Wenn du in der Gemeinde wohnst und einen Hund hältst, musst du dich innert 30 Tagen ab dem Tag, an dem du den Hund übernommen hast, bei der Gemeindeverwaltung melden, damit er ins Gemeinderegister eingetragen wird. Du musst auch melden, wenn du einen Hund nicht mehr hältst (Tod, Verkauf, Schenkung). Contrôle des habitants (Einwohnerkontrolle): 032 462 25 88. Reglement vom 7. Juli 2003.",
+      "text": "Wenn du in der Gemeinde wohnst und einen Hund hältst, musst du dich innert 30 Tagen ab dem Tag, an dem du den Hund übernommen hast, bei der Gemeindeverwaltung melden, damit er ins Gemeinderegister eingetragen wird. Du musst auch melden, wenn du einen Hund nicht mehr hältst (Tod, Verkauf, Schenkung). Contrôle des habitants (Einwohnerkontrolle): 032 462 25 88. Reglement vom 7. Juli 2003. Die Frist von 30 Tagen für die Anmeldung eines Hundes gilt im ganzen Kanton (RSJU 645.1, Art. 5 Abs. 1).",
       "quellen": [
         "ju_cornol_reglement",
         "ju_cornol_annonce",
-        "ju_cornol_reglement_seite"
+        "ju_cornol_reglement_seite",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -54,9 +55,10 @@
     {
       "titel": "Bussen",
       "wert": "CHF 50 bis CHF 1'000",
-      "text": "Bei einem nachgewiesenen Verstoss gegen die Vorschriften über die öffentliche Ordnung kann der Gemeinderat gegen die fehlbare Hundehalterin oder den fehlbaren Hundehalter eine Busse von CHF 50 bis CHF 1'000 verhängen. Bei unterlassener Anmeldung oder Nichtbezahlung der Taxe kann er eine Straftaxe von höchstens dem Doppelten der jährlichen Taxe erheben.",
+      "text": "Bei einem nachgewiesenen Verstoss gegen die Vorschriften über die öffentliche Ordnung kann der Gemeinderat gegen die fehlbare Hundehalterin oder den fehlbaren Hundehalter eine Busse von CHF 50 bis CHF 1'000 verhängen. Bei unterlassener Anmeldung oder Nichtbezahlung der Taxe kann er eine Straftaxe von höchstens dem Doppelten der jährlichen Taxe erheben. Die Strafsteuer bis zum Doppelten der Jahrestaxe gilt im ganzen Kanton (RSJU 645.1, Art. 11).",
       "quellen": [
-        "ju_cornol_reglement"
+        "ju_cornol_reglement",
+        "ju_rsju_taxe"
       ]
     }
   ]

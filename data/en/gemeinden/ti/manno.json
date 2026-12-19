@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5194,
   "uebersetzt_aus": "it",
-  "original": "66554810f300",
+  "original": "f683f82f5eb9",
   "name": "Manno",
   "ort": "Manno",
   "in_ort": "in Manno",
@@ -21,10 +21,12 @@
     {
       "titel": "Leash",
       "wert": "streets, squares, school grounds, sports grounds, parks",
-      "text": "You must not let your dog roam without a leash on public streets, in squares, on school grounds, on open or fenced sports grounds, in public parks and gardens and in particular in places frequented by the public or other animals. You must also take all necessary precautions to prevent your dog from escaping or harming people or other animals. On the outskirts or in open countryside, you must supervise your dog at all times, call it back and, if necessary, put it on a leash. Exceptions may apply to livestock guardian dogs and herding dogs, rescue dogs, police, border guard and army dogs, dogs for people with disabilities and hunting dogs while they are working. Status of the ordinance: 2 February 2026.",
+      "text": "You must not let your dog roam without a leash on public streets, in squares, on school grounds, on open or fenced sports grounds, in public parks and gardens and in particular in places frequented by the public or other animals. You must also take all necessary precautions to prevent your dog from escaping or harming people or other animals. On the outskirts or in open countryside, you must supervise your dog at all times, call it back and, if necessary, put it on a leash. Exceptions may apply to livestock guardian dogs and herding dogs, rescue dogs, police, border guard and army dogs, dogs for people with disabilities and hunting dogs while they are working. Status of the ordinance: 2 February 2026. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7).",
       "quellen": [
         "ti_manno_ordinanza",
-        "ti_manno_comunicato"
+        "ti_manno_comunicato",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -55,9 +57,10 @@
     {
       "titel": "Fines",
       "wert": "up to CHF 20'000",
-      "text": "Breaches of the ordinance are punishable by a fine of up to CHF 20'000. The municipal council punishes in particular failure to comply with the leash requirement, failure to pick up dog mess and entry into prohibited areas. The amount of the fine for each offence is set out in the annex to the Regolamento sui cani (dog regulations).",
+      "text": "Breaches of the ordinance are punishable by a fine of up to CHF 20'000. The municipal council punishes in particular failure to comply with the leash requirement, failure to pick up dog mess and entry into prohibited areas. The amount of the fine for each offence is set out in the annex to the Regolamento sui cani (dog regulations). The maximum of CHF 20'000 applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 21).",
       "quellen": [
-        "ti_manno_ordinanza"
+        "ti_manno_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {

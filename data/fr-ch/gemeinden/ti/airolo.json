@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5061,
   "uebersetzt_aus": "it",
-  "original": "51ef57a6f2fa",
+  "original": "318f2d008051",
   "name": "Airolo",
   "ort": "Airolo",
   "in_ort": "à Airolo",
@@ -28,9 +28,10 @@
     {
       "titel": "Laisse",
       "wert": "dans les lieux fréquentés par le public",
-      "text": "Vous ne pouvez pas laisser votre chien errer sans surveillance sur les voies publiques, les places, dans les zones scolaires, sur les terrains de sport et dans les parcs et jardins publics. Dans les lieux fréquentés par le public ou par d'autres animaux, vous tenez le chien constamment en laisse, quelle que soit sa race. La commune ne prévoit pas d'espaces de liberté pour chiens. En pleine campagne et en forêt, vous surveillez constamment le chien: si nécessaire, vous utilisez la laisse. État: ordonnance du 27 janvier 2026.",
+      "text": "Vous ne pouvez pas laisser votre chien errer sans surveillance sur les voies publiques, les places, dans les zones scolaires, sur les terrains de sport et dans les parcs et jardins publics. Dans les lieux fréquentés par le public ou par d'autres animaux, vous tenez le chien constamment en laisse, quelle que soit sa race. La commune ne prévoit pas d'espaces de liberté pour chiens. En pleine campagne et en forêt, vous surveillez constamment le chien: si nécessaire, vous utilisez la laisse. État: ordonnance du 27 janvier 2026. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4).",
       "quellen": [
-        "ti_airolo_ordinanza_cani"
+        "ti_airolo_ordinanza_cani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -52,9 +53,11 @@
     {
       "titel": "Amendes",
       "wert": "jusqu'à CHF 20'000",
-      "text": "Les infractions à l'ordonnance sont punies d'une amende allant jusqu'à CHF 20'000 au maximum. La Municipalité punit en particulier par des amendes d'ordre les infractions énumérées dans l'annexe du Regolamento sui cani (règlement sur les chiens). Nous n'avons pas pu lire dans le document les montants de l'annexe.",
+      "text": "Les infractions à l'ordonnance sont punies d'une amende allant jusqu'à CHF 20'000 au maximum. La Municipalité punit en particulier par des amendes d'ordre les infractions énumérées dans l'annexe du Regolamento sui cani (règlement sur les chiens). Les montants sont ceux des amendes d'ordre cantonales (annexe du Regolamento sui cani (règlement sur les chiens), en vigueur depuis le 1er janvier 2026): laisse CHF 80, fugue du chien non annoncée CHF 100, excréments non ramassés CHF 200. Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
-        "ti_airolo_ordinanza_cani"
+        "ti_airolo_ordinanza_cani",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     }
   ]

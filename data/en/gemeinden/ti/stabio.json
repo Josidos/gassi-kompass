@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5266,
   "uebersetzt_aus": "it",
-  "original": "d83a4b9143b9",
+  "original": "d169ebc31dff",
   "name": "Stabio",
   "ort": "Stabio",
   "in_ort": "in Stabio",
@@ -12,9 +12,10 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 115 per dog and year",
-      "text": "The municipality of Stabio levies an annual tax of CHF 115 for every dog entered in the dog register and resident in Stabio. The amount was amended by a resolution of the municipal council of 19 January 2026. The tax debtor is the owner of the dog according to the dog register. Exempt are owners of dogs under three months old, of dogs that died before 1 April, or who took possession of the dog after 30 September. The bill must be paid within 30 days of notification.",
+      "text": "The municipality of Stabio levies an annual tax of CHF 115 for every dog entered in the dog register and resident in Stabio. The amount was amended by a resolution of the municipal council of 19 January 2026. The tax debtor is the owner of the dog according to the dog register. Exempt are owners of dogs under three months old, of dogs that died before 1 April, or who took possession of the dog after 30 September. The bill must be paid within 30 days of notification. The exemption for dogs that died before 1 April or were acquired after 30 September applies throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 5).",
       "quellen": [
-        "ti_stabio_tassa"
+        "ti_stabio_tassa",
+        "ti_rcani"
       ]
     },
     {

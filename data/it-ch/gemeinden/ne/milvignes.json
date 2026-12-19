@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6416,
   "uebersetzt_aus": "fr",
-  "original": "117a8a05b879",
+  "original": "2399f78bd2da",
   "name": "Milvignes",
   "ort": "Milvignes",
   "in_ort": "a Milvignes",
@@ -13,19 +13,22 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per cane all'anno",
-      "text": "Il Comune riscuote una tassa annua di CHF 120 per cane. Per una tassa elusa il regolamento di polizia prevede una multa amministrativa che può arrivare al doppio della tassa. Stato del regolamento sulle tasse: 2015.",
+      "text": "Il Comune riscuote una tassa annua di CHF 120 per cane. Per una tassa elusa il regolamento di polizia prevede una multa amministrativa che può arrivare al doppio della tassa. Stato del regolamento sulle tasse: 2015. Il limite massimo della multa (il doppio della tassa elusa) vale in tutto il Cantone (LChiens, art. 8).",
       "quellen": [
         "ne_milvignes_taxes",
         "ne_milvignes_habitants",
-        "ne_milvignes_police"
+        "ne_milvignes_police",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Guinzaglio",
       "wert": "rive del lago, zona portuale, Planeyse, vicinanze delle scuole, vigneti",
-      "text": "Tutto l'anno tieni il tuo cane al guinzaglio sulla riva ovest del lago ad Auvernier, sulla riva ovest della spiaggia a Colombier, sulla zona portuale, sulla Planeyse e nelle immediate vicinanze delle scuole. Dal 1° ottobre al 30 aprile il guinzaglio è obbligatorio anche sulla riva est del lago ad Auvernier. Nelle zone viticole il guinzaglio è obbligatorio quando l'accesso non è vietato dal ban des vendanges (divieto di accesso durante la vendemmia). Ogni anno il Comune pone le vigne sotto divieto dall'invaiatura dell'uva. Fatte salve queste regole e il guinzaglio nel bosco dal 15 aprile al 30 giugno, le passeggiate senza guinzaglio sono permesse tutto l'anno sui sentieri pedonali di Milvignes. Devi però poter controllare il tuo cane in ogni momento con la voce o con il gesto. Altrimenti deve essere tenuto al guinzaglio. I cani aggressivi devono essere tenuti al guinzaglio o portare la museruola. Ti assicuri che il tuo cane non sporchi il suolo pubblico, i prati e i pascoli. Altrimenti pulisci il luogo. Un cane vagante sul suolo pubblico è preso a carico dal Service de la sécurité publique (servizio della sicurezza pubblica).",
+      "text": "Tutto l'anno tieni il tuo cane al guinzaglio sulla riva ovest del lago ad Auvernier, sulla riva ovest della spiaggia a Colombier, sulla zona portuale, sulla Planeyse e nelle immediate vicinanze delle scuole. Dal 1° ottobre al 30 aprile il guinzaglio è obbligatorio anche sulla riva est del lago ad Auvernier. Nelle zone viticole il guinzaglio è obbligatorio quando l'accesso non è vietato dal ban des vendanges (divieto di accesso durante la vendemmia). Ogni anno il Comune pone le vigne sotto divieto dall'invaiatura dell'uva. Fatte salve queste regole e il guinzaglio nel bosco dal 15 aprile al 30 giugno, le passeggiate senza guinzaglio sono permesse tutto l'anno sui sentieri pedonali di Milvignes. Devi però poter controllare il tuo cane in ogni momento con la voce o con il gesto. Altrimenti deve essere tenuto al guinzaglio. I cani aggressivi devono essere tenuti al guinzaglio o portare la museruola. Ti assicuri che il tuo cane non sporchi il suolo pubblico, i prati e i pascoli. Altrimenti pulisci il luogo. Un cane vagante sul suolo pubblico è preso a carico dal Service de la sécurité publique (servizio della sicurezza pubblica). L'obbligo del guinzaglio nel bosco dal 15 aprile al 30 giugno vale in tutto il Cantone (LFS, art. 21 cpv. 4). Questa regola vale in tutto il Cantone: devi poter controllare il tuo cane con la voce o con un gesto, altrimenti va tenuto al guinzaglio (LChiens, art. 12). La regola sull'insudiciamento vale in tutto il Cantone (LChiens, art. 14).",
       "quellen": [
-        "ne_milvignes_police"
+        "ne_milvignes_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {

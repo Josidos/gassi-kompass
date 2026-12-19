@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2173,
   "uebersetzt_aus": "fr",
-  "original": "b5a754a2755d",
+  "original": "db42daba203c",
   "name": "Autigny",
   "ort": "Autigny",
   "in_ort": "a Autigny",
@@ -28,9 +28,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "quartieri residenziali, dintorni degli edifici comunali, bosco dal 1° aprile al 15 luglio",
-      "text": "Devi tenere il tuo cane al guinzaglio nei quartieri residenziali e nei dintorni degli edifici comunali. Dal 1° aprile al 15 luglio il guinzaglio è obbligatorio anche nel bosco. Restano salve le prescrizioni sulle riserve naturali. Versione del regolamento del 15 dicembre 2009, in vigore dal 24 febbraio 2010.",
+      "text": "Devi tenere il tuo cane al guinzaglio nei quartieri residenziali e nei dintorni degli edifici comunali. Dal 1° aprile al 15 luglio il guinzaglio è obbligatorio anche nel bosco. Restano salve le prescrizioni sulle riserve naturali. Versione del regolamento del 15 dicembre 2009, in vigore dal 24 febbraio 2010. L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
-        "fr_autigny_reglement_chiens"
+        "fr_autigny_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -52,15 +53,16 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a CHF 1'000",
-      "text": "Se lasci vagare il tuo cane, se non rispetti i divieti di accesso o l'obbligo di guinzaglio o se non raccogli i suoi escrementi, il Conseil communal (esecutivo comunale) può infliggerti, a seconda della gravità del caso, una multa da CHF 20 a CHF 1'000 mediante decreto d'accusa.",
+      "text": "Se lasci vagare il tuo cane, se non rispetti i divieti di accesso o l'obbligo di guinzaglio o se non raccogli i suoi escrementi, il Conseil communal (esecutivo comunale) può infliggerti, a seconda della gravità del caso, una multa da CHF 20 a CHF 1'000 mediante decreto d'accusa. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_autigny_reglement_chiens"
+        "fr_autigny_reglement_chiens",
+        "fr_lco"
       ]
     },
     {
       "titel": "Notifica",
       "wert": "presso il contrôle des habitants (controllo abitanti)",
-      "text": "Annunci al contrôle des habitants del Comune ogni modifica relativa all'iscrizione del tuo cane nella banca dati ANIS.",
+      "text": "Annunci al contrôle des habitants del Comune ogni modifica relativa all'iscrizione del tuo cane nella banca dati AMICUS (il regolamento la chiama ancora ANIS).",
       "quellen": [
         "fr_autigny_reglement_chiens"
       ]

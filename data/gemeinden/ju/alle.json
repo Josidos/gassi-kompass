@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6771,
   "uebersetzt_aus": "fr",
-  "original": "29850913961e",
+  "original": "55ff5131970d",
   "name": "Alle",
   "ort": "Alle",
   "in_ort": "in Alle",
@@ -13,19 +13,21 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 50 pro Hund und Jahr",
-      "text": "Die Hundetaxe wird jedes Jahr den Hundehaltenden in Rechnung gestellt. Sie beträgt CHF 50 pro Hund. Nur Hunde, die am 1. Mai älter als drei Monate sind, unterstehen ihr. Lebenshilfehunde und Hunde im Dienst der öffentlichen Hand sind davon befreit. Wenn du im Lauf des Jahres einen Hund ersetzt, bezahlst du bis zur nächsten offiziellen Fälligkeit keine neue Taxe, lässt den neuen Hund aber kennzeichnen und meldest ihn bei der Gemeindeverwaltung an. Wenn du deinen Hund nicht anmeldest oder die Taxe nicht bezahlst, kann der Gemeinderat dir eine Strafgebühr bis zum Doppelten der Jahrestaxe auferlegen.",
+      "text": "Die Hundetaxe wird jedes Jahr den Hundehaltenden in Rechnung gestellt. Sie beträgt CHF 50 pro Hund. Nur Hunde, die am 1. Mai älter als drei Monate sind, unterstehen ihr. Lebenshilfehunde und Hunde im Dienst der öffentlichen Hand sind davon befreit. Wenn du im Lauf des Jahres einen Hund ersetzt, bezahlst du bis zur nächsten offiziellen Fälligkeit keine neue Taxe, lässt den neuen Hund aber kennzeichnen und meldest ihn bei der Gemeindeverwaltung an. Wenn du deinen Hund nicht anmeldest oder die Taxe nicht bezahlst, kann der Gemeinderat dir eine Strafgebühr bis zum Doppelten der Jahrestaxe auferlegen. Die Strafsteuer bis zum Doppelten der Jahrestaxe gilt im ganzen Kanton (RSJU 645.1, Art. 11). Der Stichtag 1. Mai und das Mindestalter von drei Monaten gelten im ganzen Kanton (RSJU 645.1, Art. 4).",
       "quellen": [
         "ju_alle_chiens",
-        "ju_alle_reglement_chiens"
+        "ju_alle_reglement_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Leine",
       "wert": "öffentliche Strassen, öffentlich zugängliche Orte",
-      "text": "Dein Hund muss auf öffentlichen Strassen, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind, an der Leine geführt werden. Ausserhalb der öffentlichen Strassen hast du deinen Hund ständig unter Kontrolle, unter Vorbehalt der Vorschriften über die Jagd und den Wildschutz. Du darfst deinen Hund nicht auf öffentlichem Grund herumstreunen lassen. Fassung des Reglements: 2004.",
+      "text": "Dein Hund muss auf öffentlichen Strassen, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind, an der Leine geführt werden. Ausserhalb der öffentlichen Strassen hast du deinen Hund ständig unter Kontrolle, unter Vorbehalt der Vorschriften über die Jagd und den Wildschutz. Du darfst deinen Hund nicht auf öffentlichem Grund herumstreunen lassen. Fassung des Reglements: 2004. Für den Wald gilt kantonal dieselbe Regel: Der Hund muss ständig beherrschbar sein, sonst ist er an die Leine zu nehmen (Jagdverordnung, RSJU 922.111, Art. 40 Abs. 3).",
       "quellen": [
         "ju_alle_reglement_chiens",
-        "ju_alle_chiens"
+        "ju_alle_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -40,10 +42,11 @@
     {
       "titel": "Anmeldung",
       "wert": "beim Secrétariat communal innert 30 Tagen",
-      "text": "Du meldest den Erwerb deines Hundes innert 30 Tagen beim Secrétariat communal (Gemeindesekretariat) an. Dort meldest du auch direkt jede Änderung von Name oder Adresse. Adresse der Gemeinde: place de la Gare 1, 2942 Alle.",
+      "text": "Du meldest den Erwerb deines Hundes innert 30 Tagen beim Secrétariat communal (Gemeindesekretariat) an. Dort meldest du auch direkt jede Änderung von Name oder Adresse. Adresse der Gemeinde: place de la Gare 1, 2942 Alle. Die Frist von 30 Tagen für die Anmeldung eines Hundes gilt im ganzen Kanton (RSJU 645.1, Art. 5 Abs. 1).",
       "quellen": [
         "ju_alle_chiens",
-        "ju_alle_reglement_chiens"
+        "ju_alle_reglement_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6408,
   "uebersetzt_aus": "fr",
-  "original": "7318c88c7cbb",
+  "original": "f7e0fbb0fed7",
   "name": "Cortaillod",
   "ort": "Cortaillod",
   "in_ort": "a Cortaillod",
@@ -13,10 +13,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 120 per cane all'anno",
-      "text": "La tassa annuale ammonta a CHF 120 per cane. Questo importo comprende la quota di tassa dovuta allo Stato e le spese di registrazione. La tassa è annuale e indivisibile. È ridotta della metà se il cane muore nel corso del primo semestre: il Comune rimborsa metà della tassa se il decesso avviene entro il 30 giugno. La tassa non è dovuta per un cane trasferito da un altro Comune neocastellano che ha già pagato la tassa. I cani di meno di tre mesi, i cani di assistenza, i cani da protezione del bestiame sovvenzionati dalla Confederazione e altri cani elencati dal regolamento sono esenti. Se non paghi entro il termine, vieni diffidato a farlo entro otto giorni.",
+      "text": "La tassa annuale ammonta a CHF 120 per cane. Questo importo comprende la quota di tassa dovuta allo Stato e le spese di registrazione. La tassa è annuale e indivisibile. È ridotta della metà se il cane muore nel corso del primo semestre: il Comune rimborsa metà della tassa se il decesso avviene entro il 30 giugno. La tassa non è dovuta per un cane trasferito da un altro Comune neocastellano che ha già pagato la tassa. I cani di meno di tre mesi, i cani di assistenza, i cani da protezione del bestiame sovvenzionati dalla Confederazione e altri cani elencati dal regolamento sono esenti. Se non paghi entro il termine, vieni diffidato a farlo entro otto giorni. La riduzione della tassa a metà in caso di morte nel primo semestre vale in tutto il Cantone (LChiens, art. 5 cpv. 2).",
       "quellen": [
         "ne_cortaillod_chiens",
-        "ne_cortaillod_police"
+        "ne_cortaillod_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -31,11 +32,12 @@
     {
       "titel": "Guinzaglio",
       "wert": "sul Sentier du Lac, senza controllo",
-      "text": "Sul Sentier du Lac, l'itinerario pedonale che costeggia la riva del lago di Neuchâtel sul territorio di Cortaillod, i cani devono essere tenuti al guinzaglio, per proteggere la fauna selvatica. Il tratto interessato figura sulla mappa che fa parte del decreto del 28 luglio 2025. Altrove devi poter controllare il tuo cane in ogni momento con la voce o con un gesto. Altrimenti deve essere tenuto al guinzaglio. È vietato lasciare vagare o andare in cerca di selvaggina il tuo cane, o lasciargli inseguire o cacciare animali selvatici.",
+      "text": "Sul Sentier du Lac, l'itinerario pedonale che costeggia la riva del lago di Neuchâtel sul territorio di Cortaillod, i cani devono essere tenuti al guinzaglio, per proteggere la fauna selvatica. Il tratto interessato figura sulla mappa che fa parte del decreto del 28 luglio 2025. Altrove devi poter controllare il tuo cane in ogni momento con la voce o con un gesto. Altrimenti deve essere tenuto al guinzaglio. È vietato lasciare vagare o andare in cerca di selvaggina il tuo cane, o lasciargli inseguire o cacciare animali selvatici. Questa regola vale in tutto il Cantone: devi poter controllare il tuo cane con la voce o con un gesto, altrimenti va tenuto al guinzaglio (LChiens, art. 12).",
       "quellen": [
         "ne_cortaillod_sentier",
         "ne_cortaillod_chiens",
-        "ne_cortaillod_police"
+        "ne_cortaillod_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -50,9 +52,10 @@
     {
       "titel": "Escrementi",
       "wert": "suolo pubblico, prati, pascoli, vigne",
-      "text": "Ti assicuri che il tuo cane non sporchi il suolo pubblico, i prati, i pascoli e i terreni viticoli e agricoli. Altrimenti prendi tutte le misure utili per pulire il luogo. Se l'abbaiare del tuo cane disturba i vicini, prendi le misure necessarie per farlo cessare.",
+      "text": "Ti assicuri che il tuo cane non sporchi il suolo pubblico, i prati, i pascoli e i terreni viticoli e agricoli. Altrimenti prendi tutte le misure utili per pulire il luogo. Se l'abbaiare del tuo cane disturba i vicini, prendi le misure necessarie per farlo cessare. La regola sull'abbaiare vale in tutto il Cantone (LChiens, art. 13). La regola sull'insudiciamento vale in tutto il Cantone (LChiens, art. 14).",
       "quellen": [
-        "ne_cortaillod_police"
+        "ne_cortaillod_police",
+        "ne_lchiens"
       ]
     },
     {

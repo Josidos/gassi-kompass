@@ -10,10 +10,11 @@
     {
       "titel": "Taxe des chiens",
       "wert": "CHF 90 au village, CHF 60 puis 90 aux environs",
-      "text": "Dans le village (zone d'urbanisation), la taxe de base est de CHF 90 par chien. Pour les environs, hors de la zone d'urbanisation, elle est de CHF 60 pour le 1er chien, puis de CHF 90 dès le 2e chien. Ces montants comprennent la part de l'Etat, soit CHF 30 par chien. La taxe est annuelle et indivisible. Elle est réduite de moitié si le chien meurt durant le premier semestre. Aucune taxe n'est due si les conditions d'assujettissement sont réalisées au cours du second semestre.",
+      "text": "Dans le village (zone d'urbanisation), la taxe de base est de CHF 90 par chien. Pour les environs, hors de la zone d'urbanisation, elle est de CHF 60 pour le 1er chien, puis de CHF 90 dès le 2e chien. Ces montants comprennent la part de l'Etat, soit CHF 30 par chien. La taxe est annuelle et indivisible. Elle est réduite de moitié si le chien meurt durant le premier semestre. Aucune taxe n'est due si les conditions d'assujettissement sont réalisées au cours du second semestre. La réduction de moitié de la taxe en cas de décès au premier semestre vaut dans tout le canton (LChiens, art. 5 al. 2).",
       "quellen": [
         "ne_lesponts_taxe",
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -27,9 +28,11 @@
     {
       "titel": "Laisse",
       "wert": "en forêt du 15 avril au 30 juin",
-      "text": "Il est interdit de laisser les chiens errer, quêter, poursuivre ou chasser des animaux sauvages. Vous devez pouvoir maîtriser votre chien à tout moment par la voix ou le geste. A défaut, il doit être tenu en laisse. Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt. Les dispositions spéciales sur l'exercice de la chasse sont réservées. Règlement de police du 22 juin 2009, modifié le 5 juin 2025 pour la police des chiens.",
+      "text": "Il est interdit de laisser les chiens errer, quêter, poursuivre ou chasser des animaux sauvages. Vous devez pouvoir maîtriser votre chien à tout moment par la voix ou le geste. A défaut, il doit être tenu en laisse. Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt. Les dispositions spéciales sur l'exercice de la chasse sont réservées. Règlement de police du 22 juin 2009, modifié le 5 juin 2025 pour la police des chiens. L'obligation de laisse en forêt du 15 avril au 30 juin vaut dans tout le canton (LFS, art. 21 al. 4). Cette règle vaut dans tout le canton: vous devez pouvoir maîtriser votre chien par la voix ou le geste, sinon le tenir en laisse (LChiens, art. 12).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -43,17 +46,19 @@
     {
       "titel": "Crottes",
       "wert": "ne pas souiller, ramasser",
-      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public, ni les prés et les pâturages. A défaut, vous prenez toutes les mesures utiles pour rendre l'endroit propre. La commune met à disposition les moyens nécessaires au ramassage des déjections (canisettes, robidog).",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public, ni les prés et les pâturages. A défaut, vous prenez toutes les mesures utiles pour rendre l'endroit propre. La commune met à disposition les moyens nécessaires au ramassage des déjections (canisettes, robidog). La règle sur les souillures vaut dans tout le canton (LChiens, art. 14).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Amendes",
       "wert": "jusqu'à CHF 10'000",
-      "text": "Les infractions au règlement de police sont passibles d'une amende allant jusqu'à CHF 10'000. Les propriétaires de chiens qui n'ont pas payé la taxe dans le délai sont passibles d'une amende du double de la taxe due. Ceux qui ne respectent pas les règles sur les souillures seront dénoncés selon la procédure de dénonciations simplifiées.",
+      "text": "Les infractions au règlement de police sont passibles d'une amende allant jusqu'à CHF 10'000. Les propriétaires de chiens qui n'ont pas payé la taxe dans le délai sont passibles d'une amende du double de la taxe due. Ceux qui ne respectent pas les règles sur les souillures seront dénoncés selon la procédure de dénonciations simplifiées. Le plafond de l'amende (au maximum le double de la taxe éludée) vaut dans tout le canton (LChiens, art. 8).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     }
   ]

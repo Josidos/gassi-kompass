@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6709,
   "uebersetzt_aus": "fr",
-  "original": "3a4ebedbdd9e",
+  "original": "568e861a96c8",
   "name": "Courroux",
   "ort": "Courroux",
   "in_ort": "in Courroux",
@@ -13,9 +13,10 @@
     {
       "titel": "Leash",
       "wert": "public roads and spaces open to the public",
-      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land.",
+      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land. For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
-        "ju_courroux_chiens"
+        "ju_courroux_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -37,11 +38,12 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 80 in the villages, CHF 55 for farms (2026)",
-      "text": "Anyone living in the municipality who keeps one or more dogs pays the tax. In 2026, it is CHF 80 in the villages and CHF 55 for farms, according to the fee list accepted by the municipal assembly of 8 December 2025. The reduced rate applies to dogs on isolated farms outside the building zone. Only dogs older than three months on 1 May are subject to the tax. Assistance dogs and dogs used in a public service are exempt. If you replace a dog during the year, you do not pay a new tax before the next official due date, but you have the new dog identified and report it to the municipal administration. The municipality sends the dog tax bill in May.",
+      "text": "Anyone living in the municipality who keeps one or more dogs pays the tax. In 2026, it is CHF 80 in the villages and CHF 55 for farms, according to the fee list accepted by the municipal assembly of 8 December 2025. The reduced rate applies to dogs on isolated farms outside the building zone. Only dogs older than three months on 1 May are subject to the tax. Assistance dogs and dogs used in a public service are exempt. If you replace a dog during the year, you do not pay a new tax before the next official due date, but you have the new dog identified and report it to the municipal administration. The municipality sends the dog tax bill in May. The 1 May cut-off date and the minimum age of three months apply throughout the canton (RSJU 645.1, art. 4).",
       "quellen": [
         "ju_courroux_taxes2026",
         "ju_courroux_chiens",
-        "ju_courroux_facturation"
+        "ju_courroux_facturation",
+        "ju_rsju_taxe"
       ]
     },
     {

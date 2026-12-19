@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6782,
   "uebersetzt_aus": "fr",
-  "original": "341ccced3a6b",
+  "original": "567905ea60b9",
   "name": "Cornol",
   "ort": "Cornol",
   "in_ort": "a Cornol",
@@ -19,11 +19,12 @@
     {
       "titel": "Notifica",
       "wert": "entro 30 giorni all'amministrazione comunale",
-      "text": "Ogni detentore di un cane domiciliato nel Comune deve annunciarsi all'amministrazione comunale entro 30 giorni dal giorno in cui è entrato in possesso del cane, per l'iscrizione nel registro comunale. Devi anche annunciare quando cessi di detenere un cane (morte, vendita, donazione). Contrôle des habitants (controllo abitanti): 032 462 25 88. Regolamento del 7 luglio 2003.",
+      "text": "Ogni detentore di un cane domiciliato nel Comune deve annunciarsi all'amministrazione comunale entro 30 giorni dal giorno in cui è entrato in possesso del cane, per l'iscrizione nel registro comunale. Devi anche annunciare quando cessi di detenere un cane (morte, vendita, donazione). Contrôle des habitants (controllo abitanti): 032 462 25 88. Regolamento del 7 luglio 2003. Il termine di 30 giorni per annunciare un cane vale in tutto il Cantone (RSJU 645.1, art. 5 cpv. 1).",
       "quellen": [
         "ju_cornol_reglement",
         "ju_cornol_annonce",
-        "ju_cornol_reglement_seite"
+        "ju_cornol_reglement_seite",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -54,9 +55,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 50 a CHF 1'000",
-      "text": "In caso di violazione accertata delle norme sull'ordine pubblico, il Conseil communal (esecutivo comunale) può infliggere al detentore responsabile una multa da CHF 50 a CHF 1'000. In caso di mancata notifica o di mancato pagamento della tassa, può infliggere una tassa punitiva pari al massimo al doppio della tassa annuale.",
+      "text": "In caso di violazione accertata delle norme sull'ordine pubblico, il Conseil communal (esecutivo comunale) può infliggere al detentore responsabile una multa da CHF 50 a CHF 1'000. In caso di mancata notifica o di mancato pagamento della tassa, può infliggere una tassa punitiva pari al massimo al doppio della tassa annuale. La tassa repressiva fino al doppio della tassa annuale vale in tutto il Cantone (RSJU 645.1, art. 11).",
       "quellen": [
-        "ju_cornol_reglement"
+        "ju_cornol_reglement",
+        "ju_rsju_taxe"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5266,
   "uebersetzt_aus": "it",
-  "original": "d83a4b9143b9",
+  "original": "d169ebc31dff",
   "name": "Stabio",
   "ort": "Stabio",
   "in_ort": "à Stabio",
@@ -12,9 +12,10 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 115 par chien et par an",
-      "text": "La commune de Stabio perçoit un impôt annuel de CHF 115 pour chaque chien enregistré au registre des chiens et domicilié à Stabio. Le montant a été modifié par décision de la Municipalité du 19 janvier 2026. Le débiteur de l'impôt est le propriétaire du chien selon les données du registre des chiens. Sont exemptés les propriétaires de chiens de moins de trois mois, de chiens morts avant le 1er avril ou qui sont entrés en possession du chien après le 30 septembre. La facture doit être payée dans les 30 jours suivant la notification.",
+      "text": "La commune de Stabio perçoit un impôt annuel de CHF 115 pour chaque chien enregistré au registre des chiens et domicilié à Stabio. Le montant a été modifié par décision de la Municipalité du 19 janvier 2026. Le débiteur de l'impôt est le propriétaire du chien selon les données du registre des chiens. Sont exemptés les propriétaires de chiens de moins de trois mois, de chiens morts avant le 1er avril ou qui sont entrés en possession du chien après le 30 septembre. La facture doit être payée dans les 30 jours suivant la notification. L'exemption pour les chiens morts avant le 1er avril ou obtenus après le 30 septembre vaut dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 5).",
       "quellen": [
-        "ti_stabio_tassa"
+        "ti_stabio_tassa",
+        "ti_rcani"
       ]
     },
     {

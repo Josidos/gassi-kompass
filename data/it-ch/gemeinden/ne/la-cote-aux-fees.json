@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6504,
   "uebersetzt_aus": "fr",
-  "original": "89bdf9a3332e",
+  "original": "5868a59d47db",
   "name": "La Côte-aux-Fées",
   "ort": "La Côte-aux-Fées",
   "in_ort": "a La Côte-aux-Fées",
@@ -27,9 +27,11 @@
     {
       "titel": "Guinzaglio",
       "wert": "controllo con la voce o il gesto, altrimenti al guinzaglio",
-      "text": "A La Côte-aux-Fées devi poter controllare il tuo cane in ogni momento con la voce o con il gesto; altrimenti va tenuto al guinzaglio. I cani vanno tenuti al guinzaglio nelle immediate vicinanze delle scuole e nel bosco, dal 15 aprile al 30 giugno. È vietato lasciare che i cani vaghino, elemosinino, inseguano o cacciino animali selvatici. Richiamo del Comune del 28 agosto 2026.",
+      "text": "A La Côte-aux-Fées devi poter controllare il tuo cane in ogni momento con la voce o con il gesto; altrimenti va tenuto al guinzaglio. I cani vanno tenuti al guinzaglio nelle immediate vicinanze delle scuole e nel bosco, dal 15 aprile al 30 giugno. È vietato lasciare che i cani vaghino, elemosinino, inseguano o cacciino animali selvatici. Richiamo del Comune del 28 agosto 2026. L'obbligo del guinzaglio nel bosco dal 15 aprile al 30 giugno vale in tutto il Cantone (LFS, art. 21 cpv. 4). Questa regola vale in tutto il Cantone: devi poter controllare il tuo cane con la voce o con un gesto, altrimenti va tenuto al guinzaglio (LChiens, art. 12).",
       "quellen": [
-        "ne_lacotefees_rappels"
+        "ne_lacotefees_rappels",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -43,9 +45,10 @@
     {
       "titel": "Escrementi",
       "wert": "il suolo pubblico deve restare pulito",
-      "text": "Fai in modo che il tuo cane non sporchi il suolo pubblico. In caso di sporcizia, spetta a te adottare tutte le misure utili per ripulire il luogo. Richiamo del Comune del 28 agosto 2026.",
+      "text": "Fai in modo che il tuo cane non sporchi il suolo pubblico. In caso di sporcizia, spetta a te adottare tutte le misure utili per ripulire il luogo. Richiamo del Comune del 28 agosto 2026. La regola sull'insudiciamento vale in tutto il Cantone (LChiens, art. 14).",
       "quellen": [
-        "ne_lacotefees_rappels"
+        "ne_lacotefees_rappels",
+        "ne_lchiens"
       ]
     }
   ]

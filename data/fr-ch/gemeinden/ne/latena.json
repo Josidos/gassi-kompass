@@ -11,10 +11,11 @@
     {
       "titel": "Taxe des chiens",
       "wert": "CHF 100 par an",
-      "text": "La taxe annuelle est de CHF 100 par chien. Elle comprend la part de l'État, celle de la commune et les frais d'enregistrement (RPTEC, art. 62, du 11 décembre 2025, état au 18 mars 2026). Le règlement de police prévoit une exonération pour certains chiens, par exemple les chiens de moins de trois mois, les chiens d'assistance et les chiens de police (art. 98). La taxe est annuelle et indivisible. Elle est réduite de moitié si le chien meurt au cours du premier semestre, et aucune taxe n'est due si les conditions sont réunies au second semestre (art. 97).",
+      "text": "La taxe annuelle est de CHF 100 par chien. Elle comprend la part de l'État, celle de la commune et les frais d'enregistrement (RPTEC, art. 62, du 11 décembre 2025, état au 18 mars 2026). Le règlement de police prévoit une exonération pour certains chiens, par exemple les chiens de moins de trois mois, les chiens d'assistance et les chiens de police (art. 98). La taxe est annuelle et indivisible. Elle est réduite de moitié si le chien meurt au cours du premier semestre, et aucune taxe n'est due si les conditions sont réunies au second semestre (art. 97). La réduction de moitié de la taxe en cas de décès au premier semestre vaut dans tout le canton (LChiens, art. 5 al. 2).",
       "quellen": [
         "ne_latena_rptec",
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lchiens"
       ]
     },
     {
@@ -29,9 +30,11 @@
     {
       "titel": "Laisse",
       "wert": "sentier du lac toute l'année",
-      "text": "Sur le sentier du lac, vos chiens doivent être tenus en laisse durant toute l'année (art. 102). Plus largement, vous devez pouvoir maîtriser votre chien à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt (art. 101). Il est interdit de laisser les chiens errer, quêter, poursuivre ou chasser des animaux sauvages.",
+      "text": "Sur le sentier du lac, vos chiens doivent être tenus en laisse durant toute l'année (art. 102). Plus largement, vous devez pouvoir maîtriser votre chien à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Du 15 avril au 30 juin, les chiens doivent être tenus en laisse en forêt (art. 101). Il est interdit de laisser les chiens errer, quêter, poursuivre ou chasser des animaux sauvages. L'obligation de laisse en forêt du 15 avril au 30 juin vaut dans tout le canton (LFS, art. 21 al. 4). Cette règle vaut dans tout le canton: vous devez pouvoir maîtriser votre chien par la voix ou le geste, sinon le tenir en laisse (LChiens, art. 12).",
       "quellen": [
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -45,9 +48,10 @@
     {
       "titel": "Crottes",
       "wert": "ne pas souiller, nettoyer",
-      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public, ni les prés, les pâturages et les vignes. Sinon, vous prenez toutes les mesures utiles pour rendre l'endroit propre. La commune met à disposition les moyens nécessaires au ramassage des déjections (canisettes, robidog). Les contrevenants sont dénoncés selon la procédure de dénonciations simplifiées (art. 104).",
+      "text": "Vous veillez à ce que votre chien ne souille pas le domaine public, ni les prés, les pâturages et les vignes. Sinon, vous prenez toutes les mesures utiles pour rendre l'endroit propre. La commune met à disposition les moyens nécessaires au ramassage des déjections (canisettes, robidog). Les contrevenants sont dénoncés selon la procédure de dénonciations simplifiées (art. 104). La règle sur les souillures vaut dans tout le canton (LChiens, art. 14).",
       "quellen": [
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lchiens"
       ]
     },
     {

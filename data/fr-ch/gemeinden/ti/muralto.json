@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5120,
   "uebersetzt_aus": "it",
-  "original": "ce51e99ed195",
+  "original": "9d9cf69bc06b",
   "name": "Muralto",
   "ort": "Muralto",
   "in_ort": "à Muralto",
@@ -20,9 +20,10 @@
     {
       "titel": "Laisse",
       "wert": "dans les lieux fréquentés",
-      "text": "Il est interdit de laisser des chiens vagabonder sans surveillance sur les voies publiques, les places, les zones scolaires, les terrains de sport, les parcs et les jardins publics. Dans les lieux fréquentés par le public ou par d'autres animaux en particulier, votre chien doit être tenu en laisse en permanence. Le Municipio peut, par une signalisation, interdire l'accès aux chiens, même en laisse, dans certaines zones, rues, parcs ou jardins publics.",
+      "text": "Il est interdit de laisser des chiens vagabonder sans surveillance sur les voies publiques, les places, les zones scolaires, les terrains de sport, les parcs et les jardins publics. Dans les lieux fréquentés par le public ou par d'autres animaux en particulier, votre chien doit être tenu en laisse en permanence. Le Municipio peut, par une signalisation, interdire l'accès aux chiens, même en laisse, dans certaines zones, rues, parcs ou jardins publics. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -36,17 +37,19 @@
     {
       "titel": "Annonce",
       "wert": "à la commune",
-      "text": "Si vous arrivez à Muralto avec votre chien depuis un autre canton ou un autre pays, vous l'annoncez immédiatement à la commune. Si le chien s'échappe, vous le signalez immédiatement aux organes de police cantonaux et communaux.",
+      "text": "Si vous arrivez à Muralto avec votre chien depuis un autre canton ou un autre pays, vous l'annoncez immédiatement à la commune. Si le chien s'échappe, vous le signalez immédiatement aux organes de police cantonaux et communaux. L'obligation de signaler immédiatement la fuite du chien vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 3).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     },
     {
       "titel": "Amendes",
       "wert": "de CHF 200 à CHF 20 000",
-      "text": "Les infractions à l'ordonnance sur les chiens sont punies d'une amende pouvant aller jusqu'à CHF 20 000. Pour les infractions énumérées dans l'ordonnance, l'amende minimale est de CHF 200: parmi elles, le chien sans laisse, la fuite du chien, les crottes non ramassées et l'accès aux zones interdites.",
+      "text": "Les infractions à l'ordonnance sur les chiens sont punies d'une amende pouvant aller jusqu'à CHF 20 000. Pour les infractions énumérées dans l'ordonnance, l'amende minimale est de CHF 200: parmi elles, le chien sans laisse, la fuite du chien, les crottes non ramassées et l'accès aux zones interdites. Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
-        "ti_muralto_cani"
+        "ti_muralto_cani",
+        "ti_lcani_rl"
       ]
     }
   ]

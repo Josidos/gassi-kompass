@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2211,
   "uebersetzt_aus": "fr",
-  "original": "6ee577f9079c",
+  "original": "774936bd8240",
   "name": "Neyruz (FR)",
   "ort": "Neyruz",
   "in_ort": "in Neyruz",
@@ -27,9 +27,10 @@
     {
       "titel": "Leine",
       "wert": "öffentliche Spielplätze, Wohnquartiere, Wald vom 1. April bis 15. Juli",
-      "text": "Du führst deinen Hund zwingend an der Leine auf allen öffentlichen Spielplätzen und in den Wohnquartieren. Ausserdem müssen Hunde vom 1. April bis und mit 15. Juli im Wald an der Leine geführt werden. Die Vorschriften zu den Naturschutzgebieten bleiben vorbehalten.",
+      "text": "Du führst deinen Hund zwingend an der Leine auf allen öffentlichen Spielplätzen und in den Wohnquartieren. Ausserdem müssen Hunde vom 1. April bis und mit 15. Juli im Wald an der Leine geführt werden. Die Vorschriften zu den Naturschutzgebieten bleiben vorbehalten. Die Leinenpflicht im Wald vom 1. April bis 15. Juli gilt im ganzen Kanton (RDCh, Art. 26 Abs. 1).",
       "quellen": [
-        "fr_neyruz_reglement_chiens"
+        "fr_neyruz_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -51,9 +52,10 @@
     {
       "titel": "Bussen",
       "wert": "CHF 20 bis CHF 1'000",
-      "text": "Der Gemeinderat kann je nach Schwere des Falls eine Busse von CHF 20 bis CHF 1'000 verhängen, wenn jemand dem Verbot, den Hund auf dem Gemeindegebiet streunen zu lassen, den Regeln zu den verbotenen Räumen und zur Leine oder den Regeln zur Verschmutzung zuwiderhandelt.",
+      "text": "Der Gemeinderat kann je nach Schwere des Falls eine Busse von CHF 20 bis CHF 1'000 verhängen, wenn jemand dem Verbot, den Hund auf dem Gemeindegebiet streunen zu lassen, den Regeln zu den verbotenen Räumen und zur Leine oder den Regeln zur Verschmutzung zuwiderhandelt. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
-        "fr_neyruz_reglement_chiens"
+        "fr_neyruz_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

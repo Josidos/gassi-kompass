@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5077,
   "uebersetzt_aus": "it",
-  "original": "8bd65339f576",
+  "original": "f8ad1f791148",
   "name": "Pollegio",
   "ort": "Pollegio",
   "in_ort": "in Pollegio",
@@ -20,10 +20,11 @@
     {
       "titel": "Leash",
       "wert": "on all public land, playground",
-      "text": "It is absolutely forbidden to let dogs roam unsupervised on any public land. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times. In the parks, and therefore also in the playground of Pollegio, dogs must be kept on a leash and must not enter the play equipment (ordinance of 3 June 2024). Dangerous dogs, that is, those with aggressive behaviour, you always keep on a leash and muzzled, on public land as well as on private land open to public traffic. The municipal council (Municipio) can also ban dogs, even on a leash, from certain areas, streets, public parks or gardens by means of signs.",
+      "text": "It is absolutely forbidden to let dogs roam unsupervised on any public land. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times. In the parks, and therefore also in the playground of Pollegio, dogs must be kept on a leash and must not enter the play equipment (ordinance of 3 June 2024). Dangerous dogs, that is, those with aggressive behaviour, you always keep on a leash and muzzled, on public land as well as on private land open to public traffic. The municipal council (Municipio) can also ban dogs, even on a leash, from certain areas, streets, public parks or gardens by means of signs. The duty to use a leash and muzzle for dangerous dogs applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 15 para. 2).",
       "quellen": [
         "ti_pollegio_ordinanza",
-        "ti_pollegio_parco"
+        "ti_pollegio_parco",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -37,10 +38,12 @@
     },
     {
       "titel": "Fines",
-      "wert": "up to CHF 20'000, leash CHF 100",
-      "text": "Breaches of the ordinance are punished with a fine of up to a maximum of CHF 20'000. If you do not keep your dog on a leash where this is compulsory, the municipal council provides for a fine of CHF 100. If the dog runs away, the municipal council provides first for a warning, then CHF 50. In all cases the minimum fine is CHF 50.",
+      "wert": "up to CHF 20'000, leash: cantonal fine CHF 80",
+      "text": "Breaches of the ordinance are punished with a fine of up to a maximum of CHF 20'000. The municipal ordinance of 3 February 2025 sets a fine of CHF 100 for the leash requirement, for a dog running away first a warning, then CHF 50, and in all cases a minimum of CHF 50. Since 1 January 2026 the cantonal fixed penalties are (Regolamento sui cani (cantonal Dog Regulation), annex): leash CHF 80, dog escape not reported CHF 100, dog mess not picked up CHF 200. The maximum of CHF 20'000 applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 21).",
       "quellen": [
-        "ti_pollegio_ordinanza"
+        "ti_pollegio_ordinanza",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     },
     {

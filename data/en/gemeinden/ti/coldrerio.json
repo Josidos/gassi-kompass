@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5251,
   "uebersetzt_aus": "it",
-  "original": "2390e5aae596",
+  "original": "a3f64b1e858a",
   "name": "Coldrerio",
   "ort": "Coldrerio",
   "in_ort": "in Coldrerio",
@@ -20,9 +20,11 @@
     {
       "titel": "Leash",
       "wert": "at all times, for dogs of every breed",
-      "text": "It is absolutely forbidden to let your dog roam unsupervised on public roads, in squares, in school areas, on open or fenced sports grounds and in public parks and gardens. The dog, of any breed and temperament, must therefore be kept on a leash (lead) at all times, in particular in places frequented by the public or by other animals. Dangerous dogs, that is, those with aggressive behaviour, you always keep on a leash and muzzled, on public land as well as on private land open to public traffic. In outlying areas or in open country you must supervise the dog at all times. Exceptions can be made, while on duty, for livestock guardian and herding dogs, search and rescue dogs, dogs of the police, the border guard and the army, dogs for people with disabilities and hunting dogs.",
+      "text": "It is absolutely forbidden to let your dog roam unsupervised on public roads, in squares, in school areas, on open or fenced sports grounds and in public parks and gardens. The dog, of any breed and temperament, must therefore be kept on a leash (lead) at all times, in particular in places frequented by the public or by other animals. Dangerous dogs, that is, those with aggressive behaviour, you always keep on a leash and muzzled, on public land as well as on private land open to public traffic. In outlying areas or in open country you must supervise the dog at all times. Exceptions can be made, while on duty, for livestock guardian and herding dogs, search and rescue dogs, dogs of the police, the border guard and the army, dogs for people with disabilities and hunting dogs. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7). The duty to use a leash and muzzle for dangerous dogs applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 15 para. 2).",
       "quellen": [
-        "ti_coldrerio_ordinanza"
+        "ti_coldrerio_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -44,9 +46,10 @@
     {
       "titel": "Fines",
       "wert": "up to CHF 20'000, dog mess from CHF 250",
-      "text": "Breaches of the ordinance are punished with a fine of up to a maximum of CHF 20'000. For failing to pick up the dog mess, the minimum fine is CHF 250. The municipal council also punishes in particular failure to use the muzzle, the dog running away, disturbing the peace and entering prohibited areas.",
+      "text": "Breaches of the ordinance are punished with a fine of up to a maximum of CHF 20'000. For failing to pick up the dog mess, the minimum fine is CHF 250. The municipal council also punishes in particular failure to use the muzzle, the dog running away, disturbing the peace and entering prohibited areas. The maximum of CHF 20'000 applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 21).",
       "quellen": [
-        "ti_coldrerio_ordinanza"
+        "ti_coldrerio_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {

@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6800,
   "uebersetzt_aus": "fr",
-  "original": "ceee262e4c50",
+  "original": "ede2d02f6812",
   "name": "Porrentruy",
   "ort": "Porrentruy",
   "in_ort": "in Porrentruy",
@@ -13,10 +13,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 100 per dog",
-      "text": "According to the 2026 budget, approved by the Conseil de ville on 13 November 2025, the tax is CHF 100 per dog. Only owners of dogs older than three months on 1 May are subject to the tax.",
+      "text": "According to the 2026 budget, approved by the Conseil de ville on 13 November 2025, the tax is CHF 100 per dog. Only owners of dogs older than three months on 1 May are subject to the tax. The 1 May cut-off date and the minimum age of three months apply throughout the canton (RSJU 645.1, art. 4).",
       "quellen": [
         "ju_porrentruy_budget",
-        "ju_porrentruy_chiens"
+        "ju_porrentruy_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -38,9 +39,10 @@
     {
       "titel": "Registration",
       "wert": "at the municipal administration within 30 days",
-      "text": "You register your dog at the municipal administration within 30 days of taking it on. You also report that you keep a dog when you register at the residents' registration office (contrôle des habitants). Version of the regulation: 2003.",
+      "text": "You register your dog at the municipal administration within 30 days of taking it on. You also report that you keep a dog when you register at the residents' registration office (contrôle des habitants). Version of the regulation: 2003. The 30-day deadline for registering a dog applies throughout the canton (RSJU 645.1, art. 5 para. 1).",
       "quellen": [
-        "ju_porrentruy_chiens"
+        "ju_porrentruy_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

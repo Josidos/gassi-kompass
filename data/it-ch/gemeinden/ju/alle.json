@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6771,
   "uebersetzt_aus": "fr",
-  "original": "29850913961e",
+  "original": "55ff5131970d",
   "name": "Alle",
   "ort": "Alle",
   "in_ort": "ad Alle",
@@ -13,19 +13,21 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 50 per cane all'anno",
-      "text": "La tassa sui cani è fatturata ogni anno a chi detiene un cane. Ammonta a CHF 50 per cane. Vi sono soggetti soltanto i cani di età superiore a tre mesi al 1° maggio. I cani di aiuto alla vita e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa prima della prossima scadenza ufficiale, ma fai identificare il nuovo cane e lo annunci all'amministrazione comunale. Se non annunci il tuo cane o non paghi la tassa, il consiglio comunale può infliggerti una tassa repressiva fino al doppio della tassa annuale.",
+      "text": "La tassa sui cani è fatturata ogni anno a chi detiene un cane. Ammonta a CHF 50 per cane. Vi sono soggetti soltanto i cani di età superiore a tre mesi al 1° maggio. I cani di aiuto alla vita e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa prima della prossima scadenza ufficiale, ma fai identificare il nuovo cane e lo annunci all'amministrazione comunale. Se non annunci il tuo cane o non paghi la tassa, il consiglio comunale può infliggerti una tassa repressiva fino al doppio della tassa annuale. La tassa repressiva fino al doppio della tassa annuale vale in tutto il Cantone (RSJU 645.1, art. 11). La scadenza del 1° maggio e l'età minima di tre mesi valgono in tutto il Cantone (RSJU 645.1, art. 4).",
       "quellen": [
         "ju_alle_chiens",
-        "ju_alle_reglement_chiens"
+        "ju_alle_reglement_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Guinzaglio",
       "wert": "via pubblica, spazi aperti al pubblico",
-      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Fuori dalla via pubblica tieni il tuo cane costantemente sotto controllo, fatte salve le norme sulla caccia e sulla protezione della selvaggina. Non devi lasciare che il tuo cane vagabondi sul suolo pubblico. Versione del regolamento: 2004.",
+      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Fuori dalla via pubblica tieni il tuo cane costantemente sotto controllo, fatte salve le norme sulla caccia e sulla protezione della selvaggina. Non devi lasciare che il tuo cane vagabondi sul suolo pubblico. Versione del regolamento: 2004. Per il bosco il Cantone prevede la stessa regola: il cane deve poter essere controllato in permanenza, altrimenti va tenuto al guinzaglio (ordinanza sulla caccia, RSJU 922.111, art. 40 cpv. 3).",
       "quellen": [
         "ju_alle_reglement_chiens",
-        "ju_alle_chiens"
+        "ju_alle_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -40,10 +42,11 @@
     {
       "titel": "Notifica",
       "wert": "al secrétariat communal entro 30 giorni",
-      "text": "Annunci l'acquisto del tuo cane al secrétariat communal (segreteria comunale) entro 30 giorni. Lì segnali anche direttamente ogni cambiamento di nome o di indirizzo. Indirizzo del Comune: place de la Gare 1, 2942 Alle.",
+      "text": "Annunci l'acquisto del tuo cane al secrétariat communal (segreteria comunale) entro 30 giorni. Lì segnali anche direttamente ogni cambiamento di nome o di indirizzo. Indirizzo del Comune: place de la Gare 1, 2942 Alle. Il termine di 30 giorni per annunciare un cane vale in tutto il Cantone (RSJU 645.1, art. 5 cpv. 1).",
       "quellen": [
         "ju_alle_chiens",
-        "ju_alle_reglement_chiens"
+        "ju_alle_reglement_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

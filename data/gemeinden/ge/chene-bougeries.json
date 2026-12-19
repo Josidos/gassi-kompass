@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6612,
   "uebersetzt_aus": "fr",
-  "original": "a49bf711d2ef",
+  "original": "2be072192a83",
   "name": "Chêne-Bougeries",
   "ort": "Chêne-Bougeries",
   "in_ort": "in Chêne-Bougeries",
@@ -20,9 +20,10 @@
     {
       "titel": "Kein Zutritt",
       "wert": "Rasen, Pausenplätze, Spielplätze, Brunnen, Teiche",
-      "text": "Dein Hund ist auf den Rasenflächen, Blumenbeeten und Anpflanzungen der Parks, Promenaden, öffentlichen Gärten und Grünanlagen der Gemeinde streng verboten. Er hat auch keinen Zutritt zu den Pausenplätzen und Spielplätzen sowie zu den Brunnen, Becken und Teichen. Stand des Reglements: 2023.",
+      "text": "Dein Hund ist auf den Rasenflächen, Blumenbeeten und Anpflanzungen der Parks, Promenaden, öffentlichen Gärten und Grünanlagen der Gemeinde streng verboten. Er hat auch keinen Zutritt zu den Pausenplätzen und Spielplätzen sowie zu den Brunnen, Becken und Teichen. Stand des Reglements: 2023. Für Rasenflächen, Blumenbeete und Anpflanzungen, Pausenplätze und Spielplätze gilt das Verbot im ganzen Kanton (Règlement d'application de la loi sur les chiens, RChiens, Art. 13 Abs. 1 lit. e, h und i); Brunnen, Becken und Teiche nennt nur das Reglement der Gemeinde.",
       "quellen": [
-        "ge_chenebougeries_parcs"
+        "ge_chenebougeries_parcs",
+        "ge_rchiens"
       ]
     },
     {

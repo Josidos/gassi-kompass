@@ -3,7 +3,7 @@
   "kanton": "ge",
   "bfs": 6621,
   "uebersetzt_aus": "fr",
-  "original": "e694bf1ffae2",
+  "original": "a1900fcf69e3",
   "name": "Stadt Genf",
   "ort": "Genf",
   "in_ort": "in der Stadt Genf",
@@ -31,17 +31,19 @@
     {
       "titel": "Leine",
       "wert": "überall im öffentlichen Raum",
-      "text": "Auf Strassen, Plätzen, Quais und Promenaden sowie in den Parks, in denen Hunde zugelassen sind, führst du deinen Hund an der Leine. Frei laufen darf er nur in den Freilaufzonen. Du bleibst für ihn verantwortlich und lässt ihn nie allein.",
+      "text": "Auf Strassen, Plätzen, Quais und Promenaden sowie in den Parks, in denen Hunde zugelassen sind, führst du deinen Hund an der Leine. Frei laufen darf er nur in den Freilaufzonen. Du bleibst für ihn verantwortlich und lässt ihn nie allein. In Ortschaften, auf den für den Verkehr offenen öffentlichen Strassen und in öffentlichen Promenaden, Gärten und Parks gilt die Leinenpflicht im ganzen Kanton (Règlement d'application de la loi sur les chiens, RChiens, Art. 14 lit. a und b).",
       "quellen": [
-        "ge_ville_lieux"
+        "ge_ville_lieux",
+        "ge_rchiens"
       ]
     },
     {
       "titel": "Kein Zutritt",
       "wert": "12 Parks und jeder signalisierte Ort",
-      "text": "Die Stadt verbietet Hunde, auch an der Leine, an diesen Orten: Jardin de la Paix, parc Liotard, parc Bourgogne, parc des Délices, Jardin botanique, île Rousseau, sentier des Saules, parc Gourgas, parc Baud-Bovy, promenade du Pin, terrasse Agrippa-d'Aubigné, plage des Eaux-Vives. Der parc Liotard steht auch auf der Liste der eingezäunten Freilaufzonen. Verboten sind Hunde zudem auf den Rasenflächen der Parks, in den Blumenbeeten und Pflanzungen der Promenaden, auf Kinderspielplätzen und in Planschbecken, in Schulen und auf Pausenplätzen, auf Friedhöfen und in religiösen Gebäuden, in öffentlichen Bädern, an Stränden und in Schwimmbädern, auch auf der jetée des Pâquis (Mole), in Veranstaltungssälen, Spitälern und Lebensmittelgeschäften, in Natur- und Waldreservaten, von Oktober bis März an den Ufern und im Wasser des Vogelreservats (Hafenbecken und Rhone) sowie an jedem Ort, an dem eine Tafel es verbietet.",
+      "text": "Die Stadt verbietet Hunde, auch an der Leine, an diesen Orten: Jardin de la Paix, parc Liotard, parc Bourgogne, parc des Délices, Jardin botanique, île Rousseau, sentier des Saules, parc Gourgas, parc Baud-Bovy, promenade du Pin, terrasse Agrippa-d'Aubigné, plage des Eaux-Vives. Der parc Liotard steht auch auf der Liste der eingezäunten Freilaufzonen. Verboten sind Hunde zudem auf den Rasenflächen der Parks, in den Blumenbeeten und Pflanzungen der Promenaden, auf Kinderspielplätzen und in Planschbecken, in Schulen und auf Pausenplätzen, auf Friedhöfen und in religiösen Gebäuden, in öffentlichen Bädern, an Stränden und in Schwimmbädern, auch auf der jetée des Pâquis (Mole), in Veranstaltungssälen, Spitälern und Lebensmittelgeschäften, in Natur- und Waldreservaten, von Oktober bis März an den Ufern und im Wasser des Vogelreservats (Hafenbecken und Rhone) sowie an jedem Ort, an dem eine Tafel es verbietet. Die Verbote nach «Verboten sind Hunde zudem» gelten im ganzen Kanton (RChiens, Art. 13 Abs. 1).",
       "quellen": [
-        "ge_ville_lieux"
+        "ge_ville_lieux",
+        "ge_rchiens"
       ]
     },
     {

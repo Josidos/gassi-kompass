@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5231,
   "uebersetzt_aus": "it",
-  "original": "eff92dc34b75",
+  "original": "5d2dd527700e",
   "name": "Vezia",
   "ort": "Vezia",
   "in_ort": "in Vezia",
@@ -12,25 +12,30 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 100 pro Hund und Jahr",
-      "text": "In Vezia zahlt jede Hundebesitzerin und jeder Hundebesitzer für jeden gehaltenen Hund eine jährliche Gebühr. Sie beträgt CHF 100 pro Jahr für jedes Tier. In diesem Betrag sind der Kantonsanteil von CHF 40 und CHF 25 für den Fondo soccorso animali (Tierhilfefonds) enthalten. Der Betrag wurde mit Gemeinderatsbeschluss vom 2. Februar 2026 geändert. Die Gebühr wird den Hundehaltenden mitgeteilt und ist innert 30 Tagen zahlbar. Sie wird nicht anteilsmässig berechnet. Du zahlst die Gebühr nicht, wenn der Hund weniger als 3 Monate alt ist, wenn er vor dem 1. April gestorben ist, wenn du ihn nach dem 30. September erhalten hast oder wenn du nach einem Umzug oder einem Besitzerwechsel nachweisen kannst, dass du die Gebühr des laufenden Jahres schon in der Herkunftsgemeinde bezahlt hast. Der Gemeinderat (Municipio) kann in besonderen Fällen Befreiungen vorsehen.",
+      "text": "In Vezia zahlt jede Hundebesitzerin und jeder Hundebesitzer für jeden gehaltenen Hund eine jährliche Gebühr. Sie beträgt CHF 100 pro Jahr für jedes Tier. In diesem Betrag sind der Kantonsanteil von CHF 40 und CHF 25 für den Fondo soccorso animali (Tierhilfefonds) enthalten. Der Betrag wurde mit Gemeinderatsbeschluss vom 2. Februar 2026 geändert. Die Gebühr wird den Hundehaltenden mitgeteilt und ist innert 30 Tagen zahlbar. Sie wird nicht anteilsmässig berechnet. Du zahlst die Gebühr nicht, wenn der Hund weniger als 3 Monate alt ist, wenn er vor dem 1. April gestorben ist, wenn du ihn nach dem 30. September erhalten hast oder wenn du nach einem Umzug oder einem Besitzerwechsel nachweisen kannst, dass du die Gebühr des laufenden Jahres schon in der Herkunftsgemeinde bezahlt hast. Der Gemeinderat (Municipio) kann in besonderen Fällen Befreiungen vorsehen. Die Befreiung für Hunde, die vor dem 1. April gestorben sind oder nach dem 30. September übernommen wurden, gilt im ganzen Kanton (Regolamento sui cani, Art. 5).",
       "quellen": [
-        "ti_vezia_ordinanza"
+        "ti_vezia_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Anmeldung",
       "wert": "Eintrag in AMICUS, Mikrochip",
-      "text": "Hunde müssen gemäss den Bundesvorschriften in der Datenbank AMICUS eingetragen sein und einen Mikrochip tragen. Wenn du nach einem Umzug mit einem Hund aus einem anderen Kanton oder aus einem anderen Land ankommst, meldest du ihn sofort der Gemeinde. Der Tod des Hundes ist der Gemeinde innert 10 Tagen über AMICUS zu melden. Jede Hundebesitzerin und jeder Hundebesitzer muss eine Haftpflichtversicherung mit einer Mindestdeckung von 3 Millionen Franken haben.",
+      "text": "Hunde müssen gemäss den Bundesvorschriften in der Datenbank AMICUS eingetragen sein und einen Mikrochip tragen. Wenn du nach einem Umzug mit einem Hund aus einem anderen Kanton oder aus einem anderen Land ankommst, meldest du ihn sofort der Gemeinde. Der Tod des Hundes ist der Gemeinde innert 10 Tagen über AMICUS zu melden. Jede Hundebesitzerin und jeder Hundebesitzer muss eine Haftpflichtversicherung mit einer Mindestdeckung von 3 Millionen Franken haben. Die Pflicht zur Haftpflichtversicherung mit einer Deckung von mindestens CHF 3 Mio. gilt im ganzen Kanton (Legge sui cani, Art. 5; Regolamento sui cani, Art. 6).",
       "quellen": [
-        "ti_vezia_ordinanza"
+        "ti_vezia_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Leine",
       "wert": "Strassen, Plätze, Schulen, Sportplätze, Parks",
-      "text": "Es ist streng verboten, den Hund unbeaufsichtigt auf öffentlichen Strassen, auf Plätzen, in Schularealen, auf offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Gärten herumstreunen zu lassen. Hunde jeder Rasse und jeden Charakters sind an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, ständig an der Leine zu führen. In Wäldern, in Randzonen und auf freiem Feld musst du den Hund ständig beaufsichtigen. Du musst ausserdem verhindern, dass er andere Personen oder Tiere schädigen oder belästigen kann, durch Beaufsichtigung, Rückruf und, wenn angebracht, die Leine. Ausnahmen sind während ihres Einsatzes möglich bei Herdenschutz- und Hütehunden, Rettungshunden, Hunden der Polizei, der Grenzwache und der Armee, Hunden für Behinderte und Jagdhunden.",
+      "text": "Es ist streng verboten, den Hund unbeaufsichtigt auf öffentlichen Strassen, auf Plätzen, in Schularealen, auf offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Gärten herumstreunen zu lassen. Hunde jeder Rasse und jeden Charakters sind an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, ständig an der Leine zu führen. In Wäldern, in Randzonen und auf freiem Feld musst du den Hund ständig beaufsichtigen. Du musst ausserdem verhindern, dass er andere Personen oder Tiere schädigen oder belästigen kann, durch Beaufsichtigung, Rückruf und, wenn angebracht, die Leine. Ausnahmen sind während ihres Einsatzes möglich bei Herdenschutz- und Hütehunden, Rettungshunden, Hunden der Polizei, der Grenzwache und der Armee, Hunden für Behinderte und Jagdhunden. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_vezia_ordinanza"
+        "ti_vezia_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {

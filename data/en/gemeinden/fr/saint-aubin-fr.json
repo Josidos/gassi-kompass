@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2041,
   "uebersetzt_aus": "fr",
-  "original": "7db783afd6e2",
+  "original": "0b61622da36f",
   "name": "Saint-Aubin (FR)",
   "ort": "Saint-Aubin",
   "in_ort": "in Saint-Aubin",
@@ -44,9 +44,10 @@
     {
       "titel": "Fines",
       "wert": "CHF 20 to 1'000",
-      "text": "According to the police regulations (adopted on 15 December 2008), breaches of the regulations are punished with a fine of CHF 20 to 1'000.",
+      "text": "According to the police regulations (adopted on 15 December 2008), breaches of the regulations are punished with a fine of CHF 20 to 1'000. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_saintaubin_police"
+        "fr_saintaubin_police",
+        "fr_lco"
       ]
     }
   ]

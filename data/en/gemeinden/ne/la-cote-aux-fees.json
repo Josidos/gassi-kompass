@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6504,
   "uebersetzt_aus": "fr",
-  "original": "89bdf9a3332e",
+  "original": "5868a59d47db",
   "name": "La Côte-aux-Fées",
   "ort": "La Côte-aux-Fées",
   "in_ort": "in La Côte-aux-Fées",
@@ -27,9 +27,11 @@
     {
       "titel": "Leash",
       "wert": "control by voice or gesture, otherwise on a leash (lead)",
-      "text": "In La Côte-aux-Fées, you must be able to control your dog at all times by voice or gesture; otherwise it must be on a leash. Dogs must be on a leash in the immediate vicinity of schools and in the forest, from 15 April to 30 June. You must not let dogs roam, beg, or chase or hunt wild animals. Reminder from the municipality of 28 August 2026.",
+      "text": "In La Côte-aux-Fées, you must be able to control your dog at all times by voice or gesture; otherwise it must be on a leash. Dogs must be on a leash in the immediate vicinity of schools and in the forest, from 15 April to 30 June. You must not let dogs roam, beg, or chase or hunt wild animals. Reminder from the municipality of 28 August 2026. The leash requirement in forests from 15 April to 30 June applies throughout the canton (LFS, art. 21 para. 4). This rule applies throughout the canton: you must be able to control your dog by voice or gesture, otherwise it must be kept on a leash (LChiens, art. 12).",
       "quellen": [
-        "ne_lacotefees_rappels"
+        "ne_lacotefees_rappels",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -43,9 +45,10 @@
     {
       "titel": "Dog mess",
       "wert": "public land must stay clean",
-      "text": "Make sure your dog does not soil public land. If it does, it is up to you to take all necessary steps to clean the spot. Reminder from the municipality of 28 August 2026.",
+      "text": "Make sure your dog does not soil public land. If it does, it is up to you to take all necessary steps to clean the spot. Reminder from the municipality of 28 August 2026. The rule on fouling applies throughout the canton (LChiens, art. 14).",
       "quellen": [
-        "ne_lacotefees_rappels"
+        "ne_lacotefees_rappels",
+        "ne_lchiens"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6709,
   "uebersetzt_aus": "fr",
-  "original": "3a4ebedbdd9e",
+  "original": "568e861a96c8",
   "name": "Courroux",
   "ort": "Courroux",
   "in_ort": "a Courroux",
@@ -13,9 +13,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "via pubblica e spazi aperti al pubblico",
-      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Fuori dalla via pubblica tieni il tuo cane costantemente sotto controllo, fatte salve le norme sulla caccia e sulla protezione della selvaggina. Non devi lasciare che il tuo cane vagabondi sul suolo pubblico.",
+      "text": "Il tuo cane deve essere tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sui fondi privati accessibili al pubblico. Fuori dalla via pubblica tieni il tuo cane costantemente sotto controllo, fatte salve le norme sulla caccia e sulla protezione della selvaggina. Non devi lasciare che il tuo cane vagabondi sul suolo pubblico. Per il bosco il Cantone prevede la stessa regola: il cane deve poter essere controllato in permanenza, altrimenti va tenuto al guinzaglio (ordinanza sulla caccia, RSJU 922.111, art. 40 cpv. 3).",
       "quellen": [
-        "ju_courroux_chiens"
+        "ju_courroux_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -37,11 +38,12 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 80 nei villaggi, CHF 55 per le fattorie (2026)",
-      "text": "Chi è domiciliato nel Comune e detiene uno o più cani paga la tassa. Nel 2026 ammonta a CHF 80 nei villaggi e a CHF 55 per le fattorie, secondo l'elenco delle tasse accettato dall'Assemblea comunale dell'8 dicembre 2025. La tariffa ridotta vale per i cani delle fattorie isolate, fuori dalla zona edificabile. Vi sono soggetti soltanto i cani di età superiore a tre mesi al 1° maggio. I cani di aiuto alla vita e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa prima della prossima scadenza ufficiale, ma fai identificare il nuovo cane e lo annunci all'administration communale. Il Comune invia la fattura della tassa sui cani a maggio.",
+      "text": "Chi è domiciliato nel Comune e detiene uno o più cani paga la tassa. Nel 2026 ammonta a CHF 80 nei villaggi e a CHF 55 per le fattorie, secondo l'elenco delle tasse accettato dall'Assemblea comunale dell'8 dicembre 2025. La tariffa ridotta vale per i cani delle fattorie isolate, fuori dalla zona edificabile. Vi sono soggetti soltanto i cani di età superiore a tre mesi al 1° maggio. I cani di aiuto alla vita e i cani impiegati in un servizio pubblico ne sono esentati. Se sostituisci un cane nel corso dell'anno, non paghi una nuova tassa prima della prossima scadenza ufficiale, ma fai identificare il nuovo cane e lo annunci all'administration communale. Il Comune invia la fattura della tassa sui cani a maggio. La scadenza del 1° maggio e l'età minima di tre mesi valgono in tutto il Cantone (RSJU 645.1, art. 4).",
       "quellen": [
         "ju_courroux_taxes2026",
         "ju_courroux_chiens",
-        "ju_courroux_facturation"
+        "ju_courroux_facturation",
+        "ju_rsju_taxe"
       ]
     },
     {

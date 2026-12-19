@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2097,
   "uebersetzt_aus": "fr",
-  "original": "83318fa1e590",
+  "original": "8589cbbb7364",
   "name": "Rue",
   "ort": "Rue",
   "in_ort": "in Rue",
@@ -28,9 +28,10 @@
     {
       "titel": "Leine",
       "wert": "öffentliche Gärten, Friedhöfe, Umgebung von Sportplätzen und Wohnquartieren",
-      "text": "Du führst deinen Hund zwingend an der Leine in öffentlichen Gärten und Grünanlagen, auf Friedhöfen, rund um Sportplätze sowie in und am Rand von Wohnquartieren. Vom 1. April bis 15. Juli müssen Hunde auch im Wald an der Leine geführt werden. Diese Einschränkungen gelten nicht für Hilfshunde und nicht für Hunde, die bei den im kantonalen Gesetz aufgeführten Einsätzen verwendet werden.",
+      "text": "Du führst deinen Hund zwingend an der Leine in öffentlichen Gärten und Grünanlagen, auf Friedhöfen, rund um Sportplätze sowie in und am Rand von Wohnquartieren. Vom 1. April bis 15. Juli müssen Hunde auch im Wald an der Leine geführt werden. Diese Einschränkungen gelten nicht für Hilfshunde und nicht für Hunde, die bei den im kantonalen Gesetz aufgeführten Einsätzen verwendet werden. Die Leinenpflicht im Wald vom 1. April bis 15. Juli gilt im ganzen Kanton (RDCh, Art. 26 Abs. 1).",
       "quellen": [
-        "fr_rue_reglement_chiens"
+        "fr_rue_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -52,9 +53,10 @@
     {
       "titel": "Bussen",
       "wert": "CHF 20 bis CHF 1'000",
-      "text": "Der Gemeinderat kann je nach Schwere des Falls eine Busse von CHF 20 bis CHF 1'000 verhängen, wenn jemand dem Verbot, den Hund auf dem Gemeindegebiet streunen zu lassen, den Regeln zu den verbotenen Räumen und zur Leine oder den Regeln zur Verschmutzung zuwiderhandelt.",
+      "text": "Der Gemeinderat kann je nach Schwere des Falls eine Busse von CHF 20 bis CHF 1'000 verhängen, wenn jemand dem Verbot, den Hund auf dem Gemeindegebiet streunen zu lassen, den Regeln zu den verbotenen Räumen und zur Leine oder den Regeln zur Verschmutzung zuwiderhandelt. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
-        "fr_rue_reglement_chiens"
+        "fr_rue_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

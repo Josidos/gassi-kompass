@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6711,
   "uebersetzt_aus": "fr",
-  "original": "f0755e9da8af",
+  "original": "299a56499a50",
   "name": "Delémont",
   "ort": "Delémont",
   "in_ort": "in Delémont",
@@ -13,17 +13,19 @@
     {
       "titel": "Hundetaxe",
       "wert": "mit dem Budget festgelegt",
-      "text": "In Delémont ist die Hundetaxe für Hunde fällig, die am 1. Mai älter als drei Monate sind. Der Conseil de Ville legt den Betrag jedes Jahr mit dem Budget fest. Assistenzhunde und Hunde, die einem öffentlichen Dienst zugeteilt sind, sind davon befreit. Wenn du im Lauf des Jahres einen Hund ersetzt, zahlst du bis zur nächsten amtlichen Fälligkeit keine neue Taxe, aber du lässt den neuen Hund kennzeichnen und meldest ihn der administration communale (Gemeindeverwaltung). Wer seinen Hund nicht anmeldet oder die Taxe nicht bezahlt, dem kann eine Strafgebühr von bis zum Doppelten der Jahrestaxe auferlegt werden.",
+      "text": "In Delémont ist die Hundetaxe für Hunde fällig, die am 1. Mai älter als drei Monate sind. Der Conseil de Ville legt den Betrag jedes Jahr mit dem Budget fest. Assistenzhunde und Hunde, die einem öffentlichen Dienst zugeteilt sind, sind davon befreit. Wenn du im Lauf des Jahres einen Hund ersetzt, zahlst du bis zur nächsten amtlichen Fälligkeit keine neue Taxe, aber du lässt den neuen Hund kennzeichnen und meldest ihn der administration communale (Gemeindeverwaltung). Wer seinen Hund nicht anmeldet oder die Taxe nicht bezahlt, dem kann eine Strafgebühr von bis zum Doppelten der Jahrestaxe auferlegt werden. Die Strafsteuer bis zum Doppelten der Jahrestaxe gilt im ganzen Kanton (RSJU 645.1, Art. 11). Der Stichtag 1. Mai und das Mindestalter von drei Monaten gelten im ganzen Kanton (RSJU 645.1, Art. 4).",
       "quellen": [
-        "ju_delemont_chiens"
+        "ju_delemont_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Leine",
       "wert": "öffentliche Strassen und öffentlich zugängliche Orte",
-      "text": "Dein Hund muss auf öffentlichen Strassen, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind, an der Leine geführt werden. Ausserhalb der öffentlichen Strasse hältst du ihn ständig unter Kontrolle, die Vorschriften über die Jagd und den Schutz des Wildes bleiben vorbehalten. Du lässt deinen Hund nicht auf dem öffentlichen Grund herumstreunen.",
+      "text": "Dein Hund muss auf öffentlichen Strassen, an öffentlich zugänglichen Orten und auf privaten Grundstücken, die für die Öffentlichkeit zugänglich sind, an der Leine geführt werden. Ausserhalb der öffentlichen Strasse hältst du ihn ständig unter Kontrolle, die Vorschriften über die Jagd und den Schutz des Wildes bleiben vorbehalten. Du lässt deinen Hund nicht auf dem öffentlichen Grund herumstreunen. Für den Wald gilt kantonal dieselbe Regel: Der Hund muss ständig beherrschbar sein, sonst ist er an die Leine zu nehmen (Jagdverordnung, RSJU 922.111, Art. 40 Abs. 3).",
       "quellen": [
-        "ju_delemont_chiens"
+        "ju_delemont_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -37,9 +39,10 @@
     {
       "titel": "Anmeldung",
       "wert": "bei der administration communale innert 30 Tagen",
-      "text": "Du meldest deinen Hund innert 30 Tagen, nachdem du ihn übernommen hast, bei der administration communale an und gehst mit ihm dorthin zur Eintragung ins Gemeinderegister. Wenn du mit einem Hund in die Gemeinde ziehst, gibst du ihn bei deiner Anmeldung beim contrôle des habitants (Einwohnerkontrolle) an. Du informierst die administration communale auch, wenn du den Hund nicht mehr hältst, zum Beispiel nach seinem Tod, einem Verkauf oder einer Schenkung.",
+      "text": "Du meldest deinen Hund innert 30 Tagen, nachdem du ihn übernommen hast, bei der administration communale an und gehst mit ihm dorthin zur Eintragung ins Gemeinderegister. Wenn du mit einem Hund in die Gemeinde ziehst, gibst du ihn bei deiner Anmeldung beim contrôle des habitants (Einwohnerkontrolle) an. Du informierst die administration communale auch, wenn du den Hund nicht mehr hältst, zum Beispiel nach seinem Tod, einem Verkauf oder einer Schenkung. Die Frist von 30 Tagen für die Anmeldung eines Hundes gilt im ganzen Kanton (RSJU 645.1, Art. 5 Abs. 1).",
       "quellen": [
-        "ju_delemont_chiens"
+        "ju_delemont_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

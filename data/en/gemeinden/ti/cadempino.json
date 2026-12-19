@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5162,
   "uebersetzt_aus": "it",
-  "original": "bbb4bdbb26aa",
+  "original": "868cab017176",
   "name": "Cadempino",
   "ort": "Cadempino",
   "in_ort": "in Cadempino",
@@ -28,9 +28,11 @@
     {
       "titel": "Leash",
       "wert": "roads, squares, school areas, sports grounds, public parks and gardens",
-      "text": "It is absolutely forbidden to let dogs roam unsupervised on public roads, in squares, in school areas, on open or fenced sports grounds and in public parks and gardens. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times, in particular in places frequented by the public or by other animals. Dangerous dogs must always be on a leash and muzzled, on public land as well as on private land open to public traffic. Exceptions are, while on duty, livestock guardian and herding dogs, search and rescue dogs, dogs of the police, the border guard and the army, dogs for people with disabilities and hunting dogs. Status: ordinance of 7 April 2014, most recently amended on 27 July 2026.",
+      "text": "It is absolutely forbidden to let dogs roam unsupervised on public roads, in squares, in school areas, on open or fenced sports grounds and in public parks and gardens. Dogs of any breed and temperament must therefore be kept on a leash (lead) at all times, in particular in places frequented by the public or by other animals. Dangerous dogs must always be on a leash and muzzled, on public land as well as on private land open to public traffic. Exceptions are, while on duty, livestock guardian and herding dogs, search and rescue dogs, dogs of the police, the border guard and the army, dogs for people with disabilities and hunting dogs. Status: ordinance of 7 April 2014, most recently amended on 27 July 2026. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7). The duty to use a leash and muzzle for dangerous dogs applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 15 para. 2).",
       "quellen": [
-        "ti_cadempino_ordinanza"
+        "ti_cadempino_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -53,9 +55,10 @@
     {
       "titel": "Fines",
       "wert": "up to CHF 20'000, dog mess from CHF 250",
-      "text": "Breaches of the ordinance on dogs are punished with a fine of up to CHF 20'000. For failing to pick up the dog mess, the minimum fine is CHF 250. The municipal council punishes in particular failure to comply with the leash requirement, the dog running away, failure to use the muzzle and entering prohibited areas. Status: ordinance of 7 April 2014, most recently amended on 27 July 2026.",
+      "text": "Breaches of the ordinance on dogs are punished with a fine of up to CHF 20'000. For failing to pick up the dog mess, the minimum fine is CHF 250. The municipal council punishes in particular failure to comply with the leash requirement, the dog running away, failure to use the muzzle and entering prohibited areas. Status: ordinance of 7 April 2014, most recently amended on 27 July 2026. The maximum of CHF 20'000 applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 21).",
       "quellen": [
-        "ti_cadempino_ordinanza"
+        "ti_cadempino_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

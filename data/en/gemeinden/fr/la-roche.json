@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2149,
   "uebersetzt_aus": "fr",
-  "original": "a1b9a5b4b5cd",
+  "original": "ff67f12e1231",
   "name": "La Roche",
   "ort": "La Roche",
   "in_ort": "in La Roche",
@@ -20,7 +20,7 @@
     {
       "titel": "Reporting changes",
       "wert": "to the contrôle des habitants (residents' registration office)",
-      "text": "You report any changes concerning your dog's registration in the ANIS database to the municipality's contrôle des habitants. Version: regulations adopted on 13 May 2013.",
+      "text": "You report any changes concerning your dog's registration in the AMICUS (the regulations still call it ANIS) database to the municipality's contrôle des habitants. Version: regulations adopted on 13 May 2013.",
       "quellen": [
         "fr_laroche_reglement_chiens"
       ]
@@ -52,9 +52,10 @@
     {
       "titel": "Fines",
       "wert": "CHF 20 to 1'000",
-      "text": "Depending on the seriousness of the case, a breach of the rules on dogs roaming, places where dogs are banned or must be kept on a leash, and fouling is punishable by a fine of CHF 20 to 1'000 imposed by the conseil communal (municipal council). Evading dog tax is punishable by a fine of CHF 20 to 1'000 in addition to the tax. Version: regulations adopted on 13 May 2013.",
+      "text": "Depending on the seriousness of the case, a breach of the rules on dogs roaming, places where dogs are banned or must be kept on a leash, and fouling is punishable by a fine of CHF 20 to 1'000 imposed by the conseil communal (municipal council). Evading dog tax is punishable by a fine of CHF 20 to 1'000 in addition to the tax. Version: regulations adopted on 13 May 2013. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_laroche_reglement_chiens"
+        "fr_laroche_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

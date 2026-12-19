@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6785,
   "uebersetzt_aus": "fr",
-  "original": "576cedef06d1",
+  "original": "37147744693e",
   "name": "Courtedoux",
   "ort": "Courtedoux",
   "in_ort": "a Courtedoux",
@@ -12,26 +12,29 @@
     {
       "titel": "Imposta sui cani",
       "wert": "importo fissato ogni anno dall'assemblea comunale",
-      "text": "Chiunque sia domiciliato nel Comune e detenga uno o più cani paga l'imposta. Vi sono soggetti solo i detentori di cani di età superiore a tre mesi al 1° maggio. Non c'è imposta per i cani di assistenza e per i cani assegnati a un servizio pubblico. L'assemblea comunale fissa l'importo con il preventivo annuale; non figura nel regolamento. Se non annunci il tuo cane o non paghi l'imposta, ti può essere inflitta un'imposta repressiva, al massimo il doppio dell'imposta annuale. Regolamento del 12 giugno 2003.",
+      "text": "Chiunque sia domiciliato nel Comune e detenga uno o più cani paga l'imposta. Vi sono soggetti solo i detentori di cani di età superiore a tre mesi al 1° maggio. Non c'è imposta per i cani di assistenza e per i cani assegnati a un servizio pubblico. L'assemblea comunale fissa l'importo con il preventivo annuale; non figura nel regolamento. Se non annunci il tuo cane o non paghi l'imposta, ti può essere inflitta un'imposta repressiva, al massimo il doppio dell'imposta annuale. Regolamento del 12 giugno 2003. La tassa repressiva fino al doppio della tassa annuale vale in tutto il Cantone (RSJU 645.1, art. 11). La scadenza del 1° maggio e l'età minima di tre mesi valgono in tutto il Cantone (RSJU 645.1, art. 4).",
       "quellen": [
-        "ju_courtedoux_reglement"
+        "ju_courtedoux_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Notifica",
       "wert": "entro 30 giorni, all'amministrazione comunale",
-      "text": "Annunci il tuo cane all'amministrazione comunale entro 30 giorni dal giorno in cui lo prendi in carico, e ti presenti con lui. Se ti trasferisci nel Comune, segnali il cane al momento della tua registrazione presso il controllo degli abitanti (contrôle des habitants). Informi il Comune anche quando non hai più il cane (morte, vendita, donazione). Puoi rivolgerti alla segreteria comunale o passare dallo sportello virtuale, rubrica «population».",
+      "text": "Annunci il tuo cane all'amministrazione comunale entro 30 giorni dal giorno in cui lo prendi in carico, e ti presenti con lui. Se ti trasferisci nel Comune, segnali il cane al momento della tua registrazione presso il controllo degli abitanti (contrôle des habitants). Informi il Comune anche quando non hai più il cane (morte, vendita, donazione). Puoi rivolgerti alla segreteria comunale o passare dallo sportello virtuale, rubrica «population». Il termine di 30 giorni per annunciare un cane vale in tutto il Cantone (RSJU 645.1, art. 5 cpv. 1).",
       "quellen": [
         "ju_courtedoux_chiens",
-        "ju_courtedoux_reglement"
+        "ju_courtedoux_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Guinzaglio",
       "wert": "sulla via pubblica e negli spazi aperti al pubblico",
-      "text": "Il tuo cane va tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sulle proprietà private accessibili al pubblico. È vietato lasciarlo vagabondare sul suolo pubblico. Fuori dalla via pubblica tieni il tuo cane costantemente sotto controllo; restano riservate le regole sulla caccia e sulla protezione della selvaggina. Regolamento del 12 giugno 2003.",
+      "text": "Il tuo cane va tenuto al guinzaglio sulla via pubblica, negli spazi aperti al pubblico e sulle proprietà private accessibili al pubblico. È vietato lasciarlo vagabondare sul suolo pubblico. Fuori dalla via pubblica tieni il tuo cane costantemente sotto controllo; restano riservate le regole sulla caccia e sulla protezione della selvaggina. Regolamento del 12 giugno 2003. Per il bosco il Cantone prevede la stessa regola: il cane deve poter essere controllato in permanenza, altrimenti va tenuto al guinzaglio (ordinanza sulla caccia, RSJU 922.111, art. 40 cpv. 3).",
       "quellen": [
-        "ju_courtedoux_reglement"
+        "ju_courtedoux_reglement",
+        "ju_ochasse"
       ]
     },
     {

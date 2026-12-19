@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5171,
   "uebersetzt_aus": "it",
-  "original": "5f7da8634e93",
+  "original": "66ba40fa0cbf",
   "name": "Caslano",
   "ort": "Caslano",
   "in_ort": "in Caslano",
@@ -13,19 +13,21 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 125 per dog and year",
-      "text": "The municipality levies an annual tax of CHF 125 for each dog registered in the dog register with residence in Caslano. The dog's owner pays it, within 30 days of notification. You do not pay the tax for a dog younger than 3 months, for a dog that died before 1 April or if you took possession of the dog after 30 September. If the dog died before 1 April, you can ask for a refund of the tax you paid.",
+      "text": "The municipality levies an annual tax of CHF 125 for each dog registered in the dog register with residence in Caslano. The dog's owner pays it, within 30 days of notification. You do not pay the tax for a dog younger than 3 months, for a dog that died before 1 April or if you took possession of the dog after 30 September. If the dog died before 1 April, you can ask for a refund of the tax you paid. The exemption for dogs that died before 1 April or were acquired after 30 September applies throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 5).",
       "quellen": [
-        "ti_caslano_ordinanza_cani"
+        "ti_caslano_ordinanza_cani",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Leash",
       "wert": "at all times, also in Piazza Lago and on the Sassalto path",
-      "text": "It is forbidden to let dogs roam unattended on public streets, squares, school grounds, sports grounds and in public parks and gardens. Dogs of any breed and temperament must be kept on a leash at all times, in particular in places frequented by the public or by other animals. In marked-out and signposted off-leash areas for dogs, the dog may be off the leash. In Piazza Lago and on the path around Monte Sassalto, dogs must strictly be kept on a leash and you must remove dog mess immediately. Version of the ordinances for Piazza Lago and Sassalto: 2004 and 2006.",
+      "text": "It is forbidden to let dogs roam unattended on public streets, squares, school grounds, sports grounds and in public parks and gardens. Dogs of any breed and temperament must be kept on a leash at all times, in particular in places frequented by the public or by other animals. In marked-out and signposted off-leash areas for dogs, the dog may be off the leash. In Piazza Lago and on the path around Monte Sassalto, dogs must strictly be kept on a leash and you must remove dog mess immediately. Version of the ordinances for Piazza Lago and Sassalto: 2004 and 2006. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4).",
       "quellen": [
         "ti_caslano_ordinanza_cani",
         "ti_caslano_piazza_lago",
-        "ti_caslano_sassalto"
+        "ti_caslano_sassalto",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -41,11 +43,12 @@
     {
       "titel": "Fines",
       "wert": "up to CHF 10 000",
-      "text": "Infringements of the dog ordinance are punished with a fine of up to CHF 10 000, for example if the dog is not on a leash, if it runs away or if it enters banned areas. If you do not pick up dog mess, the fine is at least CHF 100. In Piazza Lago and on the path around Monte Sassalto, the fine ranges from CHF 50 to CHF 2000.",
+      "text": "Infringements of the dog ordinance are punished with a fine of up to CHF 10 000, for example if the dog is not on a leash, if it runs away or if it enters banned areas. The municipal ordinance of 19 May 2014 sets a minimum fine of CHF 100 for dog mess not picked up. Since 1 January 2026 the cantonal fixed penalty is CHF 200 (Regolamento sui cani (cantonal Dog Regulation), annex). In Piazza Lago and on the path around Monte Sassalto, the fine ranges from CHF 50 to CHF 2000.",
       "quellen": [
         "ti_caslano_ordinanza_cani",
         "ti_caslano_piazza_lago",
-        "ti_caslano_sassalto"
+        "ti_caslano_sassalto",
+        "ti_rcani"
       ]
     }
   ]

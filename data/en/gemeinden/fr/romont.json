@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2096,
   "uebersetzt_aus": "fr",
-  "original": "19558e8be36c",
+  "original": "2a61cd41ddf0",
   "name": "Romont (FR)",
   "ort": "Romont",
   "in_ort": "in Romont",
@@ -19,8 +19,8 @@
     },
     {
       "titel": "Reporting changes",
-      "wert": "ANIS, within fifteen days",
-      "text": "You report any changes concerning your dog's registration to the ANIS database within fifteen days. Version: regulations adopted by the conseil général on 8 October 2009.",
+      "wert": "AMICUS, within fifteen days",
+      "text": "You report any changes concerning your dog's registration to the AMICUS (the regulations still call it ANIS) database within fifteen days. Version: regulations adopted by the conseil général on 8 October 2009.",
       "quellen": [
         "fr_romont_reglement_chiens"
       ]
@@ -52,9 +52,10 @@
     {
       "titel": "Fines",
       "wert": "CHF 20 to 1'000",
-      "text": "Depending on the seriousness of the case, a breach of the rules on dogs roaming, places where dogs are banned or must be kept on a leash, and fouling is punishable by a fine of CHF 20 to 1'000 imposed by the conseil communal (municipal council). Evading dog tax is punishable by a fine of CHF 20 to 1'000 in addition to the tax. Version: regulations adopted by the conseil général on 8 October 2009.",
+      "text": "Depending on the seriousness of the case, a breach of the rules on dogs roaming, places where dogs are banned or must be kept on a leash, and fouling is punishable by a fine of CHF 20 to 1'000 imposed by the conseil communal (municipal council). Evading dog tax is punishable by a fine of CHF 20 to 1'000 in addition to the tax. Version: regulations adopted by the conseil général on 8 October 2009. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_romont_reglement_chiens"
+        "fr_romont_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5010,
   "uebersetzt_aus": "it",
-  "original": "43fde51b65eb",
+  "original": "ce4b7db35b9e",
   "name": "Lumino",
   "ort": "Lumino",
   "in_ort": "in Lumino",
@@ -21,9 +21,11 @@
     {
       "titel": "Leine",
       "wert": "ständig im Siedlungsgebiet",
-      "text": "Es ist strikt verboten, deinen Hund unbeaufsichtigt im Siedlungsgebiet von Lumino frei herumlaufen zu lassen. Der Hund, gleich welcher Rasse und welchen Wesens, gehört deshalb ständig an die Leine, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. In Randgebieten oder auf offenem Land musst du ihn ständig beaufsichtigen, zurückrufen und, wenn angebracht, an die Leine nehmen. Für Hunde von Rassen mit Einschränkungen ist die Leine in jedem Fall Pflicht. Ausnahmen können während ihres Einsatzes die Herdenschutz- und Hütehunde, die Rettungshunde, die Hunde der Polizei, des Grenzwachtkorps und der Armee, die Hunde für Menschen mit Behinderungen und die Jagdhunde sein.",
+      "text": "Es ist strikt verboten, deinen Hund unbeaufsichtigt im Siedlungsgebiet von Lumino frei herumlaufen zu lassen. Der Hund, gleich welcher Rasse und welchen Wesens, gehört deshalb ständig an die Leine, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. In Randgebieten oder auf offenem Land musst du ihn ständig beaufsichtigen, zurückrufen und, wenn angebracht, an die Leine nehmen. Für Hunde von Rassen mit Einschränkungen ist die Leine in jedem Fall Pflicht. Ausnahmen können während ihres Einsatzes die Herdenschutz- und Hütehunde, die Rettungshunde, die Hunde der Polizei, des Grenzwachtkorps und der Armee, die Hunde für Menschen mit Behinderungen und die Jagdhunde sein. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_lumino_ordinanza"
+        "ti_lumino_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -52,10 +54,11 @@
     },
     {
       "titel": "Bussen",
-      "wert": "von CHF 100 bis CHF 10'000",
-      "text": "Wer gegen die Verordnung verstösst, riskiert eine Busse bis CHF 10'000. Der Mindestbetrag der Busse beträgt CHF 100. Das Municipio bestraft insbesondere das Nichteinhalten der Leinenpflicht, das Nichteinsammeln des Kots und den Zutritt zu verbotenen Bereichen. Stand der Verordnung: Beschluss des Municipio vom 19. Januar 2026.",
+      "wert": "bis CHF 10'000, Hundekot CHF 200 (kantonale Busse)",
+      "text": "Wer gegen die Verordnung verstösst, riskiert eine Busse bis CHF 10'000. Die Verordnung vom 19. Januar 2026 nennt für nicht eingesammelten Kot eine Mindestbusse von CHF 100. Seit 1. Januar 2026 beträgt die kantonale Ordnungsbusse CHF 200 (Regolamento sui cani, Anhang). Das Municipio bestraft insbesondere das Nichteinhalten der Leinenpflicht, das Nichteinsammeln des Kots und den Zutritt zu verbotenen Bereichen. Stand der Verordnung: Beschluss des Municipio vom 19. Januar 2026.",
       "quellen": [
-        "ti_lumino_ordinanza"
+        "ti_lumino_ordinanza",
+        "ti_rcani"
       ]
     }
   ]

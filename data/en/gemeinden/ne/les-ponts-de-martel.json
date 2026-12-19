@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6437,
   "uebersetzt_aus": "fr",
-  "original": "bc001a1b4db1",
+  "original": "5cdeeb1c2288",
   "name": "Les Ponts-de-Martel",
   "ort": "Les Ponts-de-Martel",
   "in_ort": "in Les Ponts-de-Martel",
@@ -11,10 +11,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 90 in the village, CHF 60 then 90 in the surrounding area",
-      "text": "In the village (built-up zone), the basic tax is CHF 90 per dog. For the surrounding area, outside the built-up zone, it is CHF 60 for the 1st dog, then CHF 90 from the 2nd dog. These amounts include the canton's share of CHF 30 per dog. The tax is annual and cannot be divided. It is halved if the dog dies in the first half of the year. No tax is due if the conditions for liability arise during the second half of the year.",
+      "text": "In the village (built-up zone), the basic tax is CHF 90 per dog. For the surrounding area, outside the built-up zone, it is CHF 60 for the 1st dog, then CHF 90 from the 2nd dog. These amounts include the canton's share of CHF 30 per dog. The tax is annual and cannot be divided. It is halved if the dog dies in the first half of the year. No tax is due if the conditions for liability arise during the second half of the year. The halving of the tax if the dog dies in the first half of the year applies throughout the canton (LChiens, art. 5 para. 2).",
       "quellen": [
         "ne_lesponts_taxe",
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -28,9 +29,11 @@
     {
       "titel": "Leash",
       "wert": "in the forest from 15 April to 30 June",
-      "text": "It is forbidden to let dogs roam, range for game, or chase or hunt wild animals. You must be able to control your dog at all times by voice or gesture. Otherwise it must be kept on a leash (lead). From 15 April to 30 June dogs must be kept on a leash in the forest. The special provisions on hunting still apply. Police regulations of 22 June 2009, amended on 5 June 2025 for dog policing.",
+      "text": "It is forbidden to let dogs roam, range for game, or chase or hunt wild animals. You must be able to control your dog at all times by voice or gesture. Otherwise it must be kept on a leash (lead). From 15 April to 30 June dogs must be kept on a leash in the forest. The special provisions on hunting still apply. Police regulations of 22 June 2009, amended on 5 June 2025 for dog policing. The leash requirement in forests from 15 April to 30 June applies throughout the canton (LFS, art. 21 para. 4). This rule applies throughout the canton: you must be able to control your dog by voice or gesture, otherwise it must be kept on a leash (LChiens, art. 12).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -44,17 +47,19 @@
     {
       "titel": "Dog mess",
       "wert": "do not soil, pick up",
-      "text": "You make sure that your dog does not soil public land, nor meadows and pastures. Otherwise you take all necessary measures to clean the place. The municipality provides the means needed to pick up dog mess (dog waste stations, Robidog).",
+      "text": "You make sure that your dog does not soil public land, nor meadows and pastures. Otherwise you take all necessary measures to clean the place. The municipality provides the means needed to pick up dog mess (dog waste stations, Robidog). The rule on fouling applies throughout the canton (LChiens, art. 14).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Fines",
       "wert": "up to CHF 10'000",
-      "text": "Breaches of the police regulations are punishable by a fine of up to CHF 10'000. Dog owners who have not paid the tax on time are liable to a fine of twice the tax due. Those who do not follow the rules on soiling will be reported under the simplified reporting procedure.",
+      "text": "Breaches of the police regulations are punishable by a fine of up to CHF 10'000. Dog owners who have not paid the tax on time are liable to a fine of twice the tax due. Those who do not follow the rules on soiling will be reported under the simplified reporting procedure. The maximum fine (twice the evaded tax) applies throughout the canton (LChiens, art. 8).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     }
   ]

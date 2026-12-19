@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5230,
   "uebersetzt_aus": "it",
-  "original": "774e94c6b4da",
+  "original": "a76b0ebfc4f3",
   "name": "Vernate",
   "ort": "Vernate",
   "in_ort": "à Vernate",
@@ -20,9 +20,11 @@
     {
       "titel": "Laisse",
       "wert": "en permanence, pour les chiens de toutes races",
-      "text": "Il est strictement interdit de laisser votre chien errer sans surveillance sur les voies publiques, sur les places, dans les espaces scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Le chien, quels que soient sa race et son caractère, doit donc être tenu en laisse en permanence, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les zones périphériques ou en rase campagne, vous devez le surveiller en permanence. Là aussi, vous devez prendre toutes les précautions nécessaires pour qu'il ne puisse pas nuire à d'autres personnes ou animaux ni les importuner, notamment en le surveillant, en le rappelant et, si nécessaire, en le tenant en laisse. Peuvent faire exception, pendant leur activité, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. État de l'ordonnance: 1er janvier 2010.",
+      "text": "Il est strictement interdit de laisser votre chien errer sans surveillance sur les voies publiques, sur les places, dans les espaces scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Le chien, quels que soient sa race et son caractère, doit donc être tenu en laisse en permanence, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Dans les zones périphériques ou en rase campagne, vous devez le surveiller en permanence. Là aussi, vous devez prendre toutes les précautions nécessaires pour qu'il ne puisse pas nuire à d'autres personnes ou animaux ni les importuner, notamment en le surveillant, en le rappelant et, si nécessaire, en le tenant en laisse. Peuvent faire exception, pendant leur activité, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, les chiens de la police, des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. État de l'ordonnance: 1er janvier 2010. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7).",
       "quellen": [
-        "ti_vernate_custodia"
+        "ti_vernate_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -44,17 +46,19 @@
     {
       "titel": "Chiens dangereux",
       "wert": "laisse et muselière",
-      "text": "Sont considérés comme dangereux les chiens qui manifestent un comportement agressif, en particulier ceux qui ont porté atteinte ou menacé de porter atteinte à l'intégrité physique d'une personne ou d'autres animaux. Ces chiens doivent toujours être tenus en laisse et porter une muselière, tant sur le domaine public que sur le domaine privé ouvert à la circulation publique. État de l'ordonnance: 1er janvier 2010.",
+      "text": "Sont considérés comme dangereux les chiens qui manifestent un comportement agressif, en particulier ceux qui ont porté atteinte ou menacé de porter atteinte à l'intégrité physique d'une personne ou d'autres animaux. Ces chiens doivent toujours être tenus en laisse et porter une muselière, tant sur le domaine public que sur le domaine privé ouvert à la circulation publique. État de l'ordonnance: 1er janvier 2010. L'obligation de laisse et de muselière pour les chiens dangereux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 15 al. 2).",
       "quellen": [
-        "ti_vernate_custodia"
+        "ti_vernate_custodia",
+        "ti_lcani_rl"
       ]
     },
     {
       "titel": "Amendes",
       "wert": "jusqu'à CHF 20'000",
-      "text": "Les infractions à l'ordonnance sur la garde des chiens sont punies d'une amende d'un montant maximal de CHF 20'000. La Municipalité sanctionne en particulier le non-respect de l'obligation de tenir le chien en laisse et le fait de ne pas ramasser les crottes. Si vous ne ramassez pas les crottes, l'amende est d'au moins CHF 250. État de l'ordonnance: 1er janvier 2010.",
+      "text": "Les infractions à l'ordonnance sur la garde des chiens sont punies d'une amende d'un montant maximal de CHF 20'000. La Municipalité sanctionne en particulier le non-respect de l'obligation de tenir le chien en laisse et le fait de ne pas ramasser les crottes. Si vous ne ramassez pas les crottes, l'amende est d'au moins CHF 250. État de l'ordonnance: 1er janvier 2010. Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
-        "ti_vernate_custodia"
+        "ti_vernate_custodia",
+        "ti_lcani_rl"
       ]
     }
   ]

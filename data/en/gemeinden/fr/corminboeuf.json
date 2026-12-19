@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2183,
   "uebersetzt_aus": "fr",
-  "original": "cf89b01f2ebf",
+  "original": "a3ac792b3f95",
   "name": "Corminboeuf",
   "ort": "Corminboeuf",
   "in_ort": "in Corminboeuf",
@@ -29,11 +29,12 @@
     {
       "titel": "Leash",
       "wert": "playgrounds, sports grounds, village centre, forest",
-      "text": "Your dog must be kept on a leash (lead) in the vicinity of and on playgrounds, in the vicinity of and on the municipality's sports grounds and sports complexes, and in the village centre and residential neighbourhoods. In the forest, it must be kept on a leash from 1 April to 15 July. The rules on nature reserves still apply. You must not let your dog roam the municipal area. The general police regulations, published on the municipality's website, also say that dogs must be kept on a leash on public land. Status of the regulations: 3 October 2018.",
+      "text": "Your dog must be kept on a leash (lead) in the vicinity of and on playgrounds, in the vicinity of and on the municipality's sports grounds and sports complexes, and in the village centre and residential neighbourhoods. In the forest, it must be kept on a leash from 1 April to 15 July. The rules on nature reserves still apply. You must not let your dog roam the municipal area. The general police regulations, published on the municipality's website, also say that dogs must be kept on a leash on public land. Status of the regulations: 3 October 2018. The leash requirement in forests from 1 April to 15 July applies throughout the canton (RDCh, art. 26 para. 1).",
       "quellen": [
         "fr_corminboeuf_chiens",
         "fr_corminboeuf_reglements",
-        "fr_corminboeuf_police"
+        "fr_corminboeuf_police",
+        "fr_rdch"
       ]
     },
     {
@@ -56,10 +57,11 @@
     {
       "titel": "Fines",
       "wert": "CHF 20 to CHF 1'000",
-      "text": "A breach of the ban on letting your dog roam, of the rules on prohibited areas and the leash, or of the obligation to pick up dog mess can be punished with a fine of CHF 20 to CHF 1'000, depending on the seriousness of the case. The conseil communal (municipal council) imposes it by penalty order. You can object in writing within ten days of notification. Evading the dog tax can also be punished with a fine of CHF 20 to CHF 1'000, in addition to the tax. Status of the regulations: 3 October 2018.",
+      "text": "A breach of the ban on letting your dog roam, of the rules on prohibited areas and the leash, or of the obligation to pick up dog mess can be punished with a fine of CHF 20 to CHF 1'000, depending on the seriousness of the case. The conseil communal (municipal council) imposes it by penalty order. You can object in writing within ten days of notification. Evading the dog tax can also be punished with a fine of CHF 20 to CHF 1'000, in addition to the tax. Status of the regulations: 3 October 2018. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
         "fr_corminboeuf_chiens",
-        "fr_corminboeuf_reglements"
+        "fr_corminboeuf_reglements",
+        "fr_lco"
       ]
     }
   ]

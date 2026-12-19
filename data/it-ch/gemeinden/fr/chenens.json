@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2177,
   "uebersetzt_aus": "fr",
-  "original": "cacee5d0dc46",
+  "original": "bff868a68f72",
   "name": "Chénens",
   "ort": "Chénens",
   "in_ort": "a Chénens",
@@ -27,9 +27,10 @@
     {
       "titel": "Guinzaglio",
       "wert": "vie pubbliche dei quartieri residenziali, campi sportivi",
-      "text": "Secondo il regolamento comunale, il tuo cane deve essere tenuto al guinzaglio su tutte le vie pubbliche situate nei quartieri residenziali e sui campi sportivi. Questa regola non si applica ai cani d'assistenza né ai cani impiegati negli interventi previsti dalla legge cantonale. Dal 1° aprile al 15 luglio il regolamento prevede l'obbligo di guinzaglio anche nel bosco.",
+      "text": "Secondo il regolamento comunale, il tuo cane deve essere tenuto al guinzaglio su tutte le vie pubbliche situate nei quartieri residenziali e sui campi sportivi. Questa regola non si applica ai cani d'assistenza né ai cani impiegati negli interventi previsti dalla legge cantonale. Dal 1° aprile al 15 luglio il regolamento prevede l'obbligo di guinzaglio anche nel bosco. L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
-        "fr_chenens_reglement_chiens"
+        "fr_chenens_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -52,9 +53,10 @@
     {
       "titel": "Multe",
       "wert": "da CHF 20 a 1'000",
-      "text": "Secondo il regolamento comunale, le violazioni del divieto di lasciare vagare il proprio cane, delle norme sulle zone vietate e sul guinzaglio e di quelle sull'imbrattamento sono passibili, a seconda della gravità del caso, di una multa da CHF 20 a 1'000, inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta comunale sui cani è passibile, oltre al pagamento dell'imposta, di una multa da CHF 20 a 1'000.",
+      "text": "Secondo il regolamento comunale, le violazioni del divieto di lasciare vagare il proprio cane, delle norme sulle zone vietate e sul guinzaglio e di quelle sull'imbrattamento sono passibili, a seconda della gravità del caso, di una multa da CHF 20 a 1'000, inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta comunale sui cani è passibile, oltre al pagamento dell'imposta, di una multa da CHF 20 a 1'000. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_chenens_reglement_chiens"
+        "fr_chenens_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

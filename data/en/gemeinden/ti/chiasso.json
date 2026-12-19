@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5250,
   "uebersetzt_aus": "it",
-  "original": "678167406228",
+  "original": "675157d65fed",
   "name": "Chiasso",
   "ort": "Chiasso",
   "in_ort": "in Chiasso",
@@ -13,9 +13,10 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 115 per dog and year",
-      "text": "The Municipio levies an annual tax of CHF 115 for each dog older than 3 months registered in AMICUS, if the owner lives in Chiasso. You do not pay the tax if the dog died before 1 April or if you took possession of it after 30 September of the tax year. The tax is collected once a year: what counts is the entry in the database at the time of issue (art. 5).",
+      "text": "The Municipio levies an annual tax of CHF 115 for each dog older than 3 months registered in AMICUS, if the owner lives in Chiasso. You do not pay the tax if the dog died before 1 April or if you took possession of it after 30 September of the tax year. The tax is collected once a year: what counts is the entry in the database at the time of issue (art. 5). The exemption for dogs that died before 1 April or were acquired after 30 September applies throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 5).",
       "quellen": [
-        "ti_chiasso_ordinanza"
+        "ti_chiasso_ordinanza",
+        "ti_rcani"
       ]
     },
     {
@@ -30,9 +31,11 @@
     {
       "titel": "Leash",
       "wert": "at all times, throughout the municipal territory",
-      "text": "Dogs of any size must be kept on a leash at all times throughout the municipal territory. It is forbidden to let unattended dogs roam on public ground or on private ground open to public traffic. Dogs of a restricted breed may only be walked one at a time. The following are exempt while working: livestock protection dogs, rescue dogs, police dogs, border guard dogs, army dogs, dogs for people with disabilities and hunting dogs (art. 9).",
+      "text": "Dogs of any size must be kept on a leash at all times throughout the municipal territory. It is forbidden to let unattended dogs roam on public ground or on private ground open to public traffic. Dogs of a restricted breed may only be walked one at a time. The following are exempt while working: livestock protection dogs, rescue dogs, police dogs, border guard dogs, army dogs, dogs for people with disabilities and hunting dogs (art. 9). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7). The duty to walk dogs of restricted breeds one at a time applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 5).",
       "quellen": [
-        "ti_chiasso_ordinanza"
+        "ti_chiasso_ordinanza",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     },
     {

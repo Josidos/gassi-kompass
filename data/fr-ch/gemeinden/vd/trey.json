@@ -9,11 +9,12 @@
   "karten": [
     {
       "titel": "Taxe des chiens",
-      "wert": "CHF 50 pour la commune, CHF 60 pour l'Etat",
-      "text": "La taxe sur les chiens est due à la commune de Trey (CHF 50 par chien) et à l'Etat (CHF 60 par chien). Sur sa page des impôts, la commune indique un impôt sur les chiens de CHF 50 par an.",
+      "wert": "CHF 50 pour la commune, CHF 100 pour l'Etat",
+      "text": "La taxe sur les chiens est due à la commune de Trey (CHF 50 par chien) et à l'Etat (CHF 100 par chien, inscription comprise). Sur sa page des impôts, la commune indique un impôt sur les chiens de CHF 50 par an.",
       "quellen": [
         "vd_trey_impots_chiens",
-        "vd_trey_impots"
+        "vd_trey_impots",
+        "vd_impot"
       ]
     },
     {

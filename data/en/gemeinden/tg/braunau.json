@@ -3,15 +3,15 @@
   "kanton": "tg",
   "bfs": 4723,
   "uebersetzt_aus": "de",
-  "original": "05290096e268",
+  "original": "f110b845dad9",
   "name": "Braunau",
   "ort": "Braunau",
   "in_ort": "in Braunau",
   "karten": [
     {
       "titel": "Dog tax",
-      "wert": "CHF 150 according to the information sheet, further dog CHF 190",
-      "text": "The municipality's information sheet (status: March 2026) states CHF 150 for the first dog and CHF 190 for each further dog. The page «Hundekontrolle» still gives CHF 120 for the first dog. All dogs from the age of five months are taxable. If a dog is acquired during the year or reaches the age of five months in that year, the tax is calculated by quarter. Exempt are working dogs under Art. 69 para. 2 of the Tierschutzverordnung (Animal Welfare Ordinance) and dogs acquired to replace a dog that has already been taxed. If in doubt, ask the municipality.",
+      "wert": "CHF 120 for the first dog, further dog CHF 190",
+      "text": "The municipality's page «Hundekontrolle» gives CHF 120 for the first dog and CHF 190 for each further dog. The municipality's information sheet (status: March 2026) gives a higher amount for the first dog. It exceeds the maximum of CHF 120 that the Thurgau dog act allows (RB 641.2 § 10 and § 11: CHF 80 plus a municipal surcharge of at most 50 %). It is therefore not treated as documented here. All dogs from the age of five months are taxable. If a dog is acquired during the year or reaches the age of five months in that year, the tax is calculated by quarter. Exempt are working dogs under Art. 69 para. 2 of the Tierschutzverordnung (Animal Welfare Ordinance) and dogs acquired to replace a dog that has already been taxed. The rules on age, working dogs and quarters apply throughout the canton (HundeG RB 641.2 § 13 and § 14). If in doubt, ask the municipality.",
       "quellen": [
         "tg_braunau_hundekontrolle",
         "tg_braunau_merkblatt"
@@ -28,7 +28,7 @@
     {
       "titel": "Leash",
       "wert": "grounds, busy roads, forest",
-      "text": "In parks, school grounds, playgrounds and sports grounds, and on busy roads, you keep your dog on a leash (lead). From 1 April to 31 July this also applies in the forest and at the forest edge. This rule does not apply to hunting dogs, livestock guardian dogs, or police and rescue service dogs on duty and in training.",
+      "text": "In parks, school grounds, playgrounds and sports grounds, and on busy roads, you keep your dog on a leash (lead). From 1 April to 31 July this also applies in the forest and at the forest edge. This rule applies throughout the canton (HundeG RB 641.2 § 3 para. 1 and 2bis). This rule does not apply to hunting dogs, livestock guardian dogs, or police and rescue service dogs on duty and in training.",
       "quellen": [
         "tg_braunau_hundekontrolle",
         "tg_braunau_merkblatt"
@@ -37,7 +37,7 @@
     {
       "titel": "No dogs allowed",
       "wert": "churches, cemeteries, hospitals and swimming facilities",
-      "text": "Dogs must not be taken into churches, cemeteries, hospitals or swimming facilities.",
+      "text": "Dogs must not be taken into churches, cemeteries, hospitals or swimming facilities. This rule applies throughout the canton (HundeG RB 641.2 § 3 para. 2).",
       "quellen": [
         "tg_braunau_hundekontrolle",
         "tg_braunau_merkblatt"

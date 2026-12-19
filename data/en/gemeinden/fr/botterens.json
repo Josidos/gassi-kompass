@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2123,
   "uebersetzt_aus": "fr",
-  "original": "1cfe4bdea5e9",
+  "original": "ba9d5e9a7618",
   "name": "Botterens",
   "ort": "Botterens",
   "in_ort": "in Botterens",
@@ -20,9 +20,10 @@
     {
       "titel": "Leash",
       "wert": "village centre, Lac de la Gruyère trail, forest",
-      "text": "You keep your dog on a leash (lead) in the village centre and on the Lac de la Gruyère trail. From 1 April to 15 July, you also keep your dog on a leash in the forest. The rules on nature reserves still apply. You must not let your dog roam within the municipality.",
+      "text": "You keep your dog on a leash (lead) in the village centre and on the Lac de la Gruyère trail. From 1 April to 15 July, you also keep your dog on a leash in the forest. The rules on nature reserves still apply. You must not let your dog roam within the municipality. The leash requirement in forests from 1 April to 15 July applies throughout the canton (RDCh, art. 26 para. 1).",
       "quellen": [
-        "fr_botterens_reglement_chiens"
+        "fr_botterens_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -36,9 +37,10 @@
     {
       "titel": "Fines",
       "wert": "20 to 1'000 francs",
-      "text": "Breaches of the ban on letting your dog roam (art. 4 para. 2), the leash requirement (art. 7) and the rule on fouling (art. 9) are punishable, depending on the seriousness of the case, by a fine of 20 to 1'000 francs imposed by the Conseil communal (municipal council). Evading dog tax is punishable by a fine of 20 to 1'000 francs in addition to the tax.",
+      "text": "Breaches of the ban on letting your dog roam (art. 4 para. 2), the leash requirement (art. 7) and the rule on fouling (art. 9) are punishable, depending on the seriousness of the case, by a fine of 20 to 1'000 francs imposed by the Conseil communal (municipal council). Evading dog tax is punishable by a fine of 20 to 1'000 francs in addition to the tax. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_botterens_reglement_chiens"
+        "fr_botterens_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

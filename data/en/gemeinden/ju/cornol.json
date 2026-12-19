@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6782,
   "uebersetzt_aus": "fr",
-  "original": "341ccced3a6b",
+  "original": "567905ea60b9",
   "name": "Cornol",
   "ort": "Cornol",
   "in_ort": "in Cornol",
@@ -19,11 +19,12 @@
     {
       "titel": "Registration",
       "wert": "within 30 days with the municipal administration",
-      "text": "Every dog owner who lives in the municipality must report to the municipal administration within 30 days of the day they took possession of the dog for entry in the municipal register. You must also report when you stop keeping a dog (death, sale, gift). Contrôle des habitants (residents' registration office): 032 462 25 88. Regulations of 7 July 2003.",
+      "text": "Every dog owner who lives in the municipality must report to the municipal administration within 30 days of the day they took possession of the dog for entry in the municipal register. You must also report when you stop keeping a dog (death, sale, gift). Contrôle des habitants (residents' registration office): 032 462 25 88. Regulations of 7 July 2003. The 30-day deadline for registering a dog applies throughout the canton (RSJU 645.1, art. 5 para. 1).",
       "quellen": [
         "ju_cornol_reglement",
         "ju_cornol_annonce",
-        "ju_cornol_reglement_seite"
+        "ju_cornol_reglement_seite",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -54,9 +55,10 @@
     {
       "titel": "Fines",
       "wert": "CHF 50 to CHF 1'000",
-      "text": "If a breach of the rules on public order is established, the Conseil communal (municipal council) can impose a fine of CHF 50 to CHF 1'000 on the owner at fault. For failure to register or pay the tax, it can impose a penalty tax of up to twice the annual tax.",
+      "text": "If a breach of the rules on public order is established, the Conseil communal (municipal council) can impose a fine of CHF 50 to CHF 1'000 on the owner at fault. For failure to register or pay the tax, it can impose a penalty tax of up to twice the annual tax. The punitive tax of up to twice the annual tax applies throughout the canton (RSJU 645.1, art. 11).",
       "quellen": [
-        "ju_cornol_reglement"
+        "ju_cornol_reglement",
+        "ju_rsju_taxe"
       ]
     }
   ]

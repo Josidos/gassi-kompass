@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2272,
   "uebersetzt_aus": "fr",
-  "original": "2c53682bdd36",
+  "original": "7f635fc1a7f8",
   "name": "Misery-Courtion",
   "ort": "Misery-Courtion",
   "in_ort": "a Misery-Courtion",
@@ -29,10 +29,11 @@
     {
       "titel": "Guinzaglio",
       "wert": "quartieri residenziali, aree di gioco e campi sportivi, bosco",
-      "text": "Tieni il tuo cane al guinzaglio nei quartieri residenziali, nelle aree di gioco e sui campi sportivi. Dal 1° aprile al 15 luglio lo tieni al guinzaglio anche nel bosco, fatte salve le prescrizioni relative alle riserve naturali. È vietato lasciare vagare il tuo cane sul territorio comunale. Nei luoghi del Comune, l'obbligo di guinzaglio non si applica ai cani d'assistenza né ai cani impiegati negli interventi elencati all'art. 30 cpv. 2 LDCh.",
+      "text": "Tieni il tuo cane al guinzaglio nei quartieri residenziali, nelle aree di gioco e sui campi sportivi. Dal 1° aprile al 15 luglio lo tieni al guinzaglio anche nel bosco, fatte salve le prescrizioni relative alle riserve naturali. È vietato lasciare vagare il tuo cane sul territorio comunale. Nei luoghi del Comune, l'obbligo di guinzaglio non si applica ai cani d'assistenza né ai cani impiegati negli interventi elencati all'art. 30 cpv. 2 LDCh. L'obbligo del guinzaglio nel bosco dal 1° aprile al 15 luglio vale in tutto il Cantone (RDCh, art. 26 cpv. 1).",
       "quellen": [
         "fr_miserycourtion_reglement_chiens",
-        "fr_miserycourtion_forets"
+        "fr_miserycourtion_forets",
+        "fr_rdch"
       ]
     },
     {
@@ -54,9 +55,10 @@
     {
       "titel": "Multe",
       "wert": "da 20 a 1'000 franchi",
-      "text": "Le violazioni del divieto di lasciare vagare il proprio cane (art. 4 cpv. 2), delle norme sui luoghi vietati e sul guinzaglio (art. 7) e della norma sull'imbrattamento (art. 9) sono passibili, a seconda della gravità del caso, di una multa da 20 a 1'000 franchi, inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta sui cani è passibile, oltre all'imposta, di una multa da 20 a 1'000 franchi.",
+      "text": "Le violazioni del divieto di lasciare vagare il proprio cane (art. 4 cpv. 2), delle norme sui luoghi vietati e sul guinzaglio (art. 7) e della norma sull'imbrattamento (art. 9) sono passibili, a seconda della gravità del caso, di una multa da 20 a 1'000 franchi, inflitta dal conseil communal (esecutivo comunale). La sottrazione dell'imposta sui cani è passibile, oltre all'imposta, di una multa da 20 a 1'000 franchi. La legge cantonale sui comuni consente ai regolamenti comunali di prevedere multe da CHF 20 a 1000 (LCo, art. 84 cpv. 2).",
       "quellen": [
-        "fr_miserycourtion_reglement_chiens"
+        "fr_miserycourtion_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

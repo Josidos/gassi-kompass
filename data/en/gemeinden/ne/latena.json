@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6513,
   "uebersetzt_aus": "fr",
-  "original": "207c247227c6",
+  "original": "18eacabb13e0",
   "name": "Laténa",
   "ort": "Laténa",
   "in_ort": "in Laténa",
@@ -12,10 +12,11 @@
     {
       "titel": "Dog tax",
       "wert": "CHF 100 per year",
-      "text": "The annual tax is CHF 100 per dog. It includes the canton's share, the municipality's share and the registration costs (RPTEC, art. 62, of 11 December 2025, as at 18 March 2026). The police regulations provide an exemption for certain dogs, for example dogs under three months old, assistance dogs and police dogs (art. 98). The tax is annual and indivisible. It is reduced by half if the dog dies during the first half of the year, and no tax is due if the conditions are met in the second half (art. 97).",
+      "text": "The annual tax is CHF 100 per dog. It includes the canton's share, the municipality's share and the registration costs (RPTEC, art. 62, of 11 December 2025, as at 18 March 2026). The police regulations provide an exemption for certain dogs, for example dogs under three months old, assistance dogs and police dogs (art. 98). The tax is annual and indivisible. It is reduced by half if the dog dies during the first half of the year, and no tax is due if the conditions are met in the second half (art. 97). The halving of the tax if the dog dies in the first half of the year applies throughout the canton (LChiens, art. 5 para. 2).",
       "quellen": [
         "ne_latena_rptec",
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lchiens"
       ]
     },
     {
@@ -30,9 +31,11 @@
     {
       "titel": "Leash",
       "wert": "lake path all year",
-      "text": "On the lake path, your dogs must be kept on a leash (lead) all year (art. 102). More generally, you must be able to control your dog at all times by voice or gesture. Otherwise it must be kept on a leash. From 15 April to 30 June, dogs must be kept on a leash in the forest (art. 101). It is prohibited to let dogs stray, search for, chase or hunt wild animals.",
+      "text": "On the lake path, your dogs must be kept on a leash (lead) all year (art. 102). More generally, you must be able to control your dog at all times by voice or gesture. Otherwise it must be kept on a leash. From 15 April to 30 June, dogs must be kept on a leash in the forest (art. 101). It is prohibited to let dogs stray, search for, chase or hunt wild animals. The leash requirement in forests from 15 April to 30 June applies throughout the canton (LFS, art. 21 para. 4). This rule applies throughout the canton: you must be able to control your dog by voice or gesture, otherwise it must be kept on a leash (LChiens, art. 12).",
       "quellen": [
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -46,9 +49,10 @@
     {
       "titel": "Dog mess",
       "wert": "do not soil, clean up",
-      "text": "You make sure that your dog does not soil public land, or meadows, pastures and vineyards. Otherwise, you take all appropriate measures to clean the spot. The municipality provides the necessary means for collecting dog mess (canisettes, Robidog). Offenders are reported under the simplified reporting procedure (art. 104).",
+      "text": "You make sure that your dog does not soil public land, or meadows, pastures and vineyards. Otherwise, you take all appropriate measures to clean the spot. The municipality provides the necessary means for collecting dog mess (canisettes, Robidog). Offenders are reported under the simplified reporting procedure (art. 104). The rule on fouling applies throughout the canton (LChiens, art. 14).",
       "quellen": [
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lchiens"
       ]
     },
     {

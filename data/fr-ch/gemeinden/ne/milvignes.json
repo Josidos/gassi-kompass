@@ -12,19 +12,22 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par chien et par an",
-      "text": "La Commune perçoit une taxe annuelle de CHF 120 par chien. Pour une taxe éludée, le règlement de police prévoit une amende administrative pouvant atteindre le double de la taxe. État du règlement sur les taxes: 2015.",
+      "text": "La Commune perçoit une taxe annuelle de CHF 120 par chien. Pour une taxe éludée, le règlement de police prévoit une amende administrative pouvant atteindre le double de la taxe. État du règlement sur les taxes: 2015. Le plafond de l'amende (au maximum le double de la taxe éludée) vaut dans tout le canton (LChiens, art. 8).",
       "quellen": [
         "ne_milvignes_taxes",
         "ne_milvignes_habitants",
-        "ne_milvignes_police"
+        "ne_milvignes_police",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Laisse",
       "wert": "rives du lac, zone portuaire, Planeyse, abords des écoles, vignes",
-      "text": "Toute l'année, vous tenez votre chien en laisse sur la rive ouest du lac à Auvernier, sur la rive ouest de la plage à Colombier, sur la zone portuaire, sur Planeyse et aux abords immédiats des écoles. Du 1er octobre au 30 avril, la laisse est aussi obligatoire sur la rive est du lac à Auvernier. Dans les zones viticoles, la laisse est obligatoire lorsque l'accès n'est pas interdit par le ban des vendanges. La Commune met chaque année les vignes à ban dès la véraison du raisin. Sous réserve de ces règles et de la laisse en forêt du 15 avril au 30 juin, les balades sans laisse sont autorisées toute l'année sur les chemins pédestres de Milvignes. Vous devez toutefois pouvoir maîtriser votre chien à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Les chiens hargneux doivent être tenus en laisse ou munis d'une muselière. Vous veillez à ce que votre chien ne souille pas le domaine public, les prés et les pâturages. Sinon, vous rendez l'endroit propre. Un chien errant sur le domaine public est pris en charge par le Service de la sécurité publique.",
+      "text": "Toute l'année, vous tenez votre chien en laisse sur la rive ouest du lac à Auvernier, sur la rive ouest de la plage à Colombier, sur la zone portuaire, sur Planeyse et aux abords immédiats des écoles. Du 1er octobre au 30 avril, la laisse est aussi obligatoire sur la rive est du lac à Auvernier. Dans les zones viticoles, la laisse est obligatoire lorsque l'accès n'est pas interdit par le ban des vendanges. La Commune met chaque année les vignes à ban dès la véraison du raisin. Sous réserve de ces règles et de la laisse en forêt du 15 avril au 30 juin, les balades sans laisse sont autorisées toute l'année sur les chemins pédestres de Milvignes. Vous devez toutefois pouvoir maîtriser votre chien à tout moment par la voix ou le geste. Sinon, il doit être tenu en laisse. Les chiens hargneux doivent être tenus en laisse ou munis d'une muselière. Vous veillez à ce que votre chien ne souille pas le domaine public, les prés et les pâturages. Sinon, vous rendez l'endroit propre. Un chien errant sur le domaine public est pris en charge par le Service de la sécurité publique. L'obligation de laisse en forêt du 15 avril au 30 juin vaut dans tout le canton (LFS, art. 21 al. 4). Cette règle vaut dans tout le canton: vous devez pouvoir maîtriser votre chien par la voix ou le geste, sinon le tenir en laisse (LChiens, art. 12). La règle sur les souillures vaut dans tout le canton (LChiens, art. 14).",
       "quellen": [
-        "ne_milvignes_police"
+        "ne_milvignes_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {

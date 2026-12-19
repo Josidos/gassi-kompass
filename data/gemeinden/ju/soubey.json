@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6759,
   "uebersetzt_aus": "fr",
-  "original": "01c76c032e92",
+  "original": "18de3212b66d",
   "name": "Soubey",
   "ort": "Soubey",
   "in_ort": "in Soubey",
@@ -12,9 +12,10 @@
     {
       "titel": "Anmeldung",
       "wert": "bei der Gemeindeverwaltung, innert 30 Tagen",
-      "text": "Du meldest dich innert 30 Tagen ab dem Tag, an dem du den Hund übernommen hast, bei der Gemeindeverwaltung, damit er ins Gemeinderegister eingetragen wird. Wenn du in die Gemeinde ziehst, meldest du die Haltung deines Hundes bei deiner Anmeldung beim Contrôle des habitants (Einwohnerkontrolle). Du informierst die Gemeindeverwaltung auch, wenn du keinen Hund mehr hältst (Tod, Verkauf, Schenkung usw.). Wenn du deinen Hund nicht anmeldest oder die Steuer nicht bezahlst, kann der Gemeinderat gegen dich eine Strafsteuer bis höchstens zum Doppelten der jährlichen Steuer verhängen (Reglement vom 25. Februar 2005).",
+      "text": "Du meldest dich innert 30 Tagen ab dem Tag, an dem du den Hund übernommen hast, bei der Gemeindeverwaltung, damit er ins Gemeinderegister eingetragen wird. Wenn du in die Gemeinde ziehst, meldest du die Haltung deines Hundes bei deiner Anmeldung beim Contrôle des habitants (Einwohnerkontrolle). Du informierst die Gemeindeverwaltung auch, wenn du keinen Hund mehr hältst (Tod, Verkauf, Schenkung usw.). Wenn du deinen Hund nicht anmeldest oder die Steuer nicht bezahlst, kann der Gemeinderat gegen dich eine Strafsteuer bis höchstens zum Doppelten der jährlichen Steuer verhängen (Reglement vom 25. Februar 2005). Die Strafsteuer bis zum Doppelten der Jahrestaxe gilt im ganzen Kanton (RSJU 645.1, Art. 11). Die Frist von 30 Tagen für die Anmeldung eines Hundes gilt im ganzen Kanton (RSJU 645.1, Art. 5 Abs. 1).",
       "quellen": [
-        "fr_soubey_reglement"
+        "ju_soubey_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
@@ -22,15 +23,16 @@
       "wert": "Spielplätze, Planschbecken, Friedhöfe, Schulen",
       "text": "Hunde sind auf Kinderspielplätzen, in Planschbecken, auf Friedhöfen und in Schulanlagen verboten. Ausgenommen sind nur Hunde für Menschen mit Behinderungen, die an der Leine geführt werden. In Lebensmittelgeschäften, Laboratorien, Küchen und Räumen, die der öffentlichen Nutzung dienen, sind Hunde nicht erlaubt. In Bars, Cafés und Restaurants sind sie mit Zustimmung der Betreiberin oder des Betreibers zugelassen (Reglement vom 25. Februar 2005).",
       "quellen": [
-        "fr_soubey_reglement"
+        "ju_soubey_reglement"
       ]
     },
     {
       "titel": "Leine",
       "wert": "öffentliche Strassen, öffentlich zugängliche Flächen",
-      "text": "Jeder Hund muss auf öffentlichen Strassen, auf öffentlich zugänglichen Flächen sowie auf öffentlich zugänglichen Privatgrundstücken an der Leine geführt werden. Du darfst deinen Hund auf öffentlichem Grund nicht streunen lassen. Abseits öffentlicher Strassen musst du deinen Hund jederzeit unter Kontrolle halten. Die Bestimmungen über die Jagd und den Wildschutz bleiben vorbehalten (Reglement vom 25. Februar 2005).",
+      "text": "Jeder Hund muss auf öffentlichen Strassen, auf öffentlich zugänglichen Flächen sowie auf öffentlich zugänglichen Privatgrundstücken an der Leine geführt werden. Du darfst deinen Hund auf öffentlichem Grund nicht streunen lassen. Abseits öffentlicher Strassen musst du deinen Hund jederzeit unter Kontrolle halten. Die Bestimmungen über die Jagd und den Wildschutz bleiben vorbehalten (Reglement vom 25. Februar 2005). Für den Wald gilt kantonal dieselbe Regel: Der Hund muss ständig beherrschbar sein, sonst ist er an die Leine zu nehmen (Jagdverordnung, RSJU 922.111, Art. 40 Abs. 3).",
       "quellen": [
-        "fr_soubey_reglement"
+        "ju_soubey_reglement",
+        "ju_ochasse"
       ]
     },
     {
@@ -38,7 +40,7 @@
       "wert": "Kot auf öffentlichen Strassen beseitigen",
       "text": "Du triffst Massnahmen, damit dein Hund öffentliche Strassen, insbesondere Trottoirs und grasbewachsene Bankette, sowie Privatgrundstücke nicht verschmutzt. Den Kot, den dein Hund auf öffentlichen Strassen hinterlässt, beseitigst du (Reglement vom 25. Februar 2005).",
       "quellen": [
-        "fr_soubey_reglement"
+        "ju_soubey_reglement"
       ]
     },
     {
@@ -46,7 +48,7 @@
       "wert": "CHF 50 bis CHF 1'000",
       "text": "Bei einem nachgewiesenen Verstoss gegen die Regeln im Kapitel «Ordre public» (öffentliche Ordnung) des Reglements kann der Gemeinderat gegen die fehlbare Hundehalterin oder den fehlbaren Hundehalter eine Busse von CHF 50 bis CHF 1'000 verhängen. Dieses Kapitel enthält insbesondere die Regeln zur Kontrolle des Hundes, zur Leine, zu den verbotenen Orten, zum Kot und zur öffentlichen Ruhe (Reglement vom 25. Februar 2005).",
       "quellen": [
-        "fr_soubey_reglement"
+        "ju_soubey_reglement"
       ]
     }
   ]

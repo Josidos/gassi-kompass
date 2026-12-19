@@ -3,7 +3,7 @@
   "kanton": "vd",
   "bfs": 5729,
   "uebersetzt_aus": "fr",
-  "original": "c42d2ef15ad0",
+  "original": "212ba5a0e14a",
   "name": "Tannay",
   "ort": "Tannay",
   "in_ort": "a Tannay",
@@ -43,9 +43,10 @@
     {
       "titel": "Collare",
       "wert": "nome e domicilio del proprietario",
-      "text": "Il tuo cane deve portare un collare che indichi il nome e il domicilio del proprietario. Ogni cane trovato senza collare o senza microchip viene catturato e portato al canile ufficiale (règlement de police del 30.06.2010).",
+      "text": "Il tuo cane deve portare un collare che indichi il nome e il domicilio del proprietario. Il cantone esige un collare o una medaglietta con nome e recapiti del detentore (règlement d'application de la loi sur la police des chiens, RLPolC, art. 3 cpv. 1). Ogni cane trovato senza collare o senza microchip viene catturato e portato al canile ufficiale (règlement de police del 30.06.2010).",
       "quellen": [
-        "vd_tannay_police"
+        "vd_tannay_police",
+        "vd_rlpolc"
       ]
     }
   ]

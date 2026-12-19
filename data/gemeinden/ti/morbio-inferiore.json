@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5257,
   "uebersetzt_aus": "it",
-  "original": "fcb3850398d3",
+  "original": "66df1929497a",
   "name": "Morbio Inferiore",
   "ort": "Morbio Inferiore",
   "in_ort": "in Morbio Inferiore",
@@ -11,15 +11,17 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 75 pro Hund und Jahr",
-      "text": "Der Gemeinderat (Municipio) erhebt jedes Jahr von den Eigentümern eine Gebühr von CHF 75 pro Hund (Art. 3a, eingeführt mit Gemeinderatsbeschluss vom 12. Mai 2014). Die Rechnung wird in der Regel mit Zahlungsfrist bis 28. Februar jedes Jahres gestellt, auf der Grundlage der Daten der Datenbank ANIS vom 15. Januar davor. Für Hunde, die im Lauf des Jahres geboren oder eingeführt werden, erfolgt die Rechnung zum Zeitpunkt, in dem die Voraussetzungen für die Steuerpflicht entstehen. Befreit sind Eigentümer von Hunden unter drei Monaten, von Hunden, die vor dem 1. April gestorben sind, sowie Eigentümer, die den Hund nach dem 30. September erhalten haben.",
+      "text": "Der Gemeinderat (Municipio) erhebt jedes Jahr von den Eigentümern eine Gebühr von CHF 75 pro Hund (Art. 3a, eingeführt mit Gemeinderatsbeschluss vom 12. Mai 2014). Die Rechnung wird in der Regel mit Zahlungsfrist bis 28. Februar jedes Jahres gestellt, auf der Grundlage der Daten der Datenbank AMICUS (in der Verordnung noch ANIS genannt) vom 15. Januar davor. Für Hunde, die im Lauf des Jahres geboren oder eingeführt werden, erfolgt die Rechnung zum Zeitpunkt, in dem die Voraussetzungen für die Steuerpflicht entstehen. Befreit sind Eigentümer von Hunden unter drei Monaten, von Hunden, die vor dem 1. April gestorben sind, sowie Eigentümer, die den Hund nach dem 30. September erhalten haben. Stand des Betrags: Art. 3a von 2014; eine neuere Fassung der Verordnung ist nicht ersichtlich. Seit 1. Januar 2026 lässt das kantonale Gesetz den Gemeinden einen Spielraum von CHF 75 bis 125 (Legge sui cani, Art. 4). Die Befreiung für Hunde, die vor dem 1. April gestorben sind oder nach dem 30. September übernommen wurden, gilt im ganzen Kanton (Regolamento sui cani, Art. 5).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Anmeldung",
       "wert": "Datenbank, Mikrochip, Tod innert 10 Tagen",
-      "text": "Die Hunde müssen nach den Bundesvorschriften in der Datenbank eingetragen sein. Sie müssen mit einem Mikrochip und der kantonalen Erkennungsmarke versehen sein. Hunde aus anderen Kantonen oder aus anderen Ländern, die infolge eines Umzugs des Eigentümers kommen, sind der Gemeinde sofort zu melden. Der Tod des Tieres muss vom Eigentümer innert 10 Tagen der Datenbank ANIS gemeldet werden. Die Gemeindeverwaltung von Morbio Inferiore ist unter der Nummer 091 695 46 10 erreichbar.",
+      "text": "Die Hunde müssen nach den Bundesvorschriften in der Datenbank eingetragen sein. Sie müssen mit einem Mikrochip und der kantonalen Erkennungsmarke versehen sein. Hunde aus anderen Kantonen oder aus anderen Ländern, die infolge eines Umzugs des Eigentümers kommen, sind der Gemeinde sofort zu melden. Der Tod des Tieres muss vom Eigentümer innert 10 Tagen der Datenbank AMICUS (in der Verordnung noch ANIS genannt) gemeldet werden. Die Gemeindeverwaltung von Morbio Inferiore ist unter der Nummer 091 695 46 10 erreichbar.",
       "quellen": [
         "ti_morbioinferiore_ordinanza",
         "ti_morbioinferiore_cani"
@@ -28,9 +30,10 @@
     {
       "titel": "Leine",
       "wert": "immer, auf dem ganzen Gemeindegebiet",
-      "text": "Hunde jeder Grösse müssen auf dem ganzen Gemeindegebiet ständig an der Leine geführt werden (Art. 9). Es ist verboten, Hunde unbeaufsichtigt auf öffentlichem Grund oder auf privatem, dem öffentlichen Verkehr offenstehendem Grund herumstreunen zu lassen. Ausgenommen sind, während ihres Einsatzes in ihrem besonderen Nutzbereich, Herdenschutz- und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Behinderte und Jagdhunde. Der Gemeinderat kann abgegrenzte und gekennzeichnete Freilaufzonen für Hunde festlegen: Dort dürfen die Hunde ohne Leine sein.",
+      "text": "Hunde jeder Grösse müssen auf dem ganzen Gemeindegebiet ständig an der Leine geführt werden (Art. 9). Es ist verboten, Hunde unbeaufsichtigt auf öffentlichem Grund oder auf privatem, dem öffentlichen Verkehr offenstehendem Grund herumstreunen zu lassen. Ausgenommen sind, während ihres Einsatzes in ihrem besonderen Nutzbereich, Herdenschutz- und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Behinderte und Jagdhunde. Der Gemeinderat kann abgegrenzte und gekennzeichnete Freilaufzonen für Hunde festlegen: Dort dürfen die Hunde ohne Leine sein. Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_rcani"
       ]
     },
     {
@@ -52,9 +55,10 @@
     {
       "titel": "Bussen",
       "wert": "bis CHF 20'000",
-      "text": "Verstösse gegen die Verordnung werden gemäss dem kantonalen Hundegesetz mit einer Busse bis höchstens CHF 20'000 bestraft. Der Gemeinderat verhängt die Bussen auf der Grundlage der in der Verordnung festgelegten Mindestbeträge, unter anderem für die Missachtung der Leinenpflicht, das Nichtaufnehmen des Kots und das Betreten der verbotenen Zonen. Der Gemeinderat kann die Beträge bei erschwerenden Umständen erhöhen.",
+      "text": "Verstösse gegen die Verordnung werden gemäss dem kantonalen Hundegesetz mit einer Busse bis höchstens CHF 20'000 bestraft. Der Gemeinderat verhängt die Bussen auf der Grundlage der in der Verordnung festgelegten Mindestbeträge, unter anderem für die Missachtung der Leinenpflicht, das Nichtaufnehmen des Kots und das Betreten der verbotenen Zonen. Der Gemeinderat kann die Beträge bei erschwerenden Umständen erhöhen. Der Höchstbetrag von CHF 20'000 gilt im ganzen Kanton (Legge sui cani, Art. 21).",
       "quellen": [
-        "ti_morbioinferiore_ordinanza"
+        "ti_morbioinferiore_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

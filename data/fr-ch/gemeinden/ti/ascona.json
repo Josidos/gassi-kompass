@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5091,
   "uebersetzt_aus": "it",
-  "original": "9e1bc67c3c84",
+  "original": "18fa1f0f10d3",
   "name": "Ascona",
   "ort": "Ascona",
   "in_ort": "à Ascona",
@@ -13,17 +13,19 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 115 par chien et par an",
-      "text": "La taxe sur les chiens est de CHF 115 par an et par chien. Elle comprend CHF 40 pour le canton et CHF 25 pour le Fondo Soccorso Animali (fonds de secours aux animaux). Vous payez la facture dans les 30 jours suivant la notification. Vous pouvez la contester auprès du Municipio dans les 15 jours. Il n'y a pas de taxe au prorata. Vous ne payez pas la taxe si le chien est mort avant le 1er avril ou si vous en avez pris possession après le 30 septembre de l'année de calcul (art. 16 à 18). Le montant est valable depuis le 1er janvier 2026 (art. 23).",
+      "text": "La taxe sur les chiens est de CHF 115 par an et par chien. Elle comprend CHF 40 pour le canton et CHF 25 pour le Fondo Soccorso Animali (fonds de secours aux animaux). Vous payez la facture dans les 30 jours suivant la notification. Vous pouvez la contester auprès du Municipio dans les 15 jours. Il n'y a pas de taxe au prorata. Vous ne payez pas la taxe si le chien est mort avant le 1er avril ou si vous en avez pris possession après le 30 septembre de l'année de calcul (art. 16 à 18). Le montant est valable depuis le 1er janvier 2026 (art. 23). L'exemption pour les chiens morts avant le 1er avril ou obtenus après le 30 septembre vaut dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 5).",
       "quellen": [
-        "ti_ascona_ordinanza"
+        "ti_ascona_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Laisse",
       "wert": "en permanence, sur les rues, les places et dans les parcs",
-      "text": "Il est interdit de laisser vagabonder des chiens sans surveillance sur les rues et places publiques, dans les aires scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent donc être tenus en permanence en laisse. Les chiens d'une race soumise à restriction ne peuvent être conduits qu'individuellement. Le Municipio peut interdire l'accès aux chiens, même en laisse, dans certaines zones au moyen d'une signalisation (art. 9).",
+      "text": "Il est interdit de laisser vagabonder des chiens sans surveillance sur les rues et places publiques, dans les aires scolaires, sur les terrains de sport ouverts ou clôturés et dans les parcs et jardins publics. Les chiens de toute race et de tout caractère doivent donc être tenus en permanence en laisse. Les chiens d'une race soumise à restriction ne peuvent être conduits qu'individuellement. Le Municipio peut interdire l'accès aux chiens, même en laisse, dans certaines zones au moyen d'une signalisation (art. 9). L'obligation de ne conduire qu'individuellement les chiens de races soumises à des restrictions vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 5).",
       "quellen": [
-        "ti_ascona_ordinanza"
+        "ti_ascona_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -45,9 +47,10 @@
     {
       "titel": "Amendes",
       "wert": "jusqu'à CHF 20 000, crottes au moins CHF 250",
-      "text": "Les infractions à l'ordonnance sont punies d'une amende jusqu'à CHF 20 000. Pour des crottes non ramassées, l'amende est d'au moins CHF 250 (art. 20).",
+      "text": "Les infractions à l'ordonnance sont punies d'une amende jusqu'à CHF 20 000. Pour des crottes non ramassées, l'amende est d'au moins CHF 250 (art. 20). Le maximum de CHF 20'000 vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 21).",
       "quellen": [
-        "ti_ascona_ordinanza"
+        "ti_ascona_ordinanza",
+        "ti_lcani_rl"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5239,
   "uebersetzt_aus": "it",
-  "original": "d7ebab78a344",
+  "original": "14da8b8f86e7",
   "name": "Tresa",
   "ort": "Tresa",
   "in_ort": "in Tresa",
@@ -20,9 +20,11 @@
     {
       "titel": "Leine",
       "wert": "auf Strassen, Plätzen, in Parks und auf Schularealen",
-      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen sowie in öffentlichen Parks und Gärten streunen zu lassen. Hunde jeder Rasse und jeden Wesens müssen deshalb ständig an der Leine geführt werden, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden. Ausgenommen sind im Einsatz Herdenschutz- und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderung sowie Jagdhunde. Der Gemeinderat (Municipio) kann abgegrenzte und beschilderte Freilaufzonen festlegen: Dort dürfen Hunde ohne Leine sein.",
+      "text": "Es ist streng verboten, Hunde unbeaufsichtigt auf öffentlichen Strassen, Plätzen, Schularealen, offenen oder umzäunten Sportplätzen sowie in öffentlichen Parks und Gärten streunen zu lassen. Hunde jeder Rasse und jeden Wesens müssen deshalb ständig an der Leine geführt werden, insbesondere an Orten, die von der Öffentlichkeit oder von anderen Tieren frequentiert werden. Ausgenommen sind im Einsatz Herdenschutz- und Hütehunde, Rettungshunde, Hunde der Polizei, der Grenzwache und der Armee, Hunde für Menschen mit Behinderung sowie Jagdhunde. Der Gemeinderat (Municipio) kann abgegrenzte und beschilderte Freilaufzonen festlegen: Dort dürfen Hunde ohne Leine sein. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_tresa_ordinanza"
+        "ti_tresa_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -43,10 +45,11 @@
     },
     {
       "titel": "Bussen",
-      "wert": "ab CHF 100 bei der Leinenpflicht",
-      "text": "Die Verordnung nennt diese Bussen: Verstoss gegen die Leinenpflicht CHF 100 (im Wiederholungsfall CHF 150); nicht eingesammelter Kot CHF 150 (Wiederholung CHF 200); Weglaufen des Hundes CHF 50 (Wiederholung CHF 100).",
+      "wert": "Leine CHF 100 (Verordnung), CHF 80 (kantonale Busse)",
+      "text": "Die Verordnung vom 1. Juni 2026 nennt diese Bussen: Verstoss gegen die Leinenpflicht CHF 100 (im Wiederholungsfall CHF 150); nicht eingesammelter Kot CHF 150 (Wiederholung CHF 200); Weglaufen des Hundes CHF 50 (Wiederholung CHF 100). Die kantonalen Ordnungsbussen, die seit 1. Januar 2026 gelten (Regolamento sui cani, Anhang), nennen andere Beträge: Leinenpflicht CHF 80, nicht eingesammelter Kot CHF 200, nicht verhindertes Entlaufen CHF 200, nicht gemeldetes Entlaufen CHF 100. Aus den Quellen geht nicht hervor, welcher Betrag im Einzelfall gilt.",
       "quellen": [
-        "ti_tresa_ordinanza"
+        "ti_tresa_ordinanza",
+        "ti_rcani"
       ]
     }
   ]

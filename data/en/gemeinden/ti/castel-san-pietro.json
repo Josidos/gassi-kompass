@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5249,
   "uebersetzt_aus": "it",
-  "original": "3c04aa7d064e",
+  "original": "f3caa84e9630",
   "name": "Castel San Pietro",
   "ort": "Castel San Pietro",
   "in_ort": "in Castel San Pietro",
@@ -20,9 +20,11 @@
     {
       "titel": "Leash",
       "wert": "on roads, squares, in parks and school grounds",
-      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. Dogs of any breed, size and temperament must therefore be kept on a leash (lead) at all times, particularly in places frequented by the public or other animals. Exceptions are, while working, livestock guardian and herding dogs, rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs. The municipal council (Municipio) can define marked-out and signposted off-leash areas: dogs may be off the leash there.",
+      "text": "It is strictly forbidden to let dogs roam unsupervised on public roads, squares, school grounds, open or fenced sports fields and in public parks and gardens. Dogs of any breed, size and temperament must therefore be kept on a leash (lead) at all times, particularly in places frequented by the public or other animals. Exceptions are, while working, livestock guardian and herding dogs, rescue dogs, dogs of the police, the Border Guard and the army, dogs for people with disabilities and hunting dogs. The municipal council (Municipio) can define marked-out and signposted off-leash areas: dogs may be off the leash there. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7).",
       "quellen": [
-        "ti_castelsanpietro_ordinanza"
+        "ti_castelsanpietro_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -44,9 +46,11 @@
     {
       "titel": "Registration",
       "wert": "compulsory for dog owners",
-      "text": "Dog owners must register their dog with the municipality. First-time owners must show that they have attended the basic course on keeping dogs and have taken out liability insurance for a minimum of three million francs.",
+      "text": "Dog owners must register their dog with the municipality. First-time owners must show that they have attended the basic course on keeping dogs and have taken out liability insurance for a minimum of three million francs. The duty to complete the basic course and hold liability insurance on registration applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 5 and 11a; Regolamento sui cani (cantonal Dog Regulation), Art. 3 and 6).",
       "quellen": [
-        "ti_castelsanpietro_ordinanza"
+        "ti_castelsanpietro_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     }
   ]

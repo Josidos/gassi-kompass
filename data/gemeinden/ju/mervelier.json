@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6715,
   "uebersetzt_aus": "fr",
-  "original": "4df4d6b3a9f7",
+  "original": "d2b0c14a08b0",
   "name": "Mervelier",
   "ort": "Mervelier",
   "in_ort": "in Mervelier",
@@ -11,26 +11,29 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 50 im Dorf (bis zu 2 Hunde)",
-      "text": "In Mervelier beträgt die Hundetaxe im Dorf bei bis zu 2 Hunden CHF 50 pro Hund und ab dem dritten Hund CHF 70. Auf Bauernhöfen beträgt sie CHF 50. Taxpflichtig sind Haltende von Hunden, die am 1. Mai älter als drei Monate sind. Für Assistenzhunde und Hunde, die im öffentlichen Dienst eingesetzt werden, wird keine Taxe erhoben. Die Assemblée communale (Gemeindeversammlung) legt den Betrag mit dem Jahresbudget fest. Die Beträge stammen von der undatierten Seite «Taxes communales».",
+      "text": "In Mervelier beträgt die Hundetaxe im Dorf bei bis zu 2 Hunden CHF 50 pro Hund und ab dem dritten Hund CHF 70. Auf Bauernhöfen beträgt sie CHF 50. Taxpflichtig sind Haltende von Hunden, die am 1. Mai älter als drei Monate sind. Für Assistenzhunde und Hunde, die im öffentlichen Dienst eingesetzt werden, wird keine Taxe erhoben. Die Assemblée communale (Gemeindeversammlung) legt den Betrag mit dem Jahresbudget fest. Die Beträge stammen von der undatierten Seite «Taxes communales». Der Stichtag 1. Mai und das Mindestalter von drei Monaten gelten im ganzen Kanton (RSJU 645.1, Art. 4).",
       "quellen": [
         "ju_mervelier_taxes",
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Anmeldung",
       "wert": "innert 30 Tagen",
-      "text": "Du musst deinen Hund innert 30 Tagen ab dem Tag, an dem du ihn übernimmst, bei der administration communale (Gemeindeverwaltung) anmelden, damit er ins Gemeinderegister eingetragen wird. Geh mit deinem Hund zur Gemeindeverwaltung. Wenn du nach Mervelier ziehst, meldest du deinen Hund bei deiner Anmeldung bei der contrôle des habitants (Einwohnerkontrolle). Informiere die Gemeindeverwaltung auch, wenn du einen Hund nicht mehr hältst (Tod, Verkauf, Schenkung).",
+      "text": "Du musst deinen Hund innert 30 Tagen ab dem Tag, an dem du ihn übernimmst, bei der administration communale (Gemeindeverwaltung) anmelden, damit er ins Gemeinderegister eingetragen wird. Geh mit deinem Hund zur Gemeindeverwaltung. Wenn du nach Mervelier ziehst, meldest du deinen Hund bei deiner Anmeldung bei der contrôle des habitants (Einwohnerkontrolle). Informiere die Gemeindeverwaltung auch, wenn du einen Hund nicht mehr hältst (Tod, Verkauf, Schenkung). Die Frist von 30 Tagen für die Anmeldung eines Hundes gilt im ganzen Kanton (RSJU 645.1, Art. 5 Abs. 1).",
       "quellen": [
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_rsju_taxe"
       ]
     },
     {
       "titel": "Leine",
       "wert": "öffentliche Strassen und öffentlich zugängliche Orte",
-      "text": "In Mervelier musst du deinen Hund auf öffentlichen Strassen, auf öffentlich zugänglichen Flächen und auf öffentlich zugänglichen Privatgrundstücken an der Leine führen. Du darfst ihn auf öffentlichem Grund nicht streunen lassen. Abseits öffentlicher Strassen hältst du ihn ständig unter Kontrolle. Die Vorschriften über die Jagd und den Wildschutz bleiben vorbehalten. Reglement vom 4. Dezember 2002.",
+      "text": "In Mervelier musst du deinen Hund auf öffentlichen Strassen, auf öffentlich zugänglichen Flächen und auf öffentlich zugänglichen Privatgrundstücken an der Leine führen. Du darfst ihn auf öffentlichem Grund nicht streunen lassen. Abseits öffentlicher Strassen hältst du ihn ständig unter Kontrolle. Die Vorschriften über die Jagd und den Wildschutz bleiben vorbehalten. Reglement vom 4. Dezember 2002. Für den Wald gilt kantonal dieselbe Regel: Der Hund muss ständig beherrschbar sein, sonst ist er an die Leine zu nehmen (Jagdverordnung, RSJU 922.111, Art. 40 Abs. 3).",
       "quellen": [
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_ochasse"
       ]
     },
     {
@@ -52,9 +55,10 @@
     {
       "titel": "Bussen",
       "wert": "CHF 50 bis CHF 1'000",
-      "text": "Bei einem nachgewiesenen Verstoss gegen die Vorschriften des Kapitels «Ordre public» (Öffentliche Ordnung) kann der Gemeinderat gegen die fehlbare Halterin oder den fehlbaren Halter eine Busse von CHF 50 bis CHF 1'000 verhängen. Wenn du deinen Hund nicht anmeldest oder die Taxe nicht bezahlst, kann eine Straftaxe bis höchstens zum Doppelten der Jahrestaxe erhoben werden. Reglement vom 4. Dezember 2002.",
+      "text": "Bei einem nachgewiesenen Verstoss gegen die Vorschriften des Kapitels «Ordre public» (Öffentliche Ordnung) kann der Gemeinderat gegen die fehlbare Halterin oder den fehlbaren Halter eine Busse von CHF 50 bis CHF 1'000 verhängen. Wenn du deinen Hund nicht anmeldest oder die Taxe nicht bezahlst, kann eine Straftaxe bis höchstens zum Doppelten der Jahrestaxe erhoben werden. Reglement vom 4. Dezember 2002. Die Strafsteuer bis zum Doppelten der Jahrestaxe gilt im ganzen Kanton (RSJU 645.1, Art. 11).",
       "quellen": [
-        "ju_mervelier_reglement"
+        "ju_mervelier_reglement",
+        "ju_rsju_taxe"
       ]
     }
   ]

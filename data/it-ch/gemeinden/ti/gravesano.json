@@ -27,9 +27,11 @@
     {
       "titel": "Guinzaglio",
       "wert": "vie, piazze, aree scolastiche, campi sportivi, parchi e giardini pubblici",
-      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, sulle piazze, nelle aree scolastiche, sui campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani devono quindi essere tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. I cani pericolosi devono sempre avere guinzaglio e museruola, sull'area pubblica e sull'area privata aperta al pubblico transito. Fanno eccezione, durante l'impiego, i cani da protezione e conduzione del bestiame, da soccorso, della polizia, delle guardie di confine, dell'esercito, i cani per disabili e quelli da caccia. In zone periferiche o in aperta campagna sorvegli il cane costantemente e, se necessario, usi il guinzaglio. Stato: ordinanza del 15 luglio 2014.",
+      "text": "È assolutamente vietato lasciare vagare i cani incustoditi sulle pubbliche vie, sulle piazze, nelle aree scolastiche, sui campi sportivi aperti o cintati e nei parchi e giardini pubblici. I cani devono quindi essere tenuti costantemente al guinzaglio, in particolare nei luoghi frequentati dal pubblico o da altri animali. I cani pericolosi devono sempre avere guinzaglio e museruola, sull'area pubblica e sull'area privata aperta al pubblico transito. Fanno eccezione, durante l'impiego, i cani da protezione e conduzione del bestiame, da soccorso, della polizia, delle guardie di confine, dell'esercito, i cani per disabili e quelli da caccia. In zone periferiche o in aperta campagna sorvegli il cane costantemente e, se necessario, usi il guinzaglio. Stato: ordinanza del 15 luglio 2014. La regola del guinzaglio nei luoghi frequentati dal pubblico o da altri animali vale in tutto il Cantone (Legge sui cani, art. 7 cpv. 4). Queste eccezioni per i cani impiegati nel loro ramo d'utilità valgono in tutto il Cantone (Regolamento sui cani, art. 7). L'obbligo di guinzaglio e museruola per i cani pericolosi vale in tutto il Cantone (Legge sui cani, art. 15 cpv. 2).",
       "quellen": [
-        "ti_gravesano_custodia"
+        "ti_gravesano_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -51,10 +53,12 @@
     },
     {
       "titel": "Multe",
-      "wert": "fino a CHF 20'000; per gli escrementi almeno CHF 100",
-      "text": "Le infrazioni all'ordinanza sulla custodia dei cani sono punite con la multa fino a CHF 20'000. Per la mancata raccolta degli escrementi la multa minima è di CHF 100. Il Municipio punisce in particolare il mancato obbligo di tenere il cane al guinzaglio, la fuga del cane, il mancato uso della museruola e l'accesso alle aree vietate. Stato: ordinanza del 15 luglio 2014.",
+      "wert": "fino a CHF 20'000; escrementi CHF 200 (multa cantonale)",
+      "text": "Le infrazioni all'ordinanza sulla custodia dei cani sono punite con la multa fino a CHF 20'000. L'ordinanza comunale del 15 luglio 2014 indica per gli escrementi non raccolti una multa minima di CHF 100. Dal 1° gennaio 2026 la multa disciplinare cantonale è di CHF 200 (Regolamento sui cani, allegato). Il Municipio punisce in particolare il mancato obbligo di tenere il cane al guinzaglio, la fuga del cane, il mancato uso della museruola e l'accesso alle aree vietate. Stato: ordinanza del 15 luglio 2014. Il massimo di CHF 20'000 vale in tutto il Cantone (Legge sui cani, art. 21).",
       "quellen": [
-        "ti_gravesano_custodia"
+        "ti_gravesano_custodia",
+        "ti_rcani",
+        "ti_lcani_rl"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5236,
   "uebersetzt_aus": "it",
-  "original": "bc308c8ff4be",
+  "original": "5331d37cc5e0",
   "name": "Collina d'Oro",
   "ort": "Collina d'Oro",
   "in_ort": "in Collina d'Oro",
@@ -13,17 +13,19 @@
     {
       "titel": "Hundesteuer",
       "wert": "CHF 100 pro Hund und Jahr",
-      "text": "Die Gemeinde erhebt eine Jahrestaxe von CHF 100 für jeden im Hunderegister eingetragenen Hund mit Wohnsitz in Collina d'Oro. Schuldner ist der eingetragene Eigentümer. Du erhältst eine Rechnung und zahlst sie in einer Rate innert 30 Tagen. Du kannst den Betrag innert derselben Frist beim Municipio anfechten. Du zahlst die Taxe nicht, wenn der Hund vor dem 1. April gestorben ist oder wenn du ihn nach dem 30. September des Berechnungsjahres übernommen hast (Art. 15). Der Betrag gilt für 2026 und die folgenden Jahre (Art. 19).",
+      "text": "Die Gemeinde erhebt eine Jahrestaxe von CHF 100 für jeden im Hunderegister eingetragenen Hund mit Wohnsitz in Collina d'Oro. Schuldner ist der eingetragene Eigentümer. Du erhältst eine Rechnung und zahlst sie in einer Rate innert 30 Tagen. Du kannst den Betrag innert derselben Frist beim Municipio anfechten. Du zahlst die Taxe nicht, wenn der Hund vor dem 1. April gestorben ist oder wenn du ihn nach dem 30. September des Berechnungsjahres übernommen hast (Art. 15). Der Betrag gilt für 2026 und die folgenden Jahre (Art. 19). Die Befreiung für Hunde, die vor dem 1. April gestorben sind oder nach dem 30. September übernommen wurden, gilt im ganzen Kanton (Regolamento sui cani, Art. 5).",
       "quellen": [
-        "ti_collinadoro_ordinanza"
+        "ti_collinadoro_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Leine",
       "wert": "ständig, auf Strassen, Plätzen und in Parks",
-      "text": "Es ist verboten, Hunde auf öffentlichen Strassen und Plätzen, in Schularealen, auf offenen oder umzäunten Sportanlagen und in öffentlichen Parks und Anlagen herumstreunen zu lassen. Hunde jeder Rasse und jeden Wesens gehören deshalb ständig an die Leine. Hunde einer Rasse mit Einschränkungen dürfen nur einzeln geführt werden. Das Municipio kann Hunden den Zutritt, auch an der Leine, in bestimmten Zonen mit einer Beschilderung verbieten (Art. 9).",
+      "text": "Es ist verboten, Hunde auf öffentlichen Strassen und Plätzen, in Schularealen, auf offenen oder umzäunten Sportanlagen und in öffentlichen Parks und Anlagen herumstreunen zu lassen. Hunde jeder Rasse und jeden Wesens gehören deshalb ständig an die Leine. Hunde einer Rasse mit Einschränkungen dürfen nur einzeln geführt werden. Das Municipio kann Hunden den Zutritt, auch an der Leine, in bestimmten Zonen mit einer Beschilderung verbieten (Art. 9). Die Pflicht, Hunde mit Rassenauflagen nur einzeln zu führen, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 5).",
       "quellen": [
-        "ti_collinadoro_ordinanza"
+        "ti_collinadoro_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {
@@ -45,9 +47,10 @@
     {
       "titel": "Entlaufen und Tod des Hundes",
       "wert": "Entlaufen sofort der Polizei, Tod innert 10 Tagen der Datenbank",
-      "text": "Wenn dein Hund entläuft, meldest du es sofort der Gemeinde- oder der Kantonspolizei (Art. 8). Der Tod des Hundes ist der Datenbank innert 10 Tagen zu melden. Der Tierkörper ist dem Centro di raccolta regionale (regionale Sammelstelle) oder einem bewilligten Krematorium zu übergeben. Ein einzelnes kleines Tier bis 10 kg darfst du auf privatem Grund vergraben (Art. 14).",
+      "text": "Wenn dein Hund entläuft, meldest du es sofort der Gemeinde- oder der Kantonspolizei (Art. 8). Der Tod des Hundes ist der Datenbank innert 10 Tagen zu melden. Der Tierkörper ist dem Centro di raccolta regionale (regionale Sammelstelle) oder einem bewilligten Krematorium zu übergeben. Ein einzelnes kleines Tier bis 10 kg darfst du auf privatem Grund vergraben (Art. 14). Die Pflicht, das Entlaufen des Hundes sofort zu melden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 3).",
       "quellen": [
-        "ti_collinadoro_ordinanza"
+        "ti_collinadoro_ordinanza",
+        "ti_lcani_rl"
       ]
     },
     {

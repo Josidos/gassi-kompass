@@ -3,7 +3,7 @@
   "kanton": "ju",
   "bfs": 6754,
   "uebersetzt_aus": "fr",
-  "original": "9875cab9ae5f",
+  "original": "42a8626d2332",
   "name": "Le Noirmont",
   "ort": "Le Noirmont",
   "in_ort": "in Le Noirmont",
@@ -13,9 +13,10 @@
     {
       "titel": "Leash",
       "wert": "public roads and spaces open to the public",
-      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land (art. 15 of the dog regulation).",
+      "text": "Your dog must be kept on a leash on public roads, in spaces open to the public and on private land accessible to the public. Outside public roads, you keep your dog under control at all times, subject to the rules on hunting and game protection. It is forbidden to let your dog roam on public land (art. 15 of the dog regulation). For forests the canton sets the same rule: the dog must be controllable at all times, otherwise it must be kept on a leash (hunting ordinance, RSJU 922.111, art. 40 para. 3).",
       "quellen": [
-        "ju_lenoirmont_chiens"
+        "ju_lenoirmont_chiens",
+        "ju_ochasse"
       ]
     },
     {
@@ -29,9 +30,10 @@
     {
       "titel": "Registration",
       "wert": "within 30 days at the municipal administration",
-      "text": "If you acquire a dog, including an additional dog, you register at the municipal administration within 30 days to have it entered in the municipal register. If you arrive in the municipality with a dog, you report it when you register at the residents' registration office (contrôle des habitants). You also inform the municipality when you stop keeping a dog (art. 1).",
+      "text": "If you acquire a dog, including an additional dog, you register at the municipal administration within 30 days to have it entered in the municipal register. If you arrive in the municipality with a dog, you report it when you register at the residents' registration office (contrôle des habitants). You also inform the municipality when you stop keeping a dog (art. 1). The 30-day deadline for registering a dog applies throughout the canton (RSJU 645.1, art. 5 para. 1).",
       "quellen": [
-        "ju_lenoirmont_chiens"
+        "ju_lenoirmont_chiens",
+        "ju_rsju_taxe"
       ]
     },
     {

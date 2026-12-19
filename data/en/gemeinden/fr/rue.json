@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2097,
   "uebersetzt_aus": "fr",
-  "original": "83318fa1e590",
+  "original": "8589cbbb7364",
   "name": "Rue",
   "ort": "Rue",
   "in_ort": "in Rue",
@@ -28,9 +28,10 @@
     {
       "titel": "Leash",
       "wert": "public gardens, cemeteries, around sports grounds and residential areas",
-      "text": "You must keep your dog on a leash (lead) in public and ornamental gardens, in cemeteries, around sports grounds, and in and around residential areas. From 1 April to 15 July, dogs must also be kept on a leash in the forest. These restrictions do not apply to assistance dogs or to dogs used in the operations listed in the cantonal act.",
+      "text": "You must keep your dog on a leash (lead) in public and ornamental gardens, in cemeteries, around sports grounds, and in and around residential areas. From 1 April to 15 July, dogs must also be kept on a leash in the forest. These restrictions do not apply to assistance dogs or to dogs used in the operations listed in the cantonal act. The leash requirement in forests from 1 April to 15 July applies throughout the canton (RDCh, art. 26 para. 1).",
       "quellen": [
-        "fr_rue_reglement_chiens"
+        "fr_rue_reglement_chiens",
+        "fr_rdch"
       ]
     },
     {
@@ -52,9 +53,10 @@
     {
       "titel": "Fines",
       "wert": "CHF 20 to CHF 1'000",
-      "text": "The municipal council may impose, depending on the seriousness of the case, a fine of CHF 20 to CHF 1'000 for breaking the ban on letting your dog roam the municipal area, the rules on prohibited areas and the leash, or the rules on soiling.",
+      "text": "The municipal council may impose, depending on the seriousness of the case, a fine of CHF 20 to CHF 1'000 for breaking the ban on letting your dog roam the municipal area, the rules on prohibited areas and the leash, or the rules on soiling. The cantonal Municipalities Act allows municipal regulations to set fines of CHF 20 to 1000 (LCo, art. 84 para. 2).",
       "quellen": [
-        "fr_rue_reglement_chiens"
+        "fr_rue_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

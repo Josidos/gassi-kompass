@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6437,
   "uebersetzt_aus": "fr",
-  "original": "bc001a1b4db1",
+  "original": "5cdeeb1c2288",
   "name": "Les Ponts-de-Martel",
   "ort": "Les Ponts-de-Martel",
   "in_ort": "a Les Ponts-de-Martel",
@@ -11,10 +11,11 @@
     {
       "titel": "Tassa sui cani",
       "wert": "CHF 90 al villaggio, CHF 60 poi 90 nei dintorni",
-      "text": "Nel villaggio (zona edificabile) la tassa di base è di CHF 90 per cane. Per i dintorni, fuori dalla zona edificabile, è di CHF 60 per il 1° cane, poi di CHF 90 dal 2° cane. Questi importi comprendono la quota del Cantone, pari a CHF 30 per cane. La tassa è annuale e indivisibile. È ridotta della metà se il cane muore durante il primo semestre. Non è dovuta alcuna tassa se le condizioni di assoggettamento si realizzano nel corso del secondo semestre.",
+      "text": "Nel villaggio (zona edificabile) la tassa di base è di CHF 90 per cane. Per i dintorni, fuori dalla zona edificabile, è di CHF 60 per il 1° cane, poi di CHF 90 dal 2° cane. Questi importi comprendono la quota del Cantone, pari a CHF 30 per cane. La tassa è annuale e indivisibile. È ridotta della metà se il cane muore durante il primo semestre. Non è dovuta alcuna tassa se le condizioni di assoggettamento si realizzano nel corso del secondo semestre. La riduzione della tassa a metà in caso di morte nel primo semestre vale in tutto il Cantone (LChiens, art. 5 cpv. 2).",
       "quellen": [
         "ne_lesponts_taxe",
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -28,9 +29,11 @@
     {
       "titel": "Guinzaglio",
       "wert": "nel bosco dal 15 aprile al 30 giugno",
-      "text": "È vietato lasciare che i cani vaghino, vadano in cerca di selvaggina, inseguano o cacciino animali selvatici. Devi poter controllare il tuo cane in ogni momento con la voce o con il gesto. In caso contrario deve essere tenuto al guinzaglio. Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco. Restano riservate le disposizioni speciali sull'esercizio della caccia. Regolamento di polizia del 22 giugno 2009, modificato il 5 giugno 2025 per la polizia dei cani.",
+      "text": "È vietato lasciare che i cani vaghino, vadano in cerca di selvaggina, inseguano o cacciino animali selvatici. Devi poter controllare il tuo cane in ogni momento con la voce o con il gesto. In caso contrario deve essere tenuto al guinzaglio. Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco. Restano riservate le disposizioni speciali sull'esercizio della caccia. Regolamento di polizia del 22 giugno 2009, modificato il 5 giugno 2025 per la polizia dei cani. L'obbligo del guinzaglio nel bosco dal 15 aprile al 30 giugno vale in tutto il Cantone (LFS, art. 21 cpv. 4). Questa regola vale in tutto il Cantone: devi poter controllare il tuo cane con la voce o con un gesto, altrimenti va tenuto al guinzaglio (LChiens, art. 12).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -44,17 +47,19 @@
     {
       "titel": "Escrementi",
       "wert": "non sporcare, raccogliere",
-      "text": "Fai in modo che il tuo cane non sporchi il suolo pubblico, né i prati e i pascoli. In caso contrario prendi tutte le misure utili per pulire il luogo. Il Comune mette a disposizione i mezzi necessari per la raccolta degli escrementi (canisette, Robidog).",
+      "text": "Fai in modo che il tuo cane non sporchi il suolo pubblico, né i prati e i pascoli. In caso contrario prendi tutte le misure utili per pulire il luogo. Il Comune mette a disposizione i mezzi necessari per la raccolta degli escrementi (canisette, Robidog). La regola sull'insudiciamento vale in tutto il Cantone (LChiens, art. 14).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Multe",
       "wert": "fino a CHF 10'000",
-      "text": "Le infrazioni al regolamento di polizia sono punibili con una multa fino a CHF 10'000. I proprietari di cani che non hanno pagato la tassa entro il termine sono punibili con una multa pari al doppio della tassa dovuta. Chi non rispetta le regole sull'imbrattamento sarà denunciato secondo la procedura di denuncia semplificata.",
+      "text": "Le infrazioni al regolamento di polizia sono punibili con una multa fino a CHF 10'000. I proprietari di cani che non hanno pagato la tassa entro il termine sono punibili con una multa pari al doppio della tassa dovuta. Chi non rispetta le regole sull'imbrattamento sarà denunciato secondo la procedura di denuncia semplificata. Il limite massimo della multa (il doppio della tassa elusa) vale in tutto il Cantone (LChiens, art. 8).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6513,
   "uebersetzt_aus": "fr",
-  "original": "207c247227c6",
+  "original": "18eacabb13e0",
   "name": "Laténa",
   "ort": "Laténa",
   "in_ort": "a Laténa",
@@ -12,10 +12,11 @@
     {
       "titel": "Imposta sui cani",
       "wert": "CHF 100 all'anno",
-      "text": "L'imposta annua è di CHF 100 per cane. Comprende la quota del Cantone, quella del Comune e le spese di registrazione (RPTEC, art. 62, dell'11 dicembre 2025, stato al 18 marzo 2026). Il regolamento di polizia prevede un'esenzione per alcuni cani, per esempio i cani di meno di tre mesi, i cani d'assistenza e i cani della polizia (art. 98). L'imposta è annuale e indivisibile. È ridotta della metà se il cane muore nel corso del primo semestre e non è dovuta alcuna imposta se le condizioni sono soddisfatte nel secondo semestre (art. 97).",
+      "text": "L'imposta annua è di CHF 100 per cane. Comprende la quota del Cantone, quella del Comune e le spese di registrazione (RPTEC, art. 62, dell'11 dicembre 2025, stato al 18 marzo 2026). Il regolamento di polizia prevede un'esenzione per alcuni cani, per esempio i cani di meno di tre mesi, i cani d'assistenza e i cani della polizia (art. 98). L'imposta è annuale e indivisibile. È ridotta della metà se il cane muore nel corso del primo semestre e non è dovuta alcuna imposta se le condizioni sono soddisfatte nel secondo semestre (art. 97). La riduzione della tassa a metà in caso di morte nel primo semestre vale in tutto il Cantone (LChiens, art. 5 cpv. 2).",
       "quellen": [
         "ne_latena_rptec",
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lchiens"
       ]
     },
     {
@@ -30,9 +31,11 @@
     {
       "titel": "Guinzaglio",
       "wert": "sentiero del lago tutto l'anno",
-      "text": "Sul sentiero del lago i tuoi cani devono essere tenuti al guinzaglio per tutto l'anno (art. 102). Più in generale devi poter controllare il tuo cane in ogni momento con la voce o con il gesto. In caso contrario deve essere tenuto al guinzaglio. Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco (art. 101). È vietato lasciare che i cani girovaghino, frughino, inseguano o cacciino animali selvatici.",
+      "text": "Sul sentiero del lago i tuoi cani devono essere tenuti al guinzaglio per tutto l'anno (art. 102). Più in generale devi poter controllare il tuo cane in ogni momento con la voce o con il gesto. In caso contrario deve essere tenuto al guinzaglio. Dal 15 aprile al 30 giugno i cani devono essere tenuti al guinzaglio nel bosco (art. 101). È vietato lasciare che i cani girovaghino, frughino, inseguano o cacciino animali selvatici. L'obbligo del guinzaglio nel bosco dal 15 aprile al 30 giugno vale in tutto il Cantone (LFS, art. 21 cpv. 4). Questa regola vale in tutto il Cantone: devi poter controllare il tuo cane con la voce o con un gesto, altrimenti va tenuto al guinzaglio (LChiens, art. 12).",
       "quellen": [
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -46,9 +49,10 @@
     {
       "titel": "Escrementi",
       "wert": "non sporcare, pulire",
-      "text": "Ti assicuri che il tuo cane non sporchi il suolo pubblico né i prati, i pascoli e le vigne. In caso contrario prendi tutte le misure utili per pulire il luogo. Il Comune mette a disposizione i mezzi necessari per la raccolta delle deiezioni (canisettes, Robidog). I contravventori sono denunciati secondo la procedura di denuncia semplificata (art. 104).",
+      "text": "Ti assicuri che il tuo cane non sporchi il suolo pubblico né i prati, i pascoli e le vigne. In caso contrario prendi tutte le misure utili per pulire il luogo. Il Comune mette a disposizione i mezzi necessari per la raccolta delle deiezioni (canisettes, Robidog). I contravventori sono denunciati secondo la procedura di denuncia semplificata (art. 104). La regola sull'insudiciamento vale in tutto il Cantone (LChiens, art. 14).",
       "quellen": [
-        "ne_latena_rpol"
+        "ne_latena_rpol",
+        "ne_lchiens"
       ]
     },
     {

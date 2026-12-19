@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5161,
   "uebersetzt_aus": "it",
-  "original": "d6d4253fd817",
+  "original": "59388fc4e875",
   "name": "Cademario",
   "ort": "Cademario",
   "in_ort": "in Cademario",
@@ -13,9 +13,11 @@
     {
       "titel": "Leine",
       "wert": "Strassen, Plätze, Schulen, Sportplätze, Parks",
-      "text": "Es ist strikt verboten, deinen Hund unbeaufsichtigt auf öffentlichen Strassen und Plätzen, auf Schularealen, auf offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Anlagen frei herumlaufen zu lassen. Der Hund, gleich welcher Rasse und welchen Wesens, gehört deshalb ständig an die Leine, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Du musst ausserdem alle nötigen Vorkehrungen treffen, damit er dir nicht entwischt und Menschen oder anderen Tieren nicht schadet. In Randgebieten oder auf offenem Land musst du ihn ständig beaufsichtigen, zurückrufen und, wenn nötig, an die Leine nehmen. Ausnahmen können während ihres Einsatzes die Herdenschutz- und Hütehunde, die Rettungshunde, die Hunde der Polizei, des Grenzwachtkorps und der Armee, die Hunde für Menschen mit Behinderungen und die Jagdhunde sein. Stand der Verordnung: August 2010.",
+      "text": "Es ist strikt verboten, deinen Hund unbeaufsichtigt auf öffentlichen Strassen und Plätzen, auf Schularealen, auf offenen oder umzäunten Sportplätzen und in öffentlichen Parks und Anlagen frei herumlaufen zu lassen. Der Hund, gleich welcher Rasse und welchen Wesens, gehört deshalb ständig an die Leine, besonders an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden. Du musst ausserdem alle nötigen Vorkehrungen treffen, damit er dir nicht entwischt und Menschen oder anderen Tieren nicht schadet. In Randgebieten oder auf offenem Land musst du ihn ständig beaufsichtigen, zurückrufen und, wenn nötig, an die Leine nehmen. Ausnahmen können während ihres Einsatzes die Herdenschutz- und Hütehunde, die Rettungshunde, die Hunde der Polizei, des Grenzwachtkorps und der Armee, die Hunde für Menschen mit Behinderungen und die Jagdhunde sein. Stand der Verordnung: August 2010. Die Leinenpflicht an Orten, die von der Öffentlichkeit oder von anderen Tieren besucht werden, gilt im ganzen Kanton (Legge sui cani, Art. 7 Abs. 4). Diese Ausnahmen für im Einsatz stehende Nutzhunde gelten im ganzen Kanton (Regolamento sui cani, Art. 7).",
       "quellen": [
-        "ti_cademario_ordinanza"
+        "ti_cademario_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -44,10 +46,11 @@
     },
     {
       "titel": "Bussen",
-      "wert": "ab CHF 150 für nicht eingesammelten Kot",
-      "text": "Das Municipio bestraft unter anderem das Nichteinhalten der Leinenpflicht, das Nichteinsammeln des Kots und den Zutritt zu verbotenen Bereichen. Der Mindestbetrag der Busse für nicht eingesammelten Kot beträgt CHF 150. Stand der Verordnung: August 2010.",
+      "wert": "nicht eingesammelter Kot: CHF 200 (kantonale Busse)",
+      "text": "Das Municipio bestraft unter anderem das Nichteinhalten der Leinenpflicht, das Nichteinsammeln des Kots und den Zutritt zu verbotenen Bereichen. Die Verordnung vom August 2010 nennt für nicht eingesammelten Kot eine Mindestbusse von CHF 150. Seit 1. Januar 2026 beträgt die kantonale Ordnungsbusse CHF 200 (Regolamento sui cani, Anhang). Stand der Verordnung: August 2010.",
       "quellen": [
-        "ti_cademario_ordinanza"
+        "ti_cademario_ordinanza",
+        "ti_rcani"
       ]
     }
   ]

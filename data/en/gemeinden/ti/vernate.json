@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5230,
   "uebersetzt_aus": "it",
-  "original": "774e94c6b4da",
+  "original": "a76b0ebfc4f3",
   "name": "Vernate",
   "ort": "Vernate",
   "in_ort": "in Vernate",
@@ -20,9 +20,11 @@
     {
       "titel": "Leash",
       "wert": "at all times, for dogs of all breeds",
-      "text": "You must never let your dog roam unsupervised on public roads, in squares, on school grounds, on open or fenced sports grounds or in public parks and gardens. You must therefore keep your dog on a leash (lead) at all times, regardless of its breed or temperament, particularly in places frequented by the public or other animals. In outlying areas or in open countryside, you must supervise your dog at all times. There too, you must take all necessary precautions to ensure that your dog cannot harm or bother other people or animals, particularly by supervising it, calling it back and, if necessary, using a leash. Exceptions may apply while the following dogs are working: livestock guardian and herding dogs, rescue dogs, police, border guard and military dogs, dogs for people with disabilities and hunting dogs. Status of the ordinance: 1 January 2010.",
+      "text": "You must never let your dog roam unsupervised on public roads, in squares, on school grounds, on open or fenced sports grounds or in public parks and gardens. You must therefore keep your dog on a leash (lead) at all times, regardless of its breed or temperament, particularly in places frequented by the public or other animals. In outlying areas or in open countryside, you must supervise your dog at all times. There too, you must take all necessary precautions to ensure that your dog cannot harm or bother other people or animals, particularly by supervising it, calling it back and, if necessary, using a leash. Exceptions may apply while the following dogs are working: livestock guardian and herding dogs, rescue dogs, police, border guard and military dogs, dogs for people with disabilities and hunting dogs. Status of the ordinance: 1 January 2010. The leash requirement in places visited by the public or by other animals applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 7 para. 4). These exceptions for working dogs on duty apply throughout the canton (Regolamento sui cani (cantonal Dog Regulation), Art. 7).",
       "quellen": [
-        "ti_vernate_custodia"
+        "ti_vernate_custodia",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
@@ -44,17 +46,19 @@
     {
       "titel": "Dangerous dogs",
       "wert": "leash and muzzle",
-      "text": "Dogs that display aggressive behaviour are considered dangerous, particularly those that have caused or threatened to cause physical injury to a person or other animals. These dogs must always be kept on a leash and wear a muzzle, both on public land and on private land open to public passage. Status of the ordinance: 1 January 2010.",
+      "text": "Dogs that display aggressive behaviour are considered dangerous, particularly those that have caused or threatened to cause physical injury to a person or other animals. These dogs must always be kept on a leash and wear a muzzle, both on public land and on private land open to public passage. Status of the ordinance: 1 January 2010. The duty to use a leash and muzzle for dangerous dogs applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 15 para. 2).",
       "quellen": [
-        "ti_vernate_custodia"
+        "ti_vernate_custodia",
+        "ti_lcani_rl"
       ]
     },
     {
       "titel": "Fines",
       "wert": "up to CHF 20'000",
-      "text": "Breaches of the ordinance on keeping dogs are punishable by a fine of up to CHF 20'000. The municipal council punishes in particular failure to comply with the leash requirement and failure to pick up dog mess. The fine for failing to pick up dog mess is at least CHF 250. Status of the ordinance: 1 January 2010.",
+      "text": "Breaches of the ordinance on keeping dogs are punishable by a fine of up to CHF 20'000. The municipal council punishes in particular failure to comply with the leash requirement and failure to pick up dog mess. The fine for failing to pick up dog mess is at least CHF 250. Status of the ordinance: 1 January 2010. The maximum of CHF 20'000 applies throughout the canton (Legge sui cani (cantonal Dog Act), Art. 21).",
       "quellen": [
-        "ti_vernate_custodia"
+        "ti_vernate_custodia",
+        "ti_lcani_rl"
       ]
     }
   ]

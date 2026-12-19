@@ -3,7 +3,7 @@
   "kanton": "fr",
   "bfs": 2096,
   "uebersetzt_aus": "fr",
-  "original": "19558e8be36c",
+  "original": "2a61cd41ddf0",
   "name": "Romont (FR)",
   "ort": "Romont",
   "in_ort": "in Romont",
@@ -19,8 +19,8 @@
     },
     {
       "titel": "Meldung von Änderungen",
-      "wert": "ANIS, innert fünfzehn Tagen",
-      "text": "Du meldest der Datenbank ANIS innert fünfzehn Tagen jede Änderung, die den Eintrag deines Hundes betrifft. Stand: vom Generalrat am 8. Oktober 2009 verabschiedetes Reglement.",
+      "wert": "AMICUS, innert fünfzehn Tagen",
+      "text": "Du meldest der Datenbank AMICUS (das Reglement nennt sie noch ANIS) innert fünfzehn Tagen jede Änderung, die den Eintrag deines Hundes betrifft. Stand: vom Generalrat am 8. Oktober 2009 verabschiedetes Reglement.",
       "quellen": [
         "fr_romont_reglement_chiens"
       ]
@@ -52,9 +52,10 @@
     {
       "titel": "Bussen",
       "wert": "CHF 20 bis 1'000",
-      "text": "Bei einem Verstoss gegen die Vorschriften über das Streunen von Hunden, über Orte mit Zutrittsverbot oder Leinenpflicht und über Verschmutzungen kann der Gemeinderat je nach Schwere des Falls eine Busse von CHF 20 bis 1'000 verhängen. Wer die Hundesteuer hinterzieht, kann zusätzlich zur Steuer mit einer Busse von CHF 20 bis 1'000 bestraft werden. Stand: vom Generalrat am 8. Oktober 2009 verabschiedetes Reglement.",
+      "text": "Bei einem Verstoss gegen die Vorschriften über das Streunen von Hunden, über Orte mit Zutrittsverbot oder Leinenpflicht und über Verschmutzungen kann der Gemeinderat je nach Schwere des Falls eine Busse von CHF 20 bis 1'000 verhängen. Wer die Hundesteuer hinterzieht, kann zusätzlich zur Steuer mit einer Busse von CHF 20 bis 1'000 bestraft werden. Stand: vom Generalrat am 8. Oktober 2009 verabschiedetes Reglement. Das kantonale Gemeindegesetz erlaubt Gemeindereglementen Bussen von CHF 20 bis 1000 (LCo, Art. 84 Abs. 2).",
       "quellen": [
-        "fr_romont_reglement_chiens"
+        "fr_romont_reglement_chiens",
+        "fr_lco"
       ]
     }
   ]

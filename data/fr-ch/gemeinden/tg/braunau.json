@@ -3,15 +3,15 @@
   "kanton": "tg",
   "bfs": 4723,
   "uebersetzt_aus": "de",
-  "original": "05290096e268",
+  "original": "f110b845dad9",
   "name": "Braunau",
   "ort": "Braunau",
   "in_ort": "à Braunau",
   "karten": [
     {
       "titel": "Impôt sur les chiens",
-      "wert": "CHF 150 d'après la notice, chien supplémentaire CHF 190",
-      "text": "La notice de la commune (état: mars 2026) indique CHF 150 pour le premier chien et CHF 190 pour chaque chien supplémentaire. Sur la page «Hundekontrolle», le premier chien est encore à CHF 120. Sont soumis à l'impôt tous les chiens à partir de l'âge de cinq mois. Si un chien est acquis en cours d'année ou atteint dans l'année l'âge de cinq mois, l'impôt se calcule par trimestre. Sont exonérés les chiens d'utilité selon l'art. 69 al. 2 de la Tierschutzverordnung (ordonnance sur la protection des animaux) et les chiens acquis en remplacement d'un chien déjà imposé. En cas de doute, vous demandez à la commune.",
+      "wert": "CHF 120 pour le premier chien, chien supplémentaire CHF 190",
+      "text": "La page «Hundekontrolle» de la commune indique CHF 120 pour le premier chien et CHF 190 pour chaque chien supplémentaire. La notice de la commune (état: mars 2026) indique pour le premier chien un montant plus élevé. Il dépasse le montant maximal de CHF 120 que permet la loi thurgovienne sur les chiens (RB 641.2 § 10 et § 11: CHF 80 plus supplément communal de 50 % au plus). Il n'est donc pas retenu comme attesté ici. Sont soumis à l'impôt tous les chiens à partir de l'âge de cinq mois. Si un chien est acquis en cours d'année ou atteint dans l'année l'âge de cinq mois, l'impôt se calcule par trimestre. Sont exonérés les chiens d'utilité selon l'art. 69 al. 2 de la Tierschutzverordnung (ordonnance sur la protection des animaux) et les chiens acquis en remplacement d'un chien déjà imposé. Les règles sur l'âge, les chiens d'utilité et les trimestres valent dans tout le canton (HundeG RB 641.2 § 13 et § 14). En cas de doute, vous demandez à la commune.",
       "quellen": [
         "tg_braunau_hundekontrolle",
         "tg_braunau_merkblatt"
@@ -28,7 +28,7 @@
     {
       "titel": "Laisse",
       "wert": "installations, rues très fréquentées, forêt",
-      "text": "Dans les installations de parc, scolaires, de jeu ou de sport ainsi que sur les rues très fréquentées, vous tenez votre chien en laisse. Du 1er avril au 31 juillet, cela vaut aussi en forêt et en lisière de forêt. Cette disposition ne s'applique pas aux chiens de chasse et de protection des troupeaux ni aux chiens de service de la police et du sauvetage en intervention et à l'entraînement.",
+      "text": "Dans les installations de parc, scolaires, de jeu ou de sport ainsi que sur les rues très fréquentées, vous tenez votre chien en laisse. Du 1er avril au 31 juillet, cela vaut aussi en forêt et en lisière de forêt. Cette règle vaut dans tout le canton (HundeG RB 641.2 § 3 al. 1 et 2bis). Cette disposition ne s'applique pas aux chiens de chasse et de protection des troupeaux ni aux chiens de service de la police et du sauvetage en intervention et à l'entraînement.",
       "quellen": [
         "tg_braunau_hundekontrolle",
         "tg_braunau_merkblatt"
@@ -37,7 +37,7 @@
     {
       "titel": "Accès interdit",
       "wert": "églises, cimetières, hôpitaux et installations de bain",
-      "text": "Il est interdit d'emmener des chiens dans les églises, les cimetières, les hôpitaux ou les installations de bain.",
+      "text": "Il est interdit d'emmener des chiens dans les églises, les cimetières, les hôpitaux ou les installations de bain. Cette règle vaut dans tout le canton (HundeG RB 641.2 § 3 al. 2).",
       "quellen": [
         "tg_braunau_hundekontrolle",
         "tg_braunau_merkblatt"

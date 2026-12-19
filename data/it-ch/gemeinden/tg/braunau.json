@@ -3,15 +3,15 @@
   "kanton": "tg",
   "bfs": 4723,
   "uebersetzt_aus": "de",
-  "original": "05290096e268",
+  "original": "f110b845dad9",
   "name": "Braunau",
   "ort": "Braunau",
   "in_ort": "a Braunau",
   "karten": [
     {
       "titel": "Imposta sui cani",
-      "wert": "CHF 150 secondo il promemoria, cane ulteriore CHF 190",
-      "text": "Il promemoria del Comune (stato: marzo 2026) indica CHF 150 per il primo cane e CHF 190 per ogni cane ulteriore. Sulla pagina «Hundekontrolle» per il primo cane sono ancora indicati CHF 120. Sono soggetti all'imposta tutti i cani a partire dai cinque mesi di età. Se un cane viene acquistato nel corso dell'anno o compie in quell'anno cinque mesi, l'imposta si calcola per trimestri. Sono esentati i cani da utilità secondo l'art. 69 cpv. 2 della Tierschutzverordnung (ordinanza sulla protezione degli animali) e i cani acquistati in sostituzione di un cane già tassato. In caso di dubbio chiedi al Comune.",
+      "wert": "CHF 120 per il primo cane, cane ulteriore CHF 190",
+      "text": "La pagina «Hundekontrolle» del Comune indica CHF 120 per il primo cane e CHF 190 per ogni cane ulteriore. Il promemoria del Comune (stato: marzo 2026) indica per il primo cane un importo più alto. Supera l'importo massimo di CHF 120 consentito dalla legge turgoviese sui cani (RB 641.2 § 10 e § 11: CHF 80 più supplemento comunale di al massimo il 50 %). Per questo qui non è considerato documentato. Sono soggetti all'imposta tutti i cani a partire dai cinque mesi di età. Se un cane viene acquistato nel corso dell'anno o compie in quell'anno cinque mesi, l'imposta si calcola per trimestri. Sono esentati i cani da utilità secondo l'art. 69 cpv. 2 della Tierschutzverordnung (ordinanza sulla protezione degli animali) e i cani acquistati in sostituzione di un cane già tassato. Le regole su età, cani da utilità e trimestri valgono in tutto il Cantone (HundeG RB 641.2 § 13 e § 14). In caso di dubbio chiedi al Comune.",
       "quellen": [
         "tg_braunau_hundekontrolle",
         "tg_braunau_merkblatt"
@@ -28,7 +28,7 @@
     {
       "titel": "Guinzaglio",
       "wert": "impianti, strade molto trafficate, bosco",
-      "text": "Negli impianti di parco, scolastici, di gioco o sportivi nonché sulle strade molto trafficate tieni il tuo cane al guinzaglio. Dal 1° aprile al 31 luglio vale anche nel bosco e al margine del bosco. Questa disposizione non vale per i cani da caccia e da protezione del bestiame né per i cani di servizio della polizia e del soccorso in intervento e durante l'addestramento.",
+      "text": "Negli impianti di parco, scolastici, di gioco o sportivi nonché sulle strade molto trafficate tieni il tuo cane al guinzaglio. Dal 1° aprile al 31 luglio vale anche nel bosco e al margine del bosco. Questa regola vale in tutto il Cantone (HundeG RB 641.2 § 3 cpv. 1 e 2bis). Questa disposizione non vale per i cani da caccia e da protezione del bestiame né per i cani di servizio della polizia e del soccorso in intervento e durante l'addestramento.",
       "quellen": [
         "tg_braunau_hundekontrolle",
         "tg_braunau_merkblatt"
@@ -37,7 +37,7 @@
     {
       "titel": "Accesso vietato",
       "wert": "chiese, cimiteri, ospedali e impianti balneari",
-      "text": "È vietato portare cani in chiese, cimiteri, ospedali o impianti balneari.",
+      "text": "È vietato portare cani in chiese, cimiteri, ospedali o impianti balneari. Questa regola vale in tutto il Cantone (HundeG RB 641.2 § 3 cpv. 2).",
       "quellen": [
         "tg_braunau_hundekontrolle",
         "tg_braunau_merkblatt"

@@ -3,7 +3,7 @@
   "kanton": "ne",
   "bfs": 6437,
   "uebersetzt_aus": "fr",
-  "original": "bc001a1b4db1",
+  "original": "5cdeeb1c2288",
   "name": "Les Ponts-de-Martel",
   "ort": "Les Ponts-de-Martel",
   "in_ort": "in Les Ponts-de-Martel",
@@ -11,10 +11,11 @@
     {
       "titel": "Hundetaxe",
       "wert": "CHF 90 im Dorf, CHF 60 dann 90 in der Umgebung",
-      "text": "Im Dorf (Siedlungszone) beträgt die Grundtaxe CHF 90 pro Hund. Für die Umgebung ausserhalb der Siedlungszone beträgt sie CHF 60 für den 1. Hund, dann CHF 90 ab dem 2. Hund. Diese Beträge enthalten den Anteil des Kantons von CHF 30 pro Hund. Die Taxe ist jährlich und unteilbar. Sie wird um die Hälfte ermässigt, wenn der Hund im ersten Halbjahr stirbt. Es ist keine Taxe geschuldet, wenn die Voraussetzungen der Steuerpflicht im Lauf des zweiten Halbjahrs eintreten.",
+      "text": "Im Dorf (Siedlungszone) beträgt die Grundtaxe CHF 90 pro Hund. Für die Umgebung ausserhalb der Siedlungszone beträgt sie CHF 60 für den 1. Hund, dann CHF 90 ab dem 2. Hund. Diese Beträge enthalten den Anteil des Kantons von CHF 30 pro Hund. Die Taxe ist jährlich und unteilbar. Sie wird um die Hälfte ermässigt, wenn der Hund im ersten Halbjahr stirbt. Es ist keine Taxe geschuldet, wenn die Voraussetzungen der Steuerpflicht im Lauf des zweiten Halbjahrs eintreten. Die Halbierung der Taxe bei Tod im ersten Halbjahr gilt im ganzen Kanton (LChiens, Art. 5 Abs. 2).",
       "quellen": [
         "ne_lesponts_taxe",
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     },
     {
@@ -28,9 +29,11 @@
     {
       "titel": "Leine",
       "wert": "im Wald vom 15. April bis 30. Juni",
-      "text": "Es ist verboten, Hunde streunen, herumstöbern, Wildtiere verfolgen oder jagen zu lassen. Du musst deinen Hund jederzeit durch Stimme oder Geste beherrschen können. Andernfalls muss er an der Leine geführt werden. Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Die besonderen Bestimmungen über die Ausübung der Jagd bleiben vorbehalten. Polizeireglement vom 22. Juni 2009, am 5. Juni 2025 für die Hundepolizei geändert.",
+      "text": "Es ist verboten, Hunde streunen, herumstöbern, Wildtiere verfolgen oder jagen zu lassen. Du musst deinen Hund jederzeit durch Stimme oder Geste beherrschen können. Andernfalls muss er an der Leine geführt werden. Vom 15. April bis 30. Juni müssen Hunde im Wald an der Leine geführt werden. Die besonderen Bestimmungen über die Ausübung der Jagd bleiben vorbehalten. Polizeireglement vom 22. Juni 2009, am 5. Juni 2025 für die Hundepolizei geändert. Die Leinenpflicht im Wald vom 15. April bis 30. Juni gilt im ganzen Kanton (LFS, Art. 21 Abs. 4). Diese Regel gilt im ganzen Kanton: Du musst deinen Hund mit Stimme oder Geste kontrollieren können, sonst gehört er an die Leine (LChiens, Art. 12).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lfs",
+        "ne_lchiens"
       ]
     },
     {
@@ -44,17 +47,19 @@
     {
       "titel": "Hundekot",
       "wert": "nicht verschmutzen, aufnehmen",
-      "text": "Du sorgst dafür, dass dein Hund weder den öffentlichen Grund noch Wiesen und Weiden verschmutzt. Andernfalls ergreifst du alle zweckmässigen Massnahmen, um den Ort zu säubern. Die Gemeinde stellt die nötigen Mittel für das Aufnehmen des Kots zur Verfügung (Hundekotstationen, Robidog).",
+      "text": "Du sorgst dafür, dass dein Hund weder den öffentlichen Grund noch Wiesen und Weiden verschmutzt. Andernfalls ergreifst du alle zweckmässigen Massnahmen, um den Ort zu säubern. Die Gemeinde stellt die nötigen Mittel für das Aufnehmen des Kots zur Verfügung (Hundekotstationen, Robidog). Die Regel zur Verschmutzung gilt im ganzen Kanton (LChiens, Art. 14).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     },
     {
       "titel": "Bussen",
       "wert": "bis CHF 10'000",
-      "text": "Verstösse gegen das Polizeireglement werden mit einer Busse bis CHF 10'000 bestraft. Hundehalter, die die Taxe nicht fristgerecht bezahlt haben, werden mit einer Busse in doppelter Höhe der geschuldeten Taxe bestraft. Wer die Regeln über die Verschmutzung nicht einhält, wird im vereinfachten Anzeigeverfahren angezeigt.",
+      "text": "Verstösse gegen das Polizeireglement werden mit einer Busse bis CHF 10'000 bestraft. Hundehalter, die die Taxe nicht fristgerecht bezahlt haben, werden mit einer Busse in doppelter Höhe der geschuldeten Taxe bestraft. Wer die Regeln über die Verschmutzung nicht einhält, wird im vereinfachten Anzeigeverfahren angezeigt. Die Obergrenze der Busse (höchstens das Doppelte der hinterzogenen Taxe) gilt im ganzen Kanton (LChiens, Art. 8).",
       "quellen": [
-        "ne_lesponts_reglement_police"
+        "ne_lesponts_reglement_police",
+        "ne_lchiens"
       ]
     }
   ]

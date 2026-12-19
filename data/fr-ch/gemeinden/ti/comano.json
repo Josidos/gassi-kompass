@@ -3,7 +3,7 @@
   "kanton": "ti",
   "bfs": 5176,
   "uebersetzt_aus": "it",
-  "original": "6272af075df0",
+  "original": "a40e9da82c7f",
   "name": "Comano",
   "ort": "Comano",
   "in_ort": "à Comano",
@@ -12,17 +12,20 @@
     {
       "titel": "Impôt sur les chiens",
       "wert": "CHF 120 par chien et par an",
-      "text": "Pour chaque chien, un impôt annuel de CHF 120 est perçu. De ce montant, CHF 40 vont au canton et CHF 25 au fonds de secours aux animaux. Les impôts sont émis avant la fin février de chaque année et vous les payez dans les 30 jours suivant la notification. Vous ne payez pas l'impôt, entre autres, si le chien a moins de 3 mois (né après le 1er octobre), s'il est mort avant le 1er avril de l'année de calcul ou si vous l'avez pris après le 30 septembre. Le montant vaut pour toute l'année 2026 et pour les années suivantes, sauf modifications ultérieures.",
+      "text": "Pour chaque chien, un impôt annuel de CHF 120 est perçu. De ce montant, CHF 40 vont au canton et CHF 25 au fonds de secours aux animaux. Les impôts sont émis avant la fin février de chaque année et vous les payez dans les 30 jours suivant la notification. Vous ne payez pas l'impôt, entre autres, si le chien a moins de 3 mois (né après le 1er octobre), s'il est mort avant le 1er avril de l'année de calcul ou si vous l'avez pris après le 30 septembre. Le montant vaut pour toute l'année 2026 et pour les années suivantes, sauf modifications ultérieures. L'exemption pour les chiens morts avant le 1er avril ou obtenus après le 30 septembre vaut dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 5).",
       "quellen": [
-        "ti_comano_ordinanza"
+        "ti_comano_ordinanza",
+        "ti_rcani"
       ]
     },
     {
       "titel": "Laisse",
       "wert": "en permanence, pour les chiens de toutes races",
-      "text": "Il est absolument interdit de laisser vagabonder les chiens sur les voies publiques, places, zones scolaires, installations sportives ouvertes ou clôturées et dans les parcs et jardins publics, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Les chiens de toute race et de tout caractère doivent donc être tenus en permanence en laisse. Les chiens dangereux, c'est-à-dire au comportement agressif, vous les tenez toujours en laisse et avec une muselière, sur le domaine public comme sur le terrain privé ouvert à la circulation publique. Dans les zones périphériques ou en pleine campagne, vous devez surveiller le chien en permanence. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, ceux des organes de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse.",
+      "text": "Il est absolument interdit de laisser vagabonder les chiens sur les voies publiques, places, zones scolaires, installations sportives ouvertes ou clôturées et dans les parcs et jardins publics, en particulier dans les lieux fréquentés par le public ou par d'autres animaux. Les chiens de toute race et de tout caractère doivent donc être tenus en permanence en laisse. Les chiens dangereux, c'est-à-dire au comportement agressif, vous les tenez toujours en laisse et avec une muselière, sur le domaine public comme sur le terrain privé ouvert à la circulation publique. Dans les zones périphériques ou en pleine campagne, vous devez surveiller le chien en permanence. Peuvent faire exception, pendant leur engagement, les chiens de protection et de conduite des troupeaux, les chiens de sauvetage, ceux des organes de la police, du Corps des gardes-frontière et de l'armée, les chiens pour personnes handicapées et les chiens de chasse. L'obligation de laisse dans les lieux fréquentés par le public ou par d'autres animaux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 7 al. 4). Ces exceptions pour les chiens en service valent dans tout le canton (Regolamento sui cani (règlement sur les chiens), art. 7). L'obligation de laisse et de muselière pour les chiens dangereux vaut dans tout le canton (Legge sui cani (loi sur les chiens), art. 15 al. 2).",
       "quellen": [
-        "ti_comano_ordinanza"
+        "ti_comano_ordinanza",
+        "ti_lcani_rl",
+        "ti_rcani"
       ]
     },
     {
