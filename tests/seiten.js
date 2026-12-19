@@ -359,17 +359,6 @@ function datei(url) {
           if (!o) fehler.push(`${wo}: Der Anker #${id} öffnet die Pflicht nicht`);
         }
       }
-      // Gemeindeseite, nur schmal: der Anker #lokal-1 öffnet die Zeile, «Weitere Orte» sind zu und führen alle Links
-      if (/^(\/fr-ch|\/it-ch|\/en)?\/[a-z]{2}\/[a-z0-9-]+\/$/.test(s) && breite === 390 && !istKt) {
-        const o = await page.evaluate(() => { const d = document.getElementById('lokal-1'); if (!d) return null; return d.open; });
-        if (o === false) {
-          await page.evaluate(() => { location.hash = '#lokal-1'; });
-          await page.waitForTimeout(30);
-          if (!await page.evaluate(() => document.getElementById('lokal-1').open)) fehler.push(`${wo}: Der Anker #lokal-1 öffnet die lokale Regel nicht`);
-        } else if (o === true) fehler.push(`${wo}: #lokal-1 ist beim Laden offen`);
-        const w = await page.evaluate(() => { const d = document.querySelector('details[data-filter-rest]'); return d ? { offen: d.open, links: d.querySelectorAll('a.dest').length } : null; });
-        if (w && (w.offen || !w.links)) fehler.push(`${wo}: «Weitere Orte» offen beim Laden (${w.offen}) oder ohne Links (${w.links})`);
-      }
       // Gemeindeseite: «Auf einen Blick» mit einer Zeile je lokaler Karte (plus Freilaufzonen), jedes Ziel genau einmal.
       // Die sechs Karten des Kantons stehen in einem details, die sechs Kurzzeilen führen auf Anker der Kantonsseite.
       const gm = s.match(/^(\/fr-ch|\/it-ch|\/en)?\/([a-z]{2})\/([a-z0-9-]+)\/$/);
@@ -403,6 +392,17 @@ function datei(url) {
             if (!f || !anker || !fs.readFileSync(f, 'utf8').includes(`id="${anker}"`)) fehler.push(`${wo}: Kurzzeile zum Kanton führt auf ${h}, den Anker gibt es dort nicht`);
           }
         }
+      }
+      // Gemeindeseite, nur schmal: der Anker #lokal-1 öffnet die Zeile, «Weitere Orte» sind zu und führen alle Links
+      if (/^(\/fr-ch|\/it-ch|\/en)?\/[a-z]{2}\/[a-z0-9-]+\/$/.test(s) && breite === 390 && !istKt) {
+        const o = await page.evaluate(() => { const d = document.getElementById('lokal-1'); if (!d) return null; return d.open; });
+        if (o === false) {
+          await page.evaluate(() => { location.hash = '#lokal-1'; });
+          await page.waitForTimeout(30);
+          if (!await page.evaluate(() => document.getElementById('lokal-1').open)) fehler.push(`${wo}: Der Anker #lokal-1 öffnet die lokale Regel nicht`);
+        } else if (o === true) fehler.push(`${wo}: #lokal-1 ist beim Laden offen`);
+        const w = await page.evaluate(() => { const d = document.querySelector('details[data-filter-rest]'); return d ? { offen: d.open, links: d.querySelectorAll('a.dest').length } : null; });
+        if (w && (w.offen || !w.links)) fehler.push(`${wo}: «Weitere Orte» offen beim Laden (${w.offen}) oder ohne Links (${w.links})`);
       }
       const feldThema = sprache && FELDER.find(f => s.endsWith(`/thema/${f}/`));
       const bundThema = sprache && THEMEN_LISTE.find(t => t.bund && s.endsWith(`/thema/${t.id}/`));
