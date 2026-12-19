@@ -1,0 +1,66 @@
+{
+  "id": "untervaz",
+  "kanton": "gr",
+  "bfs": 3946,
+  "uebersetzt_aus": "de",
+  "original": "9daf1838189b",
+  "name": "Untervaz",
+  "ort": "Untervaz",
+  "in_ort": "a Untervaz",
+  "einleitung": "Untervaz disciplina la detenzione dei cani nella propria Polizeigesetz (legge di polizia) e l'imposta sui cani nella Steuergesetz (legge tributaria) del Comune. È vietato lasciare correre i cani liberi senza sorveglianza.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 130, altri cani CHF 260",
+      "text": "Per ogni cane di età superiore a tre mesi paghi l'imposta sui cani. Il primo cane costa CHF 130 all'anno, ogni altro cane CHF 260. Il Gemeindevorstand (esecutivo comunale) può adeguare gli importi al rincaro. La fattura viene emessa ogni anno e va pagata entro 30 giorni. Secondo la sua pagina, il Comune la invia di regola all'inizio dell'anno, se sei registrato presso la cancelleria comunale (Gemeindekanzlei). Se non detieni il cane per tutto l'anno, paghi in proporzione, ma almeno per sei mesi. Stato della Steuergesetz: approvazione il 10 giugno 2008.",
+      "quellen": [
+        "gr_untervaz_steuerg",
+        "gr_untervaz_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Guinzaglio",
+      "wert": "zona abitata e zone di tranquillità per la selvaggina",
+      "text": "In tutta la zona abitata tieni il cane al guinzaglio, tranne nella tua area privata. Vale anche nelle zone di tranquillità per la selvaggina. L'obbligo di guinzaglio vale al di fuori delle aree messe in sicurezza. Su tutto il territorio comunale è vietato lasciare correre i cani liberi senza sorveglianza. Stato della Polizeigesetz: approvazione il 30 settembre 2008.",
+      "quellen": [
+        "gr_untervaz_polg"
+      ]
+    },
+    {
+      "titel": "Accesso vietato",
+      "wert": "cimitero, edificio scolastico, fontane",
+      "text": "Al cimitero è vietato portare cani. I cani d'assistenza sono esclusi dal divieto. Lo prevede il Bestattungs- und Friedhofsgesetz (legge sulle sepolture e sui cimiteri), in vigore dal 1° gennaio 2026. Anche negli edifici del complesso scolastico è vietato portare cani (regolamento del 13 dicembre 2012). Sono consentiti l'impiego temporaneo nell'insegnamento e i cani d'assistenza. Inoltre il tuo cane non deve fare il bagno nelle fontane.",
+      "quellen": [
+        "gr_untervaz_friedhof",
+        "gr_untervaz_schulanlagen",
+        "gr_untervaz_polg"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "da rimuovere subito",
+      "text": "Devi rimuovere subito gli escrementi del cane su tutto il territorio comunale, sia su suolo pubblico sia privato. Lasciare gli escrementi del cane è nell'elenco delle multe del Comune (vedi la scheda Multe).",
+      "quellen": [
+        "gr_untervaz_polg",
+        "gr_untervaz_bussen"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "Multa disciplinare CHF 100",
+      "text": "L'elenco delle multe del Comune indica, nel blocco Tierhaltung (detenzione di animali), CHF 100 per ciascuna di queste infrazioni riguardanti i cani: detenzione di animali contraria al dovere di diligenza con messa in pericolo, danno o molestia, mancato rispetto del dovere di sorveglianza sui cani in libertà, mancato rispetto dell'obbligo di guinzaglio nell'area edificata e abbandono degli escrementi del cane. Le multe sono riscosse dalle forze di polizia. L'elenco delle multe è entrato in vigore il 10 novembre 2008.",
+      "quellen": [
+        "gr_untervaz_bussen"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "presso la cancelleria comunale",
+      "text": "Annunci al Comune la detenzione di un cane, ogni cambio di detentore e la morte di un cane. Tutte le mutazioni, come notifica, cambio di proprietario, cambio di indirizzo e data del decesso, vanno inoltre registrate nella banca dati AMICUS (telefono 0848 777 100). Raggiungi la cancelleria comunale al 081 300 07 30.",
+      "quellen": [
+        "gr_untervaz_hundehaltung",
+        "gr_untervaz_polg"
+      ]
+    }
+  ]
+}

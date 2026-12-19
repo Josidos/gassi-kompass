@@ -1,0 +1,65 @@
+{
+  "id": "untervaz",
+  "kanton": "gr",
+  "bfs": 3946,
+  "name": "Untervaz",
+  "ort": "Untervaz",
+  "in_ort": "in Untervaz",
+  "geprueft": "2026-12-19",
+  "einleitung": "Untervaz regelt die Hundehaltung im eigenen Polizeigesetz und die Hundesteuer im Steuergesetz der Gemeinde. Es ist untersagt, Hunde ohne Aufsicht frei laufen zu lassen.",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 130, weitere Hunde CHF 260",
+      "text": "Für jeden Hund, der älter als drei Monate ist, zahlst du Hundesteuer. Der erste Hund kostet CHF 130 im Jahr, jeder weitere CHF 260. Der Gemeindevorstand kann die Ansätze der Teuerung anpassen. Die Rechnung wird jährlich gestellt und ist innert 30 Tagen zu bezahlen. Die Gemeinde schickt sie laut ihrer Seite jeweils Anfang Jahr, wenn du auf der Gemeindekanzlei registriert bist. Hältst du den Hund nicht das ganze Jahr, zahlst du anteilig, mindestens aber für sechs Monate. Stand des Steuergesetzes: Annahme am 10. Juni 2008.",
+      "quellen": [
+        "gr_untervaz_steuerg",
+        "gr_untervaz_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Wohngebiet und Wildruhezonen",
+      "text": "Im ganzen Wohngebiet führst du deinen Hund an der Leine, ausser auf deinem eigenen privaten Bereich. Das gilt auch in den Wildruhezonen. Die Leinenpflicht gilt ausserhalb gesicherter Bereiche. Auf dem ganzen Gemeindegebiet ist es untersagt, Hunde ohne Aufsicht frei laufen zu lassen. Stand des Polizeigesetzes: Annahme am 30. September 2008.",
+      "quellen": [
+        "gr_untervaz_polg"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof, Schulgebäude, Brunnen",
+      "text": "Auf dem Friedhof ist es verboten, Hunde mitzuführen. Assistenzhunde sind davon ausgenommen. Das steht im Bestattungs- und Friedhofsgesetz, das seit 1. Januar 2026 gilt. In den Gebäuden der Schulanlage ist das Mitführen von Hunden ebenfalls verboten (Reglement vom 13. Dezember 2012). Erlaubt sind der vorübergehende Einsatz im Unterricht und Assistenzhunde. Dein Hund darf ausserdem nicht in Brunnen baden.",
+      "quellen": [
+        "gr_untervaz_friedhof",
+        "gr_untervaz_schulanlagen",
+        "gr_untervaz_polg"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "unverzüglich beseitigen",
+      "text": "Hundekot musst du auf dem ganzen Gemeindegebiet unverzüglich beseitigen, auf öffentlichem und auf privatem Grund. Liegenlassen von Hundekot steht in der Bussenliste der Gemeinde (siehe Karte Bussen).",
+      "quellen": [
+        "gr_untervaz_polg",
+        "gr_untervaz_bussen"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbusse CHF 100",
+      "text": "Die Bussenliste der Gemeinde nennt im Block Tierhaltung für Hunde jeweils CHF 100: sorgfaltswidrige Tierhaltung mit Gefährdung, Schädigung oder Belästigung, Missachtung der Aufsichtspflicht über freilaufende Hunde, Missachtung der Leinenpflicht im Siedlungsgebiet und Liegenlassen von Hundekot. Die Bussen erheben die Polizeikräfte. Die Bussenliste trat am 10. November 2008 in Kraft.",
+      "quellen": [
+        "gr_untervaz_bussen"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeindekanzlei",
+      "text": "Das Halten eines Hundes, jeden Halterwechsel und den Tod eines Hundes meldest du der Gemeinde. Alle Mutationen wie Anmeldung, Besitzerwechsel, Adressänderung und Todesdatum gehören ausserdem in die Datenbank AMICUS (Telefon 0848 777 100). Die Gemeindekanzlei erreichst du unter 081 300 07 30.",
+      "quellen": [
+        "gr_untervaz_hundehaltung",
+        "gr_untervaz_polg"
+      ]
+    }
+  ]
+}

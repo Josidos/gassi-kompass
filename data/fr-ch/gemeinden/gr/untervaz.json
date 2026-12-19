@@ -1,0 +1,66 @@
+{
+  "id": "untervaz",
+  "kanton": "gr",
+  "bfs": 3946,
+  "uebersetzt_aus": "de",
+  "original": "9daf1838189b",
+  "name": "Untervaz",
+  "ort": "Untervaz",
+  "in_ort": "à Untervaz",
+  "einleitung": "Untervaz règle la détention de chiens dans sa propre loi de police (Polizeigesetz) et l'impôt sur les chiens dans la loi fiscale de la commune (Steuergesetz). Il est interdit de laisser courir des chiens librement sans surveillance.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 130, chiens suivants CHF 260",
+      "text": "Vous payez l'impôt sur les chiens pour chaque chien de plus de trois mois. Le premier chien coûte CHF 130 par an, chaque chien suivant CHF 260. Le Gemeindevorstand (exécutif communal) peut adapter les montants au renchérissement. La facture est établie chaque année et doit être payée dans les 30 jours. Selon sa page, la commune l'envoie chaque fois en début d'année si vous êtes enregistré à la chancellerie communale (Gemeindekanzlei). Si vous ne détenez pas le chien toute l'année, vous payez au prorata, mais au moins pour six mois. État du Steuergesetz: adoption le 10 juin 2008.",
+      "quellen": [
+        "gr_untervaz_steuerg",
+        "gr_untervaz_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "zone d'habitation et zones de tranquillité pour la faune",
+      "text": "Dans toute la zone d'habitation, vous tenez votre chien en laisse, sauf sur votre propre domaine privé. Cela vaut aussi dans les zones de tranquillité pour la faune. L'obligation de laisse s'applique en dehors des zones sécurisées. Sur tout le territoire communal, il est interdit de laisser courir des chiens librement sans surveillance. État du Polizeigesetz: adoption le 30 septembre 2008.",
+      "quellen": [
+        "gr_untervaz_polg"
+      ]
+    },
+    {
+      "titel": "Accès interdit",
+      "wert": "cimetière, bâtiment scolaire, fontaines",
+      "text": "Au cimetière, il est interdit d'amener des chiens. Les chiens d'assistance font exception. Cela figure dans le Bestattungs- und Friedhofsgesetz (loi sur les inhumations et les cimetières), en vigueur depuis le 1er janvier 2026. Dans les bâtiments du complexe scolaire, il est également interdit d'amener des chiens (règlement du 13 décembre 2012). Sont autorisés l'utilisation temporaire dans l'enseignement et les chiens d'assistance. Votre chien ne doit en outre pas se baigner dans les fontaines.",
+      "quellen": [
+        "gr_untervaz_friedhof",
+        "gr_untervaz_schulanlagen",
+        "gr_untervaz_polg"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à enlever immédiatement",
+      "text": "Vous devez enlever immédiatement les crottes de chien sur tout le territoire communal, sur terrain public comme privé. Laisser des crottes de chien figure dans la liste des amendes de la commune (voir la carte Amendes).",
+      "quellen": [
+        "gr_untervaz_polg",
+        "gr_untervaz_bussen"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "Amende d'ordre CHF 100",
+      "text": "La liste des amendes de la commune indique, dans le bloc Tierhaltung (détention d'animaux), CHF 100 pour chacune de ces infractions concernant les chiens: détention d'animaux contraire au devoir de diligence avec mise en danger, dommage ou nuisance, non-respect du devoir de surveillance sur des chiens en liberté, non-respect de l'obligation de laisse en zone d'habitation et fait de laisser des crottes de chien. Les amendes sont perçues par les forces de police. La liste des amendes est entrée en vigueur le 10 novembre 2008.",
+      "quellen": [
+        "gr_untervaz_bussen"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "à la chancellerie communale",
+      "text": "Vous annoncez à la commune la détention d'un chien, chaque changement de détenteur et la mort d'un chien. Toutes les mutations, comme l'annonce, le changement de propriétaire, le changement d'adresse et la date du décès, doivent en outre être saisies dans la base de données AMICUS (téléphone 0848 777 100). Vous joignez la chancellerie communale au 081 300 07 30.",
+      "quellen": [
+        "gr_untervaz_hundehaltung",
+        "gr_untervaz_polg"
+      ]
+    }
+  ]
+}

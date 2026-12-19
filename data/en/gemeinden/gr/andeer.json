@@ -1,0 +1,47 @@
+{
+  "id": "andeer",
+  "kanton": "gr",
+  "bfs": 3701,
+  "uebersetzt_aus": "de",
+  "original": "f59d21a91ec9",
+  "name": "Andeer",
+  "ort": "Andeer",
+  "in_ort": "in Andeer",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80, each further dog CHF 160",
+      "text": "You pay a tax for every dog older than three months that is kept in the municipality. It is CHF 80 for the first dog and CHF 160 for each further dog in the same household, per year. If you do not keep the dog in the municipality for the whole year, you pay the tax pro rata, but for at least three months. The Gemeindevorstand (municipal executive) can adjust the rates for inflation. Status: Steuergesetz (Tax Act), in force since 1 January 2022.",
+      "quellen": [
+        "gr_andeer_hundesteuern",
+        "gr_andeer_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "within 30 days at the municipality",
+      "text": "You report your dog to the municipality within 30 days. For registration the municipality needs the chip number (AMICUS), the owner's name and address, breed, call name, sex, whether the dog is neutered, and age and weight. You can find the municipal administration of Andeer at Veia da Scola 6, 7440 Andeer, tel. +41 81 661 12 52.",
+      "quellen": [
+        "gr_andeer_hundesteuern",
+        "gr_andeer_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "cemetery, school and kindergarten grounds",
+      "text": "In cemeteries and on school and kindergarten grounds you keep your dog on a leash (lead). You must not let it run without supervision. According to the Bestattungs- und Friedhofgesetz (Burial and Cemetery Act), it is also forbidden at the cemetery to bring dogs that are not on a leash. Status: Polizeigesetz (Police Act) and Friedhofgesetz (Cemetery Act), both adopted by the municipal assembly on 14 August 2024.",
+      "quellen": [
+        "gr_andeer_polizeigesetz",
+        "gr_andeer_friedhofgesetz"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove immediately",
+      "text": "You remove your dog's mess immediately and dispose of it properly. This applies in the whole built-up area (public and private land), on agricultural land, and on and along roads and meadows, including on walking and hiking paths.",
+      "quellen": [
+        "gr_andeer_polizeigesetz"
+      ]
+    }
+  ]
+}

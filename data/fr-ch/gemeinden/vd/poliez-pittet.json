@@ -1,0 +1,44 @@
+{
+  "id": "poliez-pittet",
+  "kanton": "vd",
+  "bfs": 5533,
+  "name": "Poliez-Pittet",
+  "ort": "Poliez-Pittet",
+  "in_ort": "à Poliez-Pittet",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Impôt communal",
+      "wert": "CHF 100 par an et par animal",
+      "text": "À Poliez-Pittet, l'impôt sur les chiens s'élève à CHF 100 par an et par animal. Selon la commune, cette perception est indépendante de celle du Canton de Vaud.",
+      "quellen": [
+        "vd_poliezpittet_service"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 14 jours, formulaire «Annoncer son chien»",
+      "text": "Selon la page de la commune, vous annoncez dans les 14 jours à l'administration communale et dans Amicus toute acquisition ou cession d'un chien, tout changement d'adresse et le décès de l'animal. Vous utilisez le formulaire «Annoncer son chien», avec une copie du carnet de vaccination. Le contrôle des habitants se trouve à la Rue du Village 3, 1041 Poliez-Pittet, tél. 021 881 33 51.",
+      "quellen": [
+        "vd_poliezpittet_service",
+        "vd_poliezpittet_annonce"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "voie publique et lieux accessibles au public",
+      "text": "Sur la voie publique et dans un lieu accessible au public, vous tenez votre chien en laisse, sauf s'il est suffisamment dressé pour se conduire sans importuner autrui (art. 64). La Municipalité détermine les lieux et les locaux dont l'accès est interdit aux chiens. Ce règlement de police date de 1966: le Conseil général l'a adopté le 10 juin 1965 et le Conseil d'Etat l'a approuvé le 8 novembre 1966.",
+      "quellen": [
+        "vd_poliezpittet_police"
+      ]
+    },
+    {
+      "titel": "Souillures",
+      "wert": "trottoirs, seuils et façades",
+      "text": "Il est interdit de laisser votre chien souiller les trottoirs, les seuils et les façades de maison (règlement de police du 8 novembre 1966, art. 95).",
+      "quellen": [
+        "vd_poliezpittet_police"
+      ]
+    }
+  ]
+}

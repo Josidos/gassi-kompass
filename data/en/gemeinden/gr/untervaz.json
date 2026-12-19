@@ -1,0 +1,66 @@
+{
+  "id": "untervaz",
+  "kanton": "gr",
+  "bfs": 3946,
+  "uebersetzt_aus": "de",
+  "original": "9daf1838189b",
+  "name": "Untervaz",
+  "ort": "Untervaz",
+  "in_ort": "in Untervaz",
+  "einleitung": "Untervaz regulates dog keeping in its own Polizeigesetz (Police Act) and the dog tax in the municipality's Steuergesetz (Tax Act). It is forbidden to let dogs run free without supervision.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 130, further dogs CHF 260",
+      "text": "You pay dog tax for every dog older than three months. The first dog costs CHF 130 a year, each further dog CHF 260. The Gemeindevorstand (municipal executive) can adjust the rates for inflation. The bill is issued every year and must be paid within 30 days. According to its page, the municipality sends it at the start of each year if you are registered with the municipal clerk's office (Gemeindekanzlei). If you do not keep the dog for the whole year, you pay pro rata, but for at least six months. Status of the Steuergesetz: adopted on 10 June 2008.",
+      "quellen": [
+        "gr_untervaz_steuerg",
+        "gr_untervaz_hundehaltung"
+      ]
+    },
+    {
+      "titel": "Leash",
+      "wert": "residential area and wildlife quiet zones (Wildruhezonen)",
+      "text": "In the whole residential area you keep your dog on a leash (lead), except on your own private area. This also applies in the wildlife quiet zones. The leash requirement applies outside secured areas. In the whole municipality it is forbidden to let dogs run free without supervision. Status of the Polizeigesetz: adopted on 30 September 2008.",
+      "quellen": [
+        "gr_untervaz_polg"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery, school building, fountains",
+      "text": "It is forbidden to bring dogs into the cemetery. Assistance dogs are exempt. This is in the Bestattungs- und Friedhofsgesetz (Burial and Cemetery Act), which has applied since 1 January 2026. Bringing dogs into the buildings of the school complex is also forbidden (regulation of 13 December 2012). Temporary use in lessons and assistance dogs are allowed. In addition, your dog must not bathe in fountains.",
+      "quellen": [
+        "gr_untervaz_friedhof",
+        "gr_untervaz_schulanlagen",
+        "gr_untervaz_polg"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove immediately",
+      "text": "You must remove dog mess immediately everywhere in the municipality, on public and on private land. Leaving dog mess is on the municipality's list of fines (see the Fines card).",
+      "quellen": [
+        "gr_untervaz_polg",
+        "gr_untervaz_bussen"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty CHF 100",
+      "text": "In the Tierhaltung block (animal keeping), the municipality's list of fines names CHF 100 for dogs in each of these cases: keeping an animal without due care, with endangerment, harm or nuisance; failing to supervise dogs that run free; failing to keep dogs on a leash in the built-up area; and leaving dog mess. The fines are issued by the police. The list of fines came into force on 10 November 2008.",
+      "quellen": [
+        "gr_untervaz_bussen"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipal clerk's office",
+      "text": "You report to the municipality that you keep a dog, every change of owner and the death of a dog. All changes such as registration, change of owner, change of address and date of death must also be entered in the AMICUS database (phone 0848 777 100). You can reach the municipal clerk's office on 081 300 07 30.",
+      "quellen": [
+        "gr_untervaz_hundehaltung",
+        "gr_untervaz_polg"
+      ]
+    }
+  ]
+}

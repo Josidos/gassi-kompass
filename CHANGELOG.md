@@ -2,6 +2,12 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-19: Fünf neue Gemeinden (Stapel neu6)
+
+- Neu: Andeer und Untervaz (GR), Zeiningen (AG), Poliez-Pittet und Payerne (VD) in vier Sprachen. 617 Gemeinden.
+- Nachgeprüft: 31 Kandidaten aus der tiefen Suche, 10 Entwürfe beim Prüfer, 5 freigegeben (3 mit Korrektur). Payerne: Genehmigung 6. Dezember 2022 am Stempelbild gelesen.
+- Nicht gelungen: 26 Gemeinden mit weniger als 3 lokalen Angaben (u. a. Truttikon, Strengelbach, Altnau, Iseltwald, Wegenstetten nach Prüfer).
+
 ## 2026-12-19 (Lauf 08:23): Stichprobe, Link-Prüfung abgebrochen
 
 - Link-Prüfung vom 18.12.2026 (Nr. 50277534885): von GitHub nach 20 Minuten abgebrochen («The operation was canceled»), kein Ergebnis. Vermutlich Zeitgrenze des Jobs bei 1827 Quellen. Nicht selbst ausgelöst; Joss entscheiden lassen (Zeitgrenze oder Aufteilung in `.github/workflows/quellen.yml`).
@@ -60,12 +66,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Neu: `/gemeinden/` (Suche, Kantonsfilter über `#ag`, Buchstabenleiste) und `/thema/` (Übersicht der Themenseiten, vorher 404), in allen Sprachen, mit Sitemap und hreflang.
 - Startseite ohne die lange Gemeindeliste: vier Kacheln, Kantone und Themen kompakt. Höhe auf dem Telefon von 13'475 auf rund 3'250 Pixel. Anker `#vergleich` bleibt.
 - Tests angepasst: `tests/seiten.js` (Startseite hat keine Gemeindeliste mehr, neue Prüfungen für Kopfzeile, `/gemeinden/`, `/thema/`), `tests/tippflaechen.js` (neue Muster).
-
-## 2026-12-18: Alle Gemeinden, OCR und Stempel am Bild
-
-- 38 weitere Gemeinden in vier Sprachen, jetzt 553. Neu dank Texterkennung: Isenthal, Nuvilly, Mézières (FR), Haut-Intyamon, Vaulruz, Bas-Intyamon, Autigny, Belfaux, Prez, Grolley-Ponthaux, Courgevaux, Remaufens, Witterswil, Zwingen, Läufelfingen, Rümlingen, Albula/Alvra, Zillis-Reischen, Ferrera, Felsberg, Bever, Rossa, Soazza, Bossonnens.
-- Neu: `stempel.py` legt die Seite mit dem Genehmigungsvermerk als Bild ab, das Datum wird am Bild gelesen (`stempel/daten.json`). Damit zählen Reglemente, deren Stempel die OCR zerreisst: Les Montets, Romont, Crésuz, Pont-la-Ville, La Roche, Val-de-Charmey, Villaz, Botterens, Corbières, Misery-Courtion, Chénens, Matran, Surpierre, Vaulion. Jedes verwendete Datum ist von der Sitzung oder vom Prüfer selbst am Bild bestätigt; ein vom Lese-Agenten erfundenes Datum (Sullens) wurde dabei gefunden und verworfen.
-- Prüfer-Stichprobe vor dem Einbau: La Punt Chamues-ch auf zu wenig, Felsberg ohne Freilauf-Karte (strenger als die Quelle), Zwingen Steuer mit «Stand 2021», Soazza Busse wörtlicher. FR-Waldleine (1. April bis 15. Juli) ist Kantonsrecht und hat keine Karte.
-- Übersetzungen durch Codex (Wochenlimit am 18.12. um 17:40 erreicht, gesperrt bis 23.12.), 5 Dateien durch einen Sonnet-Agenten. Zahlen in 47 Dateien gegen OmniRoute abgeglichen, ohne Abweichung.
-- Offen: Zwei ältere FR-Seiten (u. a. Montagny) schreiben «Stand:» statt «Version du règlement:».
 

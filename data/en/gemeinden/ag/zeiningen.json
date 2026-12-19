@@ -1,0 +1,56 @@
+{
+  "id": "zeiningen",
+  "kanton": "ag",
+  "bfs": 4263,
+  "uebersetzt_aus": "de",
+  "original": "e8959879c0d7",
+  "name": "Zeiningen",
+  "ort": "Zeiningen",
+  "in_ort": "in Zeiningen",
+  "einleitung": "Zeiningen is one of the contracting municipalities of the Regionalpolizei Unteres Fricktal (Lower Fricktal regional police) and regulates dog keeping in the joint police regulations. Dog registration essentially follows the cantonal Hundegesetz (Dog Act).",
+  "karten": [
+    {
+      "titel": "Leash",
+      "wert": "streets, squares, facilities, forest",
+      "text": "According to the joint police regulations, you must not let your dog run without supervision. You keep it on a leash (lead) on busy roads, on cycle paths and footpaths, on squares, in public play, sports, school and park facilities and in the forest. Hunting rights still apply. Status of the regulations: 1 June 2023.",
+      "quellen": [
+        "ag_repol_polr"
+      ]
+    },
+    {
+      "titel": "No dogs allowed",
+      "wert": "cemetery and municipal facilities",
+      "text": "It is forbidden to bring dogs into the cemetery or let them run there (regulations, municipal assembly of 11 June 2025). Dogs are not allowed anywhere on the municipal facilities: playing field, children's playground, school grounds and multipurpose hall (regulations, valid from 1 March 2024). Therapy dogs and guide dogs are allowed access by arrangement with the school management.",
+      "quellen": [
+        "ag_zeiningen_friedhof",
+        "ag_zeiningen_anlagen"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "CHF 50 to CHF 100",
+      "text": "The fines table of the police regulations lists these amounts for dogs (status 1 June 2023): letting a dog run without supervision CHF 50. Dog not on a leash on a busy road, cycle path or footpath, square, cemetery, play, sports, school or park facility and in the forest during the breeding and nesting season: CHF 50. Nuisance caused by improper animal keeping: CHF 100.",
+      "quellen": [
+        "ag_repol_polr"
+      ]
+    },
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 120 a year, CHF 60 half-yearly",
+      "text": "The dog tax is CHF 120 a year (May to May). For half a year it is CHF 60 from 1 November. The municipality of residence sends the bill at the start of the dog year, around April or May. If you change your municipality of residence within the canton after paying, you pay nothing more for the current year.",
+      "quellen": [
+        "ag_zeiningen_anmeldung",
+        "ag_zeiningen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "at the municipality, online or at the counter",
+      "text": "You register your dog with your municipality of residence from the third month of its life. You can do this online or at the counter. For online registration, you send a copy of the dog's pass (vaccination record) within 5 days. The municipality normally processes the new registration within five days, once all documents have arrived. You also report changes of address, changes of owner and the death of the dog. Einwohnerdienste (residents' registration office): 061 855 90 11.",
+      "quellen": [
+        "ag_zeiningen_anmeldung",
+        "ag_zeiningen_hundekontrolle"
+      ]
+    }
+  ]
+}

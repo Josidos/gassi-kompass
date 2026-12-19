@@ -1,0 +1,47 @@
+{
+  "id": "andeer",
+  "kanton": "gr",
+  "bfs": 3701,
+  "uebersetzt_aus": "de",
+  "original": "f59d21a91ec9",
+  "name": "Andeer",
+  "ort": "Andeer",
+  "in_ort": "à Andeer",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80, chaque chien supplémentaire CHF 160",
+      "text": "Vous payez un impôt pour chaque chien de plus de trois mois détenu sur le territoire communal. Il s'élève à CHF 80 pour le premier chien et à CHF 160 pour chaque chien supplémentaire du même ménage, par an. Si vous ne détenez pas le chien toute l'année dans la commune, vous payez l'impôt au prorata, mais au moins pour trois mois. Le Gemeindevorstand (exécutif communal) peut adapter les montants au renchérissement. État: Steuergesetz (loi sur les impôts), en vigueur depuis le 1er janvier 2022.",
+      "quellen": [
+        "gr_andeer_hundesteuern",
+        "gr_andeer_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "dans les 30 jours auprès de la commune",
+      "text": "Vous annoncez votre chien à la commune dans les 30 jours. Pour l'annonce, la commune a besoin du numéro Cip (AMICUS), du nom et de l'adresse du détenteur, de la race, du nom d'appel, du sexe, de l'indication si le chien est castré, ainsi que de l'âge et du poids. Vous trouvez l'administration communale d'Andeer à la Veia da Scola 6, 7440 Andeer, tél. +41 81 661 12 52.",
+      "quellen": [
+        "gr_andeer_hundesteuern",
+        "gr_andeer_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Laisse",
+      "wert": "cimetière, sites de l'école et du jardin d'enfants",
+      "text": "Au cimetière et sur les sites de l'école et du jardin d'enfants, vous tenez votre chien en laisse. Vous ne devez pas le laisser courir sans surveillance. Au cimetière, selon le Bestattungs- und Friedhofgesetz (loi sur les inhumations et les cimetières), il est aussi interdit d'y amener des chiens non tenus en laisse. État: Polizeigesetz (loi de police) et Friedhofgesetz (loi sur les cimetières), tous deux adoptés par l'assemblée communale le 14 août 2024.",
+      "quellen": [
+        "gr_andeer_polizeigesetz",
+        "gr_andeer_friedhofgesetz"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "à enlever immédiatement",
+      "text": "Vous enlevez immédiatement les crottes de votre chien et les éliminez correctement. Cela vaut dans toute la zone bâtie (terrain public et privé), sur les terres agricoles ainsi que sur et le long des routes et des prairies, y compris sur les chemins de promenade et de randonnée.",
+      "quellen": [
+        "gr_andeer_polizeigesetz"
+      ]
+    }
+  ]
+}

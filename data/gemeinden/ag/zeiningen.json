@@ -1,0 +1,55 @@
+{
+  "id": "zeiningen",
+  "kanton": "ag",
+  "bfs": 4263,
+  "name": "Zeiningen",
+  "ort": "Zeiningen",
+  "in_ort": "in Zeiningen",
+  "geprueft": "2026-12-19",
+  "einleitung": "Zeiningen gehört zu den Vertragsgemeinden der Regionalpolizei Unteres Fricktal und regelt die Hundehaltung im gemeinsamen Polizeireglement. Die Hundekontrolle richtet sich im Wesentlichen nach dem kantonalen Hundegesetz.",
+  "karten": [
+    {
+      "titel": "Leine",
+      "wert": "Strassen, Plätze, Anlagen, Wald",
+      "text": "Laut dem gemeinsamen Polizeireglement darfst du deinen Hund nicht unbeaufsichtigt laufen lassen. An der Leine führst du ihn auf verkehrsreichen Strassen, auf Rad- und Gehwegen, auf Plätzen, in öffentlichen Spiel-, Sport-, Schul- und Parkanlagen und im Wald. Das Jagdrecht bleibt vorbehalten. Stand des Reglements: 1. Juni 2023.",
+      "quellen": [
+        "ag_repol_polr"
+      ]
+    },
+    {
+      "titel": "Kein Zutritt",
+      "wert": "Friedhof und Gemeindeanlagen",
+      "text": "Auf dem Friedhof ist das Mitführen und Laufenlassen von Hunden untersagt (Reglement, Gemeindeversammlung vom 11. Juni 2025). Auf dem ganzen Areal der Gemeindeanlagen sind Hunde nicht erlaubt: Spielwiese, Kinderspielplatz, Schulhausareal und Mehrzweckhalle (Reglement, gültig ab 1. März 2024). Therapie- und Blindenhunden ist der Zugang nach Absprache mit der Schulführung erlaubt.",
+      "quellen": [
+        "ag_zeiningen_friedhof",
+        "ag_zeiningen_anlagen"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "CHF 50 bis CHF 100",
+      "text": "Im Bussentarif des Polizeireglements stehen für Hunde diese Beträge (Stand 1. Juni 2023): Hund unbeaufsichtigt laufen lassen CHF 50. Hund nicht an der Leine auf verkehrsreicher Strasse, Rad- oder Gehweg, Platz, Friedhof, Spiel-, Sport-, Schul- oder Parkanlage und im Wald während der Brut- und Setzzeit: CHF 50. Belästigung durch unsachgemässe Tierhaltung: CHF 100.",
+      "quellen": [
+        "ag_repol_polr"
+      ]
+    },
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 120 im Jahr, CHF 60 halbjährlich",
+      "text": "Die Hundetaxe beträgt CHF 120 im Jahr (Mai bis Mai). Halbjährlich beträgt sie CHF 60 ab 1. November. Die Wohngemeinde stellt die Rechnung anfangs Hundejahr, ungefähr im April oder Mai. Wechselst du nach der Zahlung die Wohnsitzgemeinde innerhalb des Kantons, zahlst du für das laufende Jahr nichts mehr.",
+      "quellen": [
+        "ag_zeiningen_anmeldung",
+        "ag_zeiningen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "bei der Gemeinde, online oder am Schalter",
+      "text": "Du meldest deinen Hund ab dem dritten Lebensmonat bei deiner Wohngemeinde an. Das geht online oder am Schalter. Bei der Online-Anmeldung reichst du innert 5 Tagen eine Kopie des Hundeausweises (Impfausweis) nach. Die Gemeinde nimmt die Neuanmeldung in der Regel innert fünf Tagen vor, sobald alle Unterlagen da sind. Auch Adressänderung, Halterwechsel und Tod des Hundes meldest du. Einwohnerdienste: 061 855 90 11.",
+      "quellen": [
+        "ag_zeiningen_anmeldung",
+        "ag_zeiningen_hundekontrolle"
+      ]
+    }
+  ]
+}

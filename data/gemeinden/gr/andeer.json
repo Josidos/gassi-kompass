@@ -1,0 +1,46 @@
+{
+  "id": "andeer",
+  "kanton": "gr",
+  "bfs": 3701,
+  "name": "Andeer",
+  "ort": "Andeer",
+  "in_ort": "in Andeer",
+  "geprueft": "2026-12-17",
+  "karten": [
+    {
+      "titel": "Hundesteuer",
+      "wert": "CHF 80, jeder weitere Hund CHF 160",
+      "text": "Für jeden Hund, der älter als drei Monate ist und auf dem Gemeindegebiet gehalten wird, zahlst du eine Steuer. Sie beträgt CHF 80 für den ersten Hund und CHF 160 für jeden weiteren Hund im selben Haushalt, jährlich. Hältst du den Hund nicht das ganze Jahr in der Gemeinde, zahlst du die Steuer anteilig, mindestens aber für drei Monate. Der Gemeindevorstand kann die Ansätze der Teuerung anpassen. Stand: Steuergesetz, in Kraft seit 1. Januar 2022.",
+      "quellen": [
+        "gr_andeer_hundesteuern",
+        "gr_andeer_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "innert 30 Tagen bei der Gemeinde",
+      "text": "Du meldest deinen Hund innert 30 Tagen der Gemeinde. Für die Anmeldung braucht die Gemeinde die Cip-Nr. (AMICUS), Name und Adresse des Hundehalters, Hunderasse, Rufname, Geschlecht, ob der Hund kastriert ist, sowie Alter und Gewicht. Die Gemeindeverwaltung Andeer findest du an der Veia da Scola 6, 7440 Andeer, Tel. +41 81 661 12 52.",
+      "quellen": [
+        "gr_andeer_hundesteuern",
+        "gr_andeer_steuergesetz"
+      ]
+    },
+    {
+      "titel": "Leine",
+      "wert": "Friedhof, Schulhaus- und Kindergartenareal",
+      "text": "Auf Friedhöfen und auf dem Schulhaus- und Kindergartenareal führst du deinen Hund an der Leine. Du darfst ihn nicht ohne Aufsicht laufen lassen. Auf dem Friedhof ist laut Bestattungs- und Friedhofgesetz auch das Mitführen von nicht angeleinten Hunden untersagt. Stand: Polizeigesetz und Friedhofgesetz, beide von der Gemeindeversammlung am 14. August 2024 angenommen.",
+      "quellen": [
+        "gr_andeer_polizeigesetz",
+        "gr_andeer_friedhofgesetz"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "unverzüglich beseitigen",
+      "text": "Du beseitigst den Kot deines Hundes unverzüglich und entsorgst ihn korrekt. Das gilt im gesamten Siedlungsbereich (öffentlicher und privater Grund), auf landwirtschaftlichem Nutzland sowie auf und entlang von Strassen und Wiesen, auch auf Spazier- und Wanderwegen.",
+      "quellen": [
+        "gr_andeer_polizeigesetz"
+      ]
+    }
+  ]
+}
