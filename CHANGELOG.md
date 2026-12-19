@@ -56,9 +56,3 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Übersetzungen durch Codex (Wochenlimit am 18.12. um 17:40 erreicht, gesperrt bis 23.12.), 5 Dateien durch einen Sonnet-Agenten. Zahlen in 47 Dateien gegen OmniRoute abgeglichen, ohne Abweichung.
 - Offen: Zwei ältere FR-Seiten (u. a. Montagny) schreiben «Stand:» statt «Version du règlement:».
 
-## 2026-12-18: Alle Gemeinden, Texterkennung (OCR)
-
-- Neu: gescannte Reglemente ohne Text werden mit Tesseract (deu, fra, ita) gelesen, Werkzeug `alle-gemeinden/ocr.py` im Arbeitsordner, robots.txt wie beim Abholdienst. 200 Gemeinden mit «zu wenig» und Scans geprüft, bei 70 brauchbarer Hundetext.
-- 15 weitere Gemeinden in vier Sprachen, jetzt 515: Montagny (FR), Cheyres-Châbles, Vuisternens-devant-Romont, Cressier (FR), Dotzigen, Bottmingen, Roggenburg, Rorschacherberg, Cugnasco-Gerra, Vernate, Val Mara, Arnex-sur-Nyon, Saint-Cergue, Bogis-Bossey, Soyhières. Zitate wörtlich aus dem OCR-Text. Übersetzungen durch Codex, Zahlen in 32 von 45 Dateien gegen eine zweite Fassung von OmniRoute abgeglichen, ohne Abweichung (13 Aufträge abgewiesen, Anbieter Groq antwortete 403).
-- Strenge Regel für VD, FR, JU: Genehmigungsvermerk nur mit Tag, Monat und Jahr. Deshalb weiter zu wenig: Billens-Hennens, Echarlens, Chénens, Matran, Mont-Vully, Pont-la-Ville (Jahr als «2097» gelesen), Forel (Lavaux), Vufflens-le-Château, Vaulion, Corcelles-le-Jorat, Bourrignon, Ederswiler. Rivaz: spätere Änderungen unlesbar. Ardon: Médaille hängt an der Steuer.
-
