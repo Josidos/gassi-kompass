@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-23 (Lauf 08:23): Bern `wild` nicht belegbar, Stichprobe
+
+- Abholdienst: Bern `be_herdenschutz`, `be_troupeaux_fr`, `be_wildtiere_mm` sind BEREIT, die Wildtierschutzverordnung (`be_wtschv`, belex) bleibt FEHLER (robots.txt nicht lesbar), auch WebFetch auf belex wurde mit ROBOTS_UNREACHABLE abgewiesen. Der Text des Wächters ist vom 30.11.2026 (23 Tage) und gilt nicht als abgerufen.
+- Bern `wild` bleibt zurückgestellt: Medienmitteilung vom 25.11.2024 (Leinenpflicht in Wildschutzgebieten, je Gebiet in Anhang 2) und Seite «Herdenschutz» tragen allein kein Feld, eine französische Originalfassung fehlt (keine französische Mitteilung gefunden). Keine Daten geändert.
+- Stichprobe (Wächter meldete Änderungen): Kriens (CHF 120, Wachhund CHF 60, Hofhund CHF 40, Anmeldung Einwohnerkontrolle, halbe Steuer ab 6 Monaten nach 30. Juni) und Zofingen (Anmeldung innert 10 Tagen) stimmen. Andermatt: Seite nennt keine Beträge, sie stehen in der Verordnung (PDF, nicht neu abgerufen). Naters: Seite lieferte client_error. `geprueft` bei keiner Datei gesetzt, weil nicht jede Quelle abgerufen.
+- Link-Prüfung vom 18.12.2026 weiter abgebrochen, kein neuer Durchgang vorhanden (letzter erfolgreicher 11.12.2026). Zweite Woche ohne Ergebnis: im Bericht.
+
 ## 2026-12-19: Fünf neue Gemeinden (Stapel neu6)
 
 - Neu: Andeer und Untervaz (GR), Zeiningen (AG), Poliez-Pittet und Payerne (VD) in vier Sprachen. 617 Gemeinden.
@@ -48,22 +55,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - 6 weitere Gemeinden, jetzt 607: Cudrefin, Ferreyres, Rances, Grandfontaine, Les Bois, Montfaucon.
 - Entscheid Joss: Ein Reglement mit lesbar datierter kantonaler Genehmigung zählt, auch wenn die Gemeinde das Inkrafttreten festlegt und das Datum fehlt; die Lücke steht in den offenen Punkten (festgehalten in auftrag.md).
 - Übersetzungen durch Sonnet, Zahlen gegen OmniRoute abgeglichen, ohne Abweichung.
-
-## 2026-12-18 (nachts): Stempel doppelt gelesen
-
-- 10 weitere Gemeinden, jetzt 601: Ueberstorf, Mex, Morrens, Vaux-sur-Morges, Montanaire, Grens, L'Abergement, Sergey, Maracon, Mathod.
-- Genehmigungsstempel von 43 Scans durch zwei unabhängige Leser (Sonnet-Agent und Prüfer) gelesen; ein Datum zählt nur, wenn beide es gleich und sicher lesen (20 von 43). Fontenais zählt nicht (Genehmigung «sous réserve»).
-- Prüfer: Mathod ohne Steuerkarte (Kantonssteuer), Ueberstorf ohne Bussenkarte (allgemeiner Rahmen Art. 86 GG). Übersetzungen durch Sonnet, Zahlen gegen OmniRoute abgeglichen.
-
-## 2026-12-18 (abends): Alle Gemeinden, OCR zweiter Lauf
-
-- 38 weitere Gemeinden in vier Sprachen, jetzt 591. Vor allem Tessin (Cadenazzo, Isone, Faido, Tresa, Balerna, Vacallo, Riviera, Cevio u. a.), Berner Jura (Corgémont, Courtelary, Sonceboz-Sombeval, Belprahon, Champoz, Crémines, Eschert), Jura (Movelier, Les Breuleux, Les Genevez, La Baroche), Waadt (Denens, Préverenges, Démoret), Wallis (Collonges, Evionnaz, Icogne), La Côte-aux-Fées und Aefligen, Schwadernau.
-- Prüfer-Stichprobe (14 Gemeinden): Bussenkarten mit blossem Höchstrahmen der Verordnung gestrichen (Cadenazzo, Isone, Personico), bei Brusino Arsizio, weil die Beträge der Staatsrat festlegt. Avegno Gordevio und Les Breuleux nicht strenger als die Quelle. Grundsatz JU: Reglement mit lesbar datierter kantonaler Genehmigung zählt, auch wenn der Gemeinderat das Inkrafttreten festlegt; die Lücke steht in den offenen Punkten.
-- Übersetzungen durch drei Sonnet-Agenten (Codex bis 23.12. gesperrt), Zahlen in 44 Dateien gegen die Zweitfassung von OmniRoute abgeglichen, ohne Abweichung (67 Aufträge vom Anbieter mit 403 abgewiesen).
-## 2026-12-18: Menü im Kopf, Gemeinden auf eigener Seite (Branch ux-menue-startseite)
-
-- Neu: feste Kopfzeile auf jeder Seite mit Suche, Orten, Themen, Vergleichen, Karte und «Hund vermisst», auf dem Telefon als Menü. Dazu ein Knopf «Nach oben». Vier Sprachen.
-- Neu: `/gemeinden/` (Suche, Kantonsfilter über `#ag`, Buchstabenleiste) und `/thema/` (Übersicht der Themenseiten, vorher 404), in allen Sprachen, mit Sitemap und hreflang.
-- Startseite ohne die lange Gemeindeliste: vier Kacheln, Kantone und Themen kompakt. Höhe auf dem Telefon von 13'475 auf rund 3'250 Pixel. Anker `#vergleich` bleibt.
-- Tests angepasst: `tests/seiten.js` (Startseite hat keine Gemeindeliste mehr, neue Prüfungen für Kopfzeile, `/gemeinden/`, `/thema/`), `tests/tippflaechen.js` (neue Muster).
 
