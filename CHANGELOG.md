@@ -2,6 +2,12 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-28 (Lauf 08:23): Stichprobe, Wächter und Link-Prüfung abgebrochen
+
+- Link-Prüfung vom 25.12.2026 (Nr. 51778717958) und Änderungswächter vom 21.12.2026 (Nr. 50786992979): beide von GitHub abgebrochen («cancelled»). Link-Prüfung zum zweiten Mal hintereinander ohne Ergebnis (18.12. und 25.12.), letzter Wächter-Stand 14.12.2026. Nicht selbst ausgelöst, im Bericht an Joss.
+- Nachgeprüft (nur Angaben, `geprueft` nicht gesetzt): Arbon: Die Broschüre «ab Januar 2025» (arbon.ch, assets/2787) bestätigt CHF 100 und CHF 150, Leinenorte, Wald 1. April bis 31. Juli und Anmeldung bei der Gemeinde, die Datei stimmt. Die Quelle `tg_arbon_broschuere` zeigt noch auf die Fassung von 2017, Austausch der Adresse offen. Volketswil: Polizeiverordnung (Art. 5, Art. 25) und Seite «Hundehaltung» (Wald 1. April bis 31. Juli, 50 m) stimmen. Die Seite Hundeabgabe liess WebFetch nicht zu (PROVENANCE_REQUIRED), darum nicht abgeglichen. Neu auf der Seite «Hundehaltung»: Anmeldegebühr CHF 20, in der Datei nicht vorhanden, noch nicht aufgenommen.
+- Abholdienst: Bern (3 BEREIT) trägt `wild` weiter nicht, Vorrat ohne offene Gemeinde, nichts Neues. Keine Daten geändert.
+
 ## 2026-12-23 (Lauf 08:23): Bern `wild` nicht belegbar, Stichprobe
 
 - Abholdienst: Bern `be_herdenschutz`, `be_troupeaux_fr`, `be_wildtiere_mm` sind BEREIT, die Wildtierschutzverordnung (`be_wtschv`, belex) bleibt FEHLER (robots.txt nicht lesbar), auch WebFetch auf belex wurde mit ROBOTS_UNREACHABLE abgewiesen. Der Text des Wächters ist vom 30.11.2026 (23 Tage) und gilt nicht als abgerufen.
