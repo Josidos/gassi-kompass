@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-30 (Lauf 08:23): Arbon-Quelle ersetzt, Wächter und Link-Prüfung weiter abgebrochen
+
+- Link-Prüfung vom 25.12.2026 und Wächter vom 28.12.2026: beide von GitHub abgebrochen («cancelled»). Link-Prüfung drei Durchgänge ohne Ergebnis (18.12., 25.12.), Wächter zwei (21.12., 28.12.). Nicht selbst ausgelöst, im Bericht an Joss.
+- Geändert: Quelle `tg_arbon_broschuere` zeigt jetzt auf die Fassung «ab Januar 2025» (arbon.ch, assets/2787, abgerufen 30.12.2026). Angaben unverändert und bestätigt: CHF 100 erster, CHF 150 weiterer Hund, Wald 1. April bis 31. Juli, Anmeldung bei der Gemeinde innert 14 Tagen.
+- Nachgeprüft: Volketswil Seite Hundeabgabe (CHF 180, davon Kantonsanteil CHF 30, halbe Abgabe nach 30. Juni) stimmt. Anmeldegebühr CHF 20 steht nicht auf dieser Seite und bleibt unaufgenommen. `geprueft` nicht gesetzt.
+- Abholdienst: Bern (be_troupeaux_fr, be_wildtiere_mm) BEREIT, trägt `wild` weiter nicht. Vorrat ohne offene Gemeinde. Keine neuen Seiten.
+
 ## 2026-12-28 (Lauf 08:23): Stichprobe, Wächter und Link-Prüfung abgebrochen
 
 - Link-Prüfung vom 25.12.2026 (Nr. 51778717958) und Änderungswächter vom 21.12.2026 (Nr. 50786992979): beide von GitHub abgebrochen («cancelled»). Link-Prüfung zum zweiten Mal hintereinander ohne Ergebnis (18.12. und 25.12.), letzter Wächter-Stand 14.12.2026. Nicht selbst ausgelöst, im Bericht an Joss.
@@ -48,17 +55,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Kantonsrecht als solches gekennzeichnet (BL Waldleine und Kot, BE Art. 5, 7, 16, AG Hundetaxe CHF 120 und Kotbusse CHF 100, ZH § 10). Keine Karte und keine Seite entfernt.
 - Sachlich korrigiert: Wittinsburg, Bennwil, Bubendorf (Waldleine 1.4. bis 31.7.), Hölstein und Seltisberg (Zitat Wildtier- und Jagdgesetz § 12), Taxe ab 6 Monaten (Bühl, Rüti bei Büren, Corgemont, Péry-La Heutte, Belprahon), Rüschegg (Kotbusse CHF 100), Interlaken (Kartentitel), Thalwil (Befreiung statt Ermässigung), Aarau (Kotbusse CHF 100).
 - Prüfer-Korrekturen: Halbtaxe in Spreitenbach und Schöftland gestrichen (seit 1.3.2024 aufgehoben), Quellen (be_hug, be_kobv, bl_hug, bl_wjg, zh_hundeg, ag_hug, ag_huv, ag_obvv) bei jeder Karte mit Kantonssatz ergänzt, AG-Taxe mit Hundegesetz § 16 Abs. 2 und Hundeverordnung § 21 Abs. 2 (dazu Besenbüren, Möhlin, Schlossrued, Würenlingen), Aarau nennt CHF 40 und CHF 100, Eglisau ohne Widerspruch, Wortliste Taxhinterziehung.
-
-## 2026-12-19: Oberentfelden, Eglisau, Bezeichnung «Version»
-
-- 2 weitere Gemeinden, jetzt 609: Oberentfelden, Eglisau. Prüfer strich die Kot-Karten (Kantonsrecht AG HuV § 7, ZH HuG § 13); Niederglatt zurückgestellt (Friedhof und Kot sind ZH-Kantonsrecht).
-- 18 FR/IT-Seiten schrieben «Stand:», jetzt «Version:» bzw. «Versione:»; Prüfsummen der 51 Übersetzungen nachgeführt (Prüfer: nur das Feld `original` geändert).
-- Übersetzungen durch Sonnet, OmniRoute-Zweitfassung (4 von 6 geliefert) ohne Abweichung.
-- Nicht gelungen: 33 weitere Kandidaten hatten zu wenig lokale Angaben.
-
-## 2026-12-18 (nachts, 2): Grundsatz Inkrafttreten
-
-- 6 weitere Gemeinden, jetzt 607: Cudrefin, Ferreyres, Rances, Grandfontaine, Les Bois, Montfaucon.
-- Entscheid Joss: Ein Reglement mit lesbar datierter kantonaler Genehmigung zählt, auch wenn die Gemeinde das Inkrafttreten festlegt und das Datum fehlt; die Lücke steht in den offenen Punkten (festgehalten in auftrag.md).
-- Übersetzungen durch Sonnet, Zahlen gegen OmniRoute abgeglichen, ohne Abweichung.
 
