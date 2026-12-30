@@ -8,6 +8,12 @@
 name: Quellen auf Änderungen prüfen
 
 on:
+  # Ändert sich das Skript oder diese Datei, prüft ein Durchgang sofort, ob der Wächter noch durchläuft
+  push:
+    branches: [main]
+    paths:
+      - tools/wandel.py
+      - .github/workflows/wandel.yml
   schedule:
     - cron: '41 3 * * 1'
   workflow_dispatch:
@@ -22,7 +28,7 @@ concurrency:
 jobs:
   wandel:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - name: Stand vom Zweig wandel holen

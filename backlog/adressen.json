@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10",
+ "stand": "2026-12-30",
  "erklaerung": "Vorrat an Dokumentadressen aus den Lieferungen anderer Werkzeuge. Angaben zum Inhalt sind ungeprüfte Wegweiser. tools/nachschub.py verschiebt Gemeinden mit Stand «offen» nach Rang in die Abholliste.",
  "gemeinden": [
   {
@@ -2472,6 +2472,288 @@
    "rang": 3,
    "seit": "2026-12-11",
    "grund": "2026-12-11: robots.txt verbietet den Abruf, Klickliste"
+  },
+  {
+   "gemeinde": "Lauenen",
+   "kanton": "BE",
+   "sprache": "de",
+   "paket": "tiefe Suche",
+   "dokumente": [
+    {
+     "titel": "Hundeleinenpflicht",
+     "art": "merkblatt",
+     "url": "https://www.lauenen.ch/reglemente/618340",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Allgemeinverfügung Hundeleinenpflicht",
+     "art": "erlass",
+     "url": "https://www.lauenen.ch/_docn/6945649/Allgemeinverf%C3%BCgung_Hundeleinenpflicht.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Perimeterplan Hundeleinenpflicht",
+     "art": "erlass",
+     "url": "https://www.lauenen.ch/_docn/6945796/Perimeterplan_Hundeleinenpflicht.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Gebuhrenreglement_vom_18.03.2013_Tarif_vom_01.06.2020.pdf",
+     "art": "erlass",
+     "url": "https://www.lauenen.ch/_docn/2621611/Gebuhrenreglement_vom_18.03.2013_Tarif_vom_01.06.2020.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 1,
+   "seit": "2026-12-30"
+  },
+  {
+   "gemeinde": "Niederbipp",
+   "kanton": "BE",
+   "sprache": "de",
+   "paket": "tiefe Suche",
+   "dokumente": [
+    {
+     "titel": "Ortspolizeireglement_A090101_.pdf",
+     "art": "erlass",
+     "url": "https://www.niederbipp.ch/_docn/275361/Ortspolizeireglement_A090101_.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Gebuhrenreglement.pdf",
+     "art": "erlass",
+     "url": "https://www.niederbipp.ch/_docn/953180/Gebuhrenreglement.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Gebuhrenverordnung.pdf",
+     "art": "erlass",
+     "url": "https://www.niederbipp.ch/_docn/1329834/Gebuhrenverordnung.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 1,
+   "seit": "2026-12-30"
+  },
+  {
+   "gemeinde": "Dällikon",
+   "kanton": "ZH",
+   "sprache": "de",
+   "paket": "tiefe Suche",
+   "dokumente": [
+    {
+     "titel": "Hundehaltung",
+     "art": "merkblatt",
+     "url": "https://www.daellikon.ch/dienstleistungen/8821",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Polizeiverordnung_2009.pdf",
+     "art": "erlass",
+     "url": "https://www.daellikon.ch/_docn/2135351/01_Polizeiverordnung_2009.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Verordnung_Schutz_und_Pflege_von_Natur-_und_Landschaftsschutzobjekten.pdf",
+     "art": "erlass",
+     "url": "https://www.daellikon.ch/_docn/2123891/04_Verordnung_Schutz_und_Pflege_von_Natur-_und_Landschaftsschutzobjekten.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-30"
+  },
+  {
+   "gemeinde": "Hochfelden",
+   "kanton": "ZH",
+   "sprache": "de",
+   "paket": "tiefe Suche",
+   "dokumente": [
+    {
+     "titel": "510.2_Verordnung über das gemeinderechtliche Ordnungsbussenverfahren (73,3 KiB)",
+     "art": "erlass",
+     "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/510.2_Verordnung%20%C3%BCber%20das%20gemeinderechtliche%20Ordnungsbussenverfahren.pdf&cid=134065",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "600.11_Gebührentarif (GebTarif)_2026 (3,3 MiB)",
+     "art": "erlass",
+     "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/600.11_Geb%C3%BChrentarif%20%28GebTarif%29_2026.pdf&cid=134072",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "710.1_Naturschutzverordnung (5,5 MiB)",
+     "art": "erlass",
+     "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/710-1-verordnung-ueber-den-natur-und-landschaftsschutz-mit-anhang.pdf&cid=134103",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "800.1_Friedhofverordnung.pdf (270,3 KiB)",
+     "art": "erlass",
+     "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/800.1_Friedhofverordnung.pdf&cid=134108",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-30"
+  },
+  {
+   "gemeinde": "Dägerlen",
+   "kanton": "ZH",
+   "sprache": "de",
+   "paket": "tiefe Suche",
+   "dokumente": [
+    {
+     "titel": "Hund an-/abmelden",
+     "art": "merkblatt",
+     "url": "https://www.daegerlen.ch/online-schalter/65935/detail",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Hundekontrolle",
+     "art": "merkblatt",
+     "url": "https://www.daegerlen.ch/aemter/22604",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Polizeiverordnung",
+     "art": "erlass",
+     "url": "https://www.daegerlen.ch/_docn/4963612/Polizeiverordnung.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "gebuehrentarif_daegerlen.pdf",
+     "art": "erlass",
+     "url": "https://www.daegerlen.ch/_docn/3473387/gebuehrentarif_daegerlen.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 3,
+   "seit": "2026-12-30"
+  },
+  {
+   "gemeinde": "Münsterlingen",
+   "kanton": "TG",
+   "sprache": "de",
+   "paket": "tiefe Suche",
+   "dokumente": [
+    {
+     "titel": "Hundekontrolle",
+     "art": "merkblatt",
+     "url": "https://www.muensterlingen.ch/dienstleistungen/30119",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Gebührenreglement ab 01.06.2017",
+     "art": "erlass",
+     "url": "https://www.muensterlingen.ch/_docn/7435177/Geb%C3%BChrenreglement_ab_01.06.2017_-_%C3%84nderung_Anhang_per_01.01.2027.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "20230501_Reglement_uber_verkehrs-_und_ordnungsdienstliche_Aufgaben.pdf",
+     "art": "erlass",
+     "url": "https://www.muensterlingen.ch/_docn/4450982/20230501_Reglement_uber_verkehrs-_und_ordnungsdienstliche_Aufgaben.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Hundekontrollblatt.pdf",
+     "art": "erlass",
+     "url": "https://www.muensterlingen.ch/_docn/3018898/Hundekontrollblatt.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 2,
+   "seit": "2026-12-30"
+  },
+  {
+   "gemeinde": "Savosa",
+   "kanton": "TI",
+   "sprache": "it",
+   "paket": "tiefe Suche",
+   "dokumente": [
+    {
+     "titel": "Ordinanza concernente l'utilizzo del parco di svago Vira e relative infrastrutture",
+     "art": "erlass",
+     "url": "https://www.savosa.ch/Ordinanza-concernente-l-utilizzo-del-parco-di-svago-Vira-e-relative-infrastrutture-f548e000?i=1",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Regolamento per l'utilizzo del Parco di svago Vira e relative infrastrutture",
+     "art": "erlass",
+     "url": "https://www.savosa.ch/Regolamento-per-l-utilizzo-del-Parco-di-svago-Vira-e-relative-infrastrutture-5d1efb00?i=1",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Regolamento comunale",
+     "art": "erlass",
+     "url": "https://www.savosa.ch/Regolamento-Comunale-28f6ba00?i=1",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 3,
+   "seit": "2026-12-30"
+  },
+  {
+   "gemeinde": "Arogno",
+   "kanton": "TI",
+   "sprache": "it",
+   "paket": "tiefe Suche",
+   "dokumente": [
+    {
+     "titel": "Cani",
+     "art": "merkblatt",
+     "url": "https://www.arogno.ch/sportello/cani",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Legislazione",
+     "art": "merkblatt",
+     "url": "https://www.arogno.ch/scopri/comune/legislazione",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 4,
+   "seit": "2026-12-30"
+  },
+  {
+   "gemeinde": "Henniez",
+   "kanton": "VD",
+   "sprache": "fr",
+   "paket": "tiefe Suche",
+   "dokumente": [
+    {
+     "titel": "Règlements communaux",
+     "art": "merkblatt",
+     "url": "https://commune-henniez.ch/informations-utiles/kb/reglements-communaux",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    },
+    {
+     "titel": "Annonce de chien",
+     "art": "erlass",
+     "url": "https://commune-henniez.ch/data/files/2025-formulaire_annonce_de_chien_recto_verso.pdf",
+     "hinweis": "aus der tiefen Suche vom 19.12.2026, ungeprüft"
+    }
+   ],
+   "seite": false,
+   "stand": "abholliste",
+   "rang": 4,
+   "seit": "2026-12-30"
   }
  ]
 }

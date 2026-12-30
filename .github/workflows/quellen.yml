@@ -6,6 +6,12 @@
 name: Quellen-Links prüfen
 
 on:
+  # Ändert sich das Skript oder diese Datei, prüft ein Durchgang sofort, ob die Prüfung noch durchläuft
+  push:
+    branches: [main]
+    paths:
+      - tools/links.py
+      - .github/workflows/quellen.yml
   schedule:
     - cron: '17 4 * * 5'
   workflow_dispatch:
@@ -16,7 +22,7 @@ permissions:
 jobs:
   links:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - name: Links prüfen

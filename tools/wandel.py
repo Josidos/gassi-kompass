@@ -40,6 +40,7 @@ import hashlib
 import html.parser
 import json
 import os
+import random
 import re
 import subprocess
 import sys
@@ -348,8 +349,11 @@ def abrufen(pfad):
         auftraege.add((q["url"], "erlass" if ERLASS.match(q["url"]) else "inhalt"))
         if "uebersicht" in q:
             auftraege.add((q["uebersicht"], "uebersicht"))
+    # Gemischt, sonst stehen die Quellen eines Servers hintereinander und seine Sperre blockiert alle Arbeiter
+    auftraege = sorted(auftraege)
+    random.Random(1).shuffle(auftraege)
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
-        ergebnisse = dict(zip(sorted(auftraege), pool.map(lambda a: abruf(*a), sorted(auftraege))))
+        ergebnisse = dict(zip(auftraege, pool.map(lambda a: abruf(*a), auftraege)))
     neu = {}
     zahl = {"quellen": len(qs), "erreichbar": 0, "nicht": 0, "erstmals": 0, "geaendert": 0,
             "erlasse": 0, "mit_text": 0, "leer": 0}

@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-30 (Sitzung, abends): Prüfungen repariert, Vorrat gefüllt
+
+- Auftrag von Joss: Der Automatismus soll wieder laufen. Link-Prüfung (Grenze 20 Minuten) und Änderungswächter (Grenze 30 Minuten) brachen seit dem 18. und 21.12.2026 an der Zeitgrenze ab, zuletzt erfolgreich am 11. und 14.12.2026.
+- Geändert: `tools/links.py` und `tools/wandel.py` mischen die Reihenfolge der Quellen (vorher standen die Quellen eines Servers hintereinander und seine Sperre blockierte alle Arbeiter), Zeitgrenze je 120 Minuten. Beide Actions laufen neu auch, wenn sich ihr Skript oder ihre Datei auf `main` ändert.
+- Vorrat: neun Gemeinden aus der tiefen Suche vom 19.12.2026 in die Abholliste verschoben: Lauenen, Niederbipp, Dällikon, Hochfelden, Münsterlingen, Dägerlen, Savosa, Arogno, Henniez. Ob drei lokale Angaben belegt sind, ist offen: Der Lauf entscheidet nach den Qualitätsregeln.
+- Keine Angabe auf der Website geändert.
+
 ## 2026-12-30 (Lauf 08:23): Arbon-Quelle ersetzt, Wächter und Link-Prüfung weiter abgebrochen
 
 - Link-Prüfung vom 25.12.2026 und Wächter vom 28.12.2026: beide von GitHub abgebrochen («cancelled»). Link-Prüfung drei Durchgänge ohne Ergebnis (18.12., 25.12.), Wächter zwei (21.12., 28.12.). Nicht selbst ausgelöst, im Bericht an Joss.

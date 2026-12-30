@@ -21,6 +21,7 @@ import concurrent.futures
 import glob
 import json
 import os
+import random
 import threading
 import time
 import urllib.error
@@ -100,7 +101,9 @@ def pruefe(eintrag):
 
 
 def main():
+    # Gemischt, sonst stehen die Quellen eines Servers hintereinander und seine Sperre blockiert alle Arbeiter
     alle = sorted(quellen().items())
+    random.Random(1).shuffle(alle)
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         ergebnisse = list(pool.map(pruefe, alle))
     zahl = {"OK": 0, "TOT": 0, "VERDACHT": 0, "UNKLAR": 0}
