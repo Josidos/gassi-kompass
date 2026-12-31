@@ -2,6 +2,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2026-12-31 (Lauf 08:23): Sonderlauf Baustein Partner-Einträge
+
+- Sonderlauf nach Abschnitt 5 (fällig): nur der Baustein, keine Einträge, keine Seite ändert sich (alle gebauten Seiten byte-gleich).
+- Neu: `data/partner.json` (leer), Prüfung in `build.py` (`partner_pruefe`, auch bei `--check`), Abschnitt `#partner` auf Kantons- und Gemeindeseite in vier Sprachen (`abschnitt_partner`), geordnet nach Angebot, gekennzeichnet «Partner-Eintrag», Links `rel="sponsored nofollow noopener"`, ohne Skript. `bis` in der Vergangenheit blendet den Eintrag beim nächsten Bau aus.
+- Test: `python3 build.py --partner-probe` (Seiten im Speicher mit Probe-Einträgen, nichts veröffentlicht) und neuer Block in `tests/seiten.js`. Handbuch nachgeführt (`generator.md`, `kontakt.md`, `CLAUDE.md`), Vorgabedatei gelöscht.
+- Nicht geprüft in diesem Lauf: Nachprüfen und Ausbau (Sonderlauf macht nur den Umbau). Link-Prüfung und Wächter: kein neuer Durchgang abgefragt.
+
 ## 2026-12-30 (Sitzung, abends): Prüfungen repariert, Vorrat gefüllt
 
 - Auftrag von Joss: Der Automatismus soll wieder laufen. Link-Prüfung (Grenze 20 Minuten) und Änderungswächter (Grenze 30 Minuten) brachen seit dem 18. und 21.12.2026 an der Zeitgrenze ab, zuletzt erfolgreich am 11. und 14.12.2026.
@@ -48,19 +55,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Geändert: In den Karten ist Kantonsrecht jetzt mit genauem Artikel zitiert und vom Gemeinderecht getrennt (VD, GE, TI, GR, FR, NE, JU, VS, LU, SG, SO, TG, GL). FR: Bussenrahmen nach LCo Art. 84 Abs. 2 (neue Quelle `fr_lco`). Zuchwil nennt nur noch den belegten Betrag CHF 65. VS fr: amtliche Abkürzung LALPA.
 - Neu: Andwil (SG), Laax und Jenaz (GR) in vier Sprachen. 612 Gemeinden.
 - Nicht gelungen: Winznau und Hofstetten-Flüh (nur 2 lokale Angaben). Bernex und Onex unverändert (robots.txt sperrt ClaudeBot, Handprüfung Joss).
-
-## 2026-12-19: Kantons- und Gemeindeseiten kürzer (Branch ux-kanton-gemeinde)
-
-- Kantonsseite (alle Sprachen): feste, waagrecht wischbare Sprungleiste unter dem Titel (Leine, Gemeinden, Pflichten, Neu einen Hund, Mehr). Die sechs Pflichten sind Zeilen zum Aufklappen mit dem bisherigen ausführlichen Text und den Quellen; die zweite, ausführliche Kartenliste entfällt. «Neu einen Hund» ist eine Checkliste mit Link auf die Pflicht (der Anker öffnet sie, `assets/aufklappen.js`). Vermisst, Beruf, Wild und Weide, Besondere Aufgabe stehen zugeklappt unter «Weiteres» mit Titel und erstem Satz, der Umzugshinweis als Zeile bei den Pflichten, die Themenliste zugeklappt. Leine und Verbot zeigen zwei Punkte, der Rest steht hinter «Weitere N Punkte anzeigen».
-- «Gemeinden im Kanton» steht nach der Leine, mit Filterfeld (`assets/filter.js`); ab 13 Gemeinden zwölf sichtbar, der Rest hinter «Alle N anzeigen». Alle Links stehen im HTML.
-- Gemeindeseite: Die lokalen Regeln sind Zeilen zum Aufklappen direkt unter dem Titel (die Kopfliste «Auf einen Blick» ist damit verschmolzen, die Anker `#lokal-N` und `#freilauf` öffnen die Zeile). «Leine und Zutritt im Kanton» kurz, «Kein Zutritt» zugeklappt. «Weitere Orte im Kanton» zugeklappt mit Filterfeld.
-- Höhe auf dem Telefon (375 px): /vd/ 14'953 auf rund 5'050 Pixel, /zh/ 11'134 auf 4'520, Corbières 7'274 auf 3'390, Meilen 5'809 auf 3'270.
-- Neue Beschriftungen (`ux3`, `sprung.mehr`) in vier Sprachen, keine Übersetzungsdatei geändert. Tests angepasst (`tests/seiten.js`: Pflichten als Zeilen, Sprungleiste fest, Gemeindelinks und Filter, Anker öffnen Zeilen, lokale Regeln).
-
-## 2026-12-19: Kantonsrecht gekennzeichnet, sachliche Fehler korrigiert
-
-- Nach zwei Prüfer-Audits (ZH/AG, BL/BE): 114 Originaldateien in 113 Gemeinden geändert, 452 Dateien mit Übersetzungen, Prüfsummen nachgeführt.
-- Kantonsrecht als solches gekennzeichnet (BL Waldleine und Kot, BE Art. 5, 7, 16, AG Hundetaxe CHF 120 und Kotbusse CHF 100, ZH § 10). Keine Karte und keine Seite entfernt.
-- Sachlich korrigiert: Wittinsburg, Bennwil, Bubendorf (Waldleine 1.4. bis 31.7.), Hölstein und Seltisberg (Zitat Wildtier- und Jagdgesetz § 12), Taxe ab 6 Monaten (Bühl, Rüti bei Büren, Corgemont, Péry-La Heutte, Belprahon), Rüschegg (Kotbusse CHF 100), Interlaken (Kartentitel), Thalwil (Befreiung statt Ermässigung), Aarau (Kotbusse CHF 100).
-- Prüfer-Korrekturen: Halbtaxe in Spreitenbach und Schöftland gestrichen (seit 1.3.2024 aufgehoben), Quellen (be_hug, be_kobv, bl_hug, bl_wjg, zh_hundeg, ag_hug, ag_huv, ag_obvv) bei jeder Karte mit Kantonssatz ergänzt, AG-Taxe mit Hundegesetz § 16 Abs. 2 und Hundeverordnung § 21 Abs. 2 (dazu Besenbüren, Möhlin, Schlossrued, Würenlingen), Aarau nennt CHF 40 und CHF 100, Eglisau ohne Widerspruch, Wortliste Taxhinterziehung.
 

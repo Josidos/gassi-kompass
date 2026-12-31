@@ -3699,6 +3699,171 @@ def seite_schweiz(Q):
                  alt={l: PRAEFIX[l] + "/schweiz/" for l in SPRACHEN if W[l].get("b")})
 
 
+# ---------------------------------------------------------------- Partner-Einträge von Hundeschulen
+# Seit 31. Dezember 2026 (Sonderlauf, Vorgabe backlog/vorgabe-partner.md, Regeln handbuch/kontakt.md). Ein Eintrag steht
+# in data/partner.json und erscheint nur mit schriftlicher Zusage der Hundeschule. Die Datei ist beim Bau leer; der
+# automatische Lauf legt nie einen Eintrag an. Ohne Einträge erscheint nichts auf den Seiten.
+PARTNER_DATEI = DATA / "partner.json"
+PARTNER = []  # gültige und noch nicht abgelaufene Einträge, gesetzt von partner_pruefe()
+PARTNER_ANGEBOTE = ["welpen", "grunderziehung", "pflichtkurs", "bewilligung", "verhalten", "sport"]
+PARTNER_FELDER = {"id", "name", "ort", "kanton", "gemeinde", "link", "angebote", "stichworte", "bis"}
+TEXTE["de"]["partner"] = {
+    "h2": "Hundeschulen und Kurse {wo}",
+    "kennz": "Partner-Eintrag",
+    "hinweis": "Diese Einträge stammen von den Hundeschulen selbst und sind keine amtlichen Angaben. Die Seite bewertet sie nicht und empfiehlt keine Hundeschule. Welcher Kurs bei dir gilt, steht in den Regeln oben.",
+    "web": "Website",
+    "angebote": {"welpen": "Welpen", "grunderziehung": "Grunderziehung", "pflichtkurs": "Pflichtkurs",
+                 "bewilligung": "Kurse für bewilligungspflichtige Hunde", "verhalten": "Verhaltensberatung",
+                 "sport": "Hundesport"},
+}
+TEXTE["fr"]["partner"] = {
+    "h2": "Écoles canines et cours {wo}",
+    "kennz": "Entrée partenaire",
+    "hinweis": "Ces entrées viennent des écoles canines elles-mêmes et ne sont pas des informations officielles. Le site ne les évalue pas et ne recommande aucune école. Le cours qui s'applique à toi figure dans les règles ci-dessus.",
+    "web": "Site web",
+    "angebote": {"welpen": "Chiots", "grunderziehung": "Éducation de base", "pflichtkurs": "Cours obligatoire",
+                 "bewilligung": "Cours pour chiens soumis à autorisation", "verhalten": "Conseil en comportement",
+                 "sport": "Sport canin"},
+}
+TEXTE["it"]["partner"] = {
+    "h2": "Scuole cinofile e corsi {wo}",
+    "kennz": "Voce partner",
+    "hinweis": "Queste voci provengono dalle scuole cinofile stesse e non sono informazioni ufficiali. Il sito non le valuta e non raccomanda nessuna scuola. Il corso che vale per te è indicato nelle regole qui sopra.",
+    "web": "Sito web",
+    "angebote": {"welpen": "Cuccioli", "grunderziehung": "Educazione di base", "pflichtkurs": "Corso obbligatorio",
+                 "bewilligung": "Corsi per cani soggetti ad autorizzazione", "verhalten": "Consulenza comportamentale",
+                 "sport": "Sport cinofili"},
+}
+TEXTE["en"]["partner"] = {
+    "h2": "Dog schools and courses {wo}",
+    "kennz": "Partner listing",
+    "hinweis": "These listings come from the dog schools themselves and are not official information. This site does not rate them and does not recommend any school. Which course applies to you is set out in the rules above.",
+    "web": "Website",
+    "angebote": {"welpen": "Puppies", "grunderziehung": "Basic training", "pflichtkurs": "Mandatory course",
+                 "bewilligung": "Courses for dogs that need a permit", "verhalten": "Behaviour counselling",
+                 "sport": "Dog sports"},
+}
+
+
+def partner_aktiv(liste):
+    """Die Einträge, deren Datum «bis» nicht vorbei ist (ohne «bis» gilt ein Eintrag unbefristet)."""
+    tag = heute().isoformat()
+    return [p for p in liste if not p.get("bis") or p["bis"] >= tag]
+
+
+def partner_pruefe(welt, datei=PARTNER_DATEI):
+    """Liest und prüft data/partner.json, setzt PARTNER und gibt die Fehler zurück."""
+    PARTNER.clear()
+    fehler = []
+    wo = str(datei.relative_to(ROOT))
+    if not datei.is_file():
+        return [f"{wo}: Datei fehlt (beim Bau leer: [])"]
+    try:
+        roh = json.loads(datei.read_text("utf-8"))
+    except ValueError as ex:
+        return [f"{wo}: kein gültiges JSON ({ex})"]
+    if not isinstance(roh, list):
+        return [f"{wo}: muss eine Liste sein"]
+    kantone = {k["id"] for l in SPRACHEN for k in welt[l]["k"]}
+    gemeinden = {(g["kanton"], g["id"]) for l in SPRACHEN for g in welt[l]["g"]}
+    ids = set()
+    for i, p in enumerate(roh, 1):
+        name = f"{wo}, Eintrag {i}"
+        if not isinstance(p, dict):
+            fehler.append(f"{name}: muss ein Objekt sein")
+            continue
+        name = f'{wo}, Eintrag {p.get("id", i)}'
+        for f in sorted(set(p) - PARTNER_FELDER):
+            fehler.append(f"{name}: unbekanntes Feld '{f}'")
+        for f in ("id", "name", "ort", "kanton", "link"):
+            if not isinstance(p.get(f), str) or not p[f].strip():
+                fehler.append(f"{name}: Pflichtfeld '{f}' fehlt oder ist leer")
+        if isinstance(p.get("id"), str):
+            if p["id"] in ids:
+                fehler.append(f"{name}: id kommt zweimal vor")
+            ids.add(p["id"])
+        if isinstance(p.get("link"), str):
+            if not re.fullmatch(r"https://[^\s/<>\"']+\.[^\s/<>\"']+(/[^\s<>\"']*)?", p["link"]):
+                fehler.append(f"{name}: 'link' muss eine https-Adresse ohne Leerzeichen sein")
+        if isinstance(p.get("kanton"), str) and p["kanton"] not in kantone:
+            fehler.append(f"{name}: Kanton '{p['kanton']}' gibt es nicht")
+        elif p.get("gemeinde") is not None and (p.get("kanton"), p["gemeinde"]) not in gemeinden:
+            fehler.append(f"{name}: Gemeinde '{p['gemeinde']}' gibt es im Kanton nicht")
+        ang = p.get("angebote")
+        if not isinstance(ang, list) or not ang:
+            fehler.append(f"{name}: 'angebote' muss eine nicht leere Liste sein")
+        else:
+            for a in ang:
+                if a not in PARTNER_ANGEBOTE:
+                    fehler.append(f"{name}: Angebot '{a}' ist nicht erlaubt (erlaubt: {', '.join(PARTNER_ANGEBOTE)})")
+        st = p.get("stichworte")
+        if st is not None and not (isinstance(st, list) and all(isinstance(x, str) for x in st)):
+            fehler.append(f"{name}: 'stichworte' muss eine Liste von Texten sein")
+        if p.get("bis") is not None:
+            try:
+                date.fromisoformat(p["bis"])
+            except (TypeError, ValueError):
+                fehler.append(f"{name}: 'bis' muss ein Datum JJJJ-MM-TT sein")
+    if not fehler:
+        PARTNER.extend(partner_aktiv(roh))
+    return fehler
+
+
+def abschnitt_partner(kid, gid, wo, liste=None):
+    """Eigener Abschnitt (#partner) mit den Einträgen von Hundeschulen, geordnet nach Angebot, klar als Partner-Eintrag
+    gekennzeichnet und getrennt von den amtlichen Angaben. Kantonsseite: alle Einträge des Kantons (gid None).
+    Gemeindeseite: nur die der Gemeinde. Links mit rel="sponsored nofollow", keine Skripte, keine Wertung.
+    Ohne passende Einträge kommt nichts."""
+    P = S["partner"]
+    treffer = [p for p in (PARTNER if liste is None else liste)
+               if p["kanton"] == kid and (gid is None or p.get("gemeinde") == gid)]
+    if not treffer:
+        return ""
+    gruppen = []
+    for a in PARTNER_ANGEBOTE:
+        mit = sorted((p for p in treffer if a in p["angebote"]), key=lambda p: (ohne_akzent(p["name"]), p["id"]))
+        if not mit:
+            continue
+        zeilen = "".join(
+            f'<li><strong>{e(p["name"])}</strong>, {e(p["ort"])} · '
+            f'<a class="text-link" href="{e(p["link"])}" rel="sponsored nofollow noopener" target="_blank">'
+            f'{e(P["web"])}: {e(re.sub(r"^www[.]", "", p["link"].split("/")[2]))}</a> '
+            f'<span class="transl">{e(P["kennz"])}</span></li>' for p in mit)
+        gruppen.append(f'<div class="list-card"><h3>{e(P["angebote"][a])}</h3><ul>{zeilen}</ul></div>')
+    return (f'<section class="sec" id="partner"><div class="sec-head"><h2>{e(P["h2"].format(wo=wo))}</h2>'
+            f'<p>{e(P["hinweis"])}</p></div>{"".join(gruppen)}</section>')
+
+
+def partner_probe(Q, orte):
+    """Für den Test (tests/seiten.js): baut die Seiten /zh/ und /zh/zuerich/ in jeder Sprache im Speicher, einmal ohne
+    und einmal mit Probe-Einträgen. Schreibt nichts, die Einträge stehen nie in data/partner.json."""
+    probe = [
+        {"id": "probe-1", "name": "Probe Hundeschule", "ort": "Probeort", "kanton": "zh", "gemeinde": "zuerich",
+         "link": "https://www.probe.invalid/kurs", "angebote": ["welpen", "sport"]},
+        {"id": "probe-2", "name": "Probe Verein", "ort": "Probedorf", "kanton": "zh",
+         "link": "https://verein.invalid/", "angebote": ["welpen"], "bis": "2999-12-31"},
+        {"id": "probe-abgelaufen", "name": "Abgelaufener Eintrag", "ort": "Nirgends", "kanton": "zh",
+         "link": "https://alt.invalid/", "angebote": ["sport"], "bis": "2020-01-01"},
+    ]
+    ch_vorbereiten(orte)
+    aus = {"ohne": {}, "mit": {}}
+    gemerkt = list(PARTNER)
+    for lang in SPRACHEN:
+        sprache(lang)
+        nach_id = {k["id"]: k for k in W[lang]["k"]}
+        g = next((g for g in W[lang]["g"] if g["kanton"] == "zh" and g["id"] == "zuerich"), None)
+        if "zh" not in nach_id:
+            continue
+        for art, liste in (("ohne", []), ("mit", partner_aktiv(probe))):
+            PARTNER[:] = liste
+            aus[art][k_pfad(lang, "zh")] = seite_kanton(nach_id["zh"], Q)
+            if g:
+                aus[art][g_pfad(lang, g)] = seite_gemeinde(g, nach_id["zh"], Q)
+    PARTNER[:] = gemerkt
+    sprache("de")
+    return aus
+
+
 def seite_kanton(k, Q):
     benutzt = []
     start = PRAEFIX[LANG] + "/"
@@ -3724,7 +3889,7 @@ def seite_kanton(k, Q):
 <p><a class="text-link" href="{start}">{S["link_suche"]}</a></p>
 </section>
 {pflichten(k, Q, benutzt)}
-{abschnitt_neuer_hund(k)}
+{abschnitt_neuer_hund(k)}{abschnitt_partner(k["id"], None, k["im"])}
 {abschnitt_mehr(k, Q, benutzt)}
 <section class="sec" id="themen">
 <div class="sec-head"><h2>{S["kt_themen_h2"]}</h2><p>{S["kt_themen_p"]}</p></div>
@@ -3757,7 +3922,7 @@ def seite_gemeinde(g, k, Q):
 {lokal(g, Q, benutzt)}
 {wald(k, Q, benutzt, g.get("hinweis_heute"), kurz=True)}
 {regeln(k, Q, benutzt, kompakt=True)}
-{pflichten_kurz(k, Q, benutzt)}
+{pflichten_kurz(k, Q, benutzt)}{abschnitt_partner(k["id"], g["id"], g["in_ort"])}
 <section class="sec">
 <div class="sec-head"><h2>{e(weiter)}</h2></div>
 {orte}
@@ -5956,12 +6121,16 @@ def main():
     fehler = pruefe(quellen, welt, bund, orte)
     GEO.update(lade_geo(quellen, welt, fehler))
     fehler += rassensuche_pruefe(welt)
+    fehler += partner_pruefe(welt)
     if fehler:
         print(f"FEHLER ({len(fehler)}). Nichts wurde geschrieben:")
         for f in fehler:
             print("  -", f)
         return 1
     W.update(welt)
+    if "--partner-probe" in sys.argv:  # nur für tests/seiten.js: Seiten im Speicher, nichts wird geschrieben
+        print(json.dumps(partner_probe(quellen, orte), ensure_ascii=False))
+        return 0
     benutzt = set()
 
     def sammle(obj):

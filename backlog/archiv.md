@@ -862,3 +862,9 @@ Was die Glieder in Originalfassungen bemerkt haben, steht in `CHANGELOG.md` unte
 ### BACKLOG.md, 5. Umbauten am Generator
 
 - [x] (erledigt 16.12.2026, `CHANGELOG.md` vom 16.12.2026 am Nachmittag) **Rasse nachschlagen**: Suchfeld auf `/thema/rassen/` und ihren Fassungen, das die Listen und Texte der Karte «Rassen» der 13 Kantone mit Liste durchsucht. Keine neuen Daten, nie eine Entwarnung. Beschrieben in `handbuch/generator.md`, «Rasse nachschlagen».
+
+## Archiviert am 2026-12-31
+
+### BACKLOG.md, 5. Umbauten am Generator
+
+- [x] **Partner-Einträge von Hundeschulen, Baustein** (erledigt 31.12.2026: `data/partner.json` leer, Abschnitt `#partner`, `--partner-probe`, Test in `tests/seiten.js`; Einträge setzt Claude in einer Sitzung nach schriftlicher Zusage). Die ersten Zusagen sind da.

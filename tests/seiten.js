@@ -1084,6 +1084,52 @@ function datei(url) {
     await p.close();
   }
 
+
+  // Partner-Einträge von Hundeschulen (Baustein vom 31.12.2026). Zwei Teile:
+  // 1. Die gebauten Seiten zeigen den Abschnitt #partner genau dann, wenn data/partner.json einen gültigen Eintrag für den Kanton hat.
+  // 2. Ein Probe-Eintrag (build.py --partner-probe, im Speicher, nie veröffentlicht) erscheint in allen vier Sprachen mit Kennzeichnung,
+  //    rel="sponsored nofollow", https-Link und ohne zusätzliche Skripte. Ein abgelaufener Eintrag erscheint nicht.
+  {
+    const heuteTag = new Date().toISOString().slice(0, 10);
+    const eintraege = lies('data', 'partner.json').filter(p => !p.bis || p.bis >= heuteTag);
+    for (const kt of fs.readdirSync(path.join(ROOT, 'data', 'kantone')).map(f => f.replace('.json', ''))) {
+      const html = fs.readFileSync(path.join(ROOT, kt, 'index.html'), 'utf8');
+      const soll = eintraege.some(p => p.kanton === kt);
+      if (html.includes('id="partner"') !== soll) fehler.push(`/${kt}/: Abschnitt #partner ${soll ? 'fehlt' : 'steht da, obwohl partner.json keinen Eintrag hat'}`);
+    }
+    let probe;
+    try { probe = JSON.parse(execFileSync('python3', ['build.py', '--partner-probe'], { cwd: ROOT, maxBuffer: 1 << 28 }).toString()); }
+    catch (x) { fehler.push('Probe der Partner-Einträge: ' + x.message.split('\n')[0]); }
+    if (probe) {
+      const skripte = h => (h.match(/<script[^>]*>/g) || []).join('|');
+      const mitAdressen = Object.keys(probe.mit);
+      if (mitAdressen.length < 8) fehler.push(`Probe der Partner-Einträge: nur ${mitAdressen.length} Seiten statt 8 (zwei in jeder Sprache)`);
+      for (const adr of mitAdressen) {
+        const m = probe.mit[adr], o = probe.ohne[adr] || '';
+        const abschnitt = (m.match(/<section class="sec" id="partner">[\s\S]*?<\/section>/) || [''])[0];
+        if (o.includes('id="partner"')) fehler.push(`${adr}: Ohne Einträge steht der Abschnitt #partner da`);
+        if (!abschnitt) { fehler.push(`${adr}: Mit Probe-Eintrag fehlt der Abschnitt #partner`); continue; }
+        if ((m.match(/id="partner"/g) || []).length !== 1) fehler.push(`${adr}: id="partner" kommt nicht genau einmal vor`);
+        if (!abschnitt.includes('Probe Hundeschule')) fehler.push(`${adr}: Probe-Eintrag fehlt im Abschnitt`);
+        if (abschnitt.includes('Abgelaufener Eintrag')) fehler.push(`${adr}: Ein Eintrag mit vergangenem «bis» erscheint noch`);
+        const kennz = { '': 'Partner-Eintrag', '/fr-ch': 'Entrée partenaire', '/it-ch': 'Voce partner', '/en': 'Partner listing' };
+        const pre = adr.startsWith('/fr-ch/') ? '/fr-ch' : adr.startsWith('/it-ch/') ? '/it-ch' : adr.startsWith('/en/') ? '/en' : '';
+        if (!abschnitt.includes(kennz[pre])) fehler.push(`${adr}: Kennzeichnung «${kennz[pre]}» fehlt`);
+        const links = abschnitt.match(/<a [^>]*>/g) || [];
+        if (!links.length) fehler.push(`${adr}: Abschnitt ohne Link`);
+        for (const a of links) {
+          if (!/href="https:\/\//.test(a)) fehler.push(`${adr}: Link ohne https: ${a}`);
+          if (!/rel="[^"]*sponsored[^"]*nofollow[^"]*"/.test(a)) fehler.push(`${adr}: Link ohne rel="sponsored nofollow": ${a}`);
+        }
+        if (/<script|<iframe|<img/.test(abschnitt)) fehler.push(`${adr}: Der Abschnitt enthält ein Skript, einen Rahmen oder ein Bild`);
+        if (skripte(m) !== skripte(o)) fehler.push(`${adr}: Der Probe-Eintrag ändert die Skripte der Seite`);
+        // getrennt von den amtlichen Angaben: eigener Abschnitt ausserhalb der Pflichten und der Quellen
+        if (m.indexOf('id="partner"') < m.indexOf('id="pflichten"') && adr.split('/').length === 3 + (pre ? 1 : 0)) fehler.push(`${adr}: Der Abschnitt #partner steht vor den Pflichten`);
+      }
+      const gemeinde = mitAdressen.filter(a => /\/zuerich\/$/.test(a));
+      for (const a of gemeinde) if (probe.mit[a].includes('Probe Verein')) fehler.push(`${a}: Ein Eintrag ohne Gemeinde erscheint auf der Gemeindeseite`);
+    }
+  }
   await browser.close();
   server.close();
   if (fehler.length) { console.log(`FEHLER (${fehler.length}):`); fehler.forEach(f => console.log('  - ' + f)); process.exit(1); }
