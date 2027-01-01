@@ -1,0 +1,37 @@
+{
+  "id": "niederbipp",
+  "kanton": "be",
+  "bfs": 981,
+  "uebersetzt_aus": "de",
+  "original": "558e62706516",
+  "name": "Niederbipp",
+  "ort": "Niederbipp",
+  "in_ort": "a Niederbipp",
+  "einleitung": "A Niederbipp valgono le regole del Cantone di Berna. Il Comune regola in più l'imposta sui cani, gli escrementi e le multe.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 90 per cane",
+      "text": "A Niederbipp l'imposta sui cani è di CHF 90 per cane all'anno, uguale per tutti i cani. Sei soggetto all'imposta se il 1° agosto abiti nel Comune. Se paghi dopo il termine fissato, costa CHF 30 in più. Stato della Gebührenverordnung (ordinanza sulle tasse): ultima revisione parziale il 1° gennaio 2016.",
+      "quellen": [
+        "be_niederbipp_gebuehren"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "eliminare subito e correttamente",
+      "text": "Secondo l'Ortspolizeireglement (regolamento di polizia locale, art. 32), fai in modo che il tuo cane non sporchi né danneggi parti di edifici, marciapiedi, parchi, impianti scolastici e sportivi, aree giochi, giardini altrui e colture agricole. Se il tuo cane fa i suoi bisogni in un luogo inadatto, elimini subito e correttamente gli escrementi. Stato del regolamento: revisione parziale del 1° gennaio 2009.",
+      "quellen": [
+        "be_niederbipp_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "fino a CHF 5'000",
+      "text": "Secondo l'Ortspolizeireglement (art. 52), è punito con una multa fino a CHF 5'000 chi infrange il regolamento o le decisioni della polizia comunale emanate sulla sua base, sempre che non siano applicabili disposizioni penali federali o cantonali. Nei casi di lieve entità può bastare un ammonimento. Gli organi di polizia in uniforme possono inoltre infliggere multe disciplinari secondo il diritto federale e cantonale.",
+      "quellen": [
+        "be_niederbipp_polizeireglement"
+      ]
+    }
+  ]
+}

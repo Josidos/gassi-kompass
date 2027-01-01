@@ -1,344 +1,258 @@
 {
-  "gr_klosters_polizeigesetz": {
-    "url": "https://www.gemeindeklosters.ch/reglemente",
-    "link": "polizei",
-    "fuer": "Klosters (GR)",
-    "sprache": "de",
-    "titel": "Polizeigesetz der Gemeinde Klosters (Leine, Verbote, Bussen)"
-  },
-  "vd_echallens_rgp": {
-    "url": "https://www.echallens.ch/images/Communiqu%C3%A9s_officiels/Images/R%C3%A8glement_police_14.01.2021-modifi%C3%A9_le_24.06.2021.pdf",
-    "uebersicht": "https://www.echallens.ch/ma-commune/politique/reglements-communaux.html",
-    "fuer": "Echallens (VD)",
-    "sprache": "fr",
-    "titel": "Règlement général de Police (RGP), 14.01.2021, modifié le 24.06.2021"
-  },
-  "vd_echallens_rgp_ajout": {
-    "url": "https://www.echallens.ch/images/Ajout_alin%C3%A9a_5_article_66_RGP.pdf",
-    "uebersicht": "https://www.echallens.ch/ma-commune/politique/reglements-communaux.html",
-    "fuer": "Echallens (VD)",
-    "sprache": "fr",
-    "titel": "Règlement général de Police (RGP), ajout de l'al. 5 à l'art. 66"
-  },
-  "be_hug": {
-    "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31",
-    "fuer": "Kanton Bern",
-    "sprache": "de",
-    "titel": "Hundegesetz BE"
-  },
-  "be_thv": {
-    "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/916.812",
-    "fuer": "Kanton Bern",
-    "sprache": "de",
-    "titel": "Tierschutz- und Hundeverordnung BE"
-  },
-  "be_wtschv": {
-    "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/922.63",
-    "fuer": "Kanton Bern",
-    "sprache": "de",
-    "titel": "Wildtierschutzverordnung BE"
-  },
-  "be_jwg": {
-    "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/922.11",
-    "fuer": "Kanton Bern",
-    "sprache": "de",
-    "titel": "Gesetz über Jagd und Wildtierschutz BE (BSG 922.11)"
-  },
-  "be_jav": {
-    "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/922.111",
-    "fuer": "Kanton Bern",
-    "sprache": "de",
-    "titel": "Jagdverordnung BE (BSG 922.111)"
-  },
-  "be_jagd_dv": {
-    "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/922.111.1",
-    "fuer": "Kanton Bern",
-    "sprache": "de",
-    "titel": "Direktionsverordnung über die Jagd BE (BSG 922.111.1)"
-  },
-  "be_herdenschutz": {
-    "url": "https://www.weu.be.ch/de/start/themen/jagd-fischerei/jagd-wildtiere/wildtiere/herdenschutz.html",
-    "fuer": "Kanton Bern",
-    "sprache": "de",
-    "titel": "Kanton BE: Herdenschutz",
-    "art": "merkblatt"
-  },
-  "be_wildtiere_mm": {
-    "url": "https://www.weu.be.ch/de/start/themen/jagd-fischerei/jagd-wildtiere.html?newsID=211c6b32-9fc7-4908-b757-ff0a0029551e",
-    "fuer": "Kanton Bern",
-    "sprache": "de",
-    "titel": "Kanton BE: Wildtiere vor Störungen schützen (Medienmitteilung)",
-    "art": "merkblatt"
-  },
-  "be_lchiens_fr": {
-    "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/916.31",
-    "fuer": "Kanton Bern",
-    "sprache": "fr",
-    "titel": "Loi sur les chiens BE"
-  },
-  "be_opac_fr": {
-    "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/916.812",
-    "fuer": "Kanton Bern",
-    "sprache": "fr",
-    "titel": "OPAC BE"
-  },
-  "be_opfs_fr": {
-    "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/922.63",
-    "fuer": "Kanton Bern",
-    "sprache": "fr",
-    "titel": "OPFS BE"
-  },
-  "be_lch_fr": {
-    "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/922.11",
-    "fuer": "Kanton Bern",
-    "sprache": "fr",
-    "titel": "Loi sur la chasse et la protection de la faune sauvage BE (RSB 922.11)"
-  },
-  "be_och_fr": {
-    "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/922.111",
-    "fuer": "Kanton Bern",
-    "sprache": "fr",
-    "titel": "Ordonnance sur la chasse BE (RSB 922.111)"
-  },
-  "be_odch_fr": {
-    "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/922.111.1",
-    "fuer": "Kanton Bern",
-    "sprache": "fr",
-    "titel": "Ordonnance de Direction sur la chasse BE (RSB 922.111.1)"
-  },
-  "be_troupeaux_fr": {
-    "url": "https://www.weu.be.ch/fr/start/themen/jagd-fischerei/jagd-wildtiere/wildtiere/herdenschutz.html",
-    "fuer": "Kanton Bern",
-    "sprache": "fr",
-    "titel": "Canton de Berne: protection des troupeaux",
-    "art": "merkblatt"
-  },
-  "sz_hug": {
-    "url": "https://sz.ch/public/upload/assets/3802/546_100.pdf?fp=3",
-    "fuer": "Kanton Schwyz",
-    "sprache": "de",
-    "titel": "Hundegesetz SZ"
-  },
-  "sz_jwg": {
-    "url": "https://www.sz.ch/public/upload/assets/34600/761_100.pdf?fp=11",
-    "fuer": "Kanton Schwyz",
-    "sprache": "de",
-    "titel": "Jagd- und Wildschutzgesetz SZ (SRSZ 761.100)"
-  },
-  "sz_jwv": {
-    "url": "https://www.sz.ch/public/upload/assets/34601/761_111.pdf",
-    "fuer": "Kanton Schwyz",
-    "sprache": "de",
-    "titel": "Jagd- und Wildschutzverordnung SZ (SRSZ 761.111)"
-  },
-  "sz_jagdbann_mythen": {
-    "url": "https://www.sz.ch/public/upload/assets/73925/Lenkungsplanung_Eidgenoessisches_Jagdbanngebiet_Mythen_Regeln_und_Praezisierungen_zur_VEJ.pdf?fp=2",
-    "fuer": "Kanton Schwyz",
-    "sprache": "de",
-    "titel": "Kanton SZ: Jagdbanngebiet Mythen, Regeln",
-    "art": "merkblatt"
-  },
-  "sz_jagdbann_silberen": {
-    "url": "https://www.sz.ch/public/upload/assets/60230/Eidgenoessisches_Jagdbanngebiet_Silberen-Jaegern-Boedmerenwald_Kt_SZ.pdf?fp=3",
-    "fuer": "Kanton Schwyz",
-    "sprache": "de",
-    "titel": "Kanton SZ: Jagdbanngebiet Silberen-Jägern-Bödmerenwald",
-    "art": "merkblatt"
-  },
-  "sz_herdenschutz": {
-    "url": "https://www.sz.ch/volkswirtschaftsdepartement/amt-fuer-landwirtschaft/beratung-und-weiterbildung/tierhaltung/herdenschutz-.html/8756-8758-8802-10373-11060-11190-11197-11198",
-    "fuer": "Kanton Schwyz",
-    "sprache": "de",
-    "titel": "Amt für Landwirtschaft SZ: Herdenschutz",
-    "art": "merkblatt"
-  },
-  "sz_hsh_wegleitung": {
-    "url": "https://www.sz.ch/public/upload/assets/92124/Wegleitung_Herdenschutzhundewesen.pdf?fp=2",
-    "fuer": "Kanton Schwyz",
-    "sprache": "de",
-    "titel": "Kanton SZ: Wegleitung Herdenschutzhundewesen",
-    "art": "merkblatt"
-  },
-  "be_lauenen_v1": {
-    "url": "https://www.lauenen.ch/reglemente/618340",
-    "fuer": "Lauenen (BE)",
-    "sprache": "de",
-    "titel": "Hundeleinenpflicht",
-    "art": "merkblatt"
-  },
-  "be_lauenen_v2": {
-    "url": "https://www.lauenen.ch/_docn/6945649/Allgemeinverf%C3%BCgung_Hundeleinenpflicht.pdf",
-    "fuer": "Lauenen (BE)",
-    "sprache": "de",
-    "titel": "Allgemeinverfügung Hundeleinenpflicht"
-  },
-  "be_lauenen_v3": {
-    "url": "https://www.lauenen.ch/_docn/6945796/Perimeterplan_Hundeleinenpflicht.pdf",
-    "fuer": "Lauenen (BE)",
-    "sprache": "de",
-    "titel": "Perimeterplan Hundeleinenpflicht"
-  },
-  "be_lauenen_v4": {
-    "url": "https://www.lauenen.ch/_docn/2621611/Gebuhrenreglement_vom_18.03.2013_Tarif_vom_01.06.2020.pdf",
-    "fuer": "Lauenen (BE)",
-    "sprache": "de",
-    "titel": "Gebuhrenreglement_vom_18.03.2013_Tarif_vom_01.06.2020.pdf"
-  },
-  "be_niederbipp_v1": {
-    "url": "https://www.niederbipp.ch/_docn/275361/Ortspolizeireglement_A090101_.pdf",
-    "fuer": "Niederbipp (BE)",
-    "sprache": "de",
-    "titel": "Ortspolizeireglement_A090101_.pdf"
-  },
-  "be_niederbipp_v2": {
-    "url": "https://www.niederbipp.ch/_docn/953180/Gebuhrenreglement.pdf",
-    "fuer": "Niederbipp (BE)",
-    "sprache": "de",
-    "titel": "Gebuhrenreglement.pdf"
-  },
-  "be_niederbipp_v3": {
-    "url": "https://www.niederbipp.ch/_docn/1329834/Gebuhrenverordnung.pdf",
-    "fuer": "Niederbipp (BE)",
-    "sprache": "de",
-    "titel": "Gebuhrenverordnung.pdf"
-  },
-  "zh_daellikon_v1": {
-    "url": "https://www.daellikon.ch/dienstleistungen/8821",
-    "fuer": "Dällikon (ZH)",
-    "sprache": "de",
-    "titel": "Hundehaltung",
-    "art": "merkblatt"
-  },
-  "zh_daellikon_v2": {
-    "url": "https://www.daellikon.ch/_docn/2135351/01_Polizeiverordnung_2009.pdf",
-    "fuer": "Dällikon (ZH)",
-    "sprache": "de",
-    "titel": "Polizeiverordnung_2009.pdf"
-  },
-  "zh_daellikon_v3": {
-    "url": "https://www.daellikon.ch/_docn/2123891/04_Verordnung_Schutz_und_Pflege_von_Natur-_und_Landschaftsschutzobjekten.pdf",
-    "fuer": "Dällikon (ZH)",
-    "sprache": "de",
-    "titel": "Verordnung_Schutz_und_Pflege_von_Natur-_und_Landschaftsschutzobjekten.pdf"
-  },
-  "zh_hochfelden_v1": {
-    "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/510.2_Verordnung%20%C3%BCber%20das%20gemeinderechtliche%20Ordnungsbussenverfahren.pdf&cid=134065",
-    "fuer": "Hochfelden (ZH)",
-    "sprache": "de",
-    "titel": "510.2_Verordnung über das gemeinderechtliche Ordnungsbussenverfahren (73,3 KiB)"
-  },
-  "zh_hochfelden_v2": {
-    "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/600.11_Geb%C3%BChrentarif%20%28GebTarif%29_2026.pdf&cid=134072",
-    "fuer": "Hochfelden (ZH)",
-    "sprache": "de",
-    "titel": "600.11_Gebührentarif (GebTarif)_2026 (3,3 MiB)"
-  },
-  "zh_hochfelden_v3": {
-    "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/710-1-verordnung-ueber-den-natur-und-landschaftsschutz-mit-anhang.pdf&cid=134103",
-    "fuer": "Hochfelden (ZH)",
-    "sprache": "de",
-    "titel": "710.1_Naturschutzverordnung (5,5 MiB)"
-  },
-  "zh_hochfelden_v4": {
-    "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/800.1_Friedhofverordnung.pdf&cid=134108",
-    "fuer": "Hochfelden (ZH)",
-    "sprache": "de",
-    "titel": "800.1_Friedhofverordnung.pdf (270,3 KiB)"
-  },
-  "tg_muensterlingen_v1": {
-    "url": "https://www.muensterlingen.ch/dienstleistungen/30119",
-    "fuer": "Münsterlingen (TG)",
-    "sprache": "de",
-    "titel": "Hundekontrolle",
-    "art": "merkblatt"
-  },
-  "tg_muensterlingen_v2": {
-    "url": "https://www.muensterlingen.ch/_docn/7435177/Geb%C3%BChrenreglement_ab_01.06.2017_-_%C3%84nderung_Anhang_per_01.01.2027.pdf",
-    "fuer": "Münsterlingen (TG)",
-    "sprache": "de",
-    "titel": "Gebührenreglement ab 01.06.2017"
-  },
-  "tg_muensterlingen_v3": {
-    "url": "https://www.muensterlingen.ch/_docn/4450982/20230501_Reglement_uber_verkehrs-_und_ordnungsdienstliche_Aufgaben.pdf",
-    "fuer": "Münsterlingen (TG)",
-    "sprache": "de",
-    "titel": "20230501_Reglement_uber_verkehrs-_und_ordnungsdienstliche_Aufgaben.pdf"
-  },
-  "tg_muensterlingen_v4": {
-    "url": "https://www.muensterlingen.ch/_docn/3018898/Hundekontrollblatt.pdf",
-    "fuer": "Münsterlingen (TG)",
-    "sprache": "de",
-    "titel": "Hundekontrollblatt.pdf"
-  },
-  "zh_daegerlen_v1": {
-    "url": "https://www.daegerlen.ch/online-schalter/65935/detail",
-    "fuer": "Dägerlen (ZH)",
-    "sprache": "de",
-    "titel": "Hund an-/abmelden",
-    "art": "merkblatt"
-  },
-  "zh_daegerlen_v2": {
-    "url": "https://www.daegerlen.ch/aemter/22604",
-    "fuer": "Dägerlen (ZH)",
-    "sprache": "de",
-    "titel": "Hundekontrolle",
-    "art": "merkblatt"
-  },
-  "zh_daegerlen_v3": {
-    "url": "https://www.daegerlen.ch/_docn/4963612/Polizeiverordnung.pdf",
-    "fuer": "Dägerlen (ZH)",
-    "sprache": "de",
-    "titel": "Polizeiverordnung"
-  },
-  "zh_daegerlen_v4": {
-    "url": "https://www.daegerlen.ch/_docn/3473387/gebuehrentarif_daegerlen.pdf",
-    "fuer": "Dägerlen (ZH)",
-    "sprache": "de",
-    "titel": "gebuehrentarif_daegerlen.pdf"
-  },
-  "ti_savosa_v1": {
-    "url": "https://www.savosa.ch/Ordinanza-concernente-l-utilizzo-del-parco-di-svago-Vira-e-relative-infrastrutture-f548e000?i=1",
-    "fuer": "Savosa (TI)",
-    "sprache": "it",
-    "titel": "Ordinanza concernente l'utilizzo del parco di svago Vira e relative infrastrutture"
-  },
-  "ti_savosa_v2": {
-    "url": "https://www.savosa.ch/Regolamento-per-l-utilizzo-del-Parco-di-svago-Vira-e-relative-infrastrutture-5d1efb00?i=1",
-    "fuer": "Savosa (TI)",
-    "sprache": "it",
-    "titel": "Regolamento per l'utilizzo del Parco di svago Vira e relative infrastrutture"
-  },
-  "ti_savosa_v3": {
-    "url": "https://www.savosa.ch/Regolamento-Comunale-28f6ba00?i=1",
-    "fuer": "Savosa (TI)",
-    "sprache": "it",
-    "titel": "Regolamento comunale"
-  },
-  "ti_arogno_v1": {
-    "url": "https://www.arogno.ch/sportello/cani",
-    "fuer": "Arogno (TI)",
-    "sprache": "it",
-    "titel": "Cani",
-    "art": "merkblatt"
-  },
-  "ti_arogno_v2": {
-    "url": "https://www.arogno.ch/scopri/comune/legislazione",
-    "fuer": "Arogno (TI)",
-    "sprache": "it",
-    "titel": "Legislazione",
-    "art": "merkblatt"
-  },
-  "vd_henniez_v1": {
-    "url": "https://commune-henniez.ch/informations-utiles/kb/reglements-communaux",
-    "fuer": "Henniez (VD)",
-    "sprache": "fr",
-    "titel": "Règlements communaux",
-    "art": "merkblatt"
-  },
-  "vd_henniez_v2": {
-    "url": "https://commune-henniez.ch/data/files/2025-formulaire_annonce_de_chien_recto_verso.pdf",
-    "fuer": "Henniez (VD)",
-    "sprache": "fr",
-    "titel": "Annonce de chien"
-  }
+ "gr_klosters_polizeigesetz": {
+  "url": "https://www.gemeindeklosters.ch/reglemente",
+  "link": "polizei",
+  "fuer": "Klosters (GR)",
+  "sprache": "de",
+  "titel": "Polizeigesetz der Gemeinde Klosters (Leine, Verbote, Bussen)"
+ },
+ "vd_echallens_rgp": {
+  "url": "https://www.echallens.ch/images/Communiqu%C3%A9s_officiels/Images/R%C3%A8glement_police_14.01.2021-modifi%C3%A9_le_24.06.2021.pdf",
+  "uebersicht": "https://www.echallens.ch/ma-commune/politique/reglements-communaux.html",
+  "fuer": "Echallens (VD)",
+  "sprache": "fr",
+  "titel": "Règlement général de Police (RGP), 14.01.2021, modifié le 24.06.2021"
+ },
+ "vd_echallens_rgp_ajout": {
+  "url": "https://www.echallens.ch/images/Ajout_alin%C3%A9a_5_article_66_RGP.pdf",
+  "uebersicht": "https://www.echallens.ch/ma-commune/politique/reglements-communaux.html",
+  "fuer": "Echallens (VD)",
+  "sprache": "fr",
+  "titel": "Règlement général de Police (RGP), ajout de l'al. 5 à l'art. 66"
+ },
+ "be_hug": {
+  "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31",
+  "fuer": "Kanton Bern",
+  "sprache": "de",
+  "titel": "Hundegesetz BE"
+ },
+ "be_thv": {
+  "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/916.812",
+  "fuer": "Kanton Bern",
+  "sprache": "de",
+  "titel": "Tierschutz- und Hundeverordnung BE"
+ },
+ "be_wtschv": {
+  "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/922.63",
+  "fuer": "Kanton Bern",
+  "sprache": "de",
+  "titel": "Wildtierschutzverordnung BE"
+ },
+ "be_jwg": {
+  "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/922.11",
+  "fuer": "Kanton Bern",
+  "sprache": "de",
+  "titel": "Gesetz über Jagd und Wildtierschutz BE (BSG 922.11)"
+ },
+ "be_jav": {
+  "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/922.111",
+  "fuer": "Kanton Bern",
+  "sprache": "de",
+  "titel": "Jagdverordnung BE (BSG 922.111)"
+ },
+ "be_jagd_dv": {
+  "url": "https://www.belex.sites.be.ch/app/de/texts_of_law/922.111.1",
+  "fuer": "Kanton Bern",
+  "sprache": "de",
+  "titel": "Direktionsverordnung über die Jagd BE (BSG 922.111.1)"
+ },
+ "be_herdenschutz": {
+  "url": "https://www.weu.be.ch/de/start/themen/jagd-fischerei/jagd-wildtiere/wildtiere/herdenschutz.html",
+  "fuer": "Kanton Bern",
+  "sprache": "de",
+  "titel": "Kanton BE: Herdenschutz",
+  "art": "merkblatt"
+ },
+ "be_wildtiere_mm": {
+  "url": "https://www.weu.be.ch/de/start/themen/jagd-fischerei/jagd-wildtiere.html?newsID=211c6b32-9fc7-4908-b757-ff0a0029551e",
+  "fuer": "Kanton Bern",
+  "sprache": "de",
+  "titel": "Kanton BE: Wildtiere vor Störungen schützen (Medienmitteilung)",
+  "art": "merkblatt"
+ },
+ "be_lchiens_fr": {
+  "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/916.31",
+  "fuer": "Kanton Bern",
+  "sprache": "fr",
+  "titel": "Loi sur les chiens BE"
+ },
+ "be_opac_fr": {
+  "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/916.812",
+  "fuer": "Kanton Bern",
+  "sprache": "fr",
+  "titel": "OPAC BE"
+ },
+ "be_opfs_fr": {
+  "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/922.63",
+  "fuer": "Kanton Bern",
+  "sprache": "fr",
+  "titel": "OPFS BE"
+ },
+ "be_lch_fr": {
+  "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/922.11",
+  "fuer": "Kanton Bern",
+  "sprache": "fr",
+  "titel": "Loi sur la chasse et la protection de la faune sauvage BE (RSB 922.11)"
+ },
+ "be_och_fr": {
+  "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/922.111",
+  "fuer": "Kanton Bern",
+  "sprache": "fr",
+  "titel": "Ordonnance sur la chasse BE (RSB 922.111)"
+ },
+ "be_odch_fr": {
+  "url": "https://www.belex.sites.be.ch/app/fr/texts_of_law/922.111.1",
+  "fuer": "Kanton Bern",
+  "sprache": "fr",
+  "titel": "Ordonnance de Direction sur la chasse BE (RSB 922.111.1)"
+ },
+ "be_troupeaux_fr": {
+  "url": "https://www.weu.be.ch/fr/start/themen/jagd-fischerei/jagd-wildtiere/wildtiere/herdenschutz.html",
+  "fuer": "Kanton Bern",
+  "sprache": "fr",
+  "titel": "Canton de Berne: protection des troupeaux",
+  "art": "merkblatt"
+ },
+ "sz_hug": {
+  "url": "https://sz.ch/public/upload/assets/3802/546_100.pdf?fp=3",
+  "fuer": "Kanton Schwyz",
+  "sprache": "de",
+  "titel": "Hundegesetz SZ"
+ },
+ "sz_jwg": {
+  "url": "https://www.sz.ch/public/upload/assets/34600/761_100.pdf?fp=11",
+  "fuer": "Kanton Schwyz",
+  "sprache": "de",
+  "titel": "Jagd- und Wildschutzgesetz SZ (SRSZ 761.100)"
+ },
+ "sz_jwv": {
+  "url": "https://www.sz.ch/public/upload/assets/34601/761_111.pdf",
+  "fuer": "Kanton Schwyz",
+  "sprache": "de",
+  "titel": "Jagd- und Wildschutzverordnung SZ (SRSZ 761.111)"
+ },
+ "sz_jagdbann_mythen": {
+  "url": "https://www.sz.ch/public/upload/assets/73925/Lenkungsplanung_Eidgenoessisches_Jagdbanngebiet_Mythen_Regeln_und_Praezisierungen_zur_VEJ.pdf?fp=2",
+  "fuer": "Kanton Schwyz",
+  "sprache": "de",
+  "titel": "Kanton SZ: Jagdbanngebiet Mythen, Regeln",
+  "art": "merkblatt"
+ },
+ "sz_jagdbann_silberen": {
+  "url": "https://www.sz.ch/public/upload/assets/60230/Eidgenoessisches_Jagdbanngebiet_Silberen-Jaegern-Boedmerenwald_Kt_SZ.pdf?fp=3",
+  "fuer": "Kanton Schwyz",
+  "sprache": "de",
+  "titel": "Kanton SZ: Jagdbanngebiet Silberen-Jägern-Bödmerenwald",
+  "art": "merkblatt"
+ },
+ "sz_herdenschutz": {
+  "url": "https://www.sz.ch/volkswirtschaftsdepartement/amt-fuer-landwirtschaft/beratung-und-weiterbildung/tierhaltung/herdenschutz-.html/8756-8758-8802-10373-11060-11190-11197-11198",
+  "fuer": "Kanton Schwyz",
+  "sprache": "de",
+  "titel": "Amt für Landwirtschaft SZ: Herdenschutz",
+  "art": "merkblatt"
+ },
+ "sz_hsh_wegleitung": {
+  "url": "https://www.sz.ch/public/upload/assets/92124/Wegleitung_Herdenschutzhundewesen.pdf?fp=2",
+  "fuer": "Kanton Schwyz",
+  "sprache": "de",
+  "titel": "Kanton SZ: Wegleitung Herdenschutzhundewesen",
+  "art": "merkblatt"
+ },
+ "zh_daellikon_v1": {
+  "url": "https://www.daellikon.ch/dienstleistungen/8821",
+  "fuer": "Dällikon (ZH)",
+  "sprache": "de",
+  "titel": "Hundehaltung",
+  "art": "merkblatt"
+ },
+ "zh_daellikon_v2": {
+  "url": "https://www.daellikon.ch/_docn/2135351/01_Polizeiverordnung_2009.pdf",
+  "fuer": "Dällikon (ZH)",
+  "sprache": "de",
+  "titel": "Polizeiverordnung_2009.pdf"
+ },
+ "zh_daellikon_v3": {
+  "url": "https://www.daellikon.ch/_docn/2123891/04_Verordnung_Schutz_und_Pflege_von_Natur-_und_Landschaftsschutzobjekten.pdf",
+  "fuer": "Dällikon (ZH)",
+  "sprache": "de",
+  "titel": "Verordnung_Schutz_und_Pflege_von_Natur-_und_Landschaftsschutzobjekten.pdf"
+ },
+ "zh_hochfelden_v1": {
+  "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/510.2_Verordnung%20%C3%BCber%20das%20gemeinderechtliche%20Ordnungsbussenverfahren.pdf&cid=134065",
+  "fuer": "Hochfelden (ZH)",
+  "sprache": "de",
+  "titel": "510.2_Verordnung über das gemeinderechtliche Ordnungsbussenverfahren (73,3 KiB)"
+ },
+ "zh_hochfelden_v2": {
+  "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/600.11_Geb%C3%BChrentarif%20%28GebTarif%29_2026.pdf&cid=134072",
+  "fuer": "Hochfelden (ZH)",
+  "sprache": "de",
+  "titel": "600.11_Gebührentarif (GebTarif)_2026 (3,3 MiB)"
+ },
+ "zh_hochfelden_v3": {
+  "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/710-1-verordnung-ueber-den-natur-und-landschaftsschutz-mit-anhang.pdf&cid=134103",
+  "fuer": "Hochfelden (ZH)",
+  "sprache": "de",
+  "titel": "710.1_Naturschutzverordnung (5,5 MiB)"
+ },
+ "zh_hochfelden_v4": {
+  "url": "https://hochfelden.ch/politik/gesetzessammlung?file=files/content/pdf/reglemente/Systematische%20Rechtssammlung%20%28SR%29/800.1_Friedhofverordnung.pdf&cid=134108",
+  "fuer": "Hochfelden (ZH)",
+  "sprache": "de",
+  "titel": "800.1_Friedhofverordnung.pdf (270,3 KiB)"
+ },
+ "zh_daegerlen_v1": {
+  "url": "https://www.daegerlen.ch/online-schalter/65935/detail",
+  "fuer": "Dägerlen (ZH)",
+  "sprache": "de",
+  "titel": "Hund an-/abmelden",
+  "art": "merkblatt"
+ },
+ "zh_daegerlen_v2": {
+  "url": "https://www.daegerlen.ch/aemter/22604",
+  "fuer": "Dägerlen (ZH)",
+  "sprache": "de",
+  "titel": "Hundekontrolle",
+  "art": "merkblatt"
+ },
+ "zh_daegerlen_v3": {
+  "url": "https://www.daegerlen.ch/_docn/4963612/Polizeiverordnung.pdf",
+  "fuer": "Dägerlen (ZH)",
+  "sprache": "de",
+  "titel": "Polizeiverordnung"
+ },
+ "zh_daegerlen_v4": {
+  "url": "https://www.daegerlen.ch/_docn/3473387/gebuehrentarif_daegerlen.pdf",
+  "fuer": "Dägerlen (ZH)",
+  "sprache": "de",
+  "titel": "gebuehrentarif_daegerlen.pdf"
+ },
+ "ti_arogno_v1": {
+  "url": "https://www.arogno.ch/sportello/cani",
+  "fuer": "Arogno (TI)",
+  "sprache": "it",
+  "titel": "Cani",
+  "art": "merkblatt"
+ },
+ "ti_arogno_v2": {
+  "url": "https://www.arogno.ch/scopri/comune/legislazione",
+  "fuer": "Arogno (TI)",
+  "sprache": "it",
+  "titel": "Legislazione",
+  "art": "merkblatt"
+ },
+ "vd_henniez_v1": {
+  "url": "https://commune-henniez.ch/informations-utiles/kb/reglements-communaux",
+  "fuer": "Henniez (VD)",
+  "sprache": "fr",
+  "titel": "Règlements communaux",
+  "art": "merkblatt"
+ },
+ "vd_henniez_v2": {
+  "url": "https://commune-henniez.ch/data/files/2025-formulaire_annonce_de_chien_recto_verso.pdf",
+  "fuer": "Henniez (VD)",
+  "sprache": "fr",
+  "titel": "Annonce de chien"
+ }
 }

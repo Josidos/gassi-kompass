@@ -1,0 +1,46 @@
+{
+  "id": "muensterlingen",
+  "kanton": "tg",
+  "bfs": 4691,
+  "uebersetzt_aus": "de",
+  "original": "0b6c18c5166a",
+  "name": "Münsterlingen",
+  "ort": "Münsterlingen",
+  "in_ort": "in Münsterlingen",
+  "einleitung": "In Münsterlingen, the rules of the canton of Thurgau apply. The municipality regulates the dog tax and registration with the Einwohnerdienste (residents' registration office).",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 80, each additional dog CHF 130",
+      "text": "In Münsterlingen, the dog tax is CHF 80 for the first dog and CHF 130 for each additional dog in the same household. Dogs are liable to pay from 5 months. The municipality sends the invoice in spring. The amount is in the Gebührenreglement (fee regulations), annex with amendment as of 1 January 2027.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle",
+        "tg_muensterlingen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Registration",
+      "wert": "10 days AMICUS, 30 days Einwohnerdienste",
+      "text": "You report registrations, changes of address, deregistrations and changes of owner to the AMICUS database within 10 days and to the Einwohnerdienste within 30 days. At the Einwohnerdienste, you can do this in writing, by telephone or directly at the counter.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "dog waste bags free at the counter",
+      "text": "You get dog waste bags free of charge at the counter of the Einwohnerdienste.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "fixed penalty procedure",
+      "text": "Breaches of the cantonal act on keeping dogs (RB 641.2) can be punished in Münsterlingen under the fixed penalty procedure. This is stated in art. 10 of the Reglement über verkehrs- und ordnungsdienstliche Aufgaben (regulations on traffic and public order tasks) of 24 September 2017. The canton has transferred these monitoring tasks to the municipality.",
+      "quellen": [
+        "tg_muensterlingen_ordnungsdienst"
+      ]
+    }
+  ]
+}

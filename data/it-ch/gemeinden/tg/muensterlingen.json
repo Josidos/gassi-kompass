@@ -1,0 +1,46 @@
+{
+  "id": "muensterlingen",
+  "kanton": "tg",
+  "bfs": 4691,
+  "uebersetzt_aus": "de",
+  "original": "0b6c18c5166a",
+  "name": "Münsterlingen",
+  "ort": "Münsterlingen",
+  "in_ort": "a Münsterlingen",
+  "einleitung": "A Münsterlingen valgono le regole del Cantone di Turgovia. Il Comune regola l'imposta sui cani e la notifica presso gli Einwohnerdienste.",
+  "karten": [
+    {
+      "titel": "Imposta sui cani",
+      "wert": "CHF 80, ogni cane in più CHF 130",
+      "text": "A Münsterlingen l'imposta sui cani è di CHF 80 per il primo cane e di CHF 130 per ogni cane in più nella stessa economia domestica. Sono soggetti all'imposta i cani a partire da 5 mesi. Il Comune invia la fattura in primavera. L'importo figura nel Gebührenreglement (regolamento sulle tasse), allegato con modifica al 1° gennaio 2027.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle",
+        "tg_muensterlingen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Notifica",
+      "wert": "10 giorni AMICUS, 30 giorni Einwohnerdienste",
+      "text": "Notifichi le iscrizioni, i cambiamenti di indirizzo, le cancellazioni e i cambiamenti di detentore entro 10 giorni alla banca dati AMICUS e entro 30 giorni agli Einwohnerdienste (servizi agli abitanti). Presso gli Einwohnerdienste si può fare per scritto, per telefono o direttamente allo sportello.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Escrementi",
+      "wert": "sacchetti gratis allo sportello",
+      "text": "I sacchetti per gli escrementi dei cani li ricevi gratuitamente allo sportello degli Einwohnerdienste.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Multe",
+      "wert": "procedura delle multe disciplinari",
+      "text": "Le infrazioni alla legge cantonale sulla detenzione di cani (RB 641.2) possono essere punite a Münsterlingen con la procedura delle multe disciplinari. Lo prevede l'art. 10 del Reglement über verkehrs- und ordnungsdienstliche Aufgaben (regolamento sui compiti di traffico e di servizio d'ordine) del 24 settembre 2017. Il Cantone ha delegato questi compiti di controllo al Comune.",
+      "quellen": [
+        "tg_muensterlingen_ordnungsdienst"
+      ]
+    }
+  ]
+}

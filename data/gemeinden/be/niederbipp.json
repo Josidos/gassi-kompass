@@ -1,0 +1,36 @@
+{
+  "id": "niederbipp",
+  "kanton": "be",
+  "bfs": 981,
+  "name": "Niederbipp",
+  "ort": "Niederbipp",
+  "in_ort": "in Niederbipp",
+  "geprueft": "2026-12-31",
+  "einleitung": "In Niederbipp gelten die Regeln des Kantons Bern. Die Gemeinde regelt zusätzlich die Hundetaxe, den Hundekot und die Bussen.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 90 pro Hund",
+      "text": "Die Hundetaxe beträgt in Niederbipp CHF 90 pro Hund und Jahr, für alle Hunde gleich. Taxpflichtig bist du, wenn du am 1. August in der Gemeinde wohnst. Zahlst du nach dem festgesetzten Termin, kostet das CHF 30 extra. Stand der Gebührenverordnung: letzte Teilrevision am 1. Januar 2016.",
+      "quellen": [
+        "be_niederbipp_gebuehren"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "sofort und sachgerecht beseitigen",
+      "text": "Laut Ortspolizeireglement (Art. 32) sorgst du dafür, dass dein Hund Gebäudeteile, Gehwege, Park-, Schul- und Sportanlagen, Spielplätze, fremde Gärten und landwirtschaftliche Kulturen nicht verunreinigt oder beschädigt. Verrichtet dein Hund die Notdurft an ungeeigneter Stelle, beseitigst du den Kot unverzüglich und sachgerecht. Stand des Reglements: Teilrevision vom 1. Januar 2009.",
+      "quellen": [
+        "be_niederbipp_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "bis CHF 5'000",
+      "text": "Laut Ortspolizeireglement (Art. 52) wird mit Busse bis CHF 5'000 bestraft, wer gegen das Reglement oder gestützt darauf erlassene Verfügungen der Gemeindepolizei verstösst, sofern keine eidgenössischen oder kantonalen Strafbestimmungen gelten. In leichten Fällen kann eine Verwarnung genügen. Uniformierte Polizeiorgane können ausserdem Ordnungsbussen nach Bundesrecht und kantonalem Recht verhängen.",
+      "quellen": [
+        "be_niederbipp_polizeireglement"
+      ]
+    }
+  ]
+}

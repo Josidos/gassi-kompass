@@ -1,0 +1,46 @@
+{
+  "id": "muensterlingen",
+  "kanton": "tg",
+  "bfs": 4691,
+  "uebersetzt_aus": "de",
+  "original": "0b6c18c5166a",
+  "name": "Münsterlingen",
+  "ort": "Münsterlingen",
+  "in_ort": "à Münsterlingen",
+  "einleitung": "À Münsterlingen, les règles du canton de Thurgovie s'appliquent. La commune règle l'impôt sur les chiens et l'annonce auprès des Einwohnerdienste (contrôle des habitants).",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 80, chaque chien supplémentaire CHF 130",
+      "text": "À Münsterlingen, l'impôt sur les chiens est de CHF 80 pour le premier chien et de CHF 130 pour chaque chien supplémentaire du même ménage. Les chiens sont assujettis à l'impôt dès 5 mois. La commune envoie la facture au printemps. Le montant figure dans le Gebührenreglement (règlement sur les émoluments), annexe avec modification au 1er janvier 2027.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle",
+        "tg_muensterlingen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Annonce",
+      "wert": "10 jours AMICUS, 30 jours Einwohnerdienste",
+      "text": "Vous annoncez les inscriptions, les changements d'adresse, les désinscriptions et les changements de détenteur dans les 10 jours à la base de données AMICUS et dans les 30 jours aux Einwohnerdienste. Auprès des Einwohnerdienste, cela se fait par écrit, par téléphone ou directement au guichet.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "sachets gratuits au guichet",
+      "text": "Vous obtenez gratuitement des sachets pour crottes de chien au guichet des Einwohnerdienste.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "procédure des amendes d'ordre",
+      "text": "Les infractions à la loi cantonale sur la détention de chiens (RB 641.2) peuvent être sanctionnées à Münsterlingen dans la procédure des amendes d'ordre. Cela figure à l'art. 10 du Reglement über verkehrs- und ordnungsdienstliche Aufgaben (règlement sur les tâches de circulation et de service d'ordre) du 24 septembre 2017. Le canton a délégué ces tâches de contrôle à la commune.",
+      "quellen": [
+        "tg_muensterlingen_ordnungsdienst"
+      ]
+    }
+  ]
+}

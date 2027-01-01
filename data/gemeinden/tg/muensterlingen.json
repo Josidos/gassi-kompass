@@ -1,0 +1,45 @@
+{
+  "id": "muensterlingen",
+  "kanton": "tg",
+  "bfs": 4691,
+  "name": "Münsterlingen",
+  "ort": "Münsterlingen",
+  "in_ort": "in Münsterlingen",
+  "geprueft": "2026-12-31",
+  "einleitung": "In Münsterlingen gelten die Regeln des Kantons Thurgau. Die Gemeinde regelt die Hundesteuer und die Meldung bei den Einwohnerdiensten.",
+  "karten": [
+    {
+      "titel": "Hundetaxe",
+      "wert": "CHF 80, jeder weitere Hund CHF 130",
+      "text": "Die Hundesteuer beträgt in Münsterlingen CHF 80 für den ersten Hund und CHF 130 für jeden weiteren Hund im gleichen Haushalt. Steuerpflichtig sind Hunde ab 5 Monaten. Die Gemeinde versendet die Rechnung im Frühjahr. Der Betrag steht im Gebührenreglement, Anhang mit Änderung per 1. Januar 2027.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle",
+        "tg_muensterlingen_gebuehren"
+      ]
+    },
+    {
+      "titel": "Anmeldung",
+      "wert": "10 Tage AMICUS, 30 Tage Einwohnerdienste",
+      "text": "Anmeldungen, Adressänderungen, Abmeldungen und Halterwechsel meldest du innert 10 Tagen der Datenbank AMICUS und innert 30 Tagen den Einwohnerdiensten. Bei den Einwohnerdiensten geht das schriftlich, telefonisch oder direkt am Schalter.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Hundekot",
+      "wert": "Kotsäcke gratis am Schalter",
+      "text": "Hundekotsäcke bekommst du kostenlos am Schalter der Einwohnerdienste.",
+      "quellen": [
+        "tg_muensterlingen_hundekontrolle"
+      ]
+    },
+    {
+      "titel": "Bussen",
+      "wert": "Ordnungsbussenverfahren",
+      "text": "Übertretungen des kantonalen Gesetzes über das Halten von Hunden (RB 641.2) können in Münsterlingen im Ordnungsbussenverfahren geahndet werden. Das steht in Art. 10 des Reglements über verkehrs- und ordnungsdienstliche Aufgaben vom 24. September 2017. Der Kanton hat diese Kontrollaufgaben an die Gemeinde übertragen.",
+      "quellen": [
+        "tg_muensterlingen_ordnungsdienst"
+      ]
+    }
+  ]
+}

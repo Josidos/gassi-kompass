@@ -1,0 +1,37 @@
+{
+  "id": "niederbipp",
+  "kanton": "be",
+  "bfs": 981,
+  "uebersetzt_aus": "de",
+  "original": "558e62706516",
+  "name": "Niederbipp",
+  "ort": "Niederbipp",
+  "in_ort": "in Niederbipp",
+  "einleitung": "In Niederbipp, the rules of the canton of Bern apply. The municipality also regulates the dog tax, dog mess and fines.",
+  "karten": [
+    {
+      "titel": "Dog tax",
+      "wert": "CHF 90 per dog",
+      "text": "In Niederbipp, the dog tax is CHF 90 per dog per year, the same for all dogs. You are liable to pay if you live in the municipality on 1 August. If you pay after the set deadline, it costs CHF 30 extra. Date of the Gebührenverordnung (fee ordinance): last partial revision on 1 January 2016.",
+      "quellen": [
+        "be_niederbipp_gebuehren"
+      ]
+    },
+    {
+      "titel": "Dog mess",
+      "wert": "remove immediately and properly",
+      "text": "According to the Ortspolizeireglement (local police regulations, art. 32), you make sure your dog does not soil or damage parts of buildings, pavements, parks, school and sports grounds, playgrounds, other people's gardens and agricultural crops. If your dog relieves itself in an unsuitable place, you remove the mess without delay and properly. Date of the regulations: partial revision of 1 January 2009.",
+      "quellen": [
+        "be_niederbipp_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Fines",
+      "wert": "up to CHF 5'000",
+      "text": "According to the Ortspolizeireglement (art. 52), anyone who breaks the regulations or orders of the municipal police issued under them is punished with a fine of up to CHF 5'000, unless federal or cantonal penal provisions apply. In minor cases, a warning can be enough. Uniformed police officers can also impose fixed penalties under federal and cantonal law.",
+      "quellen": [
+        "be_niederbipp_polizeireglement"
+      ]
+    }
+  ]
+}

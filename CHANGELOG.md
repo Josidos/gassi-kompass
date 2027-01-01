@@ -1,5 +1,14 @@
 # Protokoll
 
+## 2027-01-01 (Lauf 08:23): drei neue Gemeinden aus dem Abholdienst
+
+- Neu (620 Gemeinden, Originalfassung Deutsch, je drei Übersetzungen): Lauenen BE (Hundetaxe CHF 80, Tarif Stand 2020; ganzjährige Leinenpflicht Rohr–Lauenensee; kein Baden im Lauenensee; Kot), Münsterlingen TG (Hundesteuer CHF 80 und CHF 130; Meldung AMICUS 10 Tage, Einwohnerdienste 30 Tage; Kotsäcke gratis; Ordnungsbussenverfahren), Niederbipp BE (Hundetaxe CHF 90, Tarif Stand 2016; Kot Art. 32; Busse bis CHF 5'000, Reglement Stand 2009). Texte vom Abholdienst, Abruf 30.12.2026.
+- Zurückgestellt: Savosa TI, dünn (Leine im Park Vira, Bellen, Busse; Hundesteuer und Ordinanza sui cani fehlen). Im Vorrat als «duenn», Einträge aus der Abholliste gestrichen.
+- Übersetzungen durch den `uebersetzer`, Abnahme: ein Fehler (Parkanlagen als Parkplätze) behoben. Build und Test in Ordnung.
+- Nachprüfen nicht gemacht: nichts älter als 120 Tage. Der Wächter meldet viele Quellen als geändert am 30.12.2026 (erster Durchgang nach der Reparatur, vermutlich Grundstand), Prüfung bleibt für die nächsten Läufe, zuerst Zürich (Betreuung und Ausbildung, Inhalt geändert).
+- Link-Prüfung und Wächter: kein neuer Durchgang ausgewertet.
+
+
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
 ## 2026-12-31 (Lauf 08:23): Sonderlauf Baustein Partner-Einträge
@@ -48,11 +57,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Link-Prüfung vom 18.12.2026 (Nr. 50277534885): von GitHub nach 20 Minuten abgebrochen («The operation was canceled»), kein Ergebnis. Vermutlich Zeitgrenze des Jobs bei 1827 Quellen. Nicht selbst ausgelöst; Joss entscheiden lassen (Zeitgrenze oder Aufteilung in `.github/workflows/quellen.yml`).
 - Nachgeprüft (nur Angaben, `geprueft` nicht gesetzt, weil nicht jede Quelle der Datei abgerufen): Arbon (Taxe CHF 100 / CHF 150, Leinenorte, Anmeldung bei den Einwohnerdiensten) und Volketswil (CHF 180, Kantonsanteil CHF 30, halbe Abgabe nach 30. Juni) stimmen mit den Seiten der Gemeinden überein, keine Änderung.
 - Abholdienst: nichts «BEREIT», Vorrat ohne offene Gemeinde. Bern und Schwyz weiter ROBOTS/FEHLER. Keine neuen Seiten, Daten unverändert.
-
-## 2026-12-19: Audit-Korrekturen aller Kantone, drei neue Gemeinden
-
-- Nachgeprüft: alle 609 Gemeindeseiten gegen die Gesetzestexte (Audit je Kantonsgruppe, Prüfer opus, je höchstens 2 Runden).
-- Geändert: In den Karten ist Kantonsrecht jetzt mit genauem Artikel zitiert und vom Gemeinderecht getrennt (VD, GE, TI, GR, FR, NE, JU, VS, LU, SG, SO, TG, GL). FR: Bussenrahmen nach LCo Art. 84 Abs. 2 (neue Quelle `fr_lco`). Zuchwil nennt nur noch den belegten Betrag CHF 65. VS fr: amtliche Abkürzung LALPA.
-- Neu: Andwil (SG), Laax und Jenaz (GR) in vier Sprachen. 612 Gemeinden.
-- Nicht gelungen: Winznau und Hofstetten-Flüh (nur 2 lokale Angaben). Bernex und Onex unverändert (robots.txt sperrt ClaudeBot, Handprüfung Joss).
 

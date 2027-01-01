@@ -1,0 +1,37 @@
+{
+  "id": "niederbipp",
+  "kanton": "be",
+  "bfs": 981,
+  "uebersetzt_aus": "de",
+  "original": "558e62706516",
+  "name": "Niederbipp",
+  "ort": "Niederbipp",
+  "in_ort": "à Niederbipp",
+  "einleitung": "À Niederbipp, les règles du canton de Berne s'appliquent. La commune règle en plus l'impôt sur les chiens, les crottes de chien et les amendes.",
+  "karten": [
+    {
+      "titel": "Impôt sur les chiens",
+      "wert": "CHF 90 par chien",
+      "text": "À Niederbipp, l'impôt sur les chiens est de CHF 90 par chien et par année, le même pour tous les chiens. Vous êtes assujetti à l'impôt si vous habitez dans la commune le 1er août. Si vous payez après l'échéance fixée, cela coûte CHF 30 de plus. État de la Gebührenverordnung (ordonnance sur les émoluments): dernière révision partielle le 1er janvier 2016.",
+      "quellen": [
+        "be_niederbipp_gebuehren"
+      ]
+    },
+    {
+      "titel": "Crottes de chien",
+      "wert": "éliminer immédiatement et de manière appropriée",
+      "text": "Selon le Ortspolizeireglement (règlement de police locale, art. 32), vous veillez à ce que votre chien ne souille ni n'endommage les parties de bâtiments, les trottoirs, les parcs, les installations scolaires et sportives, les places de jeux, les jardins d'autrui et les cultures agricoles. Si votre chien fait ses besoins à un endroit inapproprié, vous éliminez les crottes sans délai et de manière appropriée. État du règlement: révision partielle du 1er janvier 2009.",
+      "quellen": [
+        "be_niederbipp_polizeireglement"
+      ]
+    },
+    {
+      "titel": "Amendes",
+      "wert": "jusqu'à CHF 5'000",
+      "text": "Selon le Ortspolizeireglement (art. 52), est puni d'une amende jusqu'à CHF 5'000 quiconque enfreint le règlement ou les décisions de la police communale rendues sur cette base, pour autant que des dispositions pénales fédérales ou cantonales ne soient pas applicables. Dans les cas bénins, un avertissement peut suffire. Les organes de police en uniforme peuvent en outre prononcer des amendes d'ordre selon le droit fédéral et le droit cantonal.",
+      "quellen": [
+        "be_niederbipp_polizeireglement"
+      ]
+    }
+  ]
+}
