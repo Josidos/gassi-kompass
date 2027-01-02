@@ -11,6 +11,13 @@
 
 Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen.
 
+## 2027-01-02 (Lauf 08:23): Link-Prüfung ausgewertet, eine Quelle ersetzt
+
+- Link-Prüfung vom 1.1.2027 (Nr. 53141129865, erster vollständiger Durchgang seit dem 11.12.2026): 1853 Quellen, 1406 in Ordnung, 7 tot, 36 Verdacht, 404 unklar. Wächter vom 30.12.2026 läuft wieder (Grundstand, 40+ Dateien «fällig», unruhig).
+- Geändert: `ag_niederlenz_polizeireglement` zeigt auf `Polizeireglement unterzeichnet 2026.pdf` (niederlenz.ch, abgerufen 2.1.2027, «vom 01.04.2026», § 17 Abs. 3 und 4 wie in der Datei, Busse G35 CHF 100). Angaben unverändert.
+- Nicht gelungen: Baden (WebFetch liefert client_error), Cornol (neue «Taxes communales 2027», PDF-Adresse nicht gefunden, Betrag offen), Bürglen und Sisikon (keine Verordnung auf den Seiten). Zofingen Friedhof und Glarus Süd Abfall nicht versucht. Stand in `BACKLOG.md`, Abschnitt 4.
+- Abholdienst: Bern und Schwyz weiter ohne Abruf (robots.txt), Vorrat ohne offene Gemeinde. Keine neuen Seiten, keine Gemeinde nachgeprüft.
+
 ## 2026-12-31 (Lauf 08:23): Sonderlauf Baustein Partner-Einträge
 
 - Sonderlauf nach Abschnitt 5 (fällig): nur der Baustein, keine Einträge, keine Seite ändert sich (alle gebauten Seiten byte-gleich).
@@ -51,10 +58,4 @@ Neuster Eintrag zuoberst. Pro Lauf: nachgeprüft, geändert, neu, nicht gelungen
 - Neu: Andeer und Untervaz (GR), Zeiningen (AG), Poliez-Pittet und Payerne (VD) in vier Sprachen. 617 Gemeinden.
 - Nachgeprüft: 31 Kandidaten aus der tiefen Suche, 10 Entwürfe beim Prüfer, 5 freigegeben (3 mit Korrektur). Payerne: Genehmigung 6. Dezember 2022 am Stempelbild gelesen.
 - Nicht gelungen: 26 Gemeinden mit weniger als 3 lokalen Angaben (u. a. Truttikon, Strengelbach, Altnau, Iseltwald, Wegenstetten nach Prüfer).
-
-## 2026-12-19 (Lauf 08:23): Stichprobe, Link-Prüfung abgebrochen
-
-- Link-Prüfung vom 18.12.2026 (Nr. 50277534885): von GitHub nach 20 Minuten abgebrochen («The operation was canceled»), kein Ergebnis. Vermutlich Zeitgrenze des Jobs bei 1827 Quellen. Nicht selbst ausgelöst; Joss entscheiden lassen (Zeitgrenze oder Aufteilung in `.github/workflows/quellen.yml`).
-- Nachgeprüft (nur Angaben, `geprueft` nicht gesetzt, weil nicht jede Quelle der Datei abgerufen): Arbon (Taxe CHF 100 / CHF 150, Leinenorte, Anmeldung bei den Einwohnerdiensten) und Volketswil (CHF 180, Kantonsanteil CHF 30, halbe Abgabe nach 30. Juni) stimmen mit den Seiten der Gemeinden überein, keine Änderung.
-- Abholdienst: nichts «BEREIT», Vorrat ohne offene Gemeinde. Bern und Schwyz weiter ROBOTS/FEHLER. Keine neuen Seiten, Daten unverändert.
 
